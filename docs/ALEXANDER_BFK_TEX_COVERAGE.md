@@ -1050,3 +1050,48 @@ so the same original operator on absolute density dominates the raw sum.
 The support-transport, output null-image and norm-domination proofs are shared
 with the retained stronger-event interfaces.
 [Exact body operator scope and remaining obligations](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md).
+
+## Chapter 5 complete body source presentation invariance (2026-09-28)
+
+Body interactions, original cluster factors and the complete AL product are
+pointwise invariant under physical presentation changes. Body paper and full
+signed source weights are invariant on one initial-input conull set, using
+original O clocks/order and forest signs. Actual contact/raw-gate transport,
+slot swapping and canonical aligned/swapped docking share their geometric
+proofs with the retained stronger interfaces. Existing component, allowed-set
+and O-index/order geometry is reused without rederivation.
+[Exact source scope and remaining output consumers](CHAPTER5_ACTUAL_BODY_PRESENTATION.md).
+
+## Chapter 5 body output and original operator presentation (2026-09-28)
+
+The complete body source now has raw-fiber presentation equality and both
+absolute summability statements on one physical output conull set before all
+densities, at each fixed closed-layer query. Its original mixed-indicator
+geometric operators agree using each canonical deletion/chart and full signed
+weight. Existing chart null-image and raw-preimage comparison proofs are
+shared with retained stronger interfaces; initial AE is not substituted
+pointwise into raw fibers.
+[Output null-image scope and remaining class consumers](CHAPTER5_ACTUAL_BODY_OUTPUT_PRESENTATION.md).
+
+## Chapter 5 concrete body operator on existing source classes (2026-09-28)
+
+The original mixed-support finite-fiber theorem gives an actual real linear
+operator with arbitrary weight and physical chart at every output. The full
+body source therefore defines a concrete linear operator on the existing
+physical extensional source quotient. For each original representative, one
+output conull set before every density gives its original geometric and raw
+readbacks, retaining absolute summability and the complete signed weight.
+[Exact class-operator meaning and remaining sum identities](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_OPERATOR.md).
+
+## Chapter 5 complete physical source-class sum (2026-09-29)
+
+The original trace caps and forest property, existing raw finite code and
+proved source-to-created injection imply finiteness of the ENTIRE existing
+physical extensional source quotient. The complete body operator family is
+therefore pointwise summable without a convergence premise. Its full sum
+reads on one output conull set before all densities as the absolutely
+summable joint series over all source classes and ALL original raw preimages.
+Any representative section gives the same AE readback. This retains the
+existing broad all-physical-label carrier; the fixed paper-root restriction,
+Penrose evaluation and later root averaging are not asserted.
+[Finite classes, complete sum and remaining identities](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md).

@@ -44,8 +44,17 @@ existing proofs and supplies complete body-source weighted raw-fiber equality
 and absolute summability. The [shared body mixed-reduction producer](CHAPTER5_ACTUAL_BODY_MIXED_REDUCTION.md)
 is now proved. The [body operator batch](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md)
 now inserts the original mixed indicator, identifies the complete weighted
-operator and proves the unsigned bound. Full Penrose and presentation/class
-consumers remain separate. Chapter 5 remains open.
+operator and proves the unsigned bound. The [body presentation batch](CHAPTER5_ACTUAL_BODY_PRESENTATION.md)
+now gives complete-weight initial-input AE invariance and pointwise full AL
+invariance. The [body output presentation batch](CHAPTER5_ACTUAL_BODY_OUTPUT_PRESENTATION.md)
+now supplies raw-fiber and original geometric-operator equality on one output
+conull set before all densities. The [concrete body source-class operator](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_OPERATOR.md)
+now gives the genuine linear map and original geometric/raw readbacks for
+every representative. The [complete body source-class sum](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md)
+now has proved finite indexing and joint raw absolute summability, with one
+output conull set before every density and arbitrary section readback.
+Penrose evaluation and paper-root averaging remain separate. Chapter 5
+remains open.
 
 ## Current work priority
 

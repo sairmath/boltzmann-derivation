@@ -40,6 +40,9 @@ are refreshed in place. No unchanged old module is recompiled.
 This completes the concrete body mixed-indicator/operator/bound consumers
 of the [shared body mixed reduction](CHAPTER5_ACTUAL_BODY_MIXED_REDUCTION.md)
 and [complete raw fibers](CHAPTER5_ACTUAL_BODY_OUTPUT_FIBERS.md).
-Full Penrose expansion and presentation/source-class descent, weighted
-(5.88), reverse (5.94)/(5.92), analytic source domains and legitimate infinite
+The [body presentation batch](CHAPTER5_ACTUAL_BODY_PRESENTATION.md) now proves
+initial-input AE invariance of the complete body weight, and the
+[output presentation batch](CHAPTER5_ACTUAL_BODY_OUTPUT_PRESENTATION.md) gives
+its output and operator equality. Source-class identities, full Penrose expansion, weighted (5.88),
+reverse (5.94)/(5.92), analytic source domains and legitimate infinite
 interchanges remain separate. Chapter 5 is not yet entirely closed.

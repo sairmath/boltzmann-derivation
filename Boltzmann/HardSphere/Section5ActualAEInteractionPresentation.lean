@@ -1,4 +1,6 @@
 import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
+import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+import Boltzmann.HardSphere.Section5TopologicalInteractions
 import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
 
 /-!
@@ -9,7 +11,9 @@ The original union chart, represented edge particles and maximal-piece
 transport supply both complete contact carriers. Existing witness uniqueness
 compares arbitrary target witnesses. The actual raw truncation Boolean is
 transported by its proved conjugacy theorem. All conclusions are pointwise,
-including the false interaction event off component support.
+including the false interaction event off component support. The body and
+stronger event share the piece/contact/raw-gate comparison; each event keeps
+its own constructed witness transport.
 -/
 
 set_option autoImplicit false
@@ -44,6 +48,8 @@ theorem composedUnionTrajectory_sameParticleSets
   rw [indexEq, definition53SameParticleSetsUnionCastEquiv_coe,
     definition53ComposedSubsets_congr source target firstSet secondSet]
 
+namespace Topological
+
 private theorem witnessPieceTimes_iso
     {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
     {Lambda Gamma : ℕ} {tau : ℝ≥0} {initial : Definition51FullConfiguration d N}
@@ -56,7 +62,7 @@ private theorem witnessPieceTimes_iso
     (source.reduction.segmentPieceEquiv (first.data.incidence.maximalOvSegmentOf edge)).1.times =
       (target.reduction.segmentPieceEquiv
         (second.data.incidence.maximalOvSegmentOf (iso.incidenceIso.edgeEquiv edge))).1.times := by
-  let transported := ActualMoleculeWitness.isoMap iso labels source
+  let transported := ActualMoleculeWitness.physicalIsoMap iso labels source
   have identical := definition53Reduction_edgePiece_eq second.wellFormed
     transported.particleLines target.particleLines (iso.incidenceIso.edgeEquiv edge)
   have times := AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_times iso
@@ -129,6 +135,78 @@ private theorem edgeNoninteraction_iso_iff
     rw [definition53SameParticleSetsUnionIndexEquiv_edgeParticlePair
       source target firstSet secondSet firstIso firstLabels secondIso secondLabels] at gate
     rw [gate]
+
+/-- The original existential interaction event is presentation independent
+on every actual input, with the neutral off-component-support extension
+justified in both directions by constructed molecule witnesses. -/
+theorem exists_edgeInteraction_iso_iff
+    (firstEdge : source.first.data.incidence.Edge)
+    (secondEdge : source.second.data.incidence.Edge) :
+    (∃ context : EdgeContext hd positive Lambda Gamma tau source initial,
+      EdgeInteraction context firstEdge secondEdge) ↔
+    (∃ context : EdgeContext hd positive Lambda Gamma tau target initial,
+      EdgeInteraction context (firstIso.incidenceIso.edgeEquiv firstEdge)
+        (secondIso.incidenceIso.edgeEquiv secondEdge)) := by
+  have firstEvents := actualTopologicalMoleculeEvent_physicalIso_iff hd positive Lambda Gamma tau
+    firstIso firstLabels initial
+  have secondEvents := actualTopologicalMoleculeEvent_physicalIso_iff hd positive Lambda Gamma tau
+    secondIso secondLabels initial
+  constructor
+  · rintro ⟨context, interaction⟩
+    obtain ⟨first⟩ := firstEvents.mp ⟨context.firstReduction⟩
+    obtain ⟨second⟩ := secondEvents.mp ⟨context.secondReduction⟩
+    let mapped : EdgeContext hd positive Lambda Gamma tau target initial := ⟨first, second⟩
+    exact ⟨mapped, (not_congr (edgeNoninteraction_iso_iff firstIso firstLabels
+      secondIso secondLabels context mapped firstEdge secondEdge)).mp interaction⟩
+  · rintro ⟨context, interaction⟩
+    obtain ⟨first⟩ := firstEvents.mpr ⟨context.firstReduction⟩
+    obtain ⟨second⟩ := secondEvents.mpr ⟨context.secondReduction⟩
+    let mapped : EdgeContext hd positive Lambda Gamma tau source initial := ⟨first, second⟩
+    exact ⟨mapped, (not_congr (edgeNoninteraction_iso_iff firstIso firstLabels
+      secondIso secondLabels mapped context firstEdge secondEdge)).mpr interaction⟩
+
+
+end Topological
+
+variable {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
+  {Lambda Gamma : ℕ} {tau : ℝ≥0} {initial : Definition51FullConfiguration d N}
+  {source target : Definition53DisjointMoleculePair N ell}
+  (firstIso : MoleculeDataIso source.first.data target.first.data)
+  (firstLabels : ∀ line, target.first.particleLabel (firstIso.incidenceIso.lineEquiv line) =
+    source.first.particleLabel line)
+  (secondIso : MoleculeDataIso source.second.data target.second.data)
+  (secondLabels : ∀ line, target.second.particleLabel (secondIso.incidenceIso.lineEquiv line) =
+    source.second.particleLabel line)
+
+include firstLabels secondLabels
+
+/-- The stronger-event interface consumes the shared body comparison. -/
+theorem edgePrecollisionAt_iso_iff
+    (firstContext : EdgeContext hd positive Lambda Gamma tau source initial)
+    (secondContext : EdgeContext hd positive Lambda Gamma tau target initial)
+    (firstEdge : source.first.data.incidence.Edge)
+    (secondEdge : source.second.data.incidence.Edge) (time : ℝ≥0) :
+    EdgePrecollisionAt firstContext firstEdge secondEdge time ↔
+      EdgePrecollisionAt secondContext (firstIso.incidenceIso.edgeEquiv firstEdge)
+        (secondIso.incidenceIso.edgeEquiv secondEdge) time := by
+  exact Topological.edgePrecollisionAt_iso_iff firstIso firstLabels secondIso secondLabels
+    ⟨firstContext.firstReduction.toTopological, firstContext.secondReduction.toTopological⟩
+    ⟨secondContext.firstReduction.toTopological, secondContext.secondReduction.toTopological⟩
+    firstEdge secondEdge time
+
+/-- The stronger-event interface consumes the shared body comparison. -/
+private theorem edgeNoninteraction_iso_iff
+    (firstContext : EdgeContext hd positive Lambda Gamma tau source initial)
+    (secondContext : EdgeContext hd positive Lambda Gamma tau target initial)
+    (firstEdge : source.first.data.incidence.Edge)
+    (secondEdge : source.second.data.incidence.Edge) :
+    EdgeNoninteraction firstContext firstEdge secondEdge ↔
+      EdgeNoninteraction secondContext (firstIso.incidenceIso.edgeEquiv firstEdge)
+        (secondIso.incidenceIso.edgeEquiv secondEdge) := by
+  exact Topological.edgeNoninteraction_iso_iff firstIso firstLabels secondIso secondLabels
+    ⟨firstContext.firstReduction.toTopological, firstContext.secondReduction.toTopological⟩
+    ⟨secondContext.firstReduction.toTopological, secondContext.secondReduction.toTopological⟩
+    firstEdge secondEdge
 
 /-- The original existential interaction event is presentation independent
 on every actual input, with the neutral off-component-support extension

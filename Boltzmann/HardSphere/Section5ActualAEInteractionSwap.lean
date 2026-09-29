@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+import Boltzmann.HardSphere.Section5TopologicalInteractions
 import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 
 /-!
@@ -8,6 +9,7 @@ Canonical possible-overlap relabeling can reverse the two component slots.
 The existing swap carriers and physical pair map are reused on the actual
 disjoint composition. Swapping witnesses retains the exact original pieces;
 the proved actual raw Boolean invariance transfers its truncation branch.
+The body and stronger events share the contact and raw-gate comparison.
 These identities hold pointwise, including exceptional selected inputs.
 -/
 
@@ -75,6 +77,8 @@ theorem composedUnionTrajectory_swap
           (definition53SwapUnionIndexEquiv molecules index)).1
   rw [indexEq, definition53SwapUnionCastEquiv_coe, ambientComposed_swap]
 
+namespace Topological
+
 private def swapContext
     {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
     {Lambda Gamma : ℕ} {tau : ℝ≥0} {molecules : Definition53DisjointMoleculePair N ell}
@@ -113,6 +117,48 @@ private theorem edgeNoninteraction_swap
       Lambda Gamma time (molecules.edgeParticlePair firstEdge secondEdge)
     rw [definition53SwapUnionIndexEquiv_edgeParticlePair] at gate
     rw [gate]
+
+/-- The genuine existential edge interaction is unchanged by reversing
+both component slots and represented edges, for EVERY actual input. -/
+theorem exists_edgeInteraction_swap
+    {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (molecules : Definition53DisjointMoleculePair N ell)
+    (initial : Definition51FullConfiguration d N) (tau : ℝ≥0)
+    (firstEdge : molecules.first.data.incidence.Edge)
+    (secondEdge : molecules.second.data.incidence.Edge) :
+    (∃ context : EdgeContext hd positive Lambda Gamma tau molecules initial,
+      EdgeInteraction context firstEdge secondEdge) ↔
+    (∃ context : EdgeContext hd positive Lambda Gamma tau
+      (definition53SwapDisjointMoleculePair molecules) initial,
+      EdgeInteraction context secondEdge firstEdge) := by
+  constructor
+  · rintro ⟨context, interaction⟩
+    exact ⟨swapContext context, (not_congr (edgeNoninteraction_swap context firstEdge secondEdge)).mp interaction⟩
+  · rintro ⟨context, interaction⟩
+    exact ⟨swapContext context, (not_congr (edgeNoninteraction_swap context secondEdge firstEdge)).mp interaction⟩
+
+
+end Topological
+
+private def swapContext
+    {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
+    {Lambda Gamma : ℕ} {tau : ℝ≥0} {molecules : Definition53DisjointMoleculePair N ell}
+    {initial : Definition51FullConfiguration d N}
+    (context : EdgeContext hd positive Lambda Gamma tau molecules initial) :
+    EdgeContext hd positive Lambda Gamma tau (definition53SwapDisjointMoleculePair molecules) initial :=
+  ⟨context.secondReduction, context.firstReduction⟩
+
+private theorem edgeNoninteraction_swap
+    {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
+    {Lambda Gamma : ℕ} {tau : ℝ≥0} {molecules : Definition53DisjointMoleculePair N ell}
+    {initial : Definition51FullConfiguration d N}
+    (context : EdgeContext hd positive Lambda Gamma tau molecules initial)
+    (firstEdge : molecules.first.data.incidence.Edge)
+    (secondEdge : molecules.second.data.incidence.Edge) :
+    EdgeNoninteraction context firstEdge secondEdge ↔
+      EdgeNoninteraction (swapContext context) secondEdge firstEdge := by
+  exact Topological.edgeNoninteraction_swap
+    ⟨context.firstReduction.toTopological, context.secondReduction.toTopological⟩ firstEdge secondEdge
 
 /-- The genuine existential edge interaction is unchanged by reversing
 both component slots and represented edges, for EVERY actual input. -/

@@ -1,5 +1,5 @@
 import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
-import Boltzmann.HardSphere.Section5ActualAEPenroseSource
+import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
@@ -14,7 +14,9 @@ Penrose allowed-set transport of the physical source isomorphism.
 This is pointwise physical-presentation invariance of actual factors,
 including their neutral off-support values. The relation preserves every
 physical label; no coarser root-label quotient or output operator identity
-is asserted by these factor theorems.
+is asserted by these factor theorems. Body consumers reuse the same physical
+component isomorphisms, line/edge readers and allowed-set transport; the
+original stronger factor statements and their proofs remain unchanged.
 -/
 
 set_option autoImplicit false
@@ -169,6 +171,74 @@ theorem allowedNoninteractionMultiplier_presentation_eq
   intro overlap _
   exact possibleOverlapNoninteractionFactor_presentation_eq hd positive parameters.Lambda parameters.Gamma tau
     iso.baseIso overlap (iso.overlapEquiv overlap) (iso.firstEdge_map overlap) (iso.secondEdge_map overlap) initial
+
+namespace Topological
+
+/-- Actual possible-overlap events agree under complete physical base
+isomorphism and the original exact two-edge correspondence. -/
+theorem possibleOverlapInteraction_presentation_iff
+    {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0)
+    {source target : Definition55FullOneLayerCMolecule N ell}
+    (iso : PhysicalLabeledMoleculeIso (definition510BaseLabeledMolecule source)
+      (definition510BaseLabeledMolecule target))
+    (overlap : Definition510PossibleOverlap source) (overlap' : Definition510PossibleOverlap target)
+    (firstEdge : iso.dataIso.incidenceIso.edgeEquiv overlap.firstEdge = overlap'.firstEdge)
+    (secondEdge : iso.dataIso.incidenceIso.edgeEquiv overlap.secondEdge = overlap'.secondEdge)
+    (initial : Definition51FullConfiguration d N) :
+    PossibleOverlapInteraction source hd positive Lambda Gamma tau overlap initial ↔
+      PossibleOverlapInteraction target hd positive Lambda Gamma tau overlap' initial := by
+  have events := exists_edgeInteraction_iso_iff (hd := hd) (positive := positive)
+    (Lambda := Lambda) (Gamma := Gamma) (tau := tau) (initial := initial)
+    (source := possibleOverlapMolecules source overlap) (target := possibleOverlapMolecules target overlap')
+    (componentIso iso firstEdge) (componentIso_labels iso firstEdge)
+    (componentIso iso secondEdge) (componentIso_labels iso secondEdge)
+    (componentEdge source overlap.firstEdge) (componentEdge source overlap.secondEdge)
+  apply events.trans
+  apply exists_congr
+  intro context
+  exact iff_of_eq (congrArg₂ (EdgeInteraction context)
+    (componentIso_edge iso firstEdge) (componentIso_edge iso secondEdge))
+
+/-- The literal actual noninteraction factors, including neutral values
+off support, are pointwise independent of physical source presentation. -/
+theorem possibleOverlapNoninteractionFactor_presentation_eq
+    {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0)
+    {source target : Definition55FullOneLayerCMolecule N ell}
+    (iso : PhysicalLabeledMoleculeIso (definition510BaseLabeledMolecule source)
+      (definition510BaseLabeledMolecule target))
+    (overlap : Definition510PossibleOverlap source) (overlap' : Definition510PossibleOverlap target)
+    (firstEdge : iso.dataIso.incidenceIso.edgeEquiv overlap.firstEdge = overlap'.firstEdge)
+    (secondEdge : iso.dataIso.incidenceIso.edgeEquiv overlap.secondEdge = overlap'.secondEdge)
+    (initial : Definition51FullConfiguration d N) :
+    possibleOverlapNoninteractionFactor source hd positive Lambda Gamma tau overlap initial =
+      possibleOverlapNoninteractionFactor target hd positive Lambda Gamma tau overlap' initial := by
+  unfold possibleOverlapNoninteractionFactor
+  rw [propext (possibleOverlapInteraction_presentation_iff hd positive Lambda Gamma tau
+    iso overlap overlap' firstEdge secondEdge initial)]
+
+/-- The complete actual original AL product descends along the existing
+physical source-presentation relation, retaining regular and error forests
+and all discarded-component factors. No factor or allowed-set law is assumed. -/
+theorem allowedNoninteractionMultiplier_presentation_eq
+    {d N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (two : 2 ≤ parameters.Lambda) (tau : ℝ≥0)
+    {first second : Definition510Equation525PhysicalSourceRepresentative N ell s parameters s_le_N}
+    (iso : Definition510Equation525PhysicalExtensionalSourcePresentationIso first second)
+    (initial : Definition51FullConfiguration d N) :
+    allowedNoninteractionMultiplier (definition510Equation525PhysicalUnderlyingBase first.1)
+        hd positive parameters.Lambda parameters.Gamma tau s_le_N two first.2.1 initial =
+      allowedNoninteractionMultiplier (definition510Equation525PhysicalUnderlyingBase second.1)
+        hd positive parameters.Lambda parameters.Gamma tau s_le_N two second.2.1 initial := by
+  unfold allowedNoninteractionMultiplier
+  apply Finset.prod_equiv iso.overlapEquiv (fun overlap => iso.section5_allowed_mem_iff two overlap)
+  intro overlap _
+  exact possibleOverlapNoninteractionFactor_presentation_eq hd positive parameters.Lambda parameters.Gamma tau
+    iso.baseIso overlap (iso.overlapEquiv overlap) (iso.firstEdge_map overlap) (iso.secondEdge_map overlap) initial
+
+end Topological
 
 end
 end Boltzmann.HardSphere.Section5ActualAE

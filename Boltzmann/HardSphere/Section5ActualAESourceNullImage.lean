@@ -1,5 +1,5 @@
 import Boltzmann.HardSphere.Section5ActualAEClusterNullImage
-import Boltzmann.HardSphere.Section5ActualAEPenroseSource
+import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 
 /-!
 # Full physical null images of the actual created source support
@@ -49,6 +49,8 @@ theorem physicalCreatedCanonicalInputEquiv_clusterProduct
   simp only [physicalClusterProductTrajectory]
   rfl
 
+namespace Topological
+
 /-- Every outer-null set in the original full physical carrier has a null
 image under the actual product on its entire original first-factor support.
 All simultaneous inter-cluster event clocks and empty lines are covered. -/
@@ -70,7 +72,7 @@ theorem volume_physicalCreatedClusterSupport_image_eq_zero
   have inputNull : volume (chart '' bad) = 0 := by
     rw [chart.image_eq_preimage_symm]
     exact (preserving.symm chart).quasiMeasurePreserving.preimage_null badNull
-  have reachedNull := volume_physicalClusterProduct_supported_image_eq_zero
+  have reachedNull := volume_physicalClusterProduct_topological_supported_image_eq_zero
     M boundary.toExactBoundary hd positive parameters.Lambda parameters.Gamma
     query inWindow (chart '' bad) inputNull
   have outputNull := preserving.quasiMeasurePreserving.preimage_null reachedNull
@@ -87,6 +89,57 @@ theorem volume_physicalCreatedClusterSupport_image_eq_zero
     rw [initialized]
     exact ⟨initial, exceptional, rfl⟩
   · exact physicalCreatedCanonicalInputEquiv_clusterProduct hd positive target initial query
+
+/-- The complete actual physical source has the required supported null
+image on the original ambient carrier. No forest sign, paper factor or AL
+factor is removed from the support defining this image. -/
+theorem volume_physicalSourceWeight_supported_image_eq_zero
+    (two : 2 ≤ parameters.Lambda)
+    (source : Definition510Equation525PhysicalSourceRepresentative N ell s parameters s_le_N)
+    (tau query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau)
+    (bad : Set (Definition51FullConfiguration d N)) (badNull : volume bad = 0) :
+    let target := definition510Equation525PhysicalForget source
+    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
+    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+    volume ((ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma
+        (definition57PhysicalClusterSubsets M boundary.toExactBoundary) query) ''
+      (bad ∩ {initial | physicalSourceWeight hd positive two tau source initial ≠ 0})) = 0 := by
+  dsimp only
+  apply measure_mono_null ?_ (volume_physicalCreatedClusterSupport_image_eq_zero hd positive
+    (definition510Equation525PhysicalForget source) tau query inWindow bad badNull)
+  apply Set.image_mono
+  rintro initial ⟨exceptional, active⟩
+  refine ⟨exceptional, ?_⟩
+  have paperNonzero := (mul_ne_zero_iff.mp (mul_ne_zero_iff.mp active).1).2
+  exact paperWeight_ne_zero_clusterSupport _ _ hd positive parameters.Lambda parameters.Gamma
+    tau initial _ paperNonzero
+
+
+end Topological
+
+/-- Retained stronger-event support embeds into the body support. -/
+theorem volume_physicalCreatedClusterSupport_image_eq_zero
+    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N)
+    (tau query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau)
+    (bad : Set (Definition51FullConfiguration d N)) (badNull : volume bad = 0) :
+    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
+    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+    volume ((ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma
+        (definition57PhysicalClusterSubsets M boundary.toExactBoundary) query) ''
+      (bad ∩ {initial | clusterSupportIndicator M boundary.toExactBoundary hd positive
+        parameters.Lambda parameters.Gamma tau initial ≠ 0})) = 0 := by
+  dsimp only
+  apply measure_mono_null ?_ (Topological.volume_physicalCreatedClusterSupport_image_eq_zero
+    hd positive target tau query inWindow bad badNull)
+  apply Set.image_mono
+  rintro initial ⟨exceptional, active⟩
+  refine ⟨exceptional, ?_⟩
+  apply (Topological.clusterSupportIndicator_ne_zero_iff _ _ hd positive
+    parameters.Lambda parameters.Gamma tau initial).mpr
+  have supported := (clusterSupportIndicator_ne_zero_iff _ _ hd positive
+    parameters.Lambda parameters.Gamma tau initial).mp active
+  intro cluster
+  exact actualTopologicalMoleculeEvent_of_footnoteEvent hd positive (supported cluster)
 
 /-- The complete actual physical source has the required supported null
 image on the original ambient carrier. No forest sign, paper factor or AL

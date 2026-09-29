@@ -178,8 +178,18 @@ reasons to rebuild the actual construction.
    now constructs the complete original mixed reduction. The
    [body operator batch](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md) supplies its
    original selected indicator, complete weighted operator readback and unsigned
-   bound. Full Penrose expansion, presentation/class descent and weighted
-   consumers remain separate. The broader fixed-end carrier is not silently
+   bound. The [body presentation batch](CHAPTER5_ACTUAL_BODY_PRESENTATION.md)
+   now gives initial-input AE invariance of the complete signed weight, with
+   pointwise interaction/AL invariance. The
+   [body output presentation batch](CHAPTER5_ACTUAL_BODY_OUTPUT_PRESENTATION.md)
+   supplies raw-fiber and original geometric-operator invariance on one output
+   conull set. A [concrete body source-class linear operator](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_OPERATOR.md)
+   now has both original geometric/raw readbacks for every representative.
+   The [complete body class sum](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md) is now
+   pointwise summable by proved source-class finiteness, with an absolutely
+   summable joint original raw readback for any representative section.
+   Penrose evaluation, paper-root averaging and weighted consumers remain
+   separate. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 
 ## Source conventions kept explicit

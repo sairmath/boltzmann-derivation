@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
-import Boltzmann.HardSphere.Section5ActualAEPaperWeight
+import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+import Boltzmann.HardSphere.Section5TopologicalPaperWeight
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
 import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Definition33Bridge
 import Boltzmann.Molecule.ODeletionGlobalConfluence
@@ -12,6 +13,7 @@ and actual complete deletions. Published O-deletion confluence and endpoint
 canonical docking compare these independently chosen deletions. All-label
 physical isomorphism makes the induced ambient action the identity.
 The actual molecule-event theorem then identifies the literal cluster factor.
+The body cluster factor uses the same docking and actual body witness map.
 No new deletion, restriction or normal-form comparison is proved here.
 -/
 
@@ -120,6 +122,33 @@ theorem physicalCreatedClusterSupportIndicator_presentation_eq
   have events := actualMoleculeEvent_iso_iff hd positive Lambda Gamma tau docking.iso labels initial
   rw [propext events]
   rfl
+
+namespace Topological
+
+/-- The complete original actual cluster factor is pointwise independent
+of physical presentation, with the entire original deleted-cluster carrier. -/
+theorem physicalCreatedClusterSupportIndicator_presentation_eq
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0)
+    (iso : PhysicalLabeledMoleculeIso first.1 second.1)
+    (initial : Definition51FullConfiguration d N) :
+    clusterSupportIndicator (definition510Equation525PhysicalCreatedTargetOneLayerMolecule first)
+        (definition510PhysicalCreatedCanonicalCarrierBoundary first).toExactBoundary
+        hd positive Lambda Gamma tau initial =
+      clusterSupportIndicator (definition510Equation525PhysicalCreatedTargetOneLayerMolecule second)
+        (definition510PhysicalCreatedCanonicalCarrierBoundary second).toExactBoundary
+        hd positive Lambda Gamma tau initial := by
+  unfold clusterSupportIndicator
+  apply Fintype.prod_equiv iso.dataIso.incidenceIso.deletedClusterEquiv
+  intro cluster
+  let docking := physicalCreatedClusterDocking iso cluster
+  have labels := docking.label_eq
+  rw [physicalCreatedInducedPermutation_eq_refl iso] at labels
+  have events := actualTopologicalMoleculeEvent_physicalIso_iff hd positive Lambda Gamma tau docking.iso labels initial
+  rw [propext events]
+  rfl
+
+end Topological
 
 end
 end Boltzmann.HardSphere.Section5ActualAE
