@@ -43493,3 +43493,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_native_rest_mass_bound
 #print axioms Boltzmann.HardSphere.q1217_actual_intermediate_native_decoder
 #print axioms Boltzmann.HardSphere.q1217_actual_frontier_source_volume
+#print axioms Boltzmann.HardSphere.q1217ActualSingletonTopPhaseChart
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_top_phase_volume
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_top_phase_read
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_conditional_native_source
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_native_joint_source
+#print axioms Boltzmann.HardSphere.q1217_actual_three_joint_native_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_native_rest_real_test
+#print axioms Boltzmann.HardSphere.q1217_actual_three_coupled_normal_bound
