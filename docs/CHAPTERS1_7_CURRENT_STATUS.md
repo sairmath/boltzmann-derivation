@@ -342,3 +342,25 @@ Still open: original nonroot averaging/multiplicities/marginalization and
 reverse (5.94) -> (5.92) -> (5.88) with its legitimate joint integral consumer.
 Chapter 5 is not closed. Chapters 6 and 7 remain deferred.
 [Exact own operators, reused finiteness and validation](CHAPTER5_FULL_ERROR_EXTENSION.md).
+
+## Chapter 5 actual nonroot operator covariance (2026-09-29)
+
+The own actual geometric update is exactly covariant under the original
+admissible physical label permutation. Existing subset/composed dynamics
+and raw truncation transport the BODY event and genuine timed interactions;
+the same O times retain the complete paper order. All three actual paper
+factors are covariant. Exact raw-fiber bijections and the proved forward
+null-image law give ONE output conull set before ALL signed densities.
+
+The BODY Penrose factors retain both original edge orientations and their
+neutral off-support values. Reusing the independently recomputed AL and
+AL-prime carriers transports the full products under the original rooted-
+component order condition. The final theorem starts from the actual retained
+Penrose operator and reaches its explicitly recomputed relabeled own
+operator, including full chronological weight, O parity and complete AL-prime.
+
+Still open: the normalization/quotient adapter, exact retained placement
+multiplicities, outer averaging and marginalization; reverse whole-to-piece
+(5.94) -> (5.92) -> (5.88) and its legitimate joint integral consumer.
+Chapter 5 is not closed; Chapters 6 and 7 remain deferred.
+[Exact scope, existing results reused and validation](CHAPTER5_NONROOT_OPERATOR_COVARIANCE.md).

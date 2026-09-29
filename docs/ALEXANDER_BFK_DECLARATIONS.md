@@ -7331,3 +7331,68 @@ Source SHA-256: `2cb3a56cc712a2a554f090ce93eb9ce4181f804c30628d8f3b75c65a63cf400
 Source SHA-256: `6a6dd44f714e8885ea688bcc8588e8d957923c922f8e67030c8b6e8fa3e4a553`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_full_retained_expansion` — [source](../Boltzmann/HardSphere/Section5FullRetainedExpansion.lean#L28)
+
+## Section5CanonicalOperatorRelabel.lean
+
+Source SHA-256: `b4129c2c2690f45200e4119b4ea2988e8154cccf90e14b2b5f74a25bfc268c50`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.particleRelabelEquiv` — [source](../Boltzmann/HardSphere/Section5CanonicalOperatorRelabel.lean#L18)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalWeightedOperator_relabel` — [source](../Boltzmann/HardSphere/Section5CanonicalOperatorRelabel.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalPaperOperator_relabel` — [source](../Boltzmann/HardSphere/Section5CanonicalOperatorRelabel.lean#L78)
+
+## Section5CanonicalRelabelPaperWeight.lean
+
+Source SHA-256: `36ffaea0e19c55f414a0d91826bf8e79fd60df5e652f6ce8bf1de4e52762730c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.particleRelabel_measurePreserving` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPaperWeight.lean#L18)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalRelabeledIndex` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPaperWeight.lean#L32)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalRelabeled_orderedContact_iff` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPaperWeight.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalRelabeled_paperWeight_eq` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPaperWeight.lean#L85)
+
+## Section5CanonicalRelabelPresentation.lean
+
+Source SHA-256: `486d7e82d2ef58c452c2c351a3f6fcf41bd696a115d79df31876933ffbf3c20f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalRelabeledBoundary` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPresentation.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalRelabeled_clusterSupport_eq` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPresentation.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalRelabeled_joinedPairTimedEvent_iff` — [source](../Boltzmann/HardSphere/Section5CanonicalRelabelPresentation.lean#L62)
+
+## Section5CanonicalUpdateRelabel.lean
+
+Source SHA-256: `74783aa4790d3b71d91f410ff55eb662694f06b3a86d4c489a998ea90047b021`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalRelabeledOneLayer` — [source](../Boltzmann/HardSphere/Section5CanonicalUpdateRelabel.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalRelabeled_labelBounds` — [source](../Boltzmann/HardSphere/Section5CanonicalUpdateRelabel.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysicalInput_relabel` — [source](../Boltzmann/HardSphere/Section5CanonicalUpdateRelabel.lean#L34)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_relabel` — [source](../Boltzmann/HardSphere/Section5CanonicalUpdateRelabel.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalParticleSubset_relabel` — [source](../Boltzmann/HardSphere/Section5CanonicalUpdateRelabel.lean#L73)
+
+## Section5RetainedPenroseOperatorRelabel.lean
+
+Source SHA-256: `13bf3c311b051f9c061bfb8744f881eec28276b008cdcbe1bdecd445ad6700a9`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.relabeledRetainedPenroseWeight` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseOperatorRelabel.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedActualPenroseWeight_relabel` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseOperatorRelabel.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedActualPenroseOperator_relabel` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseOperatorRelabel.lean#L68)
+
+## Section5TopologicalAllowedRelabel.lean
+
+Source SHA-256: `44b1209741ef374b1b5ebe4773b8f257e955e518c1740ef2821dc92010980d55`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_allowedNoninteractionMultiplier_relabel_regular` — [source](../Boltzmann/HardSphere/Section5TopologicalAllowedRelabel.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_allowedPrimeNoninteractionProduct_relabel_regular` — [source](../Boltzmann/HardSphere/Section5TopologicalAllowedRelabel.lean#L57)
+
+## Section5TopologicalInteractionRelabel.lean
+
+Source SHA-256: `292d377f20179a33a0b3427fe5b8939364cbf0f75c90585acb8589fd7252c187`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_relabel` — [source](../Boltzmann/HardSphere/Section5TopologicalInteractionRelabel.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_exists_interaction_contact_relabel` — [source](../Boltzmann/HardSphere/Section5TopologicalInteractionRelabel.lean#L108)
+
+## Section5TopologicalPenroseFactorRelabel.lean
+
+Source SHA-256: `c8144731246d713205702d55604ef06fcc4e287d7e321bce63fb8122aebf91be`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_exists_edgeInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5TopologicalPenroseFactorRelabel.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_possibleOverlapInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5TopologicalPenroseFactorRelabel.lean#L80)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_possibleOverlapNoninteractionFactor_relabel` — [source](../Boltzmann/HardSphere/Section5TopologicalPenroseFactorRelabel.lean#L149)
