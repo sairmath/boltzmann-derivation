@@ -1299,3 +1299,40 @@ broader pair coverage, the complement-dynamics sum in (5.30), actual non-root
 averaging/marginalization, and reverse (5.94) -> (5.92) -> (5.88). Chapter 5
 is still open; Chapters 6 and 7 remain deferred.
 [Exact proved scope and remaining work](CHAPTER5_ACTUAL_RETAINED_PAIR_FACTORIZATION.md).
+
+## Chapter 5 actual discarded C operators (2026-09-29)
+
+The original discarded geometric subproduct, with all original BODY and
+internal noninteraction factors, now equals the own discarded C molecule's
+actual subset BODY operator. Every physical label and raw predecessor is
+retained; the complement stays frozen. The equality is valid inside the
+retained operator, by actual forward null-image control. The complete
+actual regular/error pair sum and error majorant consequently use these
+own C operators, on the original free-ended fixed-[s] realized pair image.
+Separately, the full normalized physical C-class sum of these same BODY
+operators equals actual dynamics on any literal subset, with signed and
+absolute summability, including the empty subset.
+
+Still open: retained-term independence from discarded presentation and
+correct wider pair coverage; identification of the retained projection
+fibers with that full C-class carrier and the (5.30) collapse; outer
+averaging/marginalization; reverse (5.94) -> (5.92) -> (5.88). Chapter 5
+remains open, and Chapters 6 and 7 remain deferred.
+[Exact scope, reuse and validation](CHAPTER5_ACTUAL_DISCARDED_C_OPERATORS.md).
+
+## Chapter 5 actual retained operator independence (2026-09-29)
+
+The complete regular retained Penrose operator and the unsigned chronological
+retained operator now depend only on the retained physical molecule.
+Its local forest is characterized by its own O-atom terminal edge pairs;
+normal form and existing Penrose naturality identify the complete AL-prime
+set and all actual interaction factors. Existing geometric naturality and
+both forward null-image laws give one output conull set before all signed
+densities. The operators are constant on the ORIGINAL printed retained
+quotient fibers, simultaneously for every existing realized pair.
+
+Still open: correct wider pair coverage; identification of these projection
+fibers with the full complementary C-class carrier and the actual (5.30)
+collapse; outer averaging/marginalization; reverse (5.94) -> (5.92) -> (5.88).
+Chapter 5 remains open. Chapters 6 and 7 remain deferred.
+[Exact proved scope, reuse and validation](CHAPTER5_RETAINED_OPERATOR_INDEPENDENCE.md).

@@ -46,7 +46,8 @@ def edgeBundleInteraction (first second : MoleculeEdge N ell) : Prop :=
     ∃ context : EdgeContext hd positive Lambda Gamma tau ⟨first.1, second.1, disjoint⟩ initial,
       EdgeInteraction context first.2 second.2
 
-private theorem edgeBundleInteraction_iso
+/-- Complete physical edge bundles have the same actual interaction event. -/
+theorem edgeBundleInteraction_iso
     {first second first' second' : Definition53OneLayerCMolecule N ell}
     (leftIso : MoleculeDataIso first.data first'.data)
     (leftLabels : ∀ line, first'.particleLabel (leftIso.incidenceIso.lineEquiv line) = first.particleLabel line)

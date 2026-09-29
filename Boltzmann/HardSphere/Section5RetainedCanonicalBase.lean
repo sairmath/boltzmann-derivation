@@ -72,10 +72,16 @@ def retainedCanonicalTerminalPhysicalIso :
       ((retainedCanonicalDeletion split).deletion.physicalLabeledTarget
         (retainedCanonicalOneLayer split).molecule)
       (retainedPhysicalBase split) := by
-  have compare := split.trace.allODeletion.restrictedPhysicalNormalFormComparison
+  let original := split.trace.allODeletion.restrictedPhysicalNormalFormComparison
     (sourceOriginalOneLayer split).molecule (split.trace.targetRetainedComponents s_le_N)
     (retainedCanonicalDeletion split).deletion
-  erw [retainedCanonical_terminalComponentSet split] at compare
+  let compare : PhysicalLabeledMoleculeIso
+      ((retainedCanonicalDeletion split).deletion.physicalLabeledTarget
+        (retainedCanonicalOneLayer split).molecule)
+      (canonicalComponentRestrictionLabeledMolecule
+        (split.trace.allODeletion.physicalLabeledTarget (sourceOriginalOneLayer split).molecule)
+        (retainedBaseRegion split)) :=
+    retainedCanonical_terminalComponentSet split ▸ original
   refine ⟨compare.dataIso, ?_⟩
   intro line
   have read := compare.label_map line

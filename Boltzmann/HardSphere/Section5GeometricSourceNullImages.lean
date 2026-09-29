@@ -24,7 +24,9 @@ private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (Ph
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private theorem volume_selected_prod_image_of_null
+/-- The existing actual selected-flow product law, including a frozen
+complement, for any governing property and every outer-null set. -/
+theorem volume_selected_prod_image_of_null
     {R : Type*} [MeasureSpace R] [SFinite (volume : Measure R)]
     {data : MoleculeData} (labels : NormalizedLineLabeling data.incidence)
     {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (query : ℝ≥0)

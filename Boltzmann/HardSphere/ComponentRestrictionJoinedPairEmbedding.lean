@@ -56,7 +56,8 @@ private theorem restrictionPort_mem_bottomPorts_iff
       exact hatomTarget
     exact ⟨congrArg Subtype.val hretained, hside.symm.trans hsideTarget⟩
 
-private def restrictionBottomPortPair
+/-- The exhaustive source bottom-port pair obtained from a restricted pair. -/
+def restrictionBottomPortPair
     {atom : target.molecule.data.incidence.Atom}
     (ports : target.molecule.data.incidence.BottomPortPair atom) :
     source.molecule.data.incidence.BottomPortPair
