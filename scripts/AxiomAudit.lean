@@ -44682,3 +44682,19 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.section14TreeClassSign
 #print axioms Boltzmann.Molecule.section14TreeClassSign_twist
 #print axioms Boltzmann.Molecule.section14TreeClassTwist_ne
+
+-- Explanation batch 1030: actual tree counts, exact T membership and class embedding
+#print axioms Boltzmann.Molecule.section14_whole_bond_rank_eq_recollisionNumber
+#print axioms Boltzmann.Molecule.section14_tree_particle_count
+#print axioms Boltzmann.Molecule.section14_single_layer_tree_cluster_rank_zero
+#print axioms Boltzmann.Molecule.section14_tree_deleted_cluster_forest
+#print axioms Boltzmann.Molecule.section14_single_layer_tree_exact_auxiliary_forest
+#print axioms Boltzmann.Molecule.section14_tree_is_exact_T
+#print axioms Boltzmann.Molecule.section14TreeClassToExactT
+#print axioms Boltzmann.Molecule.section14TreeClassToExactT_injective
+#print axioms Boltzmann.Molecule.section14_exact_T_connected
+#print axioms Boltzmann.Molecule.section14_nonDescendantTree_of_exact_T
+
+-- Explanation batch 1031: two-free-top backward equality with fixed spectators
+#print axioms Boltzmann.Molecule.section14_two_top_backward_lintegral_eq
+#print axioms Boltzmann.Molecule.section14_two_top_backward_fixed_spectators

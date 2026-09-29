@@ -8141,6 +8141,8 @@ import Boltzmann.Molecule.Section10.Section12Consumers
 import Boltzmann.Molecule.Section10.Section12MeasureConsumers
 import Boltzmann.Molecule.Section10.Section12PhysicalConsumers
 import Boltzmann.Molecule.Section10.SegmentEventTimes
+import Boltzmann.Molecule.Section14BackwardFixedSpectators
+import Boltzmann.Molecule.Section14BackwardTwoTopAverage
 import Boltzmann.Molecule.Section14CanonicalAtomOrder
 import Boltzmann.Molecule.Section14CanonicalHighest
 import Boltzmann.Molecule.Section14InputFixedTopTwist
@@ -8149,7 +8151,12 @@ import Boltzmann.Molecule.Section14InputWholeRawTwist
 import Boltzmann.Molecule.Section14IntrinsicTwist
 import Boltzmann.Molecule.Section14RootAtom
 import Boltzmann.Molecule.Section14RootedRigidity
+import Boltzmann.Molecule.Section14TreeAuxiliaryForest
+import Boltzmann.Molecule.Section14TreeClassEmbedding
 import Boltzmann.Molecule.Section14TreeClassInvolution
+import Boltzmann.Molecule.Section14TreeClusterRanks
+import Boltzmann.Molecule.Section14TreeMembership
+import Boltzmann.Molecule.Section14TreeParticleCount
 import Boltzmann.Molecule.Section14Twist
 import Boltzmann.Molecule.Section14TwistFixedTopIntegral
 import Boltzmann.Molecule.Section14TwistFreeEnds
