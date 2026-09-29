@@ -43501,3 +43501,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_three_joint_native_bound
 #print axioms Boltzmann.HardSphere.q1217_actual_native_rest_real_test
 #print axioms Boltzmann.HardSphere.q1217_actual_three_coupled_normal_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_C_three_coupled_event_gain
+#print axioms Boltzmann.HardSphere.q1217_actual_O_three_coupled_event_gain
+#print axioms Boltzmann.HardSphere.q1217_actual_component_four_measurable_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_four_coupled_normal_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_component_four_measurable_event_gain
+#print axioms Boltzmann.HardSphere.q1217_actual_four_coupled_event_gain
