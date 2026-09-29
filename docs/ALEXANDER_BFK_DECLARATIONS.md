@@ -7644,3 +7644,77 @@ Source SHA-256: `6ddba4db6e685abbf2f8db7c8344cae7dc43570832ab9ddfc1d94f05e4b8d2a
 
 - `Boltzmann.Molecule.AssociatedTopologicalReduction.mem_segmentPiece_iff_originalTimeCell` — [source](../Boltzmann/Molecule/Section5ActualPieceTimeCell.lean#L21)
 - `Boltzmann.Molecule.measurableSet_originalOvSegmentTimeCell` — [source](../Boltzmann/Molecule/Section5ActualPieceTimeCell.lean#L65)
+
+## Section5ActualInteractionMeasurability.lean
+
+Source SHA-256: `6de02f1cfbc3d21d4d3414042d4ab1fe1edd1b7683e1e53a690306beb71761ab`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeTruncatedOverlap` — [source](../Boltzmann/HardSphere/Section5ActualInteractionMeasurability.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeInteraction` — [source](../Boltzmann/HardSphere/Section5ActualInteractionMeasurability.lean#L61)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualJoinedPairInteraction` — [source](../Boltzmann/HardSphere/Section5ActualInteractionMeasurability.lean#L94)
+
+## Section5ActualPairGateMeasurability.lean
+
+Source SHA-256: `b87d7aaf6ba68f06262016ba61bce538fbb39221484d5d3029b39da239f56d77`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairOriginalAtomGate` — [source](../Boltzmann/HardSphere/Section5ActualPairGateMeasurability.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPairRawGate_iff_originalAtoms` — [source](../Boltzmann/HardSphere/Section5ActualPairGateMeasurability.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualPairRawGate` — [source](../Boltzmann/HardSphere/Section5ActualPairGateMeasurability.lean#L105)
+
+## Section5ActualPairNativeHistory.lean
+
+Source SHA-256: `01d02587b0e8d5bf85608ebd9e28c35f660444f43a6bf27a96acb7b543a5cffd`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairNativeParticleEquiv` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairNativeParticleEquiv_first` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L32)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairNativeParticleEquiv_second` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairNative_conjugate` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L59)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_moleculePartialTrajectory_regular_allMolecules` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L81)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPairNative_disjoint_closedEvents` — [source](../Boltzmann/HardSphere/Section5ActualPairNativeHistory.lean#L103)
+
+## Section5ActualPaperWeightIntegrability.lean
+
+Source SHA-256: `fc9fbd92eab2b5cb5b8e9b3dd2d9222a10cb5c75f318d3e01c4e56ea4c61cfd1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualPaperOverlapTimes` — [source](../Boltzmann/HardSphere/Section5ActualPaperWeightIntegrability.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualPaperOrderedContactEvent` — [source](../Boltzmann/HardSphere/Section5ActualPaperWeightIntegrability.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_actualPaperWeight` — [source](../Boltzmann/HardSphere/Section5ActualPaperWeightIntegrability.lean#L89)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualPaperWeight_mul` — [source](../Boltzmann/HardSphere/Section5ActualPaperWeightIntegrability.lean#L110)
+
+## Section5ActualPenroseInputIntegrability.lean
+
+Source SHA-256: `6ee07260b9ad7d784a6553d47a4bba1a3e50da628da96d9120b483f26d2919b4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_actualPossibleOverlapNoninteractionFactor` — [source](../Boltzmann/HardSphere/Section5ActualPenroseInputIntegrability.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_actualPenroseNoninteractionProduct` — [source](../Boltzmann/HardSphere/Section5ActualPenroseInputIntegrability.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_retainedCanonicalSignedWeight_mul` — [source](../Boltzmann/HardSphere/Section5ActualPenroseInputIntegrability.lean#L87)
+
+## Section5AppendStrictCollisionGraph.lean
+
+Source SHA-256: `7dcb3ea8a435cc10362d4048847e729113412efb433e815c1f6d4d690df596bb`.
+
+- `Boltzmann.HardSphere.section5AppendPhysicalGraph` — [source](../Boltzmann/HardSphere/Section5AppendStrictCollisionGraph.lean#L33)
+- `Boltzmann.HardSphere.section5AppendStrictCollisionGraphIso` — [source](../Boltzmann/HardSphere/Section5AppendStrictCollisionGraph.lean#L42)
+
+## Section5ActualReductionHistoryGate.lean
+
+Source SHA-256: `df5bf7094a9b74b2fe34514be145ffc9980c76d3878f6be354a76069d87332e5`.
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.section5HistoryWordGraphIso_originalAtoms` — [source](../Boltzmann/Molecule/Section5ActualReductionHistoryGate.lean#L25)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.section5FiniteHistoryGate_iff_originalAtoms` — [source](../Boltzmann/Molecule/Section5ActualReductionHistoryGate.lean#L71)
+
+## Section5OriginalAtomGateMeasurability.lean
+
+Source SHA-256: `fd9801b1cda2e941c5b3b9e54b3507a5c4a7cbc9388d9e9ffaef21e7d7dc1ae5`.
+
+- `Boltzmann.Molecule.RawIncidence.measurableSet_of_finiteHistoryTests` — [source](../Boltzmann/Molecule/Section5OriginalAtomGateMeasurability.lean#L23)
+- `Boltzmann.Molecule.RawIncidence.originalAtomGraphIso_of_same_strictMask` — [source](../Boltzmann/Molecule/Section5OriginalAtomGateMeasurability.lean#L57)
+- `Boltzmann.Molecule.RawIncidence.originalAtomHistoryGate_iff_of_same_strictMask` — [source](../Boltzmann/Molecule/Section5OriginalAtomGateMeasurability.lean#L77)
+- `Boltzmann.Molecule.RawIncidence.measurableSet_originalAtomHistoryGate` — [source](../Boltzmann/Molecule/Section5OriginalAtomGateMeasurability.lean#L95)
+
+## Section5PairAtomHistoryGate.lean
+
+Source SHA-256: `7cf52266322a0b6b1d5007d884e7da0080c6a87c600e40be541c5bdb1ae5d0ec`.
+
+- `Boltzmann.Molecule.section5AppendReductionHistoryGate_iff_originalAtoms` — [source](../Boltzmann/Molecule/Section5PairAtomHistoryGate.lean#L46)
+- `Boltzmann.Molecule.measurableSet_section5PairAtomHistoryGate` — [source](../Boltzmann/Molecule/Section5PairAtomHistoryGate.lean#L85)
