@@ -7470,3 +7470,71 @@ Source SHA-256: `baeb975778a89af1efc68db5a56db87e2b069937823eedd27c11c020bedfbd7
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.relabeledPhysicalBase` — [source](../Boltzmann/HardSphere/Section5RegularSplitRelabel.lean#L51)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.regularRelabeledSplit` — [source](../Boltzmann/HardSphere/Section5RegularSplitRelabel.lean#L67)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.regularRelabeledSplit_small` — [source](../Boltzmann/HardSphere/Section5RegularSplitRelabel.lean#L78)
+
+## Section5ActualSubsetFactorialNormalization.lean
+
+Source SHA-256: `329c606da2ad776b724b6439bfec9b1170e762bd03d6f63af135183f5ad78217`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularSubset_factorial_normalized` — [source](../Boltzmann/HardSphere/Section5ActualSubsetFactorialNormalization.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorSubset_factorial_normalized` — [source](../Boltzmann/HardSphere/Section5ActualSubsetFactorialNormalization.lean#L65)
+
+## Section5ActualTailNormalizationIntegral.lean
+
+Source SHA-256: `7fecedeb31800b750f639cae6541697be0e346ce67a9bc14bd6e6847a99b0513`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTailAppend` — [source](../Boltzmann/HardSphere/Section5ActualTailNormalizationIntegral.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTailAppend_normalize` — [source](../Boltzmann/HardSphere/Section5ActualTailNormalizationIntegral.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_tailIntegral_eq_of_tailNormalization` — [source](../Boltzmann/HardSphere/Section5ActualTailNormalizationIntegral.lean#L59)
+
+## Section5ActualTailOrbitAverage.lean
+
+Source SHA-256: `a00193440bc8b84fff0c5257460f608d6c1e3e34c136f0dad6cc120c9f296cd0`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularSubset_eq_tailOrbitAverage` — [source](../Boltzmann/HardSphere/Section5ActualTailOrbitAverage.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorSubset_eq_tailOrbitAverage` — [source](../Boltzmann/HardSphere/Section5ActualTailOrbitAverage.lean#L51)
+
+## Section5FullPlacementTailNormalization.lean
+
+Source SHA-256: `749b798591f3b12b7fe4138ce3f8fd1a61da01bf8cfce9d748c61049e8c7ec4c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedClassIsFull_normalize_iff` — [source](../Boltzmann/HardSphere/Section5FullPlacementTailNormalization.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularPlacementTerm` — [source](../Boltzmann/HardSphere/Section5FullPlacementTailNormalization.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullErrorPlacementTerm` — [source](../Boltzmann/HardSphere/Section5FullPlacementTailNormalization.lean#L43)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularPlacementTailIntegral_normalize` — [source](../Boltzmann/HardSphere/Section5FullPlacementTailNormalization.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorPlacementTailIntegral_normalize` — [source](../Boltzmann/HardSphere/Section5FullPlacementTailNormalization.lean#L91)
+
+## Section5FullQuotientTailIntegrals.lean
+
+Source SHA-256: `1aa4af6bac406ea29fc4568b659f684dc4b3392c1848dd7709ff022f533e6895`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularTailIntegral_normalize` — [source](../Boltzmann/HardSphere/Section5FullQuotientTailIntegrals.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorTailIntegral_normalize` — [source](../Boltzmann/HardSphere/Section5FullQuotientTailIntegrals.lean#L44)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularTailIntegral_eq_of_symmetric` — [source](../Boltzmann/HardSphere/Section5FullQuotientTailIntegrals.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorTailIntegral_eq_of_symmetric` — [source](../Boltzmann/HardSphere/Section5FullQuotientTailIntegrals.lean#L84)
+
+## Section5FullRetainedTailReindexing.lean
+
+Source SHA-256: `4e5e46608536d527b9928bd84661ef0214eb817ebf1494c0529e747250b74d9b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalRegularRetainedTailEquiv` — [source](../Boltzmann/HardSphere/Section5FullRetainedTailReindexing.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.tsum_fullRegular_eq_tailSigma` — [source](../Boltzmann/HardSphere/Section5FullRetainedTailReindexing.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.tsum_fullError_eq_tailSigma` — [source](../Boltzmann/HardSphere/Section5FullRetainedTailReindexing.lean#L77)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegular_marginalSum_eq_subsetSum` — [source](../Boltzmann/HardSphere/Section5FullRetainedTailReindexing.lean#L125)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullError_marginalSum_eq_subsetSum` — [source](../Boltzmann/HardSphere/Section5FullRetainedTailReindexing.lean#L146)
+
+## Section5FullSubsetTailCovariance.lean
+
+Source SHA-256: `365786558799813080ff790ef19a5008ed06712829ee8e487248026baa3e0286`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularSubsetTailIntegral` — [source](../Boltzmann/HardSphere/Section5FullSubsetTailCovariance.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullErrorSubsetTailIntegral` — [source](../Boltzmann/HardSphere/Section5FullSubsetTailCovariance.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularSubsetTailIntegral_eq` — [source](../Boltzmann/HardSphere/Section5FullSubsetTailCovariance.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorSubsetTailIntegral_eq` — [source](../Boltzmann/HardSphere/Section5FullSubsetTailCovariance.lean#L71)
+
+## Section5RegularPlacementFaithfulness.lean
+
+Source SHA-256: `d8adcf135bb0e4dd4ceead2879164c60922a1eccd2e5094830bcb857cd4f2ffb`.
+
+- `Boltzmann.HardSphere.regular_anchor_faithful` — [source](../Boltzmann/HardSphere/Section5RegularPlacementFaithfulness.lean#L26)
+- `Boltzmann.HardSphere.regular_placement_card_eq_factorial` — [source](../Boltzmann/HardSphere/Section5RegularPlacementFaithfulness.lean#L55)
+- `Boltzmann.HardSphere.regular_placement_tsum_eq_permutationSum` — [source](../Boltzmann/HardSphere/Section5RegularPlacementFaithfulness.lean#L62)
