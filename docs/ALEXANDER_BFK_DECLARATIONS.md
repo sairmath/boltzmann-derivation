@@ -6956,3 +6956,333 @@ Source SHA-256: `70a6dfeddb08b810c364d6bcd4766b8dcc204ea7b79415420997a28fbfa7357
 - `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairProperty_selectedSource` — [source](../Boltzmann/HardSphere/ComponentRestrictionJoinedPairEmbedding.lean#L141)
 - `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource` — [source](../Boltzmann/HardSphere/ComponentRestrictionJoinedPairEmbedding.lean#L162)
 - `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource_val` — [source](../Boltzmann/HardSphere/ComponentRestrictionJoinedPairEmbedding.lean#L177)
+
+## RootedPenroseInducedExtension.lean
+
+Source SHA-256: `9e0d9dedf1f5e72a6c7fcdcbc1ea380f8a855d6f5f0c85c31d2f7083d0ca5db9`.
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.closed_of_edges_internal` — [source](../Boltzmann/Combinatorics/RootedPenroseInducedExtension.lean#L24)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.allRootComponentsSmall_inducedOn_iff_of_allRoots` — [source](../Boltzmann/Combinatorics/RootedPenroseInducedExtension.lean#L45)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_eq_of_induced_fixed` — [source](../Boltzmann/Combinatorics/RootedPenroseInducedExtension.lean#L63)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.extendInducedSelectionForest` — [source](../Boltzmann/Combinatorics/RootedPenroseInducedExtension.lean#L90)
+
+## PhysicalRestrictionExtendedForest.lean
+
+Source SHA-256: `c6d976e3488d56eeab66cae6a7f039a12883f21ce87eb6975e8cad6562c81b19`.
+
+- `Boltzmann.HardSphere.definition510RestrictionOverlapEmbedding` — [source](../Boltzmann/HardSphere/PhysicalRestrictionExtendedForest.lean#L36)
+- `Boltzmann.HardSphere.definition510Restriction_inducedEdges_map` — [source](../Boltzmann/HardSphere/PhysicalRestrictionExtendedForest.lean#L43)
+- `Boltzmann.HardSphere.definition510Restriction_mapped_edges_internal` — [source](../Boltzmann/HardSphere/PhysicalRestrictionExtendedForest.lean#L65)
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalExtendedSelectionForest` — [source](../Boltzmann/HardSphere/PhysicalRestrictionExtendedForest.lean#L75)
+
+## Section5ActualComplementFiberOperator.lean
+
+Source SHA-256: `c5f28a69c034c42371296bb0692d3350a245b3646c3bf9fb3b513515d9b87aae`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualSubsetExtendedFlow_finite_fiber` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberOperator.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedFiber_bodyOperator_eq` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberOperator.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRetainedFiber_bodyOperator_sum` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberOperator.lean#L58)
+
+## Section5ActualComplementFiberPartition.lean
+
+Source SHA-256: `fc007927b67f3f5c8f0ea21d04717b014cb59588186cee0f4727482feae42d11`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ActualRetainedFiber` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedFiber_finite` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPair_eq_of_retained_and_discarded` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedFiber_body_unique` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L58)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_existsUnique_actualRetainedFiber_body` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L86)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRetainedFiber_body_indicator_sum` — [source](../Boltzmann/HardSphere/Section5ActualComplementFiberPartition.lean#L117)
+
+## Section5ActualComplementRealization.lean
+
+Source SHA-256: `e900f29ad044da5cb41fc3078b16916fd295568d522dcf74196a4e575f090ccd`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetained_rootLabelSet` — [source](../Boltzmann/HardSphere/Section5ActualComplementRealization.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetained_isFull` — [source](../Boltzmann/HardSphere/Section5ActualComplementRealization.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_actualPair_with_complement` — [source](../Boltzmann/HardSphere/Section5ActualComplementRealization.lean#L40)
+
+## Section5ActualDiscardedCarrier.lean
+
+Source SHA-256: `868f18f710e1563f641ba805f8478b2e9fb271c3993f5045c31fd465e1239cf3`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.discardedCanonicalCMolecule_physical` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.discardedCanonical_labels` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.discardedCanonical_noLinks` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.discardedCanonical_componentBounds` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualDiscarded_isFull` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L60)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualDiscarded_rootLabelSet` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L67)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualDiscarded_labelSet_eq_on_fiber` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L94)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualDiscarded_particleSet_eq_on_fiber` — [source](../Boltzmann/HardSphere/Section5ActualDiscardedCarrier.lean#L105)
+
+## Section5ActualErrorFiberBound.lean
+
+Source SHA-256: `a31e08838ee683c84753b0d09d05edf4d9e91214aaf185d08cf037534621b8cd`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedFiber_bodyOperator_sum_le` — [source](../Boltzmann/HardSphere/Section5ActualErrorFiberBound.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualErrorFiber_majorant_sum_le_retained_complement` — [source](../Boltzmann/HardSphere/Section5ActualErrorFiberBound.lean#L78)
+
+## Section5ActualRegularFiberCollapse.lean
+
+Source SHA-256: `b20bee00bc694d9461ef45bf9451812cd9a2dd5f2df80680e0a52e00db705853`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.phaseFiberSumReal_finite_weighted_sum` — [source](../Boltzmann/HardSphere/Section5ActualRegularFiberCollapse.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRegularFiber_sum_eq_retained_complement` — [source](../Boltzmann/HardSphere/Section5ActualRegularFiberCollapse.lean#L44)
+
+## Section5ActualRetainedComplementExpansion.lean
+
+Source SHA-256: `51124b113a453d8d5901dcf3184853301e8fcfcb1b1c70b5dbed69928c72d453`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedComplementRegularTerm` — [source](../Boltzmann/HardSphere/Section5ActualRetainedComplementExpansion.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedComplementErrorMajorant` — [source](../Boltzmann/HardSphere/Section5ActualRetainedComplementExpansion.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRetainedImage_fiber_collapse` — [source](../Boltzmann/HardSphere/Section5ActualRetainedComplementExpansion.lean#L49)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_retained_complement_plus_error` — [source](../Boltzmann/HardSphere/Section5ActualRetainedComplementExpansion.lean#L92)
+
+## Section5ActualRetainedImage.lean
+
+Source SHA-256: `eb7dad0cbf5f6eab591091288c10beb8fce1313b8b42226e99cc64c523b419a3`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ActualRetainedImage` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedImageRepresentative` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedImageRepresentative_class` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedImage_finite` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedFiberEquiv` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPair_sum_eq_retained_sum` — [source](../Boltzmann/HardSphere/Section5ActualRetainedImage.lean#L74)
+
+## Section5ActualSplitReadback.lean
+
+Source SHA-256: `48cfbec21a2100bf3af5ad7024ed2fc1dda4014939d41d25d972db081abc9792`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.labeledDisjointUnion_rootLabelSet` — [source](../Boltzmann/HardSphere/Section5ActualSplitReadback.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_actualPair_of_full_paperRoot_split` — [source](../Boltzmann/HardSphere/Section5ActualSplitReadback.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairRetainedClass_eq_of_physical` — [source](../Boltzmann/HardSphere/Section5ActualSplitReadback.lean#L85)
+
+## Section5ActualSubsetRootlessExistence.lean
+
+Source SHA-256: `2547faeaa17b501d6d1276f541b991b6c0f8eaf2817ad506ccaa0b97f3559ca4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_exists_actualSubset_rootlessC` — [source](../Boltzmann/HardSphere/Section5ActualSubsetRootlessExistence.lean#L21)
+
+## Section5ComplementBaseRestriction.lean
+
+Source SHA-256: `ed4c61e5cfcaca604451f419805cd7f5f85767949c55d079ef1abae59df3b73c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnionLeftPhysicalRestriction` — [source](../Boltzmann/HardSphere/Section5ComplementBaseRestriction.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnionLeftPhysicalRestriction_edge_source` — [source](../Boltzmann/HardSphere/Section5ComplementBaseRestriction.lean#L36)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnionLeftPhysicalRestriction_line_source` — [source](../Boltzmann/HardSphere/Section5ComplementBaseRestriction.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnionLeftPhysicalRestriction_labels` — [source](../Boltzmann/HardSphere/Section5ComplementBaseRestriction.lean#L58)
+
+## Section5ComplementComponentRecovery.lean
+
+Source SHA-256: `1c6f19231a7dd45229f107201b24526a8de7a4fc760b1a0675d184758d092f5d`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_component_has_externalLabel` — [source](../Boltzmann/HardSphere/Section5ComplementComponentRecovery.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreated_left_iff` — [source](../Boltzmann/HardSphere/Section5ComplementComponentRecovery.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreated_retained_map` — [source](../Boltzmann/HardSphere/Section5ComplementComponentRecovery.lean#L101)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreated_discarded_map` — [source](../Boltzmann/HardSphere/Section5ComplementComponentRecovery.lean#L135)
+
+## Section5CreationChainDisjointUnion.lean
+
+Source SHA-256: `7806116a71c43406ac298a84dcedda2caf614e9bf48ebd8c9a3d8f009a1907cf`.
+
+- `Boltzmann.Molecule.LabeledOCreation.disjointUnionInl` — [source](../Boltzmann/HardSphere/Section5CreationChainDisjointUnion.lean#L18)
+- `Boltzmann.HardSphere.LabeledOCreationChain.disjointUnionInl` — [source](../Boltzmann/HardSphere/Section5CreationChainDisjointUnion.lean#L50)
+- `Boltzmann.HardSphere.LabeledOCreationChain.disjointUnionInl_edgeToStart_inl` — [source](../Boltzmann/HardSphere/Section5CreationChainDisjointUnion.lean#L63)
+- `Boltzmann.HardSphere.LabeledOCreationChain.disjointUnionInl_edgeToStart_inr` — [source](../Boltzmann/HardSphere/Section5CreationChainDisjointUnion.lean#L81)
+- `Boltzmann.HardSphere.LabeledOCreationChain.disjointUnionInl_originalEdgePairs` — [source](../Boltzmann/HardSphere/Section5CreationChainDisjointUnion.lean#L100)
+
+## Section5PhysicalComponentBounds.lean
+
+Source SHA-256: `857489721322df60184ff2041dbf02d99d4a85ae3cb7c7af371385bba0989e87`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalComponentBound` — [source](../Boltzmann/HardSphere/Section5PhysicalComponentBounds.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalComponentBound_iso` — [source](../Boltzmann/HardSphere/Section5PhysicalComponentBounds.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalComponentBound_restriction` — [source](../Boltzmann/HardSphere/Section5PhysicalComponentBounds.lean#L64)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalComponentBounds_restriction` — [source](../Boltzmann/HardSphere/Section5PhysicalComponentBounds.lean#L82)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalComponentBounds_disjointUnion` — [source](../Boltzmann/HardSphere/Section5PhysicalComponentBounds.lean#L105)
+
+## Section5RetainedComplementCBase.lean
+
+Source SHA-256: `90dfb4b252d2a2976638be760886c6b4639a6789d0cbba2fa99f515166df945f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.boundedPhysicalCOfLabeled` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.boundedPhysicalCOfLabeled_labeled` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplement_labels_disjoint` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L70)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCUnion` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L76)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCUnion_labelSet` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L81)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCBase` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L88)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCBase_labeled` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCBase.lean#L112)
+
+## Section5RetainedComplementCreation.lean
+
+Source SHA-256: `74dac39d7ce6847a96be604291ffc0cf5c5bd151e956b4613eda9b3126ba6fe4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_labelSet_eq_base` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCreation.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreatedUnion` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCreation.lean#L34)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_retainedComplement_creationTrace` — [source](../Boltzmann/HardSphere/Section5RetainedComplementCreation.lean#L51)
+
+## Section5RetainedComplementForest.lean
+
+Source SHA-256: `b66fe565624d64ed7e8fc959c394c21e07578bc93527cb9f2d411de3c42d9336`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementBaseRestriction` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementBaseRestriction_labels` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L44)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementOverlapEmbedding` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementOverlapEmbedding_pair` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementSelectionForest` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L80)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementSelectionForest_val` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L91)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementSelectionForest_pairs` — [source](../Boltzmann/HardSphere/Section5RetainedComplementForest.lean#L97)
+
+## Section5RetainedComplementRoots.lean
+
+Source SHA-256: `9579fb6e6b92410fa967b3c5fe9e75c23ccf60c359c163f28328d7fffd264006`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedBase_externalRootLabels` — [source](../Boltzmann/HardSphere/Section5RetainedComplementRoots.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplement_externalRootLine_in_left` — [source](../Boltzmann/HardSphere/Section5RetainedComplementRoots.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCBase_roots_kept` — [source](../Boltzmann/HardSphere/Section5RetainedComplementRoots.lean#L64)
+
+## Section5RetainedComplementSplit.lean
+
+Source SHA-256: `70c04b3816a86aa9ebb0c5811d135b818d720d2a1efdf28e8112937eaaf39ab6`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreated_retainedPhysicalIso` — [source](../Boltzmann/HardSphere/Section5RetainedComplementSplit.lean#L30)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedComplementCreated_discardedPhysicalIso` — [source](../Boltzmann/HardSphere/Section5RetainedComplementSplit.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_retainedComplement_split` — [source](../Boltzmann/HardSphere/Section5RetainedComplementSplit.lean#L53)
+
+## Section5RetainedCreationChain.lean
+
+Source SHA-256: `6cfb6dcdb10ccff11cb8fdcf8abb282b9fd2f8a1f8e19171ebb59cc0e537ab67`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalTerminalOAtomPair_injective` — [source](../Boltzmann/HardSphere/Section5RetainedCreationChain.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_retainedBase_creationChain` — [source](../Boltzmann/HardSphere/Section5RetainedCreationChain.lean#L35)
+
+## Section5RetainedForestRealization.lean
+
+Source SHA-256: `faaae69d141636a3bbcbf7ef9376dd209f3ee2f80931a25a7ab7a1551180e9cc`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalOAtomLocalOverlap` — [source](../Boltzmann/HardSphere/Section5RetainedForestRealization.lean#L36)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalOAtomLocalOverlap_source` — [source](../Boltzmann/HardSphere/Section5RetainedForestRealization.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalOAtomLocalOverlap_pair` — [source](../Boltzmann/HardSphere/Section5RetainedForestRealization.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalSelectionForest_regular` — [source](../Boltzmann/HardSphere/Section5RetainedForestRealization.lean#L71)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_retainedSelected_creationChain` — [source](../Boltzmann/HardSphere/Section5RetainedForestRealization.lean#L105)
+
+## Section5SubsetCRerooting.lean
+
+Source SHA-256: `22328451697d715dc08bdc4b1f6267d950a950368bdb85d3270d8f11a8b856f7`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalOneLayerOfSubsetC` — [source](../Boltzmann/HardSphere/Section5SubsetCRerooting.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalOneLayerOfSubsetC_labelSet` — [source](../Boltzmann/HardSphere/Section5SubsetCRerooting.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.rerootSubsetC` — [source](../Boltzmann/HardSphere/Section5SubsetCRerooting.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_rerootSubsetC_iff` — [source](../Boltzmann/HardSphere/Section5SubsetCRerooting.lean#L111)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_subset_fixedRoots_unique` — [source](../Boltzmann/HardSphere/Section5SubsetCRerooting.lean#L122)
+
+## RootedPenroseForestEdgeFixedPoint.lean
+
+Source SHA-256: `a010aafd5e6691581d72f4586192f5bcd0598fd352bd124aae559c73d9039d2f`.
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_eq_of_rooted_edge_forest` — [source](../Boltzmann/Combinatorics/RootedPenroseForestEdgeFixedPoint.lean#L20)
+
+## RootedPenroseForestFixedPoint.lean
+
+Source SHA-256: `8225c430c34f723a7c657a75c8e2ded96fb12334721ee1fa6f725bb5a68d8882`.
+
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.endpoints_injective_of_isForest` — [source](../Boltzmann/Combinatorics/RootedPenroseForestFixedPoint.lean#L18)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_eq_of_rooted_forest` — [source](../Boltzmann/Combinatorics/RootedPenroseForestFixedPoint.lean#L41)
+
+## Section5EmptyCComplement.lean
+
+Source SHA-256: `39759e2d4df6aa6f5b53a8570e2f69b4e2762354ab464306ba23d1f8188df0f1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.emptyCComplement` — [source](../Boltzmann/HardSphere/Section5EmptyCComplement.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.emptyCComplement_conditions` — [source](../Boltzmann/HardSphere/Section5EmptyCComplement.lean#L54)
+
+## Section5ForestCreationTrace.lean
+
+Source SHA-256: `ea645b26b241fc10e47fa87559886516979912b3e1fe897f2b95a954ed450da4`.
+
+- `Boltzmann.HardSphere.LabeledOCreationChain.finalOAtomPair_deletedClusters` — [source](../Boltzmann/HardSphere/Section5ForestCreationTrace.lean#L35)
+- `Boltzmann.HardSphere.LabeledOCreationChain.finalOAtomPair_injective_of_forest` — [source](../Boltzmann/HardSphere/Section5ForestCreationTrace.lean#L47)
+- `Boltzmann.HardSphere.LabeledOCreationChain.exists_possibleOverlap_of_forest` — [source](../Boltzmann/HardSphere/Section5ForestCreationTrace.lean#L59)
+- `Boltzmann.HardSphere.exists_originalCreationTrace_of_forest` — [source](../Boltzmann/HardSphere/Section5ForestCreationTrace.lean#L101)
+
+## Section5FullForestSourceTrace.lean
+
+Source SHA-256: `d8d57cb61d964e0903a5e2be8733fbee4807ace49894bf830e26e46a3fd91a97`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullPhysicalCOfLabeled` — [source](../Boltzmann/HardSphere/Section5FullForestSourceTrace.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullPhysicalCOfLabeled_iso` — [source](../Boltzmann/HardSphere/Section5FullForestSourceTrace.lean#L44)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_fullForest_source_trace` — [source](../Boltzmann/HardSphere/Section5FullForestSourceTrace.lean#L56)
+
+## Section5FullRegularRealization.lean
+
+Source SHA-256: `7b748727c2241475a00dfb5a75e9e665aca74187c8b40d4990188e28b6c88d97`.
+
+- `Boltzmann.HardSphere.oComponentsContainExternalRoot_physical` — [source](../Boltzmann/HardSphere/Section5FullRegularRealization.lean#L17)
+- `Boltzmann.HardSphere.oComponentsContainExternalRoot_of_regular` — [source](../Boltzmann/HardSphere/Section5FullRegularRealization.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_fullRegular_selected_trace` — [source](../Boltzmann/HardSphere/Section5FullRegularRealization.lean#L51)
+
+## Section5FullRegularRetainedCoverage.lean
+
+Source SHA-256: `463ec16a9876cef5bde50915072498c9985daf4a68cc584c20ab1651e2d2bbd4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_actualPair_of_full_regular` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedCoverage.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedClassIsFull` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedCoverage.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPairRetainedClass_isFull` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedCoverage.lean#L49)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.full_regular_retainedClass_mem_actualImage` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedCoverage.lean#L58)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regular_retainedClass_mem_actualImage_iff_full` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedCoverage.lean#L79)
+
+## Section5FullRegularRetainedExpansion.lean
+
+Source SHA-256: `167aafe8450205030c4d1ebb5f6399b2ff095457505ad87bf2debe6cacc6ad7e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.FullRegularRetainedClass` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularRetainedToActualImage` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularRetainedToActualImage_injective` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularRetainedClass_finite` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedImage_regular_sum_eq_full_regular_sum` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularRetainedComplementTerm` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L73)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_full_regular_complement_plus_error` — [source](../Boltzmann/HardSphere/Section5FullRegularRetainedExpansion.lean#L81)
+
+## Section5RegularCUnionRealization.lean
+
+Source SHA-256: `873f2920ac96bb729407595cc96c895ead07b971a83ea0e758cc29b9738cb781`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.labeledDisjointUnion_isFull` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRealization.lean#L19)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regular_component_has_externalLabel` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRealization.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularComplement_labels_disjoint` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRealization.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularComplementUnion` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRealization.lean#L59)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_regularComplement_source_split` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRealization.lean#L65)
+
+## Section5RegularCUnionRoots.lean
+
+Source SHA-256: `07a178138596014b7b7ac3f798594b62caaff8931853fefe43006794a0533e2b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.cMolecule_exactClusterGraphIsForest` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRoots.lean#L18)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnionLeft_has_externalLabel` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRoots.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnion_oComponent_in_left` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRoots.lean#L66)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.disjointUnion_oComponentsContainExternalRoot` — [source](../Boltzmann/HardSphere/Section5RegularCUnionRoots.lean#L86)
+
+## Section5RegularPairRealization.lean
+
+Source SHA-256: `606ebf251597ddd9dfc37062dee0f779863360bd9445590d2352ff3fb4483a76`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_actualPair_of_regular_complement` — [source](../Boltzmann/HardSphere/Section5RegularPairRealization.lean#L21)
+
+## Section5RegularTraceSelection.lean
+
+Source SHA-256: `5e5503e91c6711c279e826e3f80066124123e4b6927bf8621635451dd8e06c9d`.
+
+- `Boltzmann.HardSphere.Definition57OComponentsContainExternalRoot` — [source](../Boltzmann/HardSphere/Section5RegularTraceSelection.lean#L19)
+- `Boltzmann.HardSphere.Definition510CreationTrace.allRootComponentsSmall_of_target` — [source](../Boltzmann/HardSphere/Section5RegularTraceSelection.lean#L32)
+- `Boltzmann.HardSphere.Definition510CreationTrace.selection_eq_of_regular_target` — [source](../Boltzmann/HardSphere/Section5RegularTraceSelection.lean#L53)
+
+## Section5RegularUnionComponentRecovery.lean
+
+Source SHA-256: `1818d4eb32fc785a2963b42031f8dca30877d14a538c835e1a1445cbbc768888`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion_left_iff` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion_retained_map` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L79)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion_discarded_map` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L113)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion_retainedPhysicalIso` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L138)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPairUnion_discardedPhysicalIso` — [source](../Boltzmann/HardSphere/Section5RegularUnionComponentRecovery.lean#L148)

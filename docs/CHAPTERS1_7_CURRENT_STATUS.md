@@ -282,3 +282,41 @@ fibers with the full complementary C-class carrier and the actual (5.30)
 collapse; outer averaging/marginalization; reverse (5.94) -> (5.92) -> (5.88).
 Chapter 5 remains open. Chapters 6 and 7 remain deferred.
 [Exact proved scope, reuse and validation](CHAPTER5_RETAINED_OPERATOR_INDEPENDENCE.md).
+
+## Chapter 5 actual complementary C fibers (2026-09-29)
+
+Every bounded full rootless complementary C-molecule now has a constructed
+original creation trace and an actual regular pair with the same physical
+retained coordinate. Existing actual BODY existence and fixed-root
+uniqueness give the complete coefficient-one C partition on each original
+regular retained fiber. Its own-C operator sum is exactly complementary
+truncated dynamics in (5.30), including inside the retained Penrose operator,
+on one output conull set before all signed densities. Error fibers obey the
+corresponding unsigned complement-flow bound. The complete original pair
+expansion is grouped into a retained-only sum on its explicit original
+retained image, preserving the original error term and coefficient one.
+
+Still open: any wider printed retained-carrier identification or proved
+actual zero extension; outer nonroot averaging, multiplicities and
+marginalization; reverse (5.94) -> (5.92) -> (5.88). Chapter 5 remains open.
+Chapters 3/4 stay closed; Chapters 6/7 remain deferred.
+[Exact proved scope, reuse and validation](CHAPTER5_ACTUAL_COMPLEMENT_FIBERS.md).
+
+## Chapter 5 full regular retained coverage (2026-09-29)
+
+Every arbitrary full exact regular F molecule, with its original physical
+labels and root marking, now has an original selected creation and actual
+split, together with any bounded full rootless complementary C-molecule.
+The existing empty collision word supplies a complement on every missing
+label set, including empty. On the original regular retained quotient,
+actual-image membership is exactly fullness. The previously proved actual
+truncated-operator identity is reindexed with coefficient one over the
+COMPLETE full regular quotient, followed by complementary truncated dynamics,
+on one output conull set before every signed density.
+
+This supersedes the regular outer-image restriction of the preceding batch.
+The original error term and its actual-image unsigned majorant are preserved;
+broad error extension, outer averaging/marginalization and reverse whole-to-piece
+geometric support remain open. Chapter 5 is not closed. Chapters 6 and 7
+remain deferred.
+[Exact construction, reused results and remaining scope](CHAPTER5_FULL_REGULAR_COVERAGE.md).
