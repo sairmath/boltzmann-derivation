@@ -5078,3 +5078,126 @@ Source SHA-256: `cceae820445ab4724a9eb8418b3f52f43a461ef1aeed57363095a5bcaf3b948
 Source SHA-256: `9190e25ce5006714d0eda5e53c65e45d737852fd7647b8df752365f3855dc914`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometric_raw_fibers` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricFibers.lean#L37)
+
+## Section5ActualAEContactGeometry.lean
+
+Source SHA-256: `6d6db9e34e0a71ad8846d85a1e680ef9a2aa41ba1ece6523957a8d8ad5c5fb81`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_edgePrecollisionAt_ne_cluster_atom_times` — [source](../Boltzmann/HardSphere/Section5ActualAEContactGeometry.lean#L122)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_edgePrecollisionAt_is_overlap` — [source](../Boltzmann/HardSphere/Section5ActualAEContactGeometry.lean#L172)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_edgePrecollisionAt_mem_Ioo` — [source](../Boltzmann/HardSphere/Section5ActualAEContactGeometry.lean#L278)
+
+## Section5ActualAEClusterOverlaps.lean
+
+Source SHA-256: `ffb81b2ff6b9b0375b403e0926bcf7e93afe852186dc884dca544df0aeab4fa2`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalClusterProduct_original_paper_overlaps` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterOverlaps.lean#L176)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalClusterProduct_overlapEmbedding` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterOverlaps.lean#L323)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalClusterProduct_paper_piece_neighborhoods` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterOverlaps.lean#L408)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalClusterProduct_overlapEmbedding_incidence` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterOverlaps.lean#L476)
+
+## Section5ActualAEMixedReduction.lean
+
+Source SHA-256: `39c47cd81df88e88071b448d678eb3aba6908cdc5f4682d8e00fc0986bd3219a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_canonicalClusterProduct_associatedReduction` — [source](../Boltzmann/HardSphere/Section5ActualAEMixedReduction.lean#L135)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_canonicalPaperSupport_associatedReduction` — [source](../Boltzmann/HardSphere/Section5ActualAEMixedReduction.lean#L231)
+
+## Section5ActualAESelectedMixedSupport.lean
+
+Source SHA-256: `3bd0910f958ac8a632ef802978609c479f343775eb6db4197ab1918772522ba2`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalCreatedPaperWeight_geometric_support` — [source](../Boltzmann/HardSphere/Section5ActualAESelectedMixedSupport.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometric_support` — [source](../Boltzmann/HardSphere/Section5ActualAESelectedMixedSupport.lean#L96)
+
+## Section5ActualAESourceGeometricOperator.lean
+
+Source SHA-256: `19a0a4ac58c1e03fd196014979fb7eb20d989c3282c52e0bfb78ef6cf1e2de1c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometricUnsignedOperator` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricOperator.lean#L51)
+
+## Section5ActualAESourceGeometricBound.lean
+
+Source SHA-256: `55051a930a5c54b1b7e7bd56431f0a584ea0a96c8cefcde475f05c96a15225fb`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.paperWeight_mem_Icc` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricBound.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.physicalSourceWeight_abs_le_one` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricBound.lean#L44)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometricUnsigned_bound` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricBound.lean#L97)
+
+## Section5ActualAEMoleculePresentation.lean
+
+Source SHA-256: `48610367893a072cb6068e53193debc0161ca8a4708b858134b9405e99cf8134`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.moleculePartialTrajectory_isoConjugate` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculePresentation.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.ActualMoleculeWitness.isoMap` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculePresentation.lean#L97)
+- `Boltzmann.HardSphere.Section5ActualAE.actualMoleculeEvent_iso_iff` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculePresentation.lean#L112)
+
+## Section5ActualAEInteractionPresentation.lean
+
+Source SHA-256: `650ffbdaac460d40a8d43ad2d9bf22034b25f4ec46a58541168847eaa53e9d9d`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.composedUnionTrajectory_sameParticleSets` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionPresentation.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.edgePrecollisionAt_iso_iff` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionPresentation.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.exists_edgeInteraction_iso_iff` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionPresentation.lean#L136)
+
+## Section5ActualAEPenrosePresentation.lean
+
+Source SHA-256: `981a8ed99306656df08522e9a20c3475dafcd1ed6252199be221bc22def8b3d9`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.possibleOverlapInteraction_presentation_iff` — [source](../Boltzmann/HardSphere/Section5ActualAEPenrosePresentation.lean#L111)
+- `Boltzmann.HardSphere.Section5ActualAE.possibleOverlapNoninteractionFactor_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEPenrosePresentation.lean#L137)
+- `Boltzmann.HardSphere.Section5ActualAE.allowedNoninteractionMultiplier_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEPenrosePresentation.lean#L156)
+
+## Section5ActualAECanonicalPresentation.lean
+
+Source SHA-256: `f0792b8364d11e7b84775934283fcc43ad819e01c4ef2f19ee3849673ec3bbaa`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedInducedPermutation_eq_refl` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalPresentation.lean#L36)
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedClusterDocking` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalPresentation.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedOrientedJoinedPairDocking` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalPresentation.lean#L82)
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedClusterSupportIndicator_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalPresentation.lean#L103)
+
+## Section5ActualAEJoinedPairPresentation.lean
+
+Source SHA-256: `e8bbf5d63f978c03603d8eeb26b31b68ecbb6e00a828f50de00f16a06950f870`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedJoinedPairTimedEvent_presentation_iff` — [source](../Boltzmann/HardSphere/Section5ActualAEJoinedPairPresentation.lean#L99)
+
+## Section5PaperOIndexingPresentation.lean
+
+Source SHA-256: `421d6474ca810e927361e7c84adb9578b071d1a34798e1ee93c6b0d8dfb2d234`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.paperOAtomIndexing_joinedPair_presentation` — [source](../Boltzmann/HardSphere/Section5PaperOIndexingPresentation.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.overlapOrderEvent_presentation_iff` — [source](../Boltzmann/HardSphere/Section5PaperOIndexingPresentation.lean#L52)
+
+## Section5ActualAEPaperPresentation.lean
+
+Source SHA-256: `5cd2c66840c546b55471c060a1c3d6f05c701a922e824f851b003c3cb764e98c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.PaperOverlapTimeRealization.physicalPresentationMap` — [source](../Boltzmann/HardSphere/Section5ActualAEPaperPresentation.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.PaperOverlapTimeRealization.physicalPresentationMap_time` — [source](../Boltzmann/HardSphere/Section5ActualAEPaperPresentation.lean#L70)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalCreatedPaperWeight_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEPaperPresentation.lean#L107)
+
+## Section5ActualAESourcePresentation.lean
+
+Source SHA-256: `e168d08d412bc9bcd503bc82d7fc590aaa4d492180c3f4037af02cfde9631102`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAESourcePresentation.lean#L24)
+
+## Section5ActualAEProductPresentation.lean
+
+Source SHA-256: `fc7e8407059660cbb2f6500af498157151dec65998043404e01a6c9296f7e8df`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedClusterProduct_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEProductPresentation.lean#L55)
+
+## Section5ActualAESourceOutputPresentation.lean
+
+Source SHA-256: `b76cbe0785333d6fcfa39e4bfb0687d519dab5cf9adebd62bb9e1ca662b2463c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_raw_fibers_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAESourceOutputPresentation.lean#L26)
+
+## Section5ActualAEGeometricOperatorPresentation.lean
+
+Source SHA-256: `b140f0658cd030c223322668105cc41017763cfd33b57f3b253881764e8419ae`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometricOperator_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEGeometricOperatorPresentation.lean#L24)

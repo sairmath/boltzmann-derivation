@@ -62,3 +62,7 @@ checks. Existing dependency sources and their recursive closures are checked
 against the integration checkout and published source before reuse; no old
 proof is rebuilt and no existing object is overwritten. Fixed manifests
 record source hashes, direct import pins and actual compiler receipts.
+
+C1240 passed independent/root review, actual incremental compilation,
+four-public standard-axiom audit and eight integration gates. It is published
+at `1261452b1ac2e073c74f599dde29ec5187d1a3e1`; those checks are not repeated.

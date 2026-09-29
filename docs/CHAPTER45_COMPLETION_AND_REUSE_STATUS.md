@@ -144,8 +144,29 @@ reasons to rebuild the actual construction.
    now proves both supported null images and a common physical output domain
    before all densities for the complete source weight, with absolute
    summability and equality to its weighted RAW geometric endpoint sum.
-   The original mixed-reduction support/indicator identification,
-   the actual (5.2) partition, full Penrose expansion and weighted consumers still require
+   The [actual full mixed-reduction producer](CHAPTER5_ACTUAL_MIXED_SUPPORT.md)
+   now constructs original O occurrences, their full incidence and a complete
+   mixed reduction from the literal full paper weight. The
+   [original geometric source operator and bound](CHAPTER5_ACTUAL_GEOMETRIC_SOURCE_OPERATOR.md)
+   now supply the original selected mixed support and mixed-indicator readback
+   for the complete source, controlling the exceptional output image. The
+   original source series is absolutely summable and equals the original
+   geometric unsigned operator on its signed weighted input, with its
+   pointwise unit-weight bound and unsigned absolute-density bound. The
+   [actual physical presentation batch](CHAPTER5_ACTUAL_PRESENTATION_INVARIANCE.md)
+   now supplies pointwise same-physical-label invariance of actual molecule
+   events, original contacts and interactions, actual possible-overlap factors
+   and the full AL product for both regular and error source presentations.
+   The [complete actual weight batch](CHAPTER5_ACTUAL_COMPLETE_WEIGHT_PRESENTATION.md)
+   now derives full three-factor paper-weight and signed-source invariance
+   under that physical relation, retaining genuine O times, original order,
+   both pair orientations, forest sign and complete AL product. The
+   [actual output presentation batch](CHAPTER5_ACTUAL_OUTPUT_PRESENTATION.md)
+   now adds pointwise cluster-product identity and, using both supported null
+   images, equality of complete raw-fiber sums and original geometric operators
+   on one output conull set before all densities. Both source series are
+   absolutely summable. The actual (5.2) partition, full Penrose expansion and
+   weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 
@@ -168,4 +189,4 @@ reasons to rebuild the actual construction.
 The next proof must consume these published modules and name a genuinely
 remaining conclusion. None of the rows marked completed needs a second
 construction merely because an earlier progress note listed it as future
-work. Proposition 3.25 and all of Chapter 5 are not declared complete.
+work. Chapter 3 is closed by the user and is outside active work. Chapter 5 is not yet declared complete.

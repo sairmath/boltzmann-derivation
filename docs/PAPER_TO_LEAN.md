@@ -61448,3 +61448,61 @@ absolute summability and equality of the complete weighted raw sums.
 The target is explicitly a weighted raw geometric endpoint fiber; original
 mixed-support identification and full operator/source identities remain.
 [Exact domain, remaining work and reuse](CHAPTER5_ACTUAL_SOURCE_OUTPUT_FIBERS.md).
+
+## Chapter 5 actual paper support and original mixed reduction (2026-09-28)
+
+The original selected-AE edge contacts are proved to avoid both component
+atom clocks and both window endpoints, hence to be genuine overlaps.
+The original O carrier, actual selected times, particle pairs and both
+incidence sides are assembled with the existing actual C/piece geometry.
+The literal complete paper weight now produces a full reduction to the
+original mixed molecule, retaining all clocks, line names and parent order.
+Selected mixed-support and original operator readback remain subsequent
+consumers. [Exact scope and reuse](CHAPTER5_ACTUAL_MIXED_SUPPORT.md).
+
+## Chapter 5 complete actual source and original mixed operator (2026-09-28)
+
+The literal actual paper support now produces the original named mixed
+reduction of the selected geometric path. The complete source weight retains
+its forest sign and AL product. A proved null image controls every exceptional
+raw predecessor before inserting the original mixed indicator. On one physical
+output conull set before all densities, the absolutely summable original source
+series equals the original geometric unsigned operator on its signed weighted
+input and is bounded in absolute value by that operator on the absolute density.
+No later analytic estimate or supplied support/operator identity is used.
+The full source-class partition, Penrose expansion, weighted (5.88), reverse
+support/(5.94), analytic domains and Chapter 5 closure remain separate.
+[Exact scope, reuse and validation](CHAPTER5_ACTUAL_GEOMETRIC_SOURCE_OPERATOR.md).
+
+## Chapter 5 actual physical presentation invariance (2026-09-28)
+
+Complete same-physical-label isomorphisms now transport the actual selected
+molecule trajectories and full Definition 5.3 witnesses pointwise, including
+Footnote 7. Both original edge-piece carriers, contacts and actual truncation
+Booleans give the genuine interaction equivalence. Existing complete canonical
+restriction comparisons and ordered Penrose allowed-set transport then prove
+actual factor and full AL-product invariance for regular and error sources,
+including neutral off-support values and discarded components. No legacy
+total realization, replacement factor or later estimate is supplied.
+[Exact relation, reuse and remaining consumers](CHAPTER5_ACTUAL_PRESENTATION_INVARIANCE.md).
+
+## Chapter 5 complete actual weight presentation identities (2026-09-28)
+
+Published complete O-deletion confluence and endpoint docking now compare
+original physical created boundaries without extra normal-form assumptions.
+Actual timed interactions transport both edge orientations at the same O
+clocks, giving their original order. The complete three-factor paper weight
+and signed source weight with its full AL multiplier agree on one original
+physical-input conull set under the existing physical presentation relation.
+No later estimate or initial-to-output AE substitution is assumed.
+[Exact scope, reuse and remaining consumers](CHAPTER5_ACTUAL_COMPLETE_WEIGHT_PRESENTATION.md).
+
+## Chapter 5 actual source output presentation identities (2026-09-28)
+
+The actual cluster products agree pointwise under physical presentation
+isomorphism. Both existing supported null-image laws then give equality of
+the complete signed source raw-fiber sums on one physical OUTPUT conull set
+before all densities, with absolute summability. Existing original geometric
+readbacks identify the corresponding complete mixed-indicator operators,
+retaining both canonical deletions/charts, original forest sign and full AL.
+[Exact output scope and reuse](CHAPTER5_ACTUAL_OUTPUT_PRESENTATION.md).

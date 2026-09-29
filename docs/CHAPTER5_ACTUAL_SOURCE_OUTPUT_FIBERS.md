@@ -47,7 +47,11 @@ indicator or assert it is redundant. Consequently it does not yet identify
 the source with the complete Definition-3.22 mixed operator or prove the
 full Penrose expansion, (5.2), weighted (5.88), reverse support/(5.94),
 source-specific analytic bounds or Chapter 5 closure. In particular,
-the O-overlap incidence/full mixed-support producer remains necessary.
+the [actual O-incidence and mixed-reduction producer](CHAPTER5_ACTUAL_MIXED_SUPPORT.md)
+supplies the source reduction. The separate
+[actual geometric source operator batch](CHAPTER5_ACTUAL_GEOMETRIC_SOURCE_OPERATOR.md)
+now proves original selected mixed support, mixed-indicator readback and
+the unsigned bound for the complete source on a common output domain.
 The output conull set is uniform in density, not asserted uniform over
 all uncountably many sources or query times.
 
@@ -58,7 +62,7 @@ witnesses, finite collision-path partition, collision null-image theorem,
 physical created chart, actual source-history theorem, Alexander null images
 and finite fibers, and the generic supported raw-fiber comparison. No old
 construction or accepted audit is repeated. No later-chapter analytic
-estimate or unresolved Definition-3.17 relative embedding answer is used.
+estimate is used. Chapter 3 is closed and outside active work.
 
 Three new modules expose six new theorems. Their strict default-resource
 compilation, standard-axiom checks, source/object/import pins, registry
