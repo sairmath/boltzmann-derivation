@@ -1,0 +1,9 @@
+# Explanation batch 926: Transport original physical witnesses through actual retained cuts
+
+Construct the fixed-state port correspondence together with its full phase law on the SAME original regular-contact state, then the actual fixed-output/free-output composition. Broken O serial exchanges preserve genuine phases by the original regular equations. The six clauses of the SAME original tally witness yield the four actual owned-port events, retaining original D, thresholds and O nonserial tests. The two initial-link clauses explicitly require original link-to-position physical support; this is not derived from raw Link well-formedness. External tstar and center remain literal original prior-coordinate readers, not yet proved constant on the ordered native continuation fiber. This is a two-cut physical transport block, not complete same-T native measure composition. Strict target exit 0 seconds 15.501.
+
+Batches 926–927 use ONE combined isolated public audit tmp/AuditExplanation926927.lean: exit 0 seconds 14.436, all 6 public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+All required imports reused existing own/published overlay evidence. No new external source import links, production writes, protected norm-consumer edits, full builds, or old-module PASS reruns. Intermediate target logs are retained; only changed proof blocks were recompiled.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
