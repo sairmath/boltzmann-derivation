@@ -1,0 +1,7 @@
+# Explanation batch 901: Derive the selected Two actual native sharp bound
+
+An original selected Two shape constructs the literal actual free output, its sole atom, actual complete component, canonical restriction shape and native schedule. The existing native analytic theorem then supplies the genuine joint kernel, source L1 and its sharp own-norm bound. Component and presentation choices precede dimension and epsilon. This is one piece, not full tree composition or an arbitrary Borel sharp extension. Published missing imports were reused through own read-only overlay links, with commit/source/olean provenance in tmp/Explanation901-readonly-import-closure.json (41 imports) and tmp/Explanation902-readonly-import-closure.json (16 additional imports), published commit a606227343eecdd5ed6cd585f6b09fce30aa43a2. No published checkout writes or old recompilation. Strict target exit 0 seconds 17.594.
+
+Batches 898–902 use ONE combined isolated public audit tmp/AuditExplanation898902.lean: exit 0 seconds 22.588, all 8 public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

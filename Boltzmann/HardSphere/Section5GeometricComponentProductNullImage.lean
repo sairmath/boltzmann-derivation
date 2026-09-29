@@ -115,6 +115,15 @@ private theorem product_eq_fold (query : ℝ≥0) :
   exact (fold_on hd positive tau family query _ (Finset.nodup_toList _) initial index
     (Finset.mem_toList.mpr (Finset.mem_univ index)) label member).symm
 
+/-- The existing disjoint-update proof, exposed in literal fold form for
+the finite-fiber and finite-sum operator consumers. -/
+theorem componentGeometricProductFlow_eq_foldr (query : ℝ≥0) :
+    componentGeometricProductFlow hd positive tau family query =
+      fun initial => (Finset.univ.toList : List (Fin k)).foldr
+        (fun index state => componentGeometricUpdate hd positive tau
+          (family.componentAtFin index) query state) initial :=
+  product_eq_fold hd positive tau family query
+
 private theorem fold_null (query : ℝ≥0) (indices : List (Fin k))
     (bad : Set (Definition51FullConfiguration d N)) (null : volume bad = 0) :
     volume (foldProduct hd positive tau family query indices '' bad) = 0 := by

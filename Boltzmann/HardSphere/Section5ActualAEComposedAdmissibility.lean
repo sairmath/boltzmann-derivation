@@ -353,7 +353,8 @@ private theorem composedEventSet_isClosed_of_finite_sections
   have hle : query ≤ time + 1 := le_of_lt hbefore
   exact fun event => hquery ⟨event, hle⟩
 
-private theorem composedTrajectory_firstLabel
+/-- The actual composition reads the original first subset coordinate. -/
+theorem composedTrajectory_firstLabel
     {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (Lambda Gamma : ℕ)
     (molecules : Definition53DisjointMoleculePair N ell)
@@ -382,7 +383,8 @@ private theorem composedTrajectory_firstLabel
     definition51RestrictConfiguration,
     Definition53DisjointMoleculePair.firstLabelInUnion, Equiv.coe_fn_mk] using hflow
 
-private theorem composedTrajectory_secondLabel
+/-- The actual composition reads the original second subset coordinate. -/
+theorem composedTrajectory_secondLabel
     {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (Lambda Gamma : ℕ)
     (molecules : Definition53DisjointMoleculePair N ell)

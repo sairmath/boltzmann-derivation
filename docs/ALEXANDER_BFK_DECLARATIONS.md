@@ -5588,9 +5588,10 @@ Source SHA-256: `23eb6caf741ae7a7907c2464aad60f7084e481839b0c8781b89f991b3ccf556
 
 ## Section5GeometricComponentProductNullImage.lean
 
-Source SHA-256: `9b01c4fcdacc6a052ffc41a519f03e2f41527f415e923ec7a0fa3f6630d80021`.
+Source SHA-256: `ed0d52e855baff4719111ba0651a32e1e9aee2c4e3c232c9851639315aecc214`.
 
-- `Boltzmann.HardSphere.Section5ActualAE.volume_componentGeometricProduct_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5GeometricComponentProductNullImage.lean#L130)
+- `Boltzmann.HardSphere.Section5ActualAE.componentGeometricProductFlow_eq_foldr` — [source](../Boltzmann/HardSphere/Section5GeometricComponentProductNullImage.lean#L120)
+- `Boltzmann.HardSphere.Section5ActualAE.volume_componentGeometricProduct_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5GeometricComponentProductNullImage.lean#L139)
 
 ## Section5ActualLemma56.lean
 
@@ -5600,3 +5601,96 @@ Source SHA-256: `98b2df4af203ed225228243ca9d0512aa4e5b21327bfa437d456dbb4ce2154c
 - `Boltzmann.HardSphere.Section5ActualAE.ae_equation58_geometricComponentProduct` — [source](../Boltzmann/HardSphere/Section5ActualLemma56.lean#L42)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_ambientOperator_eq_geometricComponentProduct` — [source](../Boltzmann/HardSphere/Section5ActualLemma56.lean#L60)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_equation57_supportedDensity` — [source](../Boltzmann/HardSphere/Section5ActualLemma56.lean#L102)
+
+## Section5ActualAEComposedAdmissibility.lean
+
+Source SHA-256: `347660c84260e1a8a2487f3771ca89c3cc86d83bfa12c8bcf85ab0f82f4c50ff`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.composedTrajectory_firstLabel` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedAdmissibility.lean#L357)
+- `Boltzmann.HardSphere.Section5ActualAE.composedTrajectory_secondLabel` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedAdmissibility.lean#L387)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_composedUnionTrajectory_regular_allMolecules` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedAdmissibility.lean#L493)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_composedUnionTrajectory_admissible_allMolecules` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedAdmissibility.lean#L539)
+
+## Section5ActualPairUnionHistory.lean
+
+Source SHA-256: `56254306dfb004bed5bb989b45b3673c3e05459c3b27e2b4916818fec5a89a1f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_unionPartialTrajectory_first_of_noCross` — [source](../Boltzmann/HardSphere/Section5ActualPairUnionHistory.lean#L68)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_unionPartialTrajectory_eq_composed_of_noCross` — [source](../Boltzmann/HardSphere/Section5ActualPairUnionHistory.lean#L96)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_unionPartialTrajectory_eq_composed_before_cross` — [source](../Boltzmann/HardSphere/Section5ActualPairUnionHistory.lean#L162)
+
+## Section5TopologicalCrossContactEdges.lean
+
+Source SHA-256: `2bcbb3f7f15333af711d3d1c6f44f8a20cbb369f230957d5f2a70dd95e3e9c15`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_edgePrecollisionAt_of_crossPrecollision` — [source](../Boltzmann/HardSphere/Section5TopologicalCrossContactEdges.lean#L57)
+
+## Section5TopologicalPairNoninteraction.lean
+
+Source SHA-256: `f7bb62f5fab675a6ad5731e6847586bd3cb16f0906de1fdde841bc198e247c18`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_noCrossCollision_iff_all_edgeNoninteractions` — [source](../Boltzmann/HardSphere/Section5TopologicalPairNoninteraction.lean#L98)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_noCrossCollision_indicator_eq_edgeProduct` — [source](../Boltzmann/HardSphere/Section5TopologicalPairNoninteraction.lean#L177)
+
+## Section5NormalizedPhysicalClassCountable.lean
+
+Source SHA-256: `fb02d45e8bef232138935f628b6fad2a2b0a91f7519daf42259a2f2384f55f3e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedPhysicalCClass_countable` — [source](../Boltzmann/HardSphere/Section5NormalizedPhysicalClassCountable.lean#L42)
+
+## Section5ActualComponentEdgeProduct.lean
+
+Source SHA-256: `5b37f63e6cf278e87a99f44ebc78c86a9c9d7084cd445c974c9e051cabfc5af0`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualComponentEdgeWeight` — [source](../Boltzmann/HardSphere/Section5ActualComponentEdgeProduct.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualComponentEdgeWeight_eq_conditionsIndicator` — [source](../Boltzmann/HardSphere/Section5ActualComponentEdgeProduct.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualAmbientOperator_eq_edgeProduct` — [source](../Boltzmann/HardSphere/Section5ActualComponentEdgeProduct.lean#L99)
+
+## Section5ActualEquation56.lean
+
+Source SHA-256: `f581d786a316c3af30fd0886e396c3357db2a09619f2772a2a3dc32e113fe047`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualGeometricEdgeClassOperator` — [source](../Boltzmann/HardSphere/Section5ActualEquation56.lean#L67)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualClassOperator_eq_geometricEdge` — [source](../Boltzmann/HardSphere/Section5ActualEquation56.lean#L78)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualEquation56` — [source](../Boltzmann/HardSphere/Section5ActualEquation56.lean#L103)
+
+## Section5CanonicalPossibleOverlapInteractions.lean
+
+Source SHA-256: `17a5b6459d657ff7e340228e4eb9739ff6d79c65fb1ec1d37670602d285c6b2e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_componentEdgeInteraction_iff_exists_possibleOverlap` — [source](../Boltzmann/HardSphere/Section5CanonicalPossibleOverlapInteractions.lean#L78)
+
+## Section5ActualPossibleOverlapProduct.lean
+
+Source SHA-256: `6e22dd9129dcd9fe25e59124116521b8a923d2b609453c2f33b7b4407fa65628`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualCanonicalComponentIndicatorProduct` — [source](../Boltzmann/HardSphere/Section5ActualPossibleOverlapProduct.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPossibleOverlapWeight` — [source](../Boltzmann/HardSphere/Section5ActualPossibleOverlapProduct.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_orderedConditions_iff_noPossibleOverlapInteraction` — [source](../Boltzmann/HardSphere/Section5ActualPossibleOverlapProduct.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualComponentEdgeWeight_eq_possibleOverlapWeight` — [source](../Boltzmann/HardSphere/Section5ActualPossibleOverlapProduct.lean#L122)
+
+## Section5GeometricComponentFiniteFibers.lean
+
+Source SHA-256: `6c3a6a5144af9163f7bb4422d74da9cd240b50fd1305e44302bb4850e65960ec`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.finite_componentGeometricProduct_fiber` — [source](../Boltzmann/HardSphere/Section5GeometricComponentFiniteFibers.lean#L56)
+- `Boltzmann.HardSphere.Section5ActualAE.componentGeometricProduct_operator_eq_composition` — [source](../Boltzmann/HardSphere/Section5GeometricComponentFiniteFibers.lean#L87)
+- `Boltzmann.HardSphere.Section5ActualAE.componentGeometricProduct_tsum_finset_sum` — [source](../Boltzmann/HardSphere/Section5GeometricComponentFiniteFibers.lean#L100)
+
+## Section5ActualPenroseExpansion.lean
+
+Source SHA-256: `aa8822ae76023499afeff2fc2c954556c2e5a85271c9d179b94599189cbb77cd`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPenroseForestWeight` — [source](../Boltzmann/HardSphere/Section5ActualPenroseExpansion.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPossibleOverlapWeight_eq_PenroseSum` — [source](../Boltzmann/HardSphere/Section5ActualPenroseExpansion.lean#L38)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualComponentEdgeWeight_eq_PenroseSum` — [source](../Boltzmann/HardSphere/Section5ActualPenroseExpansion.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPenroseForestOperator` — [source](../Boltzmann/HardSphere/Section5ActualPenroseExpansion.lean#L60)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_geometricEdgeOperator_eq_PenroseSum` — [source](../Boltzmann/HardSphere/Section5ActualPenroseExpansion.lean#L71)
+
+## Section5ActualPenroseClassExpansion.lean
+
+Source SHA-256: `8d7c2f11e3ae76f8f5f8bfe061cca4c7f31c5bc1852957e9dc2ce0ca0932476b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPenroseClassOperator` — [source](../Boltzmann/HardSphere/Section5ActualPenroseClassExpansion.lean#L27)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualGeometricEdgeClass_eq_PenroseClass` — [source](../Boltzmann/HardSphere/Section5ActualPenroseClassExpansion.lean#L36)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_PenroseClassSum` — [source](../Boltzmann/HardSphere/Section5ActualPenroseClassExpansion.lean#L55)

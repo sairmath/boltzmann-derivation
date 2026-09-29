@@ -61715,3 +61715,50 @@ operator identity is also proved. The separate edge noninteraction product,
 its original Penrose/averaging consumers, reverse (5.94), full (5.92) and
 whole-operator (5.88) remain. Chapter 5 is not declared complete.
 [Exact statements, formula checklist and reuse](CHAPTER5_ACTUAL_LEMMA56.md).
+
+## Chapter 5 actual pair-UNION/edge equivalence (2026-09-29)
+
+Original actual (5.9) is now proved: pair-UNION no-cross iff every original
+edge pair is noninteracting on the actual COMPOSITION, with BOTH global
+pieces and the SAME causal gate. One original input AE set precedes all
+BODY contexts and edges. First-cross incoming history, genuine edge
+coverage and existing contact-time uniqueness supply the proof. The
+complete finite indicator product (5.5) follows. Actual class (5.6), its
+existing Penrose/averaging consumers, reverse (5.94), full (5.92) and
+whole-operator (5.88) remain separate; Chapter 5 is not marked complete.
+[Exact proof, formula checklist and reuse](CHAPTER5_ACTUAL_PAIR_NONINTERACTION.md).
+
+## Chapter 5 actual complete equation (5.6) (2026-09-29)
+
+The actual complete equation (5.6) is proved in the paper's equivalent
+full-molecule-class indexing. Existing canonical components supply the
+actual prescribed geometric product, all component indicators and every
+original strict-pair edge factor. Existing finite raw-incidence codes give
+countability of the ORIGINAL class quotient, so one OUTPUT conull set
+precedes ALL classes and ALL real densities. Both the signed class series
+and absolute-density class series are summable; every weighted term also
+has a summable absolute-density raw fiber series. No new enumeration,
+quotient, permutation index, total realization or summability premise is
+introduced. Existing possible-overlap/Penrose and paper averaging consumers,
+reverse (5.94), full (5.92), whole-operator (5.88) and complete legitimate
+source integration remain. Chapter 5 remains open.
+[Exact formula, scope and reuse](CHAPTER5_ACTUAL_EQUATION56.md).
+
+## Chapter 5 actual original Penrose operator expansion (2026-09-29)
+
+The full actual (5.6) component-edge product now equals the original
+possible-overlap E-product, using existing complete edge restrictions,
+physical pair orientation and actual slot-swap invariance. Existing (5.24)
+gives the actual original forest sign, selected interaction product and
+complete AL(F) multiplier. Existing injected-flow finite fibers and the old
+disjoint-update fold prove finite fibers of the complete geometric product,
+including every exceptional extension. They also prove its literal raw
+operator is the finite composition of the component raw operators, and
+justify the finite signed forest-sum interchange. One OUTPUT AE set before
+ALL classes/densities gives the complete nested original class/forest
+operator sum. Both grouped class series remain summable; no ungrouped
+cross-class absolute-series or integral rearrangement is asserted.
+The chronological created-source connection, remaining paper averaging,
+reverse (5.94), full (5.92), whole-operator (5.88) and complete legitimate
+source integration remain separate. Chapter 5 remains open.
+[Formula checklist, exact scope and reuse](CHAPTER5_ACTUAL_PENROSE_OPERATOR.md).
