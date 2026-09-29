@@ -43478,3 +43478,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_singleton_conditional_state
 #print axioms Boltzmann.HardSphere.q1217_actual_singleton_conditional_joint
 #print axioms Boltzmann.HardSphere.q1217_actual_three_native_joint_source
+#print axioms Boltzmann.HardSphere.q1217ActualNativeRestKernel
+#print axioms Boltzmann.HardSphere.q1217_actual_native_rest_kernel_sfinite
+#print axioms Boltzmann.HardSphere.q1217_actual_native_rest_kernel_support
+#print axioms Boltzmann.HardSphere.q1217_actual_native_rest_kernel_lintegral
+#print axioms Boltzmann.HardSphere.q1217_actual_three_kernel_source
+#print axioms Boltzmann.HardSphere.q1217_actual_native_complement_kernel
+#print axioms Boltzmann.HardSphere.q1217_actual_three_complement_source

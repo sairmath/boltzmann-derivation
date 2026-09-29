@@ -1,0 +1,9 @@
+# Explanation batch 948: Identify the actual Three source in native and complement coordinates
+
+The actual whole-Three copy construction produces its sole O atom, native and compatible original presentations, complete fixed carrier, actual fixed-side formulas and native source. The real complement kernel from 947 contains originalFixed and every other terminal input, with the current input absent. Both kernels are S-finite before Q. For arbitrary measurable complement/native Q, the original scheduled joint source equals the genuine native kernel followed by this correlated complement kernel, with literal spectator volume and surface/E_native factors. Its every-native-input strict-prefix boundary is the SAME native fixed tuple. This is an exact original-source joint law, not support identifying a measure or an assumed independent fixed-tail identity; canonical fixed-tail identification remains open. Strict target exit 0 seconds 38.203.
+
+Batch 947–948 uses ONE isolated public audit tmp/AuditExplanation947948.lean: exit 0 seconds 15.253, both public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+No new read-only dependency links were needed for 947–948; prior authorized overlays and unchanged PASS evidence were reused. No external writes, full build, protected-file edit or budget raise. Failed strict attempts and corrections remain recorded.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
