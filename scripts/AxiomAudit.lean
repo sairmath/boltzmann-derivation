@@ -43464,3 +43464,13 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_two_native_boundary_mass
 #print axioms Boltzmann.HardSphere.q1217_actual_two_ancestor_compatibility
 #print axioms Boltzmann.HardSphere.q1217_actual_two_complement_disintegration
+#print axioms Boltzmann.HardSphere.q1217_actual_suffix_preserves_contact
+#print axioms Boltzmann.HardSphere.q1217_actual_conditional_history_contact
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_native_contact
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_terminal_contact
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_output_pair
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_O_output
+#print axioms Boltzmann.HardSphere.q1217_actual_O_backward_append
+#print axioms Boltzmann.HardSphere.q1217_actual_O_conditional_rest
+#print axioms Boltzmann.HardSphere.q1217_actual_native_O_rest_joint
+#print axioms Boltzmann.HardSphere.q1217_actual_native_O_rest_source
