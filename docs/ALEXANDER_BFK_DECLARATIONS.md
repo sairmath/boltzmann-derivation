@@ -5038,3 +5038,22 @@ Source SHA-256: `922c1ed39499aa8d307e1c3eaaa6e0329b77e3dbdc3135899ed933918dc6b0f
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_allowedNoninteractionMultiplier_relabel_regular` — [source](../Boltzmann/HardSphere/Section5ActualAEAllowedRelabel.lean#L31)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_allowedPrimeNoninteractionProduct_relabel_regular` — [source](../Boltzmann/HardSphere/Section5ActualAEAllowedRelabel.lean#L62)
+
+## FullLineConnectionComponents.lean
+
+Source SHA-256: `d46665a5f310bf721257b5e2764a9f6c03072dc003a8081b42084015b32b857b`.
+
+- `Boltzmann.Molecule.RawIncidence.eq_or_linesConnectedVia_atomFinset_of_componentOfLine_eq` — [source](../Boltzmann/Molecule/FullLineConnectionComponents.lean#L61)
+
+## Section5PenroseFootnote8Order.lean
+
+Source SHA-256: `c2ca84c858d485da8625ed97e937cc52f4b8ebb03964aad5c020f606e2503e60`.
+
+- `Boltzmann.HardSphere.definition510RootedComponentLabelOrderPreserving_of_retainedRelabeling` — [source](../Boltzmann/HardSphere/Section5PenroseFootnote8Order.lean#L112)
+
+## Section5ActualAEFootnote8Products.lean
+
+Source SHA-256: `5911e28d7d8b6c755fdf52d0de39ce4bbc4e0e2d28f9c3e670f9ee82b6cbaea0`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_allowedNoninteractionMultiplier_relabel_footnote8` — [source](../Boltzmann/HardSphere/Section5ActualAEFootnote8Products.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_allowedPrimeNoninteractionProduct_relabel_footnote8` — [source](../Boltzmann/HardSphere/Section5ActualAEFootnote8Products.lean#L67)

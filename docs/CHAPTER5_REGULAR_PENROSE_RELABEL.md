@@ -3,7 +3,9 @@
 This batch treats the regular Case-1 domain of Proposition 5.10. Every
 original rooted component has strictly fewer than the original capacity
 Lambda clusters, and the existing bound `2 <= Lambda` is retained.
-Verification and publication are recorded in the fixed batch manifests.
+C1239 passed independent and root review, actual incremental compilation,
+standard-axiom checks and all eight integration gates, and was published at
+`11d0c86188ffea804dd36cac61b30bc3a570a3bd`. Fixed manifests record the details.
 
 ## Exact order condition and algorithm
 
@@ -11,8 +13,9 @@ The physical condition is stated on the original rooted graph of F: the
 particle labels of two lines in the same rooted component retain their
 strict order. No comparison between different components is required;
 rootless discarded components have no label-order restriction. This is
-the graph-level condition used in proof part 4. The adapter from a general
-retained-molecule Footnote-8 relabeling is still a separate consumer.
+the graph-level condition used in proof part 4. The
+[Footnote-8 consumer](CHAPTER5_FOOTNOTE8_PENROSE_PRODUCTS.md) now derives
+it from the original relabeling of the actual retained molecule.
 
 The component-order theorem checks the original least-parent algorithm
 and all four original Case-1 forbidden clauses. The only forbidden edge

@@ -135,8 +135,11 @@ reasons to rebuild the actual construction.
    [regular Penrose relabel batch](CHAPTER5_REGULAR_PENROSE_RELABEL.md)
    constructs the actual relabeled selection forest, AL and AL-prime under
    within-rooted-component label order, then proves both complete actual
-   products on one initial conull domain. A general retained-molecule
-   Footnote-8 adapter and supported output/raw-fiber connections,
+   products on one initial conull domain. C1239 is independently accepted and
+   published at `11d0c86188ffea804dd36cac61b30bc3a570a3bd`. The
+   [original Footnote-8 adapter and product consumers](CHAPTER5_FOOTNOTE8_PENROSE_PRODUCTS.md)
+   derive that graph condition from the actual retained molecule, retaining
+   empty lines and arbitrary presentations. Supported output/raw-fiber connections,
    the actual (5.2) partition, full Penrose expansion and weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.

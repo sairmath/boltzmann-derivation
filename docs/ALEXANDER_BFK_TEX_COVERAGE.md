@@ -919,6 +919,20 @@ order, with no global order requirement. The independently computed target
 selection range, AL and AL-prime are transported by proved equalities.
 These actual index sets consume the published actual canonical factors
 to prove both full original products on one uniform full-initial conull
-set. A general retained-molecule Footnote-8 adapter, common supported
-output/raw-fiber domains and complete operator identities remain separate.
+set. C1239 is independently accepted and published at
+`11d0c86188ffea804dd36cac61b30bc3a570a3bd`. The original Footnote-8
+adapter is supplied by the next batch below; common supported output/raw-fiber
+domains and complete operator identities remain separate.
 [Exact scope and reuse](CHAPTER5_REGULAR_PENROSE_RELABEL.md).
+
+## Chapter 5 actual products from original Footnote 8 (2026-09-28)
+
+The original retained molecule's Footnote-8 relabeling now supplies the
+within-rooted-component graph order. Actual creation/restriction line maps
+preserve physical labels and complete owners; owner equality supplies the
+original equality-or-full-atom-connection relation, including empty lines.
+A primitive physical-label square identifies the ambient action for any
+molecule presentation. Both complete actual AL and AL-prime products consume
+this proved condition internally on one uniform initial conull domain.
+No output-fiber exception is removed and no later-chapter estimate is used.
+[Exact source, domain, reuse and remaining work](CHAPTER5_FOOTNOTE8_PENROSE_PRODUCTS.md).
