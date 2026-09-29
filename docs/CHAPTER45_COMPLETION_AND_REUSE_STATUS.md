@@ -139,7 +139,12 @@ reasons to rebuild the actual construction.
    published at `11d0c86188ffea804dd36cac61b30bc3a570a3bd`. The
    [original Footnote-8 adapter and product consumers](CHAPTER5_FOOTNOTE8_PENROSE_PRODUCTS.md)
    derive that graph condition from the actual retained molecule, retaining
-   empty lines and arbitrary presentations. Supported output/raw-fiber connections,
+   empty lines and arbitrary presentations. The
+   [actual source output-fiber batch](CHAPTER5_ACTUAL_SOURCE_OUTPUT_FIBERS.md)
+   now proves both supported null images and a common physical output domain
+   before all densities for the complete source weight, with absolute
+   summability and equality to its weighted RAW geometric endpoint sum.
+   The original mixed-reduction support/indicator identification,
    the actual (5.2) partition, full Penrose expansion and weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.

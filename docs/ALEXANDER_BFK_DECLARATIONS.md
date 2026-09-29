@@ -5057,3 +5057,24 @@ Source SHA-256: `5911e28d7d8b6c755fdf52d0de39ce4bbc4e0e2d28f9c3e670f9ee82b6cbaea
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_allowedNoninteractionMultiplier_relabel_footnote8` — [source](../Boltzmann/HardSphere/Section5ActualAEFootnote8Products.lean#L31)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_allowedPrimeNoninteractionProduct_relabel_footnote8` — [source](../Boltzmann/HardSphere/Section5ActualAEFootnote8Products.lean#L67)
+
+## Section5ActualAEClusterNullImage.lean
+
+Source SHA-256: `f5788e19a7fdad0f655340c4901543d4754fd97f5384dd5c042ef7525c05e79a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.physicalClusterProduct_finiteCollisionReachability` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterNullImage.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.volume_physicalClusterProduct_supported_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5ActualAEClusterNullImage.lean#L85)
+
+## Section5ActualAESourceNullImage.lean
+
+Source SHA-256: `cceae820445ab4724a9eb8418b3f52f43a461ef1aeed57363095a5bcaf3b9482`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.physicalCreatedCanonicalInputEquiv_clusterProduct` — [source](../Boltzmann/HardSphere/Section5ActualAESourceNullImage.lean#L34)
+- `Boltzmann.HardSphere.Section5ActualAE.volume_physicalCreatedClusterSupport_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5ActualAESourceNullImage.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.volume_physicalSourceWeight_supported_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5ActualAESourceNullImage.lean#L94)
+
+## Section5ActualAESourceGeometricFibers.lean
+
+Source SHA-256: `9190e25ce5006714d0eda5e53c65e45d737852fd7647b8df752365f3855dc914`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometric_raw_fibers` — [source](../Boltzmann/HardSphere/Section5ActualAESourceGeometricFibers.lean#L37)

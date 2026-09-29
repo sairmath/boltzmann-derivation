@@ -61435,3 +61435,16 @@ molecule presentation. Both complete actual AL and AL-prime products consume
 this proved condition internally on one uniform initial conull domain.
 No output-fiber exception is removed and no later-chapter estimate is used.
 [Exact source, domain, reuse and remaining work](CHAPTER5_FOOTNOTE8_PENROSE_PRODUCTS.md).
+
+## Chapter 5 actual source output fibers (2026-09-28)
+
+The original actual cluster product maps arbitrary outer-null initial sets
+to null sets on its full event support, including simultaneous independent
+cluster collisions. The actual created chart transfers this pointwise
+property to the complete physical source weight. Both supported null images
+and existing finite Alexander fibers upgrade the published initial history
+agreement to one physical OUTPUT conull set before every density, with
+absolute summability and equality of the complete weighted raw sums.
+The target is explicitly a weighted raw geometric endpoint fiber; original
+mixed-support identification and full operator/source identities remain.
+[Exact domain, remaining work and reuse](CHAPTER5_ACTUAL_SOURCE_OUTPUT_FIBERS.md).
