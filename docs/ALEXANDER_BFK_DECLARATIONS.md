@@ -7600,3 +7600,47 @@ Source SHA-256: `a94d7b293ce60ced624cd1206fe67fd1c47e2ebe057f3776728e6c5aac511fa
 
 - `Boltzmann.HardSphere.trajectoryPrefixEquivalent_iff_dense_queries` — [source](../Boltzmann/HardSphere/Section5ClosedHistoryMeasurability.lean#L23)
 - `Boltzmann.HardSphere.nullMeasurableSet_trajectoryPrefixEquivalent` — [source](../Boltzmann/HardSphere/Section5ClosedHistoryMeasurability.lean#L62)
+
+## Section5ActualEdgeContactMeasurability.lean
+
+Source SHA-256: `bac33d19f1cfb641b49d4f54584d9207eb0e6979370eaab70d111a399165e004`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.edgePrecollisionAt_iff_originalCoordinates` — [source](../Boltzmann/HardSphere/Section5ActualEdgeContactMeasurability.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgePrecollisionAt` — [source](../Boltzmann/HardSphere/Section5ActualEdgeContactMeasurability.lean#L86)
+
+## Section5ActualMoleculeCoordinateReaders.lean
+
+Source SHA-256: `9564dad8fb05f6285e012292789e8f344b00cd754f1fd694466c99d16bd4a6f4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualMolecule_stateReader` — [source](../Boltzmann/HardSphere/Section5ActualMoleculeCoordinateReaders.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualMolecule_edgePhases_and_eventTimes` — [source](../Boltzmann/HardSphere/Section5ActualMoleculeCoordinateReaders.lean#L45)
+
+## Section5ActualOverlapMeasurability.lean
+
+Source SHA-256: `6e39801b77524ecaa41d7cb8de6113617e8d7a16f777c64c4d8527d7ee23e292`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualEdgeContact_query` — [source](../Boltzmann/HardSphere/Section5ActualOverlapMeasurability.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeOverlap` — [source](../Boltzmann/HardSphere/Section5ActualOverlapMeasurability.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeNoOverlap` — [source](../Boltzmann/HardSphere/Section5ActualOverlapMeasurability.lean#L75)
+
+## Section5MeasurableIncomingContactTime.lean
+
+Source SHA-256: `f78a3b8b4cd79999b08d9b4839d39eaf9a672be3a1f241903aba21ceb82d2aee`.
+
+- `Boltzmann.HardSphere.measurableSet_precollisionalPhasePair` — [source](../Boltzmann/HardSphere/Section5MeasurableIncomingContactTime.lean#L35)
+- `Boltzmann.HardSphere.exists_measurable_affinePrecollision_time` — [source](../Boltzmann/HardSphere/Section5MeasurableIncomingContactTime.lean#L48)
+
+## Section5ActualAssociatedStateReader.lean
+
+Source SHA-256: `f3a260bf1643b3123370d0f04a21b128448d62692b1c84ad44d8013a92eb4f4a`.
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.exists_measurable_regularState_reader` — [source](../Boltzmann/Molecule/Section5ActualAssociatedStateReader.lean#L23)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.exists_measurable_actualRegularState_reader` — [source](../Boltzmann/Molecule/Section5ActualAssociatedStateReader.lean#L62)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.exists_measurable_ae_actualReduction_state_reader` — [source](../Boltzmann/Molecule/Section5ActualAssociatedStateReader.lean#L95)
+
+## Section5ActualPieceTimeCell.lean
+
+Source SHA-256: `6ddba4db6e685abbf2f8db7c8344cae7dc43570832ab9ddfc1d94f05e4b8d2ad`.
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.mem_segmentPiece_iff_originalTimeCell` — [source](../Boltzmann/Molecule/Section5ActualPieceTimeCell.lean#L21)
+- `Boltzmann.Molecule.measurableSet_originalOvSegmentTimeCell` — [source](../Boltzmann/Molecule/Section5ActualPieceTimeCell.lean#L65)

@@ -3421,6 +3421,7 @@ import Boltzmann.HardSphere.Section5ActualCreatedClassExpansion
 import Boltzmann.HardSphere.Section5ActualCreationPaperWeight
 import Boltzmann.HardSphere.Section5ActualCreationTracePaperWeight
 import Boltzmann.HardSphere.Section5ActualDiscardedCarrier
+import Boltzmann.HardSphere.Section5ActualEdgeContactMeasurability
 import Boltzmann.HardSphere.Section5ActualEquation56
 import Boltzmann.HardSphere.Section5ActualErrorFiberBound
 import Boltzmann.HardSphere.Section5ActualFlatCreatedExpansion
@@ -3445,6 +3446,8 @@ import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualLemma56
 import Boltzmann.HardSphere.Section5ActualMixedChronology
 import Boltzmann.HardSphere.Section5ActualMoleculeChartComparison
+import Boltzmann.HardSphere.Section5ActualMoleculeCoordinateReaders
+import Boltzmann.HardSphere.Section5ActualOverlapMeasurability
 import Boltzmann.HardSphere.Section5ActualOverlapSchedule
 import Boltzmann.HardSphere.Section5ActualOwnCRegularErrorSum
 import Boltzmann.HardSphere.Section5ActualPairChartComparison
@@ -3643,6 +3646,7 @@ import Boltzmann.HardSphere.Section5LiteralForestPieceWeightIntrinsic
 import Boltzmann.HardSphere.Section5LiteralForestPieceWeightNaturality
 import Boltzmann.HardSphere.Section5LiteralForestUnsignedNaturality
 import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
 import Boltzmann.HardSphere.Section5MixedChronologicalPrefix
 import Boltzmann.HardSphere.Section5MixedContactTimeSeparation
 import Boltzmann.HardSphere.Section5MixedEventWord
@@ -8137,10 +8141,15 @@ import Boltzmann.Molecule.Section10.Section12Consumers
 import Boltzmann.Molecule.Section10.Section12MeasureConsumers
 import Boltzmann.Molecule.Section10.Section12PhysicalConsumers
 import Boltzmann.Molecule.Section10.SegmentEventTimes
+import Boltzmann.Molecule.Section14CanonicalAtomOrder
+import Boltzmann.Molecule.Section14CanonicalHighest
 import Boltzmann.Molecule.Section14InputFixedTopTwist
 import Boltzmann.Molecule.Section14InputTwist
 import Boltzmann.Molecule.Section14InputWholeRawTwist
+import Boltzmann.Molecule.Section14IntrinsicTwist
+import Boltzmann.Molecule.Section14RootAtom
 import Boltzmann.Molecule.Section14RootedRigidity
+import Boltzmann.Molecule.Section14TreeClassInvolution
 import Boltzmann.Molecule.Section14Twist
 import Boltzmann.Molecule.Section14TwistFixedTopIntegral
 import Boltzmann.Molecule.Section14TwistFreeEnds
@@ -8149,6 +8158,7 @@ import Boltzmann.Molecule.Section14TwistLocalIntegral
 import Boltzmann.Molecule.Section14TwistNaturality
 import Boltzmann.Molecule.Section14TwistStateIntegral
 import Boltzmann.Molecule.Section14TwistWholeRawComposition
+import Boltzmann.Molecule.Section14UncoloredShape
 import Boltzmann.Molecule.Section15ActivationEndpoints
 import Boltzmann.Molecule.Section15AssociatedLocalSource
 import Boltzmann.Molecule.Section15BoundaryBalance
@@ -8227,12 +8237,14 @@ import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
 import Boltzmann.Molecule.Section5ActualAllOComposition
 import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+import Boltzmann.Molecule.Section5ActualAssociatedStateReader
 import Boltzmann.Molecule.Section5ActualLayerCollisionWord
 import Boltzmann.Molecule.Section5ActualLayerComposition
 import Boltzmann.Molecule.Section5ActualLayerLocalWord
 import Boltzmann.Molecule.Section5ActualLayerReplayAE
 import Boltzmann.Molecule.Section5ActualLayerTrajectory
 import Boltzmann.Molecule.Section5ActualLifespanShears
+import Boltzmann.Molecule.Section5ActualPieceTimeCell
 import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 import Boltzmann.Molecule.Section5AssociatedReductionActualReplay
 import Boltzmann.Molecule.Section5AssociatedReductionPrefixReplay

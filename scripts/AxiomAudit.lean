@@ -44624,3 +44624,61 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 -- Explanation batch 1026: original atom rigidity from an actual root component
 #print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14_rooted_atom_fixed
 #print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14_atomEquiv_independent_of_iso
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.edgePrecollisionAt_iff_originalCoordinates
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgePrecollisionAt
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualMolecule_stateReader
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualMolecule_edgePhases_and_eventTimes
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.exists_measurable_actualEdgeContact_query
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeOverlap
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualEdgeNoOverlap
+#print axioms Boltzmann.HardSphere.measurableSet_precollisionalPhasePair
+#print axioms Boltzmann.HardSphere.exists_measurable_affinePrecollision_time
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.exists_measurable_regularState_reader
+#print axioms Boltzmann.Molecule.MoleculeData.WellFormed.exists_measurable_actualRegularState_reader
+#print axioms Boltzmann.Molecule.MoleculeData.WellFormed.exists_measurable_ae_actualReduction_state_reader
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.mem_segmentPiece_iff_originalTimeCell
+#print axioms Boltzmann.Molecule.measurableSet_originalOvSegmentTimeCell
+
+-- Explanation batch 1027: the unchanged original uncolored shape
+#print axioms Boltzmann.Molecule.RawIncidence.section14Shape
+#print axioms Boltzmann.Molecule.RawIncidence.section14Shape_linePath
+#print axioms Boltzmann.Molecule.MoleculeData.section14Shape
+#print axioms Boltzmann.Molecule.MoleculeData.section14Shape_wellFormed
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14Shape
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14Shape_twist_eq
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14ShapeClass
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14ShapeClass_twist_eq
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14Shape
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14ShapeClass_eq
+
+-- Explanation batch 1028: canonical original highest outsider
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14AtomRank
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14AtomRank_injective
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14AtomRank_twist_eq
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14AtomRank_map
+#print axioms Boltzmann.Molecule.RawIncidenceIso.section14HighestOutside_map
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14CanonicalHighestOutside
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14CanonicalHighestOutside_spec
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14CanonicalHighestOutside_twist_eq
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14CanonicalHighestOutside_map
+
+-- Explanation batch 1029: intrinsic root and original tree-class involution
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootLine
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootLine_isRoot
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootAtom
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootAtom_spec
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootAtom_twist_eq
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14RootLine_map
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14RootAtom_map
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TwistAt_twiceIso
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14IntrinsicTwist
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14IntrinsicTwist_involution
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14IntrinsicTwist
+#print axioms Boltzmann.Molecule.Section14NonDescendantTree
+#print axioms Boltzmann.Molecule.Section14NonDescendantTree.twistAt
+#print axioms Boltzmann.Molecule.Section14NonDescendantTreeClass
+#print axioms Boltzmann.Molecule.section14TreeClassTwist
+#print axioms Boltzmann.Molecule.section14TreeClassTwist_involution
+#print axioms Boltzmann.Molecule.section14TreeClassSign
+#print axioms Boltzmann.Molecule.section14TreeClassSign_twist
+#print axioms Boltzmann.Molecule.section14TreeClassTwist_ne
