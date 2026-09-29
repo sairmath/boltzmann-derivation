@@ -1,6 +1,6 @@
 # Actual consecutive-source Fubini scope
 
-Strict author checks and the new-declaration audit are recorded with the fixed commit. Independent review and publication remain pending.
+Strict author checks and the new-declaration audit are recorded with the fixed commit. C1234 passed independent review and production checks and is published at `1296d5354bc5cd64c2c80e23ee5f6f1d6067c606`.
 
 This batch addresses one analytic consumer from item 4 of
 `docs/CHAPTER45_COMPLETION_AND_REUSE_STATUS.md`. Its final theorem specializes

@@ -42927,3 +42927,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Section5GeometricNestedIntegral.ae_sourceStep_twoStep
 #print axioms Boltzmann.HardSphere.Section5GeometricNestedIntegral.geometricUnsignedOperator_integral
 #print axioms Boltzmann.HardSphere.Section5GeometricNestedIntegral.sourceStepKernel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_actualCausalTrajectory_equiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_actualMoleculeEvent_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_allSubset_partialTrajectory_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_moleculePartialTrajectory_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_partialTrajectory_relabel

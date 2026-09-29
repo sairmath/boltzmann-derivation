@@ -4947,3 +4947,18 @@ Source SHA-256: `5e13f76c98d45b6a19cf695986875d67efadc1be274d8af78f0d1589436066a
 Source SHA-256: `f5634ba50204f1fa36bca504d9437245614036d4cfddf0b0be3c425cd540f4da`.
 
 - `Boltzmann.HardSphere.Section5GeometricNestedIntegral.ae_iteratedSourceWeight_twoStep` — [source](../Boltzmann/HardSphere/Section5IteratedSourceNestedIntegral.lean#L26)
+
+## Section5ActualAEPartialRelabel.lean
+
+Source SHA-256: `83d0287c1ec0e48807dc77ff104a5833766822f06513b64daca8cc8e6d2d33a8`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_actualCausalTrajectory_equiv` — [source](../Boltzmann/HardSphere/Section5ActualAEPartialRelabel.lean#L30)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_partialTrajectory_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPartialRelabel.lean#L80)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_allSubset_partialTrajectory_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPartialRelabel.lean#L122)
+
+## Section5ActualAEMoleculeRelabel.lean
+
+Source SHA-256: `147009de85c1f88dbf3086821c3d9aefbe712a08553ebb707ca3c8da33ecaad1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_moleculePartialTrajectory_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculeRelabel.lean#L36)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_actualMoleculeEvent_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculeRelabel.lean#L84)

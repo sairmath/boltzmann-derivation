@@ -109,7 +109,8 @@ reasons to rebuild the actual construction.
    available. See the [source audit](SECTION5_ENDPOINT_SOURCE_AUDIT.md).
 4. **Remaining analytic consumers.** The [consecutive-source Fubini batch](CHAPTER5_NESTED_GEOMETRIC_INTEGRAL.md)
    proves two-step joint nonroot integration in the actual `iteratedSourceWeight`
-   on its explicit AE-section and joint-L1 domains; review/publication are pending.
+   on its explicit AE-section and joint-L1 domains; C1234 is independently
+   accepted and published at `1296d5354bc5cd64c2c80e23ee5f6f1d6067c606`.
    Prove those source-specific domain bounds, complete the required longer
    integrations, and prove the required infinite-sum interchanges. The completed
    Chapter 4 factorial tails and finite
@@ -118,8 +119,15 @@ reasons to rebuild the actual construction.
    well-formed source is already proved; the new full-source gluing consumers
    construct both whole and piece deletions. Existing full bounded (5.15)
    also removes deletion and label-range inputs on its stated domain.
-   Its remaining dynamical/covariance/factor inputs, the actual (5.2)
-   partition, full Penrose expansion and weighted consumers still require
+   The [actual partial relabel batch](CHAPTER5_ACTUAL_PARTIAL_RELABEL.md)
+   supplies actual selected partial-flow covariance on one full-initial conull
+   set before all subsets, ambient permutations and times; its independent
+   review is pending. This does not instantiate the older total-certificate
+   interface. The [actual molecule-event batch](CHAPTER5_ACTUAL_MOLECULE_RELABEL.md)
+   consumes that covariance for the full Definition 5.3 event, including
+   Footnote 7, uniformly over molecule presentations and widths; review is
+   pending. Remaining actual interaction-factor and supported-fiber
+   connections, the actual (5.2) partition, full Penrose expansion and weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 

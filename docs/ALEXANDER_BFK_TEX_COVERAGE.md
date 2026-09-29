@@ -864,3 +864,25 @@ and original mixed geometric supports remain. This supplies two-step Fubini,
 not the domain estimates, an infinite source-sum interchange, unmasked (5.88),
 or Chapter 5 closure. No later-chapter result is used.
 [Exact scope and reused inputs](CHAPTER5_NESTED_GEOMETRIC_INTEGRAL.md).
+
+## Chapter 5 actual partial-dynamics relabeling (2026-09-28)
+
+The actual selected partial trajectories now commute with the original
+subset-label action on one full-initial conull set before every subset,
+ambient permutation and time. The proof consumes the existing causal
+subsystem comparison with a bijective chart; surjectivity supplies isolation
+and genuine Alexander good sets supply both certificates and finite histories.
+No new Chapter 4 construction or covariance premise is used. The old total
+Penrose interface, arbitrary-label interaction-factor transport and supported
+output-fiber consumers remain separate obligations.
+[Exact scope and reused inputs](CHAPTER5_ACTUAL_PARTIAL_RELABEL.md).
+
+## Chapter 5 actual molecule-event relabeling (2026-09-28)
+
+The proved actual partial-flow covariance now supplies the original
+molecule trajectory and Definition 5.3 event under the existing ambient
+label action. One full-initial conull set precedes all permutations,
+layers, molecule presentations, times and event widths. The full reduction,
+particle-line matching and Footnote 7 condition are transported in both
+directions. No total realization or event-equality premise is used.
+[Scope and remaining actual interaction connections](CHAPTER5_ACTUAL_MOLECULE_RELABEL.md).
