@@ -43459,3 +43459,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_tally_prior_measurable_parameters
 #print axioms Boltzmann.HardSphere.q1217_actual_cut_contact_iff
 #print axioms Boltzmann.HardSphere.q1217_actual_terminal_contact_iff
+#print axioms Boltzmann.HardSphere.q1217_actual_backward_prefix_fixed_point
+#print axioms Boltzmann.HardSphere.q1217_actual_backward_state_fixed_point
+#print axioms Boltzmann.HardSphere.q1217_actual_two_native_boundary_mass
+#print axioms Boltzmann.HardSphere.q1217_actual_two_ancestor_compatibility
+#print axioms Boltzmann.HardSphere.q1217_actual_two_complement_disintegration

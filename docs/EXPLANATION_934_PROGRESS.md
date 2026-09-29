@@ -1,0 +1,9 @@
+# Explanation batch 934: Produce actual Two kernels with exact boundary mass and Borel bounds
+
+The genuine complete component Two shape chooses its original presentation before dimension/radius, then one actual ALL-fixed kernel before tests. The same kernel is s-finite, has the actual scheduled joint law, equals unit Dirac at the fixed restriction of every genuine regular state, and supplies integrability and coefficient-one bounds for all measurable real tests with an everywhere bound. Top and bottom orientations use their literal retained kernels. The mixed O branch proves its TOP0/BOTTOM1 chart yields the actual bottom tuple on contact, then consumes the original singleton raw boundary kernel; no fixed flags are retagged. This exact pointwise mass can be used on singular correlated ancestor inputs without restricting an ambient AE equality. General fixed-tail source compatibility and final estimates remain open. Strict target exit 0 seconds 16.521.
+
+Batch 933–934 uses ONE isolated public audit tmp/AuditExplanation933934.lean: exit 0 seconds 16.046, all three public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+All imports reuse existing own or previously recorded read-only published dependencies. No new external import links, external writes, protected-file edits, full builds or unchanged PASS reruns. Default-budget proof refactoring and failed target attempts are preserved in the numbered logs.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
