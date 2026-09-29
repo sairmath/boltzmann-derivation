@@ -1,0 +1,9 @@
+# Explanation batch 968: Identify all weighted marginals of actual 33A terminal kernels
+
+Induction through the SAME actual free/fixed cut tree produces one supported native terminal kernel before arbitrary weights. For EVERY measurable nonnegative native weight, including infinity, its entire original weighted fixed-boundary marginal equals native boundary volume with density the SAME kernel integral. Native-volume RN equality follows from the exact measure identity, without finite marginal mass or weight assumptions. Original phases, clocks, schedule and presentations are retained. This is a native terminal source theorem. Actual ancestor source compatibility, canonical fixed-tail identification, physical witness/support, spectator volume and full-rho estimates remain open. Strict target exit 0 seconds 15.59.
+
+Batch 966–968 uses ONE isolated public audit tmp/AuditExplanation966968.lean: exit 0 seconds 19.993, all three public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+966 required 226 missing published dependency links and one additional WeightedMarginalAC link under the existing exact 347720c4c62b3c3cf0cf4a9bfa97227268092ba0 read-only authorization. Exact published/current source SHA and compiled olean SHA are recorded in tmp/Explanation966-readonly-import-closure.json and tmp/Explanation966b-readonly-import-closure.json. Only this worktree overlay was linked. No external writes, full build, protected-file edits, budget changes or old PASS reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
