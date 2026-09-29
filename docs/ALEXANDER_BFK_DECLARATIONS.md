@@ -5440,3 +5440,37 @@ Source SHA-256: `ee6e96ca1e4109f74ce5b845daaeaba3ac1d83c88484127391c6a018c8e07f7
 Source SHA-256: `9a0fc4018149697008f6e0735ae99afbf1a73d151b9954a0ba3cf1261f142a7a`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_actualFullOperator_eq_componentProduct` — [source](../Boltzmann/HardSphere/Section5ActualComponentOperator.lean#L61)
+
+## Section5TopologicalComponentHistory.lean
+
+Source SHA-256: `68b3b5c84cc6da3e5ec96d6cb939ffc37e675cb78594ff5a88d3817ac3b72017`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_allTopologicalMolecules_strictTimeDomain` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentHistory.lean#L75)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_allTopologicalMolecules_componentHistory` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentHistory.lean#L125)
+
+## Section5ActualSubsetComparison.lean
+
+Source SHA-256: `85eb78ba34de91624d2171a284368aec5e7fe98a317d0bd11f6abfa89249b20c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.subsetInclusionEmbedding` — [source](../Boltzmann/HardSphere/Section5ActualSubsetComparison.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_nestedSubset_prefixEquivalent_of_isolated` — [source](../Boltzmann/HardSphere/Section5ActualSubsetComparison.lean#L49)
+
+## Section5TopologicalComponentIsolation.lean
+
+Source SHA-256: `25e0a68a01f31562f33313934add04530edaeb9679959cc5060c1bc8bc954ac6`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.collision_same_original_component` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentIsolation.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.collision_partner_in_selected_components` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentIsolation.lean#L54)
+
+## Section5TopologicalActualRestriction.lean
+
+Source SHA-256: `648db031949a53eabb531e57ffa3b40b1a5900d75f6aef232840eb8330c77d94`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_componentPartialTrajectory_eq_restriction` — [source](../Boltzmann/HardSphere/Section5TopologicalActualRestriction.lean#L35)
+
+## Section5TopologicalComponentEvent.lean
+
+Source SHA-256: `3a42cd670d900a9923d1dea2a9fa23777254a301cf82a7449b49270332777015`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_componentRestriction` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentEvent.lean#L30)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_components` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentEvent.lean#L104)

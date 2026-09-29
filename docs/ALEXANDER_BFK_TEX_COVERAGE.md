@@ -1161,3 +1161,17 @@ equivalence, the possible-overlap product, Penrose evaluation and later
 averaging remain separate. No total dynamics certificate or operator-law
 premise is supplied.
 [Exact support, reuse and remaining scope](CHAPTER5_ACTUAL_COMPONENT_OPERATOR.md).
+
+## Chapter 5 actual complete-component restriction (2026-09-29)
+
+The original actual ambient BODY event now implies each actual complete
+component BODY event on one physical INITIAL conull set before all
+molecules, witnesses and genuine physical restrictions. Strict event clocks,
+assembled local history, collision isolation, independent subset comparison
+and terminal regularity are derived. Existing closed-history transport
+retains GLOBAL maximal pieces, original closed windows and physical labels.
+Every exact Definition 5.5 component family is included, using the existing
+canonical extraction. The reverse gluing, pair-union no-cross implication,
+possible-overlap/Penrose factors and full operator factorization remain
+separate; Chapter 5 is not marked complete.
+[Exact statements, reuse and remaining scope](CHAPTER5_ACTUAL_COMPONENT_RESTRICTION.md).
