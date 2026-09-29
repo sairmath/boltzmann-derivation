@@ -43485,3 +43485,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_three_kernel_source
 #print axioms Boltzmann.HardSphere.q1217_actual_native_complement_kernel
 #print axioms Boltzmann.HardSphere.q1217_actual_three_complement_source
+#print axioms Boltzmann.HardSphere.q1217_actual_suffix_native_fixed_point
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_native_fixed_point
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_zero_or_dirac
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_mass_le_one
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_kernel_finite
+#print axioms Boltzmann.HardSphere.q1217_actual_native_rest_mass_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_intermediate_native_decoder
+#print axioms Boltzmann.HardSphere.q1217_actual_frontier_source_volume
