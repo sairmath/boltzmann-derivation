@@ -7568,3 +7568,35 @@ Source SHA-256: `887811228ecaf8a39a33d6928cb2107d2385292836053512186738e031612a1
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTruncatedTerm` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedMarginal.lean#L65)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTruncatedTerm` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedMarginal.lean#L75)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTruncatedMarginal` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedMarginal.lean#L94)
+
+## Section5ActualBodyMeasurability.lean
+
+Source SHA-256: `55993fa957355a719722117e04fb9ef6ed2a527244d5f4c0339fb5aa1f6b6422`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualMoleculeInitial` — [source](../Boltzmann/HardSphere/Section5ActualBodyMeasurability.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualMoleculeInitial_quasiMeasurePreserving` — [source](../Boltzmann/HardSphere/Section5ActualBodyMeasurability.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_moleculePartialTrajectory_eq_lineSelection` — [source](../Boltzmann/HardSphere/Section5ActualBodyMeasurability.lean#L57)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualTopologicalMoleculeEvent` — [source](../Boltzmann/HardSphere/Section5ActualBodyMeasurability.lean#L89)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_actualTopologicalMoleculeIndicator` — [source](../Boltzmann/HardSphere/Section5ActualBodyMeasurability.lean#L112)
+
+## Section5ActualBodyWeightedIntegrability.lean
+
+Source SHA-256: `5b8afd1d995a2798432d2229a16875a568a627b005b02bb6de6d7e7409e8c3e1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTopologicalMoleculeIndicator_mul` — [source](../Boltzmann/HardSphere/Section5ActualBodyWeightedIntegrability.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_clusterSupportIndicator` — [source](../Boltzmann/HardSphere/Section5ActualBodyWeightedIntegrability.lean#L38)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_clusterSupportIndicator_mul` — [source](../Boltzmann/HardSphere/Section5ActualBodyWeightedIntegrability.lean#L57)
+
+## Section5ActualTruncatedSupportMeasurability.lean
+
+Source SHA-256: `f7e96fff38ad587e1585df8bfc368a0d31f0d3a0980faad645351a5dd4c102dd`.
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5_ae_selectedReduction_iff_replay_and_history` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedSupportMeasurability.lean#L33)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5_nullMeasurableSet_actualTruncatedReductionSupport` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedSupportMeasurability.lean#L120)
+
+## Section5ClosedHistoryMeasurability.lean
+
+Source SHA-256: `a94d7b293ce60ced624cd1206fe67fd1c47e2ebe057f3776728e6c5aac511fa7`.
+
+- `Boltzmann.HardSphere.trajectoryPrefixEquivalent_iff_dense_queries` — [source](../Boltzmann/HardSphere/Section5ClosedHistoryMeasurability.lean#L23)
+- `Boltzmann.HardSphere.nullMeasurableSet_trajectoryPrefixEquivalent` — [source](../Boltzmann/HardSphere/Section5ClosedHistoryMeasurability.lean#L62)

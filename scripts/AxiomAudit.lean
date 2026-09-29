@@ -44603,3 +44603,24 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 -- Explanation batch 1024: actual descendant-tree velocity and whole clock factors
 #print axioms Boltzmann.Molecule.section14_descendant_tree_oneParent
 #print axioms Boltzmann.Molecule.section14_exists_actual_tree_velocity_clock_prefactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualMoleculeInitial
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualMoleculeInitial_quasiMeasurePreserving
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_moleculePartialTrajectory_eq_lineSelection
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.nullMeasurableSet_actualTopologicalMoleculeEvent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_actualTopologicalMoleculeIndicator
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTopologicalMoleculeIndicator_mul
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.aemeasurable_clusterSupportIndicator
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_clusterSupportIndicator_mul
+#print axioms Boltzmann.Molecule.MoleculeData.WellFormed.section5_ae_selectedReduction_iff_replay_and_history
+#print axioms Boltzmann.Molecule.MoleculeData.WellFormed.section5_nullMeasurableSet_actualTruncatedReductionSupport
+#print axioms Boltzmann.HardSphere.trajectoryPrefixEquivalent_iff_dense_queries
+#print axioms Boltzmann.HardSphere.nullMeasurableSet_trajectoryPrefixEquivalent
+
+-- Explanation batch 1025: actual fixed-top regular AE and literal signed pair
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist_ae_fixedTop_lintegral_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_ae_fixedTop_integral_twist_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_ae_highest_fixedTop_pair_cancels
+
+-- Explanation batch 1026: original atom rigidity from an actual root component
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14_rooted_atom_fixed
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14_atomEquiv_independent_of_iso
