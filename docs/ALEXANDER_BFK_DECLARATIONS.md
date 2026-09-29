@@ -6605,3 +6605,10 @@ Source SHA-256: `3ee03c7c8f46225c70a2b30c739625dbd4605b3f037220e605960ef59dc6248
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.clusterSupportIndicator_ne_zero_iff` — [source](../Boltzmann/HardSphere/Section5TopologicalClusterGeometricHistory.lean#L213)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalClusterSupport_geometric_history` — [source](../Boltzmann/HardSphere/Section5TopologicalClusterGeometricHistory.lean#L226)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalCreatedClusterSupport_geometric_history` — [source](../Boltzmann/HardSphere/Section5TopologicalClusterGeometricHistory.lean#L400)
+
+## Prop1218RetainedOriginalIntermediate.lean
+
+Source SHA-256: `ac35ccd90ee848cac71c9474ad8f1bb10fcdff725dbdb0764ef75baa408c5038`.
+
+- `Boltzmann.Molecule.RawIncidence.p1218_stageSix_original_intermediate_of_powers` — [source](../Boltzmann/Molecule/Cutting/Prop1218RetainedOriginalIntermediate.lean#L21)
+- `Boltzmann.Molecule.RawIncidence.p1218_retained_stageFour_original_powers_chain` — [source](../Boltzmann/Molecule/Cutting/Prop1218RetainedOriginalIntermediate.lean#L54)

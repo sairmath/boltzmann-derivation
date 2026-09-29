@@ -5051,6 +5051,7 @@ import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
+import Boltzmann.Molecule.Cutting.Prop1218RetainedOriginalIntermediate
 import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixEquation
 import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
 import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourDichotomy

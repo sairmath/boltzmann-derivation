@@ -44125,3 +44125,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 
 -- Explanation batch 1018: Close the agreed original core combinatorial operation
 #print axioms Boltzmann.HardSphere.q1217_actual_original_combinatorial_operation
+
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageSix_original_intermediate_of_powers
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_retained_stageFour_original_powers_chain
