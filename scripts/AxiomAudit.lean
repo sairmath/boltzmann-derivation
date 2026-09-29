@@ -44818,3 +44818,48 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.section14NonDescendantTreeClass_finite
 #print axioms Boltzmann.Molecule.section14RegularNonDescendantSum
 #print axioms Boltzmann.Molecule.section14RegularNonDescendantSum_eq_zero
+
+-- Explanation batch 1037: original tree free-top coordinates in (14.7)
+#print axioms Boltzmann.Molecule.RawIncidence.section14_tree_parent_bond_unique
+#print axioms Boltzmann.Molecule.RawIncidence.section14_tree_exists_free_top_port
+#print axioms Boltzmann.Molecule.RawIncidence.section14TreeFreeTopLineEquiv
+#print axioms Boltzmann.Molecule.RawIncidence.section14TreeFreeTopLineEquiv_top_at_atom
+#print axioms Boltzmann.Molecule.RawIncidence.section14TreeFreeTopPhaseEquiv
+#print axioms Boltzmann.Molecule.RawIncidence.measurePreserving_section14TreeFreeTopPhaseEquiv
+#print axioms Boltzmann.Molecule.RawIncidence.section14_descendantTree_forest
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootBoundary_parentVia_iff
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootBoundary_forest
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootBoundary_allDescendants
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTopLineEquiv
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTopLineEquiv_top_at_atom
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTopPhaseEquiv
+#print axioms Boltzmann.Molecule.LabeledMolecule.measurePreserving_section14OriginalTreeFreeTopPhaseEquiv
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTopPhaseEquiv_integral
+
+-- Explanation batch 1038: original fixed-root energy, Gaussian/clock and epsilon factors
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeTopInput
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeTopInput_energy
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_ae_backward_originalTree_energy
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_ae_backward_originalTree_equation149
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_lintegral_originalTree_retained
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_originalTree_gaussian_clock_reduction
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTree_epsilonExponent
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTree_epsilonFactor_cancel
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTree_ofReal_epsilonFactor_cancel
+
+-- Explanation batch 1039: actual mixed C/O prefix angular step and original free-top persistence
+#print axioms Boltzmann.Molecule.section14_lintegral_backward_pair_angular
+#print axioms Boltzmann.Molecule.section14_lintegral_backwardPrefix_angular
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14_frontier_at_original_top_port
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14_original_top_line_ne_later_owners
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTop_ne_later_owners
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeTop_backward_update
+
+-- Explanation batch 1040: actual two-slot prefix and original scheduled free owners
+#print axioms Boltzmann.Molecule.section14_lintegral_backward_pair_atSlot
+#print axioms Boltzmann.Molecule.section14_lintegral_backward_pair_atSlot_angular
+#print axioms Boltzmann.Molecule.section14_lintegral_backwardPrefix_atSlot_angular
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeOwner
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeOwner_injective
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeOwner_is_owner
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeFreeOwner_ne_later
