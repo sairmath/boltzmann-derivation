@@ -44574,3 +44574,32 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist_rawBottom_retainedMeasure_eq
 #print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist_joint_retainedMeasure_eq
 #print axioms Boltzmann.Molecule.MoleculeData.section14Twist_joint_timeDomain_retainedMeasure_eq
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualFullErrorSum
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualFullErrorSum
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRetained_marginal_expansion
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullRegularSectorTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullErrorSectorTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularSector_factorial_normalized
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorSector_factorial_normalized
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualSector_normalized_expansion
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualTailCoordinates
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualTailCoordinates_apply
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualTailCoordinates_measurePreserving
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTailAppend
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualTruncatedTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTruncatedTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualTruncatedMarginal
+
+-- Explanation batch 1023: corresponding-atom naturality and original Maxwellian balance
+#print axioms Boltzmann.Molecule.RawIncidenceIso.section14TwistAt
+#print axioms Boltzmann.Molecule.MoleculeDataIso.section14TwistAt
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TwistAt
+#print axioms Boltzmann.Molecule.LabeledMoleculeIso.section14TwistAt
+#print axioms Boltzmann.Molecule.section14IntermediateBeta
+#print axioms Boltzmann.Molecule.section14IntermediateBeta_eq_previous_sub
+#print axioms Boltzmann.Molecule.section14_ae_joint_equation149
+#print axioms Boltzmann.Molecule.section14_ae_joint_maxwellian_redistribution
+
+-- Explanation batch 1024: actual descendant-tree velocity and whole clock factors
+#print axioms Boltzmann.Molecule.section14_descendant_tree_oneParent
+#print axioms Boltzmann.Molecule.section14_exists_actual_tree_velocity_clock_prefactor

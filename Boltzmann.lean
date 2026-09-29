@@ -1369,6 +1369,8 @@ import Boltzmann.Estimates.Section10RealScaleSize
 import Boltzmann.Estimates.Section10RealScaleTSize
 import Boltzmann.Estimates.Section10RealScaleTruncationSize
 import Boltzmann.Estimates.Section14ActualRemainder
+import Boltzmann.Estimates.Section14MaxwellianBalance
+import Boltzmann.Estimates.Section14TreeVelocityClock
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingletonVelocityCoordinates
 import Boltzmann.Estimates.SingularVolterra
@@ -3460,6 +3462,8 @@ import Boltzmann.HardSphere.Section5ActualResidualCurrentLayer
 import Boltzmann.HardSphere.Section5ActualRetainedComplementExpansion
 import Boltzmann.HardSphere.Section5ActualRetainedFiberOperators
 import Boltzmann.HardSphere.Section5ActualRetainedImage
+import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
+import Boltzmann.HardSphere.Section5ActualSectorNormalization
 import Boltzmann.HardSphere.Section5ActualSourceErrorOperator
 import Boltzmann.HardSphere.Section5ActualSourcePieceBottom
 import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
@@ -3481,6 +3485,7 @@ import Boltzmann.HardSphere.Section5ActualSubsystemCollision
 import Boltzmann.HardSphere.Section5ActualTailNormalizationIntegral
 import Boltzmann.HardSphere.Section5ActualTailOrbitAverage
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
+import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
 import Boltzmann.HardSphere.Section5ActualTruncatedPartitionOperator
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
 import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
@@ -8134,6 +8139,7 @@ import Boltzmann.Molecule.Section14Twist
 import Boltzmann.Molecule.Section14TwistFreeEnds
 import Boltzmann.Molecule.Section14TwistJointMeasure
 import Boltzmann.Molecule.Section14TwistLocalIntegral
+import Boltzmann.Molecule.Section14TwistNaturality
 import Boltzmann.Molecule.Section14TwistStateIntegral
 import Boltzmann.Molecule.Section14TwistWholeRawComposition
 import Boltzmann.Molecule.Section15ActivationEndpoints
