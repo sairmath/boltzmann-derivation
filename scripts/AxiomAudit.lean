@@ -43070,3 +43070,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.paperWeight_mem_Icc
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceWeight_abs_le_one
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceWeight_geometricUnsigned_bound
+#print axioms Boltzmann.HardSphere.q1213_half_upper_crossing_le
+#print axioms Boltzmann.HardSphere.q1213_half_none_upper_crossing_bound
+#print axioms Boltzmann.HardSphere.q1213_actual_thin_fiber_coarse
+#print axioms Boltzmann.HardSphere.q1213_actual_half_none_upper_component_bound
+#print axioms Boltzmann.HardSphere.q1213_half_first_middle_eq_thin_range
+#print axioms Boltzmann.HardSphere.q1213_actual_half_none_outside_count
+#print axioms Boltzmann.HardSphere.q1213_actual_half_none_outside_numeric
+#print axioms Boltzmann.HardSphere.q1213_actual_half_none_four_budget
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_numeric_tally
