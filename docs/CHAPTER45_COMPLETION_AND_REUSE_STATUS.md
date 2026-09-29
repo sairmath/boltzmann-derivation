@@ -170,9 +170,16 @@ reasons to rebuild the actual construction.
    body's event. The [actual body partition](CHAPTER5_ACTUAL_BODY_PARTITION.md)
    now proves a unique actual paper class and a summable unit indicator sum
    under the confirmed free-end convention with the one complete marking [N].
-   The published C1003 body support chain is reused. Remaining body interaction,
-   complete source/output, full Penrose expansion and weighted consumers still
-   require their own adapters and proofs. The broader fixed-end carrier is not silently
+   The published C1003 body support chain is reused. The
+   [body raw output batch](CHAPTER5_ACTUAL_BODY_OUTPUT_FIBERS.md) generalizes the
+   existing finite-path/null-image and raw-fiber proofs, retaining three old
+   statements, and supplies complete body-source RAW output equality and
+   absolute summability. The [shared body geometry](CHAPTER5_ACTUAL_BODY_MIXED_REDUCTION.md)
+   now constructs the complete original mixed reduction. The
+   [body operator batch](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md) supplies its
+   original selected indicator, complete weighted operator readback and unsigned
+   bound. Full Penrose expansion, presentation/class descent and weighted
+   consumers remain separate. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 
 ## Source conventions kept explicit

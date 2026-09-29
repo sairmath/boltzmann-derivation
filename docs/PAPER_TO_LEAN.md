@@ -61518,3 +61518,34 @@ everywhere. The class indicator series is summable and equals one, without
 a partition, unique-reduction, enumeration or total-dynamics hypothesis.
 The separate stronger Footnote-7 event is not substituted for the body event.
 [Exact carrier, reuse and remaining body/source consumers](CHAPTER5_ACTUAL_BODY_PARTITION.md).
+
+## Chapter 5 complete body-source raw output fibers (2026-09-28)
+
+The existing actual finite-path/null-image and raw-fiber proofs are minimally
+generalized to the Definition 5.3 body cluster factor. Three stronger-event
+interfaces retain their exact statements as consumers. The unchanged C1003
+body source weight now has complete weighted raw geometric output equality
+and absolute summability on one output conull set before all densities.
+No stronger Footnote-7 event, endpoint identity or summability is assumed.
+[Shared proof reuse, exact output scope and validation](CHAPTER5_ACTUAL_BODY_OUTPUT_FIBERS.md).
+
+## Chapter 5 actual body mixed-reduction producer (2026-09-28)
+
+The existing contact, original O-incidence and mixed-reduction implementations
+are generalized in place to body witnesses and body paper time realizations.
+Nine old stronger-event statements remain exact consumers; one forgetful
+adapter preserves all original clocks. The original body paper support now
+constructs the complete actual mixed reduction with original particles,
+C/O clocks, both incidence sides and the original O-order factor.
+[Shared proofs and remaining operator consumers](CHAPTER5_ACTUAL_BODY_MIXED_REDUCTION.md).
+
+## Chapter 5 original operator for the complete body source (2026-09-28)
+
+The complete original body source now supplies the original selected mixed
+indicator and reads as the literal geometric unsigned operator on its full
+signed weighted input. One physical output conull set precedes all densities,
+with absolute summability. The complete body weight has unit absolute bound,
+so the same original operator on absolute density dominates the raw sum.
+The support-transport, output null-image and norm-domination proofs are shared
+with the retained stronger-event interfaces.
+[Exact body operator scope and remaining obligations](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md).

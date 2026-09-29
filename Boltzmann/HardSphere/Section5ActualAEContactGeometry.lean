@@ -2,7 +2,7 @@ import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
 import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
 import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.HardSphere.Section5ActualAEInteractionTimeRigidity
+import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
 import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
 import Boltzmann.HardSphere.PenroseMolecules
 
@@ -20,8 +20,8 @@ either cluster. Their actual collision correspondences exclude all velocity
 discontinuities at that time. The existing exact pair-composed coordinate
 readers give a genuine overlap of the original displayed particle pair.
 No overlap, time separation, or velocity continuity is a premise.
-This module uses the selected AE subset trajectories and their actual
-witnesses. No legacy total dynamics realization is a parameter. Original
+The common proof uses the selected AE subset trajectories and genuine
+body witnesses. The original stronger-event interfaces are retained below. No legacy total dynamics realization is a parameter. Original
 closed-window contacts are proved interior using fixed-clock nullity;
 the input event itself is not strengthened or redefined.
 -/
@@ -29,7 +29,7 @@ the input event itself is not strengthened or redefined.
 set_option autoImplicit false
 set_option warningAsError true
 
-namespace Boltzmann.HardSphere.Section5ActualAE
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
 
 open Classical MeasureTheory Boltzmann.Molecule
 open scoped NNReal
@@ -306,4 +306,66 @@ theorem ae_edgePrecollisionAt_mem_Ioo :
 
 end
 
+end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE
+
+open Classical MeasureTheory Boltzmann.Molecule
+open scoped NNReal
+noncomputable section
+
+variable {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+  (Lambda Gamma : ℕ) (tau : ℝ≥0) (molecules : Definition53DisjointMoleculePair N ell)
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_edgePrecollisionAt_ne_cluster_atom_times :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ (context : EdgeContext hd positive Lambda Gamma tau molecules initial)
+        (firstEdge : molecules.first.data.incidence.Edge)
+        (secondEdge : molecules.second.data.incidence.Edge) (time : ℝ≥0),
+        EdgePrecollisionAt context firstEdge secondEdge time →
+        (∀ atom : molecules.first.data.incidence.Atom,
+          time ≠ context.firstReduction.reduction.events.eventTime atom) ∧
+        (∀ atom : molecules.second.data.incidence.Atom,
+          time ≠ context.secondReduction.reduction.events.eventTime atom) := by
+  filter_upwards [Topological.ae_edgePrecollisionAt_ne_cluster_atom_times hd positive Lambda Gamma tau molecules]
+    with initial good
+  intro context firstEdge secondEdge time contact
+  exact good ⟨context.firstReduction.toTopological, context.secondReduction.toTopological⟩
+    firstEdge secondEdge time contact
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_edgePrecollisionAt_is_overlap :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ (context : EdgeContext hd positive Lambda Gamma tau molecules initial)
+        (firstEdge : molecules.first.data.incidence.Edge)
+        (secondEdge : molecules.second.data.incidence.Edge) (time : ℝ≥0),
+        EdgePrecollisionAt context firstEdge secondEdge time →
+        ∃ normal : Velocity d,
+          OverlapAtPair epsilon
+            (composedUnionTrajectory hd positive Lambda Gamma
+              molecules initial) time
+            (molecules.firstEdgeParticle firstEdge)
+            (molecules.secondEdgeParticle secondEdge) normal := by
+  filter_upwards [Topological.ae_edgePrecollisionAt_is_overlap hd positive Lambda Gamma tau molecules]
+    with initial good
+  intro context firstEdge secondEdge time contact
+  exact good ⟨context.firstReduction.toTopological, context.secondReduction.toTopological⟩
+    firstEdge secondEdge time contact
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_edgePrecollisionAt_mem_Ioo :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ (context : EdgeContext hd positive Lambda Gamma tau molecules initial)
+        (firstEdge : molecules.first.data.incidence.Edge)
+        (secondEdge : molecules.second.data.incidence.Edge) (time : ℝ≥0),
+        EdgePrecollisionAt context firstEdge secondEdge time →
+        time ∈ Set.Ioo 0 tau := by
+  filter_upwards [Topological.ae_edgePrecollisionAt_mem_Ioo hd positive Lambda Gamma tau molecules]
+    with initial good
+  intro context firstEdge secondEdge time contact
+  exact good ⟨context.firstReduction.toTopological, context.secondReduction.toTopological⟩
+    firstEdge secondEdge time contact
+
+end
 end Boltzmann.HardSphere.Section5ActualAE

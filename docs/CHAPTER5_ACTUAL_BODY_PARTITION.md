@@ -54,8 +54,11 @@ The recent complete weight and output presentation batches prove results
 for the existing stronger event. Their event-independent path, canonical
 docking, O-index/order and actual-product results can be reused directly;
 their event-dependent conclusions are not silently reinterpreted as body
-conclusions. The remaining body interaction, full source/output, Penrose
-expansion and weighted summation consumers still require their own adapters.
+conclusions. The subsequent [body raw output batch](CHAPTER5_ACTUAL_BODY_OUTPUT_FIBERS.md)
+now gives complete signed body-source raw output equality and absolute
+summability by generalizing the existing shared proofs. Body mixed-support
+readback, full Penrose expansion and weighted summation consumers still
+require their own adapters.
 
 Full weighted (5.88), reverse extension and whole-to-piece support for
 (5.94)/(5.92), source-specific analytic domains and infinite interchanges

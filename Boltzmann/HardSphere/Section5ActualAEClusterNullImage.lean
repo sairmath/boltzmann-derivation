@@ -1,4 +1,4 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
 import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
 
@@ -11,6 +11,8 @@ these paths, retaining all lines and their common absolute clock. Thus the
 actual product has the forward null-image property on ALL first-factor
 support, including inputs with simultaneous collisions in different clusters.
 No global mixed reduction or input genericity is needed for this conclusion.
+Only the body reduction and its physical particle naming are used; the
+stronger event is retained below as a backwards-compatible consumer.
 The trajectory and event here are the actual selected AE subset objects,
 with no legacy total dynamics realization. Existing pointwise finite-path
 and collision null-image results supply the proof; no later analytic
@@ -39,10 +41,10 @@ private def linePartition :
 /-- At any original closed-window query, the actual supported cluster
 product is reached from its actual initial configuration by finite genuine
 C-steps in the SAME original absolute-clock line coordinates. -/
-theorem physicalClusterProduct_finiteCollisionReachability
+theorem physicalClusterProduct_finiteCollisionReachability_of_topological
     (initial : Definition51FullConfiguration d N)
     (witnesses : ∀ cluster : Definition57ExactCluster M.molecule,
-      ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial)
+      Topological.ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial)
     (query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau) :
     let origin : ℝ := ((ell : ℝ) - 1) * (tau : ℝ)
     let product := physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial
@@ -64,7 +66,8 @@ theorem physicalClusterProduct_finiteCollisionReachability
     change (((boundary.clusters.molecule cluster).data.layers.bounds.ellLo : ℝ) - 1) * (tau : ℝ) = _
     rw [(boundary.clusters.molecule cluster).lowestLayer_eq]
   have labels (line : (boundary.clusters.molecule cluster).data.incidence.Line) :
-      witness.reduction.lineParticleEquiv line = Identity.equivFin line := witness.lineParticle_eq line
+      witness.reduction.lineParticleEquiv line = Identity.equivFin line :=
+    DFunLike.congr_fun witness.lineParticleEquiv_eq line
   have inputRead : definition73PhysicalLineClockMeasurableEquiv witness.reduction.lineParticleEquiv
       witness.reduction.realClockOrigin
       (moleculePartialTrajectory hd positive Lambda Gamma (boundary.clusters.molecule cluster) initial 0) =
@@ -82,14 +85,14 @@ theorem physicalClusterProduct_finiteCollisionReachability
 under the SAME actual product is null on every actual cluster support.
 The assertion covers all physical inputs and all cluster witnesses; it
 does not assume the AE mixed-reduction producer at exceptional inputs. -/
-theorem volume_physicalClusterProduct_supported_image_eq_zero
+theorem volume_physicalClusterProduct_topological_supported_image_eq_zero
     (query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau)
     (exceptional : Set (Configuration d M.molecule.data.incidence.lineCount))
     (null : volume exceptional = 0) :
     volume {output : Configuration d M.molecule.data.incidence.lineCount |
       ∃ initial : Definition51FullConfiguration d N,
         (∀ cluster : Definition57ExactCluster M.molecule,
-          actualMoleculeEvent hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial) ∧
+          actualTopologicalMoleculeEvent hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial) ∧
         physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial 0 ∈ exceptional ∧
         output = physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial query} = 0 := by
   let origin : ℝ := ((ell : ℝ) - 1) * (tau : ℝ)
@@ -115,8 +118,43 @@ theorem volume_physicalClusterProduct_supported_image_eq_zero
   rintro output ⟨initial, supported, bad, rfl⟩
   refine ⟨inputChart (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial 0),
     ⟨_, bad, rfl⟩, ?_⟩
-  exact physicalClusterProduct_finiteCollisionReachability M boundary hd positive Lambda Gamma initial
+  exact physicalClusterProduct_finiteCollisionReachability_of_topological M boundary hd positive Lambda Gamma initial
     (fun cluster => Classical.choice (supported cluster)) query inWindow
+
+/-- Retain the original stronger-event interface by forgetting only its
+unused additional Footnote-7 field before applying the same finite-path proof. -/
+theorem physicalClusterProduct_finiteCollisionReachability
+    (initial : Definition51FullConfiguration d N)
+    (witnesses : ∀ cluster : Definition57ExactCluster M.molecule,
+      ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial)
+    (query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau) :
+    let origin : ℝ := ((ell : ℝ) - 1) * (tau : ℝ)
+    let product := physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial
+    Relation.ReflTransGen (Definition73ActualCollisionStep epsilon)
+      (definition73PhysicalLineClockMeasurableEquiv Identity.equivFin origin (product 0))
+      (definition73PhysicalLineClockMeasurableEquiv Identity.equivFin
+        ((query : ℝ) + origin) (product query)) :=
+  physicalClusterProduct_finiteCollisionReachability_of_topological M boundary hd positive Lambda Gamma initial
+    (fun cluster => (witnesses cluster).toTopological) query inWindow
+
+/-- The earlier stronger-event null-image theorem keeps its exact statement.
+It is now a support inclusion into the proved body-event null-image theorem. -/
+theorem volume_physicalClusterProduct_supported_image_eq_zero
+    (query : ℝ≥0) (inWindow : query ∈ Set.Icc 0 tau)
+    (exceptional : Set (Configuration d M.molecule.data.incidence.lineCount))
+    (null : volume exceptional = 0) :
+    volume {output : Configuration d M.molecule.data.incidence.lineCount |
+      ∃ initial : Definition51FullConfiguration d N,
+        (∀ cluster : Definition57ExactCluster M.molecule,
+          actualMoleculeEvent hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial) ∧
+        physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial 0 ∈ exceptional ∧
+        output = physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial query} = 0 := by
+  apply measure_mono_null ?_
+    (volume_physicalClusterProduct_topological_supported_image_eq_zero M boundary hd positive Lambda Gamma
+      query inWindow exceptional null)
+  rintro output ⟨initial, supported, bad, same⟩
+  exact ⟨initial, fun cluster =>
+    actualTopologicalMoleculeEvent_of_footnoteEvent hd positive (supported cluster), bad, same⟩
 
 end
 end Boltzmann.HardSphere.Section5ActualAE

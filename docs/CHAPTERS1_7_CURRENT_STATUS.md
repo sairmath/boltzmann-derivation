@@ -38,9 +38,14 @@ summable with value one on the original input conull set.
 The recent complete physical weight/output presentation results use the
 separate stronger Footnote-7 witness. Their event-independent geometry is
 reusable, but those event-dependent conclusions are not automatically body
-conclusions. C1003 already supplies the body support/weight chain. Complete
-body source/output and Penrose consumers still need their explicit adapters;
-Chapter 5 remains open.
+conclusions. C1003 already supplies the body support/weight chain. The
+[body raw output batch](CHAPTER5_ACTUAL_BODY_OUTPUT_FIBERS.md) now generalizes
+existing proofs and supplies complete body-source weighted raw-fiber equality
+and absolute summability. The [shared body mixed-reduction producer](CHAPTER5_ACTUAL_BODY_MIXED_REDUCTION.md)
+is now proved. The [body operator batch](CHAPTER5_ACTUAL_BODY_GEOMETRIC_OPERATOR.md)
+now inserts the original mixed indicator, identifies the complete weighted
+operator and proves the unsigned bound. Full Penrose and presentation/class
+consumers remain separate. Chapter 5 remains open.
 
 ## Current work priority
 

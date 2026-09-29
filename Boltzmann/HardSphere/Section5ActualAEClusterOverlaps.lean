@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.Section5ActualAEContactGeometry
-import Boltzmann.HardSphere.Section5ActualAEPaperWeight
+import Boltzmann.HardSphere.Section5TopologicalPaperWeight
+import Boltzmann.HardSphere.Section5TopologicalClusterGeometry
 import Boltzmann.HardSphere.Section5ActualAEClusterGeometry
 import Boltzmann.HardSphere.ReductionWitnessComparison
 import Boltzmann.Molecule.AssociatedReductionPieceNeighborhood
@@ -17,6 +18,8 @@ subset objects and their original paper-time realization, with no total
 partial-dynamics certificate. Existing pointwise piece and incidence
 primitives are reused; the new contact geometry supplies genericity.
 
+The common implementation now consumes body witnesses and body paper times.
+The original stronger-event interfaces remain direct consumers below.
 This proves actual overlap occurrences, embeds the original O-atom carrier
 and preserves its side-resolved incidences. The C-incidence and parent-order
 clauses of the complete mixed reduction are separate.
@@ -26,6 +29,32 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere.Section5ActualAE
+
+open Classical MeasureTheory Boltzmann.Molecule
+open scoped NNReal
+noncomputable section
+
+/-- Forget the extra stronger-event clause while retaining every original
+interaction, complete edge carrier and literal O clock. -/
+def PaperOverlapTimeRealization.toTopological
+    {N ell d : ℕ} {M : Definition57OneLayerMolecule ell}
+    {boundary : Definition57ExactEquation510CarrierBoundary N ell M}
+    {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
+    {Lambda Gamma : ℕ} {tau : ℝ≥0} {initial : Definition51FullConfiguration d N}
+    {indexing : Definition57ExactPaperOAtomIndexing M}
+    (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing) :
+    Topological.PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing where
+  interaction atom :=
+    { context := ⟨(times.interaction atom).context.firstReduction.toTopological,
+        (times.interaction atom).context.secondReduction.toTopological⟩
+      interaction := (times.interaction atom).interaction }
+  overlapTime := times.overlapTime
+  actualPrecollision atom := times.actualPrecollision atom
+
+end
+end Boltzmann.HardSphere.Section5ActualAE
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
 
 open Classical MeasureTheory Boltzmann.Molecule
 open scoped NNReal
@@ -530,4 +559,98 @@ theorem ae_physicalClusterProduct_overlapEmbedding_incidence
 
 end
 
+end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE
+
+open Classical MeasureTheory Boltzmann.Molecule
+open scoped NNReal
+noncomputable section
+
+variable {N ell : ℕ} (M : Definition57OneLayerMolecule ell)
+  (boundary : Definition57ExactEquation510CarrierBoundary N ell M)
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_physicalClusterProduct_original_paper_overlaps
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ (indexing : Definition57ExactPaperOAtomIndexing M)
+        (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing)
+        (atom : Definition57LayerOAtom M),
+        OverlapAtUnorderedPair epsilon
+          (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial)
+          (times.overlapTime atom) (definition57ExactOAtomParticlePair M atom) := by
+  filter_upwards [Topological.ae_physicalClusterProduct_original_paper_overlaps M boundary hd positive Lambda Gamma tau]
+    with initial good
+  intro indexing times atom
+  exact good indexing times.toTopological atom
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_physicalClusterProduct_overlapEmbedding
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ _witnesses : (cluster : Definition57ExactCluster M.molecule) →
+          ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial,
+        ∀ (indexing : Definition57ExactPaperOAtomIndexing M)
+          (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing),
+          ∃ embedding : M.molecule.data.incidence.OverlapAtom ↪
+              OverlapOccurrenceOn epsilon
+                (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial)
+                (associatedTransportTime M.molecule.data tau),
+            ∀ atom : M.molecule.data.incidence.OverlapAtom,
+              (embedding atom).1 = (times.overlapTime (M.oAtomEquiv atom),
+                definition57ExactOAtomParticlePair M (M.oAtomEquiv atom)) := by
+  filter_upwards [Topological.ae_physicalClusterProduct_overlapEmbedding M boundary hd positive Lambda Gamma tau]
+    with initial good
+  intro witnesses indexing times
+  exact good (fun cluster => (witnesses cluster).toTopological) indexing times.toTopological
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_physicalClusterProduct_paper_piece_neighborhoods
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ witnesses : (cluster : Definition57ExactCluster M.molecule) →
+          ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial,
+        ∀ (indexing : Definition57ExactPaperOAtomIndexing M)
+          (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing)
+          (atom : Definition57LayerOAtom M),
+          let carrier := boundary.joinedPair (indexing.joinedPair atom)
+          let pieces := physicalClusterProductSegmentPieceEquiv M boundary hd positive Lambda Gamma initial witnesses
+          (pieces carrier.first.2.1).1.times ∈ nhds (times.overlapTime atom) ∧
+            (pieces carrier.second.2.1).1.times ∈ nhds (times.overlapTime atom) := by
+  filter_upwards [Topological.ae_physicalClusterProduct_paper_piece_neighborhoods M boundary hd positive Lambda Gamma tau]
+    with initial good
+  intro witnesses indexing times atom
+  exact good (fun cluster => (witnesses cluster).toTopological) indexing times.toTopological atom
+
+/-- The retained stronger-event interface consumes the body proof. -/
+theorem ae_physicalClusterProduct_overlapEmbedding_incidence
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ witnesses : (cluster : Definition57ExactCluster M.molecule) →
+          ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial,
+        ∀ (indexing : Definition57ExactPaperOAtomIndexing M)
+          (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing),
+          ∃ embedding : M.molecule.data.incidence.OverlapAtom ↪
+              OverlapOccurrenceOn epsilon
+                (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial)
+                (associatedTransportTime M.molecule.data tau),
+            (∀ atom : M.molecule.data.incidence.OverlapAtom,
+              (embedding atom).1 = (times.overlapTime (M.oAtomEquiv atom),
+                definition57ExactOAtomParticlePair M (M.oAtomEquiv atom))) ∧
+            ∀ (atom : M.molecule.data.incidence.OverlapAtom)
+              (segment : M.molecule.data.incidence.MaximalOvSegment) (side : Side),
+              segment.IncidentAtOnSide atom.1 side →
+              ((physicalClusterProductSegmentPieceEquiv M boundary hd positive Lambda Gamma initial witnesses)
+                segment).1.TouchesOverlapOnSide side (embedding atom) := by
+  filter_upwards [Topological.ae_physicalClusterProduct_overlapEmbedding_incidence M boundary hd positive Lambda Gamma tau]
+    with initial good
+  intro witnesses indexing times
+  exact good (fun cluster => (witnesses cluster).toTopological) indexing times.toTopological
+
+end
 end Boltzmann.HardSphere.Section5ActualAE

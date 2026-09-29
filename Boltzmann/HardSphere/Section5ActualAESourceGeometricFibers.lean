@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.Section5ActualAESourceNullImage
+import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
 import Boltzmann.HardSphere.AlexanderModifiedNullImages
 import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
 
@@ -30,21 +31,25 @@ open scoped NNReal
 
 noncomputable section
 
-/-- Both original weighted raw endpoint sums are absolutely summable and
-equal on one physical OUTPUT conull set before all densities. Every original
-preimage, forest sign, three-factor paper weight and AL factor is retained.
-The result covers any fixed query in the original closed layer. -/
-theorem ae_physicalSourceWeight_geometric_raw_fibers
+/-- A weight supported by the actual BODY cluster factor has equal and
+absolutely summable original raw endpoint sums on one physical OUTPUT conull
+set before all densities. Actual closed history is derived from C1003, and
+both supported null images are proved. No flow identity is assumed. -/
+theorem ae_physicalCreatedWeight_geometric_raw_fibers_of_topological
     {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
     {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
-    (two : 2 ≤ parameters.Lambda) (tau : PositiveLayerWidth)
-    (source : Definition510Equation525PhysicalSourceRepresentative N ell s parameters s_le_N)
+    (tau : PositiveLayerWidth)
+    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N)
+    (weight : Definition51FullConfiguration d N → ℝ)
+    (supported : ∀ initial, weight initial ≠ 0 →
+      Topological.clusterSupportIndicator
+        (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target)
+        (definition510PhysicalCreatedCanonicalCarrierBoundary target).toExactBoundary
+        hd positive parameters.Lambda parameters.Gamma tau.1 initial ≠ 0)
     (query : ℝ≥0) (bounded : query ≤ tau.1) :
-    let target := definition510Equation525PhysicalForget source
     let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
     let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
     let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
-    let weight := physicalSourceWeight hd positive two tau.1 source
     let product := ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma
       (definition57PhysicalClusterSubsets M boundary.toExactBoundary) query
     let geometric := fun initial => geometricTrajectory boundary.clusters.globalDeletion
@@ -59,11 +64,9 @@ theorem ae_physicalSourceWeight_geometric_raw_fibers
           ∑' initial : {initial // geometric initial = chart output},
             weight (chart.symm initial.1) * density (chart.symm initial.1) := by
   dsimp only
-  let target := definition510Equation525PhysicalForget source
   let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
   let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
   let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
-  let weight := physicalSourceWeight hd positive two tau.1 source
   let trajectory := physicalClusterProductTrajectory M boundary.toExactBoundary hd positive
     parameters.Lambda parameters.Gamma
   let physicalFlow := ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma
@@ -77,9 +80,9 @@ theorem ae_physicalSourceWeight_geometric_raw_fibers
       (initial ∈ support ↔ initial ∈ support) ∧
         (initial ∈ support → first initial = second initial) := by
     filter_upwards [(preserving.symm chart).quasiMeasurePreserving.ae
-      (ae_physicalSourceWeight_geometric_history hd positive two tau source)] with initial history
+      (Topological.ae_physicalCreatedClusterSupport_geometric_history hd positive tau target)] with initial history
     refine ⟨Iff.rfl, fun active => ?_⟩
-    have result := history active query bounded
+    have result := history (supported _ active) query bounded
     change first (chart (chart.symm initial)) = second initial at result
     rw [chart.apply_symm_apply] at result
     exact result
@@ -91,14 +94,12 @@ theorem ae_physicalSourceWeight_geometric_raw_fibers
         (measure_mono_null Set.inter_subset_left badNull))
     (by
       intro bad badNull
-      have nullImage := volume_physicalClusterProduct_supported_image_eq_zero M boundary.toExactBoundary
+      have nullImage := volume_physicalClusterProduct_topological_supported_image_eq_zero M boundary.toExactBoundary
         hd positive parameters.Lambda parameters.Gamma query ⟨zero_le, bounded⟩ bad badNull
       apply measure_mono_null ?_ nullImage
       rintro output ⟨initial, ⟨inBad, active⟩, rfl⟩
-      have paperNonzero := (mul_ne_zero_iff.mp (mul_ne_zero_iff.mp active).1).2
-      have clusterSupport := paperWeight_ne_zero_clusterSupport M boundary.toExactBoundary hd positive
-        parameters.Lambda parameters.Gamma tau.1 (chart.symm initial) _ paperNonzero
-      refine ⟨chart.symm initial, (clusterSupportIndicator_ne_zero_iff M boundary.toExactBoundary
+      have clusterSupport := supported (chart.symm initial) active
+      refine ⟨chart.symm initial, (Topological.clusterSupportIndicator_ne_zero_iff M boundary.toExactBoundary
         hd positive parameters.Lambda parameters.Gamma tau.1 _).mp clusterSupport, ?_, rfl⟩
       have initialized := physicalCreatedCanonicalInputEquiv_clusterProduct hd positive target
         (chart.symm initial) 0
@@ -161,6 +162,47 @@ theorem ae_physicalSourceWeight_geometric_raw_fibers
       simpa only [fibers, Equiv.coe_fn_mk, weighted, MeasurableEquiv.symm_apply_apply] using
         fibers.tsum_eq (fun initial => weighted initial.1)
     exact sourceEq.trans compared.symm
+
+/-- The earlier complete stronger-event source theorem keeps its original
+statement. Its proved strong support implies the body support needed by the
+shared actual output-fiber theorem; no proof of fiber transport is repeated. -/
+theorem ae_physicalSourceWeight_geometric_raw_fibers
+    {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (two : 2 ≤ parameters.Lambda) (tau : PositiveLayerWidth)
+    (source : Definition510Equation525PhysicalSourceRepresentative N ell s parameters s_le_N)
+    (query : ℝ≥0) (bounded : query ≤ tau.1) :
+    let target := definition510Equation525PhysicalForget source
+    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
+    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+    let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
+    let weight := physicalSourceWeight hd positive two tau.1 source
+    let product := ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma
+      (definition57PhysicalClusterSubsets M boundary.toExactBoundary) query
+    let geometric := fun initial => geometricTrajectory boundary.clusters.globalDeletion
+      Identity.equivFin hd positive tau initial query
+    ∀ᵐ output : Definition51FullConfiguration d N ∂volume,
+      ∀ density : Definition51FullConfiguration d N → ℝ,
+        Summable (fun initial : {initial // product initial = output} =>
+          |weight initial.1 * density initial.1|) ∧
+        Summable (fun initial : {initial // geometric initial = chart output} =>
+          |weight (chart.symm initial.1) * density (chart.symm initial.1)|) ∧
+        (∑' initial : {initial // product initial = output}, weight initial.1 * density initial.1) =
+          ∑' initial : {initial // geometric initial = chart output},
+            weight (chart.symm initial.1) * density (chart.symm initial.1) := by
+  dsimp only
+  apply ae_physicalCreatedWeight_geometric_raw_fibers_of_topological hd positive tau
+    (definition510Equation525PhysicalForget source) (physicalSourceWeight hd positive two tau.1 source) _ query bounded
+  intro initial active
+  have paperNonzero := (mul_ne_zero_iff.mp (mul_ne_zero_iff.mp active).1).2
+  have support := paperWeight_ne_zero_clusterSupport _ _ hd positive parameters.Lambda parameters.Gamma
+    tau.1 initial _ paperNonzero
+  have clusters := (clusterSupportIndicator_ne_zero_iff _ _ hd positive parameters.Lambda parameters.Gamma
+    tau.1 initial).mp support
+  apply (Topological.clusterSupportIndicator_ne_zero_iff _ _ hd positive parameters.Lambda parameters.Gamma
+    tau.1 initial).mpr
+  intro cluster
+  exact actualTopologicalMoleculeEvent_of_footnoteEvent hd positive (clusters cluster)
 
 end
 

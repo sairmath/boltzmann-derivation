@@ -16,14 +16,15 @@ No product reduction, incidence law, flow equality, support equality or
 prescribed total dynamics is assumed. This is the geometric reduction
 producer on the actual selected AE representatives. No legacy total
 partial-dynamics realization appears; existing actual C/piece geometry and
-the new O-incidence construction are consumed. The complete mixed support
-is supplied here, while its output-operator consumer remains separate.
+the new O-incidence construction are consumed. The common mixed reduction now accepts body witnesses and body O times.
+The original stronger-event statements remain consumers below. The complete
+mixed support is supplied here; its output-operator consumer is separate.
 -/
 
 set_option autoImplicit false
 set_option warningAsError true
 
-namespace Boltzmann.HardSphere.Section5ActualAE
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
 
 open Classical MeasureTheory Boltzmann.Molecule
 open scoped NNReal
@@ -268,4 +269,86 @@ theorem ae_canonicalPaperSupport_associatedReduction
 
 end
 
+end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE
+
+open Classical MeasureTheory Boltzmann.Molecule
+open scoped NNReal
+noncomputable section
+
+variable {N ell : ℕ} (M : Definition57OneLayerMolecule ell)
+
+/-- The retained stronger-event interface consumes the body reduction. -/
+theorem ae_canonicalClusterProduct_associatedReduction
+    (globalDeletion : AllODeletedCMolecule M.molecule.data)
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line, M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) (htau : 0 < tau) :
+    let boundary := definition57ExactCanonicalCarrierBoundary_of_labels
+      M globalDeletion labelBounds labelInjective
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ witnesses : (cluster : Definition57ExactCluster M.molecule) →
+          ActualMoleculeWitness hd positive Lambda Gamma tau (boundary.clusters.molecule cluster) initial,
+        ∀ (indexing : Definition57ExactPaperOAtomIndexing M)
+          (times : PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing),
+          Definition57OverlapOrderEvent M times.overlapTime →
+          ∃ reduction : AssociatedTopologicalReduction M.molecule.data epsilon
+              (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial) tau,
+            (∀ edge : M.molecule.data.incidence.Edge,
+              (reduction.segmentPieceEquiv (M.molecule.data.incidence.maximalOvSegmentOf edge)).1.particle =
+                Identity.equivFin (M.molecule.data.incidence.lineOfEdge edge)) ∧
+            (∀ (cluster : Definition57ExactCluster M.molecule)
+              (atom : (boundary.clusters.molecule cluster).data.incidence.CollisionAtom),
+              reduction.events.eventTime ((boundary.clusters.realizes cluster).cAtomEquiv atom).1.1 =
+                (witnesses cluster).reduction.events.eventTime atom.1) ∧
+            (∀ atom : M.molecule.data.incidence.OverlapAtom,
+              reduction.events.eventTime atom.1 = times.overlapTime (M.oAtomEquiv atom)) := by
+  filter_upwards [Topological.ae_canonicalClusterProduct_associatedReduction M globalDeletion
+    labelBounds labelInjective hd positive Lambda Gamma tau htau] with initial good
+  intro witnesses indexing times ordered
+  exact good (fun cluster => (witnesses cluster).toTopological) indexing times.toTopological ordered
+
+/-- The retained literal stronger weight uses the common reduction. -/
+theorem ae_canonicalPaperSupport_associatedReduction
+    (globalDeletion : AllODeletedCMolecule M.molecule.data)
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line, M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : ℝ≥0) (htau : 0 < tau) :
+    let boundary := definition57ExactCanonicalCarrierBoundary_of_labels
+      M globalDeletion labelBounds labelInjective
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      ∀ indexing : Definition57ExactPaperOAtomIndexing M,
+        paperWeight M boundary hd positive Lambda Gamma tau initial indexing ≠ 0 →
+        ∃ reduction : AssociatedTopologicalReduction M.molecule.data epsilon
+            (physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial) tau,
+          ∀ edge : M.molecule.data.incidence.Edge,
+            (reduction.segmentPieceEquiv (M.molecule.data.incidence.maximalOvSegmentOf edge)).1.particle =
+              Identity.equivFin (M.molecule.data.incidence.lineOfEdge edge) := by
+  let boundary := definition57ExactCanonicalCarrierBoundary_of_labels
+    M globalDeletion labelBounds labelInjective
+  filter_upwards [ae_canonicalClusterProduct_associatedReduction M globalDeletion labelBounds
+    labelInjective hd positive Lambda Gamma tau htau] with initial reduced
+  intro indexing supported
+  have clusterSupport := paperWeight_ne_zero_clusterSupport M boundary hd positive Lambda Gamma tau
+    initial indexing supported
+  have clusters := (clusterSupportIndicator_ne_zero_iff M boundary hd positive Lambda Gamma tau initial).mp
+    clusterSupport
+  unfold paperWeight at supported
+  split at supported
+  next existsTimes =>
+    let times := Classical.choice existsTimes
+    have ordered : Definition57OverlapOrderEvent M times.overlapTime := by
+      by_contra noOrder
+      exact (mul_ne_zero_iff.mp supported).2
+        ((definition57PropositionIndicator_eq_zero_iff _).mpr noOrder)
+    obtain ⟨reduction, particles, _, _⟩ := reduced
+      (fun cluster => Classical.choice (clusters cluster)) indexing times ordered
+    exact ⟨reduction, particles⟩
+  next => exact (supported rfl).elim
+
+
+end
 end Boltzmann.HardSphere.Section5ActualAE
