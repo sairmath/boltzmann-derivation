@@ -241,3 +241,18 @@ single-[N]-marking partition. Replacing each restricted full-flow term with
 the component-product/noninteraction expression in Lemma 5.6, subsequent
 Penrose evaluation and paper-class averaging remain separate.
 [Exact actual flow, summation and remaining scope](CHAPTER5_ACTUAL_TRUNCATED_PARTITION_OPERATOR.md).
+
+## Chapter 5 actual component flow and original output fibers (2026-09-29)
+
+The actual causal full flow equals the actual disjoint component product
+on the whole closed observation interval under physical pair-union no-cross
+conditions. Genuine body component reductions supply a proved supported
+null-image law for the SAME product, including simultaneous component
+clocks. Together with the actual full-flow null-image and finite-fiber
+results, this gives equality and absolute summability of BOTH original raw
+operators on ONE output conull set before ALL densities. The support uses
+actual body reductions and pair-union no-cross events; ambient-body-event
+equivalence, the possible-overlap product, Penrose evaluation and later
+averaging remain separate. No total dynamics certificate or operator-law
+premise is supplied.
+[Exact support, reuse and remaining scope](CHAPTER5_ACTUAL_COMPONENT_OPERATOR.md).

@@ -5419,3 +5419,24 @@ Source SHA-256: `eda4a9e514a298019049275d92ff7190d6b3e9714fd59981d2188cb00656003
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTruncatedClassOperator` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedPartitionOperator.lean#L67)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_class_sum` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedPartitionOperator.lean#L84)
+
+## Section5ActualComponentFlow.lean
+
+Source SHA-256: `8dc6227bc0693d6e9f9b9be6f5fe3d7a776b3cf68f28b88420bb2d77f4d5beda`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.actualFullFlowMap` — [source](../Boltzmann/HardSphere/Section5ActualComponentFlow.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.componentPairNoCross` — [source](../Boltzmann/HardSphere/Section5ActualComponentFlow.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.componentConditions` — [source](../Boltzmann/HardSphere/Section5ActualComponentFlow.lean#L47)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_actualFullFlow_eq_componentProduct` — [source](../Boltzmann/HardSphere/Section5ActualComponentFlow.lean#L59)
+
+## Section5ActualComponentProductNullImage.lean
+
+Source SHA-256: `ee6e96ca1e4109f74ce5b845daaeaba3ac1d83c88484127391c6a018c8e07f73`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.volume_componentProduct_supported_image_eq_zero` — [source](../Boltzmann/HardSphere/Section5ActualComponentProductNullImage.lean#L157)
+
+## Section5ActualComponentOperator.lean
+
+Source SHA-256: `9a0fc4018149697008f6e0735ae99afbf1a73d151b9954a0ba3cf1261f142a7a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_actualFullOperator_eq_componentProduct` — [source](../Boltzmann/HardSphere/Section5ActualComponentOperator.lean#L61)
