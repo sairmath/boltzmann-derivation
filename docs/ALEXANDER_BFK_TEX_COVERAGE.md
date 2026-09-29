@@ -898,3 +898,14 @@ neutral off-component-support case. One original full-initial conull set
 precedes all permutations, components, windows and represented edges.
 Canonical source-component/index matching and actual Penrose product/output
 consumers remain separate. [Exact scope and reuse](CHAPTER5_ACTUAL_INTERACTION_RELABEL.md).
+
+## Chapter 5 actual canonical Penrose factors (2026-09-28)
+
+The original actual possible-overlap event and noninteraction factor now
+commute with the existing overlap-index relabeling on one full-initial
+conull set before all admissible ambient actions, full bases and windows.
+Canonical complete component equality and original edge readers are
+supplied; actual slot symmetry handles orientation reversal. No abstract
+factor family or factor-equality premise is inserted. Penrose ordered
+index-set/product and supported output-fiber connections remain distinct.
+[Exact scope and reuse](CHAPTER5_ACTUAL_PENROSE_FACTOR_RELABEL.md).

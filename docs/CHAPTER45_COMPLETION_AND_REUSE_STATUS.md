@@ -128,8 +128,11 @@ reasons to rebuild the actual construction.
    Footnote 7, uniformly over molecule presentations and widths; review is
    pending. The [actual interaction batch](CHAPTER5_ACTUAL_INTERACTION_RELABEL.md)
    supplies the genuine composed path, raw truncation guard and existential
-   edge interaction under arbitrary ambient relabeling. Canonical source
-   component/index matching, factor-product and supported-fiber connections,
+   edge interaction under arbitrary ambient relabeling. The
+   [actual canonical factor batch](CHAPTER5_ACTUAL_PENROSE_FACTOR_RELABEL.md)
+   supplies original canonical component/edge matching and actual possible-overlap
+   factor naturality, including orientation reversal. The appropriately ordered
+   Penrose index-set/product and supported-fiber connections,
    the actual (5.2) partition, full Penrose expansion and weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.

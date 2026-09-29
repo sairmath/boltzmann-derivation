@@ -42937,3 +42937,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Section5ActualAE.ae_composedUnionTrajectory_relabel
 #print axioms Boltzmann.HardSphere.Section5ActualAE.ae_exists_edgeInteraction_relabel
 #print axioms Boltzmann.HardSphere.Section5ActualAE.rawCausalGoverningValue_conjugate
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapInteraction_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapNoninteractionFactor_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.canonicalComponentMolecule_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.componentEdge_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.componentMolecule_relabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.composedUnionTrajectory_swap
+#print axioms Boltzmann.HardSphere.Section5ActualAE.exists_edgeInteraction_swap

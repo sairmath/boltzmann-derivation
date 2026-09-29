@@ -4982,3 +4982,25 @@ Source SHA-256: `984355abe6f2a0d71449db2ddd1a847412558250b5ad0f6498a9d5edb04dbe1
 Source SHA-256: `ae18d9608d566d8b6d3848598b0c2819549217e78e6249d74b8cbfaa3d52b2e4`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_exists_edgeInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionRelabel.lean#L84)
+
+## Section5ActualAECanonicalComponentRelabel.lean
+
+Source SHA-256: `18b9dcb0b49bcc2fd835270d8174a10944cf5ac62d68bd7e84aedfed47b35d18`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.canonicalComponentMolecule_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalComponentRelabel.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.componentMolecule_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalComponentRelabel.lean#L65)
+- `Boltzmann.HardSphere.Section5ActualAE.componentEdge_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAECanonicalComponentRelabel.lean#L90)
+
+## Section5ActualAEInteractionSwap.lean
+
+Source SHA-256: `9f1397f03eaf972a03db0abfd95dd7ab95da7ef5b6229bc1baf010d7ca4898b6`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.composedUnionTrajectory_swap` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionSwap.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.exists_edgeInteraction_swap` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionSwap.lean#L119)
+
+## Section5ActualAEPenroseFactorRelabel.lean
+
+Source SHA-256: `1bbecb4dd0ab999d5ca1518d91705cd77c55e9dce36007098f272e27641e34e6`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPenroseFactorRelabel.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapNoninteractionFactor_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPenroseFactorRelabel.lean#L120)
