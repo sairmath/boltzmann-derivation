@@ -61873,3 +61873,25 @@ broad error extension, outer averaging/marginalization and reverse whole-to-piec
 geometric support remain open. Chapter 5 is not closed. Chapters 6 and 7
 remain deferred.
 [Exact construction, reused results and remaining scope](CHAPTER5_FULL_REGULAR_COVERAGE.md).
+
+## Chapter 5 complete full error extension (2026-09-29)
+
+The existing finite Definition-5.11 error quotient and exact physical
+placement equivalence give finiteness of the complete full error retained
+domain. Each class now has its own actual geometric unsigned operator,
+complete chronological paper weight and actual dynamics on the literal
+complementary particle set. Physical naturality identifies every original
+actual-image majorant with that own operator. The actual error image embeds
+injectively in the broad full error quotient; nonnegative added terms and
+proved finiteness justify the bound over its whole domain.
+
+The combined actual truncated expansion now has the complete full regular
+outer sum and complete full error majorant, on one output conull set before
+all signed densities. The ORIGINAL actual error term is unchanged. This
+supersedes both previous outer actual-image restrictions on the full paper
+domain; it does not assert error-creation surjectivity.
+
+Still open: original nonroot averaging/multiplicities/marginalization and
+reverse (5.94) -> (5.92) -> (5.88) with its legitimate joint integral consumer.
+Chapter 5 is not closed. Chapters 6 and 7 remain deferred.
+[Exact own operators, reused finiteness and validation](CHAPTER5_FULL_ERROR_EXTENSION.md).
