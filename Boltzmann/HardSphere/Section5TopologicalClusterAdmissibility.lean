@@ -53,7 +53,7 @@ theorem actualWitness_bottomPhases_eq
 
 /-- ONE original physical-input AE set separates all original atom times
 of BOTH arbitrary actual reduction witnesses on a genuine disjoint pair. -/
-private theorem ae_disjointWitnesses_atom_times_ne
+theorem ae_disjointWitnesses_atom_times_ne
     {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     {tau : ℝ≥0} {Lambda Gamma : ℕ}
     (molecules : Definition53DisjointMoleculePair N ell)

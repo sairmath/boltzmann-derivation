@@ -61686,3 +61686,32 @@ component condition and the actual full-to-component flow identity on the
 whole CLOSED interval. The reverse BODY gluing, possible-overlap/Penrose
 factors and full ambient operator formula remain separate.
 [Exact forward implication and reuse](CHAPTER5_ACTUAL_COMPONENT_NOCROSS.md).
+
+## Chapter 5 actual ambient/component equivalence and raw operators (2026-09-29)
+
+For every exact Definition 5.5 family, the actual ambient BODY event is
+now equivalent almost everywhere to actual component BODY events and
+original pair-UNION no-cross conditions in both orientations. Reverse
+gluing constructs the original full associated reduction from actual
+component states; regular contacts, strict clocks, distinct event times,
+closed-history agreement and terminal continuity are derived. The SAME
+actual full raw operator on AMBIENT BODY support equals the actual partial
+component-product raw operator on component conditions on ONE output
+conull set before ALL densities; both absolute fiber sums are summable.
+The ordered-pair convention, partial-to-prescribed bridge, possible-overlap
+product, Penrose evaluation and paper averaging remain separate.
+[Construction, operator statement and exact remaining scope](CHAPTER5_ACTUAL_COMPONENT_GLUING.md).
+
+## Chapter 5 actual Lemma 5.6 and prescribed product (2026-09-29)
+
+Lemma 5.6 now has the original strict pair convention and complete actual
+BODY support equivalence. Equation (5.8) includes the final equality to the
+actual geometric prescribed component product, by reusing the existing
+body/geometric closed-history theorem. The SAME product has a proved global
+null-image law including exceptional extensions. Equation (5.7) consequently
+holds for all real densities supported in the original S on ONE output AE
+set, with both absolute raw fiber sums summable. The ambient BODY-masked
+operator identity is also proved. The separate edge noninteraction product,
+its original Penrose/averaging consumers, reverse (5.94), full (5.92) and
+whole-operator (5.88) remain. Chapter 5 is not declared complete.
+[Exact statements, formula checklist and reuse](CHAPTER5_ACTUAL_LEMMA56.md).

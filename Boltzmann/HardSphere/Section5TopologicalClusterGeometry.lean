@@ -280,49 +280,6 @@ theorem physicalClusterProductSegmentPieceEquiv_particle
 
 end
 noncomputable section
-private theorem ae_disjointWitnesses_atom_times_ne
-    {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
-    {tau : ℝ≥0} {Lambda Gamma : ℕ}
-    (molecules : Definition53DisjointMoleculePair N ell)
-    :
-    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
-      ∀ (firstWitness : ActualMoleculeWitness hd positive Lambda Gamma tau molecules.first initial)
-        (secondWitness : ActualMoleculeWitness hd positive Lambda Gamma tau molecules.second initial)
-        (firstAtom : molecules.first.data.incidence.Atom)
-        (secondAtom : molecules.second.data.incidence.Atom),
-        firstWitness.reduction.events.eventTime firstAtom ≠
-          secondWitness.reduction.events.eventTime secondAtom := by
-  let firstSchedule := molecules.first.wellFormed.parentAcyclic.definition73AtomLinearization
-  let secondSchedule := molecules.second.wellFormed.parentAcyclic.definition73AtomLinearization
-  let firstPresentations := molecules.first.wellFormed.definition73AtomBranchPresentationFamily
-  let secondPresentations := molecules.second.wellFormed.definition73AtomBranchPresentationFamily
-  let firstOrigin : ℝ := ((molecules.first.data.layers.bounds.ellLo : ℝ) - 1) * (tau : ℝ)
-  let secondOrigin : ℝ := ((molecules.second.data.layers.bounds.ellLo : ℝ) - 1) * (tau : ℝ)
-  have bottomGood := ae_definition73IndependentRegularStates_all_atom_times_ne
-    firstSchedule secondSchedule
-    molecules.first.wellFormed.linePathWellFormed
-    molecules.second.wellFormed.linePathWellFormed
-    firstPresentations secondPresentations (by omega : 0 < d) positive
-  have physicalGood := ae_definition53DisjointPhysicalInitialBottom_of_ae
-    molecules firstOrigin secondOrigin bottomGood
-  filter_upwards [physicalGood] with initial good
-  intro firstWitness secondWitness firstAtom secondAtom same
-  have firstBoundary := actualWitness_bottomPhases_eq hd positive firstWitness
-  have secondBoundary := actualWitness_bottomPhases_eq hd positive secondWitness
-  have different := good
-    (firstWitness.reduction.absoluteClockEdgePhase, firstWitness.reduction.absoluteClockAtomTimes)
-    (secondWitness.reduction.absoluteClockEdgePhase, secondWitness.reduction.absoluteClockAtomTimes)
-    firstBoundary secondBoundary
-    (firstWitness.reduction.absoluteClock_regularContact_of_isCMolecule
-      firstPresentations molecules.first.isCMolecule)
-    (secondWitness.reduction.absoluteClock_regularContact_of_isCMolecule
-      secondPresentations molecules.second.isCMolecule)
-    firstAtom secondAtom
-  apply different
-  simp only [AssociatedTopologicalReduction.absoluteClockAtomTimes,
-    AssociatedTopologicalReduction.realClockOrigin, molecules.first.lowestLayer_eq,
-    molecules.second.lowestLayer_eq, same]
-
 /-- One original full-input exceptional set works for ALL distinct actual
 clusters, arbitrary actual reduction witnesses and their original C-atoms. -/
 private theorem ae_cluster_atom_times_ne

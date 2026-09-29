@@ -25,7 +25,9 @@ noncomputable section
 variable {d N : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
   (Lambda Gamma : ℕ)
 
-private theorem fullFlow_null_image (query : ℝ≥0)
+/-- The actual full physical representative maps every input null set to
+a null set, including its fixed exceptional extension. -/
+theorem fullFlow_null_image (query : ℝ≥0)
     (bad : Set (Definition51FullConfiguration d N)) (badNull : volume bad = 0) :
     volume (actualFullFlowMap hd positive Lambda Gamma query '' bad) = 0 := by
   let chart := definition51FullConfigurationMeasurableEquiv d N
@@ -41,7 +43,8 @@ private theorem fullFlow_null_image (query : ℝ≥0)
   change _ = chart (chart.symm _)
   exact (chart.apply_symm_apply _).symm
 
-private theorem fullFlow_finite_fiber (query : ℝ≥0) (output : Definition51FullConfiguration d N) :
+/-- Every original raw fiber of the actual full physical flow is finite. -/
+theorem fullFlow_finite_fiber (query : ℝ≥0) (output : Definition51FullConfiguration d N) :
     {initial | actualFullFlowMap hd positive Lambda Gamma query initial = output}.Finite := by
   let chart := definition51FullConfigurationEquiv d N
   have finite := finite_fiber_alexanderModifiedFlow hd positive
