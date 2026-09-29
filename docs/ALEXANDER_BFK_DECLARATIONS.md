@@ -7718,3 +7718,77 @@ Source SHA-256: `7cf52266322a0b6b1d5007d884e7da0080c6a87c600e40be541c5bdb1ae5d0e
 
 - `Boltzmann.Molecule.section5AppendReductionHistoryGate_iff_originalAtoms` — [source](../Boltzmann/Molecule/Section5PairAtomHistoryGate.lean#L46)
 - `Boltzmann.Molecule.measurableSet_section5PairAtomHistoryGate` — [source](../Boltzmann/Molecule/Section5PairAtomHistoryGate.lean#L85)
+
+## ModifiedAEProductRawTransferIntegral.lean
+
+Source SHA-256: `5d1b2c629e7e76b3df55fa4fdb76b0a11cb8957b670b349b8b7382dba32fc536`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.rawFiber_product_transfer_integrable_and_integral_of_aemeasurable_of_finiteCollisions` — [source](../Boltzmann/HardSphere/ModifiedAEProductRawTransferIntegral.lean#L22)
+
+## Section5ActualProductTransferIntegral.lean
+
+Source SHA-256: `03aa08b5f4f01909b44ee733e6aa5dda73e46316da24774d8828a9848255ce90`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualComposedPartialFlow_eq_foldr` — [source](../Boltzmann/HardSphere/Section5ActualProductTransferIntegral.lean#L89)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualComposedPartialFlow_finite_fiber` — [source](../Boltzmann/HardSphere/Section5ActualProductTransferIntegral.lean#L140)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualComposedPartialFlow_null_image` — [source](../Boltzmann/HardSphere/Section5ActualProductTransferIntegral.lean#L146)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_actualComposedPartialOperator` — [source](../Boltzmann/HardSphere/Section5ActualProductTransferIntegral.lean#L162)
+
+## Section5ActualSectorInputL1.lean
+
+Source SHA-256: `dd86b7f640a3814d7d8e0d6d06c89471ef96ddc3248b83a0d4ff4ae1e932da93`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRetained_marginal_expansion_of_inputL1` — [source](../Boltzmann/HardSphere/Section5ActualSectorInputL1.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualSector_normalized_expansion_of_inputL1` — [source](../Boltzmann/HardSphere/Section5ActualSectorInputL1.lean#L49)
+
+## Section5ActualSubsetTransferIntegral.lean
+
+Source SHA-256: `42b7f76629ef47ede000fad4fce8fa4c24a410ad3654700da294343040b51cf2`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualSubsetProductCoordinates` — [source](../Boltzmann/HardSphere/Section5ActualSubsetTransferIntegral.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualSubsetProductCoordinates_measurePreserving` — [source](../Boltzmann/HardSphere/Section5ActualSubsetTransferIntegral.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualSubsetProductCoordinates_flow` — [source](../Boltzmann/HardSphere/Section5ActualSubsetTransferIntegral.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_actualSubsetOperator` — [source](../Boltzmann/HardSphere/Section5ActualSubsetTransferIntegral.lean#L67)
+
+## Section5ActualTruncatedProductTransfer.lean
+
+Source SHA-256: `8d14bcf42d7e64ce57a05c4e5c4a0bca2e25dc879f1d97d5bf8b298c14c66321`.
+
+- `Boltzmann.HardSphere.section5_actualTruncated_product_transfer_integrable_and_integral` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedProductTransfer.lean#L23)
+
+## Section5CanonicalDeletedBounds.lean
+
+Source SHA-256: `0d367d07e9c84f6981938f2fc375d1935897a1ddd65ea456b2be409cbf9935f4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalDeleted_componentCaps_of_exactBounds` — [source](../Boltzmann/HardSphere/Section5CanonicalDeletedBounds.lean#L40)
+
+## Section5CanonicalOutputIntegrability.lean
+
+Source SHA-256: `3e92a17f14a6f8fba440515595b4fbaaba45c1032589c19bcee95ef7f5c2b01a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalWeightedOperator_eq_actualProduct` — [source](../Boltzmann/HardSphere/Section5CanonicalOutputIntegrability.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalWeightedOperator` — [source](../Boltzmann/HardSphere/Section5CanonicalOutputIntegrability.lean#L82)
+
+## Section5FullErrorOutputIntegrability.lean
+
+Source SHA-256: `36b6fd20c21cfedcb2473856b005ff00b971f54b4911f17235d2b2a4ff11d89b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalPaperOperator` — [source](../Boltzmann/HardSphere/Section5FullErrorOutputIntegrability.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_fullErrorRetainedUnsignedOperator` — [source](../Boltzmann/HardSphere/Section5FullErrorOutputIntegrability.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_fullErrorRetainedComplementMajorant` — [source](../Boltzmann/HardSphere/Section5FullErrorOutputIntegrability.lean#L65)
+
+## Section5RetainedOutputIntegrability.lean
+
+Source SHA-256: `7ca58d80b406aac76a285c957e5c4839174c6d8061935998385d380e37546b8a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_retainedCanonicalOperator` — [source](../Boltzmann/HardSphere/Section5RetainedOutputIntegrability.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_retainedActualPenroseOperator` — [source](../Boltzmann/HardSphere/Section5RetainedOutputIntegrability.lean#L43)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualRetainedComplementRegularTerm` — [source](../Boltzmann/HardSphere/Section5RetainedOutputIntegrability.lean#L64)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_fullRegularRetainedComplementTerm` — [source](../Boltzmann/HardSphere/Section5RetainedOutputIntegrability.lean#L85)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_actualFullErrorSum_of_inputL1` — [source](../Boltzmann/HardSphere/Section5RetainedOutputIntegrability.lean#L94)
+
+## RawFiberPartitionProductTransferIntegral.lean
+
+Source SHA-256: `e4613a00c0badea3342def62c96b0502c6c1e1812f935ebff3718d0eb7a90a20`.
+
+- `Boltzmann.Molecule.rawFiber_product_transfer_integrable_and_integral_of_full_branchPartition` — [source](../Boltzmann/Molecule/RawFiberPartitionProductTransferIntegral.lean#L21)
