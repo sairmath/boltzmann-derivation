@@ -364,3 +364,7 @@ multiplicities, outer averaging and marginalization; reverse whole-to-piece
 (5.94) -> (5.92) -> (5.88) and its legitimate joint integral consumer.
 Chapter 5 is not closed; Chapters 6 and 7 remain deferred.
 [Exact scope, existing results reused and validation](CHAPTER5_NONROOT_OPERATOR_COVARIANCE.md).
+
+## Complete actual full quotient normalization (2026-09-29)
+
+The [full quotient normalization package](CHAPTER5_FULL_QUOTIENT_NORMALIZATION.md) proves normalization of the actual full regular retained term and full error majorant, including complete actual complementary dynamics, on one output conull set before all signed densities. The regular tail-normalization consumer obtains its graph order from the original Footnote-8 construction. Existing tagged creation retagging and full regular coverage are reused; no old accepted Lean source is changed. Nine new modules and 29 public declarations have scoped strict and standard-axiom verification, with 395 old source/object pins checked read-only. Placement multiplicities, outer averaging/marginalization, reverse whole-to-original-piece geometric support and its joint integral consumer remain open. This is not complete Chapter 5 closure; Chapters 6 and 7 remain deferred.
