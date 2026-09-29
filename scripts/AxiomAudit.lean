@@ -43457,3 +43457,5 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_tally_native_terminal_order
 #print axioms Boltzmann.HardSphere.q1217_actual_tally_prior_coordinates_fixed
 #print axioms Boltzmann.HardSphere.q1217_actual_tally_prior_measurable_parameters
+#print axioms Boltzmann.HardSphere.q1217_actual_cut_contact_iff
+#print axioms Boltzmann.HardSphere.q1217_actual_terminal_contact_iff
