@@ -43474,3 +43474,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_O_conditional_rest
 #print axioms Boltzmann.HardSphere.q1217_actual_native_O_rest_joint
 #print axioms Boltzmann.HardSphere.q1217_actual_native_O_rest_source
+#print axioms Boltzmann.HardSphere.q1217_actual_terminal_singleton_output_unique
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_conditional_state
+#print axioms Boltzmann.HardSphere.q1217_actual_singleton_conditional_joint
+#print axioms Boltzmann.HardSphere.q1217_actual_three_native_joint_source
