@@ -37,7 +37,8 @@ private theorem update_finite_fiber (M : Definition53OneLayerCMolecule N ell)
   apply chart.symm.injective
   exact atOutput.trans (chart.symm_apply_apply output).symm
 
-private theorem fold_finite_fiber (query : ℝ≥0) (indices : List (Fin k)) :
+/-- Every actual geometric subproduct has finite complete raw fibers. -/
+theorem fold_finite_fiber (query : ℝ≥0) (indices : List (Fin k)) :
     ∀ output : Definition51FullConfiguration d N,
       {initial | indices.foldr (fun index state => componentGeometricUpdate hd positive tau
         (family.componentAtFin index) query state) initial = output}.Finite := by

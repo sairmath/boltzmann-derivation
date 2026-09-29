@@ -63,12 +63,13 @@ private theorem different_absent {index owner : Fin k} (different : owner ≠ in
   intro other
   exact different (family.particleSubsets.index_unique other member)
 
-private def foldProduct (query : ℝ≥0) (indices : List (Fin k))
+/-- The existing actual geometric subproduct on an ordered component list. -/
+def foldProduct (query : ℝ≥0) (indices : List (Fin k))
     (initial : Definition51FullConfiguration d N) : Definition51FullConfiguration d N :=
   indices.foldr (fun index state => componentGeometricUpdate hd positive tau
     (family.componentAtFin index) query state) initial
 
-private theorem fold_outside (query : ℝ≥0) (indices : List (Fin k))
+theorem fold_outside (query : ℝ≥0) (indices : List (Fin k))
     (initial : Definition51FullConfiguration d N) (index : Fin k) (absent : index ∉ indices)
     (label : Definition46ParticleLabel N) (member : label ∈ (family.componentAtFin index).particleSet) :
     foldProduct hd positive tau family query indices initial label = initial label := by
@@ -83,7 +84,7 @@ private theorem fold_outside (query : ℝ≥0) (indices : List (Fin k))
         (different_absent family different label member)]
       exact ih absentTail
 
-private theorem fold_on (query : ℝ≥0) (indices : List (Fin k)) (distinct : indices.Nodup)
+theorem fold_on (query : ℝ≥0) (indices : List (Fin k)) (distinct : indices.Nodup)
     (initial : Definition51FullConfiguration d N) (index : Fin k) (present : index ∈ indices)
     (label : Definition46ParticleLabel N) (member : label ∈ (family.componentAtFin index).particleSet) :
     foldProduct hd positive tau family query indices initial label =

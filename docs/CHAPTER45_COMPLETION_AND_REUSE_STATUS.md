@@ -358,3 +358,21 @@ The chronological created-source connection, remaining paper averaging,
 reverse (5.94), full (5.92), whole-operator (5.88) and complete legitimate
 source integration remain separate. Chapter 5 remains open.
 [Formula checklist, exact scope and reuse](CHAPTER5_ACTUAL_PENROSE_OPERATOR.md).
+
+## Chapter 5 actual created-class and realized-pair expansion (2026-09-29)
+
+Actual chronological creation and supported physical uniqueness now connect
+the original forest expansion to the complete created-molecule sum. The
+original sign, all three paper factors (including O order), full AL product,
+and every raw preimage are retained. Source normalization and fixed-root
+transport identify the intrinsic free-ended created carrier with root labels
+[s]. Its existing physical split bijection gives a coefficient-one sum on
+the exact free-ended realized pair image, on ONE OUTPUT conull set before
+ALL real densities, with absolute summability. This proves the actual
+(5.25) expansion and the (5.26) reindexing on that exact image.
+The terms in (5.26) are still complete created-molecule operators. Independent
+retained/discarded factorization (5.28), any wider pair-carrier exhaustion,
+complement dynamics, non-root averaging/marginalization, reverse (5.94),
+full (5.92), and the remaining (5.88) integral consumer are not claimed.
+Chapter 5 remains open; Chapters 6 and 7 are deferred.
+[Exact endpoint and remaining producers](CHAPTER5_ACTUAL_CREATED_PAIR_EXPANSION.md).

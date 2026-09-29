@@ -28,7 +28,7 @@ def definition510OAtomBottomEdgePair (M : RawIncidence)
 
 /-- The lower-branch edge pair is independent of the chosen exhaustive
 bottom-port presentation. -/
-private theorem definition510OAtomBottomEdgePair_eq_pair (M : RawIncidence)
+theorem definition510OAtomBottomEdgePair_eq_pair (M : RawIncidence)
     (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.OAtom)
     (pair : M.BottomPortPair atom.1) :
     definition510OAtomBottomEdgePair M hbottom atom =
@@ -42,7 +42,7 @@ namespace OCreation
 
 /-- For a retained O-atom, applying the deletion edge map to its final
 lower-branch pair recovers the prior lower-branch pair exactly. -/
-private theorem map_oAtomBottomEdgePair_retainedOAtom
+theorem map_oAtomBottomEdgePair_retainedOAtom
     {source target : MoleculeData}
     (creation : OCreation source target)
     (atom : source.incidence.OAtom) :
@@ -151,7 +151,7 @@ private theorem map_oAtomBottomEdgePair_retainedOAtom
 
 /-- For the newly inserted O-atom, applying the deletion edge map to its
 final lower-branch pair gives precisely the two selected source edges. -/
-private theorem map_oAtomBottomEdgePair_insertedOAtom
+theorem map_oAtomBottomEdgePair_insertedOAtom
     {source target : MoleculeData}
     (creation : OCreation source target) :
     Sym2.map creation.edgeMap
@@ -318,7 +318,7 @@ namespace RawIncidenceIso
 
 /-- Exact incidence isomorphisms transport the literal unordered pair of
 lower O-atom branch edges. -/
-private theorem oAtomBottomEdgePair_map
+theorem oAtomBottomEdgePair_map
     {source target : RawIncidence}
     (iso : RawIncidenceIso source target)
     (hbottom : source.AtomsHaveTwoBottomPorts)
@@ -447,7 +447,7 @@ theorem AllODeletionIsoNormalFormWitness.edgeMap_natural
 
 /-- The complete reverse deletion edge map of a creation chain is
 definitionally its cumulative final-to-start edge map. -/
-private theorem LabeledOCreationChain.allODeletionEdgeMap_eq_edgeToStart
+theorem LabeledOCreationChain.allODeletionEdgeMap_eq_edgeToStart
     {start target : LabeledMolecule}
     (chain : LabeledOCreationChain start target)
     (start_isCMolecule : start.data.IsCMolecule) :

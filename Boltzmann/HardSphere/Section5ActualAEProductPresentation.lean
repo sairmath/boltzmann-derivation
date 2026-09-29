@@ -28,7 +28,8 @@ private theorem partial_value_congr
   subst second
   rfl
 
-private theorem product_reindex
+/-- Reindex an actual disjoint partial product by identical physical subsets. -/
+theorem product_reindex
     {d N k j : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (Lambda Gamma : ℕ) (first : Definition51DisjointParticleSubsets N k)
     (second : Definition51DisjointParticleSubsets N j) (indices : Fin k ≃ Fin j)

@@ -23,7 +23,8 @@ noncomputable section
 
 namespace Topological
 
-private theorem exists_interaction_contact_iso
+/-- Actual interaction and contact transport together through physical component isomorphisms. -/
+theorem exists_interaction_contact_iso
     {d N ell : ℕ} {hd : 2 ≤ d} {epsilon : ℝ} {positive : 0 < epsilon}
     {Lambda Gamma : ℕ} {tau : ℝ≥0} {initial : Definition51FullConfiguration d N}
     {source target : Definition53DisjointMoleculePair N ell}
@@ -77,7 +78,8 @@ private theorem contact_swap
       exact ⟨window, right, left, physical.mpr pre⟩
   exact same.trans (edgePrecollisionAt_context_iff swapped target secondEdge firstEdge time)
 
-private theorem exists_interaction_contact_swap
+/-- Actual interaction and contact are preserved by exchanging the two slots, at the same time. -/
+theorem exists_interaction_contact_swap
     {d N ell : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (Lambda Gamma : ℕ) (tau : ℝ≥0) (initial : Definition51FullConfiguration d N)
     (molecules : Definition53DisjointMoleculePair N ell)
@@ -161,6 +163,71 @@ private theorem exists_interaction_contact_swap
     obtain ⟨mapped, interaction'⟩ := events.mpr ⟨context, interaction⟩
     exact ⟨mapped, interaction', (contact_swap mapped context firstEdge secondEdge time).mpr contact⟩
 
+/-- The existing oriented docking argument works for any two exact
+boundaries whose induced ambient action is the identity. Its timed-event
+transport and both unordered orientations are shared by all consumers. -/
+theorem timedEvent_orientedDocking_iff
+    {N ell : ℕ} {firstM secondM : Definition57OneLayerMolecule ell}
+    (firstBoundary : Definition57ExactEquation510CarrierBoundary N ell firstM)
+    (secondBoundary : Definition57ExactEquation510CarrierBoundary N ell secondM)
+    (timed : (molecules : Definition53DisjointMoleculePair N ell) →
+      molecules.first.data.incidence.Edge → molecules.second.data.incidence.Edge → ℝ≥0 → Prop)
+    (transport : ∀ {source target : Definition53DisjointMoleculePair N ell}
+      (firstIso : MoleculeDataIso source.first.data target.first.data)
+      (_firstLabels : ∀ line, target.first.particleLabel (firstIso.incidenceIso.lineEquiv line) =
+        source.first.particleLabel line)
+      (secondIso : MoleculeDataIso source.second.data target.second.data)
+      (_secondLabels : ∀ line, target.second.particleLabel (secondIso.incidenceIso.lineEquiv line) =
+        source.second.particleLabel line)
+      (firstEdge : source.first.data.incidence.Edge) (secondEdge : source.second.data.incidence.Edge) (time : ℝ≥0),
+      timed source firstEdge secondEdge time ↔ timed target
+        (firstIso.incidenceIso.edgeEquiv firstEdge) (secondIso.incidenceIso.edgeEquiv secondEdge) time)
+    (swap : ∀ (molecules : Definition53DisjointMoleculePair N ell)
+      (firstEdge : molecules.first.data.incidence.Edge) (secondEdge : molecules.second.data.incidence.Edge) (time : ℝ≥0),
+      timed molecules firstEdge secondEdge time ↔
+        timed (definition53SwapDisjointMoleculePair molecules) secondEdge firstEdge time)
+    (relabeling : Definition57OrderPreservingNonrootRelabeling firstM.molecule secondM.molecule)
+    (pair : Definition57ExactJoinedClusterEdgePair firstM)
+    (docking : Definition57ExactEquation510OrientedJoinedPairDockingAt firstBoundary secondBoundary relabeling pair)
+    (ambientIdentity : definition57ExactEquation510InducedAmbientPermutation relabeling
+      firstBoundary.ambient secondBoundary.ambient = Equiv.refl (Definition46ParticleLabel N))
+    (time : ℝ≥0) :
+    let mapped := definition57ExactJoinedClusterEdgePairEquiv (source := firstM) (target := secondM)
+      relabeling.dataIso.incidenceIso pair
+    timed (joinedPairMolecules firstM firstBoundary pair)
+      (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time ↔
+    timed (joinedPairMolecules secondM secondBoundary mapped)
+      (secondBoundary.joinedPair mapped).firstEdge (secondBoundary.joinedPair mapped).secondEdge time := by
+  dsimp only
+  let mapped := definition57ExactJoinedClusterEdgePairEquiv (source := firstM) (target := secondM)
+    relabeling.dataIso.incidenceIso pair
+  let sourcePair := joinedPairMolecules firstM firstBoundary pair
+  let targetPair := joinedPairMolecules secondM secondBoundary mapped
+  cases docking with
+  | aligned docking =>
+    have firstLabels := docking.first_label_eq
+    have secondLabels := docking.second_label_eq
+    rw [ambientIdentity] at firstLabels secondLabels
+    have comparison := transport
+      (source := sourcePair) (target := targetPair) docking.firstIso firstLabels docking.secondIso secondLabels
+      (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time
+    apply comparison.trans
+    exact iff_of_eq (congrArg₂ (fun left right => timed targetPair left right time)
+      docking.firstEdge_eq.symm docking.secondEdge_eq.symm)
+  | swapped docking =>
+    have firstLabels := docking.sourceFirst_label_eq
+    have secondLabels := docking.sourceSecond_label_eq
+    rw [ambientIdentity] at firstLabels secondLabels
+    have comparison := transport
+      (source := sourcePair) (target := definition53SwapDisjointMoleculePair targetPair)
+      docking.sourceFirstIso firstLabels docking.sourceSecondIso secondLabels
+      (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time
+    apply comparison.trans
+    apply Iff.trans _ (swap targetPair
+      (secondBoundary.joinedPair mapped).firstEdge (secondBoundary.joinedPair mapped).secondEdge time).symm
+    exact iff_of_eq (congrArg₂ (fun left right => timed (definition53SwapDisjointMoleculePair targetPair) left right time)
+      docking.sourceFirstEdge_eq.symm docking.sourceSecondEdge_eq.symm)
+
 /-- Shared canonical docking, independent of the chosen genuine event family. -/
 private theorem physicalCreatedTimedEvent_presentation_iff
     {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
@@ -193,38 +260,13 @@ private theorem physicalCreatedTimedEvent_presentation_iff
       (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time ↔
     timed (joinedPairMolecules secondM secondBoundary mapped)
       (secondBoundary.joinedPair mapped).firstEdge (secondBoundary.joinedPair mapped).secondEdge time := by
-  dsimp only
-  let firstM := definition510Equation525PhysicalCreatedTargetOneLayerMolecule first
-  let secondM := definition510Equation525PhysicalCreatedTargetOneLayerMolecule second
-  let firstBoundary := (definition510PhysicalCreatedCanonicalCarrierBoundary first).toExactBoundary
-  let secondBoundary := (definition510PhysicalCreatedCanonicalCarrierBoundary second).toExactBoundary
-  let mapped := definition57ExactJoinedClusterEdgePairEquiv (source := firstM) (target := secondM) iso.dataIso.incidenceIso pair
-  let sourcePair := joinedPairMolecules firstM firstBoundary pair
-  let targetPair := joinedPairMolecules secondM secondBoundary mapped
-  cases physicalCreatedOrientedJoinedPairDocking iso pair with
-  | aligned docking =>
-    have firstLabels := docking.first_label_eq
-    have secondLabels := docking.second_label_eq
-    rw [physicalCreatedInducedPermutation_eq_refl iso] at firstLabels secondLabels
-    have comparison := transport
-      (source := sourcePair) (target := targetPair) docking.firstIso firstLabels docking.secondIso secondLabels
-      (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time
-    apply comparison.trans
-    exact iff_of_eq (congrArg₂ (fun left right => timed targetPair left right time)
-      docking.firstEdge_eq.symm docking.secondEdge_eq.symm)
-  | swapped docking =>
-    have firstLabels := docking.sourceFirst_label_eq
-    have secondLabels := docking.sourceSecond_label_eq
-    rw [physicalCreatedInducedPermutation_eq_refl iso] at firstLabels secondLabels
-    have comparison := transport
-      (source := sourcePair) (target := definition53SwapDisjointMoleculePair targetPair)
-      docking.sourceFirstIso firstLabels docking.sourceSecondIso secondLabels
-      (firstBoundary.joinedPair pair).firstEdge (firstBoundary.joinedPair pair).secondEdge time
-    apply comparison.trans
-    apply Iff.trans _ (swap targetPair
-      (secondBoundary.joinedPair mapped).firstEdge (secondBoundary.joinedPair mapped).secondEdge time).symm
-    exact iff_of_eq (congrArg₂ (fun left right => timed (definition53SwapDisjointMoleculePair targetPair) left right time)
-      docking.sourceFirstEdge_eq.symm docking.sourceSecondEdge_eq.symm)
+  exact timedEvent_orientedDocking_iff
+    (definition510PhysicalCreatedCanonicalCarrierBoundary first).toExactBoundary
+    (definition510PhysicalCreatedCanonicalCarrierBoundary second).toExactBoundary
+    timed transport swap
+    (Boltzmann.HardSphere.PhysicalLabeledMoleculeIso.toDefinition57OrderPreservingNonrootRelabeling iso)
+    pair (physicalCreatedOrientedJoinedPairDocking iso pair)
+    (physicalCreatedInducedPermutation_eq_refl iso) time
 
 
 /-- Every original joined-pair interaction with a specified genuine contact

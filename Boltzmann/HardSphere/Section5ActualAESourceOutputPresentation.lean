@@ -22,7 +22,7 @@ open scoped NNReal
 noncomputable section
 
 /-- Shared raw-preimage comparison after excluding both supported images. -/
-private theorem raw_fibers_eq_of_avoids_weight_disagreement
+theorem raw_fibers_eq_of_avoids_weight_disagreement
     {X : Type*} (firstProduct secondProduct : X → X) (firstWeight secondWeight : X → ℝ)
     (products : firstProduct = secondProduct) (output : X)
     (avoidsFirst : output ∉ firstProduct ''
