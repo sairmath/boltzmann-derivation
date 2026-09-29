@@ -270,3 +270,15 @@ canonical extraction. The reverse gluing, pair-union no-cross implication,
 possible-overlap/Penrose factors and full operator factorization remain
 separate; Chapter 5 is not marked complete.
 [Exact statements, reuse and remaining scope](CHAPTER5_ACTUAL_COMPONENT_RESTRICTION.md).
+
+## Chapter 5 ambient BODY implies actual component conditions (2026-09-29)
+
+The original ambient BODY event now implies the original pair-UNION
+no-cross event in both orientations on one physical INITIAL conull set.
+Existing exact component labels, actual nested-subset comparison, fixed
+endpoint nullity and the already proved two-jump collision lift are reused.
+Together with the fixed component restriction this supplies every original
+component condition and the actual full-to-component flow identity on the
+whole CLOSED interval. The reverse BODY gluing, possible-overlap/Penrose
+factors and full ambient operator formula remain separate.
+[Exact forward implication and reuse](CHAPTER5_ACTUAL_COMPONENT_NOCROSS.md).

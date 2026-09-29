@@ -5474,3 +5474,30 @@ Source SHA-256: `3a42cd670d900a9923d1dea2a9fa23777254a301cf82a7449b4927033277701
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_componentRestriction` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentEvent.lean#L30)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_components` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentEvent.lean#L104)
+
+## Section5ActualSubsystemCollision.lean
+
+Source SHA-256: `2c365772246a5af3054d93e98f065bde286344b09c3844e6aaf3d59e37f04b1d`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.lift_restricted_collision` — [source](../Boltzmann/HardSphere/Section5ActualSubsystemCollision.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.collision_of_actualSubsystem_finiteGate` — [source](../Boltzmann/HardSphere/Section5ActualSubsystemCollision.lean#L47)
+
+## Section5ActualSubsetCollision.lean
+
+Source SHA-256: `af8c52a37c77061787b606a809e46ca651ca10c2200d76a21fb9156b8de85ac1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_nestedSubset_collision_lifts_of_isolated` — [source](../Boltzmann/HardSphere/Section5ActualSubsetCollision.lean#L26)
+
+## Section5TopologicalComponentNoCross.lean
+
+Source SHA-256: `25496ba698986b8066bc14c52f5a1df26a8c989dea68166190e3390508ddb630`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.particleLabel_mem_exactComponent_iff` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentNoCross.lean#L27)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTopologicalMoleculeEvent_componentPairNoCross` — [source](../Boltzmann/HardSphere/Section5TopologicalComponentNoCross.lean#L56)
+
+## Section5TopologicalAmbientComponentFlow.lean
+
+Source SHA-256: `d8b0eb399d77a40dd3db418142627e5aaa7fe86109faf6acac593251954cf26f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_componentConditions_of_actualAmbientEvent` — [source](../Boltzmann/HardSphere/Section5TopologicalAmbientComponentFlow.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualAmbientFlow_eq_componentProduct` — [source](../Boltzmann/HardSphere/Section5TopologicalAmbientComponentFlow.lean#L42)

@@ -19,7 +19,10 @@ open Classical Boltzmann.Molecule
 open scoped NNReal
 noncomputable section
 
-private theorem lift_restricted_collision
+/-- The two actual local velocity jumps identify the same physical pair
+in the admissible ambient trajectory. This needs no subsystem dynamics
+assumption and is shared by the actual Chapter 5 consumers. -/
+theorem lift_restricted_collision
     {d N K : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d N}
     (admissible : AdmissibleTrajectory epsilon gamma) (embedding : Fin K ↪ Fin N)
     {time : ℝ≥0} {first second : Fin K} {normal : Velocity d}
