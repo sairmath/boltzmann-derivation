@@ -1,0 +1,9 @@
+# Explanation batch 980: Construct all bottom native kernels with every boundary gains
+
+The actual retained-bottom kernel comapped by the original scalar-one ALL-fixed chart is selected before tests. The SAME kernel has the full original fixed/state joint law and true EVERY-input Q L1, signed normalized and finite absolute lower-integral gain at original fixed F.bottom0/G.bottom1. Both F=C outgoing slots and F=O slot1, with arbitrary G kind, are covered. The literal retained-bottom joint source uses its existing Fintype.ofFinite convention; the same local instance aligns the native boundary volume exactly. Original common threshold, complete p+3 exponent, raw phases, signed clocks, original D and paper alternatives are unchanged. These explicit native factories do not identify independently prescribed physical conditional fibers or arbitrary actual ancestor/canonical recursive fixed-tail measures. Physical prior witness/support, spectator/full-rho payment and final12.11/general13.13/13.23/12.18within13/physicalReduction1 remain open. Strict target exit 0 seconds 25.857.
+
+Batches 977–980 use ONE isolated public audit tmp/AuditExplanation977980.lean: exit 0 seconds 19.493, all four public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+No new published dependency link was required in977–980. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
