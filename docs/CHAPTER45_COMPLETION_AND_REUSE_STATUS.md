@@ -121,18 +121,22 @@ reasons to rebuild the actual construction.
    also removes deletion and label-range inputs on its stated domain.
    The [actual partial relabel batch](CHAPTER5_ACTUAL_PARTIAL_RELABEL.md)
    supplies actual selected partial-flow covariance on one full-initial conull
-   set before all subsets, ambient permutations and times; its independent
-   review is pending. This does not instantiate the older total-certificate
+   set before all subsets, ambient permutations and times; it is published. This does not instantiate the older total-certificate
    interface. The [actual molecule-event batch](CHAPTER5_ACTUAL_MOLECULE_RELABEL.md)
    consumes that covariance for the full Definition 5.3 event, including
-   Footnote 7, uniformly over molecule presentations and widths; review is
-   pending. The [actual interaction batch](CHAPTER5_ACTUAL_INTERACTION_RELABEL.md)
+   Footnote 7, uniformly over molecule presentations and widths; it is published. The [actual interaction batch](CHAPTER5_ACTUAL_INTERACTION_RELABEL.md)
    supplies the genuine composed path, raw truncation guard and existential
    edge interaction under arbitrary ambient relabeling. The
    [actual canonical factor batch](CHAPTER5_ACTUAL_PENROSE_FACTOR_RELABEL.md)
    supplies original canonical component/edge matching and actual possible-overlap
-   factor naturality, including orientation reversal. The appropriately ordered
-   Penrose index-set/product and supported-fiber connections,
+   factor naturality, including orientation reversal. These four actual
+   relabel batches are independently accepted and published through C1238
+   at `60dd5d708054d01af3989e909cff85dfe594bb55`. The
+   [regular Penrose relabel batch](CHAPTER5_REGULAR_PENROSE_RELABEL.md)
+   constructs the actual relabeled selection forest, AL and AL-prime under
+   within-rooted-component label order, then proves both complete actual
+   products on one initial conull domain. A general retained-molecule
+   Footnote-8 adapter and supported output/raw-fiber connections,
    the actual (5.2) partition, full Penrose expansion and weighted consumers still require
    their own proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.

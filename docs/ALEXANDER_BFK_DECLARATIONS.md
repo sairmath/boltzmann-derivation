@@ -5004,3 +5004,37 @@ Source SHA-256: `1bbecb4dd0ab999d5ca1518d91705cd77c55e9dce36007098f272e27641e34e
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPenroseFactorRelabel.lean#L51)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_possibleOverlapNoninteractionFactor_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEPenroseFactorRelabel.lean#L120)
+
+## RootedPenroseComponentOrder.lean
+
+Source SHA-256: `2f1c3870bcd135c3fd69411eb09fb17effa1a01aa106a301112f24ae70a50b00`.
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_case1_eq_of_componentOrder` — [source](../Boltzmann/Combinatorics/RootedPenroseComponentOrder.lean#L102)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenSet_case1_eq_of_componentOrder` — [source](../Boltzmann/Combinatorics/RootedPenroseComponentOrder.lean#L133)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.penroseAllowedSet_case1_eq_of_componentOrder` — [source](../Boltzmann/Combinatorics/RootedPenroseComponentOrder.lean#L146)
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.penroseAllowedPrime_case1_eq_of_componentOrder` — [source](../Boltzmann/Combinatorics/RootedPenroseComponentOrder.lean#L155)
+
+## Section5PenroseRelabelOrder.lean
+
+Source SHA-256: `4dc16f2d209d2b5e632139288f35a61836ce1b33b5c6bf166acc138e1eb28562`.
+
+- `Boltzmann.HardSphere.Definition510RootedComponentLabelOrderPreserving` — [source](../Boltzmann/HardSphere/Section5PenroseRelabelOrder.lean#L28)
+- `Boltzmann.HardSphere.definition510PossibleOverlapRelabel_edges_of_componentOrder` — [source](../Boltzmann/HardSphere/Section5PenroseRelabelOrder.lean#L85)
+- `Boltzmann.HardSphere.definition510PossibleOverlapRelabel_lt_iff_of_componentOrder` — [source](../Boltzmann/HardSphere/Section5PenroseRelabelOrder.lean#L99)
+
+## Section5PenroseRegularRelabel.lean
+
+Source SHA-256: `1a653bcb67e0066ea54a2ce88db52365086f914bab4f69183c7f5d235f308d79`.
+
+- `Boltzmann.HardSphere.definition510RelabelRegularSelectionForest` — [source](../Boltzmann/HardSphere/Section5PenroseRegularRelabel.lean#L114)
+- `Boltzmann.HardSphere.definition510RelabelRegularSelectionForest_val` — [source](../Boltzmann/HardSphere/Section5PenroseRegularRelabel.lean#L125)
+- `Boltzmann.HardSphere.definition510RelabelRegularSelectionForest_small` — [source](../Boltzmann/HardSphere/Section5PenroseRegularRelabel.lean#L131)
+- `Boltzmann.HardSphere.definition510PenroseAllowedSet_relabel_regular` — [source](../Boltzmann/HardSphere/Section5PenroseRegularRelabel.lean#L141)
+- `Boltzmann.HardSphere.definition510PenroseAllowedPrime_relabel_regular` — [source](../Boltzmann/HardSphere/Section5PenroseRegularRelabel.lean#L173)
+
+## Section5ActualAEAllowedRelabel.lean
+
+Source SHA-256: `922c1ed39499aa8d307e1c3eaaa6e0329b77e3dbdc3135899ed933918dc6b0f4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_allowedNoninteractionMultiplier_relabel_regular` — [source](../Boltzmann/HardSphere/Section5ActualAEAllowedRelabel.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_allowedPrimeNoninteractionProduct_relabel_regular` — [source](../Boltzmann/HardSphere/Section5ActualAEAllowedRelabel.lean#L62)

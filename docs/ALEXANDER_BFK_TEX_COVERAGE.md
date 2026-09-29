@@ -909,3 +909,16 @@ supplied; actual slot symmetry handles orientation reversal. No abstract
 factor family or factor-equality premise is inserted. Penrose ordered
 index-set/product and supported output-fiber connections remain distinct.
 [Exact scope and reuse](CHAPTER5_ACTUAL_PENROSE_FACTOR_RELABEL.md).
+
+## Chapter 5 original regular Penrose relabeling (2026-09-28)
+
+The original Case-1 selection and four-clause forbidden set need only
+within-component edge comparisons. The actual physical overlap map
+preserves these comparisons under within-rooted-component particle-label
+order, with no global order requirement. The independently computed target
+selection range, AL and AL-prime are transported by proved equalities.
+These actual index sets consume the published actual canonical factors
+to prove both full original products on one uniform full-initial conull
+set. A general retained-molecule Footnote-8 adapter, common supported
+output/raw-fiber domains and complete operator identities remain separate.
+[Exact scope and reuse](CHAPTER5_REGULAR_PENROSE_RELABEL.md).
