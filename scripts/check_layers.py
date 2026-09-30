@@ -46,6 +46,14 @@ EXPLICIT_MODULE_RANK = {
     # Actual initial-data construction and its layer-state assembly consume Main.
     "Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant": 8,
     "Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation": 8,
+    "Boltzmann.HardSphere.Equation571InitialGainForest": 7,
+    "Boltzmann.HardSphere.Section5InitialGainForestWeight": 7,
+    "Boltzmann.HardSphere.Section5InitialGainForestIntegrable": 7,
+    "Boltzmann.HardSphere.Section5InitialGainLocalGraphBound": 7,
+    "Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound": 7,
+    "Boltzmann.HardSphere.Section5ActualInitialCumulantLocalSeries": 8,
+    "Boltzmann.HardSphere.Section5ActualInitialCumulantLocalGraph": 8,
+    "Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound": 8,
 }
 
 HARD_SPHERE_FOUNDATIONS = {

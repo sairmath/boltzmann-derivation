@@ -1,6 +1,6 @@
 # Current Chapters 1–7 completion and reuse status
 
-> **Current Chapter 5 boundary (2026-09-30).** The author-approved isolated-vertex correction is being connected to the actual initial cumulant and finite PAPER source recurrence. The shared actual gain data, exact regular predicate, single gain factor and native transport are proved; see [initial gain interfaces](CHAPTER5_INITIAL_GAIN_INTERFACES.md). The final corrected startup and common assembly remain open. The old singleton author question is resolved; no Chapter 5 closure is claimed.
+> **Current Chapter 5 boundary (2026-09-30).** The author-corrected genuine initial cumulant estimate is proved with coefficient one, including empty and singleton subsets; see the [actual initial gain bound](CHAPTER5_ACTUAL_INITIAL_GAIN_BOUND.md). The [error gain interfaces](CHAPTER5_INITIAL_GAIN_ERROR_INTERFACES.md) preserve the original exceptional top and transport each initial gain once through the native splice. The actual first PAPER startup, complete regular/error target consumers and final common assembly remain open. Independent integration acceptance is separate; no Chapter 5 closure is claimed.
 
 
 Updated 2026-09-30 from fixed author results and the coordinator's verified acceptance records. The leading chapter table and latest checkpoint give current status; older checkpoints below retain their historical scope. Scoped acceptance does not imply integration or publication. Historical proof receipts and literal-minus proofs are retained unchanged.
@@ -11,7 +11,7 @@ Updated 2026-09-30 from fixed author results and the coordinator's verified acce
 | 2 | Overview complete; no separate proof obligation is assigned here. | None within the chapter's overview scope. |
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
-| 5 | Existing actual layer, first-error and bounded recurrence results are retained; author-corrected initial gain data and native transport are proved. | Connect the corrected genuine initial cumulant producer, source injection and finite PAPER recurrence, then final common assembly. |
+| 5 | Existing actual layer and first-error results are retained. The genuine normalized initial cumulant now has the corrected coefficient-one forest bound, including isolated gains. | Complete the first PAPER startup and regular/error whole-source target consumers, then final common assembly. |
 | 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
@@ -767,3 +767,14 @@ kernel preserve the single gain factor and its actual bottom ends. The final
 initial estimate and its finite source recurrence are still being connected.
 No whole Chapter 5 closure or Chapter 6/7 progress is claimed. Historical
 no-isolated-vertex obstruction records below retain their earlier scope.
+
+## Actual initial gain estimate
+
+The [genuine initial producer](CHAPTER5_ACTUAL_INITIAL_GAIN_BOUND.md) keeps the
+original initial law and normalization and proves the corrected forest bound
+uniformly below the actual zero-layer cutoff. Fixed-tail Penrose cancellation
+and forest injection preserve coefficient one; only separated isolated vertices
+consume the existing coverage gain. The first PAPER startup and whole-source
+assembly are separate remaining consumers. This fixed increment contains eight
+new modules and no old source changes. Integration is not implied by author
+compilation or this status update.

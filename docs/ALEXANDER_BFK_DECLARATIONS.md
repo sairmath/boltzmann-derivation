@@ -9525,3 +9525,105 @@ Source SHA-256: `e8c0c046d5e0bfe56591d10c24dd01d897f2a41f0d0a9876db7057669247038
 - `Boltzmann.HardSphere.equation588CandidateInitialGainSet_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L55)
 - `Boltzmann.HardSphere.equation588CandidateInitialGainMolecule` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L88)
 - `Boltzmann.HardSphere.equation588CandidateInitialGainSet_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L97)
+
+## Equation571InitialGainForest.lean
+
+Source SHA-256: `da636230090154181dacd3698105476d32e91c01b74423192e844e547e62b32e`.
+
+- `Boltzmann.HardSphere.Equation571InitialGainForest` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L25)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.Edge` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L31)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.gainSet` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L35)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.mem_gainSet_iff` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L40)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.edge_not_isDiag` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L54)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofForest` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L69)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofForest_gainSet` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L73)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofPenrose` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L235)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofPenroseEdgeEquiv` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L240)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofPenroseEdgeEquiv_labelPair` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L244)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.ofPenrose_gainSet` — [source](../Boltzmann/HardSphere/Equation571InitialGainForest.lean#L250)
+
+## Section5InitialGainForestWeight.lean
+
+Source SHA-256: `815b67fd94c1aaafc68ce5203b6c4b55402f1539babaa15c6442cb8953003c77`.
+
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestWeight` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeight.lean#L25)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestInput` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeight.lean#L34)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestWeight_eq_rpow` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeight.lean#L44)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestInput_ofForest` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeight.lean#L61)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestWeight_ofPenrose` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeight.lean#L75)
+
+## Section5InitialGainForestIntegrable.lean
+
+Source SHA-256: `523b3bb3e61a7ce3d1801acf3be9179f07f661c93372d9946125ec416dcc14a4`.
+
+- `Boltzmann.HardSphere.Section5InitialGainForestWeight.initialGainForestInput_nonnegative_integrable` — [source](../Boltzmann/HardSphere/Section5InitialGainForestIntegrable.lean#L22)
+
+## Section5InitialGainLocalGraphBound.lean
+
+Source SHA-256: `f4bbfd63f07e14653e88004e5949d607be494157d017afbe0046d73304222776`.
+
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.hitPairs` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L100)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.hitCompletion` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L139)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.UnhitForest` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L245)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForest` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L258)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForest_pairs_subset` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L265)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForest_gainSet_subset` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L272)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForest_gainSet_independent` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L285)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForest_injective` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L309)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.SupportedGainForest` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L333)
+- `Boltzmann.HardSphere.Section5InitialGainLocalGraphBound.completeUnhitForestEmbedding` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalGraphBound.lean#L340)
+
+## Section5InitialGainLocalPenroseBound.lean
+
+Source SHA-256: `6c3c91944d760cfefddd980f7effb98c0a01ba8b4921971971d44258048343c3`.
+
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.initialGraphSupport` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L35)
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.initialGraphGainSet` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L39)
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.localSubsetPolynomial` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L44)
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.localFullSupportSignedSum` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L50)
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.localFullSupportSignedSum_abs_le_unhitCount` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L313)
+- `Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound.localFullSupportSignedSum_abs_le_supportedCount` — [source](../Boltzmann/HardSphere/Section5InitialGainLocalPenroseBound.lean#L371)
+
+## Section5ActualInitialCumulantLocalSeries.lean
+
+Source SHA-256: `b35eaf3ebd9acb9c9c0ab209015441f94b1542440f910ce09b8a87e77d9afdd4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialCumulantLocalKernel` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalSeries.lean#L253)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualInitialCumulant_eq_localSeries` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalSeries.lean#L263)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialCumulantLocalPolynomial` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalSeries.lean#L409)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialCumulantLocalKernel_eq_polynomial` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalSeries.lean#L419)
+
+## Section5ActualInitialCumulantLocalGraph.lean
+
+Source SHA-256: `d48e762e9efab0e9531b5f6a31a8d934c7e9d3c61452c99689cd23629c23b1d8`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialHeadCloseEdges` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialTailHitLabels` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialPhysicalGraph_support` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L65)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.localSubsetPolynomial_eq_signedFullSupport` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L245)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialCumulantLocalPolynomial_eq_physicalSubsetPolynomial` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L382)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualInitialCumulantLocalPolynomial_eq_signedGraph` — [source](../Boltzmann/HardSphere/Section5ActualInitialCumulantLocalGraph.lean#L402)
+
+## Section5ActualInitialGainCumulantBound.lean
+
+Source SHA-256: `0885d26f7c6469e5f550b35d1466277db823e5ed1821171eb380398439a59bf5`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_pos_ae_actualInitialCumulant_le_initialGainForestSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5ActualInitialGainCumulantBound.lean#L375)
+
+## InitialGainErrorRepresentative.lean
+
+Source SHA-256: `e515d9911f09f899cdb0fa1cb53db6526b5f77c03c22e97ceaca91ed82311e0d`.
+
+- `Boltzmann.Molecule.InitialGainMolecule.ExactIsFErrorRepresentative` — [source](../Boltzmann/Molecule/InitialGainErrorRepresentative.lean#L20)
+- `Boltzmann.Molecule.InitialGainMolecule.ExactIsFErrorRepresentativeBounded` — [source](../Boltzmann/Molecule/InitialGainErrorRepresentative.lean#L38)
+- `Boltzmann.Molecule.InitialGainMolecule.ofMolecule_exactIsFErrorRepresentative` — [source](../Boltzmann/Molecule/InitialGainErrorRepresentative.lean#L44)
+- `Boltzmann.Molecule.InitialGainMolecule.ofMolecule_exactIsFErrorRepresentativeBounded` — [source](../Boltzmann/Molecule/InitialGainErrorRepresentative.lean#L51)
+
+## Section5InitialGainStructuralGluing.lean
+
+Source SHA-256: `819d6e0460ce9f1227c6297ae043e5142e6c0d1a65953b163aaf788a89294e64`.
+
+- `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainSet` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L26)
+- `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainSet_card` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L48)
+- `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainMolecule` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L54)
+- `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainSet_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L61)
