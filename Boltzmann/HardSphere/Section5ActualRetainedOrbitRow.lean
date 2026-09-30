@@ -764,3 +764,90 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
 end
 
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+
+open Classical MeasureTheory Boltzmann.Molecule
+open scoped BigOperators
+
+noncomputable section
+
+variable {parameters : Definition57Parameters} {ell s : ℕ}
+  {choice : Definition514Equation561IndependentClassChoice parameters ell (Finset.Icc 1 s)}
+  (realization : Definition514Equation561IndependentRHSRealization
+    (definition514Equation561IndependentRHSOfClassChoice choice))
+
+/-- The retained root conull set is chosen before ALL single-component
+functions. This is the actual quantifier order needed to substitute their
+phase-dependent values at the other original roots. The finite retained
+row and original class exceptional sets are independent of those values. -/
+theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
+    (two : 2 ≤ parameters.Lambda)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (fA : PhasePoint d → ℝ) (cumulant : Definition514RelabelingCoherentCumulant d)
+    :
+    ∀ᵐ z : Definition514RootLabelConfiguration d realization.retainedRepresentative.rootLabels ∂volume,
+      ∀ singleTerm : (root : Definition514Equation561DiscardedRoot choice) →
+          Definition514Equation561RealizedComponentPermutation (ordered realization) (some root) → ℝ,
+      actualRetainedAllocatedOrbitAverage realization two hd positive tau fA cumulant singleTerm z =
+        if (reconstruction realization).ambient.molecule.1.data.IsFull ∧
+            (reconstruction realization).ambient.molecule.1.data.incidence.linkCount = 0 then
+          actualEligibleMarkedClassOrbitScalar (retainedClassAtOriginalRoots realization)
+            two hd positive tau fA cumulant z *
+            ∏ root : Definition514Equation561DiscardedRoot choice,
+              (∑ sigma, singleTerm root sigma) /
+                ((definition514Equation561RealizedMarkedComponent (ordered realization) (some root)
+                  ).molecule.1.data.layers.nonrootLineNumber.factorial : ℝ)
+        else 0 := by
+  by_cases supported : (reconstruction realization).ambient.molecule.1.data.IsFull ∧
+      (reconstruction realization).ambient.molecule.1.data.incidence.linkCount = 0
+  · let retainedSupport := retained_supported realization supported.1 supported.2
+    have terms := ae_all_iff.mpr (fun permutation :
+        NonrootLinePermutation (reconstruction realization).ambient.molecule.1 =>
+      ae_actualRetainedTerm_eq (actualRetainedAllocatedOrbitRow realization permutation two
+        supported.1 supported.2) retainedSupport hd positive tau fA cumulant)
+    have classReadback := ae_actualEligibleMarkedClassOrbitScalar_readback
+      (retainedClassAtOriginalRoots realization) realization.retainedRepresentative.marked
+      realization.retainedClass_eq realization.retainedQualified two hd positive tau fA cumulant
+    filter_upwards [terms, classReadback] with z termEqual classEqual
+    intro singleTerm
+    unfold actualRetainedAllocatedOrbitAverage
+    rw [dif_pos supported, if_pos supported, classEqual]
+    let term : (part : Definition514Equation561Component choice) →
+        Definition514Equation561RealizedComponentPermutation (ordered realization) part → ℝ :=
+      fun part => match part with
+        | none => fun sigma => independentRetainedTerm realization two retainedSupport
+            hd positive tau fA cumulant sigma z
+        | some root => singleTerm root
+    have reindex := section5Equation561ActualNonconstantOrbitAverage (ordered realization) term
+    have numerator :
+        (∑ permutation : NonrootLinePermutation (reconstruction realization).ambient.molecule.1,
+          actualRetainedTerm (actualRetainedAllocatedOrbitRow realization permutation two
+            supported.1 supported.2) hd positive tau fA cumulant z *
+            ∏ root, singleTerm root ((definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+              (reconstruction realization) permutation).2 (some root))) =
+        ∑ permutation : NonrootLinePermutation (reconstruction realization).ambient.molecule.1,
+          ∏ part, term part ((definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+            (reconstruction realization) permutation).2 part) := by
+      apply Finset.sum_congr rfl
+      intro permutation _
+      rw [termEqual permutation, Fintype.prod_option]; rfl
+    rw [numerator]
+    erw [reindex, Fintype.prod_option]
+    have retainedAverage :
+        (∑ sigma, term none sigma) /
+            ((definition514Equation561RealizedMarkedComponent (ordered realization) none
+              ).molecule.1.data.layers.nonrootLineNumber.factorial : ℝ) =
+          actualMarkedRepresentativeOrbitScalar realization.retainedRepresentative.marked
+            realization.retainedQualified two hd positive tau fA cumulant z := by
+      unfold actualMarkedRepresentativeOrbitScalar
+      rw [dif_pos retainedSupport]
+      rfl
+    exact congrArg₂ (fun a b : ℝ => a * b) retainedAverage rfl
+  · exact Filter.Eventually.of_forall (fun _ _ => by
+      rw [actualRetainedAllocatedOrbitAverage, dif_neg supported, if_neg supported])
+
+
+end
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological

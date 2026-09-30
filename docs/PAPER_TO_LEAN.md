@@ -62171,3 +62171,51 @@ injection with coefficient one. A thin terminal-cut reader reuses its
 existing proof. The original class aggregate, raw cumulant root law,
 initial-forest attachment and final native error synthesis remain open.
 Chapters 3 and 4 remain closed; this is not a Chapter 5 closure claim.
+
+## Original marked-class native bound and retained-root quantifiers
+
+The [scoped increment](CHAPTER5_ACTUAL_CLASS_NATIVE_BOUND.md) bounds the
+unchanged marked-class orbit and raw cumulant by their actual native PAPER
+one-step row, with all classes, permutations and coefficient one retained.
+A necessary retained-row append places the root conull set before every
+single-term function. Complete (5.61), raw cumulant covariance, initial
+forest attachment and final error synthesis remain open. The recorded
+(5.71) singleton and (5.79) raw-locality boundaries remain explicit.
+This is not a Chapter 5 closure claim.
+
+## Actual component products, regular root symmetry and initial forests
+
+The [scoped increment](CHAPTER5_ACTUAL_COMPONENT_SYMMETRY_AND_FOREST.md)
+connects the complete actual single/root-product orbits, the original
+regular graph aggregate and root covariance, the actual regular correlation
+class-sum symmetry, and literal initial-forest attachment with its original
+qualifications. Complete (5.61), prior-residual covariance and raw-cumulant
+coherent packaging, attached dynamics/source injection, and the final
+native-history error estimate remain open. The recorded (5.71) singleton
+and (5.79) raw-locality boundaries remain explicit. This is not a Chapter 5
+closure claim; Chapters 3 and 4 remain closed, with no Chapter 6 or 7 work.
+
+## Complete actual Equation (5.61) and literal initial-forest sources
+
+The [scoped increment](CHAPTER5_ACTUAL_EQUATION561_AND_INITIAL_FOREST.md)
+connects the complete actual regular class product sum to the unchanged raw
+next cumulant and next one-particle factor, retaining both proved support-zero
+branches and every original factorial. It also proves the actual fully
+retained graph gate, attached first-piece dynamics, and regular/error source
+injections with coefficient one; error marks retain ALL previous subsets.
+Actual tensor-class covariance and raw-cumulant coherent packaging, complete
+native-history/final-error synthesis, and the recorded initial per-H0 forest
+boundary remain open. This does not close Chapter 5 or start Chapters 6 or 7.
+
+## Original native tensor sectors and joint geometric history
+
+The [scoped increment](CHAPTER5_ACTUAL_NATIVE_TENSOR_AND_HISTORY.md) proves
+the original particle-count-filtered regular aggregate and normalized
+sector-sum root covariance, the actual complete coherent tensor input's
+symmetry and genuine L1, its literal marked-input/chart readback, and the
+complete joint native PAPER history's geometric integral majorant.
+Actual tensor operator/class-product substitution, positive-root carrier
+normalization, raw-cumulant proper-subset AE and coherent packaging,
+whole-history structural coordinates and final original error synthesis
+remain open. The recorded initial (5.71)/(5.79) boundaries remain.
+Chapter 5 is not declared closed; Chapters 3/4 stay closed and 6/7 are not started.

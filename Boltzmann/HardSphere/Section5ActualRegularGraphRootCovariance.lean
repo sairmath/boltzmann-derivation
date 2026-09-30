@@ -342,3 +342,47 @@ theorem ae_actualRegularPenroseGraphOperator_relabel :
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+
+/-- The original root-component vertex reader, needed by the gate that every
+base cluster is retained. It is the same graph transport as the regular gate. -/
+theorem actualRegularGraphRelabel_rootVertices
+    {N ell s : ℕ} {sigma : Equiv.Perm ℕ}
+    (base : Definition55FullOneLayerCMolecule N ell)
+    (admissible : Definition537AmbientNormalizationPermutation N 0 sigma)
+    (s_le_N : s ≤ N) (roots : Equiv.Perm (Definition510Root s))
+    (rootMap : ∀ root, sigma root.1 = (roots root).1)
+    (G : Finset (Definition510PossibleOverlap base)) (root : Definition510Root s) :
+    (definition510RootedTruncatedPenroseData
+      (definition537RelabelFullOneLayerCMolecule admissible base) s_le_N).rootComponentVertices
+        (actualRegularGraphRelabelEquiv base admissible G) (roots root) =
+      (definition510RootedTruncatedPenroseData base s_le_N).rootComponentVertices G root :=
+  rootVertices_relabel base admissible s_le_N roots rootMap G root
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+
+open Boltzmann.Molecule
+open scoped NNReal
+
+/-- The original complete component flow commutes with ambient relabeling.
+This reader is used by the all-retained regular graph operator. -/
+theorem actualRegularComponentProduct_relabel
+    {N ell : ℕ} {sigma : Equiv.Perm ℕ}
+    (base : Definition55FullOneLayerCMolecule N ell)
+    (admissible : Definition537AmbientNormalizationPermutation N 0 sigma)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (tau : PositiveLayerWidth) (query : ℝ≥0)
+    (initial : Definition51FullConfiguration d N) :
+    componentGeometricProductFlow hd positive tau
+        (definition55CanonicalIndexedComponentFamily base) query
+        (fun label => initial (admissible.toParticleLabelPerm label)) =
+      fun label => componentGeometricProductFlow hd positive tau
+        (definition55CanonicalIndexedComponentFamily
+          (definition537RelabelFullOneLayerCMolecule admissible base)) query initial
+        (admissible.toParticleLabelPerm label) :=
+  product_relabel base admissible hd positive tau query initial
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological
