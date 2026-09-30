@@ -1462,3 +1462,15 @@ The [actual AE symmetry and grand-canonical expansion package](CHAPTER5_ACTUAL_A
 ## Chapter 5 complete actual complementary T removal (2026-09-30)
 
 [Exact scope and remaining steps](CHAPTER5_ACTUAL_COMPLEMENT_REMOVAL.md): literal dual-subset and native molecule charts now connect actual conditional T mass with the retained marginal theorem. Complementary T disappears from every original full regular term and broad full error majorant, leaving the original input marginal under the same complete native chronological/Penrose operator. Actual forward null images justify all exceptional-input replacements. Cross-ambient operator identification, the original correlation/nonconstant orbit-average endpoint, and reverse (5.94)--(5.92)--(5.88) remain open. No accepted Lean source is changed or recompiled; Chapter 5 is not yet closed, and Chapters 6/7 remain deferred.
+
+## Actual original factors across containing particle sectors
+
+The [actual ambient-factor batch](CHAPTER5_ACTUAL_AMBIENT_FACTORS.md) uses genuine actual molecule histories to compare original timed interactions across containing particle sectors. It preserves the complete BODY, all original O clocks and their order, and every potential AL-prime factor. Fubini gives native chronological-weight equality without choosing a prescribed generic source section. Specialization keeps the original full signed retained multiplier, and the original complementary-T marginal uses that same fixed-sector native operator on the input marginal. All earlier fixed proofs are reused unchanged.
+
+Chapter 5 remains open at the original particle-number/correlation identification and whole nonconstant orbit average in (5.34)--(5.39), including any necessary comparison of independently chosen retained presentations, and the reverse (5.94)--(5.92)--(5.88) connection. Chapters 3 and 4 stay closed; no Chapter 6 or 7 work is included.
+
+## Actual native retained correlation series (NEW255--260)
+
+The original normalized complementary actual T and unchanged previous density now give the literal original appended-sector marginal. Genuine native finite fibers and original input factorial tails identify both complete native operator series with the original correlation, retaining the exact epsilon factor. Native L1 contraction and the pre-nonroot integral-series boundary are proved from original full contraction and input tails. See [scope and reuse](CHAPTER5_ACTUAL_NATIVE_SERIES.md).
+
+The whole nonconstant orbit average and nonroot-integrated main-formula assembly remain open, including necessary comparison of independently selected retained presentations. The reverse (5.94) to (5.92) to (5.88) whole-to-piece connection remains open. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain deferred.

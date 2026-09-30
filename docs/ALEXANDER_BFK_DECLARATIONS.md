@@ -7984,3 +7984,98 @@ Source SHA-256: `b56f78cb31625ca000d2c5e3bc3e312aeb355a907ad1bb4dfec66d78fff331b
 Source SHA-256: `a02194f58b5f25e14b92c1fa7ff9d3f3c3276a2bc147e4fe05198ce16b30b211`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularRetainedTerm_complementIntegral` — [source](../Boltzmann/HardSphere/Section5FullRegularComplementIntegral.lean#L22)
+
+## Section5ActualInteractionAmbientChart.lean
+
+Source SHA-256: `c537efc7f0d57d42122c5be7d91a57fa3e72555f972a5810c429ff9fd418a0f4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_pairDataIso_timedInteraction_allInputs` — [source](../Boltzmann/HardSphere/Section5ActualInteractionAmbientChart.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_pairDataIso_interaction_allInputs` — [source](../Boltzmann/HardSphere/Section5ActualInteractionAmbientChart.lean#L62)
+
+## Section5ActualTimedInteractionChart.lean
+
+Source SHA-256: `9b85ecd20595b7a3dd9484017d5b4b75d58eacfa6c22ae60835599d5350dde96`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_interaction_contact_dataIso` — [source](../Boltzmann/HardSphere/Section5ActualTimedInteractionChart.lean#L116)
+
+## Section5CanonicalAmbientAllowedFactors.lean
+
+Source SHA-256: `9205ca5975026ff3cebf368004b7b5c208ec0a4ce587dbef64b9a07838ebf2ee`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalAmbient_ownedInteraction_allInputs` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientAllowedFactors.lean#L50)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalAmbient_allowedProduct_allInputs` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientAllowedFactors.lean#L90)
+
+## Section5CanonicalAmbientEvents.lean
+
+Source SHA-256: `65a2df61ae131c380dea32587796d2d6d0b26a92ecfa2f37abf46723feaa244f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalAmbient_body_allInputs` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientEvents.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalAmbient_timedPair_allInputs` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientEvents.lean#L65)
+
+## Section5CanonicalAmbientPaperWeight.lean
+
+Source SHA-256: `d85fa9b0f1b01188187d6860141ee29fda186fb14352d376b5f6d771d5cad980`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalAmbient_paperEvent_allInputs` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientPaperWeight.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalNativePaperWeight_readback` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientPaperWeight.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalNativePaperWeight_ambient_eq` — [source](../Boltzmann/HardSphere/Section5CanonicalAmbientPaperWeight.lean#L106)
+
+## Section5PairComposedChart.lean
+
+Source SHA-256: `b029d7c4f797139977d11c57da75683b6b61f1eaa039db1fc3f0d754509a94d2`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.pairDataIsoUnionIndex_edgeParticlePair` — [source](../Boltzmann/HardSphere/Section5PairComposedChart.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.composedUnionTrajectory_dataIso` — [source](../Boltzmann/HardSphere/Section5PairComposedChart.lean#L60)
+
+## Section5RetainedAmbientPenroseWeight.lean
+
+Source SHA-256: `a30d7052d116a7d660470a62bfe41569ae70c01ad84a69fb230aebc5530fdbbe`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedNativeAmbientPenroseWeight` — [source](../Boltzmann/HardSphere/Section5RetainedAmbientPenroseWeight.lean#L65)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedNativePenroseWeight_ambient_eq` — [source](../Boltzmann/HardSphere/Section5RetainedAmbientPenroseWeight.lean#L114)
+
+## Section5RetainedFixedAmbientIntegral.lean
+
+Source SHA-256: `09622fc82806b11d88a8ff70ab5ae39f5b47ac140f5fac30e813b53bbd989f22`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedComplementOperator_fixedAmbientIntegral` — [source](../Boltzmann/HardSphere/Section5RetainedFixedAmbientIntegral.lean#L64)
+
+## Section5ActualCorrelationRescaling.lean
+
+Source SHA-256: `ad49c45548b249a60bd9c6be108a9d4c5fe4312f7ad4997f3d68947e003b9c5c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRegularCorrelationSeries_rescaled` — [source](../Boltzmann/HardSphere/Section5ActualCorrelationRescaling.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPaperMajorantCorrelationSeries_rescaled` — [source](../Boltzmann/HardSphere/Section5ActualCorrelationRescaling.lean#L60)
+
+## Section5ActualNormalizedComplementIntegral.lean
+
+Source SHA-256: `dd07f03f1a2b201f85db13e99ee8505b0be94a18e6aaabe8fb195bcc86179e9e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualNormalizedComplement_integral` — [source](../Boltzmann/HardSphere/Section5ActualNormalizedComplementIntegral.lean#L32)
+
+## Section5ActualPreviousNormalizedTail.lean
+
+Source SHA-256: `d0b285baee271bf9c283ec6b7121675656abcb0db206e50d7e6df5374c05caa1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPreviousNormalizedComplement_integral` — [source](../Boltzmann/HardSphere/Section5ActualPreviousNormalizedTail.lean#L49)
+
+## Section5RetainedActualCorrelationSeries.lean
+
+Source SHA-256: `fa11c2b5dd37cfd4a68469d6f299064851e61309aa04fbef196693f882424f73`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedOperator_actualCorrelationSeries` — [source](../Boltzmann/HardSphere/Section5RetainedActualCorrelationSeries.lean#L103)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_paperMajorant_actualCorrelationSeries` — [source](../Boltzmann/HardSphere/Section5RetainedActualCorrelationSeries.lean#L134)
+
+## Section5RetainedNativeContraction.lean
+
+Source SHA-256: `285b068da44fa062ad4be6de32131bd213940a831f5e2cbb12fbb7151d45bf95`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedNativeOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L89)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalNativePaperOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L121)
+
+## Section5RetainedNativeSeriesBoundary.lean
+
+Source SHA-256: `1a6ff66333dcbd53d35223854c05d47eb781add68f3e1dce35f17c0e79447513`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRetainedNativeSeries_boundary` — [source](../Boltzmann/HardSphere/Section5RetainedNativeSeriesBoundary.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualPaperNativeSeries_boundary` — [source](../Boltzmann/HardSphere/Section5RetainedNativeSeriesBoundary.lean#L79)
