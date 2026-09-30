@@ -8262,3 +8262,23 @@ Source SHA-256: `be10be18af0e1e1282f2886462ddd1b81b71fa47ab2b1317f51f842f0cd7074
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.original_shifted_finite_series` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L24)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRegularCorrelationClassTerm` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L72)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRegularClassSeries_eq_correlation` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L89)
+
+## Section5GeometricOperatorProductBound.lean
+
+Source SHA-256: `e83c2d3538b5d75a039f666084b9b187f1a59ec64707cdb5282e3d4d2af97df4`.
+
+- `Boltzmann.HardSphere.Section5GeometricOperatorProductBound.geometricUnsignedOperator_mono` — [source](../Boltzmann/HardSphere/Section5GeometricOperatorProductBound.lean#L21)
+- `Boltzmann.HardSphere.Section5GeometricOperatorProductBound.ae_geometricOperatorProduct_le_whole` — [source](../Boltzmann/HardSphere/Section5GeometricOperatorProductBound.lean#L39)
+
+## Section5GeometricProductMajorantIntegral.lean
+
+Source SHA-256: `8d05b66cab7f5cd63cc5fbed5e6ba2f6b8d508b88eafb2241898205240680ac5`.
+
+- `Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral.ae_root_geometricOperatorProduct_lintegral_le_whole` — [source](../Boltzmann/HardSphere/Section5GeometricProductMajorantIntegral.lean#L37)
+- `Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral.ae_root_geometricBirthProduct_lintegral_le_absoluteQ` — [source](../Boltzmann/HardSphere/Section5GeometricProductMajorantIntegral.lean#L91)
+
+## Section5GeometricLiteralForestMajorant.lean
+
+Source SHA-256: `3bb928b3459c4123ebd371bfaa19332cc1912327d93dadfb830f26d793c6e06c`.
+
+- `Boltzmann.HardSphere.Section5GeometricLiteralForestMajorant.geometricSourcePiece_literalForest_positive_majorant` — [source](../Boltzmann/HardSphere/Section5GeometricLiteralForestMajorant.lean#L30)

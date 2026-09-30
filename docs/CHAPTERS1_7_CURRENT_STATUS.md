@@ -450,3 +450,11 @@ The full normalized-class particle sums must now be substituted into the actual 
 The [actual main-formula package](CHAPTER5_ACTUAL_MAIN_FORMULA.md) identifies both original complete normalized class particle sums with their explicit full native correlation orbits, retaining the whole nonconstant permutation sum, both original factorials, epsilon scaling and absent/nonfull zero branches. The original truncated term is exactly the next actual ordered iterate. Substituting these proved identities into the original grand-canonical expansion gives the actual next-layer correlation formula with the SAME original error and its complete absolute correlation majorant. All convergence comes from the existing actual initial-law and factorial L1 producers. Three new modules pass strict checks; accepted sources remain unchanged.
 
 The reverse whole-to-original-piece support and joint integral connection (5.94) to (5.92) to (5.88) remains. Existing all-root-integrability interfaces are not silently instantiated by AE-root results. This is not complete Chapter 5 closure; Chapters 3/4 stay closed and 6/7 remain deferred.
+
+## Chapter 5 geometric majorant continuation
+
+The [one-sided geometric majorant](CHAPTER5_GEOMETRIC_MAJORANT.md) removes reverse (5.92) equality from the necessary route to the final nonnegative error bound. Its actual root marginal ends at the original geometric absolute-Q integral. Recursive-kernel integration, finite source-sum consumption and exceptional-terminal forward geometry remain. Chapters 3/4 stay closed and 6/7 remain deferred.
+
+### Chapter 5 literal forest majorant bridge
+
+The [literal forest and volume bridge](CHAPTER5_GEOMETRIC_MAJORANT.md#literal-forest-and-product-volume-bridge) reuses the original structural nonroot coordinate equivalence and initial-link identity to supply literal L, all source epsilon factors and product volumes to the actual geometric majorant. The original weighted recursive-kernel connection and exceptional terminal forward variant remain open; no Chapter 5 closure or Chapter 6/7 progress is asserted.
