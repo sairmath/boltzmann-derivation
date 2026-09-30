@@ -2,6 +2,7 @@ import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
 import Boltzmann.HardSphere.Section5MarkedActualCorrelationProductStep
 import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
 import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
+import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
 
 /-!
 # The original regular correlation orbit consumes the previous marked expansion
@@ -310,6 +311,73 @@ theorem ae_actualRegularCorrelationClassTerm_markedExpansion
   · filter_upwards [] with head
     simp only [actualRegularCorrelationClassTerm, actualRegularClassMarkedProducts,
       actualRegularClassPropagatedResidual, dif_neg present, zero_add]
+
+private theorem orbitOwner_labelSet (anchor : RegularAnchor cls)
+    (full : anchor.representative.1.data.IsFull)
+    (permutation : NonrootLinePermutation anchor.representative.1) :
+    (orbitOwner two cls anchor full permutation).1.labels.labelSet =
+      (anchor.representative.1.relabelByNonrootPermutation permutation).labels.labelSet := by
+  obtain ⟨physical⟩ := (regularAnchorFullSectorClass_native cls le_rfl anchor full permutation
+    (definition537Definition511FParticleCount cls - s) le_rfl two).1
+  exact ((ownerIso (orbitSplit two cls anchor full permutation)
+    (orbitSmall two cls anchor full permutation) (orbitRoots two cls anchor full permutation)).symm.trans
+      physical).labelSet_eq.symm
+
+private def anchorMarksEquiv (anchor : RegularAnchor cls)
+    (full : anchor.representative.1.data.IsFull)
+    (permutation : NonrootLinePermutation anchor.representative.1) :
+    {H : Finset ℕ // H ∈ anchor.representative.1.labels.labelSet.powerset} ≃
+      Marks (orbitSplit two cls anchor full permutation) (orbitSmall two cls anchor full permutation) :=
+  (Equiv.subtypeEquivRight (fun _ => Finset.mem_powerset)).trans
+    ((Section5ErrorMarkedPermutationAverage.marksEquiv anchor.representative.1.labels
+      (anchor.representative.1.relabelByNonrootPermutation permutation).labels).trans
+      (Equiv.subtypeEquivRight (fun _ => by
+        rw [Finset.mem_powerset, orbitOwner_labelSet two cls anchor full permutation]
+        exact Iff.rfl)))
+
+/-- One fixed previous-label subset of the original anchor, transported through
+every original permutation to its actual owner. The component integrals and
+the inverse nonroot factorial are exactly those of the original class term. -/
+def actualRegularAnchorMarkedOrbitProducts
+    (anchor : RegularAnchor cls) (full : anchor.representative.1.data.IsFull)
+    (H : {H : Finset ℕ // H ∈ anchor.representative.1.labels.labelSet.powerset})
+    (fA : PhasePoint d → ℝ) (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+    (head : Configuration d s) : ℝ :=
+  definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) *
+    ∑ permutation : NonrootLinePermutation anchor.representative.1,
+      componentProduct (orbitSplit two cls anchor full permutation) (orbitSmall two cls anchor full permutation)
+        (orbitRoots two cls anchor full permutation) hd positive tau fA cumulant
+        (anchorMarksEquiv two cls anchor full permutation H) head
+
+/-- Reindex all marks before the outer marked-class equivalence. This is an
+exact rearrangement of the original nonconstant permutation terms, with the
+same absent-anchor and nonfull branches and no assumption on individual rows. -/
+theorem actualRegularClassMarkedProducts_eq_markedOrbitSum
+    (fA : PhasePoint d → ℝ) (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+    (head : Configuration d s) :
+    actualRegularClassMarkedProducts two hd positive tau cls fA cumulant head =
+      if present : Nonempty (RegularAnchor cls) then
+        let anchor := Classical.choice present
+        if full : anchor.representative.1.data.IsFull then
+          ∑ H : {H : Finset ℕ // H ∈ anchor.representative.1.labels.labelSet.powerset},
+            actualRegularAnchorMarkedOrbitProducts two hd positive tau cls anchor full H fA cumulant head
+        else 0
+      else 0 := by
+  by_cases present : Nonempty (RegularAnchor cls)
+  · let anchor := Classical.choice present
+    by_cases full : anchor.representative.1.data.IsFull
+    · have fullChoice : (Classical.choice present).representative.1.data.IsFull := full
+      simp only [actualRegularClassMarkedProducts, dif_pos present, dif_pos fullChoice]
+      simp only [actualRegularAnchorMarkedOrbitProducts, ← Finset.mul_sum]
+      apply congrArg (fun value : ℝ =>
+        definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) * value)
+      rw [Finset.sum_comm]
+      apply Finset.sum_congr rfl
+      intro permutation _
+      exact (Equiv.sum_comp (anchorMarksEquiv two cls anchor full permutation) _).symm
+    · have notFullChoice : ¬ (Classical.choice present).representative.1.data.IsFull := full
+      simp only [actualRegularClassMarkedProducts, dif_pos present, dif_neg notFullChoice]
+  · simp only [actualRegularClassMarkedProducts, dif_neg present]
 
 end ClassOrbit
 

@@ -434,6 +434,21 @@ theorem ae_actualEligibleMarkedClassOrbitScalar_readback
   exact ae_actualMarkedRepresentativeOrbitScalar_eq_of_iso markedIso qualified
     (qualifiedRepresentative_spec retained).2 two hd positive tau fA cumulant
 
+/-- The actual presentation used by each literal term of the original complete
+orbit average. This exposes the existing construction without choosing a new
+representative or changing any term of the average. -/
+def actualMarkedRepresentativeOrbitPresentation
+    (marked : Definition514MarkedExactFAtRoot parameters ell Q)
+    (qualified : Definition514RootDescendsIntoLabels marked.molecule.1 marked.previousLabels)
+    (two : 2 ≤ parameters.Lambda)
+    (supported : marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0)
+    (permutation : NonrootLinePermutation
+      (definition514QNormalizedMarkedExactFAtRoot marked).molecule.1) :
+    ActualMarkedScalarPresentation
+      (definition514MarkedRelabelByNonrootPermutation
+        (definition514QNormalizedMarkedExactFAtRoot marked) permutation) two :=
+  orbitPresentation marked qualified two supported permutation
+
 end
 
 end Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,0 +1,13 @@
+# Explanation batch 1088: quantitative original-tree diameter comparison
+
+Consumer: equation (14.22) in P14.5 for the same input as the actual P14.4 tree series, then positive-layer P6.1 and Theorem 1.
+
+The existing original surface-position theorem supplies a displacement at most n*abs(epsilon), with identical velocities, clocks and flux. When this displacement is at most one, continuous lattice envelopes of the ACTUAL input and its TRUE spatial derivative dominate all needed nearby values. Their ordinary Bol norms cost a finite dimension-only lattice multiplicity. No continuity of the derivative is assumed: continuity of its envelope follows from summability of the original Bol cells.
+
+The mean-value theorem produces the input difference. Finite product telescoping then gives the original source difference as n*abs(epsilon) times a sum of original ZERO-radius tree sources, each with one derivative envelope and all remaining density envelopes. Both original sources are proved integrable before subtraction. The existing zero-tree Bol estimate applies to these continuous, measurable, finite-norm envelopes.
+
+A common finite input/derivative bound R produces the explicit real prefactor n*epsilon*K^n*(n+1)*Q^(n+1). The original tree proves its n+1 bottom inputs. The factors n*(n+1)<=4^n and Q^(n+1)<=max(1,Q)^(2n), together with epsilon<=sqrt(epsilon), give sqrt(epsilon)*(C*sqrt(tau))^n. The displayed C depends only on d,T,beta,R. The already proved positive normalized retained-integral identity transports this bound back to the literal retained kernel and original D_t, including the paper's final free-transport shift.
+
+Validation: all nine targets PASS in 19.917, 16.733, 18.124, 18.049, 19.973, 18.413, 17.815, 17.270 and 18.019 seconds. The fourteen-declaration isolated audit PASS in 16.528 seconds, with only propext, Classical.choice and Quot.sound. No proof holes, added axioms or budget overrides occur in the nine sources. Strict pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false, default budgets and one compiler throughout. Failed logs are preserved before repairs; unchanged successful targets are not repeated.
+
+The next consumer must supply R and differentiability from the SAME full-horizon q and n*epsilon<=1 from the actual real Lambda cutoff, then remove the final-time clock cutoff using the original whole D. Drafts for those connections remain outside this batch. Finite leading-class summation, physical IN (14.2), remaining P6.1 estimates and Chapter15 are still open. Chapters12–13 remain closed in their agreed scope; no general13.13/nonfull extension, agent, task or heartbeat is introduced.

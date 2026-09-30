@@ -162,5 +162,17 @@ theorem errorClassPrefixChoice_eq_of_wholeIso
   cases same
   rfl
 
+/-- Read the actual terminal piece from a full structural source. This is
+the existing cut argument, also needed when the exceptional layer is the
+first layer and therefore has no positive regular prefix. -/
+def full_terminalPiece_labeledIso {H : Finset ℕ}
+    (source target : Section15StructuralSequence parameters ell H)
+    (sourceFull : ∀ piece, (source.pieces piece).1.data.IsFull)
+    (targetFull : ∀ piece, (target.pieces piece).1.data.IsFull)
+    (globalIso : LabeledMoleculeIso source.terminalAnchoredCandidate target.terminalAnchoredCandidate) :
+    LabeledMoleculeIso (source.pieces (equation587TerminalPositiveLayer ell)).1
+      (target.pieces (equation587TerminalPositiveLayer ell)).1 :=
+  terminalIso source target sourceFull targetFull globalIso
+
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalClassPrefixFaithfulness

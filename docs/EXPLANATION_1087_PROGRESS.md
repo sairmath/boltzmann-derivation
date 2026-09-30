@@ -1,0 +1,15 @@
+# Explanation batch 1087: original-source representative and uniform paper layers
+
+Consumer: the actual P14.4 series/solution identity, then P14.5, positive-layer P6.1 and Theorem 1.
+
+The tree convergence and weighted comparison conditions are supplied by explicit square-root-time bounds. The choices c=1, b0=b/2 and C=2M give the existing actual identity from a common ordinary finite norm bound, tau<=min(1,b/2), tree ratio<=1/2 and the displayed single square-root comparison coefficient<1.
+
+For ONE specified finite classical representative, the input is literally its slice at previous*tau. Its original-beta Bol bound supplies both the finite input norm at the previous paper weight and the pointwise Gaussian bound. Existing time translation and candidate Duhamel integrability produce the shifted mild record. The interval-subtype joint measurable density is composed with a clipped time coordinate solely for the ambient measurable interface, with equality to the actual density proved throughout the physical layer. No outside dynamics or alternative representative is selected.
+
+Continuity of both numerical time coefficients at zero supplies one positive time window. An Archimedean layer threshold then ensures all time inequalities and beta<=40L whenever L*tau<=T. This threshold depends only on d,T,beta,M, before the input, diameter and layer index. It therefore applies to the actual paper choice tau=t/L for every target t<=T.
+
+Finally the original-source FullHorizonGenuineRepresentative theorem is called ONCE after selecting the numerical threshold from its original fixed density coefficient. The same q retains its finite classical equation, interval joint measurability, spatial continuity, spatial-AE equality, original-beta density/true-gradient bounds and everywhere genuine spatial differentiability. Its actual original tree series equals q on EVERY permitted layer. This supplies the explicit interface boundaries left by1086.
+
+Validation: all four targets PASS in 28.724, 25.337, 23.000 and 21.219 seconds; the four-declaration isolated audit PASS in 28.627 seconds with only propext, Classical.choice and Quot.sound. The old-radius import failure is preserved. Necessary exact published dependencies were synchronized separately at 2d48f51aec640e7944942c59534f1793e267d7d1 from fixed main 8b50ab054408fa04986eb671133fadaee47eb044: 46 byte-identical changed sources, all 79 affected imported nodes strictly rebuilt. All checks retain pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false, default budgets and one compiler. The layer checker reports seven preexisting missing imports in old Section12 files, verified against the parent baseline in tmp/1087_LAYER_CHECK_BASELINE.json; no new layer violation is introduced.
+
+The quantitative diameter comparison14.22, physical14.2 alignment and remaining positive-layer P6.1 estimates are still open, followed by Chapter15. No general13.13/nonfull expansion, new integral backend, agent,task or heartbeat is introduced.

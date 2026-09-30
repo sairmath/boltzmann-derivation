@@ -62120,3 +62120,54 @@ The original nonconstant component sums, E_H induction, actual nested
 integration, exceptional weighted reindexing and final root-AE error bound
 still require their consumers. This advances necessary Theorem 1 inputs
 without declaring Chapter 5 closed or starting Chapters 6 and 7.
+
+## Actual component averages and original error inputs (2026-09-30)
+
+The [actual component and error-integral batch](CHAPTER5_ACTUAL_COMPONENT_AND_ERROR_INTEGRALS.md)
+adds the complete original T-class scalar and derived L1, original eligible
+marked scalar L1, and the actual next-layer factor and raw cumulant sums.
+The original regular mark/permutation double sum is reindexed exactly,
+keeping its inverse factorial and zero branches. The error-side additions
+retain all marks, the original residual and the original exceptional source
+carrier; native marked-history and initial-forest input L1 justify the
+required integral operations. Complete coherent positive rows have the
+original factorial coefficient one, with infinite positive integrals allowed.
+
+These are necessary inputs to Theorem 1, not a claim that Chapter 5 is closed.
+The original anchor-to-assembly readback, complete aggregate cross-root
+naturality and empty value for the next coherent E_H, actual weighted error
+readback and final recurrence still require proof. Already accepted results
+are reused; only necessary new sources and append-only old declarations are
+checked. Chapters 3 and 4 remain closed, and this batch starts no work on
+Chapters 6 or 7.
+
+## Actual retained rows and original error-class bound
+
+See [the scoped increment](CHAPTER5_ACTUAL_RETAINED_ROW_AND_ERROR_BOUND.md)
+for the genuine retained allocation row, original filtered Penrose graph
+sum, complete error-class marked bound with the same residual, and unique
+original empty marked class. These are necessary consumers of the
+Theorem 1 recurrence. Actual anchor/single-component substitution,
+cross-root and empty-integral laws, the complete weighted source history,
+and the final error estimate remain open. Chapter 5 is not declared closed.
+
+## Actual graph root covariance and empty-cumulant value
+
+The [scoped increment](CHAPTER5_ACTUAL_GRAPH_ROOT_AND_ANCHOR.md) proves
+actual filtered graph-operator covariance under arbitrary root permutations,
+the original marked anchor-to-assembly orbit and input readers, and the
+unchanged raw empty cumulant value one AE. Original class/aggregate and
+component-integral consumers, the cross-root raw cumulant induction, and
+the full native source error synthesis remain open. This is not a Chapter 5
+closure statement.
+
+## Actual product average and complete native PAPER history
+
+The [scoped increment](CHAPTER5_ACTUAL_PRODUCT_AND_PAPER_HISTORY.md)
+connects the original anchor product average, genuine full native PAPER
+history L1 and nested-integral readback, the signed marked marginal bound
+by the same PAPER kernel, and the original first-layer error source
+injection with coefficient one. A thin terminal-cut reader reuses its
+existing proof. The original class aggregate, raw cumulant root law,
+initial-forest attachment and final native error synthesis remain open.
+Chapters 3 and 4 remain closed; this is not a Chapter 5 closure claim.
