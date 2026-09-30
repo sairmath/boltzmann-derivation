@@ -8155,3 +8155,87 @@ Source SHA-256: `a15dde0f0140cfd1b2c2dc43de05b9fcb98fb08ce7cb3958bfa53c1b4c4b3fd
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPaperNonrootIntegral_congr` — [source](../Boltzmann/HardSphere/Section5FullRetainedRootMarginal.lean#L44)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularRetainedTerm_rootMarginal` — [source](../Boltzmann/HardSphere/Section5FullRetainedRootMarginal.lean#L71)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorRetainedMajorant_rootMarginal` — [source](../Boltzmann/HardSphere/Section5FullRetainedRootMarginal.lean#L105)
+
+## Section5ActualMarginalFiniteCoordinates.lean
+
+Source SHA-256: `f6de5c3e5abbfd2b37b0488af7e5adeca80960c6e45f6d011f344fd16e5f738f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPreviousMarginal_finiteEquiv` — [source](../Boltzmann/HardSphere/Section5ActualMarginalFiniteCoordinates.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualSignedCorrelation_finiteEquiv` — [source](../Boltzmann/HardSphere/Section5ActualMarginalFiniteCoordinates.lean#L36)
+
+## Section5CrossSectorPlacementOrbits.lean
+
+Source SHA-256: `5762f8d8857bcfa346788f4f306af9e4c36adb3cc72ead11488264c2bba01861`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalRetained_labels_of_normalizedTail` — [source](../Boltzmann/HardSphere/Section5CrossSectorPlacementOrbits.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularNormalizedAnchors_orbitCorrespondence` — [source](../Boltzmann/HardSphere/Section5CrossSectorPlacementOrbits.lean#L38)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.errorNormalizedAnchors_orbitCorrespondence` — [source](../Boltzmann/HardSphere/Section5CrossSectorPlacementOrbits.lean#L66)
+
+## Section5NativeActualMarginalPhysical.lean
+
+Source SHA-256: `5b76e0db3411da65d8f921d4a34e0b82523a97f26b2e500fccb53fc85f44e388`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedNativeActualMarginal_physical` — [source](../Boltzmann/HardSphere/Section5NativeActualMarginalPhysical.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_paperNativeActualMarginal_physical` — [source](../Boltzmann/HardSphere/Section5NativeActualMarginalPhysical.lean#L74)
+
+## Section5NativeRootIntegralPhysical.lean
+
+Source SHA-256: `5ceecfae868aefb70117b4625b25790812f9d9df048b246e71efc41983982d7b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPaperNonrootIntegral_physical` — [source](../Boltzmann/HardSphere/Section5NativeRootIntegralPhysical.lean#L20)
+
+## Section5NormalizedAnchorSectors.lean
+
+Source SHA-256: `a4bd0ff542db9f3058f2d861c3515c392b04b6b83738bc5f3b59355329ed6876`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularNormalizedAnchor_inSector` — [source](../Boltzmann/HardSphere/Section5NormalizedAnchorSectors.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.errorNormalizedAnchor_inSector` — [source](../Boltzmann/HardSphere/Section5NormalizedAnchorSectors.lean#L53)
+
+## Section5RetainedRepresentativePhysical.lean
+
+Source SHA-256: `a959384cd1a4c119b41ce4aa387d85fd95cf55ddee8a1dbb0005e3b73ef95e93`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullRegularRetained_physicalIso_of_representative` — [source](../Boltzmann/HardSphere/Section5RetainedRepresentativePhysical.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.fullErrorRetained_physicalIso_of_representative` — [source](../Boltzmann/HardSphere/Section5RetainedRepresentativePhysical.lean#L40)
+
+## Section5CoherentCorrelationSeries.lean
+
+Source SHA-256: `2817e30cbbd493bcdde5cea57aa232e5fc91d296af6f26e8a70eae08dfd3e462`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_coherentFullRegularSeries_eq_correlation` — [source](../Boltzmann/HardSphere/Section5CoherentCorrelationSeries.lean#L43)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_coherentFullErrorSeries_eq_correlation` — [source](../Boltzmann/HardSphere/Section5CoherentCorrelationSeries.lean#L89)
+
+## Section5CoherentErrorTailRow.lean
+
+Source SHA-256: `aafdc9c10a9f70cd94f1f996aa517d24bea6d3667e2f52477006c3f525ac3e32`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_coherentFullErrorTail_eq_fixedNativeRow` — [source](../Boltzmann/HardSphere/Section5CoherentErrorTailRow.lean#L24)
+
+## Section5CoherentFullPlacementFamily.lean
+
+Source SHA-256: `352f24bfbe19c4538854198319c1be8b5288c7f0f4d806d8a04563ce3b7b5556`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularAnchorFullSectorClass` — [source](../Boltzmann/HardSphere/Section5CoherentFullPlacementFamily.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.regularAnchorFullSectorClass_native` — [source](../Boltzmann/HardSphere/Section5CoherentFullPlacementFamily.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.errorAnchorFullSectorClass` — [source](../Boltzmann/HardSphere/Section5CoherentFullPlacementFamily.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.errorAnchorFullSectorClass_native` — [source](../Boltzmann/HardSphere/Section5CoherentFullPlacementFamily.lean#L77)
+
+## Section5CoherentNormalizedSector.lean
+
+Source SHA-256: `515cbff650b22b3898db06ba565f0fc16b3c99d2cb38c815ca60eb42f81a1fd7`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullRegularSectorTerm_coherent` — [source](../Boltzmann/HardSphere/Section5CoherentNormalizedSector.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullErrorSectorTerm_coherent` — [source](../Boltzmann/HardSphere/Section5CoherentNormalizedSector.lean#L65)
+
+## Section5CoherentRegularTailRow.lean
+
+Source SHA-256: `8cbbe5c4705dd411f260cb029f79a8a170e072267d9bec793003cc79974dbf42`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_coherentFullRegularTail_eq_fixedNativeRow` — [source](../Boltzmann/HardSphere/Section5CoherentRegularTailRow.lean#L33)
+
+## Section5NormalizedEmptyAnchorClasses.lean
+
+Source SHA-256: `f14933f55bc46d2ab99834b6c139d3449751dc9c3bb2958a56135f214a1b436b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullRegularSectorTerm_zero_of_no_anchor` — [source](../Boltzmann/HardSphere/Section5NormalizedEmptyAnchorClasses.lean#L20)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullErrorSectorTerm_zero_of_no_anchor` — [source](../Boltzmann/HardSphere/Section5NormalizedEmptyAnchorClasses.lean#L40)

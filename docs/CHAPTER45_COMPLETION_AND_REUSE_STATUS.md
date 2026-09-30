@@ -581,3 +581,15 @@ The complete nonconstant orbit-average and normalized-sector main-formula assemb
 The [original root-marginal batch](CHAPTER5_ACTUAL_ROOT_MARGINAL.md) identifies original full regular and broad error tail integrals with their complete native operators of the unchanged standard previous-sector marginals. Existing physical charts, full L1 and complementary-T removal are reused; original AE symmetry and genuine native forward null images provide the exact input identification. All chronological and Penrose factors and the original nonroot volume remain.
 
 The complete nonconstant orbit and normalized-class correlation-series assembly still remain, as does the reverse (5.94) to (5.92) to (5.88) whole-to-piece connection. Chapter 5 is not yet closed. Chapters 3/4 stay closed; Chapters 6/7 remain deferred.
+
+## Complete original placement orbits across particle sectors (NEW272--277)
+
+The [actual orbit-identification batch](CHAPTER5_ACTUAL_ORBIT_IDENTIFICATION.md) gives original physical root-integral transport and complete native operator covariance for unchanged standard previous marginals. Entire normalized regular and broad error permutation families correspond physically across sectors. Concrete anchor-in-sector constructors preserve the same molecule, labels and permutation carrier; original chosen native representatives are identified with those anchors.
+
+The normalized-class particle series still must be assembled into the original fixed correlation expression and (5.33); the reverse (5.94)--(5.92)--(5.88) connection also remains. No Chapter 5 closure is claimed. Chapters 3/4 stay closed and Chapters 6/7 remain deferred.
+
+## Original coherent full-term correlation series (NEW278--283)
+
+The [coherent-series batch](CHAPTER5_ACTUAL_COHERENT_SERIES.md) identifies every complete original regular/error k-sector term with the standard tail row of one fixed native molecule. Their genuine factorial sums now equal the original signed/absolute correlation integrals with exact epsilon factors. Original normalized sectors retain the complete permutation sums and both factorials; nonfull and absent-anchor zero branches are proved.
+
+The full normalized-class particle sums must now be substituted into the actual expansion to finish (5.33). The reverse (5.94)--(5.92)--(5.88) connection remains. Chapter 5 closure is not claimed; Chapters 3/4 stay closed and 6/7 remain deferred.
