@@ -9463,3 +9463,65 @@ Source SHA-256: `137ab18e00f7e20fe8ff88c6301eea3f3333d03474a397a2bc6135da96cd560
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualMeasurableLayerApproximation.actualMeasurableLayerApproximation` — [source](../Boltzmann/HardSphere/Section5ActualMeasurableLayerApproximation.lean#L62)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualMeasurableLayerApproximation.actualMeasurableLayerApproximation_spec` — [source](../Boltzmann/HardSphere/Section5ActualMeasurableLayerApproximation.lean#L121)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualMeasurableLayerApproximation.actualMeasurableLayerApproximation_step_spec` — [source](../Boltzmann/HardSphere/Section5ActualMeasurableLayerApproximation.lean#L197)
+
+## InitialGainDecoration.lean
+
+Source SHA-256: `79b67c80175ee0f419cf1261054aa32188e3c168df3a1af9ce55afcb1ce67b41`.
+
+- `Boltzmann.Molecule.InitialGainSet` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L24)
+- `Boltzmann.Molecule.InitialGainSet.empty` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L35)
+- `Boltzmann.Molecule.InitialGainSet.map` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L42)
+- `Boltzmann.Molecule.InitialGainSet.map_card` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L60)
+- `Boltzmann.Molecule.InitialGainSet.LineHasGain` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L65)
+- `Boltzmann.Molecule.InitialGainSet.LineHasInitialSupport` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L70)
+- `Boltzmann.Molecule.InitialGainSet.empty_lineHasInitialSupport` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L74)
+- `Boltzmann.Molecule.InitialGainSet.not_linked_of_gain` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L81)
+- `Boltzmann.Molecule.InitialGainSet.labelSet` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L94)
+- `Boltzmann.Molecule.InitialGainSet.supportLabelSet` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L98)
+- `Boltzmann.Molecule.InitialGainSet.empty_supportLabelSet` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L101)
+- `Boltzmann.Molecule.InitialGainMolecule` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L109)
+- `Boltzmann.Molecule.InitialGainMoleculeIso` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L115)
+- `Boltzmann.Molecule.InitialGainMoleculeIso.gain_card` — [source](../Boltzmann/Molecule/InitialGainDecoration.lean#L120)
+
+## InitialGainRepresentative.lean
+
+Source SHA-256: `d048b31bef7f7787aaed45420c1a4d36222a4e967259b5cfa59393e2138012d6`.
+
+- `Boltzmann.Molecule.InitialGainSet.Definition320ClauseDBottom` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L24)
+- `Boltzmann.Molecule.InitialGainSet.Definition320ClauseDAt` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L34)
+- `Boltzmann.Molecule.InitialGainSet.empty_clauseDBottom` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L39)
+- `Boltzmann.Molecule.InitialGainSet.empty_clauseDAt` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L45)
+- `Boltzmann.Molecule.InitialGainMolecule.ofMolecule` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L57)
+- `Boltzmann.Molecule.InitialGainMolecule.ExactIsFRepresentative` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L61)
+- `Boltzmann.Molecule.InitialGainMolecule.ofMolecule_exactIsFRepresentative` — [source](../Boltzmann/Molecule/InitialGainRepresentative.lean#L75)
+
+## InitialGainWeight.lean
+
+Source SHA-256: `9ba80100af71b3351f9412562e01d9be98c38491eb11408ff38a44d88c39e305`.
+
+- `Boltzmann.Molecule.InitialGainSet.factor` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L25)
+- `Boltzmann.Molecule.InitialGainSet.factor_eq_rpow` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L28)
+- `Boltzmann.Molecule.InitialGainSet.factor_pos` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L35)
+- `Boltzmann.Molecule.InitialGainSet.factor_le_one` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L39)
+- `Boltzmann.Molecule.InitialGainSet.empty_factor` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L44)
+- `Boltzmann.Molecule.InitialGainSet.fullInitialFactor` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L48)
+- `Boltzmann.Molecule.InitialGainSet.associatedInputQ` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L56)
+- `Boltzmann.Molecule.InitialGainSet.empty_associatedInputQ` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L65)
+- `Boltzmann.Molecule.InitialGainSet.factor_map` — [source](../Boltzmann/Molecule/InitialGainWeight.lean#L76)
+
+## Section5InitialGainPaperTransport.lean
+
+Source SHA-256: `17b64d639cc96010ff6c2ba0b302f3b1df8986e1b3c9ae63f8071ea2dabeb7e1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPaperStepKernel_initialGain` — [source](../Boltzmann/HardSphere/Section5InitialGainPaperTransport.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPaperStep_initialGain` — [source](../Boltzmann/HardSphere/Section5InitialGainPaperTransport.lean#L66)
+
+## Section5InitialGainNativeGluing.lean
+
+Source SHA-256: `e8c0c046d5e0bfe56591d10c24dd01d897f2a41f0d0a9876db70576692470381`.
+
+- `Boltzmann.HardSphere.equation588CandidateInitialGainSet` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L25)
+- `Boltzmann.HardSphere.equation588CandidateInitialGainSet_card` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L48)
+- `Boltzmann.HardSphere.equation588CandidateInitialGainSet_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L55)
+- `Boltzmann.HardSphere.equation588CandidateInitialGainMolecule` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L88)
+- `Boltzmann.HardSphere.equation588CandidateInitialGainSet_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainNativeGluing.lean#L97)

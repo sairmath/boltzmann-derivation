@@ -1,6 +1,6 @@
 # Current Chapters 1–7 completion and reuse status
 
-> **Current Chapter 5 boundary (2026-09-30).** First-error startup, the empty first regular source, actual measurable layer factors and bounded-prior regular/error consumers are proved. The nonempty first regular quantitative startup and final common assembly remain open. See the [actual layer assembly checkpoint](CHAPTER5_ACTUAL_LAYER_ASSEMBLY.md). Earlier checkpoints below are historical; no Chapter 5 closure is claimed.
+> **Current Chapter 5 boundary (2026-09-30).** The author-approved isolated-vertex correction is being connected to the actual initial cumulant and finite PAPER source recurrence. The shared actual gain data, exact regular predicate, single gain factor and native transport are proved; see [initial gain interfaces](CHAPTER5_INITIAL_GAIN_INTERFACES.md). The final corrected startup and common assembly remain open. The old singleton author question is resolved; no Chapter 5 closure is claimed.
 
 
 Updated 2026-09-30 from fixed author results and the coordinator's verified acceptance records. The leading chapter table and latest checkpoint give current status; older checkpoints below retain their historical scope. Scoped acceptance does not imply integration or publication. Historical proof receipts and literal-minus proofs are retained unchanged.
@@ -11,7 +11,7 @@ Updated 2026-09-30 from fixed author results and the coordinator's verified acce
 | 2 | Overview complete; no separate proof obligation is assigned here. | None within the chapter's overview scope. |
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
-| 5 | First-error startup, the empty first regular source, actual measurable state/recurrence and bounded-prior regular/error target consumers are proved; the chapter remains incomplete. | Nonempty first regular quantitative PAPER startup and final common assembly. See the latest actual layer assembly checkpoint below. |
+| 5 | Existing actual layer, first-error and bounded recurrence results are retained; author-corrected initial gain data and native transport are proved. | Connect the corrected genuine initial cumulant producer, source injection and finite PAPER recurrence, then final common assembly. |
 | 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
@@ -756,3 +756,14 @@ The preceding 2d262e increment is accepted scoped in C1664, pending fresh
 integration; this increment still requires integration review and QA.
 The nonempty first regular quantitative startup and final common assembly
 remain open. No Chapter 5 closure or Chapter 6/7 progress is claimed.
+
+## Author-approved initial gain correction
+
+The [shared gain interfaces](CHAPTER5_INITIAL_GAIN_INTERFACES.md) retain real
+ordinary links and mark isolated initial vertices separately. The exact
+regular predicate preserves all prior source conditions except the authorized
+bottom support extension. Native first-piece gluing and the actual PAPER
+kernel preserve the single gain factor and its actual bottom ends. The final
+initial estimate and its finite source recurrence are still being connected.
+No whole Chapter 5 closure or Chapter 6/7 progress is claimed. Historical
+no-isolated-vertex obstruction records below retain their earlier scope.
