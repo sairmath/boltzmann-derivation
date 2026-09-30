@@ -1,0 +1,11 @@
+# Explanation batch 1074: actual signed finite-tree surface convergence
+
+The literal original signed surface source is now named at every diameter, with all original bottom inputs and the complete original clock domain and cutoff. At diameter zero it is exactly the existing zero-tree source. Spatial continuity gives its pointwise limit, using the already proved diameter independence of velocities and flux.
+
+The original corrected Bol norm gives a pointwise Gaussian input bound in every dimension. The original surface Gaussian is exactly independent of diameter, including zero. Its finite angular mass follows from the existing normalized original Gaussian estimate at diameter one and the original surface identity. Thus the full signed source has one integrable majorant at every root, produced internally from the original estimates and finite input norms.
+
+Dominated convergence now proves that the literal signed finite-tree angular integral tends to the existing zero-tree input integral at every root. Absolute integrability is proved for every diameter without a spatial-continuity premise. No integrability, source-equality or limit conclusion is supplied as an assumption, and no new integral kernel is defined.
+
+This is a finite-tree angular integral limit. The signed positive-radius normalized retained-integral identification, representative and inherited schedule/presentation compatibility, physical summed recurrence, infinite series and solution identification, quantitative Bol-norm comparison (14.22), physical 14.2 and the remaining main-theorem estimates are separate obligations. Chapters 12–13 stay closed in their agreed pure-combinatorial scope; general 13.13 stays stopped. Chapter 15 follows Chapter 14.
+
+Six modules contain 580 source lines and 14 public declarations. Pinned Lean 4.32.1 source checks passed in 22.510, 16.471, 18.031, 15.246, 16.161 and 15.280 seconds. The isolated 14-declaration axiom audit passed in 14.368 seconds with only propext, Classical.choice and Quot.sound. Trust=0, warnings as errors, autoImplicit=false, default budgets and one own compiler were retained. Failed logs were preserved before repair; unchanged successful checks were not repeated. No new agent, task or heartbeat was created.

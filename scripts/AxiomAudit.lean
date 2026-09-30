@@ -45758,3 +45758,117 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.markedActualNativeLocalOperator
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.markedActualLocalOperator_native_read
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.markedActualLocalInput_eq_componentRead
+
+-- Explanation batch 1074: actual signed finite-tree surface convergence
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceInputSource
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceInputSource_zero
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceInputSource_limit
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceGaussianSource
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceGaussianSource_independent
+#print axioms Boltzmann.Molecule.LabeledMolecule.measurable_section14TreeSurfaceGaussianSource
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceGaussianSource_lintegral_ne_top
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14TreeSurfaceGaussianSource_toReal
+#print axioms Boltzmann.Estimates.section14_input_abs_gaussian
+#print axioms Boltzmann.Molecule.LabeledMolecule.measurable_section14TreeSurfaceInputSource
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14TreeSurfaceInputSource_norm_le
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14TreeSurfaceInput_majorant
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14TreeSurfaceInputSource
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_signed_surface_integral_tendsto
+
+-- Explanation batch 1075: actual signed normalized retained-input convergence
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalTreeSurfaceRealization_flux_ne_top
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_integral_originalTree_normalized_surface
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_normalized_input_eq_surface
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_normalized_input_tendsto
+
+-- Explanation batch 1076: actual canonical zero-tree integral on original classes
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSchedule
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSchedule_index_map
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalPresentations_map
+#print axioms Boltzmann.Molecule.MoleculeData.section14TreeTimeInput
+#print axioms Boltzmann.Molecule.MoleculeData.measurable_section14TreeTimeInput
+#print axioms Boltzmann.Molecule.MoleculeDataIso.section14TreeTimeInput_map
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonical_normalized_input_map
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalZeroInput
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalZeroInput_map
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSignedZeroInput
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSignedZeroInput_map
+#print axioms Boltzmann.Molecule.section14TreeClassSignedInput
+#print axioms Boltzmann.Molecule.section14TreeClassSignedInput_mk
+
+-- Explanation batch 1077: actual original tree-series and Bol-tail control
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSignedZeroInput_bol_bound
+#print axioms Boltzmann.Molecule.section14TreeClassSignedInput_abs_bound
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient_abs_bound
+#print axioms Boltzmann.Molecule.section14_actual_tree_series_summable
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient_bol_bound
+#print axioms Boltzmann.Molecule.section14_actual_tree_series_tail_bol_bound
+#print axioms Boltzmann.Molecule.section14_actual_tree_series_tail_bol_tendsto
+
+-- Explanation batch 1078: actual inherited child boundary and root port order
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootBoundary_normalized_input_map
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14ZeroTreeInputIntegral_rootBoundary
+#print axioms Boltzmann.Molecule.Section14DescendantTree.root_anchor_direct_or_swapped
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootBranchClass_of_bottomPort_eq
+
+-- Explanation batch 1079: actual coordinate independence and physical class recursion
+#print axioms Boltzmann.Molecule.section14TreeBranchSignedInput
+#print axioms Boltzmann.Molecule.Section14DescendantTree.zeroInput_eq_canonical
+#print axioms Boltzmann.Molecule.Section14DescendantTree.canonicalSignedZeroInput_root_recurrence
+#print axioms Boltzmann.Molecule.Section14DescendantTree.signedBranchInput_eq_class
+#print axioms Boltzmann.Molecule.section14TreeClassSignedInput_root_recurrence
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient_physical_orderSplit
+
+-- Explanation batch 1080: physical root integrability and finite sum interchange
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14ZeroTreeRootIntegrand
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14ZeroTreePhysicalRootIntegrand
+#print axioms Boltzmann.Molecule.LabeledMolecule.integrable_section14SignedTreePhysicalRootIntegrand
+#print axioms Boltzmann.Molecule.section14TreeRootClassIntegrand
+#print axioms Boltzmann.Molecule.Section14DescendantTree.integrable_rootClassIntegrand
+#print axioms Boltzmann.Molecule.integrable_section14TreeClassRootIntegrand
+#print axioms Boltzmann.Molecule.integrable_section14TreeClassRootSum
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient_eq_rootIntegral
+#print axioms Boltzmann.Molecule.section14TreeClassIntegralCoefficient_eq_descriptorIntegral
+
+-- Explanation batch1081: actual infinite root-integral interchange
+#print axioms Boltzmann.Molecule.section14RootGaussianIntegrand
+#print axioms Boltzmann.Molecule.section14TreeBranchSignedInput_abs_bound
+#print axioms Boltzmann.Molecule.section14TreeClassRootIntegrand_abs_bound
+#print axioms Boltzmann.Molecule.integrable_section14RootGaussianIntegrand
+#print axioms Boltzmann.Molecule.section14RootGaussianIntegrand_nonneg
+#print axioms Boltzmann.Molecule.section14TreeClassRootSum_abs_bound
+#print axioms Boltzmann.Molecule.summable_integral_norm_section14TreeClassRootSum
+#print axioms Boltzmann.Molecule.section14_actual_tree_series_eq_rootIntegral
+
+-- Explanation batch1082: actual series quadratic root equation
+#print axioms Boltzmann.Molecule.section14TreeTermCoefficient
+#print axioms Boltzmann.Molecule.section14TreeTermCoefficient_eq_branchSum
+#print axioms Boltzmann.Molecule.section14TreeTermCoefficient_summable
+#print axioms Boltzmann.Molecule.section14TreeClassRootSum_eq_convolution
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries
+#print axioms Boltzmann.Molecule.section14_actual_root_series_eq_quadratic
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries_quadratic_root_equation
+
+-- Explanation batch1083: actual gain-loss equation and integrability
+#print axioms Boltzmann.Molecule.section14TreeTermCoefficient_abs_bound
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries_abs_bound
+#print axioms Boltzmann.Molecule.integrable_section14ActualRootSeries
+#print axioms Boltzmann.Molecule.section14ActualGainLossIntegrand
+#print axioms Boltzmann.Molecule.integrable_section14ActualGainLossIntegrand
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries_gain_loss_equation
+
+-- Explanation batch1084: prescribed root equation and existing time-Gaussian estimate
+#print axioms Boltzmann.Molecule.section14_prescribedSolution_gain_loss_equation
+#print axioms Boltzmann.Molecule.section14_root_timeGaussian_integrable_and_bound
+
+-- Explanation batch1085: actual series/solution difference sources and joint integrability
+#print axioms Boltzmann.Molecule.section14ActualSeries_root_difference_bound
+#print axioms Boltzmann.Molecule.section14PrescribedGainLossIntegrand
+#print axioms Boltzmann.Molecule.integrable_section14PrescribedGainLossIntegrand
+#print axioms Boltzmann.Molecule.section14_prescribedSolution_eq_rootIntegral
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries_eq_gainLossRootIntegral
+
+-- Explanation batch1086: actual tree-series prescribed-solution identity
+#print axioms Boltzmann.Molecule.section14ActualSeries_weighted_difference_bound
+#print axioms Boltzmann.Molecule.section14ActualTreeSeries_eq_prescribedSolution

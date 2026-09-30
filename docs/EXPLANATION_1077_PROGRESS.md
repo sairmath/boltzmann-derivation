@@ -1,0 +1,11 @@
+# Explanation batch 1077: actual original tree-series convergence and Bol tails
+
+Consumer: the actual P14.4 original-class series and its finite-cutoff tail in P14.5, then positive-layer P6.1 and Theorem1.
+
+The original signed class integral inherits the proved (14.19) bound. The actual line/end count gives exactly n+1 copies of the input norm. This yields an every-root Gaussian bound for each original class term. The already proved original quotient count, at most4096^n, gives a geometric bound for its actual finite class coefficient. The coefficient is a sum of existing original signed class integrals; no replacement recursive integral or coefficient model is introduced.
+
+Write H for the real value of the finite input Bol norm, K=C(d,T,beta)*sqrt(tau), and r=4096*K*H. Under the explicit small-time condition r<1, the actual positive-order class series is absolutely summable at every root. In the original output coordinates shifted by free transport(-tau), its n-th class coefficient has Bol norm at most H*r^n. The tail from atom order offset+1 has Bol norm at most H*r^(offset+1)/(1-r); this tends to zero as offset tends to infinity. The actual source estimates, input multiplicity and original quotient count produce all bounds internally.
+
+These are actual series and tail estimates. The inherited child schedule/presentation compatibility, physical class-summed recurrence and identification with the prescribed Boltzmann solution remain open. The finite-tree quantitative comparison needed for full14.22, physical14.2 and the remaining P6.1 estimates are not claimed. Chapter15 follows14; Chapters12–13 remain closed in the agreed scope and general13.13/nonfull remain stopped.
+
+Three modules contain350 lines and8 public declarations. Pinned Lean4.32.1 strict source checks passed in34.880,17.019 and19.563 seconds; the isolated8-declaration audit passed in13.964 seconds with only propext,Classical.choice andQuot.sound. Trust=0,warnings as errors,autoImplicit=false,default budgets and one own compiler were retained. Failed logs were preserved; the successful pre-tail-limit log was preserved before that added statement, and unchanged successful checks were not rerun. No new agent,task,heartbeat or integral backend was introduced.
