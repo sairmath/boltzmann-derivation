@@ -3745,6 +3745,9 @@ import Boltzmann.HardSphere.Section5LiteralForestPieceWeightIntrinsic
 import Boltzmann.HardSphere.Section5LiteralForestPieceWeightNaturality
 import Boltzmann.HardSphere.Section5LiteralForestUnsignedNaturality
 import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+import Boltzmann.HardSphere.Section5MarkedPaperHistoryKernel
+import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+import Boltzmann.HardSphere.Section5MarkedPaperTwoStep
 import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
 import Boltzmann.HardSphere.Section5MixedChronologicalPrefix
 import Boltzmann.HardSphere.Section5MixedContactTimeSeparation
@@ -3761,6 +3764,8 @@ import Boltzmann.HardSphere.Section5MixedWordRegularState
 import Boltzmann.HardSphere.Section5MixedWordTerminalComparison
 import Boltzmann.HardSphere.Section5MixedWordTimeDomain
 import Boltzmann.HardSphere.Section5NativeActualMarginalPhysical
+import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
+import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
 import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
 import Boltzmann.HardSphere.Section5NormalizedAnchorSectors
 import Boltzmann.HardSphere.Section5NormalizedEmptyAnchorClasses
@@ -8296,6 +8301,7 @@ import Boltzmann.Molecule.Section14DescendantClassMembership
 import Boltzmann.Molecule.Section14DescendantCrossingBond
 import Boltzmann.Molecule.Section14DescendantFreeTopAlignment
 import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+import Boltzmann.Molecule.Section14DescendantIsoCarriers
 import Boltzmann.Molecule.Section14DescendantLayers
 import Boltzmann.Molecule.Section14DescendantNativeCoordinates
 import Boltzmann.Molecule.Section14DescendantNativeTimeDomain
@@ -8322,8 +8328,12 @@ import Boltzmann.Molecule.Section14DescendantTreeClass
 import Boltzmann.Molecule.Section14DescendantTreeGeometry
 import Boltzmann.Molecule.Section14GraftAtomValence
 import Boltzmann.Molecule.Section14GraftBranchCarriers
+import Boltzmann.Molecule.Section14GraftBranchDescendants
 import Boltzmann.Molecule.Section14GraftBranchGeometry
 import Boltzmann.Molecule.Section14GraftBranchSource
+import Boltzmann.Molecule.Section14GraftChildClassRecovery
+import Boltzmann.Molecule.Section14GraftChildRawIso
+import Boltzmann.Molecule.Section14GraftChildSlots
 import Boltzmann.Molecule.Section14GraftConnectivity
 import Boltzmann.Molecule.Section14GraftDescendants
 import Boltzmann.Molecule.Section14GraftEdgeArity
@@ -8339,10 +8349,14 @@ import Boltzmann.Molecule.Section14GraftParentIncidence
 import Boltzmann.Molecule.Section14GraftPortGeometry
 import Boltzmann.Molecule.Section14GraftRawIncidence
 import Boltzmann.Molecule.Section14GraftRecollision
+import Boltzmann.Molecule.Section14GraftRecoveredChild
+import Boltzmann.Molecule.Section14GraftRetainedCarriers
 import Boltzmann.Molecule.Section14GraftRootPresentation
 import Boltzmann.Molecule.Section14GraftRootTraversal
+import Boltzmann.Molecule.Section14GraftSourceCoverage
 import Boltzmann.Molecule.Section14GraftSourceEmbedding
 import Boltzmann.Molecule.Section14GraftSourcePortFiber
+import Boltzmann.Molecule.Section14GraftSourceRoot
 import Boltzmann.Molecule.Section14GraftTraversal
 import Boltzmann.Molecule.Section14GraftTreeMembership
 import Boltzmann.Molecule.Section14InputFixedTopTwist
@@ -8379,7 +8393,9 @@ import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
 import Boltzmann.Molecule.Section14OriginalTreeAngularReaders
 import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
 import Boltzmann.Molecule.Section14OriginalTreeAngularStepIntegral
+import Boltzmann.Molecule.Section14OriginalTreeClassBijection
 import Boltzmann.Molecule.Section14OriginalTreeClassReconstruction
+import Boltzmann.Molecule.Section14OriginalTreeClassSum
 import Boltzmann.Molecule.Section14OriginalTreeCode
 import Boltzmann.Molecule.Section14OriginalTreeCodeInjective
 import Boltzmann.Molecule.Section14OriginalTreeCoordinates
@@ -8419,6 +8435,7 @@ import Boltzmann.Molecule.Section14RootedRigidity
 import Boltzmann.Molecule.Section14SignedAngularClocks
 import Boltzmann.Molecule.Section14TreeAuxiliaryForest
 import Boltzmann.Molecule.Section14TreeBranchIncidence
+import Boltzmann.Molecule.Section14TreeBranchOrderFiber
 import Boltzmann.Molecule.Section14TreeCarrierEquivalences
 import Boltzmann.Molecule.Section14TreeClassEmbedding
 import Boltzmann.Molecule.Section14TreeClassInvolution
@@ -8426,7 +8443,12 @@ import Boltzmann.Molecule.Section14TreeClassRootSplit
 import Boltzmann.Molecule.Section14TreeClusterRanks
 import Boltzmann.Molecule.Section14TreeFamilyBoundaryIso
 import Boltzmann.Molecule.Section14TreeFreeTopCoordinates
+import Boltzmann.Molecule.Section14TreeIsoChildIncidence
+import Boltzmann.Molecule.Section14TreeIsoChildSlots
+import Boltzmann.Molecule.Section14TreeIsoRootPresentation
 import Boltzmann.Molecule.Section14TreeMembership
+import Boltzmann.Molecule.Section14TreeOrderSplitEquiv
+import Boltzmann.Molecule.Section14TreeOrderSplitSum
 import Boltzmann.Molecule.Section14TreeParticleCount
 import Boltzmann.Molecule.Section14TreeRawIsoExtension
 import Boltzmann.Molecule.Section14TreeReconstructionCarriers
@@ -8436,6 +8458,7 @@ import Boltzmann.Molecule.Section14TreeRootEdgeForms
 import Boltzmann.Molecule.Section14TreeRootEdgePartition
 import Boltzmann.Molecule.Section14TreeRootFiniteCoordinates
 import Boltzmann.Molecule.Section14TreeRootPresentation
+import Boltzmann.Molecule.Section14TreeRootSplitIso
 import Boltzmann.Molecule.Section14TreeTopFreePort
 import Boltzmann.Molecule.Section14Twist
 import Boltzmann.Molecule.Section14TwistFixedTopIntegral

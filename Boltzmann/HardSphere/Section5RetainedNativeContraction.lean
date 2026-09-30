@@ -40,6 +40,15 @@ private theorem unit_density {d : ℕ} (I : Type*) [Fintype I]
   exact ⟨fun point => density (chart point), preserving.integrable_comp_of_integrable densityL1,
     fun _ => ENNReal.toReal_nonneg, (preserving.integral_comp chart.measurableEmbedding density).trans unit⟩
 
+/-- Reuse the original finite-product probability density as a nonnegative
+unit-mass complementary density. This exposes the existing constructor for
+the history-parameter lift without repeating its proof. -/
+theorem exists_unit_phase_density {d : ℕ} (I : Type*) [Fintype I]
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤) :
+    ∃ g : (I → PhasePoint d) → ℝ, Integrable g volume ∧
+      (∀ point, 0 ≤ g point) ∧ (∫ point, g point) = 1 :=
+  unit_density I f0 finite
+
 private theorem lift_bound {X Y Z : Type*} [MeasureSpace X] [MeasureSpace Y] [MeasureSpace Z]
     [SigmaFinite (volume : Measure X)] [SigmaFinite (volume : Measure Y)]
     (chart : Z ≃ᵐ X × Y) (preserving : MeasurePreserving chart volume (volume.prod volume))

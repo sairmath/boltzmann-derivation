@@ -1,0 +1,11 @@
+# Original paper kernels and geometric positive majorants
+
+The actual weighted history kernels now connect to the SAME geometric unsigned source operator. This supplies a genuine one-step integral consumer while preserving the complete original paper weight until after legal history integration.
+
+[Section5NativePaperGeometricMajorant](../Boltzmann/HardSphere/Section5NativePaperGeometricMajorant.lean) reuses the existing actual mixed-reduction producer and closed canonical cluster history for an arbitrary qualified one-layer molecule. The existing selected-history transport supplies the original mixed geometric support. Exact canonical paper readback and complementary Fubini then supply native weight bounds and support. The actual forward null-image law removes all bad native preimages on one output conull set before every nonnegative density. On that set the native paper operator is nonnegative and bounded by the SAME geometric unsigned operator.
+
+The necessary extension to [Section5MarkedPaperStepHistory](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean) consumes this bound and the already checked joint L1/history interchange. For nonnegative original birth and prior kernels, the original marked step with an integrated prior is bounded by the geometric positive joint integral at almost every literal Q root. Original nonroot variables, all history parameters, the original marked input and the epsilon factor are unchanged. The geometric positive integral may be infinite; no unweighted geometric integrability premise is inserted.
+
+One new module and one necessary changed consumer are checked. Previous proof bodies are preserved. The scoped audit covers the three new producer declarations and one new consumer only; no unchanged accepted source or old PASS is recompiled for packaging and no objects are copied.
+
+The complete original recursive source terms still need identification with the weighted kernels through every layer and connection to the existing whole-molecule majorant and coefficient-one finite reindexing. The exceptional terminal forward variant and final actual root-AE error synthesis remain. This does not close Chapter 5, assert the reverse equality in (5.92), or begin Chapters 6 and 7.

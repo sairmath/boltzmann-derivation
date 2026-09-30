@@ -8068,10 +8068,11 @@ Source SHA-256: `fa11c2b5dd37cfd4a68469d6f299064851e61309aa04fbef196693f882424f7
 
 ## Section5RetainedNativeContraction.lean
 
-Source SHA-256: `285b068da44fa062ad4be6de32131bd213940a831f5e2cbb12fbb7151d45bf95`.
+Source SHA-256: `ef4f77f0ac0b911c8cbca866d34eacae5d1ec084ca604931f1671bebe2faf6e2`.
 
-- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedNativeOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L89)
-- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalNativePaperOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L121)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.exists_unit_phase_density` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedNativeOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L98)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalNativePaperOperator_L1_bound` — [source](../Boltzmann/HardSphere/Section5RetainedNativeContraction.lean#L130)
 
 ## Section5RetainedNativeSeriesBoundary.lean
 
@@ -8302,3 +8303,55 @@ Source SHA-256: `225cc8dcf5640590eaf11d607159f1840cefb9d0d5dd4c6f07feee604cfc354
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalWeightedHistoryOperator` — [source](../Boltzmann/HardSphere/Section5CanonicalHistoryWeightedTransfer.lean#L40)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalPaperHistoryOperator` — [source](../Boltzmann/HardSphere/Section5CanonicalHistoryWeightedTransfer.lean#L86)
+
+## Section5MarkedPaperHistoryKernel.lean
+
+Source SHA-256: `af34c84ea005be27b78caa059998c356014c02625205acce1899068fd2fbe880`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_markedPaperHistoryKernel` — [source](../Boltzmann/HardSphere/Section5MarkedPaperHistoryKernel.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_markedPaperOperator_historyIntegral` — [source](../Boltzmann/HardSphere/Section5MarkedPaperHistoryKernel.lean#L54)
+
+## Section5MarkedPaperStepHistory.lean
+
+Source SHA-256: `d9ed5e094e8290a659bcaa074f816f67cadbe917dceb8ddffc24623c939817d1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPaperStepKernel` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L30)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_markedPaperStepHistoryKernel` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L96)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_markedPaperStep_historyIntegral` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L127)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_markedPaperStep_history_geometric_majorant` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L162)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_markedPaperStep_prior_congr` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L219)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_markedPaperStepKernel` — [source](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean#L285)
+
+## Section5NativePaperHistoryKernel.lean
+
+Source SHA-256: `69c8cb42fb356e69214a8f16d087f67850575ff983187089f099ef646319a620`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_canonicalNativePaperHistoryKernel` — [source](../Boltzmann/HardSphere/Section5NativePaperHistoryKernel.lean#L79)
+
+## Definition514MarkedInputIntegrable.lean
+
+Source SHA-256: `65603ac5fc52d9b6b2975e33b69d5513181314cdba77ff1d2dc168b0e2c9b19b`.
+
+- `Boltzmann.HardSphere.Definition514IsMarkedIndex` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L34)
+- `Boltzmann.HardSphere.definition514MarkedLabelIndexEquiv` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L38)
+- `Boltzmann.HardSphere.definition514MarkedSplit` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L66)
+- `Boltzmann.HardSphere.measurePreserving_definition514MarkedSplit` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L73)
+- `Boltzmann.HardSphere.definition514MarkedCumulantFactor` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L85)
+- `Boltzmann.HardSphere.definition514MarkedTensorFactor` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L90)
+- `Boltzmann.HardSphere.definition514MarkedEquation542Input_eq_split` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L95)
+- `Boltzmann.HardSphere.definition514MarkedEquation542Input_integrable` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L118)
+- `Boltzmann.HardSphere.definition514MarkedEquation542Input_history_integrable` — [source](../Boltzmann/HardSphere/Definition514MarkedInputIntegrable.lean#L177)
+
+## Section5NativePaperGeometricMajorant.lean
+
+Source SHA-256: `cd1b24d69d6e8c1296d47e77a5265517a7ce8f3048205f5a472b662e6112eb5c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalPaperWeight_geometric_support` — [source](../Boltzmann/HardSphere/Section5NativePaperGeometricMajorant.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalNativePaperWeight_geometric_support` — [source](../Boltzmann/HardSphere/Section5NativePaperGeometricMajorant.lean#L84)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalNativePaperOperator_geometric_bounds` — [source](../Boltzmann/HardSphere/Section5NativePaperGeometricMajorant.lean#L124)
+
+## Section5MarkedPaperTwoStep.lean
+
+Source SHA-256: `cfa22b2e815ed6a3e5c2b79662a184a4433044fae7fcaa153af64a98061c0ae0`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.markedPaperSteps_twoStep` — [source](../Boltzmann/HardSphere/Section5MarkedPaperTwoStep.lean#L24)

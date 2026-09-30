@@ -62015,3 +62015,21 @@ The [literal forest and volume bridge](CHAPTER5_GEOMETRIC_MAJORANT.md#literal-fo
 ### Chapter 5 actual weighted history transfer
 
 The [actual weighted history kernels](CHAPTER5_WEIGHTED_HISTORY.md) now have joint output L1 and a legitimate AE history-integral interchange, from joint input L1 and the original printed caps. Actual subset/cluster transfer, density-independent BODY readback and full paper weights are reused. The original recursive-summand identification and its concrete joint input bounds remain to be supplied, together with the exceptional terminal forward variant. Chapters 3/4 remain closed; Chapter 5 is not yet closed and Chapters 6/7 remain deferred.
+
+### Chapter 5 original marked history and root-step integration
+
+The [original marked history bridge](CHAPTER5_MARKED_HISTORY.md) supplies joint L1 of the original marked tensor input, the SAME native complete-paper operator, and its literal Q-root/nonroot step including the original epsilon factor. Actual null-image control and joint integrability give the AE history-integral interchange. The existing marked split, unit density and root/nonroot coordinates are reused; only two necessary old extensions are checked alongside three new modules.
+
+The full recursive source-term identification, its whole-geometric majorant and existing finite coefficient-one sum consumption, exceptional terminal forward geometry, and final original-root AE error synthesis remain. Chapters 3/4 stay closed; Chapter 5 is not yet closed and Chapters 6/7 remain deferred.
+
+### Chapter 5 original weighted step to geometric positive integral
+
+The [native geometric majorant bridge](CHAPTER5_NATIVE_GEOMETRIC_MAJORANT.md) produces native paper support and operator bounds from the existing actual mixed reduction, closed history, complementary coordinates and null-image laws. The original marked root-step consumer combines its genuine joint L1/history interchange with this bound, retaining all literal roots, nonroot variables and epsilon factors and allowing an infinite geometric positive integral.
+
+The complete recursive-source identification and whole-molecule/finite-sum consumption remain, together with exceptional terminal forward geometry and final actual root-AE error synthesis. Chapter 5 is not yet closed; Chapters 3/4 stay closed and Chapters 6/7 remain deferred.
+
+### Chapter 5 actual marked two-step integration
+
+The [actual marked two-step consumer](CHAPTER5_MARKED_TWO_STEP.md) derives its joint history integrability from the first original step and gives the exact AE-root nested-to-joint integral identity for both original weighted steps. Prior AE equality also propagates through the same original weighted marginal, using existing marked coordinates and null-image control. No conditional-integral oracle is added.
+
+Complete actual correlation-class/marked-recursion identification, the whole-molecule and finite-sum consumers, exceptional terminal forward geometry and final AE-root error synthesis remain. Chapter 5 is not yet closed; Chapters 3/4 stay closed and Chapters 6/7 remain deferred.

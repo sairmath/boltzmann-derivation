@@ -142,3 +142,79 @@ theorem definition514MarkedEquation542Input_integrable
 end
 
 end Boltzmann.HardSphere
+
+/-! The frozen-history extension below reuses every existing marked split
+and input identity above. Ordinary input integrability is unchanged. -/
+namespace Boltzmann.HardSphere
+open Classical Boltzmann.Molecule MeasureTheory
+open scoped BigOperators
+noncomputable section
+
+private theorem integrable_split_history
+    {X Y Z R : Type*} [MeasureSpace X] [MeasureSpace Y] [MeasureSpace Z] [MeasureSpace R]
+    [SigmaFinite (volume : Measure X)] [SigmaFinite (volume : Measure Y)]
+    [SigmaFinite (volume : Measure Z)] [SigmaFinite (volume : Measure R)]
+    (split : X ≃ᵐ Y × Z) (preserving : MeasurePreserving split)
+    (prior : Y × R → ℝ) (priorL1 : Integrable prior)
+    (factor : Z → ℝ) (factorL1 : Integrable factor) :
+    Integrable (fun input : X × R => prior ((split input.1).1, input.2) * factor (split input.1).2) := by
+  let chart : X × R ≃ᵐ (Y × R) × Z :=
+    ((split.prodCongr (MeasurableEquiv.refl R)).trans MeasurableEquiv.prodAssoc).trans
+      (((MeasurableEquiv.refl Y).prodCongr MeasurableEquiv.prodComm).trans MeasurableEquiv.prodAssoc.symm)
+  have assoc : MeasurePreserving (MeasurableEquiv.prodAssoc : (Y × R) × Z ≃ᵐ Y × (R × Z)) :=
+    volume_preserving_prodAssoc
+  have chartMP : MeasurePreserving chart :=
+    (assoc.symm MeasurableEquiv.prodAssoc).comp
+      (((MeasurePreserving.id (volume : Measure Y)).prod
+        (Measure.measurePreserving_swap (μ := (volume : Measure Z)) (ν := (volume : Measure R)))).comp
+          (volume_preserving_prodAssoc.comp (preserving.prod (MeasurePreserving.id (volume : Measure R)))))
+  exact chartMP.integrable_comp_of_integrable (priorL1.mul_prod factorL1)
+
+/-- The literal original source input fA on new particles and the entire
+prior kernel on H and its history is jointly integrable. This is the history
+extension of the accepted equation-(5.42) tensor-input theorem, using the
+same marked coordinates and original equation-(5.42) input definition. -/
+theorem definition514MarkedEquation542Input_history_integrable
+    {R : Type*} [MeasureSpace R] [SigmaFinite (volume : Measure R)]
+    {d : ℕ} {parameters : Definition57Parameters} {ell : ℕ} {Q : Finset ℕ}
+    (marked : Definition514MarkedExactFAtRoot parameters ell Q)
+    (fA : PhasePoint d → ℝ) (factorL1 : Integrable fA)
+    (prior : Definition514MarkedLabelConfiguration d marked × R → ℝ) (priorL1 : Integrable prior) :
+    Integrable (fun input : Configuration d marked.molecule.1.data.incidence.lineCount × R =>
+      definition514MarkedEquation542Input d marked fA (fun root => prior (root, input.2)) input.1) := by
+  haveI : SigmaFinite (volume : Measure (Configuration d marked.molecule.1.data.incidence.lineCount)) :=
+    Measure.pi.sigmaFinite _
+  let Marked := {k // Definition514IsMarkedIndex marked k} → PhasePoint d
+  let Unmarked := {k // ¬ Definition514IsMarkedIndex marked k} → PhasePoint d
+  haveI : SigmaFinite (volume : Measure Marked) := Measure.pi.sigmaFinite _
+  haveI : SigmaFinite (volume : Measure Unmarked) := Measure.pi.sigmaFinite _
+  let names := definition514MarkedLabelIndexEquiv marked
+  let labelChart := MeasurableEquiv.piCongrLeft
+    (fun _ : {label : ℕ // label ∈ marked.previousLabels} => PhasePoint d) names.symm
+  have labelMP : MeasurePreserving labelChart := volume_measurePreserving_piCongrLeft _ names.symm
+  let jointPrior : Marked × R → ℝ := fun input =>
+    definition514MarkedCumulantFactor marked (fun root => prior (root, input.2)) input.1
+  have jointPriorL1 : Integrable jointPrior := by
+    have result := (labelMP.prod (MeasurePreserving.id (volume : Measure R))).integrable_comp_of_integrable priorL1
+    apply result.congr
+    filter_upwards [] with input
+    apply congrArg prior
+    apply Prod.ext
+    · funext label
+      change labelChart input.1 label = input.1 (names label)
+      simpa only [Equiv.symm_apply_apply] using
+        MeasurableEquiv.piCongrLeft_apply_apply names.symm
+          (β := fun _ : {label : ℕ // label ∈ marked.previousLabels} => PhasePoint d) input.1 (names label)
+    · rfl
+  have tensorL1 : Integrable (definition514MarkedTensorFactor marked fA) :=
+    Integrable.fintype_prod_dep (fun _ => factorL1)
+  have joint := integrable_split_history (definition514MarkedSplit (d := d) marked)
+    (measurePreserving_definition514MarkedSplit marked) jointPrior jointPriorL1 _ tensorL1
+  apply joint.congr
+  filter_upwards [] with input
+  exact (definition514MarkedEquation542Input_eq_split marked fA
+    (fun root => prior (root, input.2)) input.1).symm
+
+
+end
+end Boltzmann.HardSphere

@@ -1,0 +1,11 @@
+# Actual weighted marked steps and previous-input equality
+
+The original previous-H input can now be replaced by an almost-everywhere equal function inside the SAME weighted marked step. This is needed when a preceding integral identity holds almost everywhere. The conull set is on the literal Q roots and precedes every birth factor; neither prior needs a pointwise representative or an integrability assumption for this equality.
+
+The necessary extension in [Section5MarkedPaperStepHistory](../Boltzmann/HardSphere/Section5MarkedPaperStepHistory.lean) reuses the original marked split and label indexing to pull back prior equality. The existing actual geometric null-image law and the same root/nonroot chart then give the integral equality. A second appended producer uses the existing ordinary tensor-input and native-contraction proofs to supply joint root/nonroot integrability of an ordinary marked step. Previous proof bodies are unchanged.
+
+[Section5MarkedPaperTwoStep](../Boltzmann/HardSphere/Section5MarkedPaperTwoStep.lean) takes two original marked representatives whose intermediate root set is literally the second previous-label set. The first step supplies the joint prior/history integrability required by the second. The resulting actual two-step kernel is jointly integrable, and its nested integral equals the joint nonroot integral at almost every original Q root. Both original chronological weights, marked inputs, nonroot carriers and epsilon factors remain present. No section-integrability or output-integrability oracle is supplied.
+
+One new module and one necessary changed producer are checked; the three appended/new public declarations have a scoped standard-axiom audit. No unchanged accepted source is compiled, no old PASS is repeated for packaging and no objects are copied.
+
+The actual correlation-class terms still require their complete marked-recursion identification. The existing unweighted geometric source recursion is not silently assigned weighted joint integrability. The whole-molecule majorant and coefficient-one finite reindexing remain separate consumers, together with the exceptional terminal forward variant and final actual root-AE error synthesis. Chapter 5 is not yet closed; Chapters 3/4 stay closed and Chapters 6/7 remain deferred.
