@@ -458,3 +458,7 @@ The [one-sided geometric majorant](CHAPTER5_GEOMETRIC_MAJORANT.md) removes rever
 ### Chapter 5 literal forest majorant bridge
 
 The [literal forest and volume bridge](CHAPTER5_GEOMETRIC_MAJORANT.md#literal-forest-and-product-volume-bridge) reuses the original structural nonroot coordinate equivalence and initial-link identity to supply literal L, all source epsilon factors and product volumes to the actual geometric majorant. The original weighted recursive-kernel connection and exceptional terminal forward variant remain open; no Chapter 5 closure or Chapter 6/7 progress is asserted.
+
+### Chapter 5 actual weighted history transfer
+
+The [actual weighted history kernels](CHAPTER5_WEIGHTED_HISTORY.md) now have joint output L1 and a legitimate AE history-integral interchange, from joint input L1 and the original printed caps. Actual subset/cluster transfer, density-independent BODY readback and full paper weights are reused. The original recursive-summand identification and its concrete joint input bounds remain to be supplied, together with the exceptional terminal forward variant. Chapters 3/4 remain closed; Chapter 5 is not yet closed and Chapters 6/7 remain deferred.

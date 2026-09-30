@@ -1,0 +1,13 @@
+# Explanation batch 1069: complete original graft molecule and descendants
+
+The literal graft of arbitrary ordered original child classes now produces a complete original first-layer labeled molecule, with every Definition 3.1 well-formedness field proved internally. No target path, acyclicity or complete-molecule certificate is supplied as a premise.
+
+The new top edges are ends precisely on the top side. An incoming edge is an end precisely for an absent branch, and then it is a free bottom end. Every original bottom end survives; precisely the incoming original top is replaced by the new top. The complete end-side laws and full edge-owner fibers prove unique bottom and top endpoints for every particle, including absent input branches. Exact chosen-endpoint readers assemble unchanged, extended and one-atom leaf traversals into the complete LinePathWellFormed certificate, with original oriented bonds, both end arities, nodup and whole-fiber coverage.
+
+A parent step starting in either original branch stays there and is an actual original source parent step. The new root has no parent. Lifting complete parent paths back to their original branches proves parent acyclicity. The constructed molecule supplies first-layer atom/start assignments, the unique root sentinel, absent initial links, and an injective line labeling with root label one. Its only fixed end is the certified top of that root particle.
+
+Every graft atom is proved to descend from the new root: original branch roots meet their actual incoming edge, their original descendant paths embed, and the new root adds the entering parent bond. The complete original labeled molecule and all-descendants boundary are therefore closed.
+
+Proper Definition 14.1 family membership still needs original whole-component connectivity, intrinsic-root-atom identification and zero recollision number. Recovery of arbitrary original child classes, the child-pair surjection, summed recurrence and prescribed solution remain open. The Chapter 14 mainline continues through physical 14.2, integrated 14.5 and positive-layer 6.1 before Chapter 15. Chapters 12–13 remain closed in their agreed scope.
+
+Nine modules contain 781 source lines and 25 public declarations. Strict pinned Lean 4.32.1 source checks passed in 18.975, 17.523, 17.580, 19.584, 13.948, 14.808, 22.577, 26.526 and 34.294 seconds. The isolated 25-declaration axiom audit passed in 31.396 seconds with only propext, Classical.choice and Quot.sound. Checks used trust=0, warnings as errors, autoImplicit=false, default budgets and one own compiler. Failed logs were preserved before repairs; successful unchanged sources were not rerun. No new agent, task, heartbeat or integral backend was introduced.

@@ -8282,3 +8282,23 @@ Source SHA-256: `8d05b66cab7f5cd63cc5fbed5e6ba2f6b8d508b88eafb2241898205240680ac
 Source SHA-256: `3bb928b3459c4123ebd371bfaa19332cc1912327d93dadfb830f26d793c6e06c`.
 
 - `Boltzmann.HardSphere.Section5GeometricLiteralForestMajorant.geometricSourcePiece_literalForest_positive_majorant` — [source](../Boltzmann/HardSphere/Section5GeometricLiteralForestMajorant.lean#L30)
+
+## Section5ActualHistoryProductTransfer.lean
+
+Source SHA-256: `4ed78ace9be4d8d92a4731780b0e091b99eaba7c7defff6267e85c67ed019880`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_actualSubsetHistoryOperator` — [source](../Boltzmann/HardSphere/Section5ActualHistoryProductTransfer.lean#L79)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_actualComposedHistoryOperator` — [source](../Boltzmann/HardSphere/Section5ActualHistoryProductTransfer.lean#L144)
+
+## Section5CanonicalHistoryIntegral.lean
+
+Source SHA-256: `eae52031c911dffe69d1bdc648bb5bc2d4771b48c93c81608b6f35b9037f4a67`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalPaperOperator_historyIntegral` — [source](../Boltzmann/HardSphere/Section5CanonicalHistoryIntegral.lean#L24)
+
+## Section5CanonicalHistoryWeightedTransfer.lean
+
+Source SHA-256: `225cc8dcf5640590eaf11d607159f1840cefb9d0d5dd4c6f07feee604cfc354b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalWeightedHistoryOperator` — [source](../Boltzmann/HardSphere/Section5CanonicalHistoryWeightedTransfer.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.integrable_integral_canonicalPaperHistoryOperator` — [source](../Boltzmann/HardSphere/Section5CanonicalHistoryWeightedTransfer.lean#L86)
