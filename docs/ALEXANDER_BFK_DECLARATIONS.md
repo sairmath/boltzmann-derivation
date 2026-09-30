@@ -7852,3 +7852,49 @@ Source SHA-256: `0239704df6889067ecef4dafce87c39b03655f9f1ab0e91fa0b1f1835d7b6e7
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integral_abs_retainedActualPenroseOperator_le` — [source](../Boltzmann/HardSphere/Section5RetainedOutputContraction.lean#L47)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integral_abs_fullRegularRetainedComplementTerm_le` — [source](../Boltzmann/HardSphere/Section5RetainedOutputContraction.lean#L76)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.integral_fullErrorRetainedComplementMajorant_le` — [source](../Boltzmann/HardSphere/Section5RetainedOutputContraction.lean#L103)
+
+## Section5ActualCausalOperatorSymmetry.lean
+
+Source SHA-256: `3f8db9a9371a9015a35cde253aa2c2b94547b69776c2c2471fe0e8d3640a9364`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualCausalOperator_relabel` — [source](../Boltzmann/HardSphere/Section5ActualCausalOperatorSymmetry.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedIteration_symmetric` — [source](../Boltzmann/HardSphere/Section5ActualCausalOperatorSymmetry.lean#L71)
+
+## Section5ActualGrandCanonicalExpansion.lean
+
+Source SHA-256: `f9dabf37f3c8f294c024da78f4e1259f304fb14a4a8805f1d0e6c84a11669615`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPrevious_normalized_grandCanonical_expansion` — [source](../Boltzmann/HardSphere/Section5ActualGrandCanonicalExpansion.lean#L59)
+
+## Section5ActualRetainedDensityCongruence.lean
+
+Source SHA-256: `99b8a0025f95ce92189eb3511a500036d21dba8a6d03f4b20619e6dd7cae3a96`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedTerm_congr` — [source](../Boltzmann/HardSphere/Section5ActualRetainedDensityCongruence.lean#L32)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularRetainedComplementTerm_congr` — [source](../Boltzmann/HardSphere/Section5ActualRetainedDensityCongruence.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorRetainedComplementMajorant_congr` — [source](../Boltzmann/HardSphere/Section5ActualRetainedDensityCongruence.lean#L96)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualFullErrorSum_congr` — [source](../Boltzmann/HardSphere/Section5ActualRetainedDensityCongruence.lean#L117)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTailIntegral_congr` — [source](../Boltzmann/HardSphere/Section5ActualRetainedDensityCongruence.lean#L149)
+
+## Section5ActualSectorAESymmetry.lean
+
+Source SHA-256: `f0627e64bb54bbedef4adb01bd3dc5aaa45eb2ad820198082ae7925cd28a6e8b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualSector_normalized_expansion_of_ae_symmetric` — [source](../Boltzmann/HardSphere/Section5ActualSectorAESymmetry.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPreviousSector_normalized_expansion` — [source](../Boltzmann/HardSphere/Section5ActualSectorAESymmetry.lean#L70)
+
+## Section5ActualSymmetricDensityRepresentative.lean
+
+Source SHA-256: `fea1c197fb2ce422c9986ff656446bfe95a7fce41ba73bcc15167f4fd6e73921`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPreviousLayerDensity_symmetric` — [source](../Boltzmann/HardSphere/Section5ActualSymmetricDensityRepresentative.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.symmetricDensityRepresentative` — [source](../Boltzmann/HardSphere/Section5ActualSymmetricDensityRepresentative.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.symmetricDensityRepresentative_symmetric` — [source](../Boltzmann/HardSphere/Section5ActualSymmetricDensityRepresentative.lean#L72)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.symmetricDensityRepresentative_ae_eq` — [source](../Boltzmann/HardSphere/Section5ActualSymmetricDensityRepresentative.lean#L88)
+
+## Section5NormalizedSectorDensityCongruence.lean
+
+Source SHA-256: `5e6003e2466fee2f859d0c275fa913ad8eaad050aa876a43919c5ed74dfd5dc3`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_normalizedFullRegularSectorTerm_congr` — [source](../Boltzmann/HardSphere/Section5NormalizedSectorDensityCongruence.lean#L23)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_normalizedFullErrorSectorTerm_congr` — [source](../Boltzmann/HardSphere/Section5NormalizedSectorDensityCongruence.lean#L50)

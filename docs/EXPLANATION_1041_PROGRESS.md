@@ -1,0 +1,15 @@
+# Explanation batch 1041: actual tree free-input substitution and finite-prefix integration
+
+The original tree now selects its actual anchored slot and anchor owner from the free-top chart. For every complete background live tuple, inserting the free phase at its actual owner equals the existing two-slot chart with the other owner anchored. Applying the proved actual mixed C/O formula therefore integrates the original free phase without caller-supplied slot, chart, source or alignment certificates. Both recovered phases, signed clock and complete previous history remain in the existing backwardPrefixKernel. A private substitution lemma only transports an already proved chart identity; the public original-tree theorem discharges that identity from actual geometry.
+
+A deterministic finite assignment inserts precisely the first count original free phases at the actual scheduled owners. It is jointly measurable, reads each input exactly and has the literal zero/successor equations. Original freshness proves that the next anchor is independent of earlier inputs and that both current owner writes commute with all earlier insertions. No kernel or alternate integral backend is defined.
+
+The current ordered top pair is independent of those earlier assignments after the current free phase is inserted. Actual owner membership removes the newly inserted phase from the preceding background when that owner is overwritten. Consequently the recovered previous live tuple is exactly the earlier active assignment at the updated background. Restoring the recorded current ordered pair recovers the ENTIRE current live tuple, including all spectators. This gives the required joint test substitution for finite angular iteration without forgetting original top information.
+
+Finally, native finite-product phase volume is split at the last actual index. The inner law stays the complete actual backward prefix evaluated at that exact active full live tuple. Measurability and its s-finiteness are derived internally; the factor is one. This is a genuine finite-source integral identity, not independence or a supplied source equality.
+
+The finite whole-tree angular product, full V_n/(14.8), spatial Bol decomposition, physical IN identification and convergence remain open. Chapters 12–13 and stopped general 13.13 are unchanged. These modules are the actual substitution and finite-product steps needed to continue Chapter 14 before 15.
+
+Five modules contain 690 lines and 17 public declarations. FreeUpdate passed in 22.296 seconds, FreeAngular in 28.953 seconds, ActiveInputs in 25.430 seconds and PrefixSubstitution in 31.001 seconds. ActiveIntegral passed in 20.632 seconds. The isolated 17-declaration audit passed in 18.076 seconds with only propext, Classical.choice and Quot.sound. All failed logs were preserved before repairs. Strict pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false, default budgets and one own compiler were used. No full build or unchanged-successful-source repeat occurred.
+
+Nine production paths are the five modules, this record and the three registries.
