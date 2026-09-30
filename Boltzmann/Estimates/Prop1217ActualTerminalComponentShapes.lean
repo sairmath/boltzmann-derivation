@@ -28,24 +28,18 @@ theorem q1217_actual_component_atoms_empty
   have impossible : (R.atomEquiv.symm a).val ∈ (∅ : Finset source.incidence.Atom) := empty ▸ Finset.mem_univ _
   exact Finset.notMem_empty _ impossible
 
-/-- Every literal complete component of an allowed whole leaf is
-atom-empty or has an allowed whole shape, without assuming connectivity. -/
-theorem q1217_actual_component_allowed_shape
+/-- A nonempty restriction of an allowed leaf retains all its source atoms.
+This exposes the existing connectivity argument for actual good-pair readers. -/
+theorem q1217_actual_component_allowed_all_atoms
     {source target : MoleculeData} {components : Finset source.incidence.MoleculeComponent}
     (R : ComponentRestrictionRealization source target components)
-    (regular : source.incidence.IsRegular)
     (shapes : source.incidence.PieceIsTwo Finset.univ Finset.univ ∨
       source.incidence.PieceIsThree Finset.univ Finset.univ ∨
       source.incidence.PieceIsFour Finset.univ Finset.univ ∨
-      source.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ) :
-    (Finset.univ : Finset target.incidence.Atom) = ∅ ∨
-      target.incidence.PieceIsTwo Finset.univ Finset.univ ∨
-      target.incidence.PieceIsThree Finset.univ Finset.univ ∨
-      target.incidence.PieceIsFour Finset.univ Finset.univ ∨
-      target.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ := by
-  by_cases empty : (Finset.univ : Finset target.incidence.Atom) = ∅
-  · exact Or.inl empty
-  obtain ⟨a, _⟩ := Finset.nonempty_iff_ne_empty.mpr empty
+      source.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ)
+    (nonempty : Nonempty target.incidence.Atom) :
+    ∀ x : source.incidence.Atom, x ∈ source.atomsInMoleculeComponents components := by
+  obtain ⟨a⟩ := nonempty
   let old := (R.atomEquiv.symm a).val
   have oldRetained : old ∈ source.atomsInMoleculeComponents components := (R.atomEquiv.symm a).property
   have singleRetained (n : source.incidence.Atom) (one : (Finset.univ : Finset source.incidence.Atom) = {n}) :
@@ -83,6 +77,27 @@ theorem q1217_actual_component_allowed_shape
       rcases membership with rfl | rfl
       · exact both.1
       · exact both.2
+  exact allAtoms
+
+/-- Every literal complete component of an allowed whole leaf is
+atom-empty or has an allowed whole shape, without assuming connectivity. -/
+theorem q1217_actual_component_allowed_shape
+    {source target : MoleculeData} {components : Finset source.incidence.MoleculeComponent}
+    (R : ComponentRestrictionRealization source target components)
+    (regular : source.incidence.IsRegular)
+    (shapes : source.incidence.PieceIsTwo Finset.univ Finset.univ ∨
+      source.incidence.PieceIsThree Finset.univ Finset.univ ∨
+      source.incidence.PieceIsFour Finset.univ Finset.univ ∨
+      source.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ) :
+    (Finset.univ : Finset target.incidence.Atom) = ∅ ∨
+      target.incidence.PieceIsTwo Finset.univ Finset.univ ∨
+      target.incidence.PieceIsThree Finset.univ Finset.univ ∨
+      target.incidence.PieceIsFour Finset.univ Finset.univ ∨
+      target.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ := by
+  by_cases empty : (Finset.univ : Finset target.incidence.Atom) = ∅
+  · exact Or.inl empty
+  obtain ⟨a, _⟩ := Finset.nonempty_iff_ne_empty.mpr empty
+  have allAtoms := q1217_actual_component_allowed_all_atoms R shapes ⟨a⟩
   have singles := q1217_actual_component_all_atom_singleton_shapes R regular allAtoms
   apply Or.inr
   rcases shapes with two | three | four | pair

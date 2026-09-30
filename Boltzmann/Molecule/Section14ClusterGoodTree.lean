@@ -19,7 +19,8 @@ namespace Boltzmann.Molecule.RawIncidence
 open Classical
 noncomputable section
 
-private theorem indexed_count {M : RawIncidence} {d n : ℕ} (ctx : GoodnessContext d M)
+/-- Distinct original cluster blocks contribute their full good count on one common support. -/
+theorem section14_goodCount_indexed {M : RawIncidence} {d n : ℕ} (ctx : GoodnessContext d M)
     (blocks : Fin n → M.CutMolecule) {Q : Type} [Fintype Q] [DecidableEq Q]
     (index : Q ↪ Fin n) (good : ∀ q, 1 ≤ ctx.goodCount (blocks (index q))) :
     Fintype.card Q ≤ ctx.goodCount (List.ofFn blocks).flatten := by
@@ -84,7 +85,7 @@ theorem section14_cluster_good_tree (M : RawIncidence)
       exact (good q j).trans (section14_goodCount_restrict epsilon
         (small := restricted) (large := support ∩ nearFarCases d M epsilon (pairs q).1 (pairs q).2 j)
         (fun _ member => ⟨subset member, included member⟩) links layers _)
-    have count := indexed_count ctx (fun i => M.section14RecordedPieces (blocks i).steps) index blockGood
+    have count := section14_goodCount_indexed ctx (fun i => M.section14RecordedPieces (blocks i).steps) index blockGood
     have components : M.section14RecordedPieces R.steps =
         (List.ofFn fun i => M.section14RecordedPieces (blocks i).steps).flatten := by
       rw [record]

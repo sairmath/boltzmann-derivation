@@ -157,6 +157,54 @@ private theorem currentCut_broken_pair_has_fixed
     rw [equal]
     exact qFixed
 
+/-- Section 14's fixed-end witnesses survive the actual complement cut
+as the same original O-serial pair, even when the chosen fixed side flips. -/
+theorem section14_currentCut_o_fixed_pair_iff
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (S : Finset M.Atom) {p : M.Port} (retained : M.portAtom p ∈ S)
+    (kind : M.atomKind (M.portAtom p) = .O) :
+    let N := generalCutIncidence hpath hacyclic Sᶜ
+    (M.portForm S p = .nonemptyEnd .fixed ∨
+      M.portForm S (M.serialPartner hpath p) = .nonemptyEnd .fixed) ↔
+    (N.portForm S p = .nonemptyEnd .fixed ∨
+      N.portForm S (M.serialPartner hpath p) = .nonemptyEnd .fixed) := by
+  classical
+  intro N
+  let mate := M.serialPartner hpath p
+  have serial : M.SerialPortsAt p mate := M.serialPortsAt_serialPartner hpath p
+  have mateRetained : M.portAtom mate ∈ S := serial.1 ▸ retained
+  have actual (q : M.Port) (hq : M.portAtom q ∈ S) :
+      N.portForm S q = N.edgeForm (N.portEdge q) :=
+    N.portForm_of_intact (p1218_currentCut_segmentIntact_on_remainder hpath hacyclic S hq)
+  have sameSegment := M.sameMaximalOvSegment_of_serialPortsAt kind serial
+  by_cases intact : M.SegmentIntact S (M.portEdge p)
+  · have mateIntact := (M.segmentIntact_congr S sameSegment).mp intact
+    have first : N.portForm S p = M.portForm S p :=
+      (actual p retained).trans ((currentCut_intact_port_form hpath hacyclic S intact).trans
+        (M.portForm_of_intact intact).symm)
+    have second : N.portForm S mate = M.portForm S mate :=
+      (actual mate mateRetained).trans ((currentCut_intact_port_form hpath hacyclic S mateIntact).trans
+        (M.portForm_of_intact mateIntact).symm)
+    change (_ ∨ M.portForm S mate = _) ↔ (_ ∨ N.portForm S mate = _)
+    rw [first, second]
+  · have mateBroken : ¬ M.SegmentIntact S (M.portEdge mate) :=
+      fun h => intact ((M.segmentIntact_congr S sameSegment).mpr h)
+    have oldPresent : M.portForm S p = .nonemptyEnd .fixed ∨
+        M.portForm S mate = .nonemptyEnd .fixed := by
+      cases side : M.portSide p with
+      | bottom => exact Or.inl (M.portForm_of_broken_oAtom_bottom intact kind side)
+      | top =>
+          have mateSide : M.portSide mate = .bottom := by
+            cases otherSide : M.portSide mate with
+            | bottom => rfl
+            | top => exact False.elim (serial.2.1 (side.trans otherSide.symm))
+          exact Or.inr (M.portForm_of_broken_oAtom_bottom mateBroken (serial.1 ▸ kind) mateSide)
+    have newPresent := currentCut_broken_pair_has_fixed hpath hacyclic S retained intact
+    change N.edgeForm (N.portEdge p) = .nonemptyEnd .fixed ∨
+      N.edgeForm (N.portEdge mate) = .nonemptyEnd .fixed at newPresent
+    rw [← actual p retained, ← actual mate mateRetained] at newPresent
+    exact ⟨fun _ => newPresent, fun _ => oldPresent⟩
+
 private theorem currentCut_o_fixed_card
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
     (S : Finset M.Atom) {a : M.Atom} (ha : a ∈ S) (hO : M.atomKind a = .O) :
@@ -220,57 +268,8 @@ private theorem currentCut_o_fixed_card
   have pairPresence (p : M.Port) (owner : M.portAtom p = a) :
       (p ∈ F ∨ partner p ∈ F) ↔ (p ∈ G ∨ partner p ∈ G) := by
     have mateOwner : M.portAtom (partner p) = a := (serial p).1.symm.trans owner
-    have kind : M.atomKind (M.portAtom p) = .O := owner ▸ hO
-    have sameSegment := M.sameMaximalOvSegment_of_serialPortsAt kind (serial p)
-    by_cases intact : M.SegmentIntact S (M.portEdge p)
-    · have mateIntact := (M.segmentIntact_congr S sameSegment).mp intact
-      have pForm : N0.portForm S p = M.portForm S p :=
-        (actualForm p owner).trans
-          ((currentCut_intact_port_form hpath hacyclic S intact).trans
-            (M.portForm_of_intact intact).symm)
-      have mateForm : N0.portForm S (partner p) = M.portForm S (partner p) :=
-        (actualForm (partner p) mateOwner).trans
-          ((currentCut_intact_port_form hpath hacyclic S mateIntact).trans
-            (M.portForm_of_intact mateIntact).symm)
-      have first : p ∈ F ↔ p ∈ G := by
-        refine (M.mem_fixedPortsIn S a p).trans ?_
-        refine Iff.trans ?_ (N0.mem_fixedPortsIn S a p).symm
-        change (M.portAtom p = a ∧ M.portForm S p = .nonemptyEnd .fixed) ↔
-          (M.portAtom p = a ∧ N0.portForm S p = .nonemptyEnd .fixed)
-        rw [pForm]
-      have second : partner p ∈ F ↔ partner p ∈ G := by
-        refine (M.mem_fixedPortsIn S a (partner p)).trans ?_
-        refine Iff.trans ?_ (N0.mem_fixedPortsIn S a (partner p)).symm
-        change (M.portAtom (partner p) = a ∧
-          M.portForm S (partner p) = .nonemptyEnd .fixed) ↔
-          (M.portAtom (partner p) = a ∧ N0.portForm S (partner p) = .nonemptyEnd .fixed)
-        rw [mateForm]
-      exact or_congr first second
-    · have mateBroken : ¬ M.SegmentIntact S (M.portEdge (partner p)) :=
-        fun mateIntact => intact ((M.segmentIntact_congr S sameSegment).mpr mateIntact)
-      have oldPresent : p ∈ F ∨ partner p ∈ F := by
-        cases side : M.portSide p with
-        | bottom =>
-            exact Or.inl ((M.mem_fixedPortsIn S a p).mpr
-              ⟨owner, M.portForm_of_broken_oAtom_bottom intact kind side⟩)
-        | top =>
-            have mateSide : M.portSide (partner p) = .bottom := by
-              cases otherSide : M.portSide (partner p) with
-              | bottom => rfl
-              | top => exact False.elim ((serial p).2.1 (side.trans otherSide.symm))
-            exact Or.inr ((M.mem_fixedPortsIn S a (partner p)).mpr
-              ⟨mateOwner, M.portForm_of_broken_oAtom_bottom mateBroken
-                (mateOwner ▸ hO) mateSide⟩)
-      have newPresent : p ∈ G ∨ partner p ∈ G := by
-        rcases currentCut_broken_pair_has_fixed hpath hacyclic S (owner ▸ ha) intact with
-          first | second
-        · apply Or.inl
-          apply (N0.mem_fixedPortsIn S a p).mpr
-          exact ⟨owner, (actualForm p owner).trans first⟩
-        · apply Or.inr
-          apply (N0.mem_fixedPortsIn S a (partner p)).mpr
-          exact ⟨mateOwner, (actualForm (partner p) mateOwner).trans second⟩
-      exact ⟨fun _ => newPresent, fun _ => oldPresent⟩
+    have law := section14_currentCut_o_fixed_pair_iff hpath hacyclic S (owner ▸ ha) (owner ▸ hO)
+    simpa only [F, memG, M.mem_fixedPortsIn, owner, mateOwner, true_and] using law
   have imageMem (E : Finset M.Port) (p : M.Port) :
       p ∈ E.image partner ↔ partner p ∈ E := by
     constructor

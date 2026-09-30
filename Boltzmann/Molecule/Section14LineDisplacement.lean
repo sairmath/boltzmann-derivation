@@ -86,7 +86,9 @@ theorem section14_position_join_of_regular_serial {atom : M.Atom} {lower upper :
     rw [heq.1, heq.2]
     exact hsecond
 
-private theorem serial_displacement
+/-- The existing one-event position bound, also used to localize every
+original edge before the Section 14 cut-subcase estimates. -/
+theorem section14_serial_position_displacement
     (path : M.LinePathWellFormed) (presentations : M.Definition73AtomBranchPresentationFamily)
     (epsilon : ℝ) (state : Definition73AllEdgeRealAssociatedVariables d M)
     {T R : ℝ} (timeNonnegative : 0 ≤ T)
@@ -123,13 +125,13 @@ private theorem walk_displacement
   induction walk with
   | finish serial =>
       simpa only [RawIncidence.LineTraversal.atoms, List.length_singleton, Nat.cast_one, one_mul] using
-        serial_displacement path presentations epsilon state timeNonnegative regular times velocities serial
+        section14_serial_position_displacement path presentations epsilon state timeNonnegative regular times velocities serial
   | @step incoming bond top child parent serial parentVia rest ih =>
       calc
         _ ≤ ‖(state.1 top).1 - (state.1 bond).1‖ + ‖(state.1 bond).1 - (state.1 incoming).1‖ :=
           norm_sub_le_norm_sub_add_norm_sub _ _ _
         _ ≤ (rest.atoms.length : ℝ) * (2 * T * R) + 2 * T * R :=
-          add_le_add ih (serial_displacement path presentations epsilon state timeNonnegative regular times velocities serial)
+          add_le_add ih (section14_serial_position_displacement path presentations epsilon state timeNonnegative regular times velocities serial)
         _ = _ := by simp only [RawIncidence.LineTraversal.atoms, List.length_cons, Nat.cast_add, Nat.cast_one]; ring
 
 /-- Every original line, including empty ones, has the actual endpoint
