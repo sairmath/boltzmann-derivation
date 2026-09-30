@@ -45317,3 +45317,29 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LabeledMolecule.section14ZeroTreeInputSource_native_split
 #print axioms Boltzmann.Molecule.LabeledMolecule.section14ZeroTreeInputIntegral_root_recurrence
 #print axioms Boltzmann.Molecule.LabeledMolecule.section14ZeroTreeInputIntegral_boltzmann_recurrence
+
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_original_overlap_count_split
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14_original_overlap_sign_split
+#print axioms Boltzmann.Molecule.Section14DescendantSubmolecule.overlapCount
+#print axioms Boltzmann.Molecule.Section14DescendantSubmolecule.rootedOverlapCount
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalSignedBranchInputIntegral
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalSignedBranchInputIntegral_none
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14OriginalSignedBranchInputIntegral_some
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14ZeroTreeInputIntegral_signed_boltzmann_recurrence
+
+#print axioms Boltzmann.Molecule.Section14DescendantTree
+#print axioms Boltzmann.Molecule.Section14DescendantTreeClass
+#print axioms Boltzmann.Molecule.Section14DescendantTree.particleCount
+#print axioms Boltzmann.Molecule.section14DescendantTreeClass_finite
+#print axioms Boltzmann.Molecule.section14DescendantTreeClass_zero_empty
+#print axioms Boltzmann.Molecule.Section14DescendantSubmolecule.bounds_eq
+#print axioms Boltzmann.Molecule.Section14DescendantSubmolecule.linkCount_zero
+#print axioms Boltzmann.Molecule.LabeledMolecule.section14RootBoundary_descendantTree
+#print axioms Boltzmann.Molecule.Section14DescendantTree.child_member
+#print axioms Boltzmann.Molecule.Section14DescendantTree.childClass
+#print axioms Boltzmann.Molecule.Section14DescendantTree.child_order_bounds
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootBoundaryIso
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootBoundary_class_eq
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootPresentation
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootPresentation_topFirst
+#print axioms Boltzmann.Molecule.Section14DescendantTree.rootPresentation_unique

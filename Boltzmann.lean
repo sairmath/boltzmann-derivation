@@ -1395,7 +1395,9 @@ import Boltzmann.Estimates.Section14PaperSpatialFactor
 import Boltzmann.Estimates.Section14RetainedVelocityTails
 import Boltzmann.Estimates.Section14ScaledInputBol
 import Boltzmann.Estimates.Section14ScaledVelocityTails
+import Boltzmann.Estimates.Section14SignedBranchIntegral
 import Boltzmann.Estimates.Section14SignedInputPaperBol
+import Boltzmann.Estimates.Section14SignedTreeBoltzmannRecurrence
 import Boltzmann.Estimates.Section14SpatialBallBolBound
 import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
 import Boltzmann.Estimates.Section14SpatialDyadicSum
@@ -8259,6 +8261,7 @@ import Boltzmann.Molecule.Section14ActualBranchOriginalSource
 import Boltzmann.Molecule.Section14ActualBranchParameterLaw
 import Boltzmann.Molecule.Section14ActualBranchSource
 import Boltzmann.Molecule.Section14ActualBranchSourceReaders
+import Boltzmann.Molecule.Section14ActualChildTreeClass
 import Boltzmann.Molecule.Section14AngularDraw
 import Boltzmann.Molecule.Section14AngularFluxBound
 import Boltzmann.Molecule.Section14AngularSurfaceForm
@@ -8281,12 +8284,14 @@ import Boltzmann.Molecule.Section14CanonicalPresentations
 import Boltzmann.Molecule.Section14CanonicalRetainedTransport
 import Boltzmann.Molecule.Section14CanonicalShapeTransport
 import Boltzmann.Molecule.Section14DescendantAngularDraw
+import Boltzmann.Molecule.Section14DescendantClassMembership
 import Boltzmann.Molecule.Section14DescendantFreeTopAlignment
 import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
 import Boltzmann.Molecule.Section14DescendantLayers
 import Boltzmann.Molecule.Section14DescendantNativeCoordinates
 import Boltzmann.Molecule.Section14DescendantNativeTimeDomain
 import Boltzmann.Molecule.Section14DescendantOriginalSource
+import Boltzmann.Molecule.Section14DescendantOverlapCount
 import Boltzmann.Molecule.Section14DescendantPrefixCounts
 import Boltzmann.Molecule.Section14DescendantPrefixGeometry
 import Boltzmann.Molecule.Section14DescendantPrefixParameters
@@ -8304,6 +8309,7 @@ import Boltzmann.Molecule.Section14DescendantSurfaceInput
 import Boltzmann.Molecule.Section14DescendantSurfaceRootBackground
 import Boltzmann.Molecule.Section14DescendantSurfaceUpdates
 import Boltzmann.Molecule.Section14DescendantTopEnds
+import Boltzmann.Molecule.Section14DescendantTreeClass
 import Boltzmann.Molecule.Section14DescendantTreeGeometry
 import Boltzmann.Molecule.Section14InputFixedTopTwist
 import Boltzmann.Molecule.Section14InputPointwiseTwist
@@ -8343,6 +8349,7 @@ import Boltzmann.Molecule.Section14OriginalTreeFreeAngular
 import Boltzmann.Molecule.Section14OriginalTreeFreeBranchLines
 import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
 import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+import Boltzmann.Molecule.Section14OriginalTreeOverlapSplit
 import Boltzmann.Molecule.Section14OriginalTreeParameterSplit
 import Boltzmann.Molecule.Section14OriginalTreePrefixSubstitution
 import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
@@ -8362,6 +8369,7 @@ import Boltzmann.Molecule.Section14RootBoundaryConvention
 import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 import Boltzmann.Molecule.Section14RootBoundaryGeometry
 import Boltzmann.Molecule.Section14RootBoundaryIso
+import Boltzmann.Molecule.Section14RootBoundaryTreeFamily
 import Boltzmann.Molecule.Section14RootedPortRigidity
 import Boltzmann.Molecule.Section14RootedRigidity
 import Boltzmann.Molecule.Section14SignedAngularClocks
@@ -8369,9 +8377,11 @@ import Boltzmann.Molecule.Section14TreeAuxiliaryForest
 import Boltzmann.Molecule.Section14TreeClassEmbedding
 import Boltzmann.Molecule.Section14TreeClassInvolution
 import Boltzmann.Molecule.Section14TreeClusterRanks
+import Boltzmann.Molecule.Section14TreeFamilyBoundaryIso
 import Boltzmann.Molecule.Section14TreeFreeTopCoordinates
 import Boltzmann.Molecule.Section14TreeMembership
 import Boltzmann.Molecule.Section14TreeParticleCount
+import Boltzmann.Molecule.Section14TreeRootPresentation
 import Boltzmann.Molecule.Section14TreeTopFreePort
 import Boltzmann.Molecule.Section14Twist
 import Boltzmann.Molecule.Section14TwistFixedTopIntegral
