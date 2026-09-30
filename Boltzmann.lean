@@ -1368,6 +1368,7 @@ import Boltzmann.Estimates.Section10RealScaleInitialLinks
 import Boltzmann.Estimates.Section10RealScaleSize
 import Boltzmann.Estimates.Section10RealScaleTSize
 import Boltzmann.Estimates.Section10RealScaleTruncationSize
+import Boltzmann.Estimates.Section14ActualBranchIntegral
 import Boltzmann.Estimates.Section14ActualRemainder
 import Boltzmann.Estimates.Section14AngularGaussianClock
 import Boltzmann.Estimates.Section14FirstLayerInputBol
@@ -1377,7 +1378,9 @@ import Boltzmann.Estimates.Section14OriginalInputBol
 import Boltzmann.Estimates.Section14OriginalInputFullBol
 import Boltzmann.Estimates.Section14OriginalTreeActiveTopChart
 import Boltzmann.Estimates.Section14OriginalTreeAngularMajorant
+import Boltzmann.Estimates.Section14OriginalTreeBoltzmannRecurrence
 import Boltzmann.Estimates.Section14OriginalTreeGaussianReduction
+import Boltzmann.Estimates.Section14OriginalTreeIntegralRecurrence
 import Boltzmann.Estimates.Section14OriginalTreeLocalizedBol
 import Boltzmann.Estimates.Section14OriginalTreeNormalization
 import Boltzmann.Estimates.Section14OriginalTreeNormalizedAngular
@@ -1400,6 +1403,7 @@ import Boltzmann.Estimates.Section14TreeVelocityClock
 import Boltzmann.Estimates.Section14VelocityTailWeights
 import Boltzmann.Estimates.Section14ZeroInputBol
 import Boltzmann.Estimates.Section14ZeroSignedInputBol
+import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingletonVelocityCoordinates
 import Boltzmann.Estimates.SingularVolterra
@@ -8251,6 +8255,10 @@ import Boltzmann.Molecule.Section10.Section12Consumers
 import Boltzmann.Molecule.Section10.Section12MeasureConsumers
 import Boltzmann.Molecule.Section10.Section12PhysicalConsumers
 import Boltzmann.Molecule.Section10.SegmentEventTimes
+import Boltzmann.Molecule.Section14ActualBranchOriginalSource
+import Boltzmann.Molecule.Section14ActualBranchParameterLaw
+import Boltzmann.Molecule.Section14ActualBranchSource
+import Boltzmann.Molecule.Section14ActualBranchSourceReaders
 import Boltzmann.Molecule.Section14AngularDraw
 import Boltzmann.Molecule.Section14AngularFluxBound
 import Boltzmann.Molecule.Section14AngularSurfaceForm
@@ -8275,7 +8283,10 @@ import Boltzmann.Molecule.Section14CanonicalShapeTransport
 import Boltzmann.Molecule.Section14DescendantAngularDraw
 import Boltzmann.Molecule.Section14DescendantFreeTopAlignment
 import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+import Boltzmann.Molecule.Section14DescendantLayers
 import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+import Boltzmann.Molecule.Section14DescendantNativeTimeDomain
+import Boltzmann.Molecule.Section14DescendantOriginalSource
 import Boltzmann.Molecule.Section14DescendantPrefixCounts
 import Boltzmann.Molecule.Section14DescendantPrefixGeometry
 import Boltzmann.Molecule.Section14DescendantPrefixParameters
@@ -8283,6 +8294,7 @@ import Boltzmann.Molecule.Section14DescendantPrefixSeparation
 import Boltzmann.Molecule.Section14DescendantRootedMolecule
 import Boltzmann.Molecule.Section14DescendantSchedule
 import Boltzmann.Molecule.Section14DescendantScheduledOwners
+import Boltzmann.Molecule.Section14DescendantSignedClocks
 import Boltzmann.Molecule.Section14DescendantSubmolecule
 import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
 import Boltzmann.Molecule.Section14DescendantSurfaceBottom
@@ -8300,6 +8312,9 @@ import Boltzmann.Molecule.Section14InputWholeRawTwist
 import Boltzmann.Molecule.Section14IntrinsicTwist
 import Boltzmann.Molecule.Section14LastAtomSchedule
 import Boltzmann.Molecule.Section14LineDisplacement
+import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+import Boltzmann.Molecule.Section14NativeChildParameterReaders
+import Boltzmann.Molecule.Section14NativeTreeParameterSplit
 import Boltzmann.Molecule.Section14OriginalBinaryClockDomain
 import Boltzmann.Molecule.Section14OriginalBinarySplit
 import Boltzmann.Molecule.Section14OriginalBranchLines
@@ -8369,6 +8384,9 @@ import Boltzmann.Molecule.Section14TwistWholeRawComposition
 import Boltzmann.Molecule.Section14UncoloredShape
 import Boltzmann.Molecule.Section14ZeroCollisionFormula
 import Boltzmann.Molecule.Section14ZeroCollisionIntegral
+import Boltzmann.Molecule.Section14ZeroTreeInputSource
+import Boltzmann.Molecule.Section14ZeroTreeNativeSource
+import Boltzmann.Molecule.Section14ZeroTreeSourceFactorization
 import Boltzmann.Molecule.Section15ActivationEndpoints
 import Boltzmann.Molecule.Section15AssociatedLocalSource
 import Boltzmann.Molecule.Section15BoundaryBalance
