@@ -30,7 +30,7 @@ open ComponentRestrictionConstruction Boltzmann.HardSphere
 
 noncomputable section
 
-private theorem canonicalRestrictionPhysicalIso_retarget_edge_decode
+theorem canonicalRestrictionPhysicalIso_retarget_edge_decode
     {domain ambient : LabeledMolecule}
     {before after : Finset ambient.data.incidence.MoleculeComponent}
     (hset : before = after)

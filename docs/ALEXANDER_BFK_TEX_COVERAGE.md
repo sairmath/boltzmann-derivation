@@ -1546,3 +1546,31 @@ The [actual component PAPER batch](CHAPTER5_ACTUAL_COMPONENT_PAPER.md) proves th
 ## Actual marked AL-prime product
 
 The [actual marked C-base AL-prime product](CHAPTER5_MARKED_ACTUAL_ALLOWED.md) constructs every original marked slot from the genuine physical split, excludes discarded rootless components from the residual slot, and recomputes each physical forest and full AL-prime set. Actual local noninteraction products recover the entire original multiplier pointwise. The existing retained factor proof is generalized in place and reused. Mixed-component terminal identification, signed operator readback, recurrence and final AE-root errors remain; this does not close Chapter 5.
+
+## Actual marked terminal bridge for Theorem 1
+
+The [canonical marked terminal bridge](CHAPTER5_MARKED_ACTUAL_TERMINAL.md) connects the mixed components of the actual error recurrence to the physical C-bases used by their proved AL-prime product. It uses the original paper roots, constructs the complete deletion and preserves the same literal raw-edge ancestry. Existing geometry is reused, including a visibility-only export of one already proved edge-reader helper. Full signed operator readback, actual recurrence and final AE-root errors remain; this is not Chapter 5 closure.
+
+### Chapter 5 complete actual marked weight on the retained raw operator
+
+The [actual signed marked operator bridge](CHAPTER5_MARKED_ACTUAL_SIGNED.md) combines the original O-sign, full PAPER and complete AL-prime products, then transports that equality to the actual original retained raw operator on one output conull set before all densities. It uses the original paper roots and actual mixed geometric update. The local marked-operator composition, original E_H recurrence, broad error terminal and final AE-root synthesis remain; Chapter 5 is not declared closed.
+
+### Chapter 5 intrinsic actual marked forest
+
+The [actual marked intrinsic forest](CHAPTER5_MARKED_ACTUAL_FOREST.md) identifies the independently induced physical forest exactly with the same mixed component's own O-atom pairs under its constructed deletion and already proved terminal map. Coverage and original raw-edge tags are proved from the original creation trace, with no legacy boundary link. This supplies the forest needed by the local marked-operator composition; the original E_H recurrence and final broad-error synthesis still remain.
+
+### Chapter 5 full actual marked weight locality
+
+The [complete marked weight locality](CHAPTER5_MARKED_ACTUAL_LOCALITY.md) uses the same physical terminal label set and existing BODY, ordered-contact and owned-interaction locality. Its AE representative retains the full signed PAPER/AL-prime multiplier and ignores all outside coordinates pointwise. One existing helper is exposed, with a minimal retained-factor wrapper unfolding repair. Actual component operator composition and original E_H/final-error synthesis remain open.
+
+### Chapter 5 complete actual marked raw-operator composition
+
+The [actual marked operator composition](CHAPTER5_MARKED_ACTUAL_COMPOSITION.md) identifies the full weighted raw operator of the actual component product with the literal composition of every complete local operator, for arbitrary signed inputs. The residual, all raw fibers, finite-fiber proof and forward null-image law are retained. Comparison with the original whole mixed update and the original E_H/final-error synthesis remain open.
+
+### Chapter 5 original retained-to-marked operator identity
+
+The [actual marked operator readback](CHAPTER5_MARKED_ACTUAL_READBACK.md) identifies the original whole mixed update with its complete marked product on full weight support, using existing cluster geometry. Genuine forward null images and full raw fibers give the original sourceRetained signed operator as the complete marked local-operator composition on one output AE set before all signed densities. The original E_H recurrence and final broad-error synthesis remain open.
+
+### Chapter 5 actual original marked-input output product
+
+The [actual marked-input product](CHAPTER5_MARKED_ACTUAL_INPUT_PRODUCT.md) identifies every complete native local operator with the existing marked component lift and applies the already proved input factorization. The original retained signed operator on the original f_A tensor E_H input is the product of its actual local outputs on one physical output AE set before all factor functions and normalized coherent cumulants. AE-root nonroot integration, original nonconstant class sums and E_H/final-error synthesis remain.
