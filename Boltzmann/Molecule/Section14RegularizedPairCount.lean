@@ -39,7 +39,9 @@ private theorem original_atom_connected (M : LabeledMolecule) (root : M.data.inc
       (M.data.incidence.moleculeComponentOfEdge_eq_componentOfLine_of_owner
         M.wellFormed.linePathWellFormed _ f rfl).symm)
 
-private theorem connected_rho_card (M : LabeledMolecule) (root : M.data.incidence.Line)
+/-- The original connected molecule has the line-collision Euler count.
+Also consumed by the one-O error creation in Section 14.3 Point 5. -/
+theorem section14_connected_rho_card (M : LabeledMolecule) (root : M.data.incidence.Line)
     (connected : ∀ line : M.data.incidence.Line,
       HardSphere.definition57ExactComponentOfLine M root = HardSphere.definition57ExactComponentOfLine M line) :
     M.data.incidence.recollisionNumber M.wellFormed.bondOrientation Finset.univ =
@@ -84,9 +86,9 @@ theorem section14RegularizedData_sigmaCount
       - M.data.incidence.recollisionNumber M.wellFormed.bondOrientation Finset.univ := by
   have boundaryRho : (Boundary).data.incidence.recollisionNumber (Boundary).wellFormed.bondOrientation Finset.univ =
       M.data.incidence.recollisionNumber M.wellFormed.bondOrientation Finset.univ := by
-    rw [connected_rho_card (Boundary) (M.section14RootLine uniqueRoot)
+    rw [section14_connected_rho_card (Boundary) (M.section14RootLine uniqueRoot)
       (M.section14RootBoundary_connected uniqueRoot connected hasAtom),
-      connected_rho_card M (M.section14RootLine uniqueRoot) connected]
+      section14_connected_rho_card M (M.section14RootLine uniqueRoot) connected]
     rfl
   have sigma := Section14RootSegment.incidence_sigmaCount_eq_neg_original_rho
     (Boundary).data.incidence Root (Boundary).wellFormed.linePathWellFormed (Boundary).wellFormed.parentAcyclic

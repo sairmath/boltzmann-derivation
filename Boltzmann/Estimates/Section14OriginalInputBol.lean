@@ -96,6 +96,13 @@ private theorem bol_tsum_le {I : Type*} [Countable I] {d : ℕ}
         ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} => bolIntegrand beta (f index) point.1) phase
     _ = _ := ENNReal.tsum_comm
 
+/-- Reuse the original lattice-supremum summation proof for the actual
+mixed-input localization in Section 14.3 Point 2. -/
+theorem section14_bolNorm_tsum_le {I : Type*} [Countable I] {d : ℕ}
+    (beta : ℝ) (f : I → PhasePoint d → ℝ≥0∞) :
+    bolNorm beta (fun phase => ∑' index, f index phase) ≤ ∑' index, bolNorm beta (f index) :=
+  bol_tsum_le beta f
+
 namespace LabeledMolecule
 
 variable (M : LabeledMolecule)

@@ -1785,3 +1785,7 @@ The [exceptional whole-history and supported-count proof](CHAPTER5_WHOLE_HISTORY
 ## Section 5 actual PAPER consumer checkpoint
 
 The [new proved consumers](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) connect actual next cumulants and Err1 to complete PAPER/whole-source sums, retain the original target classes, and derive the actual residual-family iteration from a genuine initial tensor expansion. This does not yet prove its required initial source bound or exceptional canonical target reindexing. No output L1 or geometric measurability/integrability assumption is introduced.
+
+## Actual initial data and original exceptional target checkpoint
+
+The [actual initial/error-target increment](CHAPTER5_ACTUAL_INITIAL_ERROR_TARGET.md) constructs the genuine normalized initial coherent cumulant, including its zero sector and L1, and directly supplies the actual residual-family iteration. The complete exceptional PAPER permutation average cancels its original factorial; existing whole-cut and prefix recovery inject the actual identity sources into the original bounded error target fibre. The same whole-Q target sum bounds the unchanged Err1 for ell >= 2 under the previous PAPER induction estimate. The actual first-layer quantitative PAPER starting bound and final common initial-data assembly remain; the true initial expansion does not prove that bound. The preceding c2be135e increment has scoped acceptance C1648 pending fresh integration QA. No Chapter 5 closure or Chapter 6/7 progress is claimed.

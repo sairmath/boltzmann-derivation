@@ -310,3 +310,48 @@ theorem exists_pos_actualLayerResidualFamily_le_sum
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualFamilyIteration
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualFamilyIteration
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical Section4ActualAE
+open Section5ActualErrorSplit Section5ActualResidualFamilyNormBound
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+
+/-- Public readback of the same state already used in the actual residual-family iteration. -/
+def actualConstructedLayerState {d : ℕ} (parameters : Proposition325Parameters)
+    (hd : 2 ≤ d)
+    (two : ∀ ell, 1 ≤ ell → ell ≤ parameters.L → 2 ≤ parameters.Lambda ell)
+    (factor : PhasePoint d → ℝ)
+    (cumulant : Definition514NormalizedRelabelingCoherentCumulant d) :
+    ℕ → (PhasePoint d → ℝ) × Definition514NormalizedRelabelingCoherentCumulant d :=
+  actualFactorCumulantFamily parameters hd two factor cumulant
+
+/-- The existing state, original residual, genuine L1 and actual correlation expansion are read together. -/
+theorem actualConstructedLayerState_spec {d : ℕ} (parameters : Proposition325Parameters)
+    (hd : 2 ≤ d)
+    (two : ∀ ell, 1 ≤ ell → ell ≤ parameters.L → 2 ≤ parameters.Lambda ell)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (factor : PhasePoint d → ℝ) (factorL1 : Integrable factor)
+    (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+    (cumulantL1 : ∀ H, Integrable (cumulant.coherent.value H))
+    (initialExpansion : ∀ N, ∀ᵐ initial : Configuration d N ∂volume,
+      actualSignedCorrelation parameters.epsilon
+          (actualTruncatedInitialSector hd parameters.epsilon_positive parameters.Lambda
+            parameters.Gamma parameters.tau.1 0 f0) N initial =
+        actualCoherentTensorDensity N factor cumulant
+          ((paperConfigurationMeasurableEquiv d N).symm initial)) :
+    ∀ ell, ell ≤ parameters.L →
+      let state := actualConstructedLayerState parameters hd two factor cumulant ell
+      let residual := actualLayerResidualFamily parameters hd two f0 ell
+      Integrable state.1 ∧ (∀ H, Integrable (state.2.coherent.value H)) ∧
+        (∀ N, Integrable (residual N)) ∧
+        ∀ N, ∀ᵐ initial : Configuration d N ∂volume,
+          actualSignedCorrelation parameters.epsilon
+              (actualTruncatedInitialSector hd parameters.epsilon_positive parameters.Lambda
+                parameters.Gamma parameters.tau.1 ell f0) N initial =
+            actualCoherentTensorDensity N state.1 state.2
+              ((paperConfigurationMeasurableEquiv d N).symm initial) + residual N initial :=
+  actualFamilies_spec parameters hd two f0 finite factor factorL1 cumulant cumulantL1 initialExpansion
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualFamilyIteration

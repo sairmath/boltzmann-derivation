@@ -1,9 +1,9 @@
 # Current Chapters 1–7 completion and reuse status
 
-> **Chapter 5 original full-source multiplicity closed (2026-09-29).** The [original full-source batch](CHAPTER5_ORIGINAL_FULL_SOURCE_MULTIPLICITY.md) recovers actual classes, previous subsets and the original leaf forest from coherent piece maps, then proves the original full-source/full-target bijection using existing native cut recovery and target coverage. Every actual full fiber is a singleton; complete nested geometric weights with constructed O-deletions reindex with coefficient one. This supersedes older open multiplicity statements on precisely the confirmed no-fixed-end domain. Identifying that nested term with the whole geometric operator, reverse (5.94), Penrose/dynamics and legitimate analytic consumers remain open. Chapter 5 is not declared closed.
+> **Current Chapter 5 boundary (2026-09-30).** First-error startup, the empty first regular source, actual measurable layer factors and bounded-prior regular/error consumers are proved. The nonempty first regular quantitative startup and final common assembly remain open. See the [actual layer assembly checkpoint](CHAPTER5_ACTUAL_LAYER_ASSEMBLY.md). Earlier checkpoints below are historical; no Chapter 5 closure is claimed.
 
 
-Updated 2026-09-28 from fixed author results and the coordinator's verified publication records. This current view supersedes older progress notes that still say an author answer or a published batch is pending. Historical proof receipts and literal-minus proofs are retained unchanged.
+Updated 2026-09-30 from fixed author results and the coordinator's verified acceptance records. The leading chapter table and latest checkpoint give current status; older checkpoints below retain their historical scope. Scoped acceptance does not imply integration or publication. Historical proof receipts and literal-minus proofs are retained unchanged.
 
 | Chapter | Current state | Actual remaining obligation |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ Updated 2026-09-28 from fixed author results and the coordinator's verified publ
 | 2 | Overview complete; no separate proof obligation is assigned here. | None within the chapter's overview scope. |
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
-| 5 | Actual PAPER source recurrence and consumers, regular whole-target summation, complete exceptional source rows, supported finite-family residual bound and actual closed residual iteration are proved; the chapter remains incomplete. | Actual initial coherent/source startup and the exceptional canonical orbit/target connection. See the latest actual PAPER/family checkpoint below. |
+| 5 | First-error startup, the empty first regular source, actual measurable state/recurrence and bounded-prior regular/error target consumers are proved; the chapter remains incomplete. | Nonempty first regular quantitative PAPER startup and final common assembly. See the latest actual layer assembly checkpoint below. |
 | 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
@@ -731,3 +731,28 @@ The [actual exceptional whole-history/supported-count increment](CHAPTER5_WHOLE_
 ## Latest Chapter 5 actual PAPER and family checkpoint
 
 The [actual PAPER/family consumer increment](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) proves regular full-source recursion, the actual next-coherent induction step, regular original-target whole-Q summation, actual Err1 to full exceptional source rows, and the finite-family residual estimate and closed iteration. The initial actual coherent producer and first-layer source estimate, plus the exceptional canonical orbit/target connection, remain. The b48b whole-history/supported-count increment is independently accepted in C1639 pending fresh integration QA. Chapters 3/4 remain closed and 6/7 remain deferred.
+
+## Actual initial data and original exceptional target checkpoint
+
+The [actual initial/error-target increment](CHAPTER5_ACTUAL_INITIAL_ERROR_TARGET.md) constructs the genuine normalized initial coherent cumulant, including its zero sector and L1, and directly supplies the actual residual-family iteration. The complete exceptional PAPER permutation average cancels its original factorial; existing whole-cut and prefix recovery inject the actual identity sources into the original bounded error target fibre. The same whole-Q target sum bounds the unchanged Err1 for ell >= 2 under the previous PAPER induction estimate. The actual first-layer quantitative PAPER starting bound and final common initial-data assembly remain; the true initial expansion does not prove that bound. The preceding c2be135e increment has scoped acceptance C1648 pending fresh integration QA. No Chapter 5 closure or Chapter 6/7 progress is claimed.
+
+## Actual first-layer startup checkpoint
+
+The [first-layer startup increment](CHAPTER5_FIRST_LAYER_STARTUP_INPUTS.md) proves the genuine normalized initial-correlation tensor bound, its native first-error PAPER transport, and the unchanged first Err1 bound by its original whole error target, without an initial cumulant forest or previous PAPER induction premise. It evaluates the empty first-source PAPER weight as one and bounds the actual regular raw cumulant by its full-and-no-initial-link normalized row. The nonempty actual first regular source estimate remains open at the (5.82) to (5.87) connection, followed by the final common assembly. Only the actual Theorem 1 particle cutoff is required; stronger unused per-subset or full-only-row bounds are not completion gates. The parent 4786b9e1 has scoped acceptance C1655, pending integration after C1656; this increment still needs its own review and integration. Earlier checkpoints are historical. No Chapter 5 closure or Chapter 6/7 progress is claimed.
+
+
+## Actual measurable layer and bounded-prior checkpoint
+
+The [actual layer assembly increment](CHAPTER5_ACTUAL_LAYER_ASSEMBLY.md)
+constructs the measurable PAPER input from the same actual layer factors,
+retaining exact initial f0, genuine L1, the original coherent cumulants and
+all-particle residual expansion. AE transport through the original native
+operators proves the same next-factor and next-coherent recurrences for
+that input. The regular and original identity-error target consumers now
+require prior quantitative estimates only on the internally proved actual
+particle cutoff. Four old source prefixes are preserved; two new modules
+and ten new public declarations pass strict and scoped standard-axiom checks.
+The preceding 2d262e increment is accepted scoped in C1664, pending fresh
+integration; this increment still requires integration review and QA.
+The nonempty first regular quantitative startup and final common assembly
+remain open. No Chapter 5 closure or Chapter 6/7 progress is claimed.

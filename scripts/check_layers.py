@@ -43,6 +43,9 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyIteration": 7,
+    # Actual initial-data construction and its layer-state assembly consume Main.
+    "Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant": 8,
+    "Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation": 8,
 }
 
 HARD_SPHERE_FOUNDATIONS = {

@@ -443,3 +443,143 @@ theorem integrable_fullSourcePaperValue
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum
+
+/-! The actual next choice only reads previous label sets inside the
+preceding Proposition-3.25 cutoff. -/
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum
+
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Equation587OriginalClassSections Equation587OriginalRecursiveChoices
+open Equation587OriginalRecursiveRealization Section5FullSourcePaperHistory
+open Section5ActualRawCumulantPaperSum
+open scoped NNReal BigOperators
+
+noncomputable section
+
+private theorem boundedNextPrevious_card_le
+    (parameters : Proposition325Parameters)
+    (layer : PositiveCumulantLayerIndex parameters.L) (Q : Finset ℕ)
+    (choice : NextChoice parameters layer Q)
+    {d : ℕ} (dimension : parameters.DimensionCompatible d) (hd : 2 ≤ d)
+    (nextBound : layer.1 + 1 ≤ parameters.L)
+    (rootCap : Q.card ≤ parameters.A (layer.1 + 1)) :
+    (nextMarked parameters layer Q choice).previousLabels.card ≤ parameters.A layer.1 := by
+  let M := nextMarked parameters layer Q choice
+  have powerBound : 3 ≤ 10 * parameters.scaleDimension := by
+    change parameters.scaleDimension = d at dimension
+    omega
+  have capPositive : 1 ≤ parameters.A (layer.1 + 1) :=
+    parameters.A_positive _ nextBound
+  have capToLambda : parameters.A (layer.1 + 1) ≤ parameters.Lambda (layer.1 + 1) := by
+    rw [parameters.Lambda_eq _ nextBound]
+    calc
+      parameters.A (layer.1 + 1) = parameters.A (layer.1 + 1) ^ 1 := by simp
+      _ ≤ parameters.A (layer.1 + 1) ^ (10 * parameters.scaleDimension) :=
+        pow_le_pow_right' capPositive (by omega)
+  have lambdaPositive : 1 ≤ parameters.Lambda (layer.1 + 1) := capPositive.trans capToLambda
+  have previousCap : parameters.Lambda (layer.1 + 1) ^ 2 * parameters.A (layer.1 + 1) ≤
+      parameters.A layer.1 := by
+    have previous := parameters.A_previous_eq (layer.1 + 1) (by omega) nextBound
+    rw [Nat.add_sub_cancel] at previous
+    rw [previous]
+    calc
+      parameters.Lambda (layer.1 + 1) ^ 2 * parameters.A (layer.1 + 1) ≤
+          parameters.Lambda (layer.1 + 1) ^ 2 * parameters.Lambda (layer.1 + 1) :=
+        Nat.mul_le_mul_left _ capToLambda
+      _ = parameters.Lambda (layer.1 + 1) ^ 3 := by ring
+      _ ≤ parameters.Lambda (layer.1 + 1) ^ (10 * parameters.scaleDimension) :=
+        pow_le_pow_right' lambdaPositive powerBound
+  have particleBound : M.molecule.1.data.incidence.particleLineNumber ≤
+      Q.card * (parameters.Lambda (layer.1 + 1) - 1) * parameters.Lambda (layer.1 + 1) := by
+    exact definition57ExactFAtRoot_particleLineNumber_le M.molecule
+  calc
+    M.previousLabels.card ≤ M.molecule.1.labels.labelSet.card :=
+      Finset.card_le_card M.previousLabels_subset
+    _ = M.molecule.1.data.incidence.particleLineNumber := M.molecule.1.labels.card_labelSet
+    _ ≤ Q.card * (parameters.Lambda (layer.1 + 1) - 1) * parameters.Lambda (layer.1 + 1) :=
+      particleBound
+    _ ≤ parameters.A (layer.1 + 1) * parameters.Lambda (layer.1 + 1) *
+        parameters.Lambda (layer.1 + 1) :=
+      Nat.mul_le_mul_right _ (Nat.mul_le_mul rootCap (Nat.sub_le _ _))
+    _ = parameters.Lambda (layer.1 + 1) ^ 2 * parameters.A (layer.1 + 1) := by ring
+    _ ≤ parameters.A layer.1 := previousCap
+
+variable (parameters : Proposition325Parameters)
+  (layer : PositiveCumulantLayerIndex parameters.L)
+  {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+  (fA : ApproximateOneParticleDensity d)
+  (boundaries : ∀ H0 (forest : Equation571InitialForestSummand H0),
+    forest.Edge → InitialLinkBoundaryConvention)
+  (Q : Finset ℕ) (positiveQ : ∀ label ∈ Q, 1 ≤ label)
+  (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+  (small : epsilon ≤ 1)
+  (capPositive : ∀ piece : PositiveCumulantLayerIndex layer.1, 1 ≤ parameters.Lambda piece.1)
+  (two : 2 ≤ parameters.Lambda (layer.1 + 1))
+  (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+  (initialL1 : Integrable (fA 0))
+  (factorL1 : ∀ n : ℕ, n + 1 ≤ layer.1 + 1 → Integrable (fA ((n : ℝ≥0) * tau.1)))
+  (previousL1 : ∀ H : Finset ℕ, Integrable (cumulant.coherent.value H))
+  (dimension : parameters.DimensionCompatible d)
+  (nextBound : layer.1 + 1 ≤ parameters.L)
+  (rootCap : Q.card ≤ parameters.A (layer.1 + 1))
+  (lowerBound : ∀ (H : Finset ℕ) (positiveH : ∀ label ∈ H, 1 ≤ label),
+    H.card ≤ parameters.A layer.1 →
+    ∀ᵐ root : LabelConfiguration d H ∂volume,
+      |cumulant.coherent.value H root| ≤
+        fullSourcePaperSum parameters layer hd positive tau fA boundaries H positiveH root)
+
+include small capPositive two f0 finite initialL1 factorL1 dimension nextBound rootCap lowerBound in
+private theorem ae_choice_expand_of_bounded_prior (choice : NextChoice parameters layer Q) :
+    ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+      previousChoicePaperRow parameters layer hd positive tau fA Q positiveQ cumulant choice root ≤
+        expandedChoicePaperRow parameters layer hd positive tau fA boundaries Q positiveQ choice root := by
+  by_cases full : (nextMarked parameters layer Q choice).molecule.1.data.IsFull
+  · let M := nextMarked parameters layer Q choice
+    let family := fun source : FullSource parameters layer M.previousLabels =>
+      sourcePaperValue source (nextPrevious_positive parameters layer Q positiveQ choice) hd positive tau fA
+        (boundaries _ (forest (normalizedSections parameters) source.1))
+    have eachL1 (source : FullSource parameters layer M.previousLabels) : Integrable (family source) :=
+      sourcePaperValue_integrable source (nextPrevious_positive parameters layer Q positiveQ choice)
+        hd positive tau fA (boundaries _ (forest (normalizedSections parameters) source.1))
+        small capPositive f0 finite initialL1
+        (fun n bounded => factorL1 n (bounded.trans (Nat.le_succ layer.1)))
+    have law := ae_step_le_sum M (nextDeletion parameters layer Q choice full)
+      (nextBounds parameters layer Q positiveQ choice) hd positive tau
+      (fun point => |fA ((layer.1 : ℝ≥0) * tau.1) point|) (fun _ => abs_nonneg _)
+      (by exact (by omega : 1 ≤ parameters.Lambda (layer.1 + 1))) f0 finite
+      (factorL1 layer.1 le_rfl).abs
+      (fun previous => |cumulant.coherent.value M.previousLabels previous|) (fun _ => abs_nonneg _)
+      family eachL1
+      (fun source root => sourcePaperValue_nonnegative source
+        (nextPrevious_positive parameters layer Q positiveQ choice) hd positive tau fA
+        (boundaries _ (forest (normalizedSections parameters) source.1)) root)
+      (lowerBound M.previousLabels (nextPrevious_positive parameters layer Q positiveQ choice)
+        (boundedNextPrevious_card_le parameters layer Q choice dimension hd nextBound rootCap))
+    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dif_pos full] using law
+  · exact Filter.Eventually.of_forall (fun _ => by
+      simp only [previousChoicePaperRow, expandedChoicePaperRow, dif_neg full, le_refl])
+
+include small capPositive two f0 finite initialL1 factorL1 previousL1 dimension nextBound rootCap lowerBound in
+/-- The same actual next raw cumulant and full PAPER choice sum, requiring
+the previous estimate only on label sets inside the previous original cap.
+The marked-label cap follows from the actual source particle bound and the
+same Proposition-3.25 parameters. -/
+theorem ae_abs_actualNextLayerRawCumulant_le_fullSourcePaperChoiceSum_of_bounded_prior :
+    ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+      |actualNextLayerRawCumulant (layerCaps parameters (layer.1 + 1)) (layer.1 + 1) two
+        hd positive tau (fA ((layer.1 : ℝ≥0) * tau.1)) cumulant Q root| ≤
+        nextFullSourcePaperChoiceSum parameters layer hd positive tau fA boundaries Q positiveQ root := by
+  have original := ae_abs_actualNextLayerRawCumulant_le_normalizedChoicePaperSum parameters (layer.1 + 1)
+    Q positiveQ two hd positive tau (fA ((layer.1 : ℝ≥0) * tau.1)) cumulant f0 finite
+    (factorL1 layer.1 le_rfl) previousL1
+  have expanded := ae_all_iff.mpr (fun choice : NextChoice parameters layer Q =>
+    ae_choice_expand_of_bounded_prior parameters layer hd positive tau fA boundaries Q positiveQ cumulant
+      small capPositive two f0 finite initialL1 factorL1 dimension nextBound rootCap lowerBound choice)
+  filter_upwards [original, expanded] with root bounded each
+  apply bounded.trans
+  change (∑ choice : NextChoice parameters layer Q,
+    previousChoicePaperRow parameters layer hd positive tau fA Q positiveQ cumulant choice root) ≤ _
+  exact Finset.sum_le_sum (fun choice _ => each choice)
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum

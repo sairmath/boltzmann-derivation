@@ -250,3 +250,112 @@ theorem ae_abs_actualNextLayerRawCumulant_le_normalizedChoicePaperSum :
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualRawCumulantPaperSum
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualRawCumulantPaperSum
+
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Equation587OriginalClassSections Equation587OriginalRecursiveChoices
+open Section5FullSourcePaperHistory
+open Definition514MarkedExactFAtRootIso
+open scoped NNReal BigOperators
+noncomputable section
+
+variable (parameters : Proposition325Parameters) (Q : Finset ℕ)
+  (positiveQ : ∀ label ∈ Q, 1 ≤ label)
+  {d : ℕ} (two : 2 ≤ parameters.Lambda 1) (hd : 2 ≤ d)
+  {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+  (fA : PhasePoint d → ℝ)
+  (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+
+/-- The original first-layer native PAPER Choice row restricted to the
+actual full/no-initial-link support. Every retained weight is unchanged,
+including its original deletion, complete fiber, and previous-label input.
+The literal initial forest has not yet been attached. -/
+def normalizedNoLinkChoicePaperSum
+    (root : Definition514RootLabelConfiguration d Q) : ℝ :=
+  ∑ choice : StepChoice parameters 1 Q,
+    if (markedChoice parameters 1 Q choice).molecule.1.data.IsFull ∧
+        (markedChoice parameters 1 Q choice).molecule.1.data.incidence.linkCount = 0 then
+      choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
+    else 0
+
+variable (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+  (factorL1 : Integrable fA)
+  (previousL1 : ∀ previous : Finset ℕ, Integrable (cumulant.coherent.value previous))
+
+include two f0 finite factorL1 previousL1 in
+/-- The actual first-layer raw cumulant is bounded by only its original
+full/no-initial-link PAPER Choice row. The old eligible-class injection and
+finite image enlargement are retained; unsupported original class scalars
+vanish by their existing representative readback. -/
+theorem ae_abs_actualNextLayerRawCumulant_le_normalizedNoLinkChoicePaperSum :
+    ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+      |actualNextLayerRawCumulant (layerCaps parameters 1) 1 two hd positive tau fA cumulant Q root| ≤
+        normalizedNoLinkChoicePaperSum parameters Q positiveQ hd positive tau fA cumulant root := by
+  let row := fun (choice : StepChoice parameters 1 Q)
+      (root : Definition514RootLabelConfiguration d Q) =>
+    if (markedChoice parameters 1 Q choice).molecule.1.data.IsFull ∧
+        (markedChoice parameters 1 Q choice).molecule.1.data.incidence.linkCount = 0 then
+      choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
+    else 0
+  have eachClass : ∀ retained : Eligible (layerCaps parameters 1) 1 Q,
+      ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+        |actualEligibleMarkedClassOrbitScalar retained two hd positive tau fA cumulant.coherent root| ≤
+          row (chosenChoice (selectedSection parameters 1 Q) retained) root := by
+    intro retained
+    let choice := chosenChoice (selectedSection parameters 1 Q) retained
+    let marked := markedChoice parameters 1 Q choice
+    by_cases supported : marked.molecule.1.data.IsFull ∧
+        marked.molecule.1.data.incidence.linkCount = 0
+    · filter_upwards [ae_class_bound parameters 1 Q positiveQ two hd positive tau fA cumulant
+        f0 finite factorL1 previousL1 retained] with root bounded
+      change |actualEligibleMarkedClassOrbitScalar retained two hd positive tau fA cumulant.coherent root| ≤
+        if marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0 then
+          choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
+        else 0
+      rw [if_pos supported]
+      exact bounded
+    · have sameClass :
+          definition514AnyRootMarkedExactFClass (layerCaps parameters 1) 1 ⟨Q, marked⟩ = retained.1 :=
+        congrArg Subtype.val (chosenChoice_class (selectedSection parameters 1 Q) retained)
+      filter_upwards [ae_actualEligibleMarkedClassOrbitScalar_readback retained marked sameClass
+        (choiceQualified (selectedSection parameters 1 Q) choice) two hd positive tau fA cumulant.coherent]
+        with root same
+      rw [same, actualMarkedRepresentativeOrbitScalar, dif_neg supported, abs_zero]
+      change 0 ≤
+        if marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0 then
+          choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
+        else 0
+      simp only [if_neg supported, le_refl]
+  have eachRow : ∀ choice : StepChoice parameters 1 Q,
+      ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+        0 ≤ row choice root := by
+    intro choice
+    filter_upwards [ae_choiceWeight_nonnegative parameters 1 Q positiveQ two hd positive tau fA cumulant
+      f0 finite factorL1 previousL1 choice] with root nonnegative
+    dsimp only [row]
+    split_ifs
+    · exact nonnegative
+    · exact le_rfl
+  have bounds := ae_all_iff.mpr eachClass
+  have positiveRows := ae_all_iff.mpr eachRow
+  filter_upwards [bounds, positiveRows] with root bounded nonnegative
+  unfold actualNextLayerRawCumulant
+  rw [tsum_fintype]
+  apply (Finset.abs_sum_le_sum_abs _ _).trans
+  apply (Finset.sum_le_sum (fun retained _ => bounded retained)).trans
+  let embed := chosenChoice (selectedSection parameters 1 Q)
+  calc
+    (∑ retained : Eligible (layerCaps parameters 1) 1 Q, row (embed retained) root) =
+        ∑ choice ∈ Finset.univ.image embed, row choice root := by
+      symm
+      exact Finset.sum_image (fun _ _ _ _ equal =>
+        chosenChoice_injective (selectedSection parameters 1 Q) equal)
+    _ ≤ normalizedNoLinkChoicePaperSum parameters Q positiveQ hd positive tau fA cumulant root := by
+      change (∑ choice ∈ Finset.univ.image embed, row choice root) ≤ ∑ choice, row choice root
+      apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+      intro choice _ _
+      exact nonnegative choice
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualRawCumulantPaperSum

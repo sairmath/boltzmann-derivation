@@ -880,3 +880,7 @@ The [new fixed scope](CHAPTER5_WHOLE_HISTORY_SUPPORTED_COUNT.md) completes the e
 ## Chapter 5 actual PAPER and family-norm checkpoint
 
 The [actual PAPER and family-norm increment](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) directly consumes prior accepted analytic, source-bijection, counting and scalar-iteration results. Six necessary appendices preserve every old proof byte. Complete actual initial startup and the final exceptional canonical orbit/target consumer remain. Chapter 4 stays closed; no stronger unused initial-locality statement is made a gate.
+
+## Actual initial data and original exceptional target checkpoint
+
+The [actual initial/error-target increment](CHAPTER5_ACTUAL_INITIAL_ERROR_TARGET.md) constructs the genuine normalized initial coherent cumulant, including its zero sector and L1, and directly supplies the actual residual-family iteration. The complete exceptional PAPER permutation average cancels its original factorial; existing whole-cut and prefix recovery inject the actual identity sources into the original bounded error target fibre. The same whole-Q target sum bounds the unchanged Err1 for ell >= 2 under the previous PAPER induction estimate. The actual first-layer quantitative PAPER starting bound and final common initial-data assembly remain; the true initial expansion does not prove that bound. The preceding c2be135e increment has scoped acceptance C1648 pending fresh integration QA. No Chapter 5 closure or Chapter 6/7 progress is claimed.

@@ -223,3 +223,61 @@ theorem ae_abs_actualNextLayerCoherentCumulant_le_fullSourcePaperSum :
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperRecurrence
+
+/-! Bounded-prior readback for the unchanged actual coherent cumulant. -/
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperRecurrence
+
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Equation587OriginalRecursiveChoices
+open Section5ActualFullSourcePaperSum
+open scoped NNReal BigOperators
+
+noncomputable section
+
+variable {parameters : Proposition325Parameters}
+  (layer : PositiveCumulantLayerIndex parameters.L)
+  (nextBound : layer.1 + 1 ≤ parameters.L)
+  (Q : Finset ℕ) (positiveQ : ∀ label ∈ Q, 1 ≤ label)
+  {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+  (fA : ApproximateOneParticleDensity d)
+  (boundaries : ∀ H0 (forest : Equation571InitialForestSummand H0),
+    forest.Edge → InitialLinkBoundaryConvention)
+  (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+  (small : epsilon ≤ 1)
+  (capPositive : ∀ piece : PositiveCumulantLayerIndex layer.1, 1 ≤ parameters.Lambda piece.1)
+  (two : 2 ≤ parameters.Lambda (layer.1 + 1))
+  (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+  (initialL1 : Integrable (fA 0))
+  (factorL1 : ∀ n : ℕ, n + 1 ≤ layer.1 + 1 → Integrable (fA ((n : ℝ≥0) * tau.1)))
+  (previousL1 : ∀ H : Finset ℕ, Integrable (cumulant.coherent.value H))
+  (dimension : parameters.DimensionCompatible d)
+  (rootCap : Q.card ≤ parameters.A (layer.1 + 1))
+  (lowerBound : ∀ (H : Finset ℕ) (positiveH : ∀ label ∈ H, 1 ≤ label),
+    H.card ≤ parameters.A layer.1 →
+    ∀ᵐ root : LabelConfiguration d H ∂volume,
+      |cumulant.coherent.value H root| ≤
+        fullSourcePaperSum parameters layer hd positive tau fA boundaries H positiveH root)
+
+include small capPositive two f0 finite initialL1 factorL1 previousL1 dimension rootCap lowerBound in
+/-- The original next coherent cumulant obeys the original full source sum
+using only the previous estimate below its actual cutoff. The existing raw
+AE readback and coefficient-one head/tail reindexing are unchanged. -/
+theorem ae_abs_actualNextLayerCoherentCumulant_le_fullSourcePaperSum_of_bounded_prior :
+    ∀ᵐ root : LabelConfiguration d Q ∂volume,
+      |(actualNextLayerCoherentCumulant (parameters := layerCaps parameters (layer.1 + 1))
+        (ell := layer.1 + 1) two hd positive tau (fA ((layer.1 : ℝ≥0) * tau.1)) cumulant).coherent.value Q root| ≤
+        fullSourcePaperSum parameters (nextLayer layer nextBound) hd positive tau fA boundaries Q positiveQ root := by
+  have raw := ae_abs_actualNextLayerRawCumulant_le_fullSourcePaperChoiceSum_of_bounded_prior parameters layer
+    hd positive tau fA boundaries Q positiveQ cumulant small capPositive two f0 finite initialL1
+    factorL1 previousL1 dimension nextBound rootCap lowerBound
+  have representative := actualNextLayerCoherentCumulant_ae_eq_raw
+    (parameters := layerCaps parameters (layer.1 + 1)) (ell := layer.1 + 1)
+    two hd positive tau (fA ((layer.1 : ℝ≥0) * tau.1)) cumulant
+    (by omega) f0 finite (factorL1 layer.1 le_rfl) previousL1 Q
+  filter_upwards [raw, representative] with root bounded equal
+  rw [equal]
+  exact bounded.trans_eq
+    (nextFullSourcePaperChoiceSum_eq_fullSourcePaperSum layer nextBound Q positiveQ hd positive tau fA boundaries root)
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperRecurrence

@@ -386,3 +386,46 @@ theorem ae_abs_actualEligibleMarkedClassOrbitScalar_le_paperStep
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+open MeasureTheory Boltzmann.Molecule
+open Definition317ActualGeometricDynamics
+open scoped NNReal
+noncomputable section
+
+/-- The existing complete PAPER root-integral covariance, reused by the
+actual error class's coherent ALL-H row before expanding lower sources.
+It compares the totalized original integrals and requires no output L1. -/
+theorem ae_nativePaperRootIntegral_dataIso
+    {d N K ell : ℕ} (first second : Definition57OneLayerMolecule ell)
+    (firstDeleted : AllODeletedCMolecule first.molecule.data)
+    (secondDeleted : AllODeletedCMolecule second.molecule.data)
+    (firstBounds : ∀ line, first.molecule.labels line ∈ Finset.Icc 1 N)
+    (secondBounds : ∀ line, second.molecule.labels line ∈ Finset.Icc 1 K)
+    (iso : MoleculeDataIso first.molecule.data second.molecule.data)
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (Lambda Gamma : ℕ)
+    (tau : PositiveLayerWidth)
+    (firstIndex : Definition57ExactPaperOAtomIndexing first)
+    (secondIndex : Definition57ExactPaperOAtomIndexing second)
+    (input : Configuration d first.molecule.data.incidence.lineCount → ℝ) :
+    ∀ᵐ root : MoleculeRootConfiguration d second.molecule.data ∂volume,
+      associatedIntegralEpsilonFactor d first.molecule.data epsilon *
+          (∫ nonroot : MoleculeNonrootConfiguration d first.molecule.data,
+            phaseFiberSumReal
+              (fun initial => geometricTrajectory firstDeleted Identity.equivFin hd positive tau initial tau.1)
+              (fun initial => canonicalNativePaperWeight first firstDeleted firstBounds
+                hd positive Lambda Gamma tau firstIndex initial * input initial)
+              (assembleMoleculeConfiguration Identity.equivFin
+                (iso.rootConfigurationMeasurableEquiv d root, nonroot))) =
+        associatedIntegralEpsilonFactor d second.molecule.data epsilon *
+          ∫ nonroot : MoleculeNonrootConfiguration d second.molecule.data,
+            phaseFiberSumReal
+              (fun initial => geometricTrajectory secondDeleted Identity.equivFin hd positive tau initial tau.1)
+              (fun initial => canonicalNativePaperWeight second secondDeleted secondBounds
+                hd positive Lambda Gamma tau secondIndex initial * input (iso.configurationEquiv d initial))
+              (assembleMoleculeConfiguration Identity.equivFin (root, nonroot)) :=
+  ae_paperRoot_dataIso first second firstDeleted secondDeleted firstBounds secondBounds iso
+    hd positive Lambda Gamma tau firstIndex secondIndex input
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological
