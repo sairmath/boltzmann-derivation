@@ -16,7 +16,7 @@ open Classical MeasureTheory Boltzmann.Molecule
 open scoped NNReal BigOperators
 noncomputable section
 
-private theorem owned_interaction_local
+theorem owned_interaction_local
     {d N ell : ℕ} (M : Definition57OneLayerMolecule ell)
     (boundary : Definition57ExactEquation510CarrierBoundary N ell M)
     (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
@@ -92,7 +92,7 @@ theorem retainedPhysicalAllowedMultiplier_input_congr
   unfold retainedPhysicalAllowedMultiplier
   apply Finset.prod_congr rfl
   intro overlap _
-  unfold retainedPhysicalNoninteractionFactor
+  unfold retainedPhysicalNoninteractionFactor restrictedCBaseNoninteractionFactor
   rw [propext (owned_interaction_local (retainedCBaseOneLayer split) (retainedCBaseBoundary split)
     hd positive parameters.Lambda parameters.Gamma tau.1 baseSame _ _)]
 

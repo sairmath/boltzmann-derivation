@@ -103,11 +103,11 @@ private theorem ae_full_weight_allInputs :
   unfold retainedPhysicalAllowedMultiplier
   apply Finset.prod_congr rfl
   intro overlap _
-  unfold retainedPhysicalNoninteractionFactor
-  rw [propext (owned secondInput basePhases
+  unfold retainedPhysicalNoninteractionFactor restrictedCBaseNoninteractionFactor
+  exact congrArg (fun event : Prop => (1 : ℝ) - definition57PropositionIndicator event)
+    (propext (owned secondInput basePhases
     (definition57ExactClusterEdgeOfRawEdge B overlap.1.1.1)
-    (definition57ExactClusterEdgeOfRawEdge B overlap.1.1.2) tau.1)]
-  rfl
+    (definition57ExactClusterEdgeOfRawEdge B overlap.1.1.2) tau.1))
 
 /-- The original complete retained native weight is independent of the
 containing sector, with sign, all ordered contacts and all AL-prime factors. -/

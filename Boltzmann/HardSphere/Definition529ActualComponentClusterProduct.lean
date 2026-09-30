@@ -31,6 +31,44 @@ open scoped BigOperators
 
 noncomputable section
 
+/-- The original complete marked-cluster partition depends only on the
+molecule and its marked set. Expose the existing construction independently
+of the legacy dynamics boundary; the boundary-specific API below reuses it. -/
+def definition514ActualComponentClusterFamilyEquiv
+    {parameters : Definition57Parameters} {ell : ℕ} {Q : Finset ℕ}
+    (M : Definition57ExactFAtRoot parameters ell Q) (Hprev : Finset ℕ) :
+    (Σ part : Option (Definition514SingleRoot M Hprev),
+      Definition57ExactCluster (definition514ActualComponentOneLayerMolecule
+        M Hprev part).molecule) ≃
+      Definition57ExactCluster M.1 :=
+  Equiv.ofBijective
+    (fun entry => ((definition514ActualComponentRestriction M Hprev entry.1).deletedClusterEquivSelectedSource entry.2).1)
+    ⟨by
+      rintro ⟨first, firstCluster⟩ ⟨second, secondCluster⟩ heq
+      change ((definition514ActualComponentRestriction M Hprev first).deletedClusterEquivSelectedSource firstCluster).1 =
+        ((definition514ActualComponentRestriction M Hprev second).deletedClusterEquivSelectedSource secondCluster).1 at heq
+      have hpart : first = second :=
+        definition514ActualComponentSet_owner_unique M Hprev
+          ((definition514ActualComponentRestriction M Hprev first).deletedClusterEquivSelectedSource firstCluster).2
+          (by
+            rw [heq]
+            exact ((definition514ActualComponentRestriction M Hprev second).deletedClusterEquivSelectedSource secondCluster).2)
+      subst second
+      have hcluster := ((definition514ActualComponentRestriction M Hprev first).deletedClusterEquivSelectedSource).injective
+        (Subtype.ext heq)
+      cases hcluster
+      rfl,
+    by
+      intro cluster
+      obtain ⟨part, howner⟩ :=
+        definition514ActualComponentSet_owner_exists M Hprev
+          (definition57ExactComponentOfCluster M.1 cluster)
+      refine ⟨⟨part, ((definition514ActualComponentRestriction M Hprev part).deletedClusterEquivSelectedSource).symm
+        ⟨cluster, howner⟩⟩, ?_⟩
+      exact congrArg Subtype.val
+        (((definition514ActualComponentRestriction M Hprev part).deletedClusterEquivSelectedSource).apply_symm_apply
+          ⟨cluster, howner⟩)⟩
+
 namespace Definition510Equation529RetainedBoundary
 
 variable {N ell s d : ℕ}
@@ -49,35 +87,7 @@ def retainedActualComponentClusterFamilyEquiv :
       Definition57ExactCluster (definition514ActualComponentOneLayerMolecule
         realization.retainedExactFAtRoot Hprev part).molecule) ≃
       Definition57ExactCluster realization.retained.molecule :=
-  Equiv.ofBijective
-    (fun entry => (realization.retainedActualComponentClusterEquiv
-      Hprev entry.1 entry.2).1)
-    ⟨by
-      rintro ⟨first, firstCluster⟩ ⟨second, secondCluster⟩ heq
-      change (realization.retainedActualComponentClusterEquiv Hprev first firstCluster).1 =
-        (realization.retainedActualComponentClusterEquiv Hprev second secondCluster).1 at heq
-      have hpart : first = second :=
-        definition514ActualComponentSet_owner_unique realization.retainedExactFAtRoot Hprev
-          (realization.retainedActualComponentClusterEquiv Hprev first firstCluster).2
-          (by
-            rw [heq]
-            exact (realization.retainedActualComponentClusterEquiv
-              Hprev second secondCluster).2)
-      subst second
-      have hcluster := (realization.retainedActualComponentClusterEquiv Hprev first).injective
-        (Subtype.ext heq)
-      cases hcluster
-      rfl,
-    by
-      intro cluster
-      obtain ⟨part, howner⟩ :=
-        definition514ActualComponentSet_owner_exists realization.retainedExactFAtRoot Hprev
-          (definition57ExactComponentOfCluster realization.retained.molecule cluster)
-      refine ⟨⟨part, (realization.retainedActualComponentClusterEquiv Hprev part).symm
-        ⟨cluster, howner⟩⟩, ?_⟩
-      exact congrArg Subtype.val
-        ((realization.retainedActualComponentClusterEquiv Hprev part).apply_symm_apply
-          ⟨cluster, howner⟩)⟩
+  definition514ActualComponentClusterFamilyEquiv realization.retainedExactFAtRoot Hprev
 
 /-- The family equivalence is exactly the pre-existing component cluster
 decoder, not an arbitrary enumeration or a cardinality identification. -/

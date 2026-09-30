@@ -31,24 +31,106 @@ private def emptyBaseSchedule : Definition510OverlapSchedule base ∅ := ⟨[], 
 def originalCBaseEmptyTrace :
     Definition510CreationTrace base ∅ (emptyBaseSchedule base) (originalCBaseOneLayer base).molecule := ⟨.nil, .nil⟩
 
+section GeneralRegion
+
+variable (selected : Finset base.1.data.incidence.MoleculeComponent)
+
+/-- The actual retained C-base with its unchanged original layer. -/
+abbrev restrictedCBaseOneLayer := restrictedActualOneLayer (originalCBaseOneLayer base)
+  selected
+
+/-- Its genuine complete all-O deletion is the empty deletion of a C-molecule. -/
+def restrictedCBaseDeletion : AllODeletedCMolecule (restrictedCBaseOneLayer base selected).molecule.data :=
+  ⟨(restrictedCBaseOneLayer base selected).molecule.data,
+    AllODeletion.done _ (restrictedCBaseOneLayer base selected).molecule.wellFormed
+      ((canonicalComponentRestrictionRealization (definition510BaseLabeledMolecule base).wellFormed selected).target_isCMolecule base.1.isCMolecule)⟩
+
+/-- Every local actual component uses its independently constructed canonical carrier. -/
+abbrev restrictedCBaseBoundary := restrictedActualLocalBoundary
+  (originalCBaseOneLayer base) selected (restrictedCBaseDeletion base selected)
+  (definition510CreationTrace_labelBounds (originalCBaseOneLayer base)
+    (originalCBaseEmptyTrace base))
+
+/-- The original raw-edge decoder of the selected physical C-base. -/
+def restrictedCBasePairEmbedding :
+    Definition510LabeledPossibleOverlap (restrictedCBaseOneLayer base selected).molecule ↪
+      Definition510PossibleOverlap base :=
+  (definition510RestrictionPossibleOverlapEquivInduced
+    (canonicalComponentRestrictionRealization (definition510BaseLabeledMolecule base).wellFormed selected)
+    (componentRestrictionLabeling_naming (definition510BaseLabeledMolecule base) selected)).toEmbedding.trans
+      (Function.Embedding.subtype fun overlap : Definition510PossibleOverlap base =>
+        ∀ component ∈ (definition510PossibleOverlapGraph base).endpoints overlap, component ∈ selected)
+
+variable (Lambda Gamma : ℕ)
+
+variable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+  (tau : ℝ≥0) (initial : Definition51FullConfiguration d N)
+
+/-- Actual local noninteraction on the two literal retained C-base raw edges. -/
+def restrictedCBaseNoninteractionFactor
+    (overlap : Definition510LabeledPossibleOverlap (restrictedCBaseOneLayer base selected).molecule) : ℝ :=
+  1 - definition57PropositionIndicator
+    (edgeBundleInteraction hd positive Lambda Gamma tau initial
+      (canonicalOwnedEdgeBundle (restrictedCBaseOneLayer base selected) (restrictedCBaseBoundary base selected)
+        (definition57ExactClusterEdgeOfRawEdge (restrictedCBaseOneLayer base selected) overlap.1.1.1))
+      (canonicalOwnedEdgeBundle (restrictedCBaseOneLayer base selected) (restrictedCBaseBoundary base selected)
+        (definition57ExactClusterEdgeOfRawEdge (restrictedCBaseOneLayer base selected) overlap.1.1.2)))
+
+/-- The local factor is the original physical factor on every input,
+including off-event configurations where the noninteraction extension is neutral. -/
+theorem restrictedCBaseNoninteractionFactor_eq_original
+    (overlap : Definition510LabeledPossibleOverlap (restrictedCBaseOneLayer base selected).molecule) :
+    restrictedCBaseNoninteractionFactor base selected Lambda Gamma hd positive tau initial overlap =
+      possibleOverlapNoninteractionFactor base hd positive
+        Lambda Gamma tau (restrictedCBasePairEmbedding base selected overlap) initial := by
+  let M := originalCBaseOneLayer base
+  let trace := originalCBaseEmptyTrace base
+  let localM := restrictedCBaseOneLayer base selected
+  let original := restrictedCBasePairEmbedding base selected overlap
+  have compare := restrictedActualOwnedPairInteraction_iff M hd positive Lambda Gamma tau initial
+    selected trace.allODeletedCMolecule (restrictedCBaseDeletion base selected)
+    (definition510CreationTrace_labelBounds M trace)
+    (definition57ExactClusterEdgeOfRawEdge localM overlap.1.1.1)
+    (definition57ExactClusterEdgeOfRawEdge localM overlap.1.1.2)
+  dsimp only at compare
+  rw [definition57ExactClusterEdgeEmbeddingSelectedSource_ofRawEdge,
+    definition57ExactClusterEdgeEmbeddingSelectedSource_ofRawEdge] at compare
+  erw [canonicalOwnedEdgeBundle_creationTrace M base trace,
+    canonicalOwnedEdgeBundle_creationTrace M base trace,
+    creationTrace_clusterEdgeBase_raw, creationTrace_clusterEdgeBase_raw] at compare
+  change _ ↔ edgeBundleInteraction hd positive Lambda Gamma tau initial
+    ⟨componentMolecule base original.firstEdge,
+      componentEdge base original.firstEdge⟩
+    ⟨componentMolecule base original.secondEdge,
+      componentEdge base original.secondEdge⟩ at compare
+  have read : edgeBundleInteraction hd positive Lambda Gamma tau initial
+      ⟨componentMolecule base original.firstEdge,
+        componentEdge base original.firstEdge⟩
+      ⟨componentMolecule base original.secondEdge,
+        componentEdge base original.secondEdge⟩ ↔
+      PossibleOverlapInteraction base hd positive Lambda Gamma
+        tau original initial := by
+    constructor
+    · rintro ⟨_, active⟩
+      exact active
+    · intro active
+      exact ⟨(possibleOverlapMolecules base original).particleSets_disjoint, active⟩
+  exact congrArg (fun event => 1 - definition57PropositionIndicator event) (propext (compare.trans read))
+
+end GeneralRegion
+
 variable {s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
   (split : Definition510Equation525526PhysicalSplitBoundary N ell s parameters s_le_N)
 
 /-- The actual retained C-base with its unchanged original layer. -/
-abbrev retainedCBaseOneLayer := restrictedActualOneLayer (originalCBaseOneLayer (retainedBaseOriginal split))
-  (retainedBaseRegion split)
+abbrev retainedCBaseOneLayer := restrictedCBaseOneLayer (retainedBaseOriginal split) (retainedBaseRegion split)
 
-/-- Its genuine complete all-O deletion is the empty deletion of a C-molecule. -/
+/-- The retained C-base's genuine complete deletion. -/
 def retainedCBaseDeletion : AllODeletedCMolecule (retainedCBaseOneLayer split).molecule.data :=
-  ⟨(retainedCBaseOneLayer split).molecule.data,
-    AllODeletion.done _ (retainedCBaseOneLayer split).molecule.wellFormed
-      ((retainedBaseRestriction split).target_isCMolecule (retainedBaseOriginal split).1.isCMolecule)⟩
+  restrictedCBaseDeletion (retainedBaseOriginal split) (retainedBaseRegion split)
 
-/-- Every local actual component uses its independently constructed canonical carrier. -/
-abbrev retainedCBaseBoundary := restrictedActualLocalBoundary
-  (originalCBaseOneLayer (retainedBaseOriginal split)) (retainedBaseRegion split) (retainedCBaseDeletion split)
-  (definition510CreationTrace_labelBounds (originalCBaseOneLayer (retainedBaseOriginal split))
-    (originalCBaseEmptyTrace (retainedBaseOriginal split)))
+/-- The retained canonical reconstruction with inherited physical labels. -/
+abbrev retainedCBaseBoundary := restrictedCBaseBoundary (retainedBaseOriginal split) (retainedBaseRegion split)
 
 variable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
   (tau : ℝ≥0) (initial : Definition51FullConfiguration d N)
@@ -56,12 +138,8 @@ variable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
 /-- Actual local noninteraction on the two literal retained C-base raw edges. -/
 def retainedPhysicalNoninteractionFactor
     (overlap : Definition510LabeledPossibleOverlap (retainedPhysicalBase split)) : ℝ :=
-  1 - definition57PropositionIndicator
-    (edgeBundleInteraction hd positive parameters.Lambda parameters.Gamma tau initial
-      (canonicalOwnedEdgeBundle (retainedCBaseOneLayer split) (retainedCBaseBoundary split)
-        (definition57ExactClusterEdgeOfRawEdge (retainedCBaseOneLayer split) overlap.1.1.1))
-      (canonicalOwnedEdgeBundle (retainedCBaseOneLayer split) (retainedCBaseBoundary split)
-        (definition57ExactClusterEdgeOfRawEdge (retainedCBaseOneLayer split) overlap.1.1.2)))
+  restrictedCBaseNoninteractionFactor (retainedBaseOriginal split) (retainedBaseRegion split)
+    parameters.Lambda parameters.Gamma hd positive tau initial overlap
 
 /-- The local factor is the original physical factor on every input,
 including off-event configurations where the noninteraction extension is neutral. -/
@@ -69,40 +147,9 @@ theorem retainedPhysicalNoninteractionFactor_eq_original
     (overlap : Definition510LabeledPossibleOverlap (retainedPhysicalBase split)) :
     retainedPhysicalNoninteractionFactor split hd positive tau initial overlap =
       possibleOverlapNoninteractionFactor (retainedBaseOriginal split) hd positive
-        parameters.Lambda parameters.Gamma tau (retainedPhysicalPairEmbedding split overlap) initial := by
-  let M := originalCBaseOneLayer (retainedBaseOriginal split)
-  let trace := originalCBaseEmptyTrace (retainedBaseOriginal split)
-  let localM := retainedCBaseOneLayer split
-  let original := retainedPhysicalPairEmbedding split overlap
-  have compare := restrictedActualOwnedPairInteraction_iff M hd positive parameters.Lambda parameters.Gamma tau initial
-    (retainedBaseRegion split) trace.allODeletedCMolecule (retainedCBaseDeletion split)
-    (definition510CreationTrace_labelBounds M trace)
-    (definition57ExactClusterEdgeOfRawEdge localM overlap.1.1.1)
-    (definition57ExactClusterEdgeOfRawEdge localM overlap.1.1.2)
-  dsimp only at compare
-  rw [definition57ExactClusterEdgeEmbeddingSelectedSource_ofRawEdge,
-    definition57ExactClusterEdgeEmbeddingSelectedSource_ofRawEdge] at compare
-  erw [canonicalOwnedEdgeBundle_creationTrace M (retainedBaseOriginal split) trace,
-    canonicalOwnedEdgeBundle_creationTrace M (retainedBaseOriginal split) trace,
-    creationTrace_clusterEdgeBase_raw, creationTrace_clusterEdgeBase_raw] at compare
-  change _ ↔ edgeBundleInteraction hd positive parameters.Lambda parameters.Gamma tau initial
-    ⟨componentMolecule (retainedBaseOriginal split) original.firstEdge,
-      componentEdge (retainedBaseOriginal split) original.firstEdge⟩
-    ⟨componentMolecule (retainedBaseOriginal split) original.secondEdge,
-      componentEdge (retainedBaseOriginal split) original.secondEdge⟩ at compare
-  have read : edgeBundleInteraction hd positive parameters.Lambda parameters.Gamma tau initial
-      ⟨componentMolecule (retainedBaseOriginal split) original.firstEdge,
-        componentEdge (retainedBaseOriginal split) original.firstEdge⟩
-      ⟨componentMolecule (retainedBaseOriginal split) original.secondEdge,
-        componentEdge (retainedBaseOriginal split) original.secondEdge⟩ ↔
-      PossibleOverlapInteraction (retainedBaseOriginal split) hd positive parameters.Lambda parameters.Gamma
-        tau original initial := by
-    constructor
-    · rintro ⟨_, active⟩
-      exact active
-    · intro active
-      exact ⟨(possibleOverlapMolecules (retainedBaseOriginal split) original).particleSets_disjoint, active⟩
-  exact congrArg (fun event => 1 - definition57PropositionIndicator event) (propext (compare.trans read))
+        parameters.Lambda parameters.Gamma tau (retainedPhysicalPairEmbedding split overlap) initial :=
+  restrictedCBaseNoninteractionFactor_eq_original (retainedBaseOriginal split) (retainedBaseRegion split)
+    parameters.Lambda parameters.Gamma hd positive tau initial overlap
 
 variable (small : (definition510RootedTruncatedPenroseData (retainedBaseOriginal split) s_le_N).AllRootComponentsSmall
   parameters.Lambda split.source.2.1.1)

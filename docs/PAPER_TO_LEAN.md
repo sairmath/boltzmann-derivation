@@ -62033,3 +62033,15 @@ The complete recursive-source identification and whole-molecule/finite-sum consu
 The [actual marked two-step consumer](CHAPTER5_MARKED_TWO_STEP.md) derives its joint history integrability from the first original step and gives the exact AE-root nested-to-joint integral identity for both original weighted steps. Prior AE equality also propagates through the same original weighted marginal, using existing marked coordinates and null-image control. No conditional-integral oracle is added.
 
 Complete actual correlation-class/marked-recursion identification, the whole-molecule and finite-sum consumers, exceptional terminal forward geometry and final AE-root error synthesis remain. Chapter 5 is not yet closed; Chapters 3/4 stay closed and Chapters 6/7 remain deferred.
+
+## Actual previous correlation to complete marked inputs
+
+The [actual marked-input batch](CHAPTER5_ACTUAL_MARKED_INPUT.md) connects the original previous truncated correlation to all original marked absolute inputs and the propagated previous-layer residual from (5.40). Actual finite fibers/null images supply the native bound; existing joint L1 and the literal Q-root chart give the nonroot-integral inequality. Original O indexing is compared by actual physical covariance. This is a regular exact-F input/majorant result, not the complete actual signed component factorization, broad error-class recurrence or Chapter 5 closure. Those main-chain obligations and exceptional-terminal/final error synthesis remain; no Chapter 6/7 work is claimed.
+
+## Actual marked-component PAPER product
+
+The [actual component PAPER batch](CHAPTER5_ACTUAL_COMPONENT_PAPER.md) proves the pointwise actual ordered-contact event decomposition and the AE complete PAPER multiplier product over the original marked components. It reuses the exact restricted timed contacts and literal order, and extracts the existing cluster partition in place so its old boundary API continues to reuse the same construction. The signed AL-prime multiplier, actual component raw-operator identity, recurrence/class synthesis and exceptional-terminal/final errors remain open. This is not Chapter 5 closure.
+
+## Actual marked AL-prime product
+
+The [actual marked C-base AL-prime product](CHAPTER5_MARKED_ACTUAL_ALLOWED.md) constructs every original marked slot from the genuine physical split, excludes discarded rootless components from the residual slot, and recomputes each physical forest and full AL-prime set. Actual local noninteraction products recover the entire original multiplier pointwise. The existing retained factor proof is generalized in place and reused. Mixed-component terminal identification, signed operator readback, recurrence and final AE-root errors remain; this does not close Chapter 5.
