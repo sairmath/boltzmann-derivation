@@ -52,6 +52,16 @@ private theorem segment_original {first second : (incidence root).Edge}
       · exact Or.inl ⟨atom, kind, serial_original root serial⟩
       · exact Or.inr ⟨atom, kind, serial_original root serial⟩
 
+/-- Two ports on one actual output segment lie on the same original
+segment. Expose the existing projection for the Choice 2 remaining-state
+consumer, preserving the literal original port identities. -/
+theorem incidence_port_same_segment_original (p q : M.Port)
+    (same : (incidence root).SameMaximalOvSegment
+      ((incidence root).portEdge p) ((incidence root).portEdge q)) :
+    M.SameMaximalOvSegment (M.portEdge p) (M.portEdge q) := by
+  have original := segment_original root same
+  rwa [oldEdge_port, oldEdge_port] at original
+
 private theorem ports_same_segment (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)
     (p q : M.Port) (atom : M.portAtom p = M.portAtom q)
     (same : M.SameMaximalOvSegment (M.portEdge p) (M.portEdge q)) :

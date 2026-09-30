@@ -11,7 +11,7 @@ Updated 2026-09-28 from fixed author results and the coordinator's verified publ
 | 2 | Overview complete; no separate proof obligation is assigned here. | None within the chapter's overview scope. |
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
-| 5 | Substantial physical and operator infrastructure is published; chapter still incomplete. | Whole-to-piece geometric support for (5.92)/(5.94), the remaining full weighted (5.88) source-fiber evaluation, mixed/Penrose and legitimate analytic consumers. The piece-to-whole direction and operator identity retaining the piece indicator are already proved. |
+| 5 | The actual coherent recurrence, next residual L1, full regular whole-history bound and original two-error inequality are proved; the chapter remains incomplete. | Later exceptional-terminal whole bound, complete original source/class summation, the quantitative supported-class count and final epsilon norm coefficient, and the recorded initial per-H0 (5.71)/(5.79) boundary. See the latest error-split/joint-history checkpoint below. |
 | 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
@@ -666,3 +666,60 @@ normalization, raw-cumulant proper-subset AE and coherent packaging,
 whole-history structural coordinates and final original error synthesis
 remain open. The recorded initial (5.71)/(5.79) boundaries remain.
 Chapter 5 is not declared closed; Chapters 3/4 stay closed and 6/7 are not started.
+
+## Actual raw cumulant symmetry and first error whole bounds (2026-09-30)
+
+The [new fixed-scope increment](CHAPTER5_ACTUAL_RAW_CUMULANT_AND_FIRST_ERROR.md)
+connects the actual complete tensor class products and their root symmetry,
+reindexes original eligible marked classes and full nonroot orbits under
+increasing root normalization, and proves AE symmetry of the unchanged raw
+next cumulant by proper-subset induction in equation (5.61). The given-forest
+first error PAPER integral is bounded by the same structural whole molecule.
+All ten new modules passed default strict compilation, and the twenty new
+public declarations passed the scoped standard-three-axiom audit.
+Theorem 1 consumes these results in the coherent cumulant recurrence and
+original error estimate. Coherent packaging, the full actual correlation
+recurrence, multilayer history/whole-product and later exceptional terminal
+consumers, and the final original error bound remain active. Initial (5.71)
+singleton and (5.79) raw-locality questions remain explicit. This is not a
+Chapter 5 closure claim.
+
+Earlier Front batches through 5d9 were merged and published in C1594 at
+`3d1666303a93dd2daae29ad6e7e2136cbac6e07c`; later batches through 5c2
+have scoped review acceptance and await their integration cohort. This
+new increment requires independent review. No old source was recompiled,
+no object was copied, and no work on Chapters 3, 4, 6 or 7 was added.
+
+## Actual coherent recurrence and native history whole bounds (2026-09-30)
+
+The [coherent recurrence/history batch](CHAPTER5_ACTUAL_COHERENT_AND_HISTORY.md)
+proves the actual next coherent cumulant AE equal to its original raw class
+sum, reuses genuine L1 and substitutes it into the complete original (5.61).
+The actual all-N previous expansion now yields the original next correlation
+recurrence and the same propagated-plus-one-layer residual, with genuine
+L1 and the native tensor expansion needed for the following iteration.
+For a full regular SourceChoice, the original native PAPER history is bounded
+by the SAME whole-Q geometric integral, using existing joint L1 and actual
+measure-preserving coordinates. Five new strict source checks pass; this
+increment awaits independent review and integration. The prior raw-cumulant
+and first-error batch at `48ac5d42` has scoped independent acceptance C1615.
+
+Chapter 5 remains open for the later exceptional terminal/whole-product
+consumer, complete original source/class summation, and the original Err1/Err2
+split and final norm bound. The initial per-H0 (5.71)/(5.79) boundary remains
+unresolved. No geometric L1, measurability, finite-upper-integral or output
+L1 oracle is introduced. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain
+deferred.
+
+## Actual two-error inequality and joint exceptional history
+
+The [actual error split and joint-history batch](CHAPTER5_ACTUAL_ERROR_SPLIT_AND_JOINT.md)
+proves the original regular residual L1 bound, a finite native error-region
+residual budget, and the two-error inequality for the unchanged next residual.
+The first error has the complete ALL-H geometric bound; the second retains
+both original class sums at their actual particle counts. The exceptional
+terminal also has its genuine joint PAPER-to-geometric comparison. Final
+quantitative epsilon absorption, the appended whole-Q consumer, complete
+recursive source/class summation and the recorded initial per-H0 boundary
+remain open. Earlier coherent recurrence and regular whole-history results
+are independently accepted in C1622, pending fresh integration.

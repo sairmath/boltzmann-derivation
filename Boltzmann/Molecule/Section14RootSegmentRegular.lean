@@ -82,6 +82,15 @@ theorem incidence_fixed_port_on_original_root_segment (port : M.Port)
     M.portSide port = .top ∧ M.SameMaximalOvSegment root.1.1 (M.portEdge port) :=
   fixed_port root path uniqueFixed port fixed
 
+/-- The root segment's original bottom ports are literal free ends after
+regularization. The root-first DOWN cut uses one as the initial-root
+reference in Point 5's near/far split. -/
+theorem incidence_bottom_port_on_original_root_segment_free (port : M.Port)
+    (side : M.portSide port = .bottom)
+    (same : M.SameMaximalOvSegment root.1.1 (M.portEdge port)) :
+    (incidence root).edgeForm ((incidence root).portEdge port) = .nonemptyEnd .free :=
+  free_bottom_port root path uniqueFixed port side same
+
 /-- Figure 64's actual output is regular for the original one-fixed-root
 boundary. No tree, recollision-zero or original-regularity assumption is used. -/
 theorem incidence_isRegular : (incidence root).IsRegular := by

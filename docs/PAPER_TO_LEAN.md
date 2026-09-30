@@ -62219,3 +62219,60 @@ normalization, raw-cumulant proper-subset AE and coherent packaging,
 whole-history structural coordinates and final original error synthesis
 remain open. The recorded initial (5.71)/(5.79) boundaries remain.
 Chapter 5 is not declared closed; Chapters 3/4 stay closed and 6/7 are not started.
+
+## Actual raw cumulant symmetry and first error whole bounds (2026-09-30)
+
+The [new fixed-scope increment](CHAPTER5_ACTUAL_RAW_CUMULANT_AND_FIRST_ERROR.md)
+connects the actual complete tensor class products and their root symmetry,
+reindexes original eligible marked classes and full nonroot orbits under
+increasing root normalization, and proves AE symmetry of the unchanged raw
+next cumulant by proper-subset induction in equation (5.61). The given-forest
+first error PAPER integral is bounded by the same structural whole molecule.
+All ten new modules passed default strict compilation, and the twenty new
+public declarations passed the scoped standard-three-axiom audit.
+Theorem 1 consumes these results in the coherent cumulant recurrence and
+original error estimate. Coherent packaging, the full actual correlation
+recurrence, multilayer history/whole-product and later exceptional terminal
+consumers, and the final original error bound remain active. Initial (5.71)
+singleton and (5.79) raw-locality questions remain explicit. This is not a
+Chapter 5 closure claim.
+
+Earlier Front batches through 5d9 were merged and published in C1594 at
+`3d1666303a93dd2daae29ad6e7e2136cbac6e07c`; later batches through 5c2
+have scoped review acceptance and await their integration cohort. This
+new increment requires independent review. No old source was recompiled,
+no object was copied, and no work on Chapters 3, 4, 6 or 7 was added.
+
+## Actual coherent recurrence and native history whole bounds (2026-09-30)
+
+The [coherent recurrence/history batch](CHAPTER5_ACTUAL_COHERENT_AND_HISTORY.md)
+proves the actual next coherent cumulant AE equal to its original raw class
+sum, reuses genuine L1 and substitutes it into the complete original (5.61).
+The actual all-N previous expansion now yields the original next correlation
+recurrence and the same propagated-plus-one-layer residual, with genuine
+L1 and the native tensor expansion needed for the following iteration.
+For a full regular SourceChoice, the original native PAPER history is bounded
+by the SAME whole-Q geometric integral, using existing joint L1 and actual
+measure-preserving coordinates. Five new strict source checks pass; this
+increment awaits independent review and integration. The prior raw-cumulant
+and first-error batch at `48ac5d42` has scoped independent acceptance C1615.
+
+Chapter 5 remains open for the later exceptional terminal/whole-product
+consumer, complete original source/class summation, and the original Err1/Err2
+split and final norm bound. The initial per-H0 (5.71)/(5.79) boundary remains
+unresolved. No geometric L1, measurability, finite-upper-integral or output
+L1 oracle is introduced. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain
+deferred.
+
+## Actual two-error inequality and joint exceptional history
+
+The [actual error split and joint-history batch](CHAPTER5_ACTUAL_ERROR_SPLIT_AND_JOINT.md)
+proves the original regular residual L1 bound, a finite native error-region
+residual budget, and the two-error inequality for the unchanged next residual.
+The first error has the complete ALL-H geometric bound; the second retains
+both original class sums at their actual particle counts. The exceptional
+terminal also has its genuine joint PAPER-to-geometric comparison. Final
+quantitative epsilon absorption, the appended whole-Q consumer, complete
+recursive source/class summation and the recorded initial per-H0 boundary
+remain open. Earlier coherent recurrence and regular whole-history results
+are independently accepted in C1622, pending fresh integration.

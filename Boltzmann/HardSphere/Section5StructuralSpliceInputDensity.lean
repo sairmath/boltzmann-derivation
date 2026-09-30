@@ -323,3 +323,22 @@ theorem structuralSplice_inputDensity_product_eq
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceDensity
+
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceDensity
+
+open Boltzmann.Molecule
+
+/-- A retained source line begins at its actual source piece in the structural splice. -/
+theorem structuralRetainedPiece_startLayer
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (data : Section15StructuralSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex ell.1)
+    (line : (data.pieces piece).1.data.incidence.Line)
+    (notPrevious : (data.pieces piece).1.labels line ∉
+      data.roots (equation587PreviousRootIndex piece)) :
+    ((equation588CandidateLayerData data).startLayer
+      (equation588PieceLineToCandidateRaw data piece line)).1 = piece.1 :=
+  retainedPiece_startLayer data piece line notPrevious
+
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceDensity
