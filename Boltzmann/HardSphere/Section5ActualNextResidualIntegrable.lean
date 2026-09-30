@@ -192,3 +192,20 @@ theorem actualNextLayerResidual_spec
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+open MeasureTheory Boltzmann.Statistical Section4ActualAE
+open scoped NNReal
+
+/-- The original actual correlation L1 producer, exposed for the initial
+coherent tensor construction as well as its existing next-layer consumer. -/
+theorem integrable_actualSignedCorrelation
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (caps : ℕ → ℕ) (Gamma : ℕ) (tau : ℝ≥0) (L : ℕ)
+    (capPositive : ∀ layer, 1 ≤ layer → layer ≤ L → 1 ≤ caps layer)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤) (s : ℕ) :
+    Integrable (actualSignedCorrelation epsilon
+      (actualTruncatedInitialSector hd positive caps Gamma tau L f0) s) :=
+  actualCorrelation_integrable hd positive caps Gamma tau L capPositive f0 finite s
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological

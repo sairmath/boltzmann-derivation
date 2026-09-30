@@ -34,6 +34,11 @@ private theorem rank_spec :
             joined.1 cluster joined.2 ∧ rank M member joined.2 < rank M member cluster) :=
   Classical.choose_spec (Section14ClusterJoinOrder.section14_exactT_rooted_cluster_order M member)
 
+/-- Choice 2 starts at the literal root cluster, whose rank is zero. -/
+theorem rank_root :
+    rank M member (definition57ExactClusterOfLine M (M.section14RootLine member.2.2.2.1)) = 0 :=
+  (rank_spec M member).1
+
 private def first (atom : M.data.incidence.OAtom) : M.data.incidence.DeletedCluster :=
   M.data.incidence.deletedClusterOfBottomPort
     (M.data.incidence.bottomPortPair M.wellFormed.atomsHaveTwoBottomPorts atom.1).first
@@ -87,6 +92,15 @@ private theorem oOwner_iff (atom : M.data.incidence.OAtom) (cluster : M.data.inc
     · have forward : rank M member (first M atom) < rank M member (second M atom) := by
         rw [left, right]; exact order
       simpa only [oOwner, if_pos forward] using right
+
+/-- The assigned cluster is joined by this O-atom to a strictly earlier
+cluster. This exposes the already proved ordering witness for actual cuts. -/
+theorem joining_earlier (atom : M.data.incidence.OAtom) :
+    ∃ earlier,
+      (M.data.incidence.deletedClusterGraph M.wellFormed.atomsHaveTwoBottomPorts).Connects
+        atom (oOwner M member atom) earlier ∧
+      rank M member earlier < rank M member (oOwner M member atom) :=
+  (oOwner_iff M member atom _).mp rfl
 
 /-- Every non-root cluster owns exactly its one earlier joining O-atom;
 the root cluster owns none. This is derived from the actual forest order. -/

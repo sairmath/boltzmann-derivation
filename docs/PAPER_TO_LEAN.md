@@ -62276,3 +62276,11 @@ quantitative epsilon absorption, the appended whole-Q consumer, complete
 recursive source/class summation and the recorded initial per-H0 boundary
 remain open. Earlier coherent recurrence and regular whole-history results
 are independently accepted in C1622, pending fresh integration.
+
+## Actual exceptional whole history and supported count
+
+The [whole-history/supported-count increment](CHAPTER5_WHOLE_HISTORY_SUPPORTED_COUNT.md) proves the original exceptional terminal with its genuine PAPER prefix is bounded by the same appended whole Q. For the original second error, absent-anchor terms are first removed exactly; each supported class retains its own particle count and residual integral. Existing zero-link codecs now supply the actual class count, and the existing fixed logarithmic absorber yields a positive epsilon threshold for its coefficient. Complete original PAPER source/class summation and application to the actual finite residual-family norm remain; no fixed-s replacement is asserted.
+
+## Actual PAPER source and residual-family consumers
+
+The [actual PAPER consumer increment](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) proves the full regular source recurrence and the actual next-coherent bound from the previous PAPER induction estimate; reindexes same-whole regular history majorants over their original full target classes; and bounds the unchanged first error by the complete exceptional whole-source class row retaining all marks, permutations and factorials. The actual finite-family second-error estimate and closed layer iteration are proved without a fixed-s norm replacement. Actual initial startup and the exceptional canonical orbit/target connection remain.

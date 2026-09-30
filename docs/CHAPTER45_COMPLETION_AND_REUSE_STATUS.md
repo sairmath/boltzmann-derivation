@@ -872,3 +872,11 @@ quantitative epsilon absorption, the appended whole-Q consumer, complete
 recursive source/class summation and the recorded initial per-H0 boundary
 remain open. Earlier coherent recurrence and regular whole-history results
 are independently accepted in C1622, pending fresh integration.
+
+## Chapter 5 exceptional whole history and actual support
+
+The [new fixed scope](CHAPTER5_WHOLE_HISTORY_SUPPORTED_COUNT.md) completes the exceptional whole-history integral comparison and quantitative counting of actual anchor-supported residual classes. It also proves the supported literal norm sum and a fixed-parameter small-epsilon count coefficient. The complete original PAPER source/class sum and finite residual-family norm consumer remain. Chapter 4 stays closed. The preceding original error split/joint-history batch (12776998) has scoped independent acceptance C1630 and awaits its own integration QA; that acceptance is not publication of this increment.
+
+## Chapter 5 actual PAPER and family-norm checkpoint
+
+The [actual PAPER and family-norm increment](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) directly consumes prior accepted analytic, source-bijection, counting and scalar-iteration results. Six necessary appendices preserve every old proof byte. Complete actual initial startup and the final exceptional canonical orbit/target consumer remain. Chapter 4 stays closed; no stronger unused initial-locality statement is made a gate.

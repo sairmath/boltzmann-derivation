@@ -356,3 +356,26 @@ theorem ae_fullErrorSource_joint_geometric_majorant
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullErrorSourceJointGeometric
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullErrorSourceJointGeometric
+open MeasureTheory Boltzmann.Molecule
+noncomputable section
+
+/-- The actual exceptional terminal's literal previous-label reader sends
+the existing native volume to the original previous-H volume up to null sets. -/
+theorem fullErrorSourcePreviousRead_quasiMeasurePreserving
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {N s d : ℕ}
+    (retained : FullErrorRetainedClass (N := N) (ell := ell.1) (s := s)
+      (parameters := parameters.definition57ParametersAt ell))
+    (H : Finset ℕ)
+    (included : H ⊆ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet) :
+    Measure.QuasiMeasurePreserving
+      (fun input : Configuration d (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount =>
+        fun label : {label : ℕ // label ∈ H} =>
+          input ((((fullErrorRetainedOneLayer retained).molecule.labels.linesLabeledByEquiv H included).symm label).1.val))
+      volume volume :=
+  previousRead_quasiMeasurePreserving (d := d) retained H included
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullErrorSourceJointGeometric

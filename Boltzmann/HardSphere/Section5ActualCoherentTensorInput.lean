@@ -167,3 +167,20 @@ theorem actualCoherentTensorDensity_integrable {d : ℕ} (N : ℕ) (fA : PhasePo
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+open MeasureTheory Boltzmann.Molecule
+open scoped BigOperators
+
+/-- The existing disjoint marked/complement L1 producer, exposed for the
+proper-subset terms in the actual initial cumulant construction. -/
+theorem integrable_actualTensorTerm {d N : ℕ}
+    (H : {H : Finset ℕ // H ⊆ Finset.Icc 1 N})
+    (fA : PhasePoint d → ℝ) (EH : ({label : ℕ // label ∈ H.val} → PhasePoint d) → ℝ)
+    (factorL1 : Integrable fA) (cumulantL1 : Integrable EH) :
+    Integrable (fun initial : Definition51FullConfiguration d N =>
+      (∏ label : Definition46ParticleLabel N, if label.val ∈ H.val then 1 else fA (initial label)) *
+        EH (fun label => initial ⟨label.val, H.property label.property⟩)) :=
+  actualTensorTerm_integrable H fA EH factorL1 cumulantL1
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological

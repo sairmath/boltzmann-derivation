@@ -96,6 +96,16 @@ private theorem ports_same_segment (path : M.LinePathWellFormed) (acyclic : M.Pa
     subst q
     exact (incidence root).sameMaximalOvSegment_refl _
 
+/-- Original ports at one atom on one segment stay together after the
+root split, including the singleton fragments along the root segment. -/
+theorem incidence_ports_same_segment_at_atom (path : M.LinePathWellFormed)
+    (acyclic : M.ParentAcyclic) (p q : M.Port)
+    (atom : M.portAtom p = M.portAtom q)
+    (same : M.SameMaximalOvSegment (M.portEdge p) (M.portEdge q)) :
+    (incidence root).SameMaximalOvSegment
+      ((incidence root).portEdge p) ((incidence root).portEdge q) :=
+  ports_same_segment root path acyclic p q atom same
+
 /-- Original no-double-ov-segment incidence is preserved by the concrete
 root-segment bond split and its actual complete-line relining. -/
 theorem incidence_noTwoOvSegments (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)

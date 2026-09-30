@@ -268,3 +268,33 @@ theorem actualErrorResidualBudget_spec
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+
+open MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open scoped BigOperators
+
+noncomputable section
+
+/-- Public literal reader of the established real error-residual class
+bound. Only the original finite native PAPER residual budget is used. -/
+theorem actualErrorClassPropagatedAbsoluteResidual_L1_bound
+    {d ell s : ℕ} {parameters : Definition57Parameters}
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (cls : Definition511FError parameters ell s) (capPositive : 1 ≤ parameters.Lambda)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (residual : ∀ N, Configuration d N → ℝ)
+    (inputL1 : ∀ N, Integrable (residual N)) :
+    Integrable (fun head =>
+      (actualErrorClassPropagatedAbsoluteResidual hd positive tau cls residual head).toReal) ∧
+      (∫ head, (actualErrorClassPropagatedAbsoluteResidual hd positive tau cls residual head).toReal) ≤
+        epsilon ^ (-(((d - 1) * (definition537Definition511FErrorParticleCount cls - s) : ℕ) : ℤ)) *
+          ∫ initial : Configuration d (definition537Definition511FErrorParticleCount cls),
+            |residual (definition537Definition511FErrorParticleCount cls) initial| := by
+  simpa only [ErrorResidualBound.classBound] using
+    ErrorResidualBound.class_bound hd positive tau cls capPositive f0 finite residual inputL1
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological

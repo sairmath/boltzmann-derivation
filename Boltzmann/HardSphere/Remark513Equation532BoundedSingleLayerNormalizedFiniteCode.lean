@@ -389,3 +389,119 @@ theorem definition511FError_fixedParticleCount_finite_of_rawCountBounds
 end
 
 end Boltzmann.HardSphere
+
+
+
+namespace Boltzmann.HardSphere
+
+open Boltzmann.Molecule
+open scoped BigOperators
+
+noncomputable section
+
+private theorem singleLayerNormalizedDecorations_zeroLinks_card_le
+    (B ell p : ℕ) (hB : 3 ≤ B) (hp : p ≤ B)
+    (raw : RawIncidence) (lines : raw.lineCount ≤ B)
+    (links : raw.linkCount = 0) :
+    Nat.card (SingleLayerData raw ell × InitialLinkData raw ×
+      NormalizedLineLabelingAtCount raw p) ≤ (B + 1) ^ (2 * B) := by
+  classical
+  letI : Fintype raw.BottomEnd := Fintype.ofFinite _
+  letI : Finite (Sym2 raw.BottomEnd) := inferInstance
+  have lineCard : Nat.card raw.Line = raw.lineCount := by
+    rw [Nat.card_eq_fintype_card, Identity.card]
+  have linkCard : Nat.card raw.Link = 0 := by
+    rw [Nat.card_eq_fintype_card, Identity.card, links]
+  have powerBound (x : ℕ) (hx : x ≤ B + 1) :
+      x ^ raw.lineCount ≤ (B + 1) ^ B :=
+    (Nat.pow_le_pow_left hx raw.lineCount).trans
+      (pow_le_pow_right' (by omega : 1 ≤ B + 1) lines)
+  have layerBound : Nat.card (SingleLayerData raw ell) ≤ (B + 1) ^ B := by
+    calc
+      _ ≤ Nat.card (raw.Line → Bool) :=
+        Nat.card_le_card_of_injective singleLayerDataToCode
+          singleLayerDataToCode_injective
+      _ = 2 ^ raw.lineCount := by
+        rw [Nat.card_fun, lineCard]
+        simp [Nat.card_eq_fintype_card]
+      _ ≤ _ := powerBound 2 (by omega)
+  have linkBound : Nat.card (InitialLinkData raw) ≤ 1 := by
+    have injective : Function.Injective (@InitialLinkData.linkEnds raw) := by
+      intro first second equal
+      rcases first with ⟨firstEnds⟩
+      rcases second with ⟨secondEnds⟩
+      dsimp only at equal
+      cases equal
+      rfl
+    have bound := Nat.card_le_card_of_injective
+      (@InitialLinkData.linkEnds raw) injective
+    simpa only [Nat.card_fun, linkCard, pow_zero] using bound
+  have labelBound : Nat.card (NormalizedLineLabelingAtCount raw p) ≤
+      (B + 1) ^ B := by
+    calc
+      _ ≤ Nat.card (raw.Line → Fin (p + 1)) :=
+        Nat.card_le_card_of_injective normalizedLineLabelingAtCountToCode
+          normalizedLineLabelingAtCountToCode_injective
+      _ = (p + 1) ^ raw.lineCount := by
+        rw [Nat.card_fun, lineCard]
+        simp
+      _ ≤ _ := powerBound (p + 1) (Nat.add_le_add_right hp 1)
+  calc
+    _ ≤ (B + 1) ^ B * (1 * (B + 1) ^ B) := by
+      simp only [Nat.card_prod]
+      exact Nat.mul_le_mul layerBound (Nat.mul_le_mul linkBound labelBound)
+    _ = (B + 1) ^ (2 * B) := by
+      rw [one_mul, ← pow_add]
+      congr 1
+      omega
+
+/-- Quantitative count for the existing single-layer normalized molecule
+carrier without initial links.  The raw code contributes `6 * B + 4`;
+finish flags and bounded labels contribute one further `B` each. -/
+theorem boundedSingleLayerNormalizedLabeledMolecule_zeroLinks_card_le
+    (B ell p : ℕ) (hB : 3 ≤ B) (hp : p ≤ B) :
+    Nat.card (BoundedSingleLayerNormalizedLabeledMolecule
+      B B B B 0 ell p) ≤ (B + 1) ^ (8 * B + 4) := by
+  classical
+  letI : Finite (RawIncidenceWithBoundedCounts B B B B 0) :=
+    rawIncidenceWithBoundedCounts_finite B B B B 0
+  letI : Fintype (RawIncidenceWithBoundedCounts B B B B 0) :=
+    Fintype.ofFinite _
+  letI (raw : RawIncidenceWithBoundedCounts B B B B 0) :
+      Finite (SingleLayerData raw.1 ell) := singleLayerData_finite raw.1 ell
+  letI (raw : RawIncidenceWithBoundedCounts B B B B 0) :
+      Finite (InitialLinkData raw.1) := initialLinkData_finite raw.1
+  letI (raw : RawIncidenceWithBoundedCounts B B B B 0) :
+      Finite (NormalizedLineLabelingAtCount raw.1 p) :=
+    normalizedLineLabelingAtCount_finite raw.1 p
+  letI : Finite (BoundedSingleLayerNormalizedLabeledMoleculeCode
+      B B B B 0 ell p) := inferInstance
+  calc
+    _ ≤ Nat.card (BoundedSingleLayerNormalizedLabeledMoleculeCode
+        B B B B 0 ell p) :=
+      Nat.card_le_card_of_injective
+        boundedSingleLayerNormalizedLabeledMoleculeToCode
+        boundedSingleLayerNormalizedLabeledMoleculeToCode_injective
+    _ = ∑ raw : RawIncidenceWithBoundedCounts B B B B 0,
+        Nat.card (SingleLayerData raw.1 ell × InitialLinkData raw.1 ×
+          NormalizedLineLabelingAtCount raw.1 p) := by
+      simp only [BoundedSingleLayerNormalizedLabeledMoleculeCode, Nat.card_sigma]
+    _ ≤ ∑ _raw : RawIncidenceWithBoundedCounts B B B B 0,
+        (B + 1) ^ (2 * B) := by
+      apply Finset.sum_le_sum
+      intro raw _
+      exact singleLayerNormalizedDecorations_zeroLinks_card_le B ell p hB hp raw.1
+        raw.2.2.2.2.1 (Nat.eq_zero_of_le_zero raw.2.2.2.2.2)
+    _ = Nat.card (RawIncidenceWithBoundedCounts B B B B 0) *
+        (B + 1) ^ (2 * B) := by
+      rw [Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.card_eq_fintype_card]
+    _ ≤ (B + 1) ^ (6 * B + 4) * (B + 1) ^ (2 * B) :=
+      Nat.mul_le_mul_right _ (rawIncidenceWithBoundedCounts_zeroLinks_card_le B hB)
+    _ = (B + 1) ^ (8 * B + 4) := by
+      rw [← pow_add]
+      congr 1
+      omega
+
+end
+
+end Boltzmann.HardSphere

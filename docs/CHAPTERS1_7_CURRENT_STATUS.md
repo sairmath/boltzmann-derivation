@@ -11,7 +11,7 @@ Updated 2026-09-28 from fixed author results and the coordinator's verified publ
 | 2 | Overview complete; no separate proof obligation is assigned here. | None within the chapter's overview scope. |
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
-| 5 | The actual coherent recurrence, next residual L1, full regular whole-history bound and original two-error inequality are proved; the chapter remains incomplete. | Later exceptional-terminal whole bound, complete original source/class summation, the quantitative supported-class count and final epsilon norm coefficient, and the recorded initial per-H0 (5.71)/(5.79) boundary. See the latest error-split/joint-history checkpoint below. |
+| 5 | Actual PAPER source recurrence and consumers, regular whole-target summation, complete exceptional source rows, supported finite-family residual bound and actual closed residual iteration are proved; the chapter remains incomplete. | Actual initial coherent/source startup and the exceptional canonical orbit/target connection. See the latest actual PAPER/family checkpoint below. |
 | 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
@@ -723,3 +723,11 @@ quantitative epsilon absorption, the appended whole-Q consumer, complete
 recursive source/class summation and the recorded initial per-H0 boundary
 remain open. Earlier coherent recurrence and regular whole-history results
 are independently accepted in C1622, pending fresh integration.
+
+## Latest Chapter 5 whole-history and supported-count checkpoint
+
+The [actual exceptional whole-history/supported-count increment](CHAPTER5_WHOLE_HISTORY_SUPPORTED_COUNT.md) proves the appended whole-Q comparison, exact absent-anchor support filtering, original supported class cardinalities and fixed-parameter small-epsilon count absorption. Complete actual PAPER source/class summation and its finite residual-family norm consumer remain. The original own-p residual norms cannot be replaced by a same-s norm without a proof. Only initial relations genuinely consumed by the main proof remain in scope; stronger per-H0/locality claims are not automatic gates. The preceding 12776998 increment is independently accepted in C1630 pending fresh integration QA. Chapters 3/4 remain closed and 6/7 remain deferred.
+
+## Latest Chapter 5 actual PAPER and family checkpoint
+
+The [actual PAPER/family consumer increment](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) proves regular full-source recursion, the actual next-coherent induction step, regular original-target whole-Q summation, actual Err1 to full exceptional source rows, and the finite-family residual estimate and closed iteration. The initial actual coherent producer and first-layer source estimate, plus the exceptional canonical orbit/target connection, remain. The b48b whole-history/supported-count increment is independently accepted in C1639 pending fresh integration QA. Chapters 3/4 remain closed and 6/7 remain deferred.

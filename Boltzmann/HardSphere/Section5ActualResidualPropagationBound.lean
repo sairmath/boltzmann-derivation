@@ -314,3 +314,33 @@ theorem actualRegularPropagatedResidualSum_L1_bound
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualPropagationBound
+
+
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualPropagationBound
+
+open MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open scoped BigOperators
+
+noncomputable section
+
+/-- Public literal reader of the established coefficient-one regular class
+bound, retaining the original class particle count and input residual. -/
+theorem actualRegularClassPropagatedResidual_L1_bound
+    {d ell s : ℕ} {parameters : Definition57Parameters}
+    (two : 2 ≤ parameters.Lambda) (hd : 2 ≤ d)
+    {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (cls : Definition511F parameters ell s)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (residual : ∀ N, Configuration d N → ℝ)
+    (inputL1 : ∀ N, Integrable (residual N)) :
+    Integrable (actualRegularClassPropagatedResidual two hd positive tau cls residual) ∧
+      (∫ head, |actualRegularClassPropagatedResidual two hd positive tau cls residual head|) ≤
+        epsilon ^ (-(((d - 1) * (definition537Definition511FParticleCount cls - s) : ℕ) : ℤ)) *
+          ∫ initial : Configuration d (definition537Definition511FParticleCount cls),
+            |residual (definition537Definition511FParticleCount cls) initial| := by
+  simpa only [classBound] using
+    class_bound two hd positive tau cls f0 finite residual inputL1
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualResidualPropagationBound

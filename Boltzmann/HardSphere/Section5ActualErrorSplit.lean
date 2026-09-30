@@ -269,3 +269,97 @@ theorem actualNextErrors_spec
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorSplit
+
+
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorSplit
+
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical Section4ActualAE
+open Section5GeometricCSourceWeight
+open scoped NNReal BigOperators ENNReal
+
+noncomputable section
+
+/-- The original first error is bounded by the actual complete PAPER all-H
+class rows. The previous expansion is read at each orbit's literal native
+particle count. Its original finite propagated residual budget is removed
+by the existing max definition; no geometric row is used. -/
+theorem ae_actualNextErrorOne_paperMarkedBound
+    {d ell s : ℕ} {parameters : Definition57Parameters}
+    (two : 2 ≤ parameters.Lambda) (hd : 2 ≤ d)
+    {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (caps : ℕ → ℕ) (L : ℕ) (f0 : OneParticleProbabilityDensity d)
+    (residual : ∀ N, Configuration d N → ℝ)
+    (ellPositive : 1 ≤ ell)
+    (capPositive : ∀ layer, 1 ≤ layer → layer ≤ L → 1 ≤ caps layer)
+    (capNext : caps (L + 1) = parameters.Lambda) (finite : ∀ point, f0 point ≠ ⊤)
+    (factor : PhasePoint d → ℝ) (factorL1 : Integrable factor)
+    (cumulant : Definition514NormalizedRelabelingCoherentCumulant d)
+    (previousL1 : ∀ H, Integrable (cumulant.coherent.value H))
+    (residualL1 : ∀ N, Integrable (residual N))
+    (previousExpansion : ∀ N, ∀ᵐ initial : Configuration d N ∂volume,
+      actualSignedCorrelation epsilon
+          (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0) N initial =
+        actualCoherentTensorDensity N factor cumulant
+          ((paperConfigurationMeasurableEquiv d N).symm initial) + residual N initial) :
+    ∀ᵐ head : Configuration d s ∂volume,
+      ENNReal.ofReal |actualNextErrorOne (ell := ell) two hd positive tau caps L f0 residual head| ≤
+        ∑' cls : Definition511FError parameters ell s,
+          actualErrorClassPaperMarkedRow hd positive tau cls factor cumulant.coherent head := by
+  letI : Finite (Definition511FError parameters ell s) := definition511FError_finite
+  letI : Fintype (Definition511FError parameters ell s) := Fintype.ofFinite _
+  let original := actualOneLayerCorrelationError (ell := ell) (s := s) two hd positive tau caps L f0
+  let budget := actualErrorResidualBudget (parameters := parameters) (ell := ell) (s := s) hd positive tau residual
+  have errorBudget := actualErrorResidualBudget_spec (ell := ell) (s := s) hd positive tau
+    (by omega : 1 ≤ parameters.Lambda) f0 finite residual residualL1
+  have each (cls : Definition511FError parameters ell s) :=
+    ae_actualErrorCorrelationClassTerm_paperMarkedBound hd positive tau caps L f0 cls
+      (by omega : 1 ≤ parameters.Lambda) finite factor factorL1 cumulant.coherent previousL1
+      residual residualL1 (by
+        intro present full permutation
+        let anchor := Classical.choice present
+        let retained := errorAnchorFullSectorClass cls le_rfl anchor full permutation
+          (definition537Definition511FErrorParticleCount cls - s) le_rfl
+        let M := (fullErrorRetainedOneLayer retained).molecule
+        have bounds := orbit_bounds cls anchor full permutation
+        have read := tensor_source_read M bounds.1 bounds.2 factor cumulant
+        filter_upwards [previousExpansion M.data.incidence.lineCount] with initial equal
+        have equal' : actualSignedCorrelation epsilon
+            (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0)
+            M.data.incidence.lineCount initial =
+          actualCoherentTensorDensity M.data.incidence.lineCount factor cumulant
+            ((paperConfigurationMeasurableEquiv d M.data.incidence.lineCount).symm initial) +
+              residual M.data.incidence.lineCount initial := equal
+        rw [← tsum_fintype (L := .unconditional _)]
+        exact equal'.trans (congrArg
+          (fun value => value + residual M.data.incidence.lineCount initial) (read initial)))
+  filter_upwards [ae_actualCorrelation_expansion (s := s) two hd positive tau ellPositive caps L
+    capPositive capNext f0 finite, ae_all_iff.mpr each] with head expansion classes
+  have originalBound := expansion.2
+  simp only [tsum_fintype] at originalBound
+  have summed := Finset.sum_le_sum (fun cls (_ : cls ∈ (Finset.univ : Finset (Definition511FError parameters ell s))) =>
+    classes cls)
+  rw [Finset.sum_add_distrib] at summed
+  have total := (ENNReal.ofReal_le_ofReal originalBound).trans
+    ((ofReal_sum_le (fun cls : Definition511FError parameters ell s =>
+      actualErrorCorrelationClassTerm hd positive tau caps L f0 cls head)).trans summed)
+  have budgetRead := (errorBudget.2.1 head).2
+  simp only [tsum_fintype] at budgetRead
+  rw [← budgetRead] at total
+  have paperBound : ENNReal.ofReal |original head| ≤
+      (∑' cls : Definition511FError parameters ell s,
+        actualErrorClassPaperMarkedRow hd positive tau cls factor cumulant.coherent head) +
+          ENNReal.ofReal (budget head) := by
+    simpa only [tsum_fintype] using total
+  have budgetNonnegative : 0 ≤ budget head := (errorBudget.2.1 head).1
+  have firstNonnegative :
+      0 ≤ actualNextErrorOne (ell := ell) two hd positive tau caps L f0 residual head :=
+    le_max_right _ _
+  rw [abs_of_nonneg firstNonnegative]
+  change ENNReal.ofReal (max (|original head| - budget head) 0) ≤ _
+  rw [ENNReal.ofReal_max, ENNReal.ofReal_zero, max_eq_left zero_le,
+    ENNReal.ofReal_sub _ budgetNonnegative]
+  exact tsub_le_iff_right.mpr paperBound
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorSplit

@@ -313,3 +313,108 @@ theorem ae_fullErrorNativeCorrelation_markedExpansion_majorant
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical Section4ActualAE
+open Definition317ActualGeometricDynamics Section5GeometricCSourceWeight
+open scoped NNReal BigOperators
+noncomputable section
+
+/-- Before any geometric comparison, the actual exceptional PAPER integral
+is bounded by ALL original marked PAPER integrals and the SAME propagated
+residual. Genuine input L1 supplies the sections used in the finite sum. -/
+theorem ae_fullErrorNativeCorrelation_paperMarkedExpansion_majorant
+    {d N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : FullErrorRetainedClass (N := N) (ell := ell) (s := s) (parameters := parameters))
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (capPositive : 1 ≤ parameters.Lambda)
+    (caps : ℕ → ℕ) (L : ℕ) (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (factor : PhasePoint d → ℝ) (factorL1 : Integrable factor)
+    (previous : ∀ H : Finset ℕ, LabelConfiguration d H → ℝ)
+    (previousL1 : ∀ H : {H : Finset ℕ // H ∈ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet.powerset},
+      Integrable (previous H.1))
+    (residual : Configuration d (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount → ℝ)
+    (residualL1 : Integrable residual)
+    (expansion : ∀ᵐ initial : Configuration d (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount ∂volume,
+      actualSignedCorrelation epsilon
+        (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0)
+        (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount initial =
+      (∑ H : {H : Finset ℕ // H ∈ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet.powerset},
+        sourceInput (fullErrorRetainedOneLayer retained).molecule H.1 (Finset.mem_powerset.mp H.2)
+          factor (previous H.1) initial) + residual initial) :
+    let M := (fullErrorRetainedOneLayer retained).molecule
+    let flow := fun initial => geometricTrajectory (fullErrorRetainedDeletion retained)
+      Identity.equivFin hd positive tau initial tau.1
+    let weight := canonicalNativePaperWeight (fullErrorRetainedOneLayer retained)
+      (fullErrorRetainedDeletion retained) (fullErrorRetained_labelBounds retained)
+      hd positive parameters.Lambda parameters.Gamma tau (fullErrorRetainedIndex retained)
+    ∀ᵐ root : MoleculeRootConfiguration d M.data ∂volume,
+      associatedIntegralEpsilonFactor d M.data epsilon *
+        (∫ nonroot : MoleculeNonrootConfiguration d M.data, phaseFiberSumReal flow
+          (fun initial => weight initial * |actualSignedCorrelation epsilon
+            (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0)
+            M.data.incidence.lineCount initial|)
+          (assembleMoleculeConfiguration Identity.equivFin (root, nonroot))) ≤
+      (∑ H : {H : Finset ℕ // H ∈ M.labels.labelSet.powerset},
+        associatedIntegralEpsilonFactor d M.data epsilon *
+          ∫ nonroot : MoleculeNonrootConfiguration d M.data, phaseFiberSumReal flow
+            (fun initial => weight initial * sourceInput M H.1 (Finset.mem_powerset.mp H.2)
+              (fun point => |factor point|) (fun previousRoot => |previous H.1 previousRoot|) initial)
+            (assembleMoleculeConfiguration Identity.equivFin (root, nonroot))) +
+      associatedIntegralEpsilonFactor d M.data epsilon *
+        ∫ nonroot : MoleculeNonrootConfiguration d M.data, phaseFiberSumReal flow
+          (fun initial => weight initial * |residual initial|)
+          (assembleMoleculeConfiguration Identity.equivFin (root, nonroot)) := by
+  dsimp only
+  let M := molecule retained
+  let correlation := actualSignedCorrelation epsilon
+    (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0) M.data.incidence.lineCount
+  haveI : SigmaFinite (volume : Measure (MoleculeRootConfiguration d M.data)) := Measure.pi.sigmaFinite _
+  haveI : SigmaFinite (volume : Measure (MoleculeNonrootConfiguration d M.data)) := Measure.pi.sigmaFinite _
+  let split := moleculeConfigurationSplitMeasurableEquiv d M.data Identity.equivFin
+  have inverse : MeasurePreserving split.symm
+      ((volume : Measure (MoleculeRootConfiguration d M.data)).prod
+        (volume : Measure (MoleculeNonrootConfiguration d M.data)))
+      (volume : Measure (Configuration d M.data.incidence.lineCount)) :=
+    (measurePreserving_moleculeConfigurationSplitMeasurableEquiv d M.data Identity.equivFin).symm
+  have eachL1 := fun H : Marks retained => marked_native_L1 retained hd positive tau capPositive
+    f0 finite factor factorL1 previous previousL1 H
+  have residualNativeL1 := native_L1 retained hd positive tau capPositive f0 finite
+    (fun initial => |residual initial|) residualL1.abs
+  have eachSection := ae_all_iff.mpr (fun H : Marks retained =>
+    (inverse.integrable_comp_of_integrable (eachL1 H)).prod_right_ae)
+  have residualSection := (inverse.integrable_comp_of_integrable residualNativeL1).prod_right_ae
+  have inputBound := ae_native_expansion_bound retained hd positive tau factor previous residual correlation expansion
+  have sections := Measure.ae_ae_of_ae_prod (inverse.quasiMeasurePreserving.ae inputBound)
+  filter_upwards [eachSection, residualSection, sections]
+    with root eachIntegrable residualIntegrable bounded
+  simp only [Function.comp_apply, split, moleculeConfigurationSplitMeasurableEquiv_symm_apply]
+    at eachIntegrable residualIntegrable bounded
+  let assemble := fun nonroot : MoleculeNonrootConfiguration d M.data =>
+    assembleMoleculeConfiguration Identity.equivFin (root, nonroot)
+  let marked := fun H : Marks retained => fun nonroot =>
+    native retained hd positive tau (markedInput retained factor previous H) (assemble nonroot)
+  let remainder := fun nonroot => native retained hd positive tau (fun initial => |residual initial|) (assemble nonroot)
+  let original := fun nonroot => native retained hd positive tau (fun initial => |correlation initial|) (assemble nonroot)
+  change ∀ᵐ nonroot : MoleculeNonrootConfiguration d M.data ∂volume,
+    0 ≤ original nonroot ∧
+      original nonroot ≤ (∑ H : Marks retained, marked H nonroot) + remainder nonroot at bounded
+  have markL1 (H : Marks retained) : Integrable (marked H) := eachIntegrable H
+  have remainderL1 : Integrable remainder := residualIntegrable
+  have sumL1 : Integrable (fun nonroot => ∑ H : Marks retained, marked H nonroot) :=
+    integrable_finsetSum Finset.univ (fun H _ => markL1 H)
+  have integrated : (∫ nonroot, original nonroot) ≤
+      (∑ H : Marks retained, ∫ nonroot, marked H nonroot) + ∫ nonroot, remainder nonroot := by
+    have bound := integral_mono_of_nonneg (bounded.mono (fun _ law => law.1))
+      (sumL1.add remainderL1) (bounded.mono (fun _ law => law.2))
+    change (∫ nonroot, original nonroot) ≤
+      ∫ nonroot, (∑ H : Marks retained, marked H nonroot) + remainder nonroot at bound
+    simpa only [integral_add sumL1 remainderL1,
+      integral_finsetSum Finset.univ (fun H _ => markL1 H)] using bound
+  have scaled := mul_le_mul_of_nonneg_left integrated
+    (associatedIntegralEpsilonFactor_pos (data := M.data) (d := d) positive).le
+  simpa only [mul_add, Finset.mul_sum, original, marked, remainder,
+    native, markedInput, correlation, assemble, M, molecule] using scaled
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological

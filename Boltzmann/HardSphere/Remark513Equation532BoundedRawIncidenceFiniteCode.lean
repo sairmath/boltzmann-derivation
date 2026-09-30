@@ -1,3 +1,5 @@
+import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Boltzmann.Molecule.Core
 import Mathlib.Data.Finite.Prod
 import Mathlib.Data.Finite.Sigma
@@ -193,5 +195,144 @@ theorem rawIncidenceWithBoundedCounts_finite
   exact Finite.of_injective encode (by
     intro first second equal
     exact Subtype.ext (congrArg (fun code : Code ↦ code.2.2.2.2.2.1) equal))
+
+end Boltzmann.HardSphere
+
+
+
+namespace Boltzmann.HardSphere
+
+open Boltzmann.Molecule
+open scoped BigOperators
+
+noncomputable section
+
+private theorem fixedCounts_card_le_uniform_zeroLinks
+    (B : ℕ) (hB : 3 ≤ B) (a e q l : ℕ)
+    (ha : a ≤ B) (he : e ≤ B) (hq : q ≤ B) (hl : l ≤ B) :
+    Nat.card (RawIncidenceWithFixedCounts a e q l 0) ≤
+      (B + 1) ^ (6 * B) := by
+  classical
+  letI : Finite AtomKind :=
+    Finite.of_injective atomKindCode atomKindCode_injective
+  letI : Finite EdgeForm :=
+    Finite.of_injective edgeFormCode edgeFormCode_injective
+  letI : Finite Side :=
+    Finite.of_injective sideCode sideCode_injective
+  have atomKindBound : Nat.card AtomKind ≤ B + 1 := by
+    have bound := Nat.card_le_card_of_injective atomKindCode atomKindCode_injective
+    have : Nat.card AtomKind ≤ 2 := by simpa using bound
+    omega
+  have edgeFormBound : Nat.card EdgeForm ≤ B + 1 := by
+    have bound := Nat.card_le_card_of_injective edgeFormCode edgeFormCode_injective
+    have : Nat.card EdgeForm ≤ 4 := by simpa using bound
+    omega
+  have sideBound : Nat.card Side ≤ B + 1 := by
+    have bound := Nat.card_le_card_of_injective sideCode sideCode_injective
+    have : Nat.card Side ≤ 2 := by simpa using bound
+    omega
+  have atomCard : Nat.card (AtomId a) = a := by
+    rw [Nat.card_eq_fintype_card, Identity.card]
+  have edgeCard : Nat.card (EdgeId e) = e := by
+    rw [Nat.card_eq_fintype_card, Identity.card]
+  have portCard : Nat.card (PortId q) = q := by
+    rw [Nat.card_eq_fintype_card, Identity.card]
+  have lineCard : Nat.card (LineId l) = l := by
+    rw [Nat.card_eq_fintype_card, Identity.card]
+  have powerBound (x n : ℕ) (hx : x ≤ B + 1) (hn : n ≤ B) :
+      x ^ n ≤ (B + 1) ^ B :=
+    (Nat.pow_le_pow_left hx n).trans
+      (pow_le_pow_right' (by omega : 1 ≤ B + 1) hn)
+  have first : Nat.card (AtomId a → AtomKind) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, atomCard]
+    exact powerBound _ _ atomKindBound ha
+  have second : Nat.card (EdgeId e → EdgeForm) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, edgeCard]
+    exact powerBound _ _ edgeFormBound he
+  have third : Nat.card (PortId q → EdgeId e) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, edgeCard, portCard]
+    exact powerBound _ _ (by omega) hq
+  have fourth : Nat.card (PortId q → AtomId a) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, atomCard, portCard]
+    exact powerBound _ _ (by omega) hq
+  have fifth : Nat.card (PortId q → Side) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, portCard]
+    exact powerBound _ _ sideBound hq
+  have sixth : Nat.card (EdgeId e → LineId l) ≤ (B + 1) ^ B := by
+    rw [Nat.card_fun, lineCard, edgeCard]
+    exact powerBound _ _ (by omega) he
+  have encoded : Nat.card (RawIncidenceWithFixedCounts a e q l 0) ≤
+      Nat.card (RawIncidenceFixedCountCode a e q l 0) :=
+    Nat.card_le_card_of_injective fixedCountsToCode (by
+      intro first second equal
+      apply Subtype.ext
+      rw [← fixedCountCodeToRaw_toCode first,
+        equal, fixedCountCodeToRaw_toCode second])
+  calc
+    _ ≤ Nat.card (RawIncidenceFixedCountCode a e q l 0) := encoded
+    _ ≤ (B + 1) ^ B * ((B + 1) ^ B * ((B + 1) ^ B *
+        ((B + 1) ^ B * ((B + 1) ^ B * (B + 1) ^ B)))) := by
+      simp only [RawIncidenceFixedCountCode, Nat.card_prod]
+      exact Nat.mul_le_mul first (Nat.mul_le_mul second
+        (Nat.mul_le_mul third (Nat.mul_le_mul fourth (Nat.mul_le_mul fifth sixth))))
+    _ = (B + 1) ^ (6 * B) := by
+      simp only [← pow_add]
+      congr 1
+      omega
+
+/-- Uniform quantitative count for the existing raw-incidence carrier with
+no initial links.  Four bounded carrier counts and the six already encoded
+functional fields give the exponent `6 * B + 4`. -/
+theorem rawIncidenceWithBoundedCounts_zeroLinks_card_le
+    (B : ℕ) (hB : 3 ≤ B) :
+    Nat.card (RawIncidenceWithBoundedCounts B B B B 0) ≤
+      (B + 1) ^ (6 * B + 4) := by
+  classical
+  let Code :=
+    Σ a : Fin (B + 1), Σ e : Fin (B + 1),
+    Σ q : Fin (B + 1), Σ l : Fin (B + 1),
+      RawIncidenceWithFixedCounts a.1 e.1 q.1 l.1 0
+  letI (a e q l : Fin (B + 1)) :
+      Finite (RawIncidenceWithFixedCounts a.1 e.1 q.1 l.1 0) :=
+    fixedCounts_finite _ _ _ _ _
+  letI : Finite Code := inferInstance
+  let encode : RawIncidenceWithBoundedCounts B B B B 0 → Code :=
+    fun raw ↦
+      ⟨⟨raw.1.atomCount, Nat.lt_succ_of_le raw.2.1⟩,
+       ⟨⟨raw.1.edgeCount, Nat.lt_succ_of_le raw.2.2.1⟩,
+        ⟨⟨raw.1.portCount, Nat.lt_succ_of_le raw.2.2.2.1⟩,
+         ⟨⟨raw.1.lineCount, Nat.lt_succ_of_le raw.2.2.2.2.1⟩,
+          ⟨raw.1, rfl, rfl, rfl, rfl,
+            Nat.eq_zero_of_le_zero raw.2.2.2.2.2⟩⟩⟩⟩⟩
+  have injective : Function.Injective encode := by
+    intro first second equal
+    exact Subtype.ext (congrArg (fun code : Code ↦ code.2.2.2.2.1) equal)
+  calc
+    _ ≤ Nat.card Code := Nat.card_le_card_of_injective encode injective
+    _ = ∑ a : Fin (B + 1), ∑ e : Fin (B + 1),
+        ∑ q : Fin (B + 1), ∑ l : Fin (B + 1),
+          Nat.card (RawIncidenceWithFixedCounts a.1 e.1 q.1 l.1 0) := by
+      simp only [Code, Nat.card_sigma]
+    _ ≤ ∑ _a : Fin (B + 1), ∑ _e : Fin (B + 1),
+        ∑ _q : Fin (B + 1), ∑ _l : Fin (B + 1),
+          (B + 1) ^ (6 * B) := by
+      apply Finset.sum_le_sum
+      intro a _
+      apply Finset.sum_le_sum
+      intro e _
+      apply Finset.sum_le_sum
+      intro q _
+      apply Finset.sum_le_sum
+      intro l _
+      exact fixedCounts_card_le_uniform_zeroLinks B hB a.1 e.1 q.1 l.1
+        (Nat.le_of_lt_succ a.2) (Nat.le_of_lt_succ e.2)
+        (Nat.le_of_lt_succ q.2) (Nat.le_of_lt_succ l.2)
+    _ = (B + 1) ^ (6 * B + 4) := by
+      simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul]
+      rw [show 6 * B + 4 = (((6 * B + 1) + 1) + 1) + 1 by omega]
+      simp only [pow_succ]
+      ac_rfl
+
+end
 
 end Boltzmann.HardSphere

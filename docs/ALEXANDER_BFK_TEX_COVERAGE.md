@@ -1777,3 +1777,11 @@ quantitative epsilon absorption, the appended whole-Q consumer, complete
 recursive source/class summation and the recorded initial per-H0 boundary
 remain open. Earlier coherent recurrence and regular whole-history results
 are independently accepted in C1622, pending fresh integration.
+
+## Section 5 actual whole-history and count checkpoint
+
+The [exceptional whole-history and supported-count proof](CHAPTER5_WHOLE_HISTORY_SUPPORTED_COUNT.md) supplies the genuine joint PAPER-to-whole-Q bound needed by the exceptional source consumer, and the supported own-p L1 sum, explicit original class count, and small-epsilon count absorption needed by (5.46). This is not yet the complete original recursive PAPER source sum or the final norm consumer. Initial work is restricted to estimates actually used by Theorem 1; stronger unused per-H0/locality variants are not completion gates.
+
+## Section 5 actual PAPER consumer checkpoint
+
+The [new proved consumers](CHAPTER5_ACTUAL_PAPER_CONSUMERS.md) connect actual next cumulants and Err1 to complete PAPER/whole-source sums, retain the original target classes, and derive the actual residual-family iteration from a genuine initial tensor expansion. This does not yet prove its required initial source bound or exceptional canonical target reindexing. No output L1 or geometric measurability/integrability assumption is introduced.

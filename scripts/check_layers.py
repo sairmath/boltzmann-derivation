@@ -36,6 +36,15 @@ TOP_LEVEL_RANK = {
     "Examples": 9,
 }
 
+# These estimate/assembly consumers retain their historical HardSphere paths.
+# Assign their whole modules to Estimates; edge comparisons, cycle detection,
+# and the abstract-cutting boundary remain unchanged.
+EXPLICIT_MODULE_RANK = {
+    "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
+    "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,
+    "Boltzmann.HardSphere.Section5ActualResidualFamilyIteration": 7,
+}
+
 HARD_SPHERE_FOUNDATIONS = {
     "Collision",
     "CollisionNormalReversal",
@@ -74,6 +83,8 @@ def layer(module: str) -> Optional[int]:
     parts = module.split(".")
     if len(parts) < 2 or parts[0] != "Boltzmann":
         return None
+    if module in EXPLICIT_MODULE_RANK:
+        return EXPLICIT_MODULE_RANK[module]
     top = parts[1]
     if top == "HardSphere" and len(parts) >= 3:
         return 1 if parts[2] in HARD_SPHERE_FOUNDATIONS else 3
