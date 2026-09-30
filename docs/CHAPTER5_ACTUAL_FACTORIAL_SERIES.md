@@ -1,0 +1,21 @@
+# Actual Chapter 5 factorial series: proved analytic input
+
+The complete regular and error normalized sector series now have their L1 bounds supplied by the original input density. The actual previous Chapter 4 density supplies every input factorial tail. The original class/particle-number sums can therefore be exchanged almost everywhere in the original root coordinates. This package does not yet identify the resulting series with the complete original equation-(5.34) Penrose operator, and does not assert Chapter 5 closure.
+
+## Proof and reuse
+
+- [Actual output contraction](../Boltzmann/HardSphere/Section5ActualOutputContraction.lean) uses existing finite actual fibers and exact signed/absolute transfer integrals. The genuine geometric operator is compared with actual dynamics only on its BODY-supported weighted input.
+- [Complete retained contraction](../Boltzmann/HardSphere/Section5RetainedOutputContraction.lean) bounds the full original signed multiplier, including the chronological paper factors and the entire AL-prime product. Both the complete regular term and each full error majorant contract original input L1, with unchanged complementary dynamics.
+- [Original marginal contraction](../Boltzmann/HardSphere/Section5ActualMarginalContraction.lean) uses the already proved tail chart and Fubini, then sums every honest finite placement. It bounds the complete subset term by its actual placement cardinality times input L1.
+- [Normalized sector bounds](../Boltzmann/HardSphere/Section5NormalizedSectorL1Bound.lean) reuse the existing surjective permutation-to-placement map. Its factorial cardinality bound cancels the original retained factorial and leaves exactly the complementary factorial. No constant-orbit or input-symmetry hypothesis is used for this estimate.
+- [Series boundary](../Boltzmann/HardSphere/Section5ActualSectorSeriesBoundary.lean) derives each actual normalized row's integrated norm summability from the original input factorial tails. The existing integral/series boundary supplies legitimate integrals and almost-everywhere absolute convergence; the finite original class sum can be exchanged with particle number.
+- [Actual previous-layer input](../Boltzmann/HardSphere/Section5ActualInitialTailL1.lean) transports the unchanged actual Chapter 4 density to the original one-based coordinates. Existing actual initial-sector integrability and grand-canonical L1 bounds supply all shifted input tails.
+- [Physical series consumers](../Boltzmann/HardSphere/Section5ActualGrandCanonicalSeries.lean) instantiate both complete regular and full error series with that actual previous density. They take the physical initial law and positive caps, with no retained-output L1 or series-convergence premise.
+
+## Validation and integration scope
+
+Seven new Lean modules receive strict default-resource checks (`--trust=0`, warnings as errors, no implicit declarations) and a scoped standard-axiom audit. Existing accepted Lean files are unchanged; their source and object fingerprints are reused, with no old PASS rerun or object copying. The existing Chapter 4 grand-canonical module requires 32 previously unmaterialized unchanged dependencies in this checkout; each is compiled once with its own strict receipt and unchanged-source pin. Public declarations are registered in the umbrella, blueprint declaration list, axiom script and declaration index. Exact source/object receipts and the fixed commit are recorded in `tmp/CHAPTER5_ACTUAL_FACTORIAL_SERIES_BATCH/review_manifest.json`.
+
+## Remaining Chapter 5 obligations
+
+The analytic class/particle-number exchange above is proved for the original complete normalized terms. To close the full original grand-canonical formula, the finite-sector expansion still needs the actual previous density's AE permutation symmetry supplied to its current pointwise-symmetry interface, and the resulting class series must be identified with the original nonconstant Penrose average and complementary correlation in (5.34)--(5.39). The reverse (5.94) to (5.92) to (5.88) whole-to-original-piece geometric support and legitimate joint-integral connection also remains. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain deferred until Chapter 5 closes.
