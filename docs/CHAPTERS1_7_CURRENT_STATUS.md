@@ -520,3 +520,50 @@ The [actual marked operator readback](CHAPTER5_MARKED_ACTUAL_READBACK.md) identi
 ### Chapter 5 actual original marked-input output product
 
 The [actual marked-input product](CHAPTER5_MARKED_ACTUAL_INPUT_PRODUCT.md) identifies every complete native local operator with the existing marked component lift and applies the already proved input factorization. The original retained signed operator on the original f_A tensor E_H input is the product of its actual local outputs on one physical output AE set before all factor functions and normalized coherent cumulants. AE-root nonroot integration, original nonconstant class sums and E_H/final-error synthesis remain.
+
+### Chapter 5 actual retained marked nonroot integrals
+
+The [actual marked integral batch](CHAPTER5_MARKED_ACTUAL_INTEGRAL.md) keeps the original full signed retained native operator, proves its actual marked-input product on native output measure, and derives its nonroot-section L1 from the existing native contraction. The actual epsilon-weighted integral factors at almost every original molecule root through the existing component charts. The previous actual correlation expansion retains all marked subsets and its original residual through the same signed operator and legal nonroot integration. Original nonconstant class-weight reassembly, E_H identification and the necessary final broad-error synthesis remain; Chapter 5 is not declared closed.
+
+### Chapter 5 actual marked physical covariance and correlation product step
+
+The [actual marked naturality batch](CHAPTER5_MARKED_ACTUAL_NATURALITY.md) derives the complete AL-prime map from each actual component's own O atoms, then transports its full signed native weight and operator across label-preserving physical presentations. The accepted original integral expansion and component product are combined for every marked subset and the same residual at AE original roots for fixed inputs. Concrete class-representative/root normalization, original nonconstant class sums and E_H/final-error synthesis remain; Chapter 5 is not declared closed.
+
+### Chapter 5 actual ordered component transport
+
+The [actual ordered transport batch](CHAPTER5_MARKED_ACTUAL_ORDERED.md) transports the full signed actual component weight, operator and original epsilon-weighted nonroot integral through ordered data maps. Root membership is derived internally; the operator conull set precedes all densities, while root-integral equality fixes the density before Fubini. Increasing complete-label normalization is available, without identifying different root-normalized classes. Original class-scalar/E_H identification and necessary broad-error synthesis remain; Chapter 5 is not declared closed.
+
+### Chapter 5 full exceptional-terminal forward support
+
+The [exceptional-terminal forward batch](CHAPTER5_EXCEPTIONAL_TERMINAL.md) keeps the original structural sequence, complete lines and initial links, independent O deletions and closed partial histories. On one original whole-initial conull set, genuine supports at the original piece stage inputs imply whole geometric support and the exact composition endpoint. No terminal regular-family or root-descent premise is added. The original broad FError carrier and absent/nonfull zero branches remain; actual nested positive-kernel/error-integral synthesis and E_H identification are still required.
+
+### Chapter 5 original marked sums and exceptional positive integral
+
+The [original sum and positive-integral batch](CHAPTER5_ACTUAL_SUM_AND_ERROR_INTEGRAL.md) proves the exact regular-class/previous-subset equivalence with the original marked quotient and its covered sum interface. The full structural exceptional-terminal support gives the actual literal-forest positive majorant with original piece volumes, epsilon factors and infinity. Original class-scalar/E_H readback, actual nested error expansion and the exceptional weighted coefficient-one reindex remain; no regular-source theorem is silently applied to an error terminal.
+
+## Actual class expansion and exceptional source recovery
+
+The [actual class and exceptional recovery batch](CHAPTER5_ACTUAL_CLASS_AND_EXCEPTIONAL_RECOVERY.md)
+constructs a sorted actual marked scalar presentation on the original
+literal-root AE domain and connects every original regular orbit to the
+accepted component step, preserving all permutations, marks, inverse
+factorials and the same residual. The prior (5.40) induction input and L1
+remain explicit. Fixed-error-terminal source recovery and original regular
+prefix faithfulness retain every terminal previous-label subset; the
+original full error paper input also has its geometric positive-integral
+majorant. Actual class-orbit descent, the E_H induction, exceptional outer
+weighted reindexing and the final root-AE error bound remain. These are
+necessary Theorem 1 consumers; Chapter 5 is not declared closed.
+
+## Actual marked orbit descent and original error-class recovery
+
+The [actual orbit and error-class batch](CHAPTER5_ACTUAL_ORBIT_AND_ERROR_CLASS.md)
+proves representative independence of the complete original actual marked
+scalar average on the original literal-root AE domain. The actual single
+empty-marked input has a genuine sorted tensor-row proxy, and true full
+assembled isomorphisms recover the original terminal error class together
+with every previous-label subset and the entire original regular prefix.
+The original nonconstant component sums, E_H induction, actual nested
+integration, exceptional weighted reindexing and final root-AE error bound
+still require their consumers. This advances necessary Theorem 1 inputs
+without declaring Chapter 5 closed or starting Chapters 6 and 7.

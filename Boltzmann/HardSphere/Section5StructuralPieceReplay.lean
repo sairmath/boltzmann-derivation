@@ -419,5 +419,41 @@ theorem ae_nativeLayer_selectedReplay_eq_sourcePiece
     cutLabels sourceLabels particles (fun line => by
       simp only [particles, Equiv.trans_apply, Equiv.symm_apply_apply]) hd positive
 
+/-- The already constructed structural cut carriers and incidence squares,
+including the complete original line reader. This exposes the existing
+private construction for full exceptional-terminal geometric consumers;
+no regular qualification, root descent or fixed-end identification is added. -/
+theorem nativeCut_sourcePiece_carriers :
+    let cut := (equation588CandidateMoleculeData sequence).layerCutMoleculeData
+      (equation588CandidateMoleculeData_wellFormed sequence) (equation588CandidatePieceLayer piece)
+    ∃ (atoms : cut.incidence.Atom ≃ (sequence.pieces piece).1.data.incidence.Atom)
+      (ports : cut.incidence.Port ≃ (sequence.pieces piece).1.data.incidence.Port)
+      (lines : cut.incidence.Line ≃ (sequence.pieces piece).1.data.incidence.Line),
+      (∀ atom, (sequence.pieces piece).1.data.incidence.atomKind (atoms atom) = cut.incidence.atomKind atom) ∧
+      (∀ port, (sequence.pieces piece).1.data.incidence.portSide (ports port) = cut.incidence.portSide port) ∧
+      (∀ port, (sequence.pieces piece).1.data.incidence.portAtom (ports port) = atoms (cut.incidence.portAtom port)) ∧
+      (∀ first second, cut.incidence.portEdge first = cut.incidence.portEdge second ↔
+        (sequence.pieces piece).1.data.incidence.portEdge (ports first) =
+          (sequence.pieces piece).1.data.incidence.portEdge (ports second)) ∧
+      (∀ port, (sequence.pieces piece).1.data.incidence.lineOfEdge
+        ((sequence.pieces piece).1.data.incidence.portEdge (ports port)) =
+          lines (cut.incidence.lineOfEdge (cut.incidence.portEdge port))) ∧
+      (∀ atom line, (sequence.pieces piece).1.data.incidence.AtomOnLine (atoms atom) (lines line) ↔
+        cut.incidence.AtomOnLine atom line) ∧
+      lines = ((equation588CandidateMoleculeData sequence).layerCutLineEquivIdentity
+        (equation588CandidatePieceLayer piece)).symm.trans
+          (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm := by
+  refine ⟨equation588CandidateLayerCutAtomEquiv sequence piece,
+    equation588CandidateLayerCutPortEquiv sequence piece,
+    equation588CandidateLayerCutLineEquiv sequence piece,
+    equation588CandidateLayerCutAtomEquiv_kind sequence piece,
+    equation588CandidateLayerCutPortEquiv_side sequence piece,
+    equation588CandidateLayerCutPortEquiv_atom sequence piece,
+    equation588CandidateLayerCut_portEdge_eq_iff sequence piece,
+    equation588CandidateLayerCutPortEquiv_owner sequence piece, ?_, rfl⟩
+  exact atomOnLine_iff _ _ _
+    (equation588CandidateLayerCutPortEquiv_atom sequence piece)
+    (equation588CandidateLayerCutPortEquiv_owner sequence piece)
+
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5PieceReplay
