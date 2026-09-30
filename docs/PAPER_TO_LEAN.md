@@ -61997,3 +61997,9 @@ The normalized-class particle series still must be assembled into the original f
 The [coherent-series batch](CHAPTER5_ACTUAL_COHERENT_SERIES.md) identifies every complete original regular/error k-sector term with the standard tail row of one fixed native molecule. Their genuine factorial sums now equal the original signed/absolute correlation integrals with exact epsilon factors. Original normalized sectors retain the complete permutation sums and both factorials; nonfull and absent-anchor zero branches are proved.
 
 The full normalized-class particle sums must now be substituted into the actual expansion to finish (5.33). The reverse (5.94)--(5.92)--(5.88) connection remains. Chapter 5 closure is not claimed; Chapters 3/4 stay closed and 6/7 remain deferred.
+
+## Actual next-layer correlation formula and original error bound
+
+The [actual main-formula package](CHAPTER5_ACTUAL_MAIN_FORMULA.md) identifies both original complete normalized class particle sums with their explicit full native correlation orbits, retaining the whole nonconstant permutation sum, both original factorials, epsilon scaling and absent/nonfull zero branches. The original truncated term is exactly the next actual ordered iterate. Substituting these proved identities into the original grand-canonical expansion gives the actual next-layer correlation formula with the SAME original error and its complete absolute correlation majorant. All convergence comes from the existing actual initial-law and factorial L1 producers. Three new modules pass strict checks; accepted sources remain unchanged.
+
+The reverse whole-to-original-piece support and joint integral connection (5.94) to (5.92) to (5.88) remains. Existing all-root-integrability interfaces are not silently instantiated by AE-root results. This is not complete Chapter 5 closure; Chapters 3/4 stay closed and 6/7 remain deferred.

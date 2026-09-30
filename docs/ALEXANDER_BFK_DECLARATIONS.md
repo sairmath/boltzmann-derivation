@@ -8239,3 +8239,26 @@ Source SHA-256: `f14933f55bc46d2ab99834b6c139d3449751dc9c3bb2958a56135f214a1b436
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullRegularSectorTerm_zero_of_no_anchor` — [source](../Boltzmann/HardSphere/Section5NormalizedEmptyAnchorClasses.lean#L20)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedFullErrorSectorTerm_zero_of_no_anchor` — [source](../Boltzmann/HardSphere/Section5NormalizedEmptyAnchorClasses.lean#L40)
+
+## Section5ActualCorrelationExpansion.lean
+
+Source SHA-256: `53199056b56825475640e9f59a6b580ab7e3fd79653376caccf2289f46c5a123`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualOneLayerCorrelationError` — [source](../Boltzmann/HardSphere/Section5ActualCorrelationExpansion.lean#L21)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTruncatedTerm_previous_eq_next` — [source](../Boltzmann/HardSphere/Section5ActualCorrelationExpansion.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualCorrelation_expansion` — [source](../Boltzmann/HardSphere/Section5ActualCorrelationExpansion.lean#L51)
+
+## Section5ActualErrorClassCorrelation.lean
+
+Source SHA-256: `b2f3760172badd0d303d7c839586798aec343f34c59325e864750bd433cb47a4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualErrorCorrelationClassTerm` — [source](../Boltzmann/HardSphere/Section5ActualErrorClassCorrelation.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualErrorClassSeries_eq_correlation` — [source](../Boltzmann/HardSphere/Section5ActualErrorClassCorrelation.lean#L62)
+
+## Section5ActualRegularClassCorrelation.lean
+
+Source SHA-256: `be10be18af0e1e1282f2886462ddd1b81b71fa47ab2b1317f51f842f0cd70749`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.original_shifted_finite_series` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L24)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualRegularCorrelationClassTerm` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L72)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRegularClassSeries_eq_correlation` — [source](../Boltzmann/HardSphere/Section5ActualRegularClassCorrelation.lean#L89)
