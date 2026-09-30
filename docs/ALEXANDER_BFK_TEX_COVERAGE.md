@@ -1474,3 +1474,15 @@ Chapter 5 remains open at the original particle-number/correlation identificatio
 The original normalized complementary actual T and unchanged previous density now give the literal original appended-sector marginal. Genuine native finite fibers and original input factorial tails identify both complete native operator series with the original correlation, retaining the exact epsilon factor. Native L1 contraction and the pre-nonroot integral-series boundary are proved from original full contraction and input tails. See [scope and reuse](CHAPTER5_ACTUAL_NATIVE_SERIES.md).
 
 The whole nonconstant orbit average and nonroot-integrated main-formula assembly remain open, including necessary comparison of independently selected retained presentations. The reverse (5.94) to (5.92) to (5.88) whole-to-piece connection remains open. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain deferred.
+
+## Actual nonroot integrals and independent retained presentations (NEW261--266)
+
+The genuine native factorial series now integrates over the original nonroot variables to the exact rescaled correlation expression. Full AL-prime, signed/chronological native weights, and complete raw operators are identified across independently selected retained splits in different particle sectors. Original previous marginals and correlations are AE symmetric by actual causal iteration and append Fubini. See [scope and reuse](CHAPTER5_ACTUAL_NONROOT_ASSEMBLY.md).
+
+The complete nonconstant orbit-average and normalized-sector main-formula assembly still remain, as does the reverse (5.94) to (5.92) to (5.88) whole-to-piece connection. This is not Chapter 5 closure. Chapters 3 and 4 stay closed; Chapters 6 and 7 remain deferred.
+
+## Original full root marginals and standard tails (NEW267--271)
+
+The [original root-marginal batch](CHAPTER5_ACTUAL_ROOT_MARGINAL.md) identifies original full regular and broad error tail integrals with their complete native operators of the unchanged standard previous-sector marginals. Existing physical charts, full L1 and complementary-T removal are reused; original AE symmetry and genuine native forward null images provide the exact input identification. All chronological and Penrose factors and the original nonroot volume remain.
+
+The complete nonconstant orbit and normalized-class correlation-series assembly still remain, as does the reverse (5.94) to (5.92) to (5.88) whole-to-piece connection. Chapter 5 is not yet closed. Chapters 3/4 stay closed; Chapters 6/7 remain deferred.
