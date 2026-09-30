@@ -7898,3 +7898,89 @@ Source SHA-256: `5e6003e2466fee2f859d0c275fa913ad8eaad050aa876a43919c5ed74dfd5dc
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_normalizedFullRegularSectorTerm_congr` — [source](../Boltzmann/HardSphere/Section5NormalizedSectorDensityCongruence.lean#L23)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_normalizedFullErrorSectorTerm_congr` — [source](../Boltzmann/HardSphere/Section5NormalizedSectorDensityCongruence.lean#L50)
+
+## Section5ActualSubsetConditionalIntegral.lean
+
+Source SHA-256: `2a21126ab5e4bbd984d4ef264c1ff7fb15ccc9a36feb25a7f2141f36b9eab57e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualSubsetOperator_fixedComplement` — [source](../Boltzmann/HardSphere/Section5ActualSubsetConditionalIntegral.lean#L25)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualSubsetOperator_fixedComplement_integrable_integral` — [source](../Boltzmann/HardSphere/Section5ActualSubsetConditionalIntegral.lean#L78)
+
+## Section5CanonicalFiberMarginal.lean
+
+Source SHA-256: `e9c047ec39e2d494aff62f607c9d539ca3d99f12f903ae94bec4d1e8abfd01c2`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalOperator_fixedComplement` — [source](../Boltzmann/HardSphere/Section5CanonicalFiberMarginal.lean#L29)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalOperator_complementIntegral` — [source](../Boltzmann/HardSphere/Section5CanonicalFiberMarginal.lean#L80)
+
+## Section5CanonicalProductCoordinates.lean
+
+Source SHA-256: `2f1667d43ffd20c2952945944a029b68eb1da31e1d9e7c5442b8254e70e0da55`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalProductCoordinates` — [source](../Boltzmann/HardSphere/Section5CanonicalProductCoordinates.lean#L35)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalProductCoordinates_fst` — [source](../Boltzmann/HardSphere/Section5CanonicalProductCoordinates.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalProductCoordinates_snd` — [source](../Boltzmann/HardSphere/Section5CanonicalProductCoordinates.lean#L57)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalProductCoordinates_measurePreserving` — [source](../Boltzmann/HardSphere/Section5CanonicalProductCoordinates.lean#L63)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalProductCoordinates_flow` — [source](../Boltzmann/HardSphere/Section5CanonicalProductCoordinates.lean#L75)
+
+## Section5PaperWeightInputLocality.lean
+
+Source SHA-256: `e34ff1f94df175fae3fd25edac74ba42160a4991d1bf8df644b16609c8b7b97a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.clusterSupportIndicator_input_congr` — [source](../Boltzmann/HardSphere/Section5PaperWeightInputLocality.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.paperOrderedContactEvent_input_congr` — [source](../Boltzmann/HardSphere/Section5PaperWeightInputLocality.lean#L76)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.body_orderedContact_input_congr` — [source](../Boltzmann/HardSphere/Section5PaperWeightInputLocality.lean#L90)
+
+## Section5RetainedPenroseMarginal.lean
+
+Source SHA-256: `ddf37433716a625784fe35e12ff64119367a951b4f9a43a8889ac47d5665c1fb`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedNativePenroseWeight` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseMarginal.lean#L38)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedLocalSignedWeight_product` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseMarginal.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedActualPenroseOperator_complementIntegral` — [source](../Boltzmann/HardSphere/Section5RetainedPenroseMarginal.lean#L60)
+
+## Section5RetainedWeightInputLocality.lean
+
+Source SHA-256: `f77b3b31e8c9bd081d81390ba4445f0ee5c1baa5618783af55bc20892673a0cf`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedLocalSignedWeight` — [source](../Boltzmann/HardSphere/Section5RetainedWeightInputLocality.lean#L57)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedCanonicalSignedWeight_eq_local` — [source](../Boltzmann/HardSphere/Section5RetainedWeightInputLocality.lean#L67)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalAllowedMultiplier_input_congr` — [source](../Boltzmann/HardSphere/Section5RetainedWeightInputLocality.lean#L78)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.retainedLocalSignedWeight_input_congr` — [source](../Boltzmann/HardSphere/Section5RetainedWeightInputLocality.lean#L101)
+
+## Section5ActualRetainedComplementIntegral.lean
+
+Source SHA-256: `44684f840178b8106727846be5895b512103706474e0a97e34a0f1a0da932d59`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedComplementOperator_integral` — [source](../Boltzmann/HardSphere/Section5ActualRetainedComplementIntegral.lean#L37)
+
+## Section5CanonicalComplementMass.lean
+
+Source SHA-256: `2e45a96ce33828319b39eddd421dd6c2df58740ec6bb77243982c20670570a88`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalComplementOperator_integral` — [source](../Boltzmann/HardSphere/Section5CanonicalComplementMass.lean#L24)
+
+## Section5CanonicalPaperMarginal.lean
+
+Source SHA-256: `feb52cf55c904a3b002a83f92a85a0b56e4d2303af58aa8c484b6295c4f655db`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalNativePaperWeight` — [source](../Boltzmann/HardSphere/Section5CanonicalPaperMarginal.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalPaperOperator_complementIntegral` — [source](../Boltzmann/HardSphere/Section5CanonicalPaperMarginal.lean#L61)
+
+## Section5ComplementConditionalMass.lean
+
+Source SHA-256: `6fa59d4400c5d39efcd6045772ad6f343c6e7fd5ecd366cb3438c5f8c864e5a1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualComplementOperator_integral` — [source](../Boltzmann/HardSphere/Section5ComplementConditionalMass.lean#L82)
+
+## Section5FullErrorComplementIntegral.lean
+
+Source SHA-256: `b56f78cb31625ca000d2c5e3bc3e312aeb355a907ad1bb4dfec66d78fff331b4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullErrorRetainedMajorant_complementIntegral` — [source](../Boltzmann/HardSphere/Section5FullErrorComplementIntegral.lean#L35)
+
+## Section5FullRegularComplementIntegral.lean
+
+Source SHA-256: `a02194f58b5f25e14b92c1fa7ff9d3f3c3276a2bc147e4fe05198ce16b30b211`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_fullRegularRetainedTerm_complementIntegral` — [source](../Boltzmann/HardSphere/Section5FullRegularComplementIntegral.lean#L22)
