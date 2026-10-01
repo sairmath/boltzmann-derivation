@@ -562,6 +562,7 @@ import Boltzmann.Estimates.IncomingOMixedSignedRadonNikodymGain
 import Boltzmann.Estimates.IncomingOMixedUniformLogCoefficient
 import Boltzmann.Estimates.IncomingOMixedUniformLogGain
 import Boltzmann.Estimates.InitialAllVelocityIncrement
+import Boltzmann.Estimates.InitialGainActualComponentBound
 import Boltzmann.Estimates.InitialLocalIncrementNorm
 import Boltzmann.Estimates.InitialSpatialTranslationBound
 import Boltzmann.Estimates.InjectiveEnergyCancellation
@@ -818,6 +819,9 @@ import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
 import Boltzmann.Estimates.Prop1213HalfSomeOriginalBoundary
 import Boltzmann.Estimates.Prop1213HalfUniformOriginalConstants
 import Boltzmann.Estimates.Prop1213HalfUpperCrossingLoss
+import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
+import Boltzmann.Estimates.Prop1213InitialGainActualSource
+import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
 import Boltzmann.Estimates.Prop1213LowerSelectorConstruction
 import Boltzmann.Estimates.Prop1213OriginalBoundaryAvoidance
 import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
@@ -1027,6 +1031,7 @@ import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeKernelGain
 import Boltzmann.Estimates.Prop1217ActualInheritedFreeBottom
 import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 import Boltzmann.Estimates.Prop1217ActualInheritedSupportEntry
+import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
 import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
 import Boltzmann.Estimates.Prop1217ActualIntermediateNativeContact
 import Boltzmann.Estimates.Prop1217ActualIntermediateNativeDecoder
@@ -1174,6 +1179,11 @@ import Boltzmann.Estimates.Prop1217HalfNoneOriginalOperation
 import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
 import Boltzmann.Estimates.Prop1217HalfSomeOriginalCombinatorialCore
 import Boltzmann.Estimates.Prop1217HalfSomeOriginalOperation
+import Boltzmann.Estimates.Prop1217InitialGainActualNearFarTally
+import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
+import Boltzmann.Estimates.Prop1217InitialGainExactStoppingPhysicalSource
+import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
+import Boltzmann.Estimates.Prop1217InitialGainRetainedCoverage
 import Boltzmann.Estimates.Prop1217NativeJointFromWeightedMarginals
 import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
 import Boltzmann.Estimates.Prop1217NoneForestEntry
@@ -1224,6 +1234,7 @@ import Boltzmann.Estimates.Prop1218ActualCurrentNativeTail
 import Boltzmann.Estimates.Prop1218ActualFreeGoodAReflection
 import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
 import Boltzmann.Estimates.Prop1218ActualIdentifiedPhysicalSource
+import Boltzmann.Estimates.Prop1218ActualInitialGainPrefix
 import Boltzmann.Estimates.Prop1218ActualNumericCompleteSource
 import Boltzmann.Estimates.Prop1218ActualNumericOriginalSource
 import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
@@ -1253,6 +1264,7 @@ import Boltzmann.Estimates.Prop129BondComponentCycles
 import Boltzmann.Estimates.Prop129ClosedPrefixCycles
 import Boltzmann.Estimates.Prop129ClosedPrefixLineGraph
 import Boltzmann.Estimates.Prop129GraphSingleRootInsertion
+import Boltzmann.Estimates.Prop129InitialGainClauseEight
 import Boltzmann.Estimates.Prop129OriginalSingleRoots
 import Boltzmann.Estimates.Prop129PrefixBondGraph
 import Boltzmann.Estimates.Prop129WholeLineGraphCycles
@@ -5261,6 +5273,7 @@ import Boltzmann.Molecule.ComponentRestrictionConstruction
 import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 import Boltzmann.Molecule.ComponentRestrictionEdgeOrder
+import Boltzmann.Molecule.ComponentRestrictionInitialGain
 import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
 import Boltzmann.Molecule.ComponentRestrictionLineGraph
 import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
@@ -5303,6 +5316,9 @@ import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.GainBranches
 import Boltzmann.Molecule.Cutting.Good
 import Boltzmann.Molecule.Cutting.Identity121
+import Boltzmann.Molecule.Cutting.InitialGainAllocation
+import Boltzmann.Molecule.Cutting.InitialGainComponentAllocation
+import Boltzmann.Molecule.Cutting.InitialGainGoodness
 import Boltzmann.Molecule.Cutting.LayerSelection
 import Boltzmann.Molecule.Cutting.LegalRefinement
 import Boltzmann.Molecule.Cutting.Lemma126
@@ -5446,6 +5462,7 @@ import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 import Boltzmann.Molecule.Cutting.Prop1217
 import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
+import Boltzmann.Molecule.Cutting.Prop1217InitialGainLedger
 import Boltzmann.Molecule.Cutting.Prop1217Proof
 import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondEmbedding
@@ -8534,6 +8551,8 @@ import Boltzmann.Molecule.Section10.ExactStructuralConsequences
 import Boltzmann.Molecule.Section10.FixedCutFullComponents
 import Boltzmann.Molecule.Section10.FixedCutOvPropagation
 import Boltzmann.Molecule.Section10.FixedCutToyAdapter
+import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
+import Boltzmann.Molecule.Section10.InitialGainNormalization
 import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
 import Boltzmann.Molecule.Section10.InitialLinkCloseComponent
 import Boltzmann.Molecule.Section10.InitialLinkComponentAssembly
