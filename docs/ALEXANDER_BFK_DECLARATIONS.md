@@ -10256,3 +10256,210 @@ Source SHA-256: `b99827881937009627f0cc350e07cbe737e407095b33d3e79548458e3d1981f
 - `Boltzmann.Estimates.exists_pos_parameterStepTwoClosureAtRate_fixedScales` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L516)
 - `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L533)
 - `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L552)
+
+## Section14CausalNearEnvelope.lean
+
+Source SHA-256: `4bb5c2aea31018093b675e35dcbf4585f5e1b08f4fc27b9b728b786749d9fdb1`.
+
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.NearLocation` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L29)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.originalRead` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L35)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.measurable_originalRead` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L41)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.comparator` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L86)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.envelope` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L102)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.measurable_envelope` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L110)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.envelope_nonnegative_le_one` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L122)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.envelope_support` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L133)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.le_envelope` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L150)
+- `Boltzmann.Molecule.Section14CausalNearEnvelope.envelope_reassemble_later` — [source](../Boltzmann/Molecule/Section14CausalNearEnvelope.lean#L173)
+
+## Section14CThreeCausalNearGain.lean
+
+Source SHA-256: `34eaf05152d31f1e4fae24434cc18b60e11ab4ad0cc10849bf70a206569ec972`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_C_three_causal_near_gain` — [source](../Boltzmann/Estimates/Section14CThreeCausalNearGain.lean#L26)
+
+## Section14OThreeCausalNearGain.lean
+
+Source SHA-256: `c673581eb666a0a4cbf516c9a24ff625ac043c231cfd043e2b308553a097f3b3`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_O_three_causal_near_gain` — [source](../Boltzmann/Estimates/Section14OThreeCausalNearGain.lean#L26)
+
+## Section14ThreeCausalNearGain.lean
+
+Source SHA-256: `ed22afc01ab20d5cb8a7b5473ee8d82fbed4b09638397b5ba19ea65977c20f25`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_three_causal_near_gain` — [source](../Boltzmann/Estimates/Section14ThreeCausalNearGain.lean#L57)
+
+## Section14ReferenceCausalNearGain.lean
+
+Source SHA-256: `9587b2f0492f09c04ad3bef4122d4d9f28b847b2e02e9095bf37f5a1c29e174c`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_reference_causal_near_gain` — [source](../Boltzmann/Estimates/Section14ReferenceCausalNearGain.lean#L30)
+
+## Section14CausalFarEnvelope.lean
+
+Source SHA-256: `bdf8d62e3b90feee31b71710ffab18ad8758858aa8bf88eb4fb316cdb45ed9e7`.
+
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.envelope` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L74)
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.measurable_envelope` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L78)
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.envelope_nonnegative_le_one` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L83)
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.envelope_support` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L89)
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.le_envelope` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L108)
+- `Boltzmann.Molecule.Section14CausalFarEnvelope.envelope_reassemble_later` — [source](../Boltzmann/Molecule/Section14CausalFarEnvelope.lean#L134)
+
+## Section14TerminalCausalFarGain.lean
+
+Source SHA-256: `12bc68e664a5ba4eed0835ab4eb1ea41363aaf8c6c85c72c9265600799df4a0a`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_causal_far_gain` — [source](../Boltzmann/Estimates/Section14TerminalCausalFarGain.lean#L60)
+
+## Section14ReferenceCausalFarGain.lean
+
+Source SHA-256: `cb3328abd32b66dc80984e4fb2320912d4af368164e1febffcb2ba4565b82661`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_reference_causal_far_gain` — [source](../Boltzmann/Estimates/Section14ReferenceCausalFarGain.lean#L27)
+
+## Section14SelectedCausalGainFamily.lean
+
+Source SHA-256: `dfb037cef35da97e18f0e71d33e0af887a635fb2a1c4d6f28fbbd91042aebfd0`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_distinct_reference_causal_gain_family` — [source](../Boltzmann/Estimates/Section14SelectedCausalGainFamily.lean#L29)
+
+## Section14CausalEnvelopeProduct.lean
+
+Source SHA-256: `f3938a4b87e0da4fd95bcf7f83641a00fd20f02a58e7a7141bedd26b666a379d`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_distinct_causal_envelope_product` — [source](../Boltzmann/Estimates/Section14CausalEnvelopeProduct.lean#L26)
+
+## Section14PhysicalCausalEnvelopeProduct.lean
+
+Source SHA-256: `08484aaf48fda043ed215f21278e289fca7ca91d1f5d6ecc6282ff15182ff6a8`.
+
+- `Boltzmann.Molecule.Section14ClusterPieces.physical_choice_two_causal_envelope_product` — [source](../Boltzmann/Estimates/Section14PhysicalCausalEnvelopeProduct.lean#L29)
+
+## Section14SelectedNativeIntegration.lean
+
+Source SHA-256: `bbd5441550095fc543b6238a3169da4a3434fdbd4265f43cf3a4ef897064fdbd`.
+
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.Inputs` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L25)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.originalState` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L28)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.update` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L33)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.originalState_update` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L38)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.currentState` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L46)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.reassemble_currentState` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L53)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.normalizedStep` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L66)
+- `Boltzmann.Molecule.Section14SelectedNativeIntegration.orderedIntegral` — [source](../Boltzmann/Molecule/Section14SelectedNativeIntegration.lean#L76)
+
+## Section14SelectedOrderedGain.lean
+
+Source SHA-256: `201ab73f2aae623e11e6dfd727330d818b28daa1708995cbfb8ab1c0e4ad377b`.
+
+- `Boltzmann.Molecule.Section14ClusterPieces.physical_choice_two_selected_ordered_gain` — [source](../Boltzmann/Estimates/Section14SelectedOrderedGain.lean#L110)
+
+## Section14ActualSelectedOrderedCases.lean
+
+Source SHA-256: `41485f13bc7dbef00b01d74b07fd0086ec0714976997ff7e76d2da4caf568e14`.
+
+- `Boltzmann.Molecule.Section14ClusterPieces.physical_choice_two_actual_selected_ordered_cases` — [source](../Boltzmann/Estimates/Section14ActualSelectedOrderedCases.lean#L33)
+
+## Section14SelectedUniformThreshold.lean
+
+Source SHA-256: `6e48e784ab0c0f692a6b0dcdbcdfe217a19061cf94e733ae06d943ed90fff00e`.
+
+- `Boltzmann.Molecule.Section14SelectedUniformThreshold.threshold` — [source](../Boltzmann/Estimates/Section14SelectedUniformThreshold.lean#L23)
+- `Boltzmann.Molecule.Section14SelectedUniformThreshold.threshold_pos` — [source](../Boltzmann/Estimates/Section14SelectedUniformThreshold.lean#L30)
+- `Boltzmann.Molecule.Section14SelectedUniformThreshold.bounds` — [source](../Boltzmann/Estimates/Section14SelectedUniformThreshold.lean#L35)
+- `Boltzmann.Molecule.Section14SelectedUniformThreshold.propagated_radius_le` — [source](../Boltzmann/Estimates/Section14SelectedUniformThreshold.lean#L56)
+
+## Section14ActualUniformOrderedCases.lean
+
+Source SHA-256: `a9552ab3e22fd245af5458a7bdeadf4b1601e7edce6919614f5d881f3d5ccbd2`.
+
+- `Boltzmann.Molecule.Section14ClusterPieces.physical_choice_two_actual_uniform_ordered_cases` — [source](../Boltzmann/Estimates/Section14ActualUniformOrderedCases.lean#L43)
+
+## Section14CausalSupportEnvelope.lean
+
+Source SHA-256: `b8d8650b24234f9d542f7b7a24c842b2c6ee114eb54277a4487410e37b9d4dc7`.
+
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.envelope` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L47)
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.measurable_envelope` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L52)
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.envelope_binary` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L58)
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.envelope_support` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L66)
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.le_envelope` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L78)
+- `Boltzmann.Molecule.Section14CausalSupportEnvelope.envelope_reassemble_later` — [source](../Boltzmann/Molecule/Section14CausalSupportEnvelope.lean#L99)
+
+## Section14TerminalAtomBudget.lean
+
+Source SHA-256: `c66df43c8b1beed810493201fad9ae0d5a37ba179c43a294313c70abcb7c333c`.
+
+- `Boltzmann.Molecule.section14_regularized_terminal_atom_budget` — [source](../Boltzmann/Molecule/Section14TerminalAtomBudget.lean#L145)
+- `Boltzmann.Molecule.section14_regularized_terminal_elementary` — [source](../Boltzmann/Molecule/Section14TerminalAtomBudget.lean#L169)
+
+## Section14ThreeCausalNormalBound.lean
+
+Source SHA-256: `d03505eefb6c8a48a9e7de7c2c87a1b2868e6075a4a09dcb1831c732dee65f76`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_three_causal_normal_bound` — [source](../Boltzmann/Estimates/Section14ThreeCausalNormalBound.lean#L26)
+
+## Section14TwoCausalNormalBound.lean
+
+Source SHA-256: `7c7406045357770797434c20d2feb1f8ce9588b92bc5a19d02bcdac07333d73d`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_two_causal_normal_bound` — [source](../Boltzmann/Estimates/Section14TwoCausalNormalBound.lean#L62)
+
+## Section14AllBottomThirtyThreeNormalBound.lean
+
+Source SHA-256: `e30ac3fb90c6f413a87328598c1ca07b5f6ad7bba60963eeda8a5b7c70cf177c`.
+
+- `Boltzmann.HardSphere.section14_all_bottom_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14AllBottomThirtyThreeNormalBound.lean#L33)
+
+## Section14TwoTopThirtyThreeNormalBound.lean
+
+Source SHA-256: `703e59e904994aa47a9172937d820ba5ce486757682f783140f4c6a2ff8a3be7`.
+
+- `Boltzmann.HardSphere.section14_two_top_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14TwoTopThirtyThreeNormalBound.lean#L33)
+
+## Section14MixedThirtyThreeNormalBound.lean
+
+Source SHA-256: `c90bf6f1c16c2e4289e03451bf0d546baba9542d60ce0c286a72446075deecfb`.
+
+- `Boltzmann.HardSphere.section14_outgoing_mixed_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14MixedThirtyThreeNormalBound.lean#L33)
+- `Boltzmann.HardSphere.section14_incoming_mixed_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14MixedThirtyThreeNormalBound.lean#L202)
+
+## Section14ReorientedThirtyThreeNormalBound.lean
+
+Source SHA-256: `e0816089d689ea9be5d8335c82ab603a5f2cae3ec47202285c82afe799ef5bc9`.
+
+- `Boltzmann.HardSphere.section14_parent_all_bottom_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14ReorientedThirtyThreeNormalBound.lean#L49)
+- `Boltzmann.HardSphere.section14_opposed_o_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14ReorientedThirtyThreeNormalBound.lean#L181)
+
+## Section14OrientedCutThirtyThreeNormalBound.lean
+
+Source SHA-256: `f8b20891cd6e2ca1b4c253fed98dbda38be3428b4ad39be3763f20e062234b34`.
+
+- `Boltzmann.HardSphere.section14_oriented_cut_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14OrientedCutThirtyThreeNormalBound.lean#L68)
+
+## Section14ActualThirtyThreeNormalBound.lean
+
+Source SHA-256: `1335d4fc1bae9e9dbc29f9b1e1a1677d90adcb8e5dc31d0d784d852579171647`.
+
+- `Boltzmann.HardSphere.section14_anchored_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14ActualThirtyThreeNormalBound.lean#L74)
+- `Boltzmann.HardSphere.section14_actual_terminal_thirtyThree_gain_and_normal_bound` — [source](../Boltzmann/Estimates/Section14ActualThirtyThreeNormalBound.lean#L289)
+
+## Section14SupportedThirtyThreeNormalGain.lean
+
+Source SHA-256: `1fb4f495eceda0c2e03bcfbe6bd366cc37d16b5d2fe84bc69c66009f89eebb19`.
+
+- `Boltzmann.HardSphere.section14_actual_terminal_thirtyThree_supported_normal_and_gain` — [source](../Boltzmann/Estimates/Section14SupportedThirtyThreeNormalGain.lean#L93)
+
+## Section14TerminalThirtyThreeNormalGain.lean
+
+Source SHA-256: `06230bbb1eb33b7a14857bc84ef06e01dadd258d27884648beebbd1a036f795c`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_thirtyThree_normal_and_gain` — [source](../Boltzmann/Estimates/Section14TerminalThirtyThreeNormalGain.lean#L27)
+
+## Section14ThirtyThreeCausalNormalGain.lean
+
+Source SHA-256: `fec759018899e87b6a78ed73d1eb12e7c94cc9420b6b15fb41cbab115087f54a`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_thirtyThree_causal_normal_and_far_gain` — [source](../Boltzmann/Estimates/Section14ThirtyThreeCausalNormalGain.lean#L63)
