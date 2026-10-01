@@ -4843,3 +4843,63 @@ Exact newly exposed declarations:
 - `Boltzmann.Molecule.Section14TerminalTest.exists_three_supported_clock_and_causal_near_gain` ([source](../Boltzmann/Estimates/Section14ThreeClockCausalNearGain.lean#L1089))
 
 The historical1196 theorem and its complete original proof remain byte-for-byte intact in the final1201 ThreeClockGaussian source. All previously published FRONT, GAIN, NATIVE and other registry entries remain. Old54-source/91-name and later36-source/83-name actual audits are same-source historical evidence; this inventory performs no fresh QA. Future separately authorized integration requires11 exact new-name standard-axiom audits and ordinary incremental Lake targets covering all8 final sources.
+
+## Fixed NATIVE1203 — limited original-source interface
+
+The SAME terminal normal/near source word is chosen before all tests and retains full joint laws/EVERY fixed readback, the original projected strict clock domain omitting Two/near labels, and two separate bounds on the SAME literal original supported Q times actual near masks: normal-only and near-gain. Uses1192 B before tree/source/tests. Three amplitude bounded by one pointwise before applying near integral gain; no product of separate integral bounds. Necessary14.28/P6.1/Theorem1 consumer. No mixed33A Gaussian payment, whole physical source law or14/15 closure.
+
+- `Boltzmann.Molecule.Section14NormalNearClockWord.terminal_supported_normal_near_original_clock_word` ([source](../Boltzmann/Estimates/Section14NormalNearClockWord.lean#L476))
+- `Boltzmann.Molecule.Section14NormalNearProjectedClockWord.terminal_supported_normal_near_original_projected_clock_word` ([source](../Boltzmann/Estimates/Section14NormalNearProjectedClockWord.lean#L154))
+- `Boltzmann.Molecule.LabeledMolecule.section14_exactT_normal_near_original_clock_input` ([source](../Boltzmann/Estimates/Section14NormalNearOriginalClockInput.lean#L132))
+
+## Fixed NATIVE1204 — limited original-source interface
+
+Actual reference near selector for the SAME preselected word; Point4 signed end/speed readback on ALL stateCopy and EACH actual native original root; exact complete actual supported product reads ORIGINAL whole supported factor; immediately consumes1192 same B before actual regularized tree/p/d/epsilon using all ORIGINAL root/V/R/layer/end Gaussian and clock budgets. Necessary14.28/P6.1/Theorem1 source/normal-near consumers. No independent copied tuple, whole physical kernel word law, mixed33A Gaussian integration or14/15 closure.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_reference_near_word_selector` ([source](../Boltzmann/Estimates/Section14ReferenceNearWordSelector.lean#L40))
+- `Boltzmann.Molecule.Section14RootSegmentGaussianReadback.signed_end_and_speed_product_stateCopy` ([source](../Boltzmann/Estimates/Section14RootSegmentGaussianReadback.lean#L64))
+- `Boltzmann.Molecule.Section14RootSegmentGaussianReadback.ae_retained_original_gaussian_speed_readback` ([source](../Boltzmann/Estimates/Section14RootSegmentGaussianReadback.lean#L110))
+- `Boltzmann.Molecule.Section14RegularizedSupportedProductReadback.supported_terminal_product_stateCopy` ([source](../Boltzmann/Estimates/Section14RegularizedSupportedProductReadback.lean#L78))
+- `Boltzmann.Molecule.LabeledMolecule.section14_exactT_regularized_supported_input_uniform` ([source](../Boltzmann/Estimates/Section14RegularizedSupportedProductReadback.lean#L131))
+
+## Fixed NATIVE1205 — limited original-source interface
+
+EACH original exact-T fixed root: actual Point4 native comparison followed by genuine mixed-C/O general-cut boundary source applied to literal original velocity-cutoff/root-weighted mixed Q and SAME measurable case mask. Original strict D,V/complement,input time shift and layerBeta retained; both complete free/fixed raw outputs recover SAME regularized then original state; outer law is precisely SAME actual native source.map transportedBottom, never independent volume. Necessary physical-source side of14.28/P6.1/Theorem1. No whole retained terminal word, global mixed33A Gaussian payment,14/15 closure or new integral backend.
+
+- `Boltzmann.Molecule.Section14OriginalMixedNativeCut.original_mixed_input_native_cut_boundaries` ([source](../Boltzmann/Estimates/Section14OriginalMixedNativeCut.lean#L79))
+
+## Fixed NATIVE1206 — limited original-source interface
+
+Actual outgoing mixed two-atom33A: complete joint middle-update readback, standard copied tuple, genuine native fixed-tail source chosen before tests, EVERY-original-fixed canonical source equality with actual free retained-bottom / SAME-copied fixed-tail word for arbitrary NN original Q, and transport of unchanged original normal and C/O good-far absolute bounds to that SAME word. Necessary local source seam in14.28/P6.1/Theorem1. Only listed outgoing geometry; no full old-root physical spine, global mixed33A Gaussian payment,14/15 closure or general backend extension.
+
+- `Boltzmann.Molecule.Section14OutgoingMixedNativeSeam.outgoing_mixed_joint_middle_update` ([source](../Boltzmann/Estimates/Section14OutgoingMixedNativeSeam.lean#L87))
+- `Boltzmann.Molecule.Section14OutgoingMixedCopiedBoundary.actual_outgoing_copied_pair` ([source](../Boltzmann/Estimates/Section14OutgoingMixedCopiedBoundary.lean#L34))
+- `Boltzmann.HardSphere.section14_outgoing_mixed_actual_fixed_tail_joint` ([source](../Boltzmann/Estimates/Section14OutgoingMixedNativeTail.lean#L67))
+- `Boltzmann.HardSphere.section14_outgoing_mixed_original_native_word` ([source](../Boltzmann/Estimates/Section14OutgoingMixedOriginalNativeWord.lean#L38))
+- `Boltzmann.HardSphere.section14_outgoing_mixed_native_word_normal_and_good` ([source](../Boltzmann/Estimates/Section14OutgoingMixedNativeWordBounds.lean#L32))
+
+## Fixed NATIVE1207 — limited original-source interface
+
+Actual incoming mixed two-atom33A: literal actual-free fixed-top shape and actual fixed-tail TOP0/BOTTOM1 shape, full two-backward raw readback, standard copied tuple, genuine fixed-O tail source chosen before tests, EVERY-original-fixed canonical source equality with actual free retained-top / SAME-copied fixed-tail word for arbitrary NN original Q, and unchanged original C/O normal/good bounds as ENNReal inequalities on that SAME word. Necessary local source seam in14.28/P6.1/Theorem1. Only listed incoming geometry; no whole old-root physical spine, global mixed33A Gaussian payment,14/15 closure or general backend extension.
+
+- `Boltzmann.Molecule.Section14IncomingMixedNativeShapes.actual_incoming_free_fixed_iff_top_zero` ([source](../Boltzmann/Estimates/Section14IncomingMixedNativeShapes.lean#L62))
+- `Boltzmann.Molecule.Section14IncomingMixedNativeShapes.actual_incoming_fixed_tail_boundary` ([source](../Boltzmann/Estimates/Section14IncomingMixedNativeShapes.lean#L216))
+- `Boltzmann.Molecule.Section14IncomingMixedNativeShapes.actual_incoming_free_top_shape` ([source](../Boltzmann/Estimates/Section14IncomingMixedNativeShapes.lean#L374))
+- `Boltzmann.Molecule.Section14IncomingMixedNativeSeam.incoming_mixed_joint_two_backward_readback` ([source](../Boltzmann/Estimates/Section14IncomingMixedNativeSeam.lean#L67))
+- `Boltzmann.Molecule.Section14IncomingMixedCopiedBoundary.actual_incoming_copied_pair` ([source](../Boltzmann/Estimates/Section14IncomingMixedCopiedBoundary.lean#L31))
+- `Boltzmann.HardSphere.section14_incoming_mixed_original_native_word` ([source](../Boltzmann/Estimates/Section14IncomingMixedOriginalNativeWord.lean#L210))
+- `Boltzmann.HardSphere.section14_incoming_mixed_native_word_normal_and_good` ([source](../Boltzmann/Estimates/Section14IncomingMixedNativeWordBounds.lean#L32))
+
+## Fixed NATIVE1208 — limited original-source interface
+
+EACH original fixed-top source and literal actual fixed-child second cut: second original selection pulled back through exact first fixed atom equivalence as q1217ActualNativeCutSpine; full SAME Q and both OWN correlated transported-bottom raw laws retained. ExactT physical original-root consumer keeps literal weighted mixed input V/layerBeta/root Gaussian/signed clock domain and SAME mask through existing Point4 comparison and two full state recoveries. Necessary physical source entry in14.28/P6.1/Theorem1. Only two actual cuts; no independent bottom volume, source identity premise, whole terminal native substitution, global mixed33A Gaussian/Y payment, final rate or14/15 closure.
+
+- `Boltzmann.Molecule.Section14OriginalFixedChildCutWord.original_fixed_top_two_fixed_child_cuts` ([source](../Boltzmann/Estimates/Section14OriginalFixedChildCutWord.lean#L64))
+- `Boltzmann.Molecule.Section14PhysicalFixedChildCutWord.original_mixed_input_two_fixed_child_cut_word` ([source](../Boltzmann/Estimates/Section14PhysicalFixedChildCutWord.lean#L68))
+
+## Accepted C1352 fixed outgoing mixed-tail dependency supplement
+
+Two fixed native outgoing mixed33A tail suppliers originally accepted in C1352: complete actual fixed-tail boundary and independently constructed EVERY-fixed-input mixed-O source, unchanged fixed flags, copied bottom0/top1 correlation, signed clocks and native joint law. These fill only the exact dependencies of accepted NATIVE1206 CopiedBoundary/NativeTail; whole physical native spine, global Gaussian payment and final14.28/P6.1/P6.3 remain open.
+
+- `Boltzmann.HardSphere.q1217_actual_outgoing_mixed_fixed_tail_boundary` ([source](../Boltzmann/Estimates/Prop1217ActualOutgoingMixedFixedTailBoundary.lean#L91))
+- `Boltzmann.HardSphere.q1217_actual_outgoing_mixed_fixed_tail_source` ([source](../Boltzmann/Estimates/Prop1217ActualOutgoingMixedFixedTailSource.lean#L112))
