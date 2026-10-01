@@ -1,3 +1,4 @@
+import Boltzmann.Molecule.Section14FirstPairWitness
 import Boltzmann.Molecule.Section14RunFreeReference
 import Boltzmann.Molecule.Section14ReferenceNearFar
 import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
@@ -20,7 +21,7 @@ noncomputable section
 
 /-- The original replay itself has one good piece in each subcase whenever
 its first-pair fixed ends were created during its recorded Three prefix. -/
-theorem section14_run_first_pair_good_count (M : RawIncidence)
+theorem section14_run_first_pair_witnesses (M : RawIncidence)
     (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic) (regular : M.IsRegular)
     (top : M.AtomsHaveTwoTopPorts) (bottom : M.AtomsHaveTwoBottomPorts) (noTwo : M.NoTwoOvSegments)
     (R P : M.proposition1217Run) {post : List (Finset M.Atom × Finset M.Atom)} {A : Finset M.Atom}
@@ -33,10 +34,12 @@ theorem section14_run_first_pair_good_count (M : RawIncidence)
     (support : Set (Definition94Variables d M))
     (contacts : ∀ state ∈ support, ∀ atom,
       state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
-    ∃ first second : M.Edge,
+    ∃ first second : Section14FreeReference M P.steps,
+      ∃ _pair : Section14FirstPairWitness M R.steps first.port second.port,
+      ¬ M.SameMaximalOvSegment (M.portEdge first.port) (M.portEdge second.port) ∧
       ∀ (links : InitialLinkData M) (layers : LayerData M) (index : Fin 2),
         let ctx : GoodnessContext d M := ⟨epsilon,
-          support ∩ nearFarCases d M epsilon first second index, links, layers⟩
+          support ∩ nearFarCases d M epsilon (M.portEdge first.port) (M.portEdge second.port) index, links, layers⟩
         1 ≤ ctx.goodCount (M.section14RecordedPieces R.steps) := by
   obtain ⟨n1, n2, different, atoms, _, degree1, degree2⟩ := pair.1
   have pairMember : (P.remaining, A) ∈ R.steps := by
@@ -61,7 +64,11 @@ theorem section14_run_first_pair_good_count (M : RawIncidence)
   have pair' : M.PieceIsThirtyThreeA P.remaining {n1, n2} := atoms ▸ pair
   have notSame := M.section14_pair_references_not_same noTwo different pair'.1 removed
     owner1 owner2 first.owner same1 same2
-  refine ⟨M.portEdge first.port, M.portEdge second.port, ?_⟩
+  let witness : Section14FirstPairWitness M R.steps first.port second.port :=
+    ⟨P.steps, P.remaining, n1, n2, post,
+      by simpa only [atoms] using steps,
+      different, pair', f1, f2, owner1, owner2, form1, form2, same1, same2⟩
+  refine ⟨first, second, witness, notSame, ?_⟩
   intro links layers index ctx
   have phase1 : ∀ z ∈ support, z.1 (M.portEdge first.port) = z.1 (M.portEdge f1) := by
     intro z selected
@@ -75,6 +82,54 @@ theorem section14_run_first_pair_good_count (M : RawIncidence)
   have recorded : R.steps = P.steps ++ (P.remaining, {n1, n2}) :: post := by
     simpa only [atoms] using steps
   rwa [← recorded] at good
+
+/-- The existing reference API projects the SAME retained pair witness. -/
+theorem section14_run_first_pair_good_references (M : RawIncidence)
+    (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic) (regular : M.IsRegular)
+    (top : M.AtomsHaveTwoTopPorts) (bottom : M.AtomsHaveTwoBottomPorts) (noTwo : M.NoTwoOvSegments)
+    (R P : M.proposition1217Run) {post : List (Finset M.Atom × Finset M.Atom)} {A : Finset M.Atom}
+    (steps : R.steps = P.steps ++ (P.remaining, A) :: post)
+    (threes : ∀ entry ∈ P.steps, M.PieceIsThree entry.1 entry.2)
+    (pair : M.PieceIsThirtyThreeA P.remaining A)
+    (initial : ∀ port : M.Port, M.portAtom port ∈ A →
+      M.portForm P.start port ≠ .nonemptyEnd .fixed)
+    {d : ℕ} (epsilon : ℝ) (presentations : M.Definition73AtomBranchPresentationFamily)
+    (support : Set (Definition94Variables d M))
+    (contacts : ∀ state ∈ support, ∀ atom,
+      state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
+    ∃ first second : Section14FreeReference M P.steps,
+      ¬ M.SameMaximalOvSegment (M.portEdge first.port) (M.portEdge second.port) ∧
+      ∀ (links : InitialLinkData M) (layers : LayerData M) (index : Fin 2),
+        let ctx : GoodnessContext d M := ⟨epsilon,
+          support ∩ nearFarCases d M epsilon (M.portEdge first.port) (M.portEdge second.port) index, links, layers⟩
+        1 ≤ ctx.goodCount (M.section14RecordedPieces R.steps) := by
+  obtain ⟨first, second, _pair, notSame, good⟩ := M.section14_run_first_pair_witnesses
+    path acyclic regular top bottom noTwo R P steps threes pair initial epsilon presentations support contacts
+  exact ⟨first, second, notSame, good⟩
+
+/-- The original public edge-only count is the projection of the SAME
+recorded reference producer, retaining its unchanged statement. -/
+theorem section14_run_first_pair_good_count (M : RawIncidence)
+    (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic) (regular : M.IsRegular)
+    (top : M.AtomsHaveTwoTopPorts) (bottom : M.AtomsHaveTwoBottomPorts) (noTwo : M.NoTwoOvSegments)
+    (R P : M.proposition1217Run) {post : List (Finset M.Atom × Finset M.Atom)} {A : Finset M.Atom}
+    (steps : R.steps = P.steps ++ (P.remaining, A) :: post)
+    (threes : ∀ entry ∈ P.steps, M.PieceIsThree entry.1 entry.2)
+    (pair : M.PieceIsThirtyThreeA P.remaining A)
+    (initial : ∀ port : M.Port, M.portAtom port ∈ A →
+      M.portForm P.start port ≠ .nonemptyEnd .fixed)
+    {d : ℕ} (epsilon : ℝ) (presentations : M.Definition73AtomBranchPresentationFamily)
+    (support : Set (Definition94Variables d M))
+    (contacts : ∀ state ∈ support, ∀ atom,
+      state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
+    ∃ first second : M.Edge,
+      ∀ (links : InitialLinkData M) (layers : LayerData M) (index : Fin 2),
+        let ctx : GoodnessContext d M := ⟨epsilon,
+          support ∩ nearFarCases d M epsilon first second index, links, layers⟩
+        1 ≤ ctx.goodCount (M.section14RecordedPieces R.steps) := by
+  obtain ⟨first, second, _, good⟩ := M.section14_run_first_pair_good_references
+    path acyclic regular top bottom noTwo R P steps threes pair initial epsilon presentations support contacts
+  exact ⟨M.portEdge first.port, M.portEdge second.port, good⟩
 
 end
 end Boltzmann.Molecule.RawIncidence

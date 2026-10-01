@@ -23,7 +23,7 @@ noncomputable section
 
 /-- The original replay of the specified native first-pair tally has a
 good piece in both subcases, read on original regular-contact support. -/
-theorem section14_replayed_first_pair_good
+theorem section14_replayed_first_pair_witnesses
     (data : MoleculeData) (wf : data.WellFormed) (regular : data.incidence.IsRegular)
     (noTwo : data.incidence.NoTwoOvSegments)
     (S A : Finset data.incidence.Atom) (inside : A ⊆ S)
@@ -46,13 +46,18 @@ theorem section14_replayed_first_pair_good
     (∀ entry ∈ pre, free.incidence.PieceIsThree entry.1 entry.2) →
     free.incidence.PieceIsThirtyThreeA V C →
     (∀ a ∈ C, free.incidence.degreeIn Finset.univ a = 4) →
-    ∃ (R : data.incidence.proposition1217Run) (first second : data.incidence.Edge),
+    ∃ R : data.incidence.proposition1217Run,
+      ∃ first second : Section14FreeReference data.incidence R.steps,
+      ∃ _pair : Section14FirstPairWitness data.incidence R.steps first.port second.port,
       R.start = S ∧ R.remaining = S \ A ∧ R.fourCount = 0 ∧
       (∀ entry ∈ R.steps, data.incidence.PieceIsTwo entry.1 entry.2 ∨
         data.incidence.PieceIsThree entry.1 entry.2 ∨ data.incidence.PieceIsThirtyThreeA entry.1 entry.2) ∧
+      ¬ data.incidence.SameMaximalOvSegment (data.incidence.portEdge first.port)
+        (data.incidence.portEdge second.port) ∧
       ∀ (links : InitialLinkData data.incidence) (layers : LayerData data.incidence) (index : Fin 2),
         let ctx : GoodnessContext d data.incidence := ⟨epsilon,
-          support ∩ nearFarCases d data.incidence epsilon first second index, links, layers⟩
+          support ∩ nearFarCases d data.incidence epsilon
+            (data.incidence.portEdge first.port) (data.incidence.portEdge second.port) index, links, layers⟩
         1 ≤ ctx.goodCount (data.incidence.section14RecordedPieces R.steps) := by
   intro fixed wfFixed atoms decode B free T start excluded pre post V C record threes pair initialFour
   let freeAtoms := generalCutOutputAtomEquiv fixed wfFixed B true
@@ -118,10 +123,100 @@ theorem section14_replayed_first_pair_good
   have originalRecord : R.steps = P.steps ++ (P.remaining, (entry (V, C)).2) :: post.map entry := by
     rw [pSteps, pEnd]
     exact replayRecord
-  obtain ⟨first, second, good⟩ := M.section14_run_first_pair_good_count wf.linePathWellFormed wf.parentAcyclic
+  obtain ⟨first, second, pairWitness, notSame, good⟩ := M.section14_run_first_pair_witnesses wf.linePathWellFormed wf.parentAcyclic
     regular wf.atomsHaveTwoTopPorts wf.atomsHaveTwoBottomPorts noTwo R P originalRecord prefixThree
     (pEnd.symm ▸ originalPair) originalInitial epsilon presentations support contacts
-  exact ⟨R, first, second, rStart, rEnd, rFour, shapes, good⟩
+  let extend (ref : Section14FreeReference M P.steps) : Section14FreeReference M R.steps :=
+    ⟨ref.before, ref.remaining, ref.creator,
+      ref.after ++ (P.remaining, (entry (V, C)).2) :: post.map entry, ref.port,
+      by
+        have appended := congrArg (fun rows : List (Finset M.Atom × Finset M.Atom) =>
+          rows ++ (P.remaining, (entry (V, C)).2) :: post.map entry) ref.record
+        exact originalRecord.trans (by simpa only [List.append_assoc, List.cons_append] using appended),
+      ref.three, ref.owner, ref.free, ref.later_nonserial⟩
+  exact ⟨R, extend first, extend second, pairWitness, rStart, rEnd, rFour, shapes, notSame, good⟩
+
+/-- The existing full-run reference API projects the SAME pair witness. -/
+theorem section14_replayed_first_pair_good_references
+    (data : MoleculeData) (wf : data.WellFormed) (regular : data.incidence.IsRegular)
+    (noTwo : data.incidence.NoTwoOvSegments)
+    (S A : Finset data.incidence.Atom) (inside : A ⊆ S)
+    {d : ℕ} (epsilon : ℝ) (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (support : Set (Definition94Variables d data.incidence))
+    (contacts : ∀ state ∈ support, ∀ atom,
+      state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
+    let fixed := generalCutOutputData data wf Sᶜ false
+    let wfFixed := generalCutOutputData_wellFormed data wf Sᶜ false
+    let atoms := generalCutOutputAtomEquiv data wf Sᶜ false
+    let decode := fun a : fixed.incidence.Atom => (atoms a).val
+    let B := Finset.univ.filter (fun a => decode a ∈ A)
+    let free := generalCutOutputData fixed wfFixed B true
+    ∀ (T : free.incidence.proposition1217Tally), T.start = Finset.univ →
+    (∀ entry ∈ T.steps, ¬ free.incidence.PieceIsThirtyThreeB entry.1 entry.2 ∧
+      ¬ free.incidence.PieceIsFour entry.1 entry.2 ∧ ¬ free.incidence.PieceIsFortyFour entry.1 entry.2) →
+    ∀ (pre post : List (Finset free.incidence.Atom × Finset free.incidence.Atom))
+      (V C : Finset free.incidence.Atom),
+    T.steps = pre ++ (V, C) :: post →
+    (∀ entry ∈ pre, free.incidence.PieceIsThree entry.1 entry.2) →
+    free.incidence.PieceIsThirtyThreeA V C →
+    (∀ a ∈ C, free.incidence.degreeIn Finset.univ a = 4) →
+    ∃ R : data.incidence.proposition1217Run,
+      ∃ first second : Section14FreeReference data.incidence R.steps,
+      R.start = S ∧ R.remaining = S \ A ∧ R.fourCount = 0 ∧
+      (∀ entry ∈ R.steps, data.incidence.PieceIsTwo entry.1 entry.2 ∨
+        data.incidence.PieceIsThree entry.1 entry.2 ∨ data.incidence.PieceIsThirtyThreeA entry.1 entry.2) ∧
+      ¬ data.incidence.SameMaximalOvSegment (data.incidence.portEdge first.port)
+        (data.incidence.portEdge second.port) ∧
+      ∀ (links : InitialLinkData data.incidence) (layers : LayerData data.incidence) (index : Fin 2),
+        let ctx : GoodnessContext d data.incidence := ⟨epsilon,
+          support ∩ nearFarCases d data.incidence epsilon
+            (data.incidence.portEdge first.port) (data.incidence.portEdge second.port) index, links, layers⟩
+        1 ≤ ctx.goodCount (data.incidence.section14RecordedPieces R.steps) := by
+  intro fixed wfFixed atoms decode B free T start excluded pre post V C record threes pair initialFour
+  obtain ⟨R, first, second, _pair, rStart, rEnd, rFour, shapes, notSame, good⟩ :=
+    section14_replayed_first_pair_witnesses data wf regular noTwo S A inside
+      epsilon presentations support contacts T start excluded pre post V C record threes pair initialFour
+  exact ⟨R, first, second, rStart, rEnd, rFour, shapes, notSame, good⟩
+
+/-- The unchanged edge-only replay result projects the same full-run
+reference witnesses used for the native near-position gains. -/
+theorem section14_replayed_first_pair_good
+    (data : MoleculeData) (wf : data.WellFormed) (regular : data.incidence.IsRegular)
+    (noTwo : data.incidence.NoTwoOvSegments)
+    (S A : Finset data.incidence.Atom) (inside : A ⊆ S)
+    {d : ℕ} (epsilon : ℝ) (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (support : Set (Definition94Variables d data.incidence))
+    (contacts : ∀ state ∈ support, ∀ atom,
+      state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
+    let fixed := generalCutOutputData data wf Sᶜ false
+    let wfFixed := generalCutOutputData_wellFormed data wf Sᶜ false
+    let atoms := generalCutOutputAtomEquiv data wf Sᶜ false
+    let decode := fun a : fixed.incidence.Atom => (atoms a).val
+    let B := Finset.univ.filter (fun a => decode a ∈ A)
+    let free := generalCutOutputData fixed wfFixed B true
+    ∀ (T : free.incidence.proposition1217Tally), T.start = Finset.univ →
+    (∀ entry ∈ T.steps, ¬ free.incidence.PieceIsThirtyThreeB entry.1 entry.2 ∧
+      ¬ free.incidence.PieceIsFour entry.1 entry.2 ∧ ¬ free.incidence.PieceIsFortyFour entry.1 entry.2) →
+    ∀ (pre post : List (Finset free.incidence.Atom × Finset free.incidence.Atom))
+      (V C : Finset free.incidence.Atom),
+    T.steps = pre ++ (V, C) :: post →
+    (∀ entry ∈ pre, free.incidence.PieceIsThree entry.1 entry.2) →
+    free.incidence.PieceIsThirtyThreeA V C →
+    (∀ a ∈ C, free.incidence.degreeIn Finset.univ a = 4) →
+    ∃ (R : data.incidence.proposition1217Run) (first second : data.incidence.Edge),
+      R.start = S ∧ R.remaining = S \ A ∧ R.fourCount = 0 ∧
+      (∀ entry ∈ R.steps, data.incidence.PieceIsTwo entry.1 entry.2 ∨
+        data.incidence.PieceIsThree entry.1 entry.2 ∨ data.incidence.PieceIsThirtyThreeA entry.1 entry.2) ∧
+      ∀ (links : InitialLinkData data.incidence) (layers : LayerData data.incidence) (index : Fin 2),
+        let ctx : GoodnessContext d data.incidence := ⟨epsilon,
+          support ∩ nearFarCases d data.incidence epsilon first second index, links, layers⟩
+        1 ≤ ctx.goodCount (data.incidence.section14RecordedPieces R.steps) := by
+  intro fixed wfFixed atoms decode B free T start excluded pre post V C record threes pair initialFour
+  obtain ⟨R, first, second, rStart, rEnd, rFour, shapes, _, good⟩ :=
+    section14_replayed_first_pair_good_references data wf regular noTwo S A inside
+      epsilon presentations support contacts T start excluded pre post V C record threes pair initialFour
+  exact ⟨R, data.incidence.portEdge first.port, data.incidence.portEdge second.port,
+    rStart, rEnd, rFour, shapes, good⟩
 
 end
 end Boltzmann.Molecule.RawIncidence

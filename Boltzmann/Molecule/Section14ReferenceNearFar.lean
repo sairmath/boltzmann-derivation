@@ -160,5 +160,43 @@ theorem section14_reference_near_far (M : RawIncidence)
       (l₂ := M.section14RecordedPieces after) _ good
     simp only [section14RecordedPieces, List.map_append, List.map_cons]
 
+
+/-- The near branch retains its actual recorded port witnesses: either
+one Three has an internal nonserial free pair, or the later Three is near
+a strictly earlier reference and avoids its own fixed serial pair.
+These are precisely the position alternatives used by the native gains. -/
+theorem section14_reference_near_position_witness (M : RawIncidence)
+    {steps : List (Finset M.Atom × Finset M.Atom)}
+    (first second : Section14FreeReference M steps)
+    (notSame : ¬ M.SameMaximalOvSegment (M.portEdge first.port) (M.portEdge second.port))
+    {d : ℕ} (ctx : GoodnessContext d M)
+    (near : ctx.PositionsNear (M.portEdge first.port) (M.portEdge second.port)) :
+    (∃ ref : Section14FreeReference M steps, ∃ port : M.Port,
+      ((CutComponent.remainderOf M ref.remaining).piece {ref.creator}).IsFreePort port ∧
+      M.portAtom port = ref.creator ∧ ref.port ≠ port ∧
+      (M.atomKind ref.creator = .O → ¬ M.SerialPortsAt ref.port port) ∧
+      ctx.PositionsNear (M.portEdge ref.port) (M.portEdge port)) ∨
+    (∃ early late : Section14FreeReference M steps,
+      early.before.length < late.before.length ∧
+      ctx.PositionsNear (M.portEdge late.port) (M.portEdge early.port) ∧
+      ∀ fixed : M.Port, M.portAtom fixed = late.creator →
+        M.portForm late.remaining fixed = .nonemptyEnd .fixed →
+        M.atomKind late.creator = .O → ¬ M.SerialPortsAt late.port fixed) := by
+  rcases lt_trichotomy first.before.length second.before.length with order | equal | order
+  · refine Or.inr ⟨first, second, order, near.symm, ?_⟩
+    exact second.later_nonserial
+      (fun empty => by simp only [empty, List.length_nil] at order; omega)
+  · obtain ⟨remaining, creator⟩ := reference_same_position first second equal
+    refine Or.inl ⟨first, second.port, ?_, second.owner.trans creator.symm, ?_, ?_, near⟩
+    · rw [remaining, creator]
+      exact second.free
+    · intro same
+      exact notSame (same ▸ M.sameMaximalOvSegment_refl _)
+    · intro isO serial
+      exact notSame (M.sameMaximalOvSegment_of_serialPortsAt (first.owner ▸ isO) serial)
+  · refine Or.inr ⟨second, first, order, near, ?_⟩
+    exact first.later_nonserial
+      (fun empty => by simp only [empty, List.length_nil] at order; omega)
+
 end
 end Boltzmann.Molecule.RawIncidence

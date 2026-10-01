@@ -82,5 +82,19 @@ theorem currentFreeReader_regularContact (data : MoleculeData) (wf : data.WellFo
   exact output_contact fixed wfFixed B true d epsilon
     (outputReader data wf Sᶜ false d state) middle child fixedContact atom
 
+
+/-- The existing original-contact reader on the actual fixed output,
+used by the Section 14 recursive good-pair support transport. -/
+theorem fixedReader_regularContact (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (d : ℕ) (epsilon : ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables d data.incidence)
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (child : (generalCutOutputData data wf selection false).incidence.Definition73AtomBranchPresentationFamily)
+    (regular : ∀ atom, state ∈ (presentations atom).definition73RegularContactStateSet epsilon) :
+    ∀ atom, generalCutOutputState data wf selection false
+      (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state) ∈
+      (child atom).definition73RegularContactStateSet epsilon :=
+  output_contact data wf selection false d epsilon state presentations child regular
+
 end
 end Boltzmann.Molecule.Section14CurrentFreeContact
