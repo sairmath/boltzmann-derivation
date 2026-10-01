@@ -147,23 +147,46 @@ theorem isFreePort_singleton_of_ne_fixed (M : RawIncidence) (hpath : M.LinePathW
     · exact absurd h hne
     · exact h
 
+/-- Actual symmetric port evidence consumed by Choice3. -/
+def GoodnessContext.ChoiceThreePortPair {d : ℕ} (ctx : GoodnessContext d M)
+    (n n' : M.Atom) : Prop :=
+  n ≠ n' ∧ ∃ e e' : M.Port, M.portAtom e = n ∧ M.portAtom e' = n' ∧
+    (M.pairPiece n n').IsFortyFour ∧
+    (M.pairPiece n n').IsFreePort e ∧ (M.pairPiece n n').IsFreePort e' ∧
+    (M.pairPiece n n').RegularAfterFixing e ∧ (M.pairPiece n n').RegularAfterFixing e' ∧
+    ctx.PositionsNear (M.portEdge e) (M.portEdge e')
+
+/-- The actual port certificate is symmetric. -/
+theorem GoodnessContext.ChoiceThreePortPair.symm {d : ℕ} {ctx : GoodnessContext d M}
+    {n n' : M.Atom} (h : ctx.ChoiceThreePortPair n n') : ctx.ChoiceThreePortPair n' n := by
+  obtain ⟨different, e, e', owner, owner', four, free, free', regular, regular', near⟩ := h
+  have piece : M.pairPiece n' n = M.pairPiece n n' := by
+    simp only [pairPiece, Finset.pair_comm n' n]
+  refine ⟨different.symm, e', e, owner', owner, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · rwa [piece]
+  · rwa [piece]
+  · rwa [piece]
+  · rwa [piece]
+  · rwa [piece]
+  · exact near.symm
+
 /-! ## The good `{3}` molecule of a pair -/
 
 /-- **The later atom of a strongly degenerate pair, cut as a `{3}` molecule,
 is good** (Definition 9.4(3a)(iii)), page 134. -/
-theorem isGoodThree_of_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
+theorem isGoodThree_of_pair_ports (M : RawIncidence) (hpath : M.LinePathWellFormed)
     (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts) (hfull : M.IsFull)
     (hnoTop : M.NoCTopFixedEnd) {d : ℕ} (ctx : GoodnessContext d M)
     (hconst : SegmentConstant M ctx.restriction) {n n' : M.Atom}
-    (hsd : ctx.StronglyDegeneratePair n n') {fin : UpState M}
+    (hsd : ctx.ChoiceThreePortPair n n') {fin : UpState M}
     {steps : List (UpState M × Finset M.Atom)} (hrun : M.ToyUpRun M.initialUpState steps fin)
     (hfin : fin.remaining = ∅) {pre' post' : List (UpState M × Finset M.Atom)} {st' : UpState M}
     (hsteps : steps = pre' ++ (st', {n'}) :: post') (hdeg : M.degreeIn st'.remaining n' = 3)
     (hn : n ∉ st'.remaining) :
     ctx.IsGoodThree (M.upRunPieces pre') ((CutComponent.remainderOf M st'.remaining).piece {n'}) := by
   classical
-  obtain ⟨hne, _, _, e, e', hen, he'n', hfour, _, hfree', _, _, hreg', hpos, _⟩ := hsd
+  obtain ⟨hne, e, e', hen, he'n', hfour, _, hfree', _, hreg', hpos⟩ := hsd
   have hinv₀ := M.toyUp_initial_invariant
   have hmono₀ := M.monoProperty_initialUpState hnoTop
   -- the run up to the cut of `n′`
@@ -273,6 +296,22 @@ theorem isGoodThree_of_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
   rw [CutComponent.piece_remainderOf_degree M hpath hacyclic hreg _ _ (Finset.mem_singleton_self _),
     M.pieceDegree_singleton hpath hreg]
   exact hdeg
+
+theorem isGoodThree_of_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (hfull : M.IsFull)
+    (hnoTop : M.NoCTopFixedEnd) {d : ℕ} (ctx : GoodnessContext d M)
+    (hconst : SegmentConstant M ctx.restriction) {n n' : M.Atom}
+    (hsd : ctx.StronglyDegeneratePair n n') {fin : UpState M}
+    {steps : List (UpState M × Finset M.Atom)} (hrun : M.ToyUpRun M.initialUpState steps fin)
+    (hfin : fin.remaining = ∅) {pre' post' : List (UpState M × Finset M.Atom)} {st' : UpState M}
+    (hsteps : steps = pre' ++ (st', {n'}) :: post') (hdeg : M.degreeIn st'.remaining n' = 3)
+    (hn : n ∉ st'.remaining) :
+    ctx.IsGoodThree (M.upRunPieces pre') ((CutComponent.remainderOf M st'.remaining).piece {n'}) := by
+  obtain ⟨hne, _adjacent, _layer, e, e', owner, owner', four, free, free',
+    _fixing, regular, regular', near, _velocity⟩ := hsd
+  exact M.isGoodThree_of_pair_ports hpath hacyclic hreg htop hbottom hfull hnoTop ctx hconst
+    ⟨hne, e, e', owner, owner', four, free, free', regular, regular', near⟩ hrun hfin hsteps hdeg hn
 
 /-! ## Counting the atoms not cut as `{3}` molecules -/
 
@@ -427,7 +466,7 @@ complete execution of UP from the whole molecule is a legal cutting
 sequence ending in elementary molecules with
 `#pairs ≤ #good + 2·(#{2} + #{33} + #{4})`, `#{4} ≤ 1`, and
 `#{4} − (#{2} + #{33}) = |M| − #bond` (equation (12.8)). -/
-theorem prop125_choice3 (M : RawIncidence) (hpath : M.LinePathWellFormed)
+theorem prop125_choice3_ports (M : RawIncidence) (hpath : M.LinePathWellFormed)
     (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments) (hfull : M.IsFull)
     (hnoTop : M.NoCTopFixedEnd) (hconn : M.IsOvConnected Finset.univ)
@@ -435,7 +474,7 @@ theorem prop125_choice3 (M : RawIncidence) (hpath : M.LinePathWellFormed)
     (R₀ : Set (Definition94Variables d M)) (hconst : SegmentConstant M R₀)
     (links : InitialLinkData M) (layers : LayerData M) (pairs : Finset (M.Atom × M.Atom))
     (hsd : ∀ pr ∈ pairs, (GoodnessContext.mk epsilon R₀ links layers :
-      GoodnessContext d M).StronglyDegeneratePair pr.1 pr.2)
+      GoodnessContext d M).ChoiceThreePortPair pr.1 pr.2)
     (hdisj : ∀ pr ∈ pairs, ∀ pr' ∈ pairs, pr ≠ pr' → Disjoint (pairAtoms pr) (pairAtoms pr')) :
     ∃ (steps : List (UpState M × Finset M.Atom)) (fin : UpState M),
       M.ToyUpRun M.initialUpState steps fin ∧ fin.remaining = ∅ ∧
@@ -541,10 +580,10 @@ theorem prop125_choice3 (M : RawIncidence) (hpath : M.LinePathWellFormed)
               subst hmid
               exact hrunA.notMem_remaining_of_mem_cut M hmem₂ (by simp)
             exact ⟨pre₁, st₁, post₁, pr.1, by simp [pairAtoms], hs₁,
-              M.isGoodThree_of_pair hpath hacyclic hreg htop hbottom hfull hnoTop ctx hconst
+              M.isGoodThree_of_pair_ports hpath hacyclic hreg htop hbottom hfull hnoTop ctx hconst
                 hsd'.symm hrun hfin hs₁ hdeg₁ hn2⟩
           · exact ⟨pre₂, st₂, post₂, pr.2, by simp [pairAtoms], hs₂,
-              M.isGoodThree_of_pair hpath hacyclic hreg htop hbottom hfull hnoTop ctx hconst
+              M.isGoodThree_of_pair_ports hpath hacyclic hreg htop hbottom hfull hnoTop ctx hconst
                 hsd' hrun hfin hs₂ hdeg₂ hmem⟩
         obtain ⟨pre, st, post, a, ha, hs, hgood⟩ := hgood
         have hdecomp : M.upRunPieces steps = M.upRunPieces pre ++
@@ -586,5 +625,38 @@ theorem prop125_choice3 (M : RawIncidence) (hpath : M.LinePathWellFormed)
       exact absurd ha (by decide)
     rw [h3] at h
     simpa using h
+
+theorem prop125_choice3 (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments) (hfull : M.IsFull)
+    (hnoTop : M.NoCTopFixedEnd) (hconn : M.IsOvConnected Finset.univ)
+    (hne : (Finset.univ : Finset M.Atom).Nonempty) {d : ℕ} (epsilon : ℝ)
+    (R₀ : Set (Definition94Variables d M)) (hconst : SegmentConstant M R₀)
+    (links : InitialLinkData M) (layers : LayerData M) (pairs : Finset (M.Atom × M.Atom))
+    (hsd : ∀ pr ∈ pairs, (GoodnessContext.mk epsilon R₀ links layers :
+      GoodnessContext d M).StronglyDegeneratePair pr.1 pr.2)
+    (hdisj : ∀ pr ∈ pairs, ∀ pr' ∈ pairs, pr ≠ pr' → Disjoint (pairAtoms pr) (pairAtoms pr')) :
+    ∃ (steps : List (UpState M × Finset M.Atom)) (fin : UpState M),
+      M.ToyUpRun M.initialUpState steps fin ∧ fin.remaining = ∅ ∧
+      (OperationTree.branchOfCuts M (Definition94Variables d M) (M.upRunCuts steps) 0).Legal
+        (baseState M R₀) ∧
+      ((OperationTree.branchOfCuts M (Definition94Variables d M) (M.upRunCuts steps) 0).run
+        (baseState M R₀)).molecule = M.upRunPieces steps ∧
+      (∀ X ∈ M.upRunPieces steps, X.IsElementary) ∧
+      pairs.card ≤ (GoodnessContext.mk epsilon R₀ links layers : GoodnessContext d M).goodCount
+        (M.upRunPieces steps) +
+        2 * (M.toyUpCount M.PieceIsTwo steps + M.toyUpCount M.PieceIsThirtyThree steps +
+          M.toyUpCount M.PieceIsFour steps) ∧
+      M.toyUpCount M.PieceIsFour steps ≤ 1 ∧
+      GoodnessContext.fourCount (M.upRunPieces steps) ≤ M.toyUpCount M.PieceIsFour steps ∧
+      (M.toyUpCount M.PieceIsFour steps : ℤ) -
+        ((M.toyUpCount M.PieceIsTwo steps : ℤ) + (M.toyUpCount M.PieceIsThirtyThree steps : ℤ)) =
+        ((Finset.univ : Finset M.Atom).card : ℤ) - (M.bondCount : ℤ) := by
+  apply M.prop125_choice3_ports hpath hacyclic hreg htop hbottom h104 hfull hnoTop hconn
+    hne epsilon R₀ hconst links layers pairs _ hdisj
+  intro pr member
+  obtain ⟨different, _adjacent, _layer, e, e', owner, owner', four, free, free',
+    _fixing, regular, regular', near, _velocity⟩ := hsd pr member
+  exact ⟨different, e, e', owner, owner', four, free, free', regular, regular', near⟩
 
 end Boltzmann.Molecule.RawIncidence

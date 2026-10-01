@@ -10463,3 +10463,76 @@ Source SHA-256: `06230bbb1eb33b7a14857bc84ef06e01dadd258d27884648beebbd1a036f795
 Source SHA-256: `fec759018899e87b6a78ed73d1eb12e7c94cc9420b6b15fb41cbab115087f54a`.
 
 - `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_thirtyThree_causal_normal_and_far_gain` — [source](../Boltzmann/Estimates/Section14ThirtyThreeCausalNormalGain.lean#L63)
+
+## Section14ThreeBottomAngularNormal.lean
+
+Source SHA-256: `18259390ce4b35160f2295398fc9f4a49eb6a7e3fa8dd50d5422208231f6c2c3`.
+
+- `Boltzmann.Molecule.Section14ThreeBottomAngularNormal.retainedFixedBottom_angular_gaussian_normal_bound` — [source](../Boltzmann/Estimates/Section14ThreeBottomAngularNormal.lean#L51)
+
+## Section14ThreeTopAngularNormal.lean
+
+Source SHA-256: `e395392afc1bbc77257a19b86b213b7971784aa57719b489bd8a63bc7dc549bc`.
+
+- `Boltzmann.Molecule.Section14ThreeTopAngularNormal.retainedFixedTop_angular_gaussian_normal_bound` — [source](../Boltzmann/Estimates/Section14ThreeTopAngularNormal.lean#L52)
+
+## Section14ActualThreeAngularNormal.lean
+
+Source SHA-256: `6fe931bd79028447aa6a46050dbe3dd33c4373b01c8a04bf90a558bd09c8898c`.
+
+- `Boltzmann.HardSphere.section14_actual_component_three_angular_normal` — [source](../Boltzmann/Estimates/Section14ActualThreeAngularNormal.lean#L31)
+- `Boltzmann.HardSphere.section14_actual_terminal_three_angular_normal` — [source](../Boltzmann/Estimates/Section14ActualThreeAngularNormal.lean#L158)
+
+## Section14ThreeOriginalAngularNormal.lean
+
+Source SHA-256: `3efcf114d84f8f4fa1889685c7c264639b5af127ec7ce7ecb719d84eedeb7430`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_three_original_angular_normal` — [source](../Boltzmann/Estimates/Section14ThreeOriginalAngularNormal.lean#L150)
+
+## Section14ThreeGaussianEnvelope.lean
+
+Source SHA-256: `adf66d326464563b3eaff7240aabf70849aab933fcc15fa13804ef97665140cd`.
+
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.amplitude` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L31)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.envelope` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L45)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.measurable_envelope` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L51)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.envelope_nonnegative_le_one` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L61)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.envelope_weighted_bound` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L78)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.envelope_support` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L94)
+- `Boltzmann.Molecule.Section14ThreeGaussianEnvelope.envelope_reassemble_later` — [source](../Boltzmann/Molecule/Section14ThreeGaussianEnvelope.lean#L104)
+
+## Section14ThreeGaussianCausalNormal.lean
+
+Source SHA-256: `91f9b91d32414c7e49b077462f2ec5a46339cfa34fff17965c36f9edf11d995c`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.exists_terminal_three_gaussian_causal_normal` — [source](../Boltzmann/Estimates/Section14ThreeGaussianCausalNormal.lean#L29)
+
+## Section14NormalThreeOrderedProduct.lean
+
+Source SHA-256: `f842344e9893cff48cfd1846592c85b186d023e63ace1093a070be0494bedb67`.
+
+- `Boltzmann.Molecule.Section14TerminalTest.terminal_normal_three_ordered_product` — [source](../Boltzmann/Estimates/Section14NormalThreeOrderedProduct.lean#L111)
+
+## Section14ActualTSubleadingFluxAmplitude.lean
+
+Source SHA-256: `f20fdd0558d8f508de7b566616433189e9e9725782bef2cba14b9e85d688e66c`.
+
+- `Boltzmann.Molecule.LabeledMolecule.section14_exactT_original_subleading_flux_amplitude` — [source](../Boltzmann/Estimates/Section14ActualTSubleadingFluxAmplitude.lean#L68)
+
+## Section14TerminalInputGaussian.lean
+
+Source SHA-256: `1d0b9a531ac3e7faba83173706f4fd5d8f1e91df6fa0a180225c901338ab6932`.
+
+- `Boltzmann.Molecule.section14_terminal_subleading_input_gaussian` — [source](../Boltzmann/Estimates/Section14TerminalInputGaussian.lean#L28)
+
+## Section14SingleRootTerminalGaussian.lean
+
+Source SHA-256: `391809a3ee9b496c84fa9c8e154a4921c7b0bc91315c3d653d09db823c1aae2e`.
+
+- `Boltzmann.Molecule.Section14TerminalGaussianAllocation.singleRoot_input_terminal_gaussians` — [source](../Boltzmann/Estimates/Section14SingleRootTerminalGaussian.lean#L26)
+
+## Section14TerminalGaussianAllocation.lean
+
+Source SHA-256: `e40c5a507b433f1105d3233809a997b4cf87999f5a2140ea5f9e02eef09ae7fc`.
+
+- `Boltzmann.Molecule.Section14TerminalGaussianAllocation.terminal_endGaussian_product` — [source](../Boltzmann/Estimates/Section14TerminalGaussianAllocation.lean#L146)
