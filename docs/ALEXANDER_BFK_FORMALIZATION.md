@@ -4794,3 +4794,23 @@ The immutable source and declaration inventory is recorded in [the accepted GAIN
 GAIN79-86 adds the accepted literal Choice1/Choice3 family Run/count, pair marking/empty-spectator bridges, numeric absorption and charge-survival interfaces needed by the corrected Proposition 12.15/12.17 consumers. Batch83 proves joint L1 and the same-signed-Q normalized raw-source bound for an actual whole two-atom pair with empty spectator components under its explicit physical support, strong-close and after-fixing hypotheses, retaining full inverse-epsilon spectator box mass. This proved special case does not supply a larger-original-N conditional kernel or whole selected-family joint L1/gain. Original Gamma/d/L factors, exact C11/C12 powers, per-component 2*Gamma+2 loss, Four/context accounting, exceptional-top epsilon loss and Lambda-minus-one boundary remain literal. Whole-family density/exceptional budgets, complete C12 loss consumption and final corrected Proposition 12.15/12.17 remain open. No installation, fresh integration QA or publication is authorized by this inventory.
 
 The source/declaration table is in [the accepted GAIN79-86 additive inventory](INITIAL_GAIN_CONSUMERS.md#accepted-gain79-86-additive-inventory-pending-integration). Preserve the preceding GAIN44-78 inventory and every published GAIN1-43, FRONT, NATIVE and Alexander/BFK registry entry. GAIN87+ remains excluded. General Proposition 13.13 remains user-stopped and is not an integration gate. Whole positive6.4, P6.1/P6.3, whole14.28 and Theorem1 remain open.
+## Scoped GAIN87–109 and NATIVE1185–1194 accepted increment awaiting integration
+
+The fixed inventory for these already ROOT-accepted consumers is [GAIN87–109](INITIAL_GAIN_CONSUMERS.md#accepted-gain87109-fixed-consumer-inventory-awaiting-a-separate-integration), the ten immutable native scope documents linked below, and [the declaration increment](ALEXANDER_BFK_DECLARATIONS.md#accepted-gain87109-and-native11851194-declaration-increment). Preserve every preceding published and current4973-candidate paragraph and registry entry; append this increment only once.
+
+GAIN scope is the literal actual tally/tree/port/Run and single-gain interfaces. NATIVE scope is actual exact-T terminal Gaussian/normalized supported readback and SAME-B uniform input interfaces, the exact fixed-bottom Maxwellian-left-weight33A normal/far bound for every copied tuple, and the actual selected normal orderedIntegral with each normal factor once and each Three tau*GaussianMass retained. The signed end factor can exceed1 before the justified Gaussian payment. Local tau-product estimates do not become the original complete strict-clock budget.
+
+Whole corrected12.15/12.17 and whole same-Q chain, whole14.28, P6.1/P6.3, physical source identification, global33A Gaussian payment and original clock-domain budget remain open. Theorems3/4/5 are reused; general13.13 remains user-stopped and non-gating. No new external assumptions, proof-budget override or mathematical diagnosis is added.
+
+- [NATIVE1185 scope](EXPLANATION_1185_PROGRESS.md)
+- [NATIVE1186 scope](EXPLANATION_1186_PROGRESS.md)
+- [NATIVE1187 scope](EXPLANATION_1187_PROGRESS.md)
+- [NATIVE1188 scope](EXPLANATION_1188_PROGRESS.md)
+- [NATIVE1189 scope](EXPLANATION_1189_PROGRESS.md)
+- [NATIVE1190 scope](EXPLANATION_1190_PROGRESS.md)
+- [NATIVE1191 scope](EXPLANATION_1191_PROGRESS.md)
+- [NATIVE1192 scope](EXPLANATION_1192_PROGRESS.md)
+- [NATIVE1193 scope](EXPLANATION_1193_PROGRESS.md)
+- [NATIVE1194 scope](EXPLANATION_1194_PROGRESS.md)
+
+This is an accepted finite inventory against the actually reviewed candidate tree4973, not a signed future base, candidate, QA PASS or publication. The published base commit for the future execution stays null until the separate real ROOT handoff. All current65-path C1867 materials remain unchanged.

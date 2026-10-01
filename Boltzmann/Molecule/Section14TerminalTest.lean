@@ -42,7 +42,10 @@ private theorem measurable_reassemble : Measurable (reassemble tree d fixed inpu
     ((measurable_update inputs).comp localInput)
   exact ((measurable_definition73GlueFixedPhase d data.incidence fixed).comp source.fst).prodMk source.snd
 
-private theorem readback
+/-- The actual replacement reads back the complete local state at its
+literal supplied fixed fiber. The existing proof also serves supported
+terminal amplitudes in the Section14 reverse integral. -/
+theorem readback
     (state : Definition73AllEdgeRealAssociatedVariables d (terminalData tree terminal).incidence)
     (boundary : definition73RestrictFixedPhase d (terminalData tree terminal).incidence state.1 =
       terminalFixedParameters tree d fixed inputs terminal) :

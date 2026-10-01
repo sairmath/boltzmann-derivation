@@ -51,7 +51,11 @@ private theorem output_time_domain (source : MoleculeData) (wf : source.WellForm
   (generalCutOutputRealization source wf selection side).pullbackRealAtomTimes_mem_realAssociatedTimeDomain
     tau times (cut_time_domain source wf selection tau times domain)
 
-private theorem terminal_time_domain {source : MoleculeData} {wf : source.WellFormed}
+/-- The original strict time domain supplies every complete actual
+terminal clock tuple, with both children and all empty terminals kept.
+This existing transport is also used by the supported Section14 input
+allocation, before local native integration. -/
+theorem terminal_time_domain {source : MoleculeData} {wf : source.WellFormed}
     (tree : CutTree source wf) (d : ℕ) (tau : PositiveLayerWidth) :
     ∀ input : Definition73RealAssociatedVariables d source.incidence,
       input.2 ∈ definition73RealAssociatedTimeDomain source.layers tau →
