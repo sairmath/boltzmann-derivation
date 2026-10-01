@@ -8,23 +8,11 @@
 > Earlier receipts certify their original versions. Independent integration is
 > pending; Chapter 5 support identities and the proof of Proposition 3.25 remain separate.
 
-## Superseding objective: both supplied TeX files in full
+## Current objective: dependencies required for Theorem 1
 
-The user corrected the scope after checkpoint `2ba3c40`: ordinary external
-Euclidean closure is not completion of both supplied TeX files. The
-[complete supplied-TeX coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md)
-now controls completion, including E/truncated dynamics, signed transfer
-operators, integral preservation and cluster constraints. Historical
-narrow-scope closure below remains a verified partial result only.
-The full supplied-TeX objective is OPEN, and its heartbeat is active.
+The current scope is the original objects and interfaces needed by Theorem 1. The [supplied-TeX coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) remains a historical dependency record; its broader completion objective and the former heartbeat statement do not authorize additional work. Existing Alexander/BFK and Chapter 8/9 results are reused within their proved hypotheses. The approved external-input boundary is unchanged.
 
-The latest user instruction requires every Alexander input needed by the
-Boltzmann paper, including its actual consumer interfaces. The old narrowed
-scope's exclusion of `OriginalHardSphereRegularityInput` is superseded for
-this acceptance test. Locked page 4 requires a closed null exceptional set.
-The continuation below constructs the unchanged ordinary consumer from a
-single explicit raw closed-null complement. The remaining prescribed/truncated
-source-semantic obligations still prevent full supplied-TeX completion.
+The [initial-gain consumer record](INITIAL_GAIN_CONSUMERS.md) distinguishes the published batches 1-8 from the scoped accepted snapshot queue 9-43. Local refinement and classification statements do not certify original exceptional budgets, L-loss/C12 absorption, actual same-Q rates or the corrected final Proposition12.15/12.17 consumers. This metadata update does not claim fresh integration verification, publication of that queue, or whole Theorem1 closure. Historical source-specific obstructions and receipts below retain their original scope.
 
 ### Physical source count-gate counterexample and integration handoff
 

@@ -238,5 +238,44 @@ theorem exactLayer_serial_at_O_of_avoiding_connection
       fline sline connection)
 
 
+/-- The original punctured bond path as a path of the exact O-edge-deleted
+cluster multigraph. This interface allows composing at a retained line
+without requiring the punctured atom set to be convex along that line. -/
+theorem exactLayer_deletedO_sameComponent_of_bond_path
+    (layer : AtomLayer data.layers.bounds) (omitted : data.LayerOAtom layer)
+    {a b : data.incidence.AtomIn ((data.layers.atomsAt layer).erase omitted.1.1)}
+    (path : data.incidence.SameBondComponentWithin
+      ((data.layers.atomsAt layer).erase omitted.1.1) a b)
+    (first second : data.ExactLayerLine layer)
+    (hf : data.incidence.AtomOnLine a.1 first.1)
+    (hs : data.incidence.AtomOnLine b.1 second.1) :
+    ((data.exactLayerAuxiliaryClusterMultigraph hdata layer).edgeSubgraph
+      (Finset.univ.erase omitted)).SameComponent
+      (data.exactLayerClusterOfLine layer first) (data.exactLayerClusterOfLine layer second) :=
+  data.exact_without_atom_path hdata layer omitted path first second hf hs
+
+/-- The exact forest forces seriality from a path in the graph with the
+literal O-edge erased, including returns overlapping an original ov-segment. -/
+theorem exactLayer_serial_at_O_of_deleted_graph_connection
+    (layer : AtomLayer data.layers.bounds) (omitted : data.LayerOAtom layer)
+    (forest : data.ExactLayerClusterGraphIsForest hdata layer)
+    (first second : data.incidence.Edge) (different : first ≠ second)
+    (hf : ∃ side, data.incidence.EdgeAtAtomOnSide omitted.1.1 side first)
+    (hs : ∃ side, data.incidence.EdgeAtAtomOnSide omitted.1.1 side second)
+    (fl sl : data.ExactLayerLine layer)
+    (flval : fl.1 = data.incidence.lineOfEdge first)
+    (slval : sl.1 = data.incidence.lineOfEdge second)
+    (connection : ((data.exactLayerAuxiliaryClusterMultigraph hdata layer).edgeSubgraph
+      (Finset.univ.erase omitted)).SameComponent
+      (data.exactLayerClusterOfLine layer fl) (data.exactLayerClusterOfLine layer sl)) :
+    data.incidence.SerialAt omitted.1.1 first second ∨
+      data.incidence.SerialAt omitted.1.1 second first := by
+  have fline := data.atomOnLine_lineOfEdge_of_edgeAtAtomOnSide hf.choose_spec
+  have sline := data.atomOnLine_lineOfEdge_of_edgeAtAtomOnSide hs.choose_spec
+  have same := data.exact_without_atom_same_line hdata layer omitted forest fl sl
+    (flval.symm ▸ fline) (slval.symm ▸ sline) connection
+  exact data.serial_of_same_line hdata omitted.1.1 first second different hf hs
+    (flval.symm.trans (same.trans slval))
+
 end
 end Boltzmann.Molecule.MoleculeData
