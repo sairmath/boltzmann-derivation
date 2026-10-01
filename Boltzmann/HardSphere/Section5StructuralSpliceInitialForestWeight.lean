@@ -153,3 +153,29 @@ theorem structuralSplice_initialLinkFactor_eq_literalForestProduct {d : ℕ}
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceWeight
+
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceWeight
+open Boltzmann.Molecule
+noncomputable section
+variable {parameters : Proposition325Parameters}
+  {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+
+/-- The existing structural link-factor reader, before choosing any literal
+forest carrier. Corrected initial forests use their nonisolated link support. -/
+theorem structuralSplice_initialLinkFactor_eq_firstPieceFactor
+    (sequence : Section15StructuralSequence parameters ell H) {d : ℕ}
+    (firstLabels : NormalizedLineLabeling
+      (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence)
+    (nativeLabels : NormalizedLineLabeling (equation588CandidateRawIncidence sequence))
+    (boundary : (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence.Link →
+      InitialLinkBoundaryConvention)
+    (epsilon : ℝ)
+    (z : Boltzmann.Configuration d (equation588CandidateRawIncidence sequence).lineCount) :
+    initialLinkFactor (equation588CandidateMoleculeData_wellFormed sequence) nativeLabels
+        (fun link => boundary (equation588CandidateRawLinkEquivFirstPieceLink sequence link)) epsilon z =
+      initialLinkFactor (sequence.pieces (equation588FirstPositiveLayer ell)).1.wellFormed firstLabels
+        boundary epsilon (fun label => z (nativeLabels
+          (equation588FirstPieceLineToCandidateRaw sequence (firstLabels.symm label)))) :=
+  candidateInitialLinkFactor_eq sequence firstLabels nativeLabels boundary epsilon z
+end
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceWeight

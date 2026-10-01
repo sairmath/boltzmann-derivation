@@ -8603,9 +8603,10 @@ Source SHA-256: `f2925a344e05119f6c97013d1cd880969648f6edef72d35256b102fd7e46a77
 
 ## Section5ExceptionalTerminalCut.lean
 
-Source SHA-256: `255405b20d24fb020fcc3e1a34b967f012aad949cbcca526e15c6e0a7652ea89`.
+Source SHA-256: `89677e268588861def619f216ba7ebcd7d58699f4caf953c7517b3206aa1d160`.
 
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalCut.full_nativeCut_sourcePiece_dataIso` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalCut.lean#L414)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalCut.full_structuralCandidate_isFull` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalCut.lean#L473)
 
 ## Section5ExceptionalTerminalCutAllO.lean
 
@@ -8644,9 +8645,10 @@ Source SHA-256: `3e930cd4213872f6aa4e26c9feabc88f647dec9f4be367370296a2cafb08e98
 
 ## Section5ExceptionalTerminalPositiveIntegral.lean
 
-Source SHA-256: `8b8eda931784631c0f57095fd8f23f911d727983d339af68080ffb02b04fe2cd`.
+Source SHA-256: `a93b2b5c75d6ff6798e7772c0de27b26370e204656690fb0b564b2049847115f`.
 
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral.geometricSourcePiece_literalForest_positive_majorant` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPositiveIntegral.lean#L195)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral.ae_root_structuralGeometricOperatorProduct_lintegral_le_whole` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPositiveIntegral.lean#L296)
 
 ## Section5ActualMarkedClassScalar.lean
 
@@ -8680,10 +8682,14 @@ Source SHA-256: `c17ee0fac10c4e6cf826574acbf85617b1317f856e4985d1d9eacf88aa1f578
 
 ## Section5ExceptionalTerminalPrefixFaithfulness.lean
 
-Source SHA-256: `0a20770e21d3fcb050d3ac3a240aa8a2b28a721ec5b623389b97b257be9b6da1`.
+Source SHA-256: `0e75971801bca2cefb75878d4fbfcb9c9f396e1d0921acb8cdf0cd70382b53b2`.
 
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.appendErrorTerminal` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L114)
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.fixedErrorTerminal_prefixChoice_eq` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L285)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.appendErrorTerminalOfSequence` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L334)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.appendErrorTerminalOfSequence_lower` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L341)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.appendErrorTerminalOfSequence_top` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L354)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness.appendErrorTerminalOfSequence_roots` — [source](../Boltzmann/HardSphere/Section5ExceptionalTerminalPrefixFaithfulness.lean#L364)
 
 ## Section5FullErrorMarkedInputMajorant.lean
 
@@ -9020,12 +9026,15 @@ Source SHA-256: `1c8948d84d0a9dc123df02c473a567fc87054f27f6372973c65177f1a3d583a
 
 ## Section5FirstPieceInitialForestDynamics.lean
 
-Source SHA-256: `417181c4982e7acafd27ad09e2f99032ca869eb6bca654033b587feeadf46405`.
+Source SHA-256: `0178a9fbbcf6e26f0f9e1f923fdba872e6c5764f31370371b9f4abab7164f24f`.
 
 - `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attachedDeleted` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L256)
 - `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attached_allOGeometricGoverning` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L356)
 - `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attached_geometricTrajectory` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L379)
 - `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.ae_originalPaperOperator_attached_geometric_bounds` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L493)
+- `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attachedDeleted_lineEquiv` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L561)
+- `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attachedDeleted_clusterEquiv` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L569)
+- `Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics.attachedDeleted_edgeMap` — [source](../Boltzmann/HardSphere/Section5FirstPieceInitialForestDynamics.lean#L577)
 
 ## Section5FirstPieceInitialForestSourceInjection.lean
 
@@ -9084,11 +9093,12 @@ Source SHA-256: `9b1d2e02e5124dce2994ce54061a68a3bbb4b5b5e5500556133d70524ad5478
 
 ## Section5FullSourcePaperHistoryGeometricReadback.lean
 
-Source SHA-256: `72d804593f9b5f965f27d3ca2d277eb43b8a2a325b1d63ae126459bc2211ee86`.
+Source SHA-256: `6b4249badfe16d5d5ac6284aa3c7120454fac0872941aff01aba258fa0c37dc2`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback.geometricHistoryKernel` — [source](../Boltzmann/HardSphere/Section5FullSourcePaperHistoryGeometricReadback.lean#L272)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback.ae_paperHistoryKernel_geometric_comparison` — [source](../Boltzmann/HardSphere/Section5FullSourcePaperHistoryGeometricReadback.lean#L291)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback.ae_fullSourcePaperHistory_geometric_integral_majorant` — [source](../Boltzmann/HardSphere/Section5FullSourcePaperHistoryGeometricReadback.lean#L348)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback.ae_markedPaperHistory_geometric_comparison` — [source](../Boltzmann/HardSphere/Section5FullSourcePaperHistoryGeometricReadback.lean#L393)
 
 ## Section5ActualEligibleRootRelabeling.lean
 
@@ -9319,7 +9329,7 @@ Source SHA-256: `93216824e994e95d25f1dbc997af54edab3079e5dd5ab71f1614c9fd54c2551
 
 ## Section5ActualFullSourcePaperSum.lean
 
-Source SHA-256: `4f377abb432e989f692bf1cd7d83386e099f77d8d15ebe7501ae1819716088b2`.
+Source SHA-256: `3b11994283d786e1ad7e74b8ace9aaa0b3ce31421a9a3a9165b00496ff6357f9`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.fullSourcePaperSum` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L255)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.nextFullSourcePaperChoiceSum` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L321)
@@ -9328,6 +9338,7 @@ Source SHA-256: `4f377abb432e989f692bf1cd7d83386e099f77d8d15ebe7501ae1819716088b
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.fullSourcePaperValue_nonnegative` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L428)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.integrable_fullSourcePaperValue` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L434)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.ae_abs_actualNextLayerRawCumulant_le_fullSourcePaperChoiceSum_of_bounded_prior` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L567)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum.ae_markedPaperStep_le_finite_sum` — [source](../Boltzmann/HardSphere/Section5ActualFullSourcePaperSum.lean#L595)
 
 ## Section5FullSourcePaperRecursion.lean
 
@@ -9627,3 +9638,524 @@ Source SHA-256: `819d6e0460ce9f1227c6297ae043e5142e6c0d1a65953b163aaf788a89294e6
 - `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainSet_card` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L48)
 - `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainMolecule` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L54)
 - `Boltzmann.HardSphere.Section15StructuralEngine.structuralCandidateInitialGainSet_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGluing.lean#L61)
+
+## Equation571InitialGainLinkForest.lean
+
+Source SHA-256: `f1097abf9eef1a9c538ccf4f1b7f89d0d695850eeb54319e06943489b5734918`.
+
+- `Boltzmann.HardSphere.Equation571InitialGainForest.linkSupport` — [source](../Boltzmann/HardSphere/Equation571InitialGainLinkForest.lean#L23)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.linkForest` — [source](../Boltzmann/HardSphere/Equation571InitialGainLinkForest.lean#L119)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.linkEdgeEquiv` — [source](../Boltzmann/HardSphere/Equation571InitialGainLinkForest.lean#L126)
+- `Boltzmann.HardSphere.Equation571InitialGainForest.linkEdgeEquiv_labelPair` — [source](../Boltzmann/HardSphere/Equation571InitialGainLinkForest.lean#L132)
+
+## Section5ActualConstructedErrorFamily.lean
+
+Source SHA-256: `632de93bcd3390dd0d4b4d1775c71454e78d3d2a6a27adf20b7559f8746d3e4f`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualConstructedErrorFamily.actualConstructedFirstErrorFamily` — [source](../Boltzmann/HardSphere/Section5ActualConstructedErrorFamily.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualConstructedErrorFamily.actualConstructedSecondErrorFamily` — [source](../Boltzmann/HardSphere/Section5ActualConstructedErrorFamily.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualConstructedErrorFamily.actualConstructedErrors_spec` — [source](../Boltzmann/HardSphere/Section5ActualConstructedErrorFamily.lean#L50)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualConstructedErrorFamily.exists_pos_actualConstructedSecondErrorFamily_L1_bound` — [source](../Boltzmann/HardSphere/Section5ActualConstructedErrorFamily.lean#L97)
+
+## Section5InitialGainActualErrorWholeBound.lean
+
+Source SHA-256: `c93b84d5ee42647e0f5dbc38986c7945a65ba8ec9b7e40c610b11dae3af7d320`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualErrorWholeBound.exists_pos_ae_actualConstructedFirstErrorFamily_later_le_imageWholeSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainActualErrorWholeBound.lean#L37)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualErrorWholeBound.ae_actualConstructedFirstErrorFamily_first_le_originalErrorTargetSum` — [source](../Boltzmann/HardSphere/Section5InitialGainActualErrorWholeBound.lean#L98)
+
+## Section5InitialGainActualFamily.lean
+
+Source SHA-256: `ab538ba2ae4e446e63bc348219ce63408b1170b739d110c6fd131d95a5c81db3`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.exists_pos_actualChapter5Family_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L116)
+
+## Section5InitialGainActualLayerPaperBound.lean
+
+Source SHA-256: `479d69d9d61c351fc773321f93a133396b98d12db871b070eda9d24af710b64c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualLayerPaperBound.exists_pos_ae_actualLayerCoherent_le_fullSourcePaperSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainActualLayerPaperBound.lean#L31)
+
+## Section5InitialGainActualLayerWholeBound.lean
+
+Source SHA-256: `6a505885c1cd8c3c19b98920a424ecb615dd14f81d7bf5cc1f1396f70f533875`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualLayerWholeBound.exists_pos_ae_actualLayerCoherent_le_imageWholeSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainActualLayerWholeBound.lean#L28)
+
+## Section5InitialGainAttachmentBody.lean
+
+Source SHA-256: `f6b828988d518955c8ba914e6f79e662d20014eccd67b804ca3ef79a35d12fdf`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedTargetComponent` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.alignedCluster` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L75)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedCluster_eq_aligned` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L129)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedCluster_particleSet` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L142)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.toAlignedWitness` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L153)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.fromAlignedWitness` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L184)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.toAlignedWitness_segmentPieceEquiv` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L215)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.fromAlignedWitness_segmentPieceEquiv` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L227)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.alignedCluster_edgeLabel` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L238)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.alignedCluster_moleculePartialTrajectory` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L248)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.actualTopologicalMoleculeEvent_attached_iff` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L259)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.clusterSupportIndicator_attached` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentBody.lean#L276)
+
+## Section5InitialGainAttachmentEdges.lean
+
+Source SHA-256: `cb9982e2c1de3775d284a8101c42cfc4d92fafd2de3df519e81fe0fffb71952a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.canonicalOwnedEdge_heq` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L100)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedOAtomClusterEdgePair` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L138)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedJoinedPair` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L154)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedJoinedPairEquiv` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L168)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.attachedJoinedPair_index` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L177)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.canonicalJoinedPair_firstEdge_heq` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L191)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentBody.canonicalJoinedPair_secondEdge_heq` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentEdges.lean#L202)
+
+## Section5InitialGainAttachmentPaper.lean
+
+Source SHA-256: `eec22daaa25242c1f0e1ec4c04acf1b299388dc0e876a3504da41f12327c8c27`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentPaper.canonicalNativePaperWeight_attached` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentPaper.lean#L222)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainAttachmentPaper.nativePaperOperator_attached` — [source](../Boltzmann/HardSphere/Section5InitialGainAttachmentPaper.lean#L246)
+
+## Section5InitialGainCandidateQualification.lean
+
+Source SHA-256: `526a8e6a83651c166414fbae44f5d3329193d6005113274eaa5093266ac2976b`.
+
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.decoratedCandidate_exactIsFRepresentative` — [source](../Boltzmann/HardSphere/Section5InitialGainCandidateQualification.lean#L121)
+
+## Section5InitialGainErrorHistoryComparison.lean
+
+Source SHA-256: `d3a5098499f4157019dcc1c18cce8f6848f1a8ce4ee6d41f24bbbac29395ac26`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryComparison.ErrorHistory` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryComparison.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryComparison.errorSourceGeometricPrior` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryComparison.lean#L49)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryComparison.errorSourceGeometricHistoryKernel` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryComparison.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryComparison.ae_errorSourceTerminalGeometricRow_le_geometricHistory` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryComparison.lean#L168)
+
+## Section5InitialGainErrorHistoryCoordinates.lean
+
+Source SHA-256: `b027831c03e022c5bd57effd8c9d5b7d750d5b1871cf39dc1c3c8b712119115e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.errorSourceHistoryCoordinates` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.piecesToJoint` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L163)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.piecesToJoint_preserving` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L174)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.piecesToJoint_read` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L187)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.rootChart` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L205)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.rootChart_preserving` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L211)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.rootChart_read` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L217)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryCoordinates.coordinates_read` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryCoordinates.lean#L226)
+
+## Section5InitialGainErrorHistoryInput.lean
+
+Source SHA-256: `7f45e814d4d0365598e6ce4538cce8a88cecdb8e64ac861118e6dd9a94821c36`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryInput.errorSourceInitialConfiguration` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryInput.lean#L65)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryInput.errorSourceInitialBoundary` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryInput.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryInput.errorSourceInitialInput_eq` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryInput.lean#L164)
+
+## Section5InitialGainErrorHistoryIntegral.lean
+
+Source SHA-256: `61d906d057857dbf976accdf8e4842db8cb8b999c93f54c0f1f406d84e44d0f3`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryIntegral.errorSourceWholeGeometricMajorant` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryIntegral.lean#L122)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryIntegral.ae_errorSourceTerminalGeometricRow_le_wholeMajorant` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryIntegral.lean#L172)
+
+## Section5InitialGainErrorHistoryPrefix.lean
+
+Source SHA-256: `de993c5429ad778d1ac6d5a7325c10661fa901fa080cb95ff0312077e627ee6a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.lowerMarked` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L44)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.rootIndex` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.pieceIndex` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.project` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L56)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.insert_on` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L62)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.project_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L73)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.rootNames` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L80)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.currentRead` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L86)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.nonrootRead` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L91)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.project_assemble` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L96)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.currentRead_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L115)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.previous_positive` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L148)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.historyCarrier` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L158)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.History` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L159)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.historyRead` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L162)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.rootRead` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L170)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.historyRead_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L177)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.rootRead_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L192)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.birthFactor` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L207)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.futureFactor` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L213)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.futureFactor_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L216)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.futureFactor_step` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L233)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.epsilonPrefix` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L254)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.epsilonPrefix_zero` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L258)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.epsilonPrefix_step` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L264)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.topBirth` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L287)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.topBirth_lowerInsert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L291)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.remainingFactor` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L305)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.remainingFactor_step` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L310)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.remainingFactor_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L318)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.literalInput` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L328)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.operatorPrefix` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L333)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.birthFactor_insert` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L343)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryPrefix.prefix_read` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryPrefix.lean#L366)
+
+## Section5InitialGainErrorHistoryProduct.lean
+
+Source SHA-256: `136cd5eb126bdd912dd1b3c4b7db2f2fb1934d0edde9f2128e9efaa89a86f50b`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryProduct.errorSource_geometricHistory_eq_operatorProduct` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryProduct.lean#L584)
+
+## Section5InitialGainErrorHistoryRaw.lean
+
+Source SHA-256: `6333df1d42dc833bb7ebc8c3ce0e6bcdcb9301f9f60a56fcaba645a3d5b6e7ca`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.includePiece` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lower_piece` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L47)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.top_piece` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lower_root` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L58)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.top_previous` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L65)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.equalIso` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L71)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.equalIso_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L76)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lowerIso` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L82)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.topIso` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L85)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lowerIso_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L87)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.topIso_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L94)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lowerRaw` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L100)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.topRaw` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L106)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lowerEmbedding` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L111)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.topEmbedding` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L123)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lower_raw_interface` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L136)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lower_nonroot_absent` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L163)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.lower_birth_absent` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L194)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.top_nonroot_absent` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L232)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.top_birth_absent` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L266)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.prefixTerminalRootNames` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L303)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorHistoryRaw.top_previous_raw` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorHistoryRaw.lean#L317)
+
+## Section5InitialGainErrorPaperBound.lean
+
+Source SHA-256: `685824cbda06bcf8244dea4d347c2794099c06845d29ed5801b5e046d4bfe770`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.prefixLayer` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.errorSourcePaperHistory` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L92)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.errorSourceJointPaperKernel` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L120)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.errorSourceTerminalGeometricRow` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L139)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.ae_errorSourcePaperHistory_integral_majorant` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L160)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.errorPrefixSourceRow` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L204)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.ae_fullErrorPaperPriorIntegral_le_prefixSourceRow` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L231)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.actualErrorClassPrefixSourceRow` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L317)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.ae_actualErrorClassPaperMarkedRow_le_prefixSourceRow` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L392)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound.ae_actualNextErrorOne_le_prefixSourceRows` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorPaperBound.lean#L429)
+
+## Section5InitialGainErrorSource.lean
+
+Source SHA-256: `bcf6b236572fea04cd31a0bee0110ed431d412fca75f932db69aec7a07ccf616`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceSequence` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceSequence_top` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L71)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceSequence_roots` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L78)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceSequence_isFull` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L87)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceForest_realizes` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L127)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceInitialGain` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L145)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.errorSourceInitialGain_support` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L153)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.decoratedErrorSource` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L175)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.decoratedErrorSource_gain_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L180)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSource.decoratedErrorSource_exactIsFErrorRepresentativeBounded` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSource.lean#L206)
+
+## Section5InitialGainErrorSourceFaithfulness.lean
+
+Source SHA-256: `19052bfd756c988b61ee96d0906e9ec2f97dcf8657949b92245a6c2d4fd7cb19`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceFaithfulness.fixedRetained_prefixChoice_eq` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceFaithfulness.lean#L293)
+
+## Section5InitialGainErrorSourceTarget.lean
+
+Source SHA-256: `6419a78e9d80e18d76ca6d7e467be5ede9f7b09e74a7e73574fb719448d7dbb8`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.SupportedClass` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identityRetained` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.Source` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L91)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySourceTargetRepresentative` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L167)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySourceToRootClass` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L176)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySourceToRootClass_injective` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L210)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySourceTargetImage` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L226)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySource_sum_eq_image_sum` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L231)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorSourceTarget.identitySource_sum_le_rootClass_tsum` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorSourceTarget.lean#L240)
+
+## Section5InitialGainErrorWholeSum.lean
+
+Source SHA-256: `990e377b584c61fcaa370b6c76706ce2b12421afae7f95ec38875795f6e18843`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum.errorSourceImageRepresentative` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorWholeSum.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum.errorSourceImageRepresentative_spec` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorWholeSum.lean#L91)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum.errorSourceImageWholeGeometricMajorant` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorWholeSum.lean#L156)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum.ae_prefixSourceRows_le_imageWholeSum` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorWholeSum.lean#L224)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum.ae_actualNextErrorOne_le_imageWholeSum` — [source](../Boltzmann/HardSphere/Section5InitialGainErrorWholeSum.lean#L243)
+
+## Section5InitialGainFirstPaperExpansion.lean
+
+Source SHA-256: `fe5b9ad208bfa0d0c9c8cf90b370bea3e5b4da7cdfa53f52fbc07b9c75af8229`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFirstPaperExpansion.firstGainForestPaperSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstPaperExpansion.lean#L115)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFirstPaperExpansion.exists_pos_ae_actualFirstRawCumulant_le_forestPaperSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstPaperExpansion.lean#L170)
+
+## Section5InitialGainFirstSourceInjection.lean
+
+Source SHA-256: `e65daf985c0097ebf575ab3508b169e44294fad72825be488b284f51f6d169ad`.
+
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.Source` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L35)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.firstSource` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L151)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.firstSource_iso` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L162)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.firstSource_selected_iff` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L170)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.firstSource_injective` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L280)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.firstSource_full_iff` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L289)
+- `Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection.source_sum_le_firstSource_sum` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourceInjection.lean#L299)
+
+## Section5InitialGainFirstSourcePaper.lean
+
+Source SHA-256: `28b3cdfa34f9db270605d29d4754d16041a6a82ca743f4a56da785e94b0679f9`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFirstSourcePaper.ae_firstGainForestPaperSum_le_fullSourcePaperSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourcePaper.lean#L295)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFirstSourcePaper.exists_pos_ae_actualFirstCoherent_le_fullSourcePaperSum_fixedScales` — [source](../Boltzmann/HardSphere/Section5InitialGainFirstSourcePaper.lean#L323)
+
+## Section5InitialGainForestRealization.lean
+
+Source SHA-256: `59269532feb6ee7647f93817eb5d0adb64c1c0b71bd92fbd124b231b2e374de9`.
+
+- `Boltzmann.HardSphere.Section5InitialGainForestRealization.gain` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRealization.lean#L69)
+- `Boltzmann.HardSphere.Section5InitialGainForestRealization.gain_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRealization.lean#L98)
+- `Boltzmann.HardSphere.Section5InitialGainForestRealization.gain_card` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRealization.lean#L115)
+- `Boltzmann.HardSphere.Section5InitialGainForestRealization.gain_support_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRealization.lean#L121)
+
+## Section5InitialGainForestRelabeling.lean
+
+Source SHA-256: `e61962066ab6fc1005ff8f5e6678958ffb50d9a28f42d9cb255446ff8965b2fd`.
+
+- `Boltzmann.HardSphere.Section5InitialGainForestRelabeling.relabelForest` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRelabeling.lean#L37)
+- `Boltzmann.HardSphere.Section5InitialGainForestRelabeling.relabelEdgeEquiv` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRelabeling.lean#L47)
+- `Boltzmann.HardSphere.Section5InitialGainForestRelabeling.linkForest_labelPairs` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRelabeling.lean#L52)
+- `Boltzmann.HardSphere.Section5InitialGainForestRelabeling.relabelForest_realizes_iff` — [source](../Boltzmann/HardSphere/Section5InitialGainForestRelabeling.lean#L101)
+
+## Section5InitialGainForestWeightRelabeling.lean
+
+Source SHA-256: `f39f251b4a337f1f77c9664b7dcb35e9f8daf96dead40d424ed157c6376d6b90`.
+
+- `Boltzmann.HardSphere.Section5InitialGainForestWeightRelabeling.relabelForest_gainSet_card` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeightRelabeling.lean#L83)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeightRelabeling.relabelBoundary` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeightRelabeling.lean#L88)
+- `Boltzmann.HardSphere.Section5InitialGainForestWeightRelabeling.initialGainForestInput_relabel` — [source](../Boltzmann/HardSphere/Section5InitialGainForestWeightRelabeling.lean#L101)
+
+## Section5InitialGainFullSourceGeometricHistoryIntegral.lean
+
+Source SHA-256: `d480ea8f373c80e1cba341fca691719ce9af60b2164065e2e426d1c43ce23c60`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceGeometricHistoryIntegral.fullSourceWholeGeometricMajorant` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceGeometricHistoryIntegral.lean#L104)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceGeometricHistoryIntegral.ae_fullSourcePaperHistory_whole_majorant` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceGeometricHistoryIntegral.lean#L144)
+
+## Section5InitialGainFullSourceHistoryCoordinates.lean
+
+Source SHA-256: `be28792cb7a570c95e3620068d96fee10aa3ec0796e26e4e4f51bd9dc13599e8`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourcePiecesToHistory` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L159)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.measurePreserving_fullSourcePiecesToHistory` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L168)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourceLiteralRootChart` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L204)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.measurePreserving_fullSourceLiteralRootChart` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L208)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourceLiteralRootChart_apply` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L216)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourceTerminalRoot_readback` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L234)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourceHistoryCoordinates_read` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L253)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceHistoryCoordinates.fullSourcePiecesToHistory_read` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceHistoryCoordinates.lean#L285)
+
+## Section5InitialGainFullSourcePaperHistory.lean
+
+Source SHA-256: `821b99eb2e2e8735d498c5ed4d980e61194d623329a27112547c1d88028c1763`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperHistory.History` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperHistory.lean#L100)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperHistory.paperHistoryKernel` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperHistory.lean#L138)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperHistory.paperNestedWeight` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperHistory.lean#L152)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperHistory.paperHistory_L1_and_ae_nestedIntegral` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperHistory.lean#L196)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperHistory.fullSourcePaperHistory_L1_and_ae_nestedIntegral` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperHistory.lean#L257)
+
+## Section5InitialGainFullSourcePaperRecurrence.lean
+
+Source SHA-256: `158475db09e02fa6391f54318e56f510f23b77e0313a76a5cbe6cfe7bdc424cc`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperRecursion.joinNormalizedSourceChoice` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperRecurrence.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperRecursion.joinNormalizedSourceChoice_full` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperRecurrence.lean#L84)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperRecursion.joinedSource_paperNestedWeight_succ` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperRecurrence.lean#L199)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperRecurrence.nextFullSourcePaperChoiceSum_eq_fullSourcePaperSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperRecurrence.lean#L397)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperRecurrence.ae_abs_actualNextLayerCoherentCumulant_le_fullSourcePaperSum_of_bounded_prior` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperRecurrence.lean#L449)
+
+## Section5InitialGainFullSourcePaperSum.lean
+
+Source SHA-256: `f6f962687316551435f89d2e57e139c9bb5716a6dda08e7a796b91246956b972`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.FullSource` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L31)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.fullSourcePaperValue` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L55)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.fullSourcePaperValue_nonnegative` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L98)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.integrable_fullSourcePaperValue` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L102)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.fullSourcePaperSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L126)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.fullSourcePaperSum_nonnegative` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L133)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.integrable_fullSourcePaperSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L140)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.nextFullSourcePaperChoiceSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L213)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourcePaperSum.ae_abs_actualNextLayerRawCumulant_le_fullSourcePaperChoiceSum_of_bounded_prior` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourcePaperSum.lean#L314)
+
+## Section5InitialGainFullSourceTarget.lean
+
+Source SHA-256: `da7b6d011133cdb172b771611c903ff8de47dc3b709ef230b7a643e545283c8e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSourceTargetRepresentative` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L39)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSourceToRootClass` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L47)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSourceToRootClass_injective` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSourceTargetImage` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L64)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSource_sum_eq_image_sum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L68)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceTarget.fullSource_sum_le_rootClass_tsum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceTarget.lean#L78)
+
+## Section5InitialGainFullSourceWholeSum.lean
+
+Source SHA-256: `127b9bae0abc348181f7b2025626262fe9be3345aa257af60319f2a889c0835d`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum.fullSourceImageRepresentative` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceWholeSum.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum.fullSourceImageRepresentative_spec` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceWholeSum.lean#L60)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum.fullSourceImageWholeGeometricMajorant` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceWholeSum.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum.ae_fullSourcePaperSum_le_imageWholeSum` — [source](../Boltzmann/HardSphere/Section5InitialGainFullSourceWholeSum.lean#L106)
+
+## Section5InitialGainGeometricHistoryProduct.lean
+
+Source SHA-256: `50f456f8740ee3b2a05ec0e3015c43535e06ca323079c09d3a4d325757691b84`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainGeometricHistoryProduct.initialGainSourceBoundary` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricHistoryProduct.lean#L332)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainGeometricHistoryProduct.fullSourceHistoryCoordinates` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricHistoryProduct.lean#L594)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainGeometricHistoryProduct.fullSource_geometricHistory_eq_operatorProduct` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricHistoryProduct.lean#L606)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainGeometricHistoryProduct.fullSourcePrefixHistoryCoordinates` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricHistoryProduct.lean#L648)
+
+## Section5InitialGainGeometricMajorant.lean
+
+Source SHA-256: `72937923ada8d86bd4983b3afaa300d52426a481b95f2b40ebf1373c89410c03`.
+
+- `Boltzmann.HardSphere.Section5InitialGainGeometricMajorant.initialGainGeometricUnsignedIntegral` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricMajorant.lean#L46)
+- `Boltzmann.HardSphere.Section5InitialGainGeometricMajorant.initialGainGeometricUnsignedIntegral_eq` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricMajorant.lean#L64)
+- `Boltzmann.HardSphere.Section5InitialGainGeometricMajorant.ae_root_initialGainBirthProduct_lintegral_le_absoluteQ` — [source](../Boltzmann/HardSphere/Section5InitialGainGeometricMajorant.lean#L96)
+
+## Section5InitialGainMarkedInputNaturality.lean
+
+Source SHA-256: `b7d83f612e855635838b84ed6ecb84697188927d044a67c5423ed5f2b2875fdb`.
+
+- `Boltzmann.HardSphere.Section5InitialGainMarkedInputNaturality.realizedGainForest_eq_relabel` — [source](../Boltzmann/HardSphere/Section5InitialGainMarkedInputNaturality.lean#L58)
+- `Boltzmann.HardSphere.Section5InitialGainMarkedInputNaturality.markedInitialGainInput_natural` — [source](../Boltzmann/HardSphere/Section5InitialGainMarkedInputNaturality.lean#L94)
+
+## Section5InitialGainMarkedPaperNaturality.lean
+
+Source SHA-256: `af6e75cfa45f6ace9e15d96ef2c0d5d1c14eaaf13add30fa2e837d9c82ecaa17`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_markedInitialGainPaperStep_natural` — [source](../Boltzmann/HardSphere/Section5InitialGainMarkedPaperNaturality.lean#L41)
+
+## Section5InitialGainPaperHistoryGeometricReadback.lean
+
+Source SHA-256: `2978d7f077bcc94be1de90ae99c7bab244d8c07734bc984c1980567f034e58e7`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainPaperHistoryGeometricReadback.geometricHistoryKernel` — [source](../Boltzmann/HardSphere/Section5InitialGainPaperHistoryGeometricReadback.lean#L53)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainPaperHistoryGeometricReadback.ae_paperHistoryKernel_geometric_comparison` — [source](../Boltzmann/HardSphere/Section5InitialGainPaperHistoryGeometricReadback.lean#L72)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainPaperHistoryGeometricReadback.ae_fullSourcePaperHistory_geometric_integral_majorant` — [source](../Boltzmann/HardSphere/Section5InitialGainPaperHistoryGeometricReadback.lean#L132)
+
+## Section5InitialGainRecursiveSource.lean
+
+Source SHA-256: `3efe072d4a26d7e4cb5db3b50a79579024e2a63bae7342d1610929f31b266501`.
+
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.Tree` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L26)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.RealizesFirst` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L34)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.SourceChoice` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L41)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.tree_finite` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L45)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.sourceChoice_finite` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L58)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.rootsAt` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L73)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.rootsAt_terminal` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L82)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.pieceAt` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L91)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.sequence` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L164)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.forest` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L172)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.forest_realizes` — [source](../Boltzmann/HardSphere/Section5InitialGainRecursiveSource.lean#L177)
+
+## Section5InitialGainSourceDecoration.lean
+
+Source SHA-256: `0152170b990b00269bd49a4c811d58f9e720958d79387c587fba78da8846b03b`.
+
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.initialGain` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L38)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.initialGain_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L43)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.initialGain_card` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L50)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.initialGain_support_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L55)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.decoratedCandidate` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L65)
+- `Boltzmann.HardSphere.Section5InitialGainRecursiveSource.decoratedCandidate_gain_factor` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceDecoration.lean#L70)
+
+## Section5InitialGainSourceFaithfulness.lean
+
+Source SHA-256: `b8a3697cfe327ee8657825543e7dd2db34fb23e5f92718aeaf7395ddd845ebd9`.
+
+- `Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness.coherent_piece_labels` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceFaithfulness.lean#L96)
+- `Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness.coherent_piece_eq` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceFaithfulness.lean#L134)
+- `Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness.sourceChoice_eq_of_readers` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceFaithfulness.lean#L238)
+- `Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness.sourceChoice_eq_of_coherent_and_initialRoots` — [source](../Boltzmann/HardSphere/Section5InitialGainSourceFaithfulness.lean#L247)
+
+## Section5InitialGainStructuralGeometricMajorant.lean
+
+Source SHA-256: `26777a6ca35222f7a9f833fc8e33b6115392a8edbe2522d52208b8919883bde2`.
+
+- `Boltzmann.HardSphere.Section5InitialGainStructuralGeometricMajorant.ae_root_initialGainStructuralBirthProduct_lintegral_le_absoluteQ` — [source](../Boltzmann/HardSphere/Section5InitialGainStructuralGeometricMajorant.lean#L41)
+
+## Section5InitialGainWholeSourceFaithfulness.lean
+
+Source SHA-256: `05b334af19c262b0859e513456d34f9e5e137a101c801c20b8a4ce1787288394`.
+
+- `Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness.coherent_and_initialRoots_of_decoratedIso` — [source](../Boltzmann/HardSphere/Section5InitialGainWholeSourceFaithfulness.lean#L196)
+- `Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness.sourceChoice_eq_of_decoratedIso` — [source](../Boltzmann/HardSphere/Section5InitialGainWholeSourceFaithfulness.lean#L213)
+
+## Section5NativeGeometricPrefixStep.lean
+
+Source SHA-256: `8cfd083e6d0de58a5ae8d6825c376d64f4a62db8b0533cb4ff78f0d2c5d71333`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5NativeGeometricPrefixStep.geometricUnsignedOperator_insert_step` — [source](../Boltzmann/HardSphere/Section5NativeGeometricPrefixStep.lean#L43)
+
+## InitialGainIsomorphismQuotient.lean
+
+Source SHA-256: `670df151ce4bf7b8ffbbbb59256a8eebbdb96e462bf29a2c26cfad0394bb3ccc`.
+
+- `Boltzmann.Molecule.InitialGainMoleculeIso.refl` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L23)
+- `Boltzmann.Molecule.InitialGainMoleculeIso.symm` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L34)
+- `Boltzmann.Molecule.InitialGainMoleculeIso.trans` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L48)
+- `Boltzmann.Molecule.InitialGainMoleculeEquivalent` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L64)
+- `Boltzmann.Molecule.initialGainMoleculeSetoid` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L68)
+- `Boltzmann.Molecule.InitialGainMoleculeClass` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L75)
+- `Boltzmann.Molecule.InitialGainExactFRootRepresentative` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L78)
+- `Boltzmann.Molecule.InitialGainExactFRootClass` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L84)
+- `Boltzmann.Molecule.InitialGainExactFErrorRootRepresentative` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L91)
+- `Boltzmann.Molecule.InitialGainExactFErrorRootClass` — [source](../Boltzmann/Molecule/InitialGainIsomorphismQuotient.lean#L97)
+
+## Section5ErrorSpliceTopClusters.lean
+
+Source SHA-256: `12e647bf3e4c33e5147b353ea7d70036938d0431e52870fc50a8866f4e4c65d4`.
+
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice.actualErrorTerminalSplice_topComponent_and_particleCaps` — [source](../Boltzmann/HardSphere/Section5ErrorSpliceTopClusters.lean#L2151)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice.actualErrorTerminalSplice_topErrorClause_and_retainedCaps` — [source](../Boltzmann/HardSphere/Section5ErrorSpliceTopClusters.lean#L2205)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice.actualErrorTerminalSplice_exactErrorRepresentativeBounded` — [source](../Boltzmann/HardSphere/Section5ErrorSpliceTopClusters.lean#L2249)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice.actualErrorTerminalSplice_initialGain_exactErrorRepresentativeBounded` — [source](../Boltzmann/HardSphere/Section5ErrorSpliceTopClusters.lean#L2475)
+
+## Section5StructuralSpliceInitialForestWeight.lean
+
+Source SHA-256: `c0c62cd99f23197f358a6b8de724d49a3e7d2439b17630f864d91e7a913c4106`.
+
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceWeight.structuralSplice_initialLinkFactor_eq_literalForestProduct` — [source](../Boltzmann/HardSphere/Section5StructuralSpliceInitialForestWeight.lean#L125)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceWeight.structuralSplice_initialLinkFactor_eq_firstPieceFactor` — [source](../Boltzmann/HardSphere/Section5StructuralSpliceInitialForestWeight.lean#L165)
+
+## ActualChapter5Family proved consumers
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.initialApproximation` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L45)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.factorL1` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L46)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.coherentL1` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.residualL1` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L50)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.residualZero` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.expansion` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.coherentWhole` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L64)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.firstErrorWhole` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L72)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.laterErrorWhole` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L79)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.errors` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L87)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.secondErrorBound` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L94)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.residualIteration` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L102)

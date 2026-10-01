@@ -515,3 +515,71 @@ theorem ae_originalPaperOperator_attached_geometric_bounds
 
 end
 end Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
+
+namespace Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
+open Classical Boltzmann.Molecule
+open Section5FirstPieceInitialForestAttachment
+noncomputable section
+
+private theorem linkedChain_clusters {source target : MoleculeData}
+    (deletion : AllODeletion source target)
+    (labels : LineLabeling source.incidence ℕ)
+    (low : source.layers.bounds.ellLo = 1) (high : source.layers.bounds.ellHi = 1)
+    (empty : source.incidence.linkCount = 0)
+    {H0 : Finset ℕ} (forest : Equation571InitialForestSummand H0)
+    (included : H0 ⊆ labels.labelSet) :
+    definition57AllODeletionClusterEquiv
+        (linkedChain deletion labels low high empty forest included) =
+      definition57AllODeletionClusterEquiv deletion := by
+  induction deletion with
+  | done => rfl
+  | step first rest ih =>
+    exact congrArg (first.deletedClusterEquiv.trans ·) (ih _ _ _ _ _)
+
+private theorem linkedChain_edges {source target : MoleculeData}
+    (deletion : AllODeletion source target)
+    (labels : LineLabeling source.incidence ℕ)
+    (low : source.layers.bounds.ellLo = 1) (high : source.layers.bounds.ellHi = 1)
+    (empty : source.incidence.linkCount = 0)
+    {H0 : Finset ℕ} (forest : Equation571InitialForestSummand H0)
+    (included : H0 ⊆ labels.labelSet) :
+    definition57AllODeletionEdgeMap
+        (linkedChain deletion labels low high empty forest included) =
+      definition57AllODeletionEdgeMap deletion := by
+  induction deletion with
+  | done => rfl
+  | step first rest ih =>
+    exact congrArg (fun map => fun edge => map (first.edgeMap edge)) (ih _ _ _ _ _)
+
+variable (M : Definition57OneLayerMolecule 1) {H0 : Finset ℕ}
+  (forest : Equation571InitialForestSummand H0)
+  (included : H0 ⊆ M.molecule.labels.labelSet)
+  (noLinks : M.molecule.data.incidence.linkCount = 0)
+
+/-- Synchronous initial-link attachment retains the supplied deletion's
+literal particle-line map. The canonical BODY reader consumes this identity. -/
+theorem attachedDeleted_lineEquiv (deleted : AllODeletedCMolecule M.molecule.data) :
+    (attachedDeleted M forest included noLinks deleted).deletion.lineEquiv =
+      deleted.deletion.lineEquiv :=
+  linkedChain_lines deleted.deletion M.molecule.labels M.lowestLayer_eq
+    M.highestLayer_eq noLinks forest included
+
+/-- Synchronous initial-link attachment retains the supplied deletion's
+literal C-cluster map. No isomorphism on initial links is asserted. -/
+theorem attachedDeleted_clusterEquiv (deleted : AllODeletedCMolecule M.molecule.data) :
+    definition57AllODeletionClusterEquiv
+        (attachedDeleted M forest included noLinks deleted).deletion =
+      definition57AllODeletionClusterEquiv deleted.deletion :=
+  linkedChain_clusters deleted.deletion M.molecule.labels M.lowestLayer_eq
+    M.highestLayer_eq noLinks forest included
+
+/-- The edge reader used by ordered contact is the original deletion map. -/
+theorem attachedDeleted_edgeMap (deleted : AllODeletedCMolecule M.molecule.data) :
+    definition57AllODeletionEdgeMap
+        (attachedDeleted M forest included noLinks deleted).deletion =
+      definition57AllODeletionEdgeMap deleted.deletion :=
+  linkedChain_edges deleted.deletion M.molecule.labels M.lowestLayer_eq
+    M.highestLayer_eq noLinks forest included
+
+end
+end Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics

@@ -464,3 +464,18 @@ theorem full_nativeCut_sourcePiece_dataIso
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalCut
+
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalCut
+open Boltzmann.Molecule
+
+/-- Full actual pieces give the full original structural candidate used by
+the gain-preserving error target. This is the existing edge-slot proof. -/
+theorem full_structuralCandidate_isFull
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence : Section15StructuralSequence parameters ell H)
+    (full : ∀ piece, (sequence.pieces piece).1.data.IsFull) :
+    (equation588CandidateMoleculeData sequence).IsFull :=
+  candidate_full sequence full
+
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalCut

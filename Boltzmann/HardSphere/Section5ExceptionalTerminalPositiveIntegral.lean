@@ -283,3 +283,41 @@ theorem geometricSourcePiece_literalForest_positive_majorant
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral
+
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral
+open Boltzmann.Molecule MeasureTheory
+open Section5GeometricOperatorProduct Definition322323GeometricDynamicsIntegral
+open scoped NNReal ENNReal
+noncomputable section
+
+/-- The existing structural root majorant, before specializing its input
+to a forest. This is the identical proven bound for the actual exceptional
+terminal and retains one root conull set before every nonnegative input. -/
+theorem ae_root_structuralGeometricOperatorProduct_lintegral_le_whole
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence : Section15StructuralSequence parameters ell H)
+    (full : ∀ piece, (sequence.pieces piece).1.data.IsFull)
+    (globalDeleted : AllODeletedCMolecule (equation588CandidateMoleculeData sequence))
+    (deleted : ∀ piece, AllODeletedCMolecule (sequence.pieces piece).1.data)
+    (labels : NormalizedLineLabeling (equation588CandidateMoleculeData sequence).incidence)
+    (pieceLabels : ∀ piece, NormalizedLineLabeling (sequence.pieces piece).1.data.incidence)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth) :
+    let source := equation588CandidateMoleculeData sequence
+    ∀ᵐ root : MoleculeRootConfiguration d source ∂volume,
+      ∀ density : Configuration d source.incidence.lineCount → ℝ,
+        (∀ initial, 0 ≤ density initial) →
+        ENNReal.ofReal (associatedIntegralEpsilonFactor d source epsilon) *
+          (∫⁻ nonroot : MoleculeNonrootConfiguration d source, ENNReal.ofReal
+            (operatorProduct sequence
+              deleted labels pieceLabels hd positive tau density
+              (assembleMoleculeConfiguration labels (root, nonroot)))) ≤
+        ENNReal.ofReal (associatedIntegralEpsilonFactor d source epsilon) *
+          (∫⁻ nonroot : MoleculeNonrootConfiguration d source, ENNReal.ofReal
+            (geometricUnsignedOperator globalDeleted labels hd positive tau
+              (fun initial => density (equation593InitialShearMeasurableEquiv labels (tau.1 : ℝ) initial))
+              (assembleMoleculeConfiguration labels (root, nonroot)))) :=
+  root_operator_bound sequence full globalDeleted deleted labels pieceLabels hd positive tau
+
+end
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral

@@ -583,3 +583,37 @@ theorem ae_abs_actualNextLayerRawCumulant_le_fullSourcePaperChoiceSum_of_bounded
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum
+
+open MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open scoped BigOperators
+noncomputable section
+
+/-- The existing genuine finite-prior PAPER comparison, shared by the
+corrected first source and its later recursive full-source sums. -/
+theorem ae_markedPaperStep_le_finite_sum
+    {d N ell : ℕ} {caps : Definition57Parameters} {Q : Finset ℕ}
+    (marked : Definition514MarkedExactFAtRoot caps ell Q)
+    (deleted : AllODeletedCMolecule marked.molecule.1.data)
+    (bounds : ∀ line, marked.molecule.1.labels line ∈ Finset.Icc 1 N)
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (factor : PhasePoint d → ℝ) (factorNonnegative : ∀ point, 0 ≤ factor point)
+    {I : Type*} [Fintype I] (capPositive : 1 ≤ caps.Lambda)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (factorL1 : Integrable factor)
+    (prior : Definition514MarkedLabelConfiguration d marked → ℝ)
+    (priorNonnegative : ∀ previous, 0 ≤ prior previous)
+    (family : I → Definition514MarkedLabelConfiguration d marked → ℝ)
+    (eachL1 : ∀ i, Integrable (family i))
+    (eachNonnegative : ∀ i previous, 0 ≤ family i previous)
+    (bounded : ∀ᵐ previous ∂volume, prior previous ≤ ∑ i, family i previous) :
+    ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
+      (∫ nonroot, markedPaperStepKernel marked deleted bounds hd positive tau factor prior root nonroot) ≤
+        ∑ i, ∫ nonroot,
+          markedPaperStepKernel marked deleted bounds hd positive tau factor (family i) root nonroot :=
+  ae_step_le_sum marked deleted bounds hd positive tau factor factorNonnegative
+    capPositive f0 finite factorL1 prior priorNonnegative family eachL1 eachNonnegative bounded
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullSourcePaperSum

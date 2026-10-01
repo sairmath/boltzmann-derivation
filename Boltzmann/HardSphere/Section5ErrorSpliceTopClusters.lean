@@ -1,3 +1,4 @@
+import Boltzmann.HardSphere.Section5InitialGainStructuralGluing
 import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
 import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
 import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
@@ -2353,6 +2354,235 @@ theorem actualErrorTerminalSplice_exactErrorRepresentativeBounded
       exact ⟨equation588CandidatePieceLayer previous,
         equation588Candidate_definition320ClauseDAbove_piece sequence previous next
           (by dsimp [previous]; omega) (lowerDescent next before)⟩
+
+end
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice
+
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice
+open Classical Boltzmann.Molecule
+noncomputable section
+variable {parameters : Proposition325Parameters}
+  {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+
+section InitialGainBottom
+variable (sequence : Section15StructuralSequence parameters ell H)
+  (firstGain : InitialGainSet (sequence.pieces (equation588FirstPositiveLayer ell)).1.data)
+  (firstSupport : firstGain.supportLabelSet (sequence.pieces (equation588FirstPositiveLayer ell)).1 =
+    sequence.roots (equation588ZeroRootIndex ell))
+
+include firstSupport in
+private theorem structural_initialGain_lineSupported
+    (line : (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence.Line)
+    (member : line ∈ (sequence.pieces (equation588FirstPositiveLayer ell)).1.labels.linesLabeledBy
+      (sequence.roots (equation588ZeroRootIndex ell))) :
+    firstGain.LineHasInitialSupport
+      (sequence.pieces (equation588FirstPositiveLayer ell)).1.wellFormed line := by
+  let M := (sequence.pieces (equation588FirstPositiveLayer ell)).1
+  have labelMember : M.labels line ∈ firstGain.supportLabelSet M := by
+    rw [firstSupport]
+    exact (M.labels.mem_linesLabeledBy _ line).mp member
+  rcases Finset.mem_union.mp labelMember with linked | gained
+  · left
+    obtain ⟨other, incident, same⟩ := (mem_initialLinkLabelSet M _).mp linked
+    have equal : other = line := M.labels.injective same
+    exact equal ▸ incident
+  · right
+    obtain ⟨edge, selected, same⟩ := Finset.mem_image.mp gained
+    have equal : M.data.incidence.lineOfEdge edge.1 = line := M.labels.injective same
+    change M.wellFormed.lineEndWellFormed.bottomEndOf line ∈ firstGain.ends
+    rw [← equal, M.wellFormed.lineEndWellFormed.bottomEndOf_lineOfEdge]
+    exact selected
+
+include firstSupport in
+private theorem structural_initialGain_candidateSupported
+    (line : (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence.Line)
+    (member : line ∈ (sequence.pieces (equation588FirstPositiveLayer ell)).1.labels.linesLabeledBy
+      (sequence.roots (equation588ZeroRootIndex ell))) :
+    (structuralCandidateInitialGainSet sequence firstGain).LineHasInitialSupport
+      (equation588CandidateMoleculeData_wellFormed sequence)
+      (equation588PieceLineToCandidateRaw sequence (equation588FirstPositiveLayer ell) line) := by
+  let source := (sequence.pieces (equation588FirstPositiveLayer ell)).1
+  let target := equation588CandidateMoleculeData_wellFormed sequence
+  rcases structural_initialGain_lineSupported sequence firstGain firstSupport line member with linked | gained
+  · exact Or.inl ((equation588Candidate_lineHasInitialLink_iff sequence line).2 linked)
+  · right
+    have equal : equation588FirstPieceBottomEndToCandidateRaw sequence
+        (source.wellFormed.lineEndWellFormed.bottomEndOf line) =
+        target.lineEndWellFormed.bottomEndOf
+          (equation588PieceLineToCandidateRaw sequence (equation588FirstPositiveLayer ell) line) := by
+      apply target.lineEndWellFormed.lineEquivBottomEnd.symm.injective
+      change (equation588CandidateRawIncidence sequence).lineOfEdge
+        (equation588FirstPieceBottomEndToCandidateRaw sequence
+          (source.wellFormed.lineEndWellFormed.bottomEndOf line)).1 = _
+      rw [equation588FirstPieceBottomEndToCandidateRaw_lineOfEdge,
+        source.wellFormed.lineEndWellFormed.lineOfEdge_bottomEndOf]
+      exact (target.lineEndWellFormed.lineOfEdge_bottomEndOf _).symm
+    exact Finset.mem_map.mpr ⟨source.wellFormed.lineEndWellFormed.bottomEndOf line, gained, equal⟩
+
+include firstSupport in
+private theorem structural_initialGain_clauseDBottom
+    (firstDescent : Definition514RootDescendsIntoLabels
+      (sequence.pieces (equation588FirstPositiveLayer ell)).1
+      (sequence.roots (equation588ZeroRootIndex ell))) :
+    (structuralCandidateInitialGainSet sequence firstGain).Definition320ClauseDBottom
+      (equation588CandidateMoleculeData_wellFormed sequence) := by
+  let first := equation588FirstPositiveLayer ell
+  intro candidateLine hcandidateLine
+  let sourceRoot := (equation588RootLineEquivCandidateLinesCrossingAt
+    sequence first).symm ⟨candidateLine, hcandidateLine⟩
+  have hsourceName : equation588PieceLineToCandidateRaw sequence first sourceRoot.1 =
+      candidateLine := congrArg Subtype.val
+    ((equation588RootLineEquivCandidateLinesCrossingAt
+      sequence first).apply_symm_apply ⟨candidateLine, hcandidateLine⟩)
+  have hdescends := (definition514RootDescendsInto_iff_remark515 _ _).mp
+    firstDescent.2
+  have hsourceRoot : sourceRoot.1 ∈ (sequence.pieces first).1.data.layers.rootLines :=
+    ((sequence.pieces first).1.data.layers.mem_rootLines sourceRoot.1).2 sourceRoot.2
+  rcases hdescends sourceRoot.1 hsourceRoot with hother | hlinked | hself
+  · rcases hother with ⟨otherRoot, hotherRoot, hne, hconnected⟩
+    left
+    refine ⟨equation588PieceLineToCandidateRaw sequence first otherRoot, ?_, ?_, ?_⟩
+    · exact (equation588RootLineEquivCandidateLinesCrossingAt sequence first
+        ⟨otherRoot, ((sequence.pieces first).1.data.layers.mem_rootLines
+          otherRoot).1 hotherRoot⟩).2
+    · rw [← hsourceName]
+      exact fun heq => hne
+        (equation588PieceLineToCandidateRaw_injective sequence first heq)
+    · rw [← hsourceName]
+      apply (equation588LinesConnectedVia_iff
+        sequence first sourceRoot.1 otherRoot).2
+      rwa [definition57320_atomsAt_top_eq_atomFinset
+        (equation588Piece_singleLayerAt sequence first)]
+  · rcases hlinked with ⟨linkedLine, hlinkedLine, hconnected⟩
+    right
+    left
+    refine ⟨equation588PieceLineToCandidateRaw sequence first linkedLine, ?_, ?_⟩
+    · exact structural_initialGain_candidateSupported sequence firstGain firstSupport linkedLine hlinkedLine
+    · rw [← hsourceName]
+      apply (equation588LinesConnectedVia_iff
+        sequence first sourceRoot.1 linkedLine).2
+      rwa [definition57320_atomsAt_top_eq_atomFinset
+        (equation588Piece_singleLayerAt sequence first)]
+  · right
+    right
+    rw [← hsourceName]
+    exact structural_initialGain_candidateSupported sequence firstGain firstSupport sourceRoot.1 hself
+
+end InitialGainBottom
+
+/-- The actual error splice retains the original top and lower clauses,
+using precisely the full initial link-or-gain support of the first piece. -/
+theorem actualErrorTerminalSplice_initialGain_exactErrorRepresentativeBounded
+    (roots : CumulantLayerIndex ell.1 → Finset ℕ)
+    (terminalRoot : roots (section15StructuralTerminalIndex ell.1) = H)
+    (lower : ∀ (k : PositiveCumulantLayerIndex ell.1), k.1 < ell.1 →
+      Definition57ExactFAtRoot
+        (parameters.definition57ParametersAt (equation587AmbientPositiveLayer ell k))
+        k.1 (roots (equation587CurrentRootIndex k)))
+    (lowerDescends : ∀ (k : PositiveCumulantLayerIndex ell.1) (before : k.1 < ell.1),
+      Definition514RootDescendsIntoLabels (lower k before).1
+        (roots (equation587PreviousRootIndex k)))
+    (terminal : LabeledMolecule)
+    (member : Definition57ExactIsFErrorRepresentativeAtRoot
+      (parameters.definition57ParametersAt ell) ell.1 H terminal)
+    (terminalPrevious : roots (equation587PreviousRootIndex
+      (equation587TerminalPositiveLayer ell)) ⊆ terminal.labels.labelSet)
+    (rootBound : H.card ≤ parameters.A ell.1) :
+    let sequence := section15ExceptionalSequence ell H roots terminalRoot lower lowerDescends
+      terminal member.1.2.1 member.1.2.2.1 terminalPrevious
+    (∀ (k : PositiveCumulantLayerIndex ell.1), k.1 < ell.1 →
+      (roots (equation587CurrentRootIndex k)).card ≤ parameters.A k.1) →
+    (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.BottomInitialLinkGraphIsForest
+      (sequence.pieces (equation588FirstPositiveLayer ell)).1.wellFormed →
+    ∀ firstGain : InitialGainSet (sequence.pieces (equation588FirstPositiveLayer ell)).1.data,
+    firstGain.supportLabelSet (sequence.pieces (equation588FirstPositiveLayer ell)).1 =
+      roots (equation588ZeroRootIndex ell) →
+    (structuralCandidateInitialGainMolecule sequence firstGain).ExactIsFErrorRepresentativeBounded
+      (parameters.fParameters ell) := by
+  dsimp only
+  let sequence := section15ExceptionalSequence ell H roots terminalRoot lower lowerDescends
+    terminal member.1.2.1 member.1.2.2.1 terminalPrevious
+  intro lowerRootCaps firstForest firstGain firstSupport
+  have lowerMember (piece : PositiveCumulantLayerIndex ell.1) (before : piece.1 < ell.1) :=
+    section15ExceptionalSequence_lower_regular ell H roots terminalRoot lower lowerDescends
+      terminal member.1.2.1 member.1.2.2.1 terminalPrevious piece before
+  have lowerDescent (piece : PositiveCumulantLayerIndex ell.1) (before : piece.1 < ell.1) :=
+    section15ExceptionalSequence_lower_descends ell H roots terminalRoot lower lowerDescends
+      terminal member.1.2.1 member.1.2.2.1 terminalPrevious piece before
+  have terminalMember : Definition57ExactIsFErrorRepresentativeAtRoot
+      (parameters.definition57ParametersAt ell) ell.1 H
+      (sequence.pieces (equation587TerminalPositiveLayer ell)).1 := by
+    simpa only [sequence, section15ExceptionalSequence_piece_terminal] using member
+  have sourceB (piece : PositiveCumulantLayerIndex ell.1) :
+      (sequence.pieces piece).1.data.Definition320ClauseBAt
+        (sequence.pieces piece).1.wellFormed (sequence.pieces piece).1.data.layers.bounds.top := by
+    apply (definition57320ComponentsContainRoot_iff_clauseB (sequence.piece_singleLayer piece)).mp
+    by_cases before : piece.1 < ell.1
+    · exact (lowerMember piece before).1.2.2.2.1
+    · have same : piece = equation587TerminalPositiveLayer ell := by
+        apply Subtype.ext
+        have upper := (Finset.mem_Icc.mp piece.2).2
+        change piece.1 = ell.1
+        omega
+      subst piece
+      exact terminalMember.1.2.2.2.1
+  have sourceForest (piece : PositiveCumulantLayerIndex ell.1) :
+      (sequence.pieces piece).1.data.ExactLayerClusterGraphIsForest
+        (sequence.pieces piece).1.wellFormed (sequence.pieces piece).1.data.layers.bounds.top := by
+    apply (definition57320ClusterGraphForest_iff (sequence.piece_singleLayer piece)).mp
+    by_cases before : piece.1 < ell.1
+    · exact (lowerMember piece before).1.2.2.2.2.2
+    · have same : piece = equation587TerminalPositiveLayer ell := by
+        apply Subtype.ext
+        have upper := (Finset.mem_Icc.mp piece.2).2
+        change piece.1 = ell.1
+        omega
+      subst piece
+      exact terminalMember.1.2.2.2.2.2
+  obtain ⟨top, retainedCaps⟩ := actualErrorTerminalSplice_topErrorClause_and_retainedCaps
+    roots terminalRoot lower lowerDescends terminal member terminalPrevious rootBound
+  refine ⟨⟨rfl, rfl, ?_, ?_, top, ?_, ⟨?_, ?_⟩, ?_⟩, retainedCaps⟩
+  · exact equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan sequence
+  · intro layer before
+    let piece : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
+    exact structural_regular_piece_clauseA sequence piece (lowerMember piece before)
+      (lowerRootCaps piece before)
+  · intro layer
+    let piece : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
+    exact equation588Candidate_definition320ClauseBAt_piece sequence piece (sourceB piece)
+  · intro layer
+    let piece : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
+    exact (equation588ExactLayerClusterGraphForest_iff sequence piece).mp (sourceForest piece)
+  · exact (equation588BottomInitialLinkGraphIsForest_iff sequence).mp firstForest
+  · change ∀ layer : AtomLayer (equation588CandidateMoleculeData sequence).layers.bounds,
+      layer.1 < (parameters.fParameters ell).ell →
+        (structuralCandidateInitialGainSet sequence firstGain).Definition320ClauseDAt
+          (equation588CandidateMoleculeData_wellFormed sequence) layer
+    intro layer before
+    by_cases isBottom : layer = (equation588CandidateMoleculeData sequence).layers.bounds.bottom
+    · subst layer
+      unfold InitialGainSet.Definition320ClauseDAt
+      rw [if_pos rfl]
+      exact structural_initialGain_clauseDBottom sequence firstGain firstSupport
+        (lowerDescent (equation588FirstPositiveLayer ell) before)
+    · unfold InitialGainSet.Definition320ClauseDAt
+      rw [if_neg isBottom]
+      let next : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
+      have nextLower : 1 < next.1 := by
+        have lowerBound := (Finset.mem_Icc.mp next.2).1
+        have different : next.1 ≠ 1 := by
+          intro same
+          apply isBottom
+          exact Subtype.ext same
+        omega
+      let previous : PositiveCumulantLayerIndex ell.1 :=
+        ⟨next.1 - 1, Finset.mem_Icc.mpr ⟨by omega, by
+          have upper := (Finset.mem_Icc.mp next.2).2
+          omega⟩⟩
+      exact ⟨equation588CandidatePieceLayer previous,
+        equation588Candidate_definition320ClauseDAbove_piece sequence previous next
+          (by dsimp [previous]; omega) (lowerDescent next before)⟩
+
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice

@@ -313,3 +313,60 @@ theorem fixedErrorTerminal_prefixChoice_eq
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness
+
+/-! The corrected initial leaf has the same actual regular piece sequence.
+Expose only the existing sequence-level error append and its literal readers
+for the corrected prefix PAPER/whole-source consumer. -/
+namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness
+open Classical Boltzmann.Molecule
+noncomputable section
+
+variable {parameters : Proposition325Parameters}
+  {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+  (two : 2 ≤ ell.1) (terminal : LabeledMolecule)
+  (member : Definition57ExactIsFErrorRepresentativeAtRoot
+    (parameters.definition57ParametersAt ell) ell.1 H terminal)
+  {previous : Finset ℕ} (included : previous ⊆ terminal.labels.labelSet)
+  (priorSequence : Equation587ExactRegularRepresentativeSequence parameters (previousLayer two) previous)
+
+/-- Append the same original exceptional terminal to the actual regular
+piece sequence. This is the old append construction before its leaf choice. -/
+def appendErrorTerminalOfSequence : Section15StructuralSequence parameters ell H :=
+  section15ExceptionalSequence ell H (extendedRoots priorSequence H)
+    (extendedRoots_top priorSequence H) (extendedLower priorSequence H) (extendedLower_descends priorSequence H)
+    terminal member.1.2.1 member.1.2.2.1
+    (by rw [extendedRoots_beforeTop priorSequence H]; exact included)
+
+/-- Every actual lower piece is unchanged by the error append. -/
+theorem appendErrorTerminalOfSequence_lower
+    (piece : PositiveCumulantLayerIndex (ell.1 - 1)) :
+    ((appendErrorTerminalOfSequence two terminal member included priorSequence).pieces
+      ⟨piece.1, Finset.mem_Icc.mpr
+        ⟨(Finset.mem_Icc.mp piece.2).1, (Finset.mem_Icc.mp piece.2).2.trans (Nat.sub_le _ _)⟩⟩).1 =
+      (priorSequence.pieces piece).1 := by
+  change ((appendErrorTerminalOfSequence two terminal member included priorSequence).pieces
+    (includePiece (ell := ell) piece)).1 = _
+  rw [appendErrorTerminalOfSequence, section15ExceptionalSequence_piece_lower
+    _ _ _ _ _ _ _ _ _ _ _ (includePiece_before piece)]
+  rfl
+
+/-- The top remains the same exceptional molecule, with no regular casting. -/
+theorem appendErrorTerminalOfSequence_top :
+    ((appendErrorTerminalOfSequence two terminal member included priorSequence).pieces
+      (equation587TerminalPositiveLayer ell)).1 = terminal :=
+  section15ExceptionalSequence_piece_terminal ell H (extendedRoots priorSequence H)
+    (extendedRoots_top priorSequence H) (extendedLower priorSequence H) (extendedLower_descends priorSequence H)
+    terminal member.1.2.1 member.1.2.2.1
+    (by rw [extendedRoots_beforeTop priorSequence H]; exact included)
+
+/-- All lower root sets, including the complete zero-layer support, are the
+original sets of the actual regular prefix. -/
+theorem appendErrorTerminalOfSequence_roots
+    (index : CumulantLayerIndex ell.1) (lower : index.1 ≤ ell.1 - 1) :
+    (appendErrorTerminalOfSequence two terminal member included priorSequence).roots index =
+      priorSequence.roots ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩ := by
+  change extendedRoots priorSequence H index = _
+  exact dif_pos lower
+
+end
+end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness

@@ -375,3 +375,38 @@ end ActualSource
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback
+open Classical MeasureTheory Boltzmann.Molecule
+open Definition317ActualGeometricDynamics Definition322323GeometricDynamicsIntegral
+open scoped NNReal
+noncomputable section
+variable {R : Type*} [MeasureSpace R] [SigmaFinite (volume : Measure R)]
+  {d N layer : ℕ} {caps : Definition57Parameters} {Q : Finset ℕ}
+  (marked : Definition514MarkedExactFAtRoot caps layer Q)
+  (deleted : AllODeletedCMolecule marked.molecule.1.data)
+  (bounds : ∀ line, marked.molecule.1.labels line ∈ Finset.Icc 1 N)
+  (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+
+/-- Reuse the original joint-history comparison on the corrected actual
+initial gain input. The same native null-image and root chart proof applies. -/
+theorem ae_markedPaperHistory_geometric_comparison
+    (factor : PhasePoint d → ℝ) (factorNonnegative : ∀ point, 0 ≤ factor point)
+    (paper geometric : Definition514MarkedLabelConfiguration d marked × R → ℝ)
+    (previous : ∀ᵐ input ∂volume, 0 ≤ paper input ∧ paper input ≤ geometric input) :
+    ∀ᵐ output : Definition514RootLabelConfiguration d Q ×
+        (MoleculeNonrootConfiguration d marked.molecule.1.data × R)
+      ∂((volume : Measure (Definition514RootLabelConfiguration d Q)).prod
+        ((volume : Measure (MoleculeNonrootConfiguration d marked.molecule.1.data)).prod
+          (volume : Measure R))),
+      let value := markedPaperStepKernel marked deleted bounds hd positive tau factor
+        (fun root => paper (root, output.2.2)) output.1 output.2.1
+      0 ≤ value ∧ value ≤ associatedIntegralEpsilonFactor d marked.molecule.1.data epsilon *
+        geometricUnsignedOperator deleted Identity.equivFin hd positive tau
+          (definition514MarkedEquation542Input d marked factor (fun root => geometric (root, output.2.2)))
+          (assembleMoleculeConfiguration Identity.equivFin
+            (definition514RootConfigurationOfLabels d marked output.1, output.2.1)) :=
+  marked_history_comparison marked deleted bounds hd positive tau
+    factor factorNonnegative paper geometric previous
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5FullSourcePaperHistoryGeometricReadback
