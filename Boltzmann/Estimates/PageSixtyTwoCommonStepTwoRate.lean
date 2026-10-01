@@ -13,12 +13,14 @@ equation (6.4) in Proposition 6.2 on printed page 61 bounds the first error.
 Step 2 on printed page 62 iterates those inputs and then calls the resulting
 finite layer sum negligible without printing the quantitative
 `tau`--`epsilon` threshold.  This module exposes that missing scalar comparison
-as a premise over `MainEstimateCommonContext`; it does not construct it.
+on the original `Proposition325Parameters`; it does not construct it.
+The common-context declarations retain their statements as compatibility
+readers, without reconstructing a context or any error-family data.
 
 The exact positive-layer carrier is `Finset.Icc 1 ell`, because the zero-layer
 error is already zero.  Each `k`-summand contains exactly
 `tau^(Lambda_k / 10)` and the future-layer product over
-`Finset.Icc (k + 1) ell`.  Every product uses `commonLayerFactor`, retaining
+`Finset.Icc (k + 1) ell`.  Every product retains
 the factor `2` in the equation-(3.19) exponent
 `-2(d-1) Lambda_j^2 A_j`.  The shorthand on printed page 62 omits that factor;
 no bridge to the stronger shorthand is asserted.
@@ -48,6 +50,72 @@ open scoped ENNReal BigOperators
 noncomputable section
 
 variable {d : ℕ}
+
+/-- The original parameter-only `k`-summand, including the factor `2`
+from equation (3.19) in every future-layer amplification. -/
+def parameterStepTwoLayerSummand
+    (d : ℕ) (parameters : Proposition325Parameters) (ell k : ℕ) : ℝ≥0∞ :=
+  ENNReal.ofReal
+      (((parameters.tau.1 : NNReal) : ℝ) ^
+        ((parameters.Lambda k : ℝ) / 10)) *
+    ∏ j ∈ Finset.Icc (k + 1) ell,
+      ENNReal.ofReal (parameters.epsilon ^
+        (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 * parameters.A j : ℕ) : ℤ)))
+
+/-- The same finite positive-layer budget without a representation payload. -/
+def parameterStepTwoLayerBudget
+    (d : ℕ) (parameters : Proposition325Parameters) (ell : ℕ) : ℝ≥0∞ :=
+  ∑ k ∈ Finset.Icc 1 ell, parameterStepTwoLayerSummand d parameters ell k
+
+/-- The original-parameter Step-2 scalar closure at exponent `rho`. -/
+def ParameterStepTwoClosureAtRate
+    (d : ℕ) (parameters : Proposition325Parameters) (ell : ℕ) (rho : ℝ) : Prop :=
+  parameterStepTwoLayerBudget d parameters ell ≤
+    ENNReal.ofReal (parameters.epsilon ^ rho)
+
+/-- The per-layer scalar threshold on the same positive-layer carrier. -/
+def ParameterStepTwoPointwiseThresholdAtRate
+    (d : ℕ) (parameters : Proposition325Parameters) (ell : ℕ) (rho : ℝ) : Prop :=
+  ∀ k ∈ Finset.Icc 1 ell,
+    parameterStepTwoLayerSummand d parameters ell k ≤
+      ENNReal.ofReal (parameters.epsilon ^ rho) / (ell : ℝ≥0∞)
+
+/-- A pointwise threshold closes the full original-parameter finite sum. -/
+theorem parameterStepTwoClosureAtRate_of_pointwiseThreshold
+    {parameters : Proposition325Parameters} {ell : ℕ} {rho : ℝ}
+    (hell : 1 ≤ ell)
+    (hthreshold : ParameterStepTwoPointwiseThresholdAtRate d parameters ell rho) :
+    ParameterStepTwoClosureAtRate d parameters ell rho := by
+  unfold ParameterStepTwoClosureAtRate parameterStepTwoLayerBudget
+  calc
+    (∑ k ∈ Finset.Icc 1 ell, parameterStepTwoLayerSummand d parameters ell k) ≤
+        ∑ _k ∈ Finset.Icc 1 ell,
+          ENNReal.ofReal (parameters.epsilon ^ rho) / (ell : ℝ≥0∞) :=
+      Finset.sum_le_sum hthreshold
+    _ = (ell : ℝ≥0∞) *
+          (ENNReal.ofReal (parameters.epsilon ^ rho) / (ell : ℝ≥0∞)) := by
+      rw [Finset.sum_const, nsmul_eq_mul]
+      simp [Nat.card_Icc]
+    _ = ENNReal.ofReal (parameters.epsilon ^ rho) := by
+      exact ENNReal.mul_div_cancel
+        (by exact_mod_cast (Nat.ne_of_gt hell)) (ENNReal.natCast_ne_top ell)
+
+private theorem parameterStepTwoLayerBudget_le_epsilonPower_of_uniform
+    {parameters : Proposition325Parameters} {ell : ℕ} {B : ℝ≥0∞} {rho : ℝ}
+    (hterm : ∀ k ∈ Finset.Icc 1 ell,
+      parameterStepTwoLayerSummand d parameters ell k ≤ B)
+    (habsorb : (ell : ℝ≥0∞) * B ≤
+      ENNReal.ofReal (parameters.epsilon ^ rho)) :
+    ParameterStepTwoClosureAtRate d parameters ell rho := by
+  unfold ParameterStepTwoClosureAtRate parameterStepTwoLayerBudget
+  calc
+    (∑ k ∈ Finset.Icc 1 ell, parameterStepTwoLayerSummand d parameters ell k) ≤
+        ∑ _k ∈ Finset.Icc 1 ell, B :=
+      Finset.sum_le_sum hterm
+    _ = (ell : ℝ≥0∞) * B := by
+      rw [Finset.sum_const, nsmul_eq_mul]
+      simp [Nat.card_Icc]
+    _ ≤ ENNReal.ofReal (parameters.epsilon ^ rho) := habsorb
 
 /-- The exact common-context `k`-summand in the proved equation-(3.19)
 iteration. -/
@@ -82,19 +150,8 @@ theorem commonStepTwoClosureAtRate_of_pointwiseThreshold
     (hell : 1 ≤ ell)
     (hthreshold : CommonStepTwoPointwiseThresholdAtRate ctx ell rho) :
     CommonStepTwoClosureAtRate ctx ell rho := by
-  unfold CommonStepTwoClosureAtRate commonStepTwoLayerBudget
-  calc
-    (∑ k ∈ Finset.Icc 1 ell, commonStepTwoLayerSummand ctx ell k) ≤
-        ∑ _k ∈ Finset.Icc 1 ell,
-          ENNReal.ofReal (ctx.parameters.epsilon ^ rho) / (ell : ℝ≥0∞) :=
-      Finset.sum_le_sum hthreshold
-    _ = (ell : ℝ≥0∞) *
-          (ENNReal.ofReal (ctx.parameters.epsilon ^ rho) / (ell : ℝ≥0∞)) := by
-      rw [Finset.sum_const, nsmul_eq_mul]
-      simp [Nat.card_Icc]
-    _ = ENNReal.ofReal (ctx.parameters.epsilon ^ rho) := by
-      exact ENNReal.mul_div_cancel
-        (by exact_mod_cast (Nat.ne_of_gt hell)) (ENNReal.natCast_ne_top ell)
+  exact parameterStepTwoClosureAtRate_of_pointwiseThreshold
+    (d := d) (parameters := ctx.parameters) hell hthreshold
 
 /-- A uniform common summand bound plus one explicit absorption inequality
 closes the scalar Step-2 budget. -/
@@ -105,15 +162,8 @@ theorem commonStepTwoLayerBudget_le_epsilonPower_of_uniform
     (habsorb : (ell : ℝ≥0∞) * B ≤
       ENNReal.ofReal (ctx.parameters.epsilon ^ rho)) :
     CommonStepTwoClosureAtRate ctx ell rho := by
-  unfold CommonStepTwoClosureAtRate commonStepTwoLayerBudget
-  calc
-    (∑ k ∈ Finset.Icc 1 ell, commonStepTwoLayerSummand ctx ell k) ≤
-        ∑ _k ∈ Finset.Icc 1 ell, B :=
-      Finset.sum_le_sum hterm
-    _ = (ell : ℝ≥0∞) * B := by
-      rw [Finset.sum_const, nsmul_eq_mul]
-      simp [Nat.card_Icc]
-    _ ≤ ENNReal.ofReal (ctx.parameters.epsilon ^ rho) := habsorb
+  exact parameterStepTwoLayerBudget_le_epsilonPower_of_uniform
+    (d := d) (parameters := ctx.parameters) hterm habsorb
 
 /-- The neutral Step-2 estimate reaches the requested power from the explicit
 common scalar closure. -/

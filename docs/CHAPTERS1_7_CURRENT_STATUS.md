@@ -12,7 +12,7 @@ Updated 2026-09-30 from fixed author results and the coordinator's verified acce
 | 3 | Local translation and the author-approved layer correction are published. | Proposition 3.25's proof belongs to Chapters 4–5 and is not claimed from local translation alone. |
 | 4 | Actual proof route closed and published, including C990/C991 and the complete source-to-proof audit. | No new Chapter-4 construction is needed. Reuse the existing actual dynamics and initial-correlation estimates. |
 | 5 | The same actual family has the corrected initial gain startup, all positive-layer cumulant and first-error whole-Q bounds, genuine L1 and expansion, the original two-error inequality and finite-family residual iteration. | Construction within Chapter 5 is complete; final verification and publication are recorded separately. Chapter 6/7 rates remain downstream. |
-| 6 | The all-dimensional sqrt(d) L1 bridge and actual truncation Gaussian/clock supplier are proved. | Full actual epsilon remainder for 6.1, cumulant/error1 geometry for 6.2, and actual truncation gain/integral suppliers for 6.3. Numerical/localized bounds are not these complete suppliers. |
+| 6 | The actual truncation/zero-sector/residual consumers, actual integral consumers and corrected class counts (C1768/C1772/C1776) are published in main d1527fad6b67e76bb337849a79a82308b4b9856a. Actual integral grouping, regular/error scalar sums, the first-layer attained-source bridge and original-parameter Step 2 have scoped mathematical acceptance C1786/C1790/C1798/C1816. | These four later scoped batches are included in this integration; actual Proposition 6.1/6.3 suppliers and same-Q regular/error rates with final composition for Proposition 6.2. The actual residual consumer still requires genuine uniform positive-sector (6.4). |
 | 7 | Original regular/truncation counting infrastructure, actual computed replay measurability and raw transfer, and original error root-fiber enumeration are published. Error size, common geometry and the approved plus chain are published in C1216–18. Existing complete-code recovery now accepts the common geometry, with original truncation consumers checked; this refactor is published in C1219. | Sharp fixed-atom/rho error-family profile-code injection/count; the original geometric support and full Proposition-7.5 integral scope; remaining physical/analytic consumers. |
 
 ## Resolved source conventions
@@ -782,3 +782,13 @@ compilation or this status update.
 ## Actual common family with initial gains (2026-09-30)
 
 The [common-family batch](CHAPTER5_INITIAL_GAIN_ACTUAL_FAMILY.md) follows the accepted initial estimate and error interfaces. It preserves the original initial law, actual state, measurable factor, residual, errors and finite family norm. Its final producer uses one epsilon threshold at fixed dimension, layer count, recollision cap and spatial bound. The first exceptional layer reuses the genuine empty-forest target; later exceptional layers and all regular layers use their actual attained gain-preserving whole classes with coefficient one. The final constructor and every necessary dependency have passed scoped strict checks; the standard-axiom audit and fixed manifest accompany delivery. Final integration and QA remain separate. No Chapter 6/7 work starts before this Chapter 5 handoff is accepted. Independent source review subsequently accepted this fixed batch in C1759; fresh integration verification remains a separate recorded step.
+
+## Original-parameter page-62 Step 2
+
+The [parameter Step-2 increment](CHAPTER6_PARAMETER_STEP_TWO.md) reuses the
+existing finite scalar absorption proof directly on Proposition325Parameters
+and connects it to the actual terminal residual. The old common-context
+statements remain compatible; the original factor two and threshold order
+are preserved. The genuine uniform first-error input (6.4) remains upstream.
+This removes a representation dependency without asserting Chapter 6 closure.
+Chapter 5 is accepted and stays outside the active proof scope.

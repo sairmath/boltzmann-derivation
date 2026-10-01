@@ -17,7 +17,8 @@ parameter hierarchy (1.33), without printing the quantitative
 `tau`--`epsilon` comparison needed for a specified epsilon power.
 
 The logarithmic premise below is an exact sufficient boundary for one already
-fixed `MainEstimateCommonContext`.  It keeps the outer positive-layer carrier
+fixed `Proposition325Parameters`. The previous common-context theorems
+are compatibility corollaries with unchanged statements.  It keeps the outer positive-layer carrier
 `Finset.Icc 1 ell`, because Proposition 3.25(3) gives zero error at layer
 zero, and the future-layer carrier `Finset.Icc (k + 1) ell`.  Its source term
 is exactly `tau^(Lambda_k / 10)`.  Every future-layer contribution retains
@@ -26,8 +27,8 @@ the factor `2` from equation (3.19) in
 omits that factor, and no bridge to that stronger shorthand is asserted.
 
 The first public theorem exponentiates the supplied per-layer logarithmic
-comparison and proves the exact common pointwise threshold at the same
-`ell`, `rho`, and context epsilon.  The second only feeds that pointwise fact
+comparison and proves the exact parameter pointwise threshold at the same
+`ell`, `rho`, and epsilon.  The second only feeds that pointwise fact
 to the committed positive-layer sum theorem.  The quantifier dependencies
 `1 <= ell` and `forall k in Finset.Icc 1 ell` remain explicit.  Both results
 are all-dimensional and introduce no lattice-cover premise.
@@ -54,7 +55,7 @@ set_option warningAsError true
 
 namespace Boltzmann.Estimates
 
-open MeasureTheory
+open MeasureTheory Boltzmann.Molecule
 open scoped BigOperators ENNReal NNReal
 
 noncomputable section
@@ -73,6 +74,69 @@ private theorem exp_log_commonLayerFactor
   congr 2
   norm_num
 
+/-- Exponentiate the same per-layer logarithmic comparison using only
+its original parameter block. -/
+theorem parameterStepTwoPointwiseThresholdAtRate_of_log
+    {parameters : Proposition325Parameters} {ell : ℕ} {rho : ℝ}
+    (hell : 1 ≤ ell)
+    (hlog : ∀ k ∈ Finset.Icc 1 ell,
+      Real.log (ell : ℝ) +
+          Real.log (((parameters.tau.1 : NNReal) : ℝ)) *
+            ((parameters.Lambda k : ℝ) / 10) +
+          ∑ j ∈ Finset.Icc (k + 1) ell,
+            Real.log parameters.epsilon *
+              (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j : ℕ) : ℝ)) ≤
+        Real.log parameters.epsilon * rho) :
+    ParameterStepTwoPointwiseThresholdAtRate d parameters ell rho := by
+  intro k hk
+  unfold parameterStepTwoLayerSummand
+  apply (ENNReal.le_div_iff_mul_le
+    (Or.inl (by exact_mod_cast (Nat.ne_of_gt hell)))
+    (Or.inl (ENNReal.natCast_ne_top ell))).2
+  rw [← ENNReal.ofReal_prod_of_nonneg]
+  · rw [← ENNReal.ofReal_mul
+      (Real.rpow_nonneg
+        (show 0 ≤ (((parameters.tau.1 : NNReal) : ℝ)) by positivity) _)]
+    rw [← ENNReal.ofReal_natCast]
+    rw [← ENNReal.ofReal_mul
+      (mul_nonneg
+        (Real.rpow_nonneg
+          (show 0 ≤ (((parameters.tau.1 : NNReal) : ℝ)) by positivity) _)
+        (Finset.prod_nonneg fun _ _ ↦ zpow_nonneg
+          parameters.epsilon_positive.le _))]
+    apply ENNReal.ofReal_le_ofReal
+    have hellReal : 0 < (ell : ℝ) :=
+      Nat.cast_pos.mpr (lt_of_lt_of_le Nat.zero_lt_one hell)
+    have htau : 0 < (((parameters.tau.1 : NNReal) : ℝ)) :=
+      parameters.tau.2
+    have hexp := Real.exp_le_exp.mpr (hlog k hk)
+    rw [Real.exp_add, Real.exp_add, Real.exp_log hellReal,
+      ← Real.rpow_def_of_pos htau, Real.exp_sum] at hexp
+    simp_rw [exp_log_commonLayerFactor parameters.epsilon_positive d
+      parameters.Lambda parameters.A] at hexp
+    rw [← Real.rpow_def_of_pos parameters.epsilon_positive] at hexp
+    nlinarith [hexp]
+  · intro j hj
+    exact (zpow_pos parameters.epsilon_positive _).le
+
+/-- The parameter-only logarithmic comparison closes the original budget. -/
+theorem parameterStepTwoClosureAtRate_of_log
+    {parameters : Proposition325Parameters} {ell : ℕ} {rho : ℝ}
+    (hell : 1 ≤ ell)
+    (hlog : ∀ k ∈ Finset.Icc 1 ell,
+      Real.log (ell : ℝ) +
+          Real.log (((parameters.tau.1 : NNReal) : ℝ)) *
+            ((parameters.Lambda k : ℝ) / 10) +
+          ∑ j ∈ Finset.Icc (k + 1) ell,
+            Real.log parameters.epsilon *
+              (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j : ℕ) : ℝ)) ≤
+        Real.log parameters.epsilon * rho) :
+    ParameterStepTwoClosureAtRate d parameters ell rho :=
+  parameterStepTwoClosureAtRate_of_pointwiseThreshold hell
+    (parameterStepTwoPointwiseThresholdAtRate_of_log hell hlog)
+
 /-- A per-layer logarithmic comparison implies the exact common Step-2
 pointwise threshold. -/
 theorem commonStepTwoPointwiseThresholdAtRate_of_log
@@ -88,36 +152,8 @@ theorem commonStepTwoPointwiseThresholdAtRate_of_log
                 ctx.parameters.A j : ℕ) : ℝ)) ≤
         Real.log ctx.parameters.epsilon * rho) :
     CommonStepTwoPointwiseThresholdAtRate ctx ell rho := by
-  intro k hk
-  unfold commonStepTwoLayerSummand commonLayerFactor
-  apply (ENNReal.le_div_iff_mul_le
-    (Or.inl (by exact_mod_cast (Nat.ne_of_gt hell)))
-    (Or.inl (ENNReal.natCast_ne_top ell))).2
-  rw [← ENNReal.ofReal_prod_of_nonneg]
-  · rw [← ENNReal.ofReal_mul
-      (Real.rpow_nonneg
-        (show 0 ≤ (((ctx.parameters.tau.1 : NNReal) : ℝ)) by positivity) _)]
-    rw [← ENNReal.ofReal_natCast]
-    rw [← ENNReal.ofReal_mul
-      (mul_nonneg
-        (Real.rpow_nonneg
-          (show 0 ≤ (((ctx.parameters.tau.1 : NNReal) : ℝ)) by positivity) _)
-        (Finset.prod_nonneg fun _ _ ↦ zpow_nonneg
-          ctx.parameters.epsilon_positive.le _))]
-    apply ENNReal.ofReal_le_ofReal
-    have hellReal : 0 < (ell : ℝ) :=
-      Nat.cast_pos.mpr (lt_of_lt_of_le Nat.zero_lt_one hell)
-    have htau : 0 < (((ctx.parameters.tau.1 : NNReal) : ℝ)) :=
-      ctx.parameters.tau.2
-    have hexp := Real.exp_le_exp.mpr (hlog k hk)
-    rw [Real.exp_add, Real.exp_add, Real.exp_log hellReal,
-      ← Real.rpow_def_of_pos htau, Real.exp_sum] at hexp
-    simp_rw [exp_log_commonLayerFactor ctx.parameters.epsilon_positive d
-      ctx.parameters.Lambda ctx.parameters.A] at hexp
-    rw [← Real.rpow_def_of_pos ctx.parameters.epsilon_positive] at hexp
-    nlinarith [hexp]
-  · intro j hj
-    exact (zpow_pos ctx.parameters.epsilon_positive _).le
+  exact parameterStepTwoPointwiseThresholdAtRate_of_log
+    (d := d) (parameters := ctx.parameters) hell hlog
 
 /-- The same logarithmic comparison closes the complete common positive-layer
 Step-2 budget. -/
@@ -134,8 +170,8 @@ theorem commonStepTwoClosureAtRate_of_log
                 ctx.parameters.A j : ℕ) : ℝ)) ≤
         Real.log ctx.parameters.epsilon * rho) :
     CommonStepTwoClosureAtRate ctx ell rho :=
-  commonStepTwoClosureAtRate_of_pointwiseThreshold hell
-    (commonStepTwoPointwiseThresholdAtRate_of_log hell hlog)
+  parameterStepTwoClosureAtRate_of_log
+    (d := d) (parameters := ctx.parameters) hell hlog
 
 end
 

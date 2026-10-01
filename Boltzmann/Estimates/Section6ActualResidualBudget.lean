@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section6ActualFirstErrorZero
+import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
 import Boltzmann.HardSphere.Section5InitialGainActualFamily
 
 /-!
@@ -83,6 +84,44 @@ theorem actualResidual_L1_le_tauBudget
     (Filter.Eventually.of_forall (fun _ => abs_nonneg _))]
   exact (family.residualIteration n bounded s cutoff).2.trans
     (Finset.sum_le_sum (fun k member => mul_le_mul' (sourceBound k member) le_rfl))
+
+/-- Fixed dimension, layer count, upper width and rate give one threshold for
+the actual terminal residual. Only the genuine positive-sector input (6.4)
+is retained; the scalar absorption uses the original parameters directly. -/
+theorem exists_pos_actualResidual_L1_le_epsilonPower_boundedWidth
+    (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L) (widthSmall : (tauMax.1 : ℝ) < 1) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ (parameters : Proposition325Parameters)
+        (compatible : parameters.DimensionCompatible d),
+        parameters.L = L → (parameters.tau.1 : ℝ) ≤ (tauMax.1 : ℝ) →
+        parameters.epsilon ≤ ε₀ →
+        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
+          (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+          (convention : InitialLinkBoundaryConvention)
+          (_family : ActualChapter5Family parameters hd two f0 finite compatible convention),
+          (∀ (k : PositiveCumulantLayerIndex parameters.L) (p : ℕ),
+            1 ≤ p → p ≤ parameters.A k.1 →
+            (∫⁻ head : Boltzmann.Configuration d p,
+              ENNReal.ofReal
+                |actualConstructedFirstErrorFamily parameters hd two f0 k.1 p head|) ≤
+              ENNReal.ofReal
+                ((parameters.tau.1 : ℝ) ^ ((parameters.Lambda k.1 : ℝ) / 10))) →
+          ∀ s : ℕ, s ≤ parameters.A parameters.L →
+            (∫⁻ head : Boltzmann.Configuration d s,
+              ENNReal.ofReal
+                |actualLayerResidualFamily parameters hd two f0 parameters.L s head|) ≤
+              ENNReal.ofReal (parameters.epsilon ^ rho) := by
+  obtain ⟨ε₀, positive, absorb⟩ :=
+    exists_pos_parameterStepTwoClosureAtRate_boundedWidth d L tauMax rho hd hL widthSmall
+  refine ⟨ε₀, positive, ?_⟩
+  intro parameters compatible layers width epsilon two f0 finite convention family firstError s cutoff
+  have scalar := absorb parameters compatible layers width epsilon
+  have budget := actualResidual_L1_le_tauBudget parameters hd two f0 finite compatible
+    convention family firstError parameters.L le_rfl s cutoff
+  apply budget.trans
+  simpa only [ParameterStepTwoClosureAtRate, parameterStepTwoLayerBudget,
+    parameterStepTwoLayerSummand, ← layers, Nat.mul_assoc] using scalar
 
 end
 end Boltzmann.Estimates.Section6ActualResidualBudget

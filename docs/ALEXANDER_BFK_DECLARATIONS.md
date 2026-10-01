@@ -9455,10 +9455,18 @@ Source SHA-256: `9557ad80cc8f2a08aa9be1ecb9680735c7c77e7d99a45b62852d53e90e200ee
 
 ## Section5ActualFirstErrorWholeBound.lean
 
-Source SHA-256: `ecffd95ec3366da826a5e953acbff90d57e2dbbf5492cd71310876b97e86c15a`.
+Source SHA-256: `167ce0f910d5b3b94fcacc35cd94f9a6d735552c43fd3170c5179d331cdd4147`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorTargetWholeMajorant` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L359)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.ae_actualNextErrorOne_first_le_originalErrorTargetSum` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L439)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.ae_actualFirstErrorCorrelationClass_le_tensorPaperRow` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L490)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorTensorPaperIntegralSum_le_originalTargetIntegralSum` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L505)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorAttainedTargetImage` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L572)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorAttainedSource` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L586)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorAttainedRepresentative` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L643)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorAttainedRepresentative_spec` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L651)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorAttainedTargetWholeMajorant_read` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L672)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound.firstErrorTargetWholeIntegral_sum_eq_attained_sum` — [source](../Boltzmann/HardSphere/Section5ActualFirstErrorWholeBound.lean#L688)
 
 ## Section5ActualFactorAECongruence.lean
 
@@ -10159,3 +10167,92 @@ Source SHA-256: `c0c62cd99f23197f358a6b8de724d49a3e7d2439b17630f864d91e7a913c410
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.errors` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L87)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.secondErrorBound` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L94)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.ActualChapter5Family.residualIteration` — [source](../Boltzmann/HardSphere/Section5InitialGainActualFamily.lean#L102)
+
+## Section6InitialGainImageIntegralGrouping.lean
+
+Source SHA-256: `000c2443066906fbdf44204966a495ce5d85a98e4a0b5f30c2d4b16f4a6993ed`.
+
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.regularImageProfile` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L82)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.regularImageProfile_rootCard_le` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L88)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.regularFiberIntegralSup` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L136)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.regular_integralSum_le_counted_fiberSup` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L145)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.errorImageProfile` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L176)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.errorImageProfile_rootCard_le` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L183)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.errorFiberIntegralSup` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L236)
+- `Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping.error_integralSum_le_counted_fiberSup` — [source](../Boltzmann/Estimates/Section6InitialGainImageIntegralGrouping.lean#L246)
+
+## Section6RegularDoubleSum.lean
+
+Source SHA-256: `e114a1e740aa2d0aefb676ed6c02581667bf9ef62d13ec3d849fc72b66475395`.
+
+- `Boltzmann.Estimates.Section6RegularDoubleSum.exists_pos_regular_double_sum_le` — [source](../Boltzmann/Estimates/Section6RegularDoubleSum.lean#L55)
+
+## Section6ActualErrorAtomLowerBound.lean
+
+Source SHA-256: `5a39f2e785e3b78a7afde4e5a3e68a2be8f05cccd1f0cbcf4ba4838be93cc28e`.
+
+- `Boltzmann.Estimates.Section6ActualErrorAtomLowerBound.boundedError_clusterCap_le_atomCount_add_one` — [source](../Boltzmann/Estimates/Section6ActualErrorAtomLowerBound.lean#L69)
+- `Boltzmann.Estimates.Section6ActualErrorAtomLowerBound.errorImageProfile_clusterCap_le_atoms_add_one` — [source](../Boltzmann/Estimates/Section6ActualErrorAtomLowerBound.lean#L83)
+
+## Section6ErrorTailAbsorption.lean
+
+Source SHA-256: `85005d72857074c2d2c035ed2700afc55f1dd3ab559d677374d93ec620beab50`.
+
+- `Boltzmann.Estimates.Section6ErrorTailAbsorption.exists_pos_error_tail_absorption` — [source](../Boltzmann/Estimates/Section6ErrorTailAbsorption.lean#L67)
+
+## Section6ErrorDoubleSum.lean
+
+Source SHA-256: `4bb68577e3bcb4b545ed8dee84963b7ead3e9d54d1ca7e02c20791c808e2299f`.
+
+- `Boltzmann.Estimates.Section6ErrorDoubleSum.exists_pos_error_double_sum_le` — [source](../Boltzmann/Estimates/Section6ErrorDoubleSum.lean#L42)
+
+## Section6FirstErrorAttainedIntegralGrouping.lean
+
+Source SHA-256: `7ad2ebd3f9ef397eeffc53baf5fcffaf19bd2e47ce16fb7fbd5adfcd31934af3`.
+
+- `Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping.firstErrorAttainedProfile` — [source](../Boltzmann/Estimates/Section6FirstErrorAttainedIntegralGrouping.lean#L50)
+- `Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping.firstErrorAttainedProfile_clusterCap_le_atoms_add_one` — [source](../Boltzmann/Estimates/Section6FirstErrorAttainedIntegralGrouping.lean#L57)
+- `Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping.firstErrorAttainedFiberIntegralSup` — [source](../Boltzmann/Estimates/Section6FirstErrorAttainedIntegralGrouping.lean#L132)
+- `Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping.firstError_integralSum_le_counted_attainedFiberSup` — [source](../Boltzmann/Estimates/Section6FirstErrorAttainedIntegralGrouping.lean#L141)
+
+## Section6ActualResidualBudget.lean
+
+Source SHA-256: `9e9bb31a9b1e46f49b54699cde920a67d3b3690fc080c4b3ee29c90200dbe269`.
+
+- `Boltzmann.Estimates.Section6ActualResidualBudget.actualResidual_L1_le_tauBudget` — [source](../Boltzmann/Estimates/Section6ActualResidualBudget.lean#L34)
+- `Boltzmann.Estimates.Section6ActualResidualBudget.exists_pos_actualResidual_L1_le_epsilonPower_boundedWidth` — [source](../Boltzmann/Estimates/Section6ActualResidualBudget.lean#L91)
+
+## PageSixtyTwoCommonStepTwoRate.lean
+
+Source SHA-256: `11cd2710e014bd7c8ffe38f092ae14e0bba7b095017436e7c42c57620323866d`.
+
+- `Boltzmann.Estimates.parameterStepTwoLayerSummand` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L56)
+- `Boltzmann.Estimates.parameterStepTwoLayerBudget` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L66)
+- `Boltzmann.Estimates.ParameterStepTwoClosureAtRate` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L71)
+- `Boltzmann.Estimates.ParameterStepTwoPointwiseThresholdAtRate` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L77)
+- `Boltzmann.Estimates.parameterStepTwoClosureAtRate_of_pointwiseThreshold` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L84)
+- `Boltzmann.Estimates.commonStepTwoLayerSummand` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L122)
+- `Boltzmann.Estimates.commonStepTwoLayerBudget` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L130)
+- `Boltzmann.Estimates.CommonStepTwoClosureAtRate` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L135)
+- `Boltzmann.Estimates.CommonStepTwoPointwiseThresholdAtRate` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L141)
+- `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_pointwiseThreshold` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L148)
+- `Boltzmann.Estimates.commonStepTwoLayerBudget_le_epsilonPower_of_uniform` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L158)
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_epsilonPower_of_commonStepTwoClosure` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean#L170)
+
+## PageSixtyTwoCommonStepTwoLogRate.lean
+
+Source SHA-256: `962a282f3f7b22072059a0265d1171af5e2144d9d08121ebf2a59c3486f04d53`.
+
+- `Boltzmann.Estimates.parameterStepTwoPointwiseThresholdAtRate_of_log` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean#L79)
+- `Boltzmann.Estimates.parameterStepTwoClosureAtRate_of_log` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean#L124)
+- `Boltzmann.Estimates.commonStepTwoPointwiseThresholdAtRate_of_log` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean#L142)
+- `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_log` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean#L160)
+
+## PageSixtyTwoCommonStepTwoFixedScales.lean
+
+Source SHA-256: `b99827881937009627f0cc350e07cbe737e407095b33d3e79548458e3d1981f6`.
+
+- `Boltzmann.Estimates.exists_pos_parameterStepTwoClosureAtRate_boundedWidth` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L240)
+- `Boltzmann.Estimates.exists_pos_parameterStepTwoClosureAtRate_fixedScales` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L516)
+- `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L533)
+- `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales` — [source](../Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean#L552)

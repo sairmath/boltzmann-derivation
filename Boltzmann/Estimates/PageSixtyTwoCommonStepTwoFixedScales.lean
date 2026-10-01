@@ -6,7 +6,7 @@ import Boltzmann.Molecule.AssociatedTransport
 import Boltzmann.Molecule.CumulantFormula
 
 /-!
-# Common-context fixed-scale Step-2 threshold
+# Original-parameter fixed-scale Step-2 threshold
 
 ## Source map and exact dependencies
 
@@ -23,10 +23,10 @@ exact floor bounds
 Equations (3.18)--(3.19) on printed page 34 and equation (6.4) in Proposition
 6.2 on printed page 61 yield the Step-2 logarithmic boundary consumed below.
 The resulting positive epsilon threshold is chosen after `d`, `L`,
-`tauMax`, and `rho`, but before the common context, its actual width, and
-its epsilon vary.  The later context has exactly layer count `L`, actual
-positive width at most `tauMax`, and epsilon at most the threshold.  No
-context whose width is exactly `tauMax` is assumed or constructed.
+`tauMax`, and `rho`, but before the original parameter block, its actual
+width, and its epsilon vary. The later block has compatible dimension,
+exactly layer count `L`, actual positive width at most `tauMax`, and epsilon
+at most the threshold. No context is assumed or constructed.
 
 The proof retains the exact positive-layer carrier `Finset.Icc 1 L`, every
 future carrier `Finset.Icc (k + 1) L`, the source power
@@ -44,13 +44,12 @@ the fixed width itself as the upper bound.
 
 ## Representation boundary and nonclaims
 
-Both public conclusions quantify over arbitrary supplied
-`MainEstimateCommonContext` values and require no enumeration payload.  The
-proof copies the parameter-only recurrence lemmas privately, so this module
-has no dependency on the legacy FixedScales, LogRate, or Rate modules.  It
-constructs no legacy context, enumeration, Formulae package, or reverse
-representation, and it never infers a pointwise fact from an aggregate
-closure.
+The original proof now quantifies directly over `Proposition325Parameters`;
+its recurrence lemmas and polynomial-dominance argument occur only once.
+The previous `MainEstimateCommonContext` endpoints retain their exact
+statements as corollaries. No dependency payload, legacy context, enumeration,
+Formulae package, or reverse representation is constructed, and no pointwise
+fact is inferred from an aggregate closure.
 
 Equation (1.33)'s qualitative symbols are not assigned numerical meanings.
 The module does not choose `L`, `tauMax`, an actual width, a context, or the
@@ -196,38 +195,38 @@ private theorem commonProposition325_Lambda_eq_next_A_pow_cube
 fixed-width logarithmic comparison implies the exact Step-2 closure.  The
 literal positive- and future-layer carriers and equation-(3.19) factor `2`
 are unchanged. -/
-private theorem commonStepTwoClosureAtRate_of_log_width_le
-    {d : ℕ} {ctx : MainEstimateCommonContext d} {ell : ℕ}
+private theorem parameterStepTwoClosureAtRate_of_log_width_le
+    {d : ℕ} {parameters : Proposition325Parameters} {ell : ℕ}
     {rho tauMaxReal : ℝ}
     (hell : 1 ≤ ell) (htauMaxPos : 0 < tauMaxReal)
     (htauLe :
-      (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤ tauMaxReal)
+      (((parameters.tau.1 : NNReal) : ℝ)) ≤ tauMaxReal)
     (hlog : ∀ k ∈ Finset.Icc 1 ell,
       Real.log (ell : ℝ) +
           Real.log tauMaxReal *
-            ((ctx.parameters.Lambda k : ℝ) / 10) +
+            ((parameters.Lambda k : ℝ) / 10) +
           ∑ j ∈ Finset.Icc (k + 1) ell,
-            Real.log ctx.parameters.epsilon *
-              (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-                ctx.parameters.A j : ℕ) : ℝ)) ≤
-        Real.log ctx.parameters.epsilon * rho) :
-    CommonStepTwoClosureAtRate ctx ell rho := by
-  apply commonStepTwoClosureAtRate_of_log hell
+            Real.log parameters.epsilon *
+              (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j : ℕ) : ℝ)) ≤
+        Real.log parameters.epsilon * rho) :
+    ParameterStepTwoClosureAtRate d parameters ell rho := by
+  apply parameterStepTwoClosureAtRate_of_log hell
   intro k hk
   have htauActualPos :
-      0 < (((ctx.parameters.tau.1 : NNReal) : ℝ)) :=
-    ctx.parameters.tau.2
+      0 < (((parameters.tau.1 : NNReal) : ℝ)) :=
+    parameters.tau.2
   have hlogTauLe :
-      Real.log (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤
+      Real.log (((parameters.tau.1 : NNReal) : ℝ)) ≤
         Real.log tauMaxReal :=
     Real.strictMonoOn_log.monotoneOn htauActualPos htauMaxPos htauLe
   have hfactorNonneg :
-      0 ≤ ((ctx.parameters.Lambda k : ℝ) / 10) := by positivity
+      0 ≤ ((parameters.Lambda k : ℝ) / 10) := by positivity
   have htauTerm :
-      Real.log (((ctx.parameters.tau.1 : NNReal) : ℝ)) *
-          ((ctx.parameters.Lambda k : ℝ) / 10) ≤
+      Real.log (((parameters.tau.1 : NNReal) : ℝ)) *
+          ((parameters.Lambda k : ℝ) / 10) ≤
         Real.log tauMaxReal *
-          ((ctx.parameters.Lambda k : ℝ) / 10) :=
+          ((parameters.Lambda k : ℝ) / 10) :=
     mul_le_mul_of_nonneg_right hlogTauLe hfactorNonneg
   linarith [hlog k hk]
 
@@ -235,19 +234,20 @@ private theorem commonStepTwoClosureAtRate_of_log_width_le
 
 /-- For fixed dimension, layer count, upper positive layer width below one,
 and target rate, one positive epsilon threshold closes the exact Step-2 budget
-for every context with that layer count and actual width at most the upper
-width.  The threshold is chosen before the context and its epsilon vary. -/
-theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
+for every compatible original parameter block with that layer count and
+actual width at most the upper width. The threshold is chosen before the
+parameter block and its epsilon vary. -/
+theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
     (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
     (hd : 2 ≤ d) (hL : 1 ≤ L)
     (htauMax_one : (((tauMax.1 : NNReal) : ℝ)) < 1) :
     ∃ ε₀ : ℝ, 0 < ε₀ ∧
-      ∀ ctx : MainEstimateCommonContext d,
-        ctx.layerCount = L →
-        (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤
+      ∀ parameters : Proposition325Parameters,
+        parameters.DimensionCompatible d → parameters.L = L →
+        (((parameters.tau.1 : NNReal) : ℝ)) ≤
           (((tauMax.1 : NNReal) : ℝ)) →
-        ctx.parameters.epsilon ≤ ε₀ →
-        CommonStepTwoClosureAtRate ctx L rho := by
+        parameters.epsilon ≤ ε₀ →
+        ParameterStepTwoClosureAtRate d parameters L rho := by
   let tauReal : ℝ := (((tauMax.1 : NNReal) : ℝ))
   let scale : ℕ := 10 * d
   let leading : ℝ := -Real.log tauReal / 10
@@ -281,65 +281,64 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
   let N : ℕ := max 1 (max Ninner Nterminal)
   let ε₀ : ℝ := Real.exp (-((N : ℝ) + 1))
   refine ⟨ε₀, Real.exp_pos _, ?_⟩
-  intro ctx hctxL hctxTauMax hctxEpsilon
-  have hparametersL : ctx.parameters.L = L := hctxL
-  have hscaleDimension : ctx.parameters.scaleDimension = d :=
-    ctx.dimension_compatible
-  have hlogEpsilonNeg : Real.log ctx.parameters.epsilon < 0 :=
-    Real.log_neg ctx.parameters.epsilon_positive
-      ctx.parameters.epsilon_lt_one
+  intro parameters compatible hparametersL htauMax hepsilon
+  have hscaleDimension : parameters.scaleDimension = d :=
+    compatible
+  have hlogEpsilonNeg : Real.log parameters.epsilon < 0 :=
+    Real.log_neg parameters.epsilon_positive
+      parameters.epsilon_lt_one
   have habsLog :
-      |Real.log ctx.parameters.epsilon| =
-        -Real.log ctx.parameters.epsilon :=
+      |Real.log parameters.epsilon| =
+        -Real.log parameters.epsilon :=
     abs_of_neg hlogEpsilonNeg
   have hlogEq :
-      Real.log ctx.parameters.epsilon =
-        -|Real.log ctx.parameters.epsilon| := by
+      Real.log parameters.epsilon =
+        -|Real.log parameters.epsilon| := by
     linarith
   have hlogRho :
-      Real.log ctx.parameters.epsilon * rho =
-        -|Real.log ctx.parameters.epsilon| * rho := by
+      Real.log parameters.epsilon * rho =
+        -|Real.log parameters.epsilon| * rho := by
     exact congrArg (fun x : ℝ ↦ x * rho) hlogEq
   have hlogMonotone := Real.strictMonoOn_log.monotoneOn
-    ctx.parameters.epsilon_positive (Real.exp_pos _) hctxEpsilon
+    parameters.epsilon_positive (Real.exp_pos _) hepsilon
   have hlogUpper :
-      Real.log ctx.parameters.epsilon ≤ -((N : ℝ) + 1) := by
+      Real.log parameters.epsilon ≤ -((N : ℝ) + 1) := by
     simpa [ε₀] using hlogMonotone
   have hNLog :
-      (N : ℝ) + 1 ≤ |Real.log ctx.parameters.epsilon| := by
+      (N : ℝ) + 1 ≤ |Real.log parameters.epsilon| := by
     rw [habsLog]
     linarith
   have hcapStrict :
-      |Real.log ctx.parameters.epsilon| <
-        (ctx.parameters.A ctx.parameters.L : ℝ) + 1 := by
-    simpa using ctx.parameters.log_lt_A_terminal_succ
-  have hNcap : N ≤ ctx.parameters.A ctx.parameters.L := by
+      |Real.log parameters.epsilon| <
+        (parameters.A parameters.L : ℝ) + 1 := by
+    simpa using parameters.log_lt_A_terminal_succ
+  have hNcap : N ≤ parameters.A parameters.L := by
     apply Nat.le_of_lt
     exact_mod_cast (show (N : ℝ) <
-      (ctx.parameters.A ctx.parameters.L : ℝ) by linarith)
-  have hcapPos : 1 ≤ ctx.parameters.A ctx.parameters.L :=
-    ctx.parameters.A_positive ctx.parameters.L le_rfl
+      (parameters.A parameters.L : ℝ) by linarith)
+  have hcapPos : 1 ≤ parameters.A parameters.L :=
+    parameters.A_positive parameters.L le_rfl
   have hlogLeTwoCap :
-      |Real.log ctx.parameters.epsilon| ≤
-        2 * (ctx.parameters.A ctx.parameters.L : ℝ) := by
+      |Real.log parameters.epsilon| ≤
+        2 * (parameters.A parameters.L : ℝ) := by
     have hcapPosReal : (1 : ℝ) ≤
-        (ctx.parameters.A ctx.parameters.L : ℝ) := by exact_mod_cast hcapPos
+        (parameters.A parameters.L : ℝ) := by exact_mod_cast hcapPos
     linarith
-  apply commonStepTwoClosureAtRate_of_log_width_le hL htau_pos
-    (by simpa [tauReal] using hctxTauMax)
+  apply parameterStepTwoClosureAtRate_of_log_width_le hL htau_pos
+    (by simpa [tauReal] using htauMax)
   intro k hk
   have hkL : k ≤ L := (Finset.mem_Icc.mp hk).2
   by_cases hkLast : k = L
   · subst k
-    have hterminal := hNterminal (ctx.parameters.A ctx.parameters.L)
+    have hterminal := hNterminal (parameters.A parameters.L)
       ((le_max_right Ninner Nterminal).trans (le_max_right 1 _)
         |>.trans hNcap)
     have hrho :
-        rho * |Real.log ctx.parameters.epsilon| ≤
+        rho * |Real.log parameters.epsilon| ≤
           terminalLoss *
-            (ctx.parameters.A ctx.parameters.L : ℝ) ^ 1 := by
-      have hrhoAbs : rho * |Real.log ctx.parameters.epsilon| ≤
-          |rho| * |Real.log ctx.parameters.epsilon| := by
+            (parameters.A parameters.L : ℝ) ^ 1 := by
+      have hrhoAbs : rho * |Real.log parameters.epsilon| ≤
+          |rho| * |Real.log parameters.epsilon| := by
         gcongr
         exact le_abs_self rho
       dsimp [terminalLoss]
@@ -347,20 +346,20 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
       nlinarith [mul_le_mul_of_nonneg_left hlogLeTwoCap (abs_nonneg rho)]
     have hterminalCombined :
         Real.log (L : ℝ) +
-            rho * |Real.log ctx.parameters.epsilon| ≤
+            rho * |Real.log parameters.epsilon| ≤
           leading *
-            (ctx.parameters.A ctx.parameters.L : ℝ) ^ scale := by
+            (parameters.A parameters.L : ℝ) ^ scale := by
       linarith
     have hLambdaLast :
-        (ctx.parameters.Lambda L : ℝ) =
-          (ctx.parameters.A ctx.parameters.L : ℝ) ^ scale := by
+        (parameters.Lambda L : ℝ) =
+          (parameters.A parameters.L : ℝ) ^ scale := by
       calc
-        (ctx.parameters.Lambda L : ℝ) =
-            (ctx.parameters.A L : ℝ) ^ scale := by
-          rw [ctx.parameters.Lambda_eq L (by simp [hparametersL]),
+        (parameters.Lambda L : ℝ) =
+            (parameters.A L : ℝ) ^ scale := by
+          rw [parameters.Lambda_eq L (by simp [hparametersL]),
             hscaleDimension]
           norm_cast
-        _ = (ctx.parameters.A ctx.parameters.L : ℝ) ^ scale := by
+        _ = (parameters.A parameters.L : ℝ) ^ scale := by
           rw [hparametersL]
     rw [show Finset.Icc (L + 1) L = ∅ by
       exact Finset.Icc_eq_empty (by omega), Finset.sum_empty,
@@ -368,53 +367,53 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
     dsimp [leading, tauReal, scale] at hterminalCombined ⊢
     linarith
   · have hkLt : k < L := lt_of_le_of_ne hkL hkLast
-    let a : ℕ := ctx.parameters.A (k + 1)
-    have hkNextL : k + 1 ≤ ctx.parameters.L := by
+    let a : ℕ := parameters.A (k + 1)
+    have hkNextL : k + 1 ≤ parameters.L := by
       rw [hparametersL]
       exact hkLt
-    have hcapLeA : ctx.parameters.A ctx.parameters.L ≤ a := by
-      exact commonProposition325_A_antitone ctx.parameters ctx.dimension_compatible hdOne
+    have hcapLeA : parameters.A parameters.L ≤ a := by
+      exact commonProposition325_A_antitone parameters compatible hdOne
         hkNextL le_rfl
     have hNa : N ≤ a := hNcap.trans hcapLeA
     have haPos : 1 ≤ a :=
-      ctx.parameters.A_positive (k + 1) hkNextL
+      parameters.A_positive (k + 1) hkNextL
     have hlogLeTwoA :
-        |Real.log ctx.parameters.epsilon| ≤ 2 * (a : ℝ) := by
+        |Real.log parameters.epsilon| ≤ 2 * (a : ℝ) := by
       exact hlogLeTwoCap.trans
         (by exact_mod_cast Nat.mul_le_mul_left 2 hcapLeA)
     have hinner := hNinner a
       ((le_max_left Ninner Nterminal).trans (le_max_right 1 _)
         |>.trans hNa)
     have hLambdaCurrent :
-        (ctx.parameters.Lambda k : ℝ) = (a : ℝ) ^ (scale ^ 3) := by
-      rw [commonProposition325_Lambda_eq_next_A_pow_cube ctx.parameters
-        ctx.dimension_compatible (by simpa [hparametersL] using hkLt)]
+        (parameters.Lambda k : ℝ) = (a : ℝ) ^ (scale ^ 3) := by
+      rw [commonProposition325_Lambda_eq_next_A_pow_cube parameters
+        compatible (by simpa [hparametersL] using hkLt)]
       norm_cast
     have hfutureTerm : ∀ j ∈ Finset.Icc (k + 1) L,
-        Real.log ctx.parameters.epsilon *
-            (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-              ctx.parameters.A j : ℕ) : ℝ)) ≤
-          |Real.log ctx.parameters.epsilon| *
+        Real.log parameters.epsilon *
+            (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+              parameters.A j : ℕ) : ℝ)) ≤
+          |Real.log parameters.epsilon| *
             (2 * ((d - 1 : ℕ) : ℝ) *
               (a : ℝ) ^ (2 * scale + 1)) := by
       intro j hj
       have hjBounds := Finset.mem_Icc.mp hj
-      have hjLParameters : j ≤ ctx.parameters.L := by
+      have hjLParameters : j ≤ parameters.L := by
         rw [hparametersL]
         exact hjBounds.2
-      have hAj : ctx.parameters.A j ≤ a :=
-        commonProposition325_A_antitone ctx.parameters ctx.dimension_compatible hdOne
+      have hAj : parameters.A j ≤ a :=
+        commonProposition325_A_antitone parameters compatible hdOne
           hjBounds.1 hjLParameters
-      have hLambdaJ : ctx.parameters.Lambda j ≤ a ^ scale := by
-        rw [ctx.parameters.Lambda_eq j hjLParameters, hscaleDimension]
+      have hLambdaJ : parameters.Lambda j ≤ a ^ scale := by
+        rw [parameters.Lambda_eq j hjLParameters, hscaleDimension]
         exact Nat.pow_le_pow_left hAj scale
       have hB :
-          (2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-              ctx.parameters.A j : ℕ) ≤
+          (2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+              parameters.A j : ℕ) ≤
             2 * (d - 1) * a ^ (2 * scale + 1) := by
         calc
-          2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-                ctx.parameters.A j ≤
+          2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j ≤
               2 * (d - 1) * (a ^ scale) ^ 2 * a := by gcongr
           _ = 2 * (d - 1) * a ^ (2 * scale + 1) := by
             have hpowMul : (a ^ scale) ^ 2 = a ^ (scale * 2) :=
@@ -431,33 +430,33 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
                 omega
       rw [habsLog]
       have hBReal :
-          ((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-              ctx.parameters.A j : ℕ) : ℝ) ≤
+          ((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+              parameters.A j : ℕ) : ℝ) ≤
             2 * ((d - 1 : ℕ) : ℝ) *
               (a : ℝ) ^ (2 * scale + 1) := by
         exact_mod_cast hB
-      have hxNonneg : 0 ≤ -Real.log ctx.parameters.epsilon :=
+      have hxNonneg : 0 ≤ -Real.log parameters.epsilon :=
         neg_nonneg.mpr hlogEpsilonNeg.le
       nlinarith [mul_le_mul_of_nonneg_left hBReal hxNonneg]
     have hfutureSum :
         ∑ j ∈ Finset.Icc (k + 1) L,
-            Real.log ctx.parameters.epsilon *
-              (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-                ctx.parameters.A j : ℕ) : ℝ)) ≤
+            Real.log parameters.epsilon *
+              (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j : ℕ) : ℝ)) ≤
           4 * ((d - 1 : ℕ) : ℝ) * (L : ℝ) *
             (a : ℝ) ^ (2 * scale + 2) := by
       calc
         (∑ j ∈ Finset.Icc (k + 1) L,
-            Real.log ctx.parameters.epsilon *
-              (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-                ctx.parameters.A j : ℕ) : ℝ))) ≤
+            Real.log parameters.epsilon *
+              (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                parameters.A j : ℕ) : ℝ))) ≤
             ∑ _j ∈ Finset.Icc (k + 1) L,
-              |Real.log ctx.parameters.epsilon| *
+              |Real.log parameters.epsilon| *
                 (2 * ((d - 1 : ℕ) : ℝ) *
                   (a : ℝ) ^ (2 * scale + 1)) :=
           Finset.sum_le_sum hfutureTerm
         _ ≤ (L : ℝ) *
-              (|Real.log ctx.parameters.epsilon| *
+              (|Real.log parameters.epsilon| *
                 (2 * ((d - 1 : ℕ) : ℝ) *
                   (a : ℝ) ^ (2 * scale + 1))) := by
           rw [Finset.sum_const, nsmul_eq_mul]
@@ -467,7 +466,7 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
               (a : ℝ) ^ (2 * scale + 2) := by
           calc
             (L : ℝ) *
-                (|Real.log ctx.parameters.epsilon| *
+                (|Real.log parameters.epsilon| *
                   (2 * ((d - 1 : ℕ) : ℝ) *
                     (a : ℝ) ^ (2 * scale + 1))) ≤
                 (L : ℝ) *
@@ -480,17 +479,17 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
                 pow_succ]
               ring
     have hrho :
-        rho * |Real.log ctx.parameters.epsilon| ≤
+        rho * |Real.log parameters.epsilon| ≤
           2 * |rho| * (a : ℝ) ^ (2 * scale + 2) := by
-      have hrhoAbs : rho * |Real.log ctx.parameters.epsilon| ≤
-          |rho| * |Real.log ctx.parameters.epsilon| := by
+      have hrhoAbs : rho * |Real.log parameters.epsilon| ≤
+          |rho| * |Real.log parameters.epsilon| := by
         gcongr
         exact le_abs_self rho
       have haPower : (a : ℝ) ≤ (a : ℝ) ^ (2 * scale + 2) := by
         exact le_self_pow₀ (by exact_mod_cast haPos) (by omega)
       calc
-        rho * |Real.log ctx.parameters.epsilon| ≤
-            |rho| * |Real.log ctx.parameters.epsilon| := hrhoAbs
+        rho * |Real.log parameters.epsilon| ≤
+            |rho| * |Real.log parameters.epsilon| := hrhoAbs
         _ ≤ |rho| * (2 * (a : ℝ)) :=
           mul_le_mul_of_nonneg_left hlogLeTwoA (abs_nonneg rho)
         _ = 2 * |rho| * (a : ℝ) := by ring
@@ -500,10 +499,10 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
     have hcombined :
         Real.log (L : ℝ) +
             (∑ j ∈ Finset.Icc (k + 1) L,
-              Real.log ctx.parameters.epsilon *
-                (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
-                  ctx.parameters.A j : ℕ) : ℝ))) +
-            rho * |Real.log ctx.parameters.epsilon| ≤
+              Real.log parameters.epsilon *
+                (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                  parameters.A j : ℕ) : ℝ))) +
+            rho * |Real.log parameters.epsilon| ≤
           leading * (a : ℝ) ^ (scale ^ 3) := by
       dsimp [innerLoss] at hinner
       linarith
@@ -512,9 +511,44 @@ theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
     ring_nf at hcombined ⊢
     linarith
 
-/-- The existing exact-width endpoint is recovered by taking the fixed width
-itself as the upper bound; no context at a separately chosen maximal width is
-needed. -/
+/-- Fixing the actual width is the forward specialization of the
+parameter-only bounded-width threshold. -/
+theorem exists_pos_parameterStepTwoClosureAtRate_fixedScales
+    (d L : ℕ) (tau : PositiveLayerWidth) (rho : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htau_one : (((tau.1 : NNReal) : ℝ)) < 1) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ parameters : Proposition325Parameters,
+        parameters.DimensionCompatible d → parameters.L = L →
+        parameters.tau = tau → parameters.epsilon ≤ ε₀ →
+        ParameterStepTwoClosureAtRate d parameters L rho := by
+  obtain ⟨ε₀, hε₀, hall⟩ :=
+    exists_pos_parameterStepTwoClosureAtRate_boundedWidth
+      d L tau rho hd hL htau_one
+  refine ⟨ε₀, hε₀, ?_⟩
+  intro parameters compatible sameL sameTau small
+  exact hall parameters compatible sameL (by rw [sameTau]) small
+
+/-- Compatibility with the original common-context bounded-width endpoint. -/
+theorem exists_pos_commonStepTwoClosureAtRate_boundedWidth
+    (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htauMax_one : (((tauMax.1 : NNReal) : ℝ)) < 1) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ ctx : MainEstimateCommonContext d,
+        ctx.layerCount = L →
+        (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤
+          (((tauMax.1 : NNReal) : ℝ)) →
+        ctx.parameters.epsilon ≤ ε₀ →
+        CommonStepTwoClosureAtRate ctx L rho := by
+  obtain ⟨ε₀, hε₀, hall⟩ :=
+    exists_pos_parameterStepTwoClosureAtRate_boundedWidth
+      d L tauMax rho hd hL htauMax_one
+  refine ⟨ε₀, hε₀, ?_⟩
+  intro ctx sameL width small
+  exact hall ctx.parameters ctx.dimension_compatible sameL width small
+
+/-- Compatibility with the original common-context fixed-width endpoint. -/
 theorem exists_pos_commonStepTwoClosureAtRate_fixedScales
     (d L : ℕ) (tau : PositiveLayerWidth) (rho : ℝ)
     (hd : 2 ≤ d) (hL : 1 ≤ L)
@@ -525,11 +559,11 @@ theorem exists_pos_commonStepTwoClosureAtRate_fixedScales
         ctx.parameters.epsilon ≤ ε₀ →
         CommonStepTwoClosureAtRate ctx L rho := by
   obtain ⟨ε₀, hε₀, hall⟩ :=
-    exists_pos_commonStepTwoClosureAtRate_boundedWidth
+    exists_pos_parameterStepTwoClosureAtRate_fixedScales
       d L tau rho hd hL htau_one
   refine ⟨ε₀, hε₀, ?_⟩
-  intro ctx hctxL hctxTau hctxEpsilon
-  exact hall ctx hctxL (by rw [hctxTau]) hctxEpsilon
+  intro ctx sameL sameTau small
+  exact hall ctx.parameters ctx.dimension_compatible sameL sameTau small
 
 end
 

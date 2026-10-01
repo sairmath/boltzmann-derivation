@@ -554,3 +554,165 @@ theorem firstErrorTensorPaperIntegralSum_le_originalTargetIntegralSum
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Section5FirstPieceInitialForestErrorSourceInjection
+open Section5ChosenFirstErrorGeometricMajorant
+open Section15StructuralEngine Section15StructuralEngine.Section5FirstExceptionalSourceInjection
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+
+variable {parameters : Proposition325Parameters}
+  {ell : PositiveCumulantLayerIndex parameters.L} {s : ℕ}
+  (first : ell.1 = 1) (rootCap : s ≤ parameters.A ell.1)
+
+/-- Exactly the attained image of the original supported first-error
+sources. The surrounding original root fiber is not assumed full. -/
+def firstErrorAttainedTargetImage :
+    Finset (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) :=
+  Finset.univ.image (sourceTarget first rootCap)
+
+private def attainedClass (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    SupportedClass (parameters := parameters) (ell := ell) (s := s) :=
+  Classical.choose (Finset.mem_image.mp target.2)
+
+private theorem attainedClass_target (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    sourceTarget first rootCap (attainedClass first rootCap target) = target.1 :=
+  (Classical.choose_spec (Finset.mem_image.mp target.2)).2
+
+/-- The same actual full empty-forest source selected by its attained target,
+using the original faithful source map rather than a quotient representative. -/
+def firstErrorAttainedSource (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    {original : Section5FirstPieceInitialForestErrorSourceInjection.Source
+        (parameters.definition57ParametersAt ell) ell.1 s //
+      (definition511FErrorRemark513ChosenNormalizedRepresentative
+        (parameters.definition57ParametersAt ell) ell.1 s original.1.1).1.data.IsFull} :=
+  source (attainedClass first rootCap target)
+
+private abbrev attainedChosen (target : ↥(firstErrorAttainedTargetImage first rootCap)) :=
+  chosenSource first (firstErrorAttainedSource first rootCap target).1
+
+private abbrev attainedSequence (target : ↥(firstErrorAttainedTargetImage first rootCap)) :=
+  firstErrorSequence first (attainedChosen first rootCap target)
+
+private abbrev attainedTerminal (target : ↥(firstErrorAttainedTargetImage first rootCap)) :=
+  definition511FErrorRemark513ChosenNormalizedRepresentative
+    (parameters.definition57ParametersAt ell) ell.1 s (attainedChosen first rootCap target).1
+
+private theorem attained_piece_read (target : ↥(firstErrorAttainedTargetImage first rootCap))
+    (piece : PositiveCumulantLayerIndex ell.1) :
+    ((attainedSequence first rootCap target).pieces piece).1 =
+      (attainedTerminal first rootCap target).1 := by
+  have terminal : piece = equation587TerminalPositiveLayer ell := by
+    apply Subtype.ext
+    have bounds := Finset.mem_Icc.mp piece.2
+    change piece.1 = ell.1
+    omega
+  subst piece
+  unfold attainedSequence firstErrorSequence
+  exact section15ExceptionalSequence_piece_terminal _ _ _ _ _ _ _ _ _ _
+
+private theorem attained_member (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    Definition57ExactIsFErrorRepresentativeAtRoot (parameters.definition57ParametersAt ell)
+      ell.1 (Finset.Icc 1 s) (attainedTerminal first rootCap target).1 :=
+  (definition57ExactIsFErrorRepresentativeAtRoot_Icc_iff
+    (parameters.definition57ParametersAt ell) ell.1 s _).mpr
+      (attainedTerminal first rootCap target).2
+
+private theorem attained_qualified (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    MoleculeData.ExactIsFErrorRepresentativeBounded (parameters.fParameters ell)
+      (attainedSequence first rootCap target).terminalAnchoredCandidate := by
+  let selected := attainedChosen first rootCap target
+  let forest : Equation571InitialForestSummand
+      ((attainedSequence first rootCap target).roots (equation588ZeroRootIndex ell)) :=
+    selected.2.2.1
+  unfold attainedSequence firstErrorSequence
+  apply actualErrorTerminalSplice_exactError_of_literalInitialForest
+    _ _ _ _ _ (attained_member first rootCap target) _ (by simpa using rootCap) forest
+  · intro piece before
+    have bounds := Finset.mem_Icc.mp piece.2
+    omega
+  · change forest.Realizes
+      ((attainedSequence first rootCap target).pieces (equation588FirstPositiveLayer ell)).1
+    rw [attained_piece_read]
+    exact selected.2.2.2
+
+/-- The actual structural whole of the selected source, with its original
+bounded error qualification. No arbitrary quotient representative is chosen. -/
+def firstErrorAttainedRepresentative (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    {M : LabeledMolecule //
+      MoleculeData.ExactIsFErrorRepresentativeBounded (parameters.fParameters ell) M} :=
+  ⟨(attainedSequence first rootCap target).terminalAnchoredCandidate,
+    attained_qualified first rootCap target⟩
+
+/-- The actual whole represents precisely this attained original class,
+is full, and has the original literal root set. -/
+theorem firstErrorAttainedRepresentative_spec
+    (target : ↥(firstErrorAttainedTargetImage first rootCap)) :
+    Quotient.mk _ (firstErrorAttainedRepresentative first rootCap target) = target.1.1 ∧
+      (firstErrorAttainedRepresentative first rootCap target).1.data.IsFull ∧
+      (firstErrorAttainedRepresentative first rootCap target).1.labels.rootLabelSet
+        (firstErrorAttainedRepresentative first rootCap target).1.data.layers = Finset.Icc 1 s := by
+  refine ⟨?_, ?_, (attainedSequence first rootCap target).terminalAnchoredCandidate_rootLabelSet⟩
+  · exact congrArg
+      (fun value : ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s) => value.1)
+      (attainedClass_target first rootCap target)
+  · apply equation588CandidateMoleculeData_isFull (attainedSequence first rootCap target)
+    intro piece
+    rw [attained_piece_read]
+    exact (chosenSource_full_iff first (firstErrorAttainedSource first rootCap target).1).mpr
+      (firstErrorAttainedSource first rootCap target).2
+
+variable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+  (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
+
+/-- On an attained target, the old weight reads its same selected source's
+original whole Q, with the original empty-forest boundary and paper roots. -/
+theorem firstErrorAttainedTargetWholeMajorant_read
+    (target : ↥(firstErrorAttainedTargetImage first rootCap)) (head : Configuration d s) :
+    firstErrorTargetWholeMajorant first hd positive tau fA rootCap target.1 head =
+      chosenFirstErrorWholeMajorant first
+        (firstErrorAttainedSource first rootCap target).1
+        (firstErrorAttainedSource first rootCap target).2 hd positive tau fA
+        (Section5FirstPieceInitialForestErrorPaperMajorant.chosenForestBoundary first
+          (firstErrorAttainedSource first rootCap target).1 emptyBoundary)
+        ((paperConfigurationMeasurableEquiv d s).symm head) := by
+  change firstErrorTargetWholeMajorant first hd positive tau fA rootCap target.1 head =
+    sourceWhole first hd positive tau fA (attainedClass first rootCap target) head
+  rw [← attainedClass_target first rootCap target]
+  exact target_read first hd positive tau fA rootCap (attainedClass first rootCap target) head
+
+/-- The full original target sum reduces exactly to its attained image.
+Only its already defined zero branch is removed; no integral is changed. -/
+theorem firstErrorTargetWholeIntegral_sum_eq_attained_sum :
+    (∑ target : ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s),
+      ∫⁻ head : Configuration d s,
+        firstErrorTargetWholeMajorant first hd positive tau fA rootCap target head) =
+      ∑ target : ↥(firstErrorAttainedTargetImage first rootCap),
+        ∫⁻ head : Configuration d s,
+          firstErrorTargetWholeMajorant first hd positive tau fA rootCap target.1 head := by
+  let weight : ExactDefinition320FErrorRootFiber
+      (parameters.fParameters ell) (Finset.Icc 1 s) → ℝ≥0∞ := fun target =>
+    ∫⁻ head : Configuration d s,
+      firstErrorTargetWholeMajorant first hd positive tau fA rootCap target head
+  change (∑ target, weight target) =
+    ∑ target : ↥(firstErrorAttainedTargetImage first rootCap), weight target.1
+  refine Eq.trans ?_ (Finset.sum_subtype
+    (firstErrorAttainedTargetImage first rootCap) (fun _ => Iff.rfl) weight)
+  symm
+  apply Finset.sum_subset (Finset.subset_univ _)
+  intro target _ outside
+  have absent : ¬∃ cls : SupportedClass (parameters := parameters) (ell := ell) (s := s),
+      sourceTarget first rootCap cls = target := by
+    rintro ⟨cls, same⟩
+    exact outside (Finset.mem_image.mpr ⟨cls, Finset.mem_univ _, same⟩)
+  calc
+    _ = ∫⁻ _head : Configuration d s, (0 : ℝ≥0∞) := by
+      apply lintegral_congr
+      intro head
+      rw [firstErrorTargetWholeMajorant, dif_neg absent]
+    _ = 0 := lintegral_zero
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound
