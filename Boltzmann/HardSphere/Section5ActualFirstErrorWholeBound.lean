@@ -478,3 +478,79 @@ theorem ae_actualNextErrorOne_first_le_originalErrorTargetSum
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical Section4ActualAE
+open Section5ActualErrorPaperOrbitCollapse Section5ActualErrorSplit
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+
+/-- The original first-layer class is bounded before geometric comparison
+by its complete PAPER tensor row, with all permutations retained. -/
+theorem ae_actualFirstErrorCorrelationClass_le_tensorPaperRow
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {d s : ℕ}
+    (first : ell.1 = 1) (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (tau : PositiveLayerWidth) (f0 : OneParticleProbabilityDensity d)
+    (finite : ∀ point, f0 point ≠ ⊤) (capPositive : 1 ≤ parameters.Lambda ell.1)
+    (cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) :
+    ∀ᵐ head : Configuration d s ∂volume,
+      ENNReal.ofReal (actualErrorCorrelationClassTerm hd positive tau parameters.Lambda (ell.1 - 1) f0 cls head) ≤
+        actualErrorClassPaperMarkedRow hd positive tau cls (fun point => (f0 point).toReal) (tensorMarks d) head :=
+  ae_class_correlation_le_tensor first hd positive tau f0 finite capPositive cls
+
+/-- Compare each PAPER class integral with its own original whole Q, and
+only then use the existing source injection on the integral values. The
+geometric root functions need not be measurable. -/
+theorem firstErrorTensorPaperIntegralSum_le_originalTargetIntegralSum
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {d s : ℕ}
+    (first : ell.1 = 1) (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (tau : PositiveLayerWidth) (f0 : OneParticleProbabilityDensity d)
+    (fA : ApproximateOneParticleDensity d) (rootCap : s ≤ parameters.A ell.1)
+    (initialFA : fA 0 = fun point => (f0 point).toReal) :
+    (∑ cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s,
+      ∫⁻ head : Configuration d s,
+        actualErrorClassPaperMarkedRow hd positive tau cls (fun point => (f0 point).toReal) (tensorMarks d) head) ≤
+      ∑ target : ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s),
+        ∫⁻ head : Configuration d s,
+          firstErrorTargetWholeMajorant first hd positive tau fA rootCap target head := by
+  let value := fun cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s =>
+    ∫⁻ head : Configuration d s,
+      actualErrorClassPaperMarkedRow hd positive tau cls (fun point => (f0 point).toReal) (tensorMarks d) head
+  have split := Fintype.sum_subtype_add_sum_subtype
+    (fun cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s =>
+      ∃ present : Nonempty (Anchor cls), (Classical.choice present).representative.1.data.IsFull) value
+  have vanish : (∑ cls : {cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s //
+      ¬∃ present : Nonempty (Anchor cls), (Classical.choice present).representative.1.data.IsFull}, value cls.1) = 0 := by
+    apply Finset.sum_eq_zero
+    intro cls _
+    calc
+      value cls.1 = ∫⁻ _head : Configuration d s, (0 : ℝ≥0∞) :=
+        lintegral_congr (fun head => unsupported_zero hd positive tau f0 cls.1 cls.2 head)
+      _ = 0 := lintegral_zero
+  rw [vanish, add_zero] at split
+  let embed := sourceTarget (s := s) first rootCap
+  let weight := fun target : ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s) =>
+    ∫⁻ head : Configuration d s, firstErrorTargetWholeMajorant first hd positive tau fA rootCap target head
+  calc
+    _ = ∑ cls : SupportedClass (parameters := parameters) (ell := ell) (s := s), value cls.1 := split.symm
+    _ ≤ ∑ cls : SupportedClass (parameters := parameters) (ell := ell) (s := s),
+        ∫⁻ head : Configuration d s, sourceWhole first hd positive tau fA cls head := by
+      apply Finset.sum_le_sum
+      intro cls _
+      exact lintegral_mono_ae (ae_supported_tensor_whole first hd positive tau f0 fA initialFA cls)
+    _ = ∑ cls : SupportedClass (parameters := parameters) (ell := ell) (s := s), weight (embed cls) := by
+      apply Finset.sum_congr rfl
+      intro cls _
+      exact lintegral_congr (fun head => (target_read first hd positive tau fA rootCap cls head).symm)
+    _ = ∑ target ∈ Finset.univ.image embed, weight target := by
+      symm
+      exact Finset.sum_image (fun _ _ _ _ equal => sourceTarget_injective first rootCap equal)
+    _ ≤ _ := by
+      apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+      intro target _ _
+      exact bot_le
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFirstErrorWholeBound

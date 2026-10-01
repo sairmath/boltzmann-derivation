@@ -40,6 +40,11 @@ TOP_LEVEL_RANK = {
 # Assign their whole modules to Estimates; edge comparisons, cycle detection,
 # and the abstract-cutting boundary remain unchanged.
 EXPLICIT_MODULE_RANK = {
+    "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
+    "Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum": 8,
+    "Boltzmann.Estimates.Section6ActualFirstErrorZero": 8,
+    "Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum": 8,
+    "Boltzmann.Estimates.Section6ActualResidualBudget": 8,
     "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyIteration": 7,

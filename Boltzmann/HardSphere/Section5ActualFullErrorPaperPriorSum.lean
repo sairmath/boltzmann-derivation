@@ -244,3 +244,53 @@ theorem ae_fullErrorPaperPriorIntegral_congr
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullErrorPaperPriorSum
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullErrorPaperPriorSum
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+noncomputable section
+
+/-- Genuine input L1 gives L1 and positivity of the SAME exceptional
+PAPER root integral, before comparison with a geometric majorant. -/
+theorem fullErrorPaperPriorIntegral_L1_nonnegative
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {N s d : ℕ}
+    (retained : FullErrorRetainedClass (N := N) (ell := ell.1) (s := s)
+      (parameters := parameters.definition57ParametersAt ell))
+    (H : Finset ℕ)
+    (included : H ⊆ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet)
+    (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (capPositive : 1 ≤ (parameters.definition57ParametersAt ell).Lambda)
+    (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+    (factor : PhasePoint d → ℝ) (factorL1 : Integrable factor)
+    (factorNonnegative : ∀ point, 0 ≤ factor point)
+    (prior : LabelConfiguration d H → ℝ) (priorL1 : Integrable prior)
+    (priorNonnegative : ∀ root, 0 ≤ prior root) :
+    Integrable (fullErrorPaperPriorIntegral retained H included hd positive tau factor prior) ∧
+      ∀ root, 0 ≤ fullErrorPaperPriorIntegral retained H included hd positive tau factor prior root := by
+  let M := (fullErrorRetainedOneLayer retained).molecule
+  haveI : SigmaFinite (volume : Measure (MoleculeRootConfiguration d M.data)) := Measure.pi.sigmaFinite _
+  haveI : SigmaFinite (volume : Measure (MoleculeNonrootConfiguration d M.data)) := Measure.pi.sigmaFinite _
+  let split := moleculeConfigurationSplitMeasurableEquiv d M.data Identity.equivFin
+  have inverse : MeasurePreserving split.symm
+      ((volume : Measure (MoleculeRootConfiguration d M.data)).prod
+        (volume : Measure (MoleculeNonrootConfiguration d M.data)))
+      (volume : Measure (Configuration d M.data.incidence.lineCount)) :=
+    (measurePreserving_moleculeConfigurationSplitMeasurableEquiv d M.data Identity.equivFin).symm
+  have joint := inverse.integrable_comp_of_integrable
+    (native_L1 retained H included hd positive tau capPositive f0 finite factor factorL1 prior priorL1)
+  constructor
+  · change Integrable (fun root : MoleculeRootConfiguration d M.data =>
+      associatedIntegralEpsilonFactor d M.data epsilon *
+        ∫ nonroot : MoleculeNonrootConfiguration d M.data,
+          native retained H included hd positive tau factor prior
+            (assembleMoleculeConfiguration Identity.equivFin (root, nonroot)))
+    simpa only [Function.comp_apply, split, moleculeConfigurationSplitMeasurableEquiv_symm_apply] using
+      joint.integral_prod_left.const_mul (associatedIntegralEpsilonFactor d M.data epsilon)
+  · intro root
+    apply mul_nonneg (associatedIntegralEpsilonFactor_pos (data := M.data) (d := d) positive).le
+    apply integral_nonneg
+    intro nonroot
+    exact native_nonnegative retained H included hd positive tau factor factorNonnegative prior priorNonnegative _
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualFullErrorPaperPriorSum

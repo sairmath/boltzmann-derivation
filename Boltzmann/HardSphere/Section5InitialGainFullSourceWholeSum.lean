@@ -124,3 +124,36 @@ theorem ae_fullSourcePaperSum_le_imageWholeSum :
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Section5FullSourcePaperHistory (normalizedSections)
+open Section5InitialGainRecursiveSource Section5InitialGainFullSourcePaperSum
+open Section5InitialGainFullSourceTarget Section5InitialGainFullSourceGeometricHistoryIntegral
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+
+/-- Reindex only the nonnegative integral values over the genuine finite
+source image. No measurability of the whole-Q root functions is needed. -/
+theorem fullSourceWholeIntegral_sum_eq_image_sum
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (terminalCap : H.card ≤ parameters.A ell.1)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (fA : ApproximateOneParticleDensity d)
+    (boundaries : ∀ H0 (forest : Equation571InitialGainForest H0),
+      forest.Edge → InitialLinkBoundaryConvention) :
+    (∑ source : FullSource parameters ell H,
+      ∫⁻ root : LabelConfiguration d H,
+        fullSourceWholeGeometricMajorant source.1 source.2 hd positive tau fA
+          (boundaries _ (forest (normalizedSections parameters) source.1)) root) =
+      ∑ target : ↥(fullSourceTargetImage terminalCap),
+        ∫⁻ root : LabelConfiguration d H,
+          fullSourceImageWholeGeometricMajorant terminalCap hd positive tau fA boundaries target root := by
+  symm
+  exact (sourceImageEquiv terminalCap).symm.sum_comp
+    (fun source => ∫⁻ root : LabelConfiguration d H,
+      sourceWholeValue hd positive tau fA boundaries source root)
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFullSourceWholeSum

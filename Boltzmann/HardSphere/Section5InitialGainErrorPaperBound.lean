@@ -485,3 +485,26 @@ theorem ae_actualNextErrorOne_le_prefixSourceRows
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound
+open Classical Boltzmann.Molecule
+
+/-- Every previous subset of the identity PAPER endpoint lies below the
+actual previous-layer cutoff, including when its full prefix family is empty. -/
+theorem identityErrorPrevious_card_le
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {s d : ℕ}
+    (hd : 2 ≤ d) (compatible : parameters.DimensionCompatible d)
+    (terminalRootCap : s ≤ parameters.A ell.1)
+    (cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s)
+    (anchor : Definition537PhysicalErrorTailPlacementAnchor cls
+      (definition537PhysicalActualErrorNormalizedAdmissibleTailSubset
+        (definition537Definition511FErrorParticleCount cls - s) cls le_rfl))
+    (full : anchor.representative.1.data.IsFull)
+    (H : {H : Finset ℕ // H ∈
+      (fullErrorRetainedOneLayer (errorAnchorFullSectorClass cls le_rfl anchor full 1
+        (definition537Definition511FErrorParticleCount cls - s) le_rfl)).molecule.labels.labelSet.powerset}) :
+    H.1.card ≤ parameters.A (ell.1 - 1) :=
+  identityPrevious_card_le hd compatible terminalRootCap cls anchor full H
+
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorPaperBound

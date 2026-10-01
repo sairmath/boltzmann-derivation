@@ -277,3 +277,39 @@ theorem ae_actualNextErrorOne_le_imageWholeSum
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum
+
+namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum
+open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical
+open Section5InitialGainErrorSourceTarget Section5InitialGainErrorHistoryIntegral
+open Section5InitialGainRecursiveSource
+open Section5FullSourcePaperHistory (normalizedSections)
+open scoped BigOperators ENNReal
+noncomputable section
+
+/-- Reindex the values of the individual whole-Q integrals by the proved
+coefficient-one finite source image; no measurability of Q is required. -/
+theorem errorSourceWholeIntegral_sum_eq_image_sum
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {s d : ℕ}
+    (two : 2 ≤ ell.1) (hd : 2 ≤ d) (compatible : parameters.DimensionCompatible d)
+    (terminalCap : s ≤ parameters.A ell.1)
+    {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (fA : ApproximateOneParticleDensity d)
+    (boundaries : ∀ H0 (leaf : Equation571InitialGainForest H0), leaf.Edge → InitialLinkBoundaryConvention) :
+    (∑ source : Source (s := s) two, ∫⁻ head : Configuration d s,
+      errorSourceWholeGeometricMajorant two (identityRetained source.1) source.2.1.1
+        (Finset.mem_powerset.mp source.2.1.2) source.2.2.1 source.2.2.2 hd positive tau fA
+        (boundaries _ (forest (normalizedSections parameters) source.2.2.1))
+        (remark513PaperConfigurationToMoleculeRoot
+          (fullErrorRetainedOneLayer (identityRetained source.1)).molecule s
+          (fullErrorRetainedRepresentative_conditions (identityRetained source.1)).1.1.1.2.2.1
+          ((paperConfigurationMeasurableEquiv d s).symm head))) =
+      ∑ target : ↥(identitySourceTargetImage (s := s) two hd compatible terminalCap),
+        ∫⁻ head : Configuration d s,
+          errorSourceImageWholeGeometricMajorant two hd compatible terminalCap positive tau fA boundaries target head := by
+  symm
+  exact (sourceImageEquiv two hd compatible terminalCap).symm.sum_comp
+    (fun source => ∫⁻ head : Configuration d s, sourceWholeValue two hd positive tau fA boundaries source head)
+
+end
+end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainErrorWholeSum
