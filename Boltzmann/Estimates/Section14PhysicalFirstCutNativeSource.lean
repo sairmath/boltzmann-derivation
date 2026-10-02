@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section14FirstCutNativePhysicalIntegral
+import Boltzmann.Estimates.Section14CanonicalNextCutNativeSource
 import Boltzmann.Estimates.Section14PhysicalFixedChildCutWord
 
 /-!
@@ -26,6 +27,8 @@ open Section14FirstCutAllFixedSource Section14FirstCutNativePhysicalIntegral
 open GeneralCutRawStateRecovery BackwardPrefixSuccessor RegularJointBackwardAssembly
 open TerminalFreeBackwardKernel Section14FirstCutInitialPins Section14FirstCutCollisionLive
 open Section14FirstCutBackwardPhysicalSource
+open Section14NextCutAllFixedSource Section14NextCutFreeNativeInput
+open Section14CanonicalNextCutNativeSource
 open scoped ENNReal ProbabilityTheory
 
 noncomputable section
@@ -250,6 +253,99 @@ theorem original_mixed_input_next_backward_source
   exact next_cut_backward_physical_source Target TargetWf schedule last hlast
     (target_fixed_top parameters M member hasAtom) sourceSchedule nextLast nextTerminal sourceP nextC
     positive (copied freeState) other htest
+
+/-- EACH original supplied root retains its exact weighted Q and mask
+through two actual native cuts. Each full free state chooses its OWN next
+copied tuple before the genuine all-fixed remainder source. -/
+theorem original_mixed_input_second_native_source
+    (originalSchedule : (Boundary).data.incidence.Definition73AtomLinearization)
+    (original : (Boundary).data.incidence.Definition73AtomBranchPresentationFamily)
+    (last : Fin (Target).incidence.atomCount)
+    (hlast : last.val + 1 = (Target).incidence.atomCount)
+    (selectedC : (Target).incidence.atomKind
+      ((Section14RootSegment.schedule Root originalSchedule).atomAt last) = .C)
+    (nextLast : Fin (generalCutOutputData Target TargetWf
+      {(Section14RootSegment.schedule Root originalSchedule).atomAt last} false).incidence.atomCount)
+    (nextTerminal : nextLast.val + 1 = (generalCutOutputData Target TargetWf
+      {(Section14RootSegment.schedule Root originalSchedule).atomAt last} false).incidence.atomCount)
+    (nextC : (generalCutOutputData Target TargetWf
+      {(Section14RootSegment.schedule Root originalSchedule).atomAt last} false).incidence.atomKind
+        ((terminalOutputSchedule Target TargetWf (Section14RootSegment.schedule Root originalSchedule)
+          last false).atomAt nextLast) = .C)
+    (d : ℕ) {epsilon : ℝ} (positive : 0 < epsilon)
+    (fixed : FixedTopPhase d (Boundary).data.incidence)
+    (tau : PositiveLayerWidth) (speed beta : ℝ)
+    (f remainder : PhasePoint d → ℝ) (V : Finset (Boundary).data.incidence.Edge)
+    (measurableF : Measurable f) (measurableR : Measurable remainder)
+    (mask : Definition73AllEdgeRealAssociatedVariables d (Target).incidence → ℝ≥0∞)
+    (measurableMask : Measurable mask) :
+    let Q := weightedInput (Boundary).data tau (Root).1.1 speed
+      (Boltzmann.layerBeta parameters.L beta parameters.ell) f remainder V
+    let schedule := Section14RootSegment.schedule Root originalSchedule
+    let p := presentations Root original
+    let selection := ({schedule.atomAt last} : Finset (Target).incidence.Atom)
+    let free := generalCutOutputData Target TargetWf selection true
+    let freeWf := generalCutOutputData_wellFormed Target TargetWf selection true
+    let freeSchedule := terminalOutputSchedule Target TargetWf schedule last true
+    let freeP := terminalFreePresentations Target TargetWf schedule last p
+    let source := generalCutOutputData Target TargetWf selection false
+    let sourceWf := generalCutOutputData_wellFormed Target TargetWf selection false
+    let sourceSchedule := terminalOutputSchedule Target TargetWf schedule last false
+    let sourceP := terminalFixedPresentations Target TargetWf schedule last p
+    let copied := fun (freeState : Definition73AllEdgeRealAssociatedVariables d free.incidence) =>
+      fun edge : Definition73FixedEdge source.incidence =>
+      generalCutFixedPhaseFromFree Target TargetWf selection d
+        (fixedTopToAllFixed Target (target_fixed_top parameters M member hasAtom) (fun _ => fixed Root))
+        (definition73RestrictStarPhase d free.incidence freeState.1)
+        (generalCutOutputFixedEdge Target TargetWf selection false edge)
+    let nextSelection := ({sourceSchedule.atomAt nextLast} : Finset source.incidence.Atom)
+    let nextFree := generalCutOutputData source sourceWf nextSelection true
+    let nextFreeWf := generalCutOutputData_wellFormed source sourceWf nextSelection true
+    let nextFreeSchedule := terminalOutputSchedule source sourceWf sourceSchedule nextLast true
+    let nextFreeP := terminalFreePresentations source sourceWf sourceSchedule nextLast sourceP
+    let nextCopied := fun freeState (nextFreeState : Definition73AllEdgeRealAssociatedVariables d nextFree.incidence) =>
+      fun edge : Definition73FixedEdge (generalCutOutputData source sourceWf nextSelection false).incidence =>
+      generalCutFixedPhaseFromFree source sourceWf nextSelection d (copied freeState)
+        (definition73RestrictStarPhase d nextFree.incidence nextFreeState.1)
+        (generalCutOutputFixedEdge source sourceWf nextSelection false edge)
+    let recovered := fun freeState nextFreeState targetState =>
+      recoverOriginalCutPair Target TargetWf selection d
+        (freeState, recoverOriginalCutPair source sourceWf nextSelection d (nextFreeState, targetState))
+    (∫⁻ state, Q state * mask (stateCopy Root state)
+      ∂retainedFixedTopKernel originalSchedule (Boundary).wellFormed.linePathWellFormed original epsilon fixed) =
+      ∫⁻ freeState, (∫⁻ nextFreeState, ∫⁻ targetState,
+        Q (stateRecover Root (recovered freeState nextFreeState targetState)) *
+          mask (recovered freeState nextFreeState targetState)
+        ∂nextAllFixedKernel Target TargetWf schedule last hlast
+          (target_fixed_top parameters M member hasAtom) sourceSchedule nextLast nextTerminal nextC sourceP epsilon
+            (nextCopied freeState nextFreeState)
+        ∂retainedFixedTopKernel nextFreeSchedule nextFreeWf.linePathWellFormed nextFreeP epsilon
+          (terminalFreeFixedTop source sourceWf sourceSchedule nextLast nextTerminal
+            (sourceFixedTopInput Target TargetWf schedule last (copied freeState))))
+        ∂retainedFixedTopKernel freeSchedule freeWf.linePathWellFormed freeP epsilon
+          (terminalFreeFixedTop Target TargetWf schedule last hlast (fun _ => fixed Root)) := by
+  intro Q schedule p selection free freeWf freeSchedule freeP source sourceWf sourceSchedule sourceP
+    copied nextSelection nextFree nextFreeWf nextFreeSchedule nextFreeP nextCopied recovered
+  have measurableQ : Measurable Q := measurable_weightedInput (Boundary).data tau (Root).1.1 speed
+    (Boltzmann.layerBeta parameters.L beta parameters.ell) f remainder V measurableF measurableR
+  have first := original_mixed_input_first_native_source parameters M member hasAtom
+    originalSchedule original last hlast selectedC d positive fixed tau speed beta f remainder V
+    measurableF measurableR mask measurableMask
+  refine first.trans ?_
+  apply lintegral_congr
+  intro freeState
+  let test := fun sourceState : Definition73AllEdgeRealAssociatedVariables d source.incidence =>
+    Q (stateRecover Root (recoverOriginalCutPair Target TargetWf selection d (freeState, sourceState))) *
+      mask (recoverOriginalCutPair Target TargetWf selection d (freeState, sourceState))
+  have hreader : Measurable (fun sourceState : Definition73AllEdgeRealAssociatedVariables d source.incidence =>
+      recoverOriginalCutPair Target TargetWf selection d (freeState, sourceState)) :=
+    (measurable_recoverOriginalCutPair Target TargetWf selection d).comp
+      (measurable_const.prodMk measurable_id)
+  have htest : Measurable test :=
+    (measurableQ.comp ((measurable_stateRecover Root d).comp hreader)).fun_mul
+      (measurableMask.comp hreader)
+  exact all_fixed_native_next_source Target TargetWf schedule last hlast
+    (target_fixed_top parameters M member hasAtom) p nextLast nextTerminal nextC positive (copied freeState) htest
 
 end
 end Boltzmann.Molecule.Section14PhysicalFirstCutNativeSource
