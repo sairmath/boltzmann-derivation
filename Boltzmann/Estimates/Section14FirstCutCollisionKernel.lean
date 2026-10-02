@@ -49,9 +49,15 @@ variable {d : ℕ}
 
 include fixedAreTop
 
+omit fixedAreTop in
 /-- Genuine C reverse kernel exchange at EACH phi/nu, with the original
 contact draw and SAME signed clock. No full source identity is assumed. -/
-theorem first_cut_actual_C_reverse_step
+theorem first_cut_actual_C_reverse_step_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (index : Fin (Fixed).atomCount)
     (collision : (Fixed).atomKind ((fixedSchedule).atomAt index) = .C)
@@ -86,7 +92,7 @@ theorem first_cut_actual_C_reverse_step
     exact kind.symm.trans collision
   have distinct := actualBottomOwnerPair_distinct fixedSchedule fixedPath (fixedP presentations) index
   change owners.1 ≠ owners.2 at distinct
-  have restore := first_cut_live_collision_two_update data wf schedule last hlast fixedAreTop
+  have restore := first_cut_live_collision_two_update_of_inherited data wf schedule last hlast inheritedFrozen
     presentations atom collision fixed live (live (outputOldLine data wf selection false owners.1))
       (live (outputOldLine data wf selection false owners.2))
   change firstCutLive data wf schedule last fixed
@@ -128,13 +134,35 @@ theorem first_cut_actual_C_reverse_step
   funext output
   apply Prod.ext
   · rfl
-  have update := first_cut_live_collision_two_update data wf schedule last hlast fixedAreTop
+  have update := first_cut_live_collision_two_update_of_inherited data wf schedule last hlast inheritedFrozen
     presentations atom collision fixed live output.2.1 output.2.2
   change firstCutLive data wf schedule last fixed
       (Function.update (Function.update live (outputOldLine data wf selection false owners.1) output.2.1)
         (outputOldLine data wf selection false owners.2) output.2.2) = _ at update
   rw [firstEq, secondEq] at update
   exact update
+
+/-- Genuine C reverse kernel exchange at EACH phi/nu, with the original
+contact draw and SAME signed clock. No full source identity is assumed. -/
+theorem first_cut_actual_C_reverse_step
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (index : Fin (Fixed).atomCount)
+    (collision : (Fixed).atomKind ((fixedSchedule).atomAt index) = .C)
+    (epsilon : ℝ) (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence) :
+    (actualReverseLiveKernel schedule wf.linePathWellFormed presentations
+      (originalIndex data wf schedule last hlast index) epsilon live).map
+        (fun step => (step.1, firstCutLive data wf schedule last fixed step.2)) =
+      actualReverseLiveKernel fixedSchedule fixedPath (fixedP presentations) index epsilon
+        (firstCutLive data wf schedule last fixed live) := by
+  apply first_cut_actual_C_reverse_step_of_inherited data wf schedule last hlast
+    _ presentations index collision epsilon fixed live
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutCollisionKernel

@@ -66,7 +66,8 @@ variable {d : ℕ}
 
 private abbrev OtherPhase := OtherLine data wf schedule last → PhasePoint d
 
-private def allFixedSplit : Definition73LinePhaseConfiguration d (Fixed) ≃ᵐ
+/-- The actual native phase chart used by the physical first-cut source. -/
+def allFixedSplit : Definition73LinePhaseConfiguration d (Fixed) ≃ᵐ
     Definition73FixedPhaseConfiguration d (Fixed) × OtherPhase (d := d) data wf schedule last :=
   (MeasurableEquiv.piEquivPiSubtypeProd (fun _ : (Fixed).Line => PhasePoint d)
     (fun line => line ∈ Set.range (fixedLine data wf schedule last))).trans
@@ -75,7 +76,8 @@ private def allFixedSplit : Definition73LinePhaseConfiguration d (Fixed) ≃ᵐ
           (fixedLineEquiv data wf schedule last hlast fixedAreTop))
         (MeasurableEquiv.refl (OtherPhase (d := d) data wf schedule last)))
 
-private theorem allFixedSplit_apply (top : Definition73LinePhaseConfiguration d (Fixed)) :
+/-- Literal fixed-line and complementary-line reads of the actual chart. -/
+theorem allFixedSplit_apply (top : Definition73LinePhaseConfiguration d (Fixed)) :
     allFixedSplit data wf schedule last hlast fixedAreTop top =
       ((fun edge : Definition73FixedEdge Fixed => top ((Fixed).lineOfEdge edge.val)),
         fun line : OtherLine data wf schedule last => top line.val) := by
@@ -224,7 +226,8 @@ theorem all_fixed_remainder_source_readback
   filter_upwards [law] with state good
   exact ⟨fun edge => congrFun good.1 edge, good.2⟩
 
-private theorem kernel_lintegral
+/-- EACH supplied copied tuple uses its OWN explicit complementary-volume bind. -/
+theorem all_fixed_remainder_source_lintegral
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (epsilon : ℝ) (fixed : Definition73FixedPhaseConfiguration d (Fixed))
     {F : Definition73AllEdgeRealAssociatedVariables d (Fixed) → ℝ≥0∞} (hF : Measurable F) :
@@ -290,7 +293,7 @@ theorem all_fixed_remainder_source_joint
         (by simpa only [Function.comp_def, MeasurableEquiv.apply_symm_apply] using
           (hinner.comp split.symm.measurable).aemeasurable)
     _ = _ := lintegral_congr fun fixed =>
-      (kernel_lintegral data wf schedule last hlast fixedAreTop presentations epsilon fixed
+      (all_fixed_remainder_source_lintegral data wf schedule last hlast fixedAreTop presentations epsilon fixed
         (hQ.comp measurable_prodMk_left)).symm
 
 end

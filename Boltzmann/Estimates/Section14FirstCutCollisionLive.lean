@@ -143,18 +143,31 @@ variable (hlast : last.val + 1 = data.incidence.atomCount)
 
 include hlast fixedAreTop
 
-private theorem collision_owner_principal (port : (Fixed).Port)
+omit fixedAreTop in
+private theorem collision_owner_principal_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
+    (port : (Fixed).Port)
     (collision : (Fixed).atomKind ((Fixed).portAtom port) = .C) :
     ((fixedPath).lineEnds.bottomEndOf ((Fixed).lineOfEdge ((Fixed).portEdge port))).val ∉ (Fixed).fixedEndEdges := by
   intro member
   let bottom := (fixedPath).lineEnds.bottomEndOf ((Fixed).lineOfEdge ((Fixed).portEdge port))
-  have avoid := actual_collision_port_avoids_fixed_bottom data wf schedule last hlast fixedAreTop
+  have avoid := actual_collision_port_avoids_fixed_bottom_of_inherited data wf schedule last hlast inheritedFrozen
     ⟨bottom.val, member⟩ bottom.property port collision
   exact avoid ((fixedPath).lineEnds.lineOfEdge_bottomEndOf _).symm
 
+omit fixedAreTop in
 /-- EACH phi/nu and the actual original-order C presentation commute with
 its genuine two-owner update. Frozen fragments are exact spectators. -/
-theorem first_cut_live_collision_two_update
+theorem first_cut_live_collision_two_update_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (atom : (Fixed).Atom) (collision : (Fixed).atomKind atom = .C)
     (fixed : Definition73FixedPhaseConfiguration d (Fixed))
@@ -174,8 +187,8 @@ theorem first_cut_live_collision_two_update
     (congrArg (Fixed).atomKind (((Fixed).mem_bottomPortsAt atom p.bottomFirst).mp p.bottomFirst_mem).1).trans collision
   have secondC : (Fixed).atomKind ((Fixed).portAtom p.bottomSecond) = .C :=
     (congrArg (Fixed).atomKind (((Fixed).mem_bottomPortsAt atom p.bottomSecond).mp p.bottomSecond_mem).1).trans collision
-  have firstPrincipal := collision_owner_principal data wf schedule last hlast fixedAreTop p.bottomFirst firstC
-  have secondPrincipal := collision_owner_principal data wf schedule last hlast fixedAreTop p.bottomSecond secondC
+  have firstPrincipal := collision_owner_principal_of_inherited data wf schedule last hlast inheritedFrozen p.bottomFirst firstC
+  have secondPrincipal := collision_owner_principal_of_inherited data wf schedule last hlast inheritedFrozen p.bottomSecond secondC
   have projectionNe (line other : (Fixed).Line)
       (hline : ((fixedPath).lineEnds.bottomEndOf line).val ∉ (Fixed).fixedEndEdges)
       (hother : ((fixedPath).lineEnds.bottomEndOf other).val ∉ (Fixed).fixedEndEdges)
@@ -204,6 +217,29 @@ theorem first_cut_live_collision_two_update
           firstCutLive_principal data wf schedule last fixed _ line member,
           firstCutLive_principal data wf schedule last fixed live line member,
           Function.update_of_ne oldSecondNe, Function.update_of_ne oldFirstNe]
+
+/-- EACH phi/nu and the actual original-order C presentation commute with
+its genuine two-owner update. Frozen fragments are exact spectators. -/
+theorem first_cut_live_collision_two_update
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (atom : (Fixed).Atom) (collision : (Fixed).atomKind atom = .C)
+    (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence) (a b : PhasePoint d) :
+    let p := terminalFixedPresentations data wf schedule last presentations atom
+    let first := (Fixed).lineOfEdge ((Fixed).portEdge p.bottomFirst)
+    let second := (Fixed).lineOfEdge ((Fixed).portEdge p.bottomSecond)
+    firstCutLive data wf schedule last fixed
+        (Function.update (Function.update live (outputOldLine data wf selection false first) a)
+          (outputOldLine data wf selection false second) b) =
+      Function.update (Function.update (firstCutLive data wf schedule last fixed live) first a) second b := by
+  apply first_cut_live_collision_two_update_of_inherited data wf schedule last hlast
+    _ presentations atom collision fixed live a b
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutCollisionLive

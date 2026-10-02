@@ -83,17 +83,16 @@ local notation "Fixed" => MoleculeData.incidence (generalCutOutputData data wf s
 
 include hlast fixedAreTop
 
-private theorem whole_fixed_bottom_port
+omit hlast fixedAreTop in
+private theorem whole_internal_bottom_port
+    (entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass))
     (edge : Definition73FixedEdge Whole) (bottom : (Whole).IsBottomEnd edge.val)
+    (copyRead : internalFixedCopy data wf selection entry = edge)
     (port : (Whole).Port) (side : (Whole).portSide port = .bottom)
     (owner : (Whole).lineOfEdge ((Whole).portEdge port) = (Whole).lineOfEdge edge.val) :
-    ∃ entry : Σ edgeClass : AffectedOriginalClass hp selection,
-      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass),
-      internalFixedCopy data wf selection entry = edge ∧
-        port = (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp entry.1.val)
-          (Incidence.bottomPort entry.2.val entry.2.property.2.1)).val := by
-  obtain ⟨entry, copyRead⟩ := first_cut_fixed_bottom_internal
-    data wf schedule last hlast fixedAreTop edge bottom
+    port = (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp entry.1.val)
+      (Incidence.bottomPort entry.2.val entry.2.property.2.1)).val := by
   have pair := internal_o_pair_in_remainder data wf schedule last entry
   have ports := internal_pair_original_ports data wf selection entry.1 entry.2
   dsimp only [generalCutData] at ports
@@ -121,7 +120,6 @@ private theorem whole_fixed_bottom_port
     rw [copyRead]
     exact ((Whole).mem_edgesOfLine _ _).mpr owner
   rw [coverage, Finset.mem_insert, Finset.mem_singleton] at member
-  refine ⟨entry, copyRead, ?_⟩
   rcases member with lower | upper
   · have unique := Finset.card_eq_one_iff_existsUnique.mp ((wholePath).nonemptyEndArity _ .fixed fixedForm)
     exact unique.unique (((Whole).mem_portsOfEdge _ _).mpr lower)
@@ -133,17 +131,20 @@ private theorem whole_fixed_bottom_port
     rw [same, topSide] at side
     cases side
 
-/-- Every actual bottom port on a frozen remainder owner decodes to its
-OWN literal original internal O bottom port, with the class/index retained. -/
-theorem actual_fixed_bottom_owner_original_port
+omit hlast fixedAreTop in
+/-- The internal-copy branch transports its actual bottom port to the SAME
+ original omitted-O port, independently of inherited fixed-end orientation. -/
+theorem actual_internal_bottom_owner_original_port
     (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val)
+    (entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass))
+    (copyRead : internalFixedCopy data wf selection entry =
+      generalCutOutputFixedEdge data wf selection false edge)
     (port : (Fixed).Port) (side : (Fixed).portSide port = .bottom)
     (owner : (Fixed).lineOfEdge ((Fixed).portEdge port) = (Fixed).lineOfEdge edge.val) :
-    ∃ entry : Σ edgeClass : AffectedOriginalClass hp selection,
-      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass),
-      ((generalCutOutputRealization data wf selection false).portEquiv.symm port).val =
-        (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp entry.1.val)
-          (Incidence.bottomPort entry.2.val entry.2.property.2.1)).val := by
+    ((generalCutOutputRealization data wf selection false).portEquiv.symm port).val =
+      (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp entry.1.val)
+        (Incidence.bottomPort entry.2.val entry.2.property.2.1)).val := by
   let r := generalCutOutputRealization data wf selection false
   let oldBottom := r.bottomEndEquiv.symm ⟨edge.val, bottom⟩
   have mapped := r.bottomEndEquiv_edge oldBottom
@@ -168,9 +169,35 @@ theorem actual_fixed_bottom_owner_original_port
   rw [Equiv.apply_symm_apply] at secondLine
   have wholeLine := congrArg Subtype.val
     (r.lineEquiv.injective (firstLine.symm.trans (owner.trans secondLine)))
-  obtain ⟨entry, _, originalPort⟩ := whole_fixed_bottom_port data wf schedule last hlast fixedAreTop
-    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom oldPort.val oldSide wholeLine
-  exact ⟨entry, originalPort⟩
+  exact whole_internal_bottom_port data wf schedule last entry
+    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom copyRead oldPort.val oldSide wholeLine
+
+/-- Every actual bottom port on a frozen remainder owner decodes to its
+OWN literal original internal O bottom port, with the class/index retained. -/
+theorem actual_fixed_bottom_owner_original_port
+    (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val)
+    (port : (Fixed).Port) (side : (Fixed).portSide port = .bottom)
+    (owner : (Fixed).lineOfEdge ((Fixed).portEdge port) = (Fixed).lineOfEdge edge.val) :
+    ∃ entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass),
+      ((generalCutOutputRealization data wf selection false).portEquiv.symm port).val =
+        (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp entry.1.val)
+          (Incidence.bottomPort entry.2.val entry.2.property.2.1)).val := by
+  let r := generalCutOutputRealization data wf selection false
+  let oldBottom := r.bottomEndEquiv.symm ⟨edge.val, bottom⟩
+  have mapped := r.bottomEndEquiv_edge oldBottom
+  rw [Equiv.apply_symm_apply] at mapped
+  have decoded : oldBottom.val.val = (r.edgeEquiv.symm edge.val).val := by
+    have read := congrArg (fun e => (r.edgeEquiv.symm e).val) mapped
+    simpa only [Equiv.symm_apply_apply] using read.symm
+  have wholeBottom : (Whole).IsBottomEnd
+      (generalCutOutputFixedEdge data wf selection false edge).val := by
+    change (Whole).IsBottomEnd (r.edgeEquiv.symm edge.val).val
+    exact decoded ▸ oldBottom.val.property
+  obtain ⟨entry, copyRead⟩ := first_cut_fixed_bottom_internal data wf schedule last hlast fixedAreTop
+    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom
+  exact ⟨entry, actual_internal_bottom_owner_original_port data wf schedule last
+    edge bottom entry copyRead port side owner⟩
 
 end
 end Boltzmann.Molecule.Section14FirstCutFrozenOwners

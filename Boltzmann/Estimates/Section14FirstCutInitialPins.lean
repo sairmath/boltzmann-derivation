@@ -77,31 +77,22 @@ private theorem free_anchor_owner
   rw [decoded, generalCutAnchorWholeStar_val, generalCutRaw_lineOfEdge_named]
   rfl
 
-/-- EVERY actual fixed bottom is pinned by the standard same-class free
-anchor to the supplied step's original live owner, pointwise. -/
-theorem first_cut_standard_fixed_bottom_pin
-    (fixedAreTop : ∀ edge : data.incidence.Edge,
-      edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge)
+/-- The actual internal-copy branch reads its SAME free anchor, without
+ requiring inherited original fixed edges to be TOP. This is consumed by
+ the next actual ALL-fixed remainder cut. -/
+theorem first_cut_standard_internal_bottom_pin
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
     (top : Definition73LinePhaseConfiguration d data.incidence)
     (step : ℝ × Definition73LinePhaseConfiguration d data.incidence)
-    (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val) :
+    (edge : Definition73FixedEdge Fixed)
+    (entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass))
+    (copyRead : internalFixedCopy data wf selection entry =
+      generalCutOutputFixedEdge data wf selection false edge) :
     firstCutStandardFixed data wf schedule last hlast presentations originalFixed top step edge =
       step.2 (outputOldLine data wf selection false ((Fixed).lineOfEdge edge.val)) := by
   let r := generalCutOutputRealization data wf selection false
-  let oldBottom := r.bottomEndEquiv.symm ⟨edge.val, bottom⟩
-  have mapped := r.bottomEndEquiv_edge oldBottom
-  rw [Equiv.apply_symm_apply] at mapped
-  have decoded : oldBottom.val.val = (r.edgeEquiv.symm edge.val).val := by
-    have read := congrArg (fun e => (r.edgeEquiv.symm e).val) mapped
-    simpa only [Equiv.symm_apply_apply] using read.symm
-  have wholeBottom : (Whole).IsBottomEnd
-      (generalCutOutputFixedEdge data wf selection false edge).val := by
-    change (Whole).IsBottomEnd (r.edgeEquiv.symm edge.val).val
-    exact decoded ▸ oldBottom.val.property
-  obtain ⟨entry, copyRead⟩ := first_cut_fixed_bottom_internal data wf schedule last hlast fixedAreTop
-    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom
   let copy : AffectedFixedCopy hp ha selection entry.1 :=
     ⟨entry.2.val, entry.2.property.2.2⟩
   have namedCopy : internalFixedCopy data wf selection entry =
@@ -127,6 +118,34 @@ theorem first_cut_standard_fixed_bottom_pin
   change (terminalFreeStepState data wf schedule last hlast presentations top step).1
       (generalCutAnchorFreeStar data wf selection entry.1).val = _
   rw [terminalFreeStepState_anchor, free_anchor_owner, fixedOwner]
+
+/-- EVERY actual fixed bottom is pinned by the standard same-class free
+anchor to the supplied step's original live owner, pointwise. -/
+theorem first_cut_standard_fixed_bottom_pin
+    (fixedAreTop : ∀ edge : data.incidence.Edge,
+      edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge)
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
+    (top : Definition73LinePhaseConfiguration d data.incidence)
+    (step : ℝ × Definition73LinePhaseConfiguration d data.incidence)
+    (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val) :
+    firstCutStandardFixed data wf schedule last hlast presentations originalFixed top step edge =
+      step.2 (outputOldLine data wf selection false ((Fixed).lineOfEdge edge.val)) := by
+  let r := generalCutOutputRealization data wf selection false
+  let oldBottom := r.bottomEndEquiv.symm ⟨edge.val, bottom⟩
+  have mapped := r.bottomEndEquiv_edge oldBottom
+  rw [Equiv.apply_symm_apply] at mapped
+  have decoded : oldBottom.val.val = (r.edgeEquiv.symm edge.val).val := by
+    have read := congrArg (fun e => (r.edgeEquiv.symm e).val) mapped
+    simpa only [Equiv.symm_apply_apply] using read.symm
+  have wholeBottom : (Whole).IsBottomEnd
+      (generalCutOutputFixedEdge data wf selection false edge).val := by
+    change (Whole).IsBottomEnd (r.edgeEquiv.symm edge.val).val
+    exact decoded ▸ oldBottom.val.property
+  obtain ⟨entry, copyRead⟩ := first_cut_fixed_bottom_internal data wf schedule last hlast fixedAreTop
+    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom
+  exact first_cut_standard_internal_bottom_pin data wf schedule last hlast presentations
+    originalFixed top step edge entry copyRead
 
 /-- The actual standard copied tuple initializes every pending range at
 that SAME selected-step live output, before any observable is chosen. -/

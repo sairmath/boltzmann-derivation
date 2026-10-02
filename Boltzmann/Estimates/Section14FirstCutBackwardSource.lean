@@ -48,10 +48,16 @@ local notation "fixedP" => terminalFixedPresentations data wf schedule last
 
 include hlast fixedAreTop selectedC
 
+omit fixedAreTop in
 /-- The SAME literal H(phi,k) maps the original full-history backward
 prefix law to the actual remainder law at EACH supplied compatible input.
 The source identity is proved, with all original clocks retained. -/
-theorem first_cut_backward_prefix_source
+theorem first_cut_backward_prefix_source_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (epsilon : ℝ) (count : ℕ) (sourceBound : count ≤ data.incidence.atomCount)
     (targetBound : count ≤ (Fixed).atomCount)
@@ -97,7 +103,7 @@ theorem first_cut_backward_prefix_source
     have pairEq : actualTopOutputPair fixedSchedule (fixedP presentations) targetIndex
         (firstCutLive data wf schedule last fixed live) =
         actualTopOutputPair schedule presentations sourceIndex live :=
-      first_cut_actual_pair_readback data wf schedule last hlast fixedAreTop
+      first_cut_actual_pair_readback_of_inherited data wf schedule last hlast inheritedFrozen
         presentations targetIndex fixed live pins
     have stepMap : (actualReverseLiveKernel schedule wf.linePathWellFormed presentations
         sourceIndex epsilon live).map
@@ -106,14 +112,14 @@ theorem first_cut_backward_prefix_source
           (firstCutLive data wf schedule last fixed live) := by
       cases kind : (Fixed).atomKind ((fixedSchedule).atomAt targetIndex) with
       | C =>
-        exact first_cut_actual_C_reverse_step data wf schedule last hlast fixedAreTop
+        exact first_cut_actual_C_reverse_step_of_inherited data wf schedule last hlast inheritedFrozen
           presentations targetIndex kind epsilon fixed live
       | O =>
         exact first_cut_actual_O_reverse_step data wf schedule last hlast
           presentations targetIndex kind epsilon fixed live pins
     have lowerPins : ∀ᵐ step ∂actualReverseLiveKernel schedule wf.linePathWellFormed presentations
         sourceIndex epsilon live, PendingOverlapPins data wf schedule last presentations count fixed step.2 :=
-      ae_first_cut_step_pending_pins data wf schedule last hlast fixedAreTop selectedC
+      ae_first_cut_step_pending_pins_of_inherited data wf schedule last hlast selectedC inheritedFrozen
         presentations targetIndex epsilon fixed live pins
     rw [backwardPrefixKernel_succ, backwardPrefixKernel_succ]
     apply Measure.ext_of_lintegral _
@@ -168,6 +174,29 @@ theorem first_cut_backward_prefix_source
           targetIndex epsilon (firstCutLive data wf schedule last fixed live) := by
         rw [← lintegral_map hH hstep, stepMap]
       _ = _ := rfl
+
+/-- The SAME literal H(phi,k) maps the original full-history backward
+prefix law to the actual remainder law at EACH supplied compatible input.
+The source identity is proved, with all original clocks retained. -/
+theorem first_cut_backward_prefix_source
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (epsilon : ℝ) (count : ℕ) (sourceBound : count ≤ data.incidence.atomCount)
+    (targetBound : count ≤ (Fixed).atomCount)
+    (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence)
+    (pins : PendingOverlapPins data wf schedule last presentations count fixed live) :
+    (backwardPrefixKernel schedule wf.linePathWellFormed presentations epsilon count sourceBound live).map
+      (fun history => firstCutHistory data wf schedule last count (fixed, history)) =
+      backwardPrefixKernel fixedSchedule fixedPath (fixedP presentations) epsilon count targetBound
+        (firstCutLive data wf schedule last fixed live) := by
+  apply first_cut_backward_prefix_source_of_inherited data wf schedule last hlast selectedC
+    _ presentations epsilon count sourceBound targetBound fixed live pins
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutBackwardSource

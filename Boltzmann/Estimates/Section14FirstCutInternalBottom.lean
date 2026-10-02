@@ -125,13 +125,14 @@ private theorem copy_port_read
   · rw [orderedOriginalBondPortEquiv_side]
     exact (EdgeFormData.fixedCopy_orientation _ _ copy).2.2.2
 
-/-- Every actual first-cut fixed bottom has its exact internal omitted
-class/index identity. Inherited fixed tops and endpoint copies are excluded
-by their original/actual port sides, not by an assumed output classification. -/
-theorem first_cut_fixed_bottom_internal
+/-- A terminal singleton cut retains a literal original fixed BOTTOM or
+ creates its own internal O copy. The inherited alternative is necessary
+ when the original source is the actual ALL-fixed first remainder. -/
+theorem first_cut_fixed_bottom_inherited_or_internal
     (hlast : last.val + 1 = (M).atomCount)
-    (fixedAreTop : ∀ edge : (M).Edge, edge ∈ (M).fixedEndEdges → (M).IsTopEnd edge)
     (edge : Definition73FixedEdge Whole) (bottom : (Whole).IsBottomEnd edge.val) :
+    (∃ original : Definition73FixedEdge (M), (M).IsBottomEnd original.val ∧
+      generalCutFixedEdgeEquiv hp ha S edge = Sum.inl original) ∨
     ∃ entry : Σ edgeClass : AffectedOriginalClass hp S,
       InternalUnselected (affectedSelectedIndices hp ha S edgeClass),
       internalFixedCopy data wf S entry = edge := by
@@ -139,20 +140,16 @@ theorem first_cut_fixed_bottom_internal
   obtain ⟨block, rfl⟩ := blocks.symm.surjective edge
   rcases block with original | ⟨edgeClass, copy⟩
   · have read := generalCutFixedEdgeEquiv_symm_original_val hp ha S original
-    have originalTop := fixedAreTop original.val original.property
-    let originalEnd : ↥(M).endEdges :=
-      ⟨original.val, ((M).isTopEnd_iff original.val).mp originalTop |>.1⟩
+    let originalEnd : ↥(M).endEdges := ⟨original.val,
+      ((M).mem_endEdges _).mpr (Or.inr (Or.inl (((M).mem_fixedEndEdges _).mp original.property)))⟩
     have retained : ((blocks.symm (Sum.inl original)).val) =
         generalCutRetainedEnd hp ha S originalEnd := by
       rw [read]
       rfl
-    have top : (Whole).IsTopEnd (blocks.symm (Sum.inl original)).val := by
-      rw [retained]
-      exact (generalCutRetainedEnd_isEndOnSide_iff hp ha S originalEnd .top).mpr originalTop
-    exact False.elim ((Whole).not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
-      (generalCutData_wellFormed data wf S).linePathWellFormed.nonemptyEndArity
-      (by rw [((Whole).mem_fixedEndEdges _).mp (blocks.symm (Sum.inl original)).property]; simp)
-      ⟨bottom, top⟩)
+    have originalBottom : (M).IsBottomEnd original.val := by
+      rw [retained] at bottom
+      exact (generalCutRetainedEnd_isEndOnSide_iff hp ha S originalEnd .bottom).mp bottom
+    exact Or.inl ⟨original, originalBottom, blocks.apply_symm_apply (Sum.inl original)⟩
   · have read := generalCutFixedEdgeEquiv_symm_new_val hp ha S edgeClass copy
     have positive : 0 < copy.val.val := by
       by_contra notPositive
@@ -180,9 +177,27 @@ theorem first_cut_fixed_bottom_internal
           (blocks.symm (Sum.inr ⟨edgeClass, copy⟩)).property]; simp) ⟨bottom, top⟩
     let internal : InternalUnselected (affectedSelectedIndices hp ha S edgeClass) :=
       ⟨copy.val, positive, below, copy.property⟩
-    refine ⟨⟨edgeClass, internal⟩, ?_⟩
+    refine Or.inr ⟨⟨edgeClass, internal⟩, ?_⟩
     apply Subtype.ext
     exact read.symm
+
+/-- Every actual first-cut fixed bottom has its exact internal omitted
+class/index identity. Inherited fixed tops and endpoint copies are excluded
+by their original/actual port sides, not by an assumed output classification. -/
+theorem first_cut_fixed_bottom_internal
+    (hlast : last.val + 1 = (M).atomCount)
+    (fixedAreTop : ∀ edge : (M).Edge, edge ∈ (M).fixedEndEdges → (M).IsTopEnd edge)
+    (edge : Definition73FixedEdge Whole) (bottom : (Whole).IsBottomEnd edge.val) :
+    ∃ entry : Σ edgeClass : AffectedOriginalClass hp S,
+      InternalUnselected (affectedSelectedIndices hp ha S edgeClass),
+      internalFixedCopy data wf S entry = edge := by
+  rcases first_cut_fixed_bottom_inherited_or_internal data wf schedule last hlast edge bottom with
+    inherited | internal
+  · obtain ⟨original, originalBottom, _tag⟩ := inherited
+    have originalTop := fixedAreTop original.val original.property
+    exact False.elim ((M).not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd (hp).nonemptyEndArity
+      (by rw [((M).mem_fixedEndEdges _).mp original.property]; simp) ⟨originalBottom, originalTop⟩)
+  · exact internal
 
 private theorem internal_kind_serial
     (selection : Finset (M).Atom)

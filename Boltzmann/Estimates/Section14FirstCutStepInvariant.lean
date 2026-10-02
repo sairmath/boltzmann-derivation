@@ -152,9 +152,15 @@ private def originalIndex (index : Fin (Fixed).atomCount) : Fin data.incidence.a
 
 include fixedAreTop
 
+omit fixedAreTop in
 /-- The full original ordered pair is retained at the same numerical
 visited index, for either actual atom kind, under the pending input pins. -/
-theorem first_cut_actual_pair_readback
+theorem first_cut_actual_pair_readback_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (index : Fin (Fixed).atomCount)
     (fixed : Definition73FixedPhaseConfiguration d (Fixed))
@@ -178,7 +184,7 @@ theorem first_cut_actual_pair_readback
           (owner : (Fixed).lineOfEdge ((Fixed).portEdge port) = line) : False := by
         have collision : (Fixed).atomKind ((Fixed).portAtom port) = .C :=
           (congrArg (Fixed).atomKind (((Fixed).mem_bottomPortsAt _ _).mp mem).1).trans kind
-        exact actual_collision_port_avoids_fixed_bottom data wf schedule last hlast fixedAreTop
+        exact actual_collision_port_avoids_fixed_bottom_of_inherited data wf schedule last hlast inheritedFrozen
           ⟨((fixedPath).lineEnds.bottomEndOf line).val, member⟩
           ((fixedPath).lineEnds.bottomEndOf line).property port collision
           (owner.trans ((fixedPath).lineEnds.lineOfEdge_bottomEndOf line).symm)
@@ -196,6 +202,26 @@ theorem first_cut_actual_pair_readback
     firstCutLive data wf schedule last fixed live owners.2) = _
   rw [firstRead, secondRead]
   exact congrArg (fun pair => (live pair.1, live pair.2)) sameOwners
+
+/-- The full original ordered pair is retained at the same numerical
+visited index, for either actual atom kind, under the pending input pins. -/
+theorem first_cut_actual_pair_readback
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (index : Fin (Fixed).atomCount)
+    (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence)
+    (pins : PendingOverlapPins data wf schedule last presentations (index.val + 1) fixed live) :
+    actualTopOutputPair fixedSchedule (fixedP presentations) index
+      (firstCutLive data wf schedule last fixed live) =
+      actualTopOutputPair schedule presentations (originalIndex data wf schedule last hlast index) live := by
+  apply first_cut_actual_pair_readback_of_inherited data wf schedule last hlast
+    _ presentations index fixed live pins
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 omit fixedAreTop in
 private theorem measurableSet_step_pending_pins
@@ -221,9 +247,15 @@ private theorem measurableSet_step_pending_pins
 
 include selectedC
 
+omit fixedAreTop in
 /-- The genuine original reverse step preserves the lower pending pins
 almost surely, from EVERY C draw and pointwise unchanged O phases. -/
-theorem ae_first_cut_step_pending_pins
+theorem ae_first_cut_step_pending_pins_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (index : Fin (Fixed).atomCount) (epsilon : ℝ)
     (fixed : Definition73FixedPhaseConfiguration d (Fixed))
@@ -247,7 +279,7 @@ theorem ae_first_cut_step_pending_pins
       reverseCollisionLiveLineKernel_apply]
     apply (ae_map_iff hreader.aemeasurable hset).mpr
     exact Filter.Eventually.of_forall fun output =>
-      first_cut_pending_pins_C_two_update data wf schedule last hlast fixedAreTop selectedC
+      first_cut_pending_pins_C_two_update_of_inherited data wf schedule last hlast selectedC inheritedFrozen
         presentations index kind fixed live pins output.2.1 output.2.2
   | O =>
     rw [reverse_overlap_eq_clock schedule hp presentations
@@ -256,6 +288,26 @@ theorem ae_first_cut_step_pending_pins
     apply (ae_map_iff hreader.aemeasurable hset).mpr
     exact Filter.Eventually.of_forall fun _ => pending_overlap_pins_mono data wf schedule last presentations
       index.val (index.val + 1) (Nat.le_succ _) fixed live pins
+
+/-- The genuine original reverse step preserves the lower pending pins
+almost surely, from EVERY C draw and pointwise unchanged O phases. -/
+theorem ae_first_cut_step_pending_pins
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (index : Fin (Fixed).atomCount) (epsilon : ℝ)
+    (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence)
+    (pins : PendingOverlapPins data wf schedule last presentations (index.val + 1) fixed live) :
+    ∀ᵐ step ∂actualReverseLiveKernel schedule hp presentations
+      (originalIndex data wf schedule last hlast index) epsilon live,
+      PendingOverlapPins data wf schedule last presentations index.val fixed step.2 := by
+  apply ae_first_cut_step_pending_pins_of_inherited data wf schedule last hlast selectedC
+    _ presentations index epsilon fixed live pins
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutStepInvariant

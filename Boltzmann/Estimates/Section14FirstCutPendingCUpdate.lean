@@ -18,6 +18,7 @@ namespace Boltzmann.Molecule.Section14FirstCutPendingCUpdate
 
 open Classical Definition812OrderedCut
 open RawIncidence.OvSegment AffectedSegmentPorts GeneralCutRaw GeneralCutAnchors OriginalPortBridge
+open GeneralCutFixedData MoleculeData.GeneralCutOrderedCoordinates
 open MoleculeData.GeneralCutData MoleculeData.GeneralCutComponents MoleculeData.GeneralCutOutputFactors
 open TerminalCutSchedule TerminalFixedLine TerminalFixedLineEmbedding
 open Section14FirstCutFrozenOwners Section14FirstCutPendingRank Section14FirstCutOverlapKernel
@@ -50,7 +51,8 @@ private def originalIndex (index : Fin (Fixed).atomCount) : Fin data.incidence.a
 
 include fixedAreTop selectedC
 
-private theorem pending_frozen_owner_avoids_C
+omit fixedAreTop in
+private theorem pending_internal_owner_avoids_C
     (current pending : Fin (Fixed).atomCount) (before : pending.val < current.val)
     (currentPort : data.incidence.Port)
     (currentAtom : data.incidence.portAtom currentPort =
@@ -59,16 +61,20 @@ private theorem pending_frozen_owner_avoids_C
     (port : (Fixed).Port)
     (pendingMem : port ∈ (Fixed).bottomPortsAt ((fixedSchedule).atomAt pending))
     (line : (Fixed).Line) (owner : (Fixed).lineOfEdge ((Fixed).portEdge port) = line)
-    (member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges) :
+    (member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges)
+    (entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass))
+    (copyRead : internalFixedCopy data wf selection entry =
+      generalCutOutputFixedEdge data wf selection false
+        ⟨((fixedPath).lineEnds.bottomEndOf line).val, member⟩) :
     outputOldLine data wf selection false line ≠
       data.incidence.lineOfEdge (data.incidence.portEdge currentPort) := by
   let r := generalCutOutputRealization data wf selection false
   let oldPort := r.portEquiv.symm port
   have side := ((Fixed).mem_bottomPortsAt _ port).mp pendingMem |>.2
-  obtain ⟨entry, originalPort⟩ := actual_fixed_bottom_owner_original_port
-    data wf schedule last hlast fixedAreTop
+  have originalPort := actual_internal_bottom_owner_original_port data wf schedule last
     ⟨((fixedPath).lineEnds.bottomEndOf line).val, member⟩
-    ((fixedPath).lineEnds.bottomEndOf line).property port side
+    ((fixedPath).lineEnds.bottomEndOf line).property entry copyRead port side
     (owner.trans ((fixedPath).lineEnds.lineOfEdge_bottomEndOf line).symm)
   have oldAtom : data.incidence.portAtom oldPort.val =
       (generalCutOutputAtomEquiv data wf selection false ((fixedSchedule).atomAt pending)).val := by
@@ -108,11 +114,73 @@ private theorem pending_frozen_owner_avoids_C
   change current.val < pending.val at rank
   omega
 
+omit fixedAreTop in
+private theorem pending_frozen_owner_avoids_C_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
+    (current pending : Fin (Fixed).atomCount) (before : pending.val < current.val)
+    (currentPort : data.incidence.Port)
+    (currentAtom : data.incidence.portAtom currentPort =
+      schedule.atomAt (originalIndex data wf schedule last hlast current))
+    (collision : data.incidence.atomKind (data.incidence.portAtom currentPort) = .C)
+    (port : (Fixed).Port)
+    (pendingMem : port ∈ (Fixed).bottomPortsAt ((fixedSchedule).atomAt pending))
+    (line : (Fixed).Line) (owner : (Fixed).lineOfEdge ((Fixed).portEdge port) = line)
+    (member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges) :
+    outputOldLine data wf selection false line ≠
+      data.incidence.lineOfEdge (data.incidence.portEdge currentPort) := by
+  let edge : Definition73FixedEdge Fixed := ⟨((fixedPath).lineEnds.bottomEndOf line).val, member⟩
+  let r := generalCutOutputRealization data wf selection false
+  let oldBottom := r.bottomEndEquiv.symm ⟨edge.val, ((fixedPath).lineEnds.bottomEndOf line).property⟩
+  have mapped := r.bottomEndEquiv_edge oldBottom
+  rw [Equiv.apply_symm_apply] at mapped
+  have decoded : oldBottom.val.val = (r.edgeEquiv.symm edge.val).val := by
+    have read := congrArg (fun e => (r.edgeEquiv.symm e).val) mapped
+    simpa only [Equiv.symm_apply_apply] using read.symm
+  have wholeBottom : (generalCutData data wf selection).incidence.IsBottomEnd
+      (generalCutOutputFixedEdge data wf selection false edge).val := by
+    change (generalCutData data wf selection).incidence.IsBottomEnd (r.edgeEquiv.symm edge.val).val
+    exact decoded ▸ oldBottom.val.property
+  rcases first_cut_fixed_bottom_inherited_or_internal data wf schedule last hlast
+      (generalCutOutputFixedEdge data wf selection false edge) wholeBottom with
+    inherited | internal
+  · obtain ⟨original, originalBottom, tag⟩ := inherited
+    have named := congrArg (generalCutFixedEdgeEquiv hp ha selection).symm tag
+    rw [Equiv.symm_apply_apply] at named
+    have literal := (congrArg Subtype.val named).trans
+      (generalCutFixedEdgeEquiv_symm_original_val hp ha selection original)
+    change (r.edgeEquiv.symm edge.val).val = _ at literal
+    have endOwner : outputOldLine data wf selection false ((Fixed).lineOfEdge edge.val) =
+        data.incidence.lineOfEdge original.val := by
+      rw [outputOldLine_lineOfEdge]
+      change (generalCutRaw hp ha selection).lineOfEdge (r.edgeEquiv.symm edge.val).val = _
+      rw [literal]
+      exact generalCutRaw_untouched_lineOfEdge hp ha selection
+        (originalFixedUntouched hp selection original)
+    have lineOwner : outputOldLine data wf selection false line =
+        data.incidence.lineOfEdge original.val :=
+      (congrArg (outputOldLine data wf selection false)
+        ((fixedPath).lineEnds.lineOfEdge_bottomEndOf line).symm).trans endOwner
+    rw [lineOwner]
+    exact (inheritedFrozen original originalBottom currentPort collision).symm
+  · obtain ⟨entry, copyRead⟩ := internal
+    exact pending_internal_owner_avoids_C data wf schedule last hlast selectedC
+      current pending before currentPort currentAtom collision port pendingMem line owner member entry copyRead
+
 variable {d : ℕ}
 
+omit fixedAreTop in
 /-- EACH ordered C output preserves exactly the still-pending O pins.
 Only lower pending indices survive this reverse recursion step. -/
-theorem first_cut_pending_pins_C_two_update
+theorem first_cut_pending_pins_C_two_update_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
     (index : Fin (Fixed).atomCount)
     (collision : (Fixed).atomKind ((fixedSchedule).atomAt index) = .C)
@@ -147,9 +215,9 @@ theorem first_cut_pending_pins_C_two_update
         data.incidence.lineOfEdge (data.incidence.portEdge currentPort) := by
     intro currentPort atom kind
     rcases owner with first | second
-    · exact pending_frozen_owner_avoids_C data wf schedule last hlast fixedAreTop selectedC
+    · exact pending_frozen_owner_avoids_C_of_inherited data wf schedule last hlast selectedC inheritedFrozen
         index pending before currentPort atom kind pendingP.bottomFirst pendingP.bottomFirst_mem line first.symm member
-    · exact pending_frozen_owner_avoids_C data wf schedule last hlast fixedAreTop selectedC
+    · exact pending_frozen_owner_avoids_C_of_inherited data wf schedule last hlast selectedC inheritedFrozen
         index pending before currentPort atom kind pendingP.bottomSecond pendingP.bottomSecond_mem line second.symm member
   have avoidFirst := avoid p.bottomFirst firstAtom firstC
   have avoidSecond := avoid p.bottomSecond secondAtom secondC
@@ -160,6 +228,29 @@ theorem first_cut_pending_pins_C_two_update
       (outputOldLine data wf selection false line)
   rw [Function.update_of_ne avoidSecond, Function.update_of_ne avoidFirst]
   exact pin
+
+/-- EACH ordered C output preserves exactly the still-pending O pins.
+Only lower pending indices survive this reverse recursion step. -/
+theorem first_cut_pending_pins_C_two_update
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (index : Fin (Fixed).atomCount)
+    (collision : (Fixed).atomKind ((fixedSchedule).atomAt index) = .C)
+    (fixed : Definition73FixedPhaseConfiguration d (Fixed))
+    (live : Definition73LinePhaseConfiguration d data.incidence)
+    (pins : PendingOverlapPins data wf schedule last presentations (index.val + 1) fixed live)
+    (a b : PhasePoint d) :
+    let owners := actualBottomOwnerPair schedule presentations
+      (originalIndex data wf schedule last hlast index)
+    PendingOverlapPins data wf schedule last presentations index.val fixed
+      (Function.update (Function.update live owners.1 a) owners.2 b) := by
+  apply first_cut_pending_pins_C_two_update_of_inherited data wf schedule last hlast selectedC
+    _ presentations index collision fixed live pins a b
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutPendingCUpdate

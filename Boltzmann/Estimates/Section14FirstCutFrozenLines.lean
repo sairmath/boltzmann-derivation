@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section14FirstCutFixedLines
 import Boltzmann.Molecule.LineCollisionGraph
+import Boltzmann.Molecule.Definition814TerminalFixedLine
 
 /-!
 # Actual C owners avoid the new fixed-bottom O fragments
@@ -20,6 +21,7 @@ namespace Boltzmann.Molecule.Section14FirstCutFrozenLines
 open Classical Definition812OrderedCut
 open RawIncidence.OvSegment AffectedSegmentPorts GeneralCutRaw GeneralCutLinePath
 open GeneralCutAnchors GeneralCutRegular OriginalPortBridge
+open GeneralCutFixedData TerminalFixedLine
 open MoleculeData.GeneralCutData MoleculeData.GeneralCutComponents
 open MoleculeData.GeneralCutOrderedCoordinates
 open ActualInternalCopyRoute Section14FirstCutInternalBottom
@@ -84,13 +86,15 @@ local notation "Fixed" => MoleculeData.incidence (generalCutOutputData data wf s
 
 include hlast fixedAreTop
 
-private theorem whole_fixed_bottom_no_C_port
+omit hlast fixedAreTop in
+private theorem whole_internal_fixed_bottom_no_C_port
+    (entry : Σ edgeClass : AffectedOriginalClass hp selection,
+      InternalUnselected (affectedSelectedIndices hp ha selection edgeClass))
     (edge : Definition73FixedEdge Whole) (bottom : (Whole).IsBottomEnd edge.val)
+    (copyRead : internalFixedCopy data wf selection entry = edge)
     (port : (Whole).Port) (collision : (Whole).atomKind ((Whole).portAtom port) = .C) :
     (Whole).lineOfEdge ((Whole).portEdge port) ≠ (Whole).lineOfEdge edge.val := by
   intro owner
-  obtain ⟨entry, copyRead⟩ := first_cut_fixed_bottom_internal
-    data wf schedule last hlast fixedAreTop edge bottom
   have pair := internal_o_pair_in_remainder data wf schedule last entry
   have ports := internal_pair_original_ports data wf selection entry.1 entry.2
   dsimp only [generalCutData] at ports
@@ -134,9 +138,16 @@ private theorem whole_fixed_bottom_no_C_port
   rw [atom, kind] at collision
   cases collision
 
-/-- Every actual C port avoids each new fixed-bottom O line. This is a
-literal actual-output statement; repeated ORIGINAL line labels stay allowed. -/
-theorem actual_collision_port_avoids_fixed_bottom
+omit fixedAreTop in
+/-- The next actual ALL-fixed remainder cut consumes the original frozen
+ fixed-bottom C avoidance. Internal copies retain their own pure-O proof;
+ inherited bottoms project to the literal original physical owner. -/
+theorem actual_collision_port_avoids_fixed_bottom_of_inherited
+    (inheritedFrozen : ∀ original : Definition73FixedEdge data.incidence,
+      data.incidence.IsBottomEnd original.val → ∀ originalPort : data.incidence.Port,
+      data.incidence.atomKind (data.incidence.portAtom originalPort) = .C →
+      data.incidence.lineOfEdge (data.incidence.portEdge originalPort) ≠
+        data.incidence.lineOfEdge original.val)
     (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val)
     (port : (Fixed).Port) (collision : (Fixed).atomKind ((Fixed).portAtom port) = .C) :
     (Fixed).lineOfEdge ((Fixed).portEdge port) ≠ (Fixed).lineOfEdge edge.val := by
@@ -159,14 +170,50 @@ theorem actual_collision_port_avoids_fixed_bottom
     have mappedKind := r.atomKind_map oldPort.atom
     rw [← r.portAtom_map oldPort, Equiv.apply_symm_apply] at mappedKind
     exact mappedKind.symm.trans collision
-  have firstLine := r.lineOfEdge_map oldPort.edge
-  rw [← portRead] at firstLine
-  have secondLine := r.lineOfEdge_map (r.edgeEquiv.symm edge.val)
-  rw [Equiv.apply_symm_apply] at secondLine
-  have wholeLine := congrArg Subtype.val
-    (r.lineEquiv.injective (firstLine.symm.trans (equal.trans secondLine)))
-  exact whole_fixed_bottom_no_C_port data wf schedule last hlast fixedAreTop
-    (generalCutOutputFixedEdge data wf selection false edge) wholeBottom oldPort.val kindRead wholeLine
+  rcases first_cut_fixed_bottom_inherited_or_internal data wf schedule last hlast
+      (generalCutOutputFixedEdge data wf selection false edge) wholeBottom with
+    inherited | internal
+  · obtain ⟨original, originalBottom, tag⟩ := inherited
+    have named := congrArg (generalCutFixedEdgeEquiv hp ha selection).symm tag
+    rw [Equiv.symm_apply_apply] at named
+    have literal := (congrArg Subtype.val named).trans
+      (generalCutFixedEdgeEquiv_symm_original_val hp ha selection original)
+    change (r.edgeEquiv.symm edge.val).val = _ at literal
+    have fixedOwner : outputOldLine data wf selection false ((Fixed).lineOfEdge edge.val) =
+        data.incidence.lineOfEdge original.val := by
+      rw [outputOldLine_lineOfEdge]
+      change (generalCutRaw hp ha selection).lineOfEdge (r.edgeEquiv.symm edge.val).val = _
+      rw [literal]
+      exact generalCutRaw_untouched_lineOfEdge hp ha selection
+        (originalFixedUntouched hp selection original)
+    have originalC : data.incidence.atomKind (data.incidence.portAtom oldPort.val) = .C := kindRead
+    have projected := congrArg (outputOldLine data wf selection false) equal
+    rw [outputOldLine_port, fixedOwner] at projected
+    exact inheritedFrozen original originalBottom oldPort.val originalC projected
+  · obtain ⟨entry, copyRead⟩ := internal
+    have firstLine := r.lineOfEdge_map oldPort.edge
+    rw [← portRead] at firstLine
+    have secondLine := r.lineOfEdge_map (r.edgeEquiv.symm edge.val)
+    rw [Equiv.apply_symm_apply] at secondLine
+    have wholeLine := congrArg Subtype.val
+      (r.lineEquiv.injective (firstLine.symm.trans (equal.trans secondLine)))
+    exact whole_internal_fixed_bottom_no_C_port data wf schedule last entry
+      (generalCutOutputFixedEdge data wf selection false edge) wholeBottom copyRead oldPort.val kindRead wholeLine
+
+/-- Every actual C port avoids each new fixed-bottom O line. This is a
+literal actual-output statement; repeated ORIGINAL line labels stay allowed. -/
+theorem actual_collision_port_avoids_fixed_bottom
+    (edge : Definition73FixedEdge Fixed) (bottom : (Fixed).IsBottomEnd edge.val)
+    (port : (Fixed).Port) (collision : (Fixed).atomKind ((Fixed).portAtom port) = .C) :
+    (Fixed).lineOfEdge ((Fixed).portEdge port) ≠ (Fixed).lineOfEdge edge.val := by
+  apply actual_collision_port_avoids_fixed_bottom_of_inherited data wf schedule last hlast
+    _ edge bottom port collision
+  intro original originalBottom _originalPort _collision
+  have originalTop := fixedAreTop original.val original.property
+  exact False.elim (data.incidence.not_isBottomEnd_and_isTopEnd_of_ne_emptyEnd
+    wf.linePathWellFormed.nonemptyEndArity
+    (by rw [(data.incidence.mem_fixedEndEdges _).mp original.property]; simp)
+    ⟨originalBottom, originalTop⟩)
 
 end
 end Boltzmann.Molecule.Section14FirstCutFrozenLines
