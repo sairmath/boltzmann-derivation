@@ -172,7 +172,7 @@ private theorem state_port {d : ℕ}
   exact equal
 
 
-private theorem adjacent_absolute_phases
+theorem adjacent_absolute_phases
     {d : ℕ} {epsilon : ℝ} {tau : PositiveLayerWidth}
     (trajectories : ∀ piece, RawTrajectory d (sequence.pieces piece).1.data.incidence.lineCount)
     (reductions : ∀ piece, AssociatedTopologicalReduction (sequence.pieces piece).1.data epsilon
@@ -211,7 +211,7 @@ private theorem adjacent_absolute_phases
   exact initialRead.symm
 
 
-private theorem prefix_bottom_eq_of_interfaces {V : Type*}
+theorem prefix_bottom_eq_of_interfaces {V : Type*}
     (phases : Equation588TaggedEdge sequence → V)
     (interfaces : ∀ interface : Equation588InterfaceOccurrence sequence,
       phases ⟨interface.1.1,
@@ -276,7 +276,7 @@ private theorem prefix_bottom_eq_of_interfaces {V : Type*}
           (equation588PushoutLineOccurrence_topEdge_eq_bottomEdge_of_empty left empty)).symm.trans step)
   exact go upper.1.1.1 upper rfl ordered le_rfl
 
-private theorem splice_first_bottom_phase {d : ℕ}
+theorem splice_first_bottom_phase {d : ℕ}
     (states : ∀ piece, Definition73AllEdgeRealAssociatedVariables d (sequence.pieces piece).1.data.incidence)
     (emptyPhases : (equation588CandidateMoleculeData sequence).incidence.Line → PhasePoint d)
     (compatible : ∀ bond : Equation588GlobalCompressionBond sequence,

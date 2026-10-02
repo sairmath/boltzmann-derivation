@@ -275,7 +275,7 @@ private theorem parent_reflect {parent child : (sequence.pieces piece).1.data.in
   exact ⟨_, (sequence.pieces piece).1.wellFormed.linePathWellFormed.edgeForm_eq_bond_of_bottom_top_incidence
     bottom' top', bottom', top'⟩
 
-private theorem state_domain {d : ℕ} (tau : PositiveLayerWidth)
+theorem state_domain {d : ℕ} (tau : PositiveLayerWidth)
     (states : ∀ piece, Definition73AllEdgeRealAssociatedVariables d (sequence.pieces piece).1.data.incidence)
     (emptyPhases : (equation588CandidateMoleculeData sequence).incidence.Line → PhasePoint d)
     (domains : ∀ piece, (states piece).2 ∈

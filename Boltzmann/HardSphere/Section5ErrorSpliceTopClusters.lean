@@ -1598,7 +1598,7 @@ private def equation588BottomInitialLinkMultigraphIso
         exact ((sequence.pieces (equation588FirstPositiveLayer ell)).1.data.bottomInitialLinkEndpoints_eq_iff
           (sequence.pieces (equation588FirstPositiveLayer ell)).1.wellFormed edge first second).1 hp
 
-private theorem equation588BottomInitialLinkGraphIsForest_iff
+theorem equation588BottomInitialLinkGraphIsForest_iff
     (sequence : Section15StructuralSequence parameters ell H) :
     (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.BottomInitialLinkGraphIsForest
         (sequence.pieces (equation588FirstPositiveLayer ell)).1.wellFormed ↔
@@ -1821,7 +1821,7 @@ private def equation588ExactLayerAuxiliaryClusterGraphIso
   edgeEquiv := equation588PieceLayerOAtomEquiv sequence piece
   endpoints_map := equation588ExactLayerAuxiliaryClusterEndpoints_map sequence piece
 
-private theorem equation588ExactLayerClusterGraphForest_iff
+theorem equation588ExactLayerClusterGraphForest_iff
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1) :
     (sequence.pieces piece).1.data.ExactLayerClusterGraphIsForest
@@ -1866,7 +1866,7 @@ private def equation588PieceIndexEquivCandidateLayer :
 
 /-- The complete corrected Definition 3.20(1b) holds at the candidate
 physical layer of every selected source piece. -/
-private theorem equation588Candidate_definition320ClauseBAt_piece
+theorem equation588Candidate_definition320ClauseBAt_piece
     (sequence :
       Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
@@ -1954,7 +1954,7 @@ private theorem equation588PieceLine_mem_previousCandidateCrossing
   exact (equation588RootLineEquivCandidateLinesCrossingAt
     sequence current previousRoot).2
 
-private theorem equation588Candidate_definition320ClauseDAbove_piece
+theorem equation588Candidate_definition320ClauseDAbove_piece
     (sequence : Section15StructuralSequence parameters ell H)
     (current next : PositiveCumulantLayerIndex ell.1)
     (hnext : current.1 + 1 = next.1)
@@ -2065,7 +2065,7 @@ private theorem structural_clauseDBottom
     exact (equation588Candidate_lineHasInitialLink_iff sequence sourceRoot.1).2
       ((mem_linesWithInitialLink (sequence.pieces first).1 sourceRoot.1).1 hself)
 
-private theorem structural_regular_piece_clauseA
+theorem structural_regular_piece_clauseA
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (member : Definition57ExactIsFRepresentativeAtRoot
@@ -2420,7 +2420,7 @@ private theorem structural_initialGain_candidateSupported
     exact Finset.mem_map.mpr ⟨source.wellFormed.lineEndWellFormed.bottomEndOf line, gained, equal⟩
 
 include firstSupport in
-private theorem structural_initialGain_clauseDBottom
+theorem structural_initialGain_clauseDBottom
     (firstDescent : Definition514RootDescendsIntoLabels
       (sequence.pieces (equation588FirstPositiveLayer ell)).1
       (sequence.roots (equation588ZeroRootIndex ell))) :
