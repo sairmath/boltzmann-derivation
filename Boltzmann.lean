@@ -4891,6 +4891,7 @@ import Boltzmann.Main.SameRepresentativeReservedGaussian
 import Boltzmann.Main.SameRepresentativeReservedNorm
 import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
 import Boltzmann.Main.Section14ActualPaperRowIntegrability
+import Boltzmann.Main.Section14ActualSingleCPaperRow
 import Boltzmann.Main.Section14ActualSingleCRegularExtension
 import Boltzmann.Main.Section14ActualSingleOPaperRow
 import Boltzmann.Main.Section14ActualSingleOReadback
