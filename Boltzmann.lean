@@ -1411,6 +1411,12 @@ import Boltzmann.Estimates.Prop97ActualLeafExceptionFamilyReflection
 import Boltzmann.Estimates.Prop97ActualLeafUniformStrongReflection
 import Boltzmann.Estimates.Prop97BlueprintInterface
 import Boltzmann.Estimates.Prop97InitialGainLeafLedger
+import Boltzmann.Estimates.Prop97LargeRootCount
+import Boltzmann.Estimates.Prop97LargeRootGoods
+import Boltzmann.Estimates.Prop97LargeRootNineTop
+import Boltzmann.Estimates.Prop97LargeRootShapes
+import Boltzmann.Estimates.Prop97LargeRootSplitChart
+import Boltzmann.Estimates.Prop97LargeRootWord
 import Boltzmann.Estimates.Prop97ODeletionPairPortGeometry
 import Boltzmann.Estimates.Prop97ODeletionRawAfterFix
 import Boltzmann.Estimates.Prop97ODeletionSeesAtom

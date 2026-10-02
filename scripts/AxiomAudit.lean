@@ -438,6 +438,12 @@ import Boltzmann.Estimates.Prop97PrefixRawStrongGeometry
 import Boltzmann.Estimates.Prop97PrimitiveExceptionFamily
 import Boltzmann.Estimates.Prop97QualifiedErrorSupport
 import Boltzmann.Estimates.Prop97QualifiedGainLedger
+import Boltzmann.Estimates.Prop97LargeRootCount
+import Boltzmann.Estimates.Prop97LargeRootGoods
+import Boltzmann.Estimates.Prop97LargeRootNineTop
+import Boltzmann.Estimates.Prop97LargeRootShapes
+import Boltzmann.Estimates.Prop97LargeRootSplitChart
+import Boltzmann.Estimates.Prop97LargeRootWord
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -48546,3 +48552,70 @@ import Boltzmann.Estimates.Prop97QualifiedGainLedger
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_leaf_primitive_uniform_strong_pair_reflection_on
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_leaf_primitive_uniform_strong_pair_reflection
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_leaf_primitive_exception_family_reflection
+#print axioms Boltzmann.Molecule.MoleculeData.LargeRootLinkSupported
+#print axioms Boltzmann.Molecule.MoleculeData.LargeRootGainSupported
+#print axioms Boltzmann.Molecule.MoleculeData.LargeRootNineTop
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_linksLoopless_of_forest
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_connectedComponentAtomsAt_eq_atomsOf
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_meets_of_connectedVia
+#print axioms Boltzmann.Molecule.InitialGainMolecule.largeRoot_nineTop_of_exactF
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootCaseThreeLines
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootGainAtomLines
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootGainEmptyLines
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_card_linkSupported_le
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_card_gainEmptyLines_le
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_rootLineNumber_le
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_emptyEndCount_le_goodEmpty
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootNearFarCases
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootNearFarCases_wellFormed
+#print axioms Boltzmann.Molecule.RawIncidence.measurableSet_nearFarCases
+#print axioms Boltzmann.Molecule.RawIncidence.measurableSet_largeRootNearFarCases
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootSplitTree
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootSplitTree_subCases
+#print axioms Boltzmann.Molecule.RawIncidence.largeRoot_ofCuts_splitCertified
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootSplitTree_splitCertified
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootSplitTree_branch
+#print axioms Boltzmann.Molecule.RawIncidence.largeRootSplitTree_cells
+#print axioms Boltzmann.Molecule.RawIncidence.card_branch_largeRootSplitTree_ofCuts
+#print axioms Boltzmann.Molecule.RawIncidence.largeRoot_upRunPieces_shape
+#print axioms Boltzmann.Molecule.InitialGainGoodness.Component.largeRoot_classified_of_shape
+#print axioms Boltzmann.Molecule.InitialGainGoodness.Component.largeRoot_classified_upRunPieces
+#print axioms Boltzmann.Molecule.InitialGainGoodness.Component.largeRoot_atoms_nonempty_of_isGood
+#print axioms Boltzmann.Molecule.RawIncidence.largeRoot_noCTopFixedEnd_of_isFull
+#print axioms Boltzmann.Molecule.MoleculeData.LargeRootPlan
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootPlan_nonempty
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootPlan_pairs_length_le_atomCount
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootGoodIndices
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootCyclicGood
+#print axioms Boltzmann.Molecule.MoleculeData.largeRootAcyclicGood
+#print axioms Boltzmann.Molecule.MoleculeData.card_largeRootCyclicGood_add_card_largeRootAcyclicGood_le
+#print axioms Boltzmann.Molecule.MoleculeData.goodIndices_subset_largeRootGoodIndices
+#print axioms Boltzmann.Molecule.MoleculeData.cyclicGoodIndices_subset_largeRootCyclicGood
+#print axioms Boltzmann.Molecule.MoleculeData.acyclicGoodIndices_subset_largeRootAcyclicGood
+#print axioms Boltzmann.Molecule.MoleculeData.mem_largeRootGoodIndices_of_decomposition
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_exists_gain_good
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_card_gainAtomLines_le
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_four_add_emptyEnd_le
+#print axioms Boltzmann.Molecule.MoleculeData.largeRoot_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_initialGainSet_ext
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootChart
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.measurable_largeRootChart
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootTree
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_stageMap
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_inheritedGain
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_outputMolecule
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_legal
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_card_leaf
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_card_leaf_le
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_mem_restriction
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_segmentConstant
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_decided
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_goodComponentCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_goodEmptyCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_badCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_rootCard_eq
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_classified
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_gainPaidOnce
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_regular_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRootWord_error_count
