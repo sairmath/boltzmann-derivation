@@ -561,6 +561,7 @@ import Boltzmann.Molecule.ActualContactOInsertion
 import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
 import Boltzmann.Molecule.ActualContactORegularState
 import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
+import Boltzmann.HardSphere.Section14ActualOriginalBodyFailurePrecollision
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -49878,3 +49879,4 @@ import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
 #print axioms Boltzmann.Molecule.ActualContactORegularExtensionMajorant.weighted_scheduledRegularJoint_majorant
 #print axioms Boltzmann.Molecule.ActualContactORegularExtensionMajorant.wholeQ_scheduledRegularJoint_majorant
 #print axioms Boltzmann.Molecule.ActualContactORegularExtensionMajorant.wholeQ_majorant_or_zero
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_originalExactCluster_BODY_failure_extraPrecollision
