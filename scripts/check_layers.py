@@ -50,6 +50,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section14ActualFNativePaperStep": 8,
     "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum": 8,
+    "Boltzmann.Estimates.Section6ActualFirstErrorSource": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorZero": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerTruncationIntegralSource": 8,
