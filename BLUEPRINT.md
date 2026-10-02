@@ -3,14 +3,13 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-02 08:30 UTC (01:30 PDT).** Published main is
-`6d31ea613` (2026-10-01 22:28 PDT), which includes the C2020 batch of
-Section 6 and Section 14 physical-source consumers. Work outside main is
+**Snapshot: 2026-10-02 09:00 UTC (02:00 PDT).** Published main is
+`52c5b4e26`: the previous snapshot plus the first six HUB Section 9.2
+sources (P9.8 for F^err at fixed width, the P9.9 mixed application, the
+(9.51)-(9.82) interpolation and Gaussian pieces). Work outside main is
 recorded with its fixed commit or directory and is **not** counted as
 merged: FRONT, NATIVE, GAIN, HUB and cc each work in their own tree (see
-the ledger header). Since the previous snapshot no new result has been
-merged; the changes below are new statements, new owners and cc's
-unmerged Chapter 15 results. This is a source-and-statement audit; the
+the ledger header). This is a source-and-statement audit; the
 only builds behind it are the authors' and cc's own strict compiles.
 
 **The paper's Theorem 1 is not closed.** None of Propositions 6.1, 6.2 and
@@ -56,27 +55,27 @@ flowchart TD
   F320["(3.20) truncation error to classes<br/>layer 1 only<br/>P:p C:p M:p"]
   P72["P7.2 counting<br/>P:p C:p M:Y"]
   P75["P7.5 IN_M to I_M(Q_M), PLUS Q<br/>P:N C:N M:N"]
-  P818["P8.13-8.18 cutting inequality<br/>minus-sign Q only<br/>P:p C:N M:Y"]
+  P818["P8.13-8.18 cutting inequality<br/>minus-sign Q in main; generic/PLUS Q compiled by NATIVE, unmerged<br/>P:p C:N M:Y"]
   P913["P9.1-9.3 and Def 9.4 dispatch<br/>local shapes only<br/>P:p C:N M:Y"]
-  P989["P9.8 regular F / P9.9 estimates<br/>F^err P9.8 and P9.9 application compiled by HUB, unmerged<br/>P:p C:N M:Y"]
-  S92["Sec 9.2 per-sub-case rate (9.53)<br/>(9.54)-(9.82); HUB: pieces compiled,<br/>(9.66)/(9.75)/(9.78) core not started<br/>P:N C:N M:N"]
+  P989["P9.8 regular F and F^err (fixed width)<br/>P9.9 mixed application, in main<br/>P:p C:N M:Y"]
+  S92["Sec 9.2 per-sub-case rate (9.53)<br/>pieces in main; joint clocks reviewed, unmerged;<br/>(9.66)/(9.75)/(9.78) assembly open<br/>P:N C:N M:p"]
   S10["Ch 10: P10.1, P10.4 (corrected)<br/>P:p C:p M:Y"]
   S12["Ch 12: P12.2-P12.17<br/>corrected 12.15/12.17 in progress<br/>P:p C:p M:p"]
   R1["Reduction 1 (Lemma 12.6)<br/>still a hypothesis<br/>P:N C:N M:N"]
   P1218["P12.18 core and Ch 13 Stages 1-6<br/>under Reduction 1<br/>P:p C:p M:Y"]
   TREE["Sub-case tree and global count<br/>local bounds only<br/>P:p C:N M:Y"]
   FERR["F^err finale, p.169<br/>P:N C:N M:N"]
-  P97["P9.7: statement compiled (GAIN, unmerged)<br/>producers open; caps differ from Ch 5<br/>P:N C:N M:N"]
+  P97["P9.7: actual statement on fParameters<br/>(GAIN, compiled, unmerged); producers open<br/>P:N C:N M:N"]
   P62["P6.2 (6.3)-(6.4)<br/>sums, counts, scalar series; I1 rate contract (FRONT, unmerged)<br/>P:N C:N M:p"]
   S14["Ch 14: (14.1)-(14.27), (14.29)-(14.30)<br/>native objects<br/>P:Y C:N M:Y"]
   E1428["(14.28), subleading sum, induction<br/>P:N C:N M:p"]
-  P61["P6.1 on the actual f^A<br/>I3 interface in uncompiled source<br/>P:N C:N M:N"]
+  P61["P6.1 on the actual f^A<br/>I3 interface compiled (NATIVE, unmerged)<br/>P:N C:N M:N"]
   P151["P15.1 and P15.2-15.10<br/>conditional; BFK premise dropped on cc branch<br/>P:p C:N M:Y"]
-  S15["Sec 15 pp.178-179: (15.2')-(15.5)<br/>arithmetic and scalar sum on cc branch<br/>P:p C:N M:N"]
+  S15["Sec 15 pp.178-179: (15.2')-(15.5)<br/>arithmetic, scalar sum, DOWN count,<br/>particle-large atom bound on cc branch<br/>P:p C:N M:N"]
   P63["P6.3 (6.5)<br/>P:N C:N M:p"]
   PG62["Page 62 reduction<br/>common context: proved, inputs unbuilt<br/>actual objects: Steps 1-2 only<br/>P:p C:N M:Y"]
   WIRE["Actual-object wiring to the Theorem 1 target<br/>P:N C:N M:N"]
-  UT["Uniformity in t: (9.97) uses tau^-1 <= log(1/eps)<br/>P:N C:N M:N"]
+  UT["Uniformity in t: fixed-Delta payment approved<br/>producers open<br/>P:N C:N M:N"]
   T1["Theorem 1 (1.18)<br/>P:N"]
 
   EXT --> P151
@@ -141,11 +140,11 @@ use almost all of Chapters 3-15, and all three share one analytic hub.
 |---|---|---|---|
 | 0. Base | Ch 1-4, (3.14), actual Chapter 5 family, P12.18 core, Ch 13 stages, P15.4-15.10 | done or local | Reuse; do not rebuild. |
 | 1. Analytic hub | P7.5 with PLUS Q; P8.18 with PLUS Q; P9.1-9.3 assembly and the Def 9.4 to (9.78) dispatch; P9.8 for F^err; P9.9 application; Sec 9.2 Parts 1-6, i.e. the per-sub-case rate (9.53) | HUB (Sec 9.2, P9.8 error version, P9.9, dispatch); FRONT (P7.5); NATIVE (P8.18) | Used by P6.2 directly, by P6.3 ("same proof as P6.2") and by the Sec 14.3 subleading terms of P6.1. The rule "reuse Chapters 8-9, do not rebuild the integral backend" has nothing to cite here: this assembly never existed. |
-| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale; a Lean statement of P9.7 | GAIN | A statement now exists (GAIN, compiled, unmerged) but over the Section 10 ceiling caps; restate it over `fParameters` before anyone consumes it, and add the two Chapter 15 variants (M_{<l}; s + 1 roots). Reduction 1's global exception budget and the 12.3 large-root producer are not started. |
+| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale; a Lean statement of P9.7 | GAIN (small roots); cc (12.3 large roots, started) | The actual statement is on `fParameters` (GAIN, compiled, unmerged). Before producers: settle the Prop 10.1 links (Remark 10.2) and a `NoTwoOvSegments` premise. Missing: the two Chapter 15 variants (M_{<l}; s + 1 roots), Reduction 1's global exception split and budget, and both producers. |
 | 3. P6.2 | rate from phases 1-2 into FRONT's existing sums, counts and scalar series | FRONT (composition) | Needs P6.1 at earlier layers for the (9.58)-(9.63) Bol bounds. |
 | 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (interface source written, uncompiled) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. |
 | 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | On cc's branch: the BFK subsystem input (no premise), the Gamma threshold, (15.3)-(15.5) to (15.2') and the scalar class sum. Open: the count (in progress), the particle-large case, DOWN with #bad <= s - kappa, and the Case 1/2 operation sequences, which wait for P9.7's two Chapter 15 variants. |
-| 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The common-context assembly cannot take the actual AE objects as they stand. Uniformity in t is a new gap: (9.97) uses tau^-1 <= log(1/eps), false for small t; check the cheaper Delta := t_fin/L replacement before the approved last-layer clipping reconstruction. |
+| 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The common-context assembly cannot take the actual AE objects as they stand. Uniformity in t: ROOT approved a fixed-Delta numerical payment with the physical tau = t/L kept; the clipping route is not expanded. |
 
 ## Keeping the map consistent
 
