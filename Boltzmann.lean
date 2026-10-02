@@ -1428,6 +1428,7 @@ import Boltzmann.Estimates.Prop97InitialGainLeafLedger
 import Boltzmann.Estimates.Prop97LargeRootCount
 import Boltzmann.Estimates.Prop97LargeRootGoods
 import Boltzmann.Estimates.Prop97LargeRootNineTop
+import Boltzmann.Estimates.Prop97LargeRootProducer
 import Boltzmann.Estimates.Prop97LargeRootShapes
 import Boltzmann.Estimates.Prop97LargeRootSplitChart
 import Boltzmann.Estimates.Prop97LargeRootWord

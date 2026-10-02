@@ -501,6 +501,7 @@ import Boltzmann.Estimates.Section15QuantitativeCountFiber
 import Boltzmann.Estimates.Section15QuantitativeCountGrouping
 import Boltzmann.Estimates.Section15QuantitativeCountReader
 import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
+import Boltzmann.Estimates.Prop97LargeRootProducer
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -49036,3 +49037,25 @@ import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
 #print axioms Boltzmann.Estimates.Section15QuantitativeCount.kappaCodeExponent
 #print axioms Boltzmann.Estimates.Section15QuantitativeCount.truncationCountingExponent
 #print axioms Boltzmann.Estimates.Section15QuantitativeCount.truncationProfile
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_upsilon_eq
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_cTwelve_le_cStar_mul_cThirteen
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_nineFiftyOne_regular_of_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_nineFiftyOne_error_of_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_leafCount_real
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_mem_restriction
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_segmentConstant
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_decided
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_outputMolecule
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_inheritedGain
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_goodComponentCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_goodEmptyCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_classified
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualifiedLedgerInput
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_gainPaidOnce
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_regular_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_error_count
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.qualified_leafCount
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_output
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_conditionalClassProducer
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_actualLargeRootProducer
+#print axioms Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_conditionalRootSetClassProducer
