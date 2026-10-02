@@ -3,8 +3,8 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-02 17:17 UTC (10:17 PDT).** Published main is
-`1ec0876ef`. Green means that the listed local results are proved and
+**Snapshot: 2026-10-02 17:40 UTC (10:40 PDT).** Published main is
+`c25bc0e1c`. Green means that the listed local results are proved and
 merged; it never means that a whole chapter or its downstream is closed.
 Work outside main is recorded with its fixed commit and is **not** counted
 as merged.
@@ -61,7 +61,7 @@ flowchart TD
   SOURCE["Positive-layer PAPER to PLUS integral source<br/>FRONT P:Y C:p M:Y"]
   ALLSRC["(3.20) class images for all positive layers<br/>FRONT P:p C:p M:p"]
   CC15["BFK input, (15.2')-(15.5) arithmetic,<br/>DOWN count, particle-large bound<br/>cc P:Y C:p M:Y"]
-  CC15B["rho'/kappa count, layer class sum, M_{<l} qualification<br/>cc P:Y C:p M:N"]
+  CC15B["rho'/kappa count and layer class sum (merged),<br/>M_{<l} qualification (reviewed, queued)<br/>cc P:Y C:p M:p"]
   S15["Ch 15 cutting trees, (15.5) ledger, artificial root<br/>cc P:p C:N M:N"]
   I4["I1 / I4 conditional assembly, zero-time rate<br/>FRONT P:Y C:p M:Y"]
   UT["Uniformity in t: fixed-Delta payment<br/>P:p C:p M:p"]
@@ -123,10 +123,10 @@ use almost all of Chapters 3-15, and all three share one analytic hub.
 |---|---|---|---|
 | 0. Base | Ch 1-4, (3.14), actual Chapter 5 family, P12.18 core, Ch 13 stages, P15.4-15.10 | done or local | Reuse; do not rebuild. |
 | 1. Analytic hub | P7.5 with PLUS Q; P8.18 with PLUS Q; mixed C/O fixed-root composition; P9.1-9.3 assembly and the Def 9.4 to (9.78) dispatch; P9.8 for F^err; P9.9 application; Sec 9.2 Parts 1-6, i.e. the per-sub-case rate (9.53) | HUB (Sec 9.2); FRONT (P7.5); NATIVE (P8.18); cc (mixed C/O) | P7.5's source bridge and many Sec 9.2 pieces are in main; the mixed C/O composition (Stage A) is proved on cc's branch. Open: the full legal-word rate, the (9.78) dispatch, and co-spines from legal words. |
-| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale | GAIN (small roots); cc (12.3 large roots) | The qualified statement (NoTwo, Prop 10.1 links) and the large-root core are in main; the qualified large-root producer is proved on cc's branch (`fb5c14969`), not merged. Open: Reduction 1's global split and budget, the small-root combination, the relaxed-cap variant for Chapter 15. |
+| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale | GAIN (small roots); cc (12.3 large roots) | The qualified statement (NoTwo, Prop 10.1 links) and the large-root core are in main; the qualified large-root producer (`fb5c14969`) is reviewed by ROOT with no blocker and queued for publication. The F^err finale (p. 169) was reassigned to cc by the user. Open: Reduction 1's global split and budget, the small-root combination, the relaxed-cap variant for Chapter 15. |
 | 3. P6.2 | rate from phases 1-2 into FRONT's existing sums, counts and scalar series | FRONT (composition) | Needs P6.1 at earlier layers for the (9.58)-(9.63) Bol bounds. |
 | 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (I3 interface and native step pieces in main) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. |
-| 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | In main: the BFK input, (15.2') arithmetic, the DOWN count and the particle-large bound. Reviewed by ROOT and queued for publication: the rho'/kappa count, the layer class sum, the M_{<l} qualification. Open: the two cutting trees and (15.5) ledger, the artificial roots (j <= 2, relaxed caps), the isolated-root removal (class deletion: cc; factor identity: HUB), the particle-large time gain, the rate. |
+| 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | In main: the BFK input, (15.2') arithmetic, the DOWN count and the particle-large bound. Merged: the rho'/kappa count and the layer class sum (`c25bc0e1c`). Reviewed by ROOT and queued: the M_{<l} qualification. On cc's branch (`582ce98b8`): tree files 1-4 (the j <= 2 inequality proved symbolically, classification, the DOWN run, the top molecule). Open: the two cutting trees and (15.5) ledger, the artificial roots (j <= 2, relaxed caps), the isolated-root removal (class deletion: cc; factor identity: HUB), the particle-large time gain, the rate. |
 | 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The I4 conditional assembly and the zero-time rate are in main; their named premises are P6.1-P6.3. Uniformity in t uses the fixed-Delta payment with the physical tau = t/L kept. |
 
 ## Keeping the map consistent
