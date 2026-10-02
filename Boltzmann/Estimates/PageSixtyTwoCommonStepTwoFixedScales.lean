@@ -232,32 +232,37 @@ private theorem parameterStepTwoClosureAtRate_of_log_width_le
 
 /-! ## Bounded-width across-epsilon endpoint -/
 
-/-- For fixed dimension, layer count, upper positive layer width below one,
-and target rate, one positive epsilon threshold closes the exact Step-2 budget
-for every compatible original parameter block with that layer count and
-actual width at most the upper width. The threshold is chosen before the
-parameter block and its epsilon vary. -/
-theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
-    (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
+/-- The same original-parameter polynomial comparison, with a fixed numerical
+payment width independent of the actual physical layer width. The threshold
+is chosen before parameters and epsilon, and the full future loss retains
+its equation-(3.19) factor 2. -/
+theorem exists_pos_parameterStepTwoLogAtRate_fixedPaymentWidth
+    (d L : ℕ) (paymentWidth : PositiveLayerWidth) (rho : ℝ)
     (hd : 2 ≤ d) (hL : 1 ≤ L)
-    (htauMax_one : (((tauMax.1 : NNReal) : ℝ)) < 1) :
+    (hpaymentWidth_one : (((paymentWidth.1 : NNReal) : ℝ)) < 1) :
     ∃ ε₀ : ℝ, 0 < ε₀ ∧
       ∀ parameters : Proposition325Parameters,
         parameters.DimensionCompatible d → parameters.L = L →
-        (((parameters.tau.1 : NNReal) : ℝ)) ≤
-          (((tauMax.1 : NNReal) : ℝ)) →
         parameters.epsilon ≤ ε₀ →
-        ParameterStepTwoClosureAtRate d parameters L rho := by
-  let tauReal : ℝ := (((tauMax.1 : NNReal) : ℝ))
+        ∀ k ∈ Finset.Icc 1 L,
+          Real.log (L : ℝ) +
+              Real.log (((paymentWidth.1 : NNReal) : ℝ)) *
+                ((parameters.Lambda k : ℝ) / 10) +
+              ∑ j ∈ Finset.Icc (k + 1) L,
+                Real.log parameters.epsilon *
+                  (-((2 * (d - 1) * (parameters.Lambda j) ^ 2 *
+                    parameters.A j : ℕ) : ℝ)) ≤
+            Real.log parameters.epsilon * rho := by
+  let tauReal : ℝ := (((paymentWidth.1 : NNReal) : ℝ))
   let scale : ℕ := 10 * d
   let leading : ℝ := -Real.log tauReal / 10
   let innerLoss : ℝ :=
     4 * ((d - 1 : ℕ) : ℝ) * (L : ℝ) + 2 * |rho|
   let terminalLoss : ℝ := 2 * |rho|
   have hdOne : 1 ≤ d := le_trans (by norm_num) hd
-  have htau_pos : 0 < tauReal := tauMax.2
+  have htau_pos : 0 < tauReal := paymentWidth.2
   have hlogtau : Real.log tauReal < 0 :=
-    Real.log_neg htau_pos htauMax_one
+    Real.log_neg htau_pos hpaymentWidth_one
   have hleading : 0 < leading := by
     dsimp [leading]
     exact div_pos (neg_pos.mpr hlogtau) (by norm_num)
@@ -281,7 +286,7 @@ theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
   let N : ℕ := max 1 (max Ninner Nterminal)
   let ε₀ : ℝ := Real.exp (-((N : ℝ) + 1))
   refine ⟨ε₀, Real.exp_pos _, ?_⟩
-  intro parameters compatible hparametersL htauMax hepsilon
+  intro parameters compatible hparametersL hepsilon
   have hscaleDimension : parameters.scaleDimension = d :=
     compatible
   have hlogEpsilonNeg : Real.log parameters.epsilon < 0 :=
@@ -324,8 +329,6 @@ theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
     have hcapPosReal : (1 : ℝ) ≤
         (parameters.A parameters.L : ℝ) := by exact_mod_cast hcapPos
     linarith
-  apply parameterStepTwoClosureAtRate_of_log_width_le hL htau_pos
-    (by simpa [tauReal] using htauMax)
   intro k hk
   have hkL : k ≤ L := (Finset.mem_Icc.mp hk).2
   by_cases hkLast : k = L
@@ -510,6 +513,30 @@ theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
     dsimp [leading, tauReal] at hcombined ⊢
     ring_nf at hcombined ⊢
     linarith
+
+/-- For fixed dimension, layer count, upper positive layer width below one,
+and target rate, one positive epsilon threshold closes the exact Step-2 budget
+for every compatible original parameter block with that layer count and
+actual width at most the upper width. The threshold is chosen before the
+parameter block and its epsilon vary. -/
+theorem exists_pos_parameterStepTwoClosureAtRate_boundedWidth
+    (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htauMax_one : (((tauMax.1 : NNReal) : ℝ)) < 1) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ parameters : Proposition325Parameters,
+        parameters.DimensionCompatible d → parameters.L = L →
+        (((parameters.tau.1 : NNReal) : ℝ)) ≤
+          (((tauMax.1 : NNReal) : ℝ)) →
+        parameters.epsilon ≤ ε₀ →
+        ParameterStepTwoClosureAtRate d parameters L rho := by
+  obtain ⟨ε₀, positive, logarithmic⟩ :=
+    exists_pos_parameterStepTwoLogAtRate_fixedPaymentWidth
+      d L tauMax rho hd hL htauMax_one
+  refine ⟨ε₀, positive, ?_⟩
+  intro parameters compatible layers width small
+  exact parameterStepTwoClosureAtRate_of_log_width_le hL tauMax.2 width
+    (logarithmic parameters compatible layers small)
 
 /-- Fixing the actual width is the forward specialization of the
 parameter-only bounded-width threshold. -/
