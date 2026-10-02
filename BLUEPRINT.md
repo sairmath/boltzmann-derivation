@@ -110,9 +110,9 @@ flowchart TD
   class RATE,P97,MIX,S14,S15,P61,P62,P63,T1 critical
 ```
 
-Only Chapters 1-4 and the actual Chapter 5 family are green, and even they
-are only partially connected: their downstream consumers stop before any of
-Propositions 6.1-6.3.
+The green boxes are local producers; their downstream consumers still stop
+before Propositions 6.1-6.3, which, like Proposition 9.7 and the Sec 9.2 rate,
+remain red.
 
 ## Critical path and closure order
 
@@ -122,12 +122,12 @@ use almost all of Chapters 3-15, and all three share one analytic hub.
 | Phase | Nodes | Current owner | Notes |
 |---|---|---|---|
 | 0. Base | Ch 1-4, (3.14), actual Chapter 5 family, P12.18 core, Ch 13 stages, P15.4-15.10 | done or local | Reuse; do not rebuild. |
-| 1. Analytic hub | P7.5 with PLUS Q; P8.18 with PLUS Q; P9.1-9.3 assembly and the Def 9.4 to (9.78) dispatch; P9.8 for F^err; P9.9 application; Sec 9.2 Parts 1-6, i.e. the per-sub-case rate (9.53) | HUB (Sec 9.2, P9.8 error version, P9.9, dispatch); FRONT (P7.5); NATIVE (P8.18) | Used by P6.2 directly, by P6.3 ("same proof as P6.2") and by the Sec 14.3 subleading terms of P6.1. The rule "reuse Chapters 8-9, do not rebuild the integral backend" has nothing to cite here: this assembly never existed. |
-| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale; a Lean statement of P9.7 | GAIN (small roots); cc (12.3 large roots, started) | The actual statement is on `fParameters` (GAIN, compiled, unmerged). Before producers: settle the Prop 10.1 links (Remark 10.2) and a `NoTwoOvSegments` premise. Missing: the two Chapter 15 variants (M_{<l}; s + 1 roots), Reduction 1's global exception split and budget, and both producers. |
+| 1. Analytic hub | P7.5 with PLUS Q; P8.18 with PLUS Q; mixed C/O fixed-root composition; P9.1-9.3 assembly and the Def 9.4 to (9.78) dispatch; P9.8 for F^err; P9.9 application; Sec 9.2 Parts 1-6, i.e. the per-sub-case rate (9.53) | HUB (Sec 9.2); FRONT (P7.5); NATIVE (P8.18); cc (mixed C/O) | P7.5's source bridge and many Sec 9.2 pieces are in main; the mixed C/O composition (Stage A) is proved on cc's branch. Open: the full legal-word rate, the (9.78) dispatch, and co-spines from legal words. |
+| 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale | GAIN (small roots); cc (12.3 large roots) | The qualified statement (NoTwo, Prop 10.1 links) and the large-root core are in main. Open: Reduction 1's global split and budget, the small-root combination, the large-root wrapper, the artificial-root variant. |
 | 3. P6.2 | rate from phases 1-2 into FRONT's existing sums, counts and scalar series | FRONT (composition) | Needs P6.1 at earlier layers for the (9.58)-(9.63) Bol bounds. |
-| 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (interface source written, uncompiled) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. |
-| 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | On cc's branch: the BFK subsystem input (no premise), the Gamma threshold, (15.3)-(15.5) to (15.2') and the scalar class sum. Open: the count (in progress), the particle-large case, DOWN with #bad <= s - kappa, and the Case 1/2 operation sequences, which wait for P9.7's two Chapter 15 variants. |
-| 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The common-context assembly cannot take the actual AE objects as they stand. Uniformity in t: ROOT approved a fixed-Delta numerical payment with the physical tau = t/L kept; the clipping route is not expanded. |
+| 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (I3 interface and native step pieces in main) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. |
+| 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | In main: the BFK input, (15.2') arithmetic, the DOWN count and the particle-large bound. On cc's branch: the rho'/kappa count, the layer class sum, the M_{<l} qualification. Open: the two cutting trees and (15.5) ledger, the artificial root, the removal identity, the rate. |
+| 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The I4 conditional assembly and the zero-time rate are in main; their named premises are P6.1-P6.3. Uniformity in t uses the fixed-Delta payment with the physical tau = t/L kept. |
 
 ## Keeping the map consistent
 
