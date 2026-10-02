@@ -44,6 +44,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorZero": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum": 8,
+    "Boltzmann.Estimates.Section6ActualFirstLayerTruncationIntegralSource": 8,
     "Boltzmann.Estimates.Section6ActualResidualBudget": 8,
     "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,

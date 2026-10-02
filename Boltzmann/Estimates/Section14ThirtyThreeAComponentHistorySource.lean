@@ -1,3 +1,6 @@
+import Boltzmann.Estimates.Section14OrientedCutRetainedTopSource
+import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+import Boltzmann.Molecule.Section14BackwardStateFixedPoint
 import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
 import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
 import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
@@ -1739,6 +1742,317 @@ theorem actual_free_thirtyThreeA_allFixed_complete_source
     exact wholeAllFixedKernel_source R allAtoms schedule p hd positive core law T hT
   · intro fixed
     exact wholeAllFixedKernel_ae_readback R allAtoms schedule p epsilon core readback fixed
+
+
+open RetainedFixedBottomDisintegration GeneralCutRawStateRecovery
+open RawIncidence.OvSegment.GeneralCutOriginalFactors
+open MoleculeData.GeneralCutData MoleculeData.GeneralCutOutputCarriers MoleculeData.GeneralCutOutputFactors
+open MoleculeData.GeneralCutAnchorFree MoleculeData.GeneralCutOrderedCoordinates
+open GeneralCutOutputScheduleAlignment TerminalCutSchedule
+
+private theorem backward_source_eq_of_literal_choices {M : RawIncidence} {d : ℕ}
+    (firstSchedule secondSchedule : M.Definition73AtomLinearization)
+    (path : M.LinePathWellFormed)
+    (first second : M.Definition73AtomBranchPresentationFamily)
+    {epsilon : ℝ} (positive : 0 < epsilon)
+    (top : Definition73LinePhaseConfiguration d M) :
+    backwardRegularStateKernel firstSchedule path first epsilon top =
+      backwardRegularStateKernel secondSchedule path second epsilon top := by
+  have contact (state : Definition73AllEdgeRealAssociatedVariables d M) (atom : M.Atom) :
+      state ∈ (first atom).definition73RegularContactStateSet epsilon ↔
+        state ∈ (second atom).definition73RegularContactStateSet epsilon := by
+    rw [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet_eq_of_presentation
+      path (first atom) (second atom)]
+  by_cases extension : ∃ state : Definition73AllEdgeRealAssociatedVariables d M,
+      BackwardRawTopReadback.originalTopReader path state = top ∧
+        ∀ atom, state ∈ (first atom).definition73RegularContactStateSet epsilon
+  · obtain ⟨state, tops, contacts⟩ := extension
+    have firstLaw := Section14BackwardFixedPoint.backwardRegularStateKernel_at_contact_state
+      firstSchedule path first positive state contacts
+    have secondLaw := Section14BackwardFixedPoint.backwardRegularStateKernel_at_contact_state
+      secondSchedule path second positive state (fun atom => (contact state atom).mp (contacts atom))
+    rw [tops] at firstLaw secondLaw
+    exact firstLaw.trans secondLaw.symm
+  · have absent : ¬ ∃ state : Definition73AllEdgeRealAssociatedVariables d M,
+        BackwardRawTopReadback.originalTopReader path state = top ∧
+          ∀ atom, state ∈ (second atom).definition73RegularContactStateSet epsilon := by
+      rintro ⟨state, tops, contacts⟩
+      exact extension ⟨state, tops, fun atom => (contact state atom).mpr (contacts atom)⟩
+    rw [Section14BackwardFixedPoint.backwardRegularStateKernel_eq_zero_of_no_contact
+      firstSchedule path first positive top extension,
+      Section14BackwardFixedPoint.backwardRegularStateKernel_eq_zero_of_no_contact
+        secondSchedule path second positive top absent]
+
+private theorem retained_top_source_eq_of_literal_choices {M : RawIncidence} {d : ℕ}
+    (firstSchedule secondSchedule : M.Definition73AtomLinearization)
+    (path : M.LinePathWellFormed)
+    (first second : M.Definition73AtomBranchPresentationFamily)
+    {epsilon : ℝ} (positive : 0 < epsilon) (top : FixedTopPhase d M) :
+    retainedFixedTopKernel firstSchedule path first epsilon top =
+      retainedFixedTopKernel secondSchedule path second epsilon top := by
+  apply Measure.ext_of_lintegral
+  intro Q hQ
+  rw [lintegral_retainedFixedTopKernel firstSchedule path first epsilon top hQ,
+    lintegral_retainedFixedTopKernel secondSchedule path second epsilon top hQ]
+  exact lintegral_congr fun other => by
+    rw [backward_source_eq_of_literal_choices firstSchedule secondSchedule path first second
+      positive ((topSplit path).symm (top, other))]
+
+private def coreFixedFromTop {source target : MoleculeData} {d : ℕ}
+    {components : Finset source.incidence.MoleculeComponent}
+    (R : ComponentRestrictionRealization source target components)
+    (fixed : FixedTopPhase d source.incidence) :
+    Definition73FixedPhaseConfiguration d target.incidence :=
+  fun edge => if isTop : target.incidence.IsTopEnd edge.val then
+    coreFixedInput R fixed ⟨⟨edge.val, isTop⟩, edge.property⟩ else 0
+
+private theorem coreFixedFromTop_top {source target : MoleculeData} {d : ℕ}
+    {components : Finset source.incidence.MoleculeComponent}
+    (R : ComponentRestrictionRealization source target components)
+    (fixed : FixedTopPhase d source.incidence) :
+    (fun edge : FixedTopEdge target.incidence =>
+      coreFixedFromTop R fixed ⟨edge.1.1, edge.2⟩) = coreFixedInput R fixed := by
+  funext edge
+  simp only [coreFixedFromTop, dif_pos edge.val.property]
+
+/-- The actual FREE33A constructs its literal core geometry before analytics.
+In its actual F-bottom/G-top branch, the SAME bounded native core kernel
+reconstructs EACH original FREE retained-TOP source with full Q, scalar-one
+spectator volume and genuine F-bottom phase volume. No external parent
+mixed-bottom source or bound on those outer volumes is claimed. -/
+theorem actual_free_thirtyThreeA_oriented_complete_gain_source
+    (data : MoleculeData) (wf : data.WellFormed) (regular : data.incidence.IsRegular)
+    (A : Finset data.incidence.Atom)
+    (shape : data.incidence.PieceIsThirtyThreeA Finset.univ A) :
+    let free := generalCutOutputData data wf A true
+    let freeWf := generalCutOutputData_wellFormed data wf A true
+    ∃ component : free.incidence.MoleculeComponent,
+      let core := componentRestrictionData free freeWf {component}
+      let R := canonicalComponentRestrictionRealization freeWf {component}
+      let coreWf := R.targetWellFormed
+      core.incidence.PieceIsThirtyThreeA Finset.univ Finset.univ ∧
+      core.incidence.IsRegular ∧ core.incidence.edgeCount = 7 ∧
+      (∀ edge : core.incidence.Edge, core.incidence.edgeForm edge ≠ .emptyEnd) ∧
+      (∀ line : SpectatorTopLine R,
+        free.incidence.edgeForm (freeWf.linePathWellFormed.lineEnds.topEndOf line.val.val).val = .emptyEnd) ∧
+      ∃ sameCounts : free.incidence.atomCount = core.incidence.atomCount,
+      ∃ (F G : core.incidence.Atom)
+        (firstSide secondSide : Side) (firstPort secondPort : core.incidence.Port)
+        (anchored : core.incidence.Definition73AtomBranchPresentationFamily),
+        F ≠ G ∧ (∀ atom : core.incidence.Atom, atom = F ∨ atom = G) ∧
+        core.incidence.portAtom firstPort = F ∧ core.incidence.portAtom secondPort = G ∧
+        core.incidence.portSide firstPort = firstSide ∧ core.incidence.portSide secondPort = secondSide ∧
+        core.incidence.portEdge firstPort ≠ core.incidence.portEdge secondPort ∧
+        (∀ edge : core.incidence.Edge, edge ∈ core.incidence.fixedEndEdges ↔
+          edge = core.incidence.portEdge firstPort ∨ edge = core.incidence.portEdge secondPort) ∧
+        (firstSide = .bottom → secondSide = .top →
+          ∃ fixed_shape : ∀ edge : core.incidence.Edge,
+            edge ∈ core.incidence.fixedEndEdges ↔
+              edge = (anchored F).bottomEdgeAtSlot 0 ∨ edge = (anchored G).topEdgeAtSlot 1,
+          ∀ sourceSchedule : free.incidence.Definition73AtomLinearization,
+          ∃ ownSchedule : core.incidence.Definition73AtomLinearization,
+          ∀ (p : free.incidence.Definition73AtomBranchPresentationFamily)
+            (d : ℕ), 2 ≤ d → ∀ (epsilon : ℝ), 0 < epsilon →
+    let wholePresentations := generalCutOriginalBranchPresentationFamily
+      coreWf.linePathWellFormed coreWf.parentAcyclic {F} anchored
+    let freePresentations := generalCutOutputBranchPresentationFamily
+      core coreWf {F} true wholePresentations
+    let fixedPresentations := generalCutOutputBranchPresentationFamily
+      core coreWf {F} false wholePresentations
+    let freeSchedule := generalCutOutputSchedule core coreWf {F} true
+      (originalRankWholeCutSchedule core coreWf {F} ownSchedule)
+    let fixedSchedule := generalCutOutputSchedule core coreWf {F} false
+      (originalRankWholeCutSchedule core coreWf {F} ownSchedule)
+    let firstFixed : Definition73FixedEdge core.incidence :=
+      ⟨(anchored F).bottomEdgeAtSlot 0, (fixed_shape _).mpr (Or.inl rfl)⟩
+    ∃ K : Kernel (Definition73FixedPhaseConfiguration d core.incidence)
+        (Definition73AllEdgeRealAssociatedVariables d core.incidence),
+      IsSFiniteKernel K ∧
+      (∀ (fixed : FixedTopPhase d free.incidence)
+          (Q : Definition73AllEdgeRealAssociatedVariables d free.incidence → ℝ≥0∞),
+        Measurable Q →
+        let boundaryChart := OrientedOriginalFixedPairVolume.fixedPairChart
+          core coreWf F G anchored 1 fixed_shape d
+        let secondFixed : Definition73FixedEdge core.incidence :=
+          ⟨(anchored G).topEdgeAtSlot 1, (fixed_shape _).mpr (Or.inr rfl)⟩
+        (∫⁻ state, Q state ∂retainedFixedTopKernel sourceSchedule
+          freeWf.linePathWellFormed p epsilon fixed) =
+          ∫⁻ spectator : SpectatorTopLine R → PhasePoint d,
+            ∫⁻ bottom : PhasePoint d, ∫⁻ state,
+              Q (coreNativeRestore R sourceSchedule ownSchedule p sameCounts fixed spectator state)
+              ∂K (boundaryChart.symm (bottom, coreFixedFromTop R fixed secondFixed))
+              ∂volume ∂volume) ∧
+      (∀ T : Definition73FixedPhaseConfiguration d core.incidence ×
+          Definition73AllEdgeRealAssociatedVariables d core.incidence → ℝ≥0∞,
+        Measurable T →
+        (∫⁻ state, T (definition73RestrictFixedPhase d core.incidence state.1, state)
+          ∂ownSchedule.definition73ScheduledRegularJointMeasure anchored epsilon) =
+          ∫⁻ originalFixed, ∫⁻ state, T (originalFixed, state) ∂K originalFixed ∂volume) ∧
+      (∀ Q : Definition73AllEdgeRealAssociatedVariables d core.incidence → ℝ≥0∞,
+        Measurable Q → ∀ originalFixed,
+        (∫⁻ state, Q state ∂K originalFixed) =
+          ∫⁻ freeState,
+            let parameters := generalCutOutputFixedParameters core coreWf {F} d false
+              (generalCutFixedPhaseFromFree core coreWf {F} d originalFixed
+                (definition73RestrictStarPhase d
+                  (generalCutOutputData core coreWf {F} true).incidence freeState.1))
+            let fixedTop : FixedTopPhase d
+                (generalCutOutputData core coreWf {F} false).incidence :=
+              fun edge => parameters ⟨edge.1.1, edge.2⟩
+            ∫⁻ fixedState,
+              Q (recoverOriginalCutPair core coreWf {F} d (freeState, fixedState))
+              ∂retainedFixedTopKernel fixedSchedule
+                (generalCutOutputData_wellFormed core coreWf {F} false).linePathWellFormed
+                fixedPresentations epsilon fixedTop
+            ∂retainedFixedBottomKernel freeSchedule freePresentations epsilon
+              (fun _ => originalFixed firstFixed)) ∧
+      (∀ originalFixed : Definition73FixedPhaseConfiguration d core.incidence,
+        ∀ Q : Definition73AllEdgeRealAssociatedVariables d core.incidence → ℝ≥0∞,
+          Measurable Q →
+          let originalTop : FixedTopPhase d core.incidence :=
+            fun edge => originalFixed ⟨edge.1.1, edge.2⟩
+          let boundaryChart := OrientedOriginalFixedPairVolume.fixedPairChart
+            core coreWf F G anchored 1 fixed_shape d
+          let secondFixed : Definition73FixedEdge core.incidence :=
+            ⟨(anchored G).topEdgeAtSlot 1, (fixed_shape _).mpr (Or.inr rfl)⟩
+          (∫⁻ state, Q state ∂retainedFixedTopKernel ownSchedule
+            coreWf.linePathWellFormed anchored epsilon originalTop) =
+            ∫⁻ bottom : PhasePoint d, ∫⁻ state, Q state
+              ∂K (boundaryChart.symm (bottom, originalFixed secondFixed)) ∂volume) ∧
+      (∀ (tau : PositiveLayerWidth)
+          (Q : Definition73AllEdgeRealAssociatedVariables d core.incidence → ℝ), Measurable Q →
+        ∀ (B R : ℝ), 0 ≤ R → (∀ state, |Q state| ≤ B) →
+          (∀ state, Q state ≠ 0 →
+            (∀ edge, ‖(state.1 edge).2‖ ≤ R) ∧
+              state.2 ∈ definition73RealAssociatedTimeDomain core.layers tau) →
+          let factor := definition73AssociatedEpsilonFactor d core.incidence epsilon
+          let coefficient := (ENNReal.ofReal (2 * R) * ENNReal.ofReal B) *
+            (collisionSphereMeasure d Set.univ * volume (Metric.closedBall (0 : Velocity d) R)) *
+            ENNReal.ofReal (tau.1 : ℝ)
+          ∀ fixed, Integrable Q (K fixed) ∧
+            ENNReal.ofReal factor * (∫⁻ state, ENNReal.ofReal |Q state| ∂K fixed) ≤ coefficient ∧
+            |factor * ∫ state, Q state ∂K fixed| ≤ coefficient.toReal) ∧
+      ∀ (tau : PositiveLayerWidth),
+        epsilon ≤ OriginalThirtyThreeCommonThreshold.commonThreshold
+          d core.layers.bounds.ellHi (tau.1 : ℝ) →
+        ∀ (upsilon : ℝ), (0 < upsilon ∧ upsilon < 1 / 3) →
+          ∀ (Cstar : ℝ) (Q : Definition73AllEdgeRealAssociatedVariables d core.incidence → ℝ),
+            Measurable Q → ∀ (B : ℝ), 0 ≤ B → (∀ state, |Q state| ≤ B) →
+            (∀ state, Q state ≠ 0 →
+              (∀ edge : core.incidence.Edge, ‖(state.1 edge).2‖ ≤ |Real.log epsilon| ^ Cstar) ∧
+              state.2 ∈ definition73RealAssociatedTimeDomain core.layers tau) →
+            (core.layers.atomLayer F ≠ core.layers.atomLayer G ∨
+              ∀ state, Q state ≠ 0 →
+                (epsilon ^ (1 - upsilon) ≤
+                  max ‖(state.1 ((anchored F).bottomEdgeAtSlot 0)).1 -
+                      (state.1 ((anchored G).topEdgeAtSlot 1)).1‖
+                    ‖(state.1 ((anchored F).bottomEdgeAtSlot 0)).2 -
+                      (state.1 ((anchored G).topEdgeAtSlot 1)).2‖ ∨
+                  epsilon ^ upsilon ≤ |state.2 F - state.2 G|)) →
+            let output := fun fixed => definition73AssociatedEpsilonFactor d core.incidence epsilon *
+              ∫ state, Q state ∂K fixed
+            let bound := B * epsilon ^ upsilon *
+              |Real.log epsilon| ^ (((d : ℝ) + 1) * max 0 Cstar + 2)
+            Measurable output ∧ ∀ fixed, Integrable Q (K fixed) ∧ |output fixed| ≤ bound ∧
+              definition73AssociatedEpsilonFactor d core.incidence epsilon *
+                (∫⁻ state, ENNReal.ofReal |Q state| ∂K fixed).toReal ≤ bound) := by
+  intro free freeWf
+  have freeShape := q1217_actual_native_free_thirtyThreeA data wf regular A shape
+  have freeRegular := generalCutOutputData_isRegular data wf A regular true
+  obtain ⟨anchor, allAtoms, coreShape⟩ := q1217_actual_pair_component_shape free freeWf freeRegular freeShape
+  let component := free.incidence.moleculeComponentOfAtom freeWf.atomsHaveTwoBottomPorts anchor
+  let core := componentRestrictionData free freeWf {component}
+  let R := canonicalComponentRestrictionRealization freeWf {component}
+  let coreWf := R.targetWellFormed
+  have coreRegular := isRegular_of_componentRestriction R freeRegular
+  have seven := ActualThirtyThreeAComponentEdgeCount.canonical_singleton_edgeCount_eq_seven
+    free freeWf component coreShape coreRegular
+  have noEmpty := (OriginalThirtyThreeAEdgeCount.edgeCount_eq_seven_iff_no_empty _
+    coreWf.linePathWellFormed coreWf.parentAcyclic coreRegular
+    coreWf.atomsHaveTwoTopPorts coreWf.atomsHaveTwoBottomPorts coreShape).mp seven
+  obtain ⟨F, G, different, exhaustive, bond, firstSide, secondSide, firstPort, secondPort,
+    anchored, firstSlot, secondSlot, parent, bondShape, firstAtom, secondAtom,
+    firstSideRead, secondSideRead, firstFixed, secondFixed, firstRead, secondRead,
+    fixedDifferent, fixedShape, firstBond, secondBond⟩ :=
+    OriginalOrientedFixedPresentation.exists_oriented_anchored_original_fixed_ports
+      core.incidence coreWf.linePathWellFormed coreWf.parentAcyclic
+      coreWf.atomsHaveTwoTopPorts coreWf.atomsHaveTwoBottomPorts coreRegular coreShape
+  have firstEdge :
+      (if firstSide = .bottom then (anchored F).bottomEdgeAtSlot 0 else (anchored F).topEdgeAtSlot 0) =
+        core.incidence.portEdge firstPort := by
+    cases firstSide <;> exact congrArg core.incidence.portEdge firstRead
+  have secondEdge :
+      (if secondSide = .bottom then (anchored G).bottomEdgeAtSlot 1 else (anchored G).topEdgeAtSlot 1) =
+        core.incidence.portEdge secondPort := by
+    cases secondSide <;> exact congrArg core.incidence.portEdge secondRead
+  have literalFixed : ∀ edge : core.incidence.Edge,
+      edge ∈ core.incidence.fixedEndEdges ↔
+        edge = core.incidence.portEdge firstPort ∨ edge = core.incidence.portEdge secondPort := by
+    intro edge
+    simpa only [firstEdge, secondEdge] using fixedShape edge
+  let sameCounts := counts R allAtoms
+  refine ⟨component, coreShape, coreRegular, seven, noEmpty,
+    (fun line => omitted_top_empty R allAtoms line.val.val line.property), sameCounts,
+    F, G, firstSide, secondSide, firstPort, secondPort, anchored,
+    different, exhaustive, firstAtom, secondAtom, firstSideRead, secondSideRead,
+    fixedDifferent, literalFixed, ?_⟩
+  intro firstBottom secondTop
+  have orientedFixed : ∀ edge : core.incidence.Edge,
+      edge ∈ core.incidence.fixedEndEdges ↔
+        edge = (anchored F).bottomEdgeAtSlot 0 ∨ edge = (anchored G).topEdgeAtSlot 1 := by
+    simpa only [firstBottom, secondTop, ite_true, show Side.top ≠ Side.bottom from by decide,
+      ite_false] using fixedShape
+  have firstSlotOne : firstSlot = 1 := by
+    fin_cases firstSlot
+    · have fixed : core.incidence.edgeForm ((anchored F).bottomEdgeAtSlot 0) = .nonemptyEnd .fixed :=
+        (core.incidence.mem_fixedEndEdges _).mp ((orientedFixed _).mpr (Or.inl rfl))
+      have form : core.incidence.edgeForm ((anchored F).bottomEdgeAtSlot 0) = .bond :=
+        (congrArg core.incidence.edgeForm firstBond).trans parent.1
+      exact False.elim (EdgeForm.noConfusion (fixed.symm.trans form))
+    · rfl
+  have secondSlotZero : secondSlot = 0 := by
+    fin_cases secondSlot
+    · rfl
+    · have fixed : core.incidence.edgeForm ((anchored G).topEdgeAtSlot 1) = .nonemptyEnd .fixed :=
+        (core.incidence.mem_fixedEndEdges _).mp ((orientedFixed _).mpr (Or.inr rfl))
+      have form : core.incidence.edgeForm ((anchored G).topEdgeAtSlot 1) = .bond :=
+        (congrArg core.incidence.edgeForm secondBond).trans parent.1
+      exact False.elim (EdgeForm.noConfusion (fixed.symm.trans form))
+  have firstBondOne : (anchored F).bottomEdgeAtSlot 1 = bond := by
+    simpa only [firstSlotOne] using firstBond
+  have secondBondZero : (anchored G).topEdgeAtSlot 0 = bond := by
+    simpa only [secondSlotZero] using secondBond
+  refine ⟨orientedFixed, ?_⟩
+  intro sourceSchedule
+  let ownSchedule := inheritedSchedule R allAtoms sourceSchedule
+  refine ⟨ownSchedule, ?_⟩
+  intro p d hd2 epsilon positive wholePresentations freePresentations fixedPresentations
+    freeSchedule fixedSchedule firstFixed
+  obtain ⟨K, finite, joint, formula, eachTop, normal, good⟩ :=
+    section14_oriented_cut_thirtyThree_retained_top_gain_source core coreWf F G different
+      exhaustive anchored bond parent.1 (fun edge form => (bondShape edge).mp form)
+      firstBondOne secondBondZero orientedFixed noEmpty ownSchedule hd2 positive
+  refine ⟨K, finite, ?_, joint, formula, eachTop, normal, good⟩
+  intro fixed Q hQ boundaryChart secondFixed
+  have complete := component_native_integral (d := d) R allAtoms sourceSchedule p epsilon fixed Q hQ
+  refine complete.trans ?_
+  apply lintegral_congr
+  intro spectator
+  let ownP := fun atom => R.targetAtomBranchPresentation (p (R.atomEquiv.symm atom).val)
+  let test := fun state : Definition73AllEdgeRealAssociatedVariables d core.incidence =>
+    Q (coreNativeRestore R sourceSchedule ownSchedule p sameCounts fixed spectator state)
+  have hrestore := measurable_coreNativeRestore_joint (d := d) R sourceSchedule ownSchedule
+    p sameCounts fixed
+  have htest : Measurable test := hQ.comp hrestore.of_uncurry_left
+  have same := retained_top_source_eq_of_literal_choices ownSchedule ownSchedule
+    coreWf.linePathWellFormed ownP anchored positive (coreFixedInput R fixed)
+  change (∫⁻ state, test state ∂retainedFixedTopKernel ownSchedule coreWf.linePathWellFormed
+    ownP epsilon (coreFixedInput R fixed)) = _
+  rw [same]
+  have source := eachTop (coreFixedFromTop R fixed) test htest
+  dsimp only at source
+  rw [coreFixedFromTop_top R fixed] at source
+  exact source
 
 end
 end Boltzmann.Molecule.Section14ThirtyThreeAComponentHistorySource
