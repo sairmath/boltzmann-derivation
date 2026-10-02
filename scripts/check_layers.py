@@ -40,11 +40,21 @@ TOP_LEVEL_RANK = {
 # Assign their whole modules to Estimates; edge comparisons, cycle detection,
 # and the abstract-cutting boundary remain unchanged.
 EXPLICIT_MODULE_RANK = {
+    # Actual-object blueprint contracts are Main assemblies at their historical
+    # Estimates paths. This changes module placement, not cycle/boundary checks.
+    "Boltzmann.Estimates.BlueprintClassIntegralRateContract": 8,
+    "Boltzmann.Estimates.BlueprintEarlierLayerClassRateContract": 8,
+    "Boltzmann.Estimates.BlueprintProposition62FromClassRates": 8,
+    "Boltzmann.Estimates.BlueprintUniformClassRateSums": 8,
+    "Boltzmann.Estimates.BlueprintNativeLayerRecursion": 8,
+    "Boltzmann.Estimates.Section14ActualFNativePaperStep": 8,
     "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorZero": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerTruncationIntegralSource": 8,
+    "Boltzmann.Estimates.Section6ActualFirstLayerTruncationMajorant": 8,
+    "Boltzmann.Estimates.Section6ActualTruncationPreviousCorrelationSource": 8,
     "Boltzmann.Estimates.Section6ActualResidualBudget": 8,
     "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,
