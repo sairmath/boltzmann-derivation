@@ -279,6 +279,18 @@ private theorem birthLine_surjective : Function.Surjective (birthLine data) := b
 private def birthEquiv : Birth data ≃ (equation588CandidateRawIncidence data).Line :=
   Equiv.ofBijective (birthLine data) ⟨birthLine_injective data, birthLine_surjective data⟩
 
+/-- The original birth-line bijection, retained as a coordinate chart for
+actual structural splice consumers. Its two branches are the same native
+retained-piece lines and literal H0 labels used in the density proof. -/
+def structuralBirthLineEquiv :
+    ((Σ piece : PositiveCumulantLayerIndex ell.1,
+      {line : (data.pieces piece).1.data.incidence.Line //
+        (data.pieces piece).1.labels line ∉
+          data.roots (equation587PreviousRootIndex piece)}) ⊕
+      {label : ℕ // label ∈ data.roots (equation588ZeroRootIndex ell)}) ≃
+      (equation588CandidateRawIncidence data).Line :=
+  birthEquiv data
+
 /-- The genuine structural/error splice has precisely the original density
 factors: one factor at time (k-1) tau for each newly born line and one factor
 at time zero for each literal H0 label, using its actual first-piece line. -/
