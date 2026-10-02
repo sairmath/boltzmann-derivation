@@ -61,6 +61,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart": 8,
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointOutputChart": 8,
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointSource": 8,
+    "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPaperSum": 8,
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification": 8,
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource": 8,
     "Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral": 8,
