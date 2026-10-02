@@ -559,6 +559,7 @@ import Boltzmann.HardSphere.Section14ActualOriginalClusterCaps
 import Boltzmann.HardSphere.Section14ActualSubsetEndpointContactExclusion
 import Boltzmann.Molecule.ActualContactOInsertion
 import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
+import Boltzmann.Molecule.ActualContactORegularState
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -49864,3 +49865,7 @@ import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
 #print axioms Boltzmann.Main.Section14ActualMixedMaskedJointReadback.actualMixedOrbitMask
 #print axioms Boltzmann.Main.Section14ActualMixedMaskedJointReadback.actualMixedOrbitRootJointTest
 #print axioms Boltzmann.Main.Section14ActualMixedMaskedJointReadback.actualMixedOrbit_maskedJoint_readback
+#print axioms Boltzmann.Molecule.ActualContactORegularState.extendedState
+#print axioms Boltzmann.Molecule.ActualContactORegularState.all_regular
+#print axioms Boltzmann.Molecule.ActualContactORegularState.whole_domain
+#print axioms Boltzmann.Molecule.ActualContactORegularState.regular_extension
