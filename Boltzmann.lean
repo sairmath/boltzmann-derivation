@@ -1444,6 +1444,7 @@ import Boltzmann.Estimates.Prop97LargeRootProducer
 import Boltzmann.Estimates.Prop97LargeRootShapes
 import Boltzmann.Estimates.Prop97LargeRootSplitChart
 import Boltzmann.Estimates.Prop97LargeRootWord
+import Boltzmann.Estimates.Prop97NormalizedErrorInterface
 import Boltzmann.Estimates.Prop97ODeletionPairPortGeometry
 import Boltzmann.Estimates.Prop97ODeletionRawAfterFix
 import Boltzmann.Estimates.Prop97ODeletionSeesAtom
@@ -1958,6 +1959,7 @@ import Boltzmann.Estimates.Section92MixedVelocityImage
 import Boltzmann.Estimates.Section92NormalThreeGaussianSource
 import Boltzmann.Estimates.Section92NormalThreeOriginalObservable
 import Boltzmann.Estimates.Section92NormalTwoOriginalObservable
+import Boltzmann.Estimates.Section92NormalizedErrorQualification
 import Boltzmann.Estimates.Section92NormalizedRegularQualification
 import Boltzmann.Estimates.Section92NormalizedRegularReadback
 import Boltzmann.Estimates.Section92OriginalBottomDensityAE
@@ -1966,6 +1968,7 @@ import Boltzmann.Estimates.Section92OriginalPlusNoTwo
 import Boltzmann.Estimates.Section92OriginalPlusNormalization
 import Boltzmann.Estimates.Section92PlusMagnitudeCompatibility
 import Boltzmann.Estimates.Section92QualifiedErrorSource
+import Boltzmann.Estimates.Section92QualifiedNormalizedErrorSource
 import Boltzmann.Estimates.Section92QualifiedRegularNormalization
 import Boltzmann.Estimates.Section92ThirtyThreeAOriginalObservable
 import Boltzmann.Estimates.Section92ThirtyThreeAUniformThreshold
