@@ -3,8 +3,8 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-02 20:00 UTC (13:00 PDT).** Published main is
-`7dbecd20c`. Green means that the listed local results are proved and
+**Snapshot: 2026-10-02 20:37 UTC (13:37 PDT).** Published main is
+`0104a3ab0`. Green means that the listed local results are proved and
 merged; it never means that a whole chapter or its downstream is closed.
 Work outside main is recorded with its fixed commit and is **not** counted
 as merged.
@@ -48,7 +48,7 @@ flowchart TD
   C5["Ch 1-5: actual family and the isolated-gain correction<br/>P:Y C:p M:Y"]
   P75["PLUS P7.5 source bridge<br/>FRONT P:Y C:p M:Y"]
   P818["P8.13-8.18: literal Q and generic PLUS Q<br/>NATIVE P:Y C:p M:Y"]
-  MIX["Mixed C/O every-fixed-root composition<br/>cc: Stage A and fixed-top Stage B merged;<br/>word refinement reviewed; {33B} and (9.66) open<br/>P:p C:p M:p"]
+  MIX["Mixed C/O every-fixed-root composition<br/>cc: Stage A and fixed-top Stage B merged;<br/>word refinement merged; {33B} and (9.66) in progress<br/>P:p C:p M:p"]
   NORM["Ch 9-10 local classification, Prop 10.1 normalization,<br/>NoTwo zero contribution, qualified inputs<br/>P:Y C:p M:Y"]
   C13["Ch 13 Stages 1-6 to the P12.18 core<br/>under the Reduction 1 premise<br/>P:Y C:Y M:Y"]
   CLOCK["Local Gaussians, good gains, fixed-Delta clocks<br/>HUB P:Y C:p M:Y"]
