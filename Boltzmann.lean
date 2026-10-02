@@ -453,6 +453,7 @@ import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeTimeContinuity
 import Boltzmann.Estimates.AnisotropicContractionImageCover
+import Boltzmann.Estimates.BlueprintNativeLayerRecursion
 import Boltzmann.Estimates.BolCollisionLocalization
 import Boltzmann.Estimates.BolLocalSupEssentialBridge
 import Boltzmann.Estimates.BolLocalSupSpatialBridge
@@ -1520,6 +1521,7 @@ import Boltzmann.Estimates.Section14ActualClassDiameterRate
 import Boltzmann.Estimates.Section14ActualClassInputReplacement
 import Boltzmann.Estimates.Section14ActualComponentGoodPair
 import Boltzmann.Estimates.Section14ActualCutoffTailBudget
+import Boltzmann.Estimates.Section14ActualFNativePaperStep
 import Boltzmann.Estimates.Section14ActualFixedGoodPair
 import Boltzmann.Estimates.Section14ActualFreeGoodPair
 import Boltzmann.Estimates.Section14ActualFreeTerminalGoodPair
