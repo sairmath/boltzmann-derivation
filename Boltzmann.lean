@@ -1281,6 +1281,7 @@ import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
 import Boltzmann.Estimates.Prop1217ActualWholePairMarkedShape
 import Boltzmann.Estimates.Prop1217ActualWholePairSpectators
 import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
+import Boltzmann.Estimates.Prop1217ActualWholeTallyGainCapacity
 import Boltzmann.Estimates.Prop1217ActualWitnessAnalyticEvents
 import Boltzmann.Estimates.Prop1217ActualWitnessPorts
 import Boltzmann.Estimates.Prop1217ActualWitnessSplitting
@@ -1423,7 +1424,9 @@ import Boltzmann.Estimates.Prop129OriginalSingleRoots
 import Boltzmann.Estimates.Prop129PrefixBondGraph
 import Boltzmann.Estimates.Prop129WholeLineGraphCycles
 import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
+import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 import Boltzmann.Estimates.Prop97ActualCutStagedLegality
+import Boltzmann.Estimates.Prop97ActualDirectGainDominantProducer
 import Boltzmann.Estimates.Prop97ActualFixedTallySparseStopping
 import Boltzmann.Estimates.Prop97ActualFreeGainReflection
 import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
@@ -1439,6 +1442,7 @@ import Boltzmann.Estimates.Prop97ActualLeafUniformStrongReflection
 import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
 import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudget
 import Boltzmann.Estimates.Prop97ActualProfileWholeCutTransport
+import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
 import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 import Boltzmann.Estimates.Prop97BlueprintInterface
 import Boltzmann.Estimates.Prop97ClassSizeBounds
@@ -5825,6 +5829,7 @@ import Boltzmann.Molecule.Cutting.GainBranches
 import Boltzmann.Molecule.Cutting.Good
 import Boltzmann.Molecule.Cutting.Identity121
 import Boltzmann.Molecule.Cutting.InitialGainAllocation
+import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
 import Boltzmann.Molecule.Cutting.InitialGainComponentAllocation
 import Boltzmann.Molecule.Cutting.InitialGainGoodness
 import Boltzmann.Molecule.Cutting.LayerSelection
