@@ -61,6 +61,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource": 8,
     "Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral": 8,
     "Boltzmann.Estimates.Section6ActualResidualBudget": 8,
+    "Boltzmann.Estimates.Section6ActualResidualPaymentWidth": 8,
     "Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound": 7,
     "Boltzmann.HardSphere.Section5ActualResidualFamilyIteration": 7,
