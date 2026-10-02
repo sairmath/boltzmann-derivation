@@ -5059,6 +5059,7 @@ import Boltzmann.Molecule.ActualComponentTreeSplitting
 import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualConsumedResidualSlice
 import Boltzmann.Molecule.ActualContactClockBoundary
+import Boltzmann.Molecule.ActualContactOInsertion
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualCreatedClassSplit
 import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
