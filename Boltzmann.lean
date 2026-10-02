@@ -1826,6 +1826,7 @@ import Boltzmann.Estimates.Section14VelocityTailWeights
 import Boltzmann.Estimates.Section14ZeroInputBol
 import Boltzmann.Estimates.Section14ZeroSignedInputBol
 import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
+import Boltzmann.Estimates.Section15QuantitativeSum
 import Boltzmann.Estimates.Section6ActualCumulantIntegralSum
 import Boltzmann.Estimates.Section6ActualErrorAtomLowerBound
 import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
@@ -2332,6 +2333,11 @@ import Boltzmann.HardSphere.BFKRealCollisionSet
 import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
 import Boltzmann.HardSphere.BFKReflectionLength
+import Boltzmann.HardSphere.BFKSignedCollisionChain
+import Boltzmann.HardSphere.BFKSubsystem
+import Boltzmann.HardSphere.BFKSubsystemFlight
+import Boltzmann.HardSphere.BFKSubsystemWindow
+import Boltzmann.HardSphere.BFKSubsystemWindowExtraction
 import Boltzmann.HardSphere.BFKTrajectoryNormalization
 import Boltzmann.HardSphere.BFKTriangleExcess
 import Boltzmann.HardSphere.BFKZeroDeflectionTagCounterexample
@@ -3824,6 +3830,7 @@ import Boltzmann.HardSphere.Section15PrescribedWordHistory
 import Boltzmann.HardSphere.Section15PrescribedWordRigidity
 import Boltzmann.HardSphere.Section15PrescribedWordRigidityHead
 import Boltzmann.HardSphere.Section15PrescribedWordRigiditySuffix
+import Boltzmann.HardSphere.Section15QuantitativeBFKWindow
 import Boltzmann.HardSphere.Section15RootPaddingActualInitial
 import Boltzmann.HardSphere.Section15RootPaddingActualReduction
 import Boltzmann.HardSphere.Section15RootPaddingActualState
@@ -6678,6 +6685,12 @@ import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeOutputs
 import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainder
 import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainderActual
 import Boltzmann.Molecule.Cutting.Section15PrimitiveSequence
+import Boltzmann.Molecule.Cutting.Section15QuantitativeCombination
+import Boltzmann.Molecule.Cutting.Section15QuantitativeDownBad
+import Boltzmann.Molecule.Cutting.Section15QuantitativeDownRun
+import Boltzmann.Molecule.Cutting.Section15QuantitativeGamma
+import Boltzmann.Molecule.Cutting.Section15QuantitativeP151
+import Boltzmann.Molecule.Cutting.Section15QuantitativeParticleLarge
 import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCount
 import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountNative
 import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountPositions
