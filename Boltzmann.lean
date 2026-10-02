@@ -3812,6 +3812,7 @@ import Boltzmann.HardSphere.Section14ActualAtomFreeWeight
 import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
 import Boltzmann.HardSphere.Section14ActualSingleCBody
 import Boltzmann.HardSphere.Section14ActualSingleCContact
+import Boltzmann.HardSphere.Section14ActualSingleCWeight
 import Boltzmann.HardSphere.Section14ActualSingleOAllowed
 import Boltzmann.HardSphere.Section14ActualSingleOContact
 import Boltzmann.HardSphere.Section14ActualSingleOIncoming
@@ -4876,6 +4877,7 @@ import Boltzmann.Main.SameRepresentativeIncrementPropagation
 import Boltzmann.Main.SameRepresentativeReservedGaussian
 import Boltzmann.Main.SameRepresentativeReservedNorm
 import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
+import Boltzmann.Main.Section14ActualPaperRowIntegrability
 import Boltzmann.Main.Section14ActualSingleOPaperRow
 import Boltzmann.Main.Section14ActualSingleOReadback
 import Boltzmann.Main.Section14OriginalSourceFiniteApproximation
