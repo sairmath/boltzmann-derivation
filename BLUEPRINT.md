@@ -3,10 +3,10 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-02 09:00 UTC (02:00 PDT).** Published main is
-`52c5b4e26`: the previous snapshot plus the first six HUB Section 9.2
-sources (P9.8 for F^err at fixed width, the P9.9 mixed application, the
-(9.51)-(9.82) interpolation and Gaussian pieces). Work outside main is
+**Snapshot: 2026-10-02 09:45 UTC (02:45 PDT).** Published main is
+`ec3df83f2`: the HUB Section 9.2 sources (P9.8 for F^err at fixed width, the
+P9.9 mixed application, interpolation, Gaussian pieces, and now the
+fixed-Delta clock payments on the original PLUS source). Work outside main is
 recorded with its fixed commit or directory and is **not** counted as
 merged: FRONT, NATIVE, GAIN, HUB and cc each work in their own tree (see
 the ledger header). This is a source-and-statement audit; the
@@ -71,11 +71,11 @@ flowchart TD
   E1428["(14.28), subleading sum, induction<br/>P:N C:N M:p"]
   P61["P6.1 on the actual f^A<br/>I3 interface compiled (NATIVE, unmerged)<br/>P:N C:N M:N"]
   P151["P15.1 and P15.2-15.10<br/>conditional; BFK premise dropped on cc branch<br/>P:p C:N M:Y"]
-  S15["Sec 15 pp.178-179: (15.2')-(15.5)<br/>arithmetic, scalar sum, DOWN count,<br/>particle-large atom bound on cc branch<br/>P:p C:N M:N"]
+  S15["Sec 15 pp.178-179: (15.2')-(15.5)<br/>arithmetic, DOWN count, particle-large bound,<br/>rho'/kappa count and layer class sum on cc branch<br/>P:p C:p M:N"]
   P63["P6.3 (6.5)<br/>P:N C:N M:p"]
   PG62["Page 62 reduction<br/>common context: proved, inputs unbuilt<br/>actual objects: Steps 1-2 only<br/>P:p C:N M:Y"]
   WIRE["Actual-object wiring to the Theorem 1 target<br/>P:N C:N M:N"]
-  UT["Uniformity in t: fixed-Delta payment approved<br/>producers open<br/>P:N C:N M:N"]
+  UT["Uniformity in t: fixed-Delta payment approved<br/>clock payments in main; rate and interfaces open<br/>P:p C:N M:p"]
   T1["Theorem 1 (1.18)<br/>P:N"]
 
   EXT --> P151
@@ -122,8 +122,8 @@ flowchart TD
   classDef missing fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
   classDef critical stroke-width:4px
   class C14,C5 done
-  class EXT,F316,F320,P72,P818,P913,P989,S10,S12,P1218,TREE,S14,P151,S15,PG62 partial
-  class P75,S92,R1,FERR,P97,P62,E1428,P61,P63,WIRE,UT,T1 missing
+  class UT,EXT,F316,F320,P72,P818,P913,P989,S10,S12,P1218,TREE,S14,P151,S15,PG62 partial
+  class P75,S92,R1,FERR,P97,P62,E1428,P61,P63,WIRE,T1 missing
   class S92,P97,P75,P61,WIRE,UT critical
 ```
 
