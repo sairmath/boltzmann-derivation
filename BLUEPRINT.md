@@ -3,14 +3,11 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-02 09:45 UTC (02:45 PDT).** Published main is
-`ec3df83f2`: the HUB Section 9.2 sources (P9.8 for F^err at fixed width, the
-P9.9 mixed application, interpolation, Gaussian pieces, and now the
-fixed-Delta clock payments on the original PLUS source). Work outside main is
-recorded with its fixed commit or directory and is **not** counted as
-merged: FRONT, NATIVE, GAIN, HUB and cc each work in their own tree (see
-the ledger header). This is a source-and-statement audit; the
-only builds behind it are the authors' and cc's own strict compiles.
+**Snapshot: 2026-10-02 17:20 UTC (10:20 PDT).** Published main is
+`2d334337c`. Green means that the listed local results are proved and
+merged; it never means that a whole chapter or its downstream is closed.
+Work outside main is recorded with its fixed commit and is **not** counted
+as merged.
 
 **The paper's Theorem 1 is not closed.** None of Propositions 6.1, 6.2 and
 6.3 has a producer on the objects that the actual proof chain uses. In
@@ -48,83 +45,69 @@ the paper's earlier-layer induction hypothesis.
 
 ```mermaid
 flowchart TD
-  EXT["BFK subcollection bound<br/>constructed on cc branch, not merged<br/>(Alexander and ordinary BFK constructed in main)<br/>P:Y C:p M:N"]
-  C14["Ch 1-4 and (3.14)<br/>P:Y C:p M:Y"]
-  C5["P3.25 (3.15),(3.17)-(3.19)<br/>actual Chapter 5 family<br/>P:Y C:p M:Y"]
-  F316["(3.16) actual f^A<br/>AE representative only<br/>P:p C:N M:Y"]
-  F320["(3.20) truncation error to classes<br/>layer 1 only<br/>P:p C:p M:p"]
-  P72["P7.2 counting<br/>P:p C:p M:Y"]
-  P75["P7.5 IN_M to I_M(Q_M), PLUS Q<br/>P:N C:N M:N"]
-  P818["P8.13-8.18 cutting inequality<br/>minus-sign Q in main; generic/PLUS Q compiled by NATIVE, unmerged<br/>P:p C:N M:Y"]
-  P913["P9.1-9.3 and Def 9.4 dispatch<br/>local shapes only<br/>P:p C:N M:Y"]
-  P989["P9.8 regular F and F^err (fixed width)<br/>P9.9 mixed application, in main<br/>P:p C:N M:Y"]
-  S92["Sec 9.2 per-sub-case rate (9.53)<br/>pieces in main; joint clocks reviewed, unmerged;<br/>(9.66)/(9.75)/(9.78) assembly open<br/>P:N C:N M:p"]
-  S10["Ch 10: P10.1, P10.4 (corrected)<br/>P:p C:p M:Y"]
-  S12["Ch 12: P12.2-P12.17<br/>corrected 12.15/12.17 in progress<br/>P:p C:p M:p"]
-  R1["Reduction 1 (Lemma 12.6)<br/>still a hypothesis<br/>P:N C:N M:N"]
-  P1218["P12.18 core and Ch 13 Stages 1-6<br/>under Reduction 1<br/>P:p C:p M:Y"]
-  TREE["Sub-case tree and global count<br/>local bounds only<br/>P:p C:N M:Y"]
-  FERR["F^err finale, p.169<br/>P:N C:N M:N"]
-  P97["P9.7: actual statement on fParameters<br/>(GAIN, compiled, unmerged); producers open<br/>P:N C:N M:N"]
-  P62["P6.2 (6.3)-(6.4)<br/>sums, counts, scalar series; I1 rate contract (FRONT, unmerged)<br/>P:N C:N M:p"]
-  S14["Ch 14: (14.1)-(14.27), (14.29)-(14.30)<br/>native objects<br/>P:Y C:N M:Y"]
-  E1428["(14.28), subleading sum, induction<br/>P:N C:N M:p"]
-  P61["P6.1 on the actual f^A<br/>I3 interface compiled (NATIVE, unmerged)<br/>P:N C:N M:N"]
-  P151["P15.1 and P15.2-15.10<br/>conditional; BFK premise dropped on cc branch<br/>P:p C:N M:Y"]
-  S15["Sec 15 pp.178-179: (15.2')-(15.5)<br/>arithmetic, DOWN count, particle-large bound,<br/>rho'/kappa count and layer class sum on cc branch<br/>P:p C:p M:N"]
+  C5["Ch 1-5: actual family and the isolated-gain correction<br/>P:Y C:p M:Y"]
+  P75["PLUS P7.5 source bridge<br/>FRONT P:Y C:p M:Y"]
+  P818["P8.13-8.18: literal Q in main;<br/>generic PLUS Q fixed by NATIVE, unmerged<br/>P:p C:N M:Y"]
+  MIX["Mixed C/O every-fixed-root composition<br/>cc: Stage A proved, unmerged<br/>P:p C:N M:N"]
+  NORM["Ch 9-10 local classification, Prop 10.1 normalization,<br/>NoTwo zero contribution, qualified inputs<br/>P:Y C:p M:Y"]
+  C13["Ch 13 Stages 1-6 to the P12.18 core<br/>under the Reduction 1 premise<br/>P:Y C:Y M:Y"]
+  CLOCK["Local Gaussians, good gains, fixed-Delta clocks<br/>HUB P:Y C:p M:Y"]
+  LR["12.3 large-root core<br/>cc P:p C:p M:Y; wrapper open"]
+  C12["12.5 / 12.11, corrected 12.15 / 12.17,<br/>Reduction 1 split, global tree and count<br/>GAIN P:p C:p M:p"]
+  P97["P9.7, both families<br/>P:N C:N M:p"]
+  RATE["Sec 9.2 full rate (9.53) / (9.81)<br/>HUB P:N C:N M:p"]
+  NATIVE["Native recursion; atom-free, single-O and single-C readbacks<br/>NATIVE P:Y C:p M:Y"]
+  S14["Full-step AE, (14.28), remainder, layer induction<br/>NATIVE P:N C:N M:N"]
+  SOURCE["Positive-layer PAPER to PLUS integral source<br/>FRONT P:Y C:p M:Y"]
+  ALLSRC["(3.20) class images for all positive layers<br/>FRONT P:p C:p M:p"]
+  CC15["BFK input, (15.2')-(15.5) arithmetic,<br/>DOWN count, particle-large bound<br/>cc P:Y C:p M:Y"]
+  CC15B["rho'/kappa count, layer class sum, M_{<l} qualification<br/>cc P:Y C:p M:N"]
+  S15["Ch 15 cutting trees, (15.5) ledger, artificial root<br/>cc P:p C:N M:N"]
+  I4["I1 / I4 conditional assembly, zero-time rate<br/>FRONT P:Y C:p M:Y"]
+  UT["Uniformity in t: fixed-Delta payment<br/>P:p C:p M:p"]
+  P61["P6.1 positive layers<br/>P:N C:N M:p"]
+  P62["P6.2 (6.3)-(6.4)<br/>P:N C:p M:p"]
   P63["P6.3 (6.5)<br/>P:N C:N M:p"]
-  PG62["Page 62 reduction<br/>common context: proved, inputs unbuilt<br/>actual objects: Steps 1-2 only<br/>P:p C:N M:Y"]
-  WIRE["Actual-object wiring to the Theorem 1 target<br/>P:N C:N M:N"]
-  UT["Uniformity in t: fixed-Delta payment approved<br/>clock payments in main; rate and interfaces open<br/>P:p C:N M:p"]
-  T1["Theorem 1 (1.18)<br/>P:N"]
+  T1["Theorem 1 on the actual objects<br/>P:N"]
 
-  EXT --> P151
-  C14 --> C5
-  C14 --> F320
-  C5 --> F316
-  C5 --> P62
-  C5 --> PG62
-  F320 --> P63
-  P72 --> P62
-  P72 --> P63
-  P75 --> S92
-  P818 --> S92
-  P913 --> S92
-  P989 --> S92
-  S10 --> S12
-  S12 --> P1218
-  R1 --> P97
-  P1218 --> P97
-  TREE --> P97
-  FERR --> P97
-  P97 --> S92
-  S92 --> P62
-  S92 --> P63
-  S92 --> E1428
-  F316 --> P61
+  C5 --> P75
+  P818 --> MIX
+  NORM --> C12
+  C13 --> C12
+  LR --> P97
+  C12 --> P97
+  P75 --> RATE
+  MIX --> RATE
+  P97 --> RATE
+  CLOCK --> RATE
+  NATIVE --> S14
+  RATE --> S14
+  MIX --> S14
   S14 --> P61
-  E1428 --> P61
+  RATE --> P62
+  SOURCE --> ALLSRC
+  CC15 --> S15
+  CC15B --> S15
+  P97 --> S15
+  ALLSRC --> P63
+  S15 --> P63
+  RATE --> P63
   P61 -. earlier layers .-> P62
   P62 --> P63
-  P97 --> S15
-  S15 --> P63
-  P151 --> P63
-  P61 --> PG62
-  P62 --> PG62
-  P63 --> PG62
-  PG62 --> WIRE
-  UT --> WIRE
-  WIRE --> T1
+  P61 --> T1
+  P62 --> T1
+  P63 --> T1
+  I4 --> T1
+  UT --> T1
 
-  classDef external fill:#dbeafe,stroke:#2563eb,color:#172554
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d
   classDef partial fill:#fef3c7,stroke:#b45309,color:#451a03
   classDef missing fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
   classDef critical stroke-width:4px
-  class C14,C5 done
-  class UT,EXT,F316,F320,P72,P818,P913,P989,S10,S12,P1218,TREE,S14,P151,S15,PG62 partial
-  class P75,S92,R1,FERR,P97,P62,E1428,P61,P63,WIRE,T1 missing
-  class S92,P97,P75,P61,WIRE,UT critical
+  class C5,P75,NORM,C13,CLOCK,NATIVE,SOURCE,CC15,I4 done
+  class P818,MIX,LR,C12,ALLSRC,CC15B,S15,UT partial
+  class P97,RATE,S14,P61,P62,P63,T1 missing
+  class RATE,P97,MIX,S14,S15,P61,P62,P63,T1 critical
 ```
 
 Only Chapters 1-4 and the actual Chapter 5 family are green, and even they
