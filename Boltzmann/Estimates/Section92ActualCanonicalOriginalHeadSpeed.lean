@@ -260,5 +260,22 @@ theorem actual_build_prefix_target_incoming_speed
           (output.word.trace leaf.1).target_wellFormed (R.atom atom)) state.1 :=
   actual_prefix_incomingSpeed_target output leaf no33B state regular n guard
 
+
+
+/-- The actual free reader preserves the canonical incoming relative-velocity norm. -/
+theorem actual_free_reader_incoming_relative_norm
+    (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (d : ℕ) (epsilon : ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables d data.incidence)
+    (regular : ∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily wf atom).definition73RegularContactStateSet epsilon)
+    (atom : (generalCutOutputData data wf selection true).incidence.Atom) :
+    let pair := (ActualNativeFreeSpine.canonicalFamily
+      (generalCutOutputData_wellFormed data wf selection true) atom).incomingPhasePair
+      (ActualNativeKeptFreeReadback.freeReader data wf selection d state).1
+    let original := (ActualNativeFreeSpine.canonicalFamily wf
+      (outputAtomEmbedding data wf selection true atom)).incomingPhasePair state.1
+    ‖pair.1.2 - pair.2.2‖ = ‖original.1.2 - original.2.2‖ := by
+  exact freeReader_incomingSpeed data wf selection d epsilon state regular atom
 end
 end Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed

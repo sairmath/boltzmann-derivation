@@ -740,5 +740,19 @@ theorem actual_cut_signed_end_energy_add
         ∑ edge ∈ data.incidence.fixedEndEdges, ‖(state.1 edge).2‖ ^ 2) := by
   exact actual_cut_signedEnergy_add data wf selection d epsilon presentations state regular
 
+
+/-- The actual node's adjacent free-output energy bound, for HUB's same-gamma step. -/
+theorem actual_node_free_bottom_energy_le_of_cases
+    (data : MoleculeData) (wf : data.WellFormed) (full : data.IsFull)
+    (node : PeelNode data wf) (nodeCases : ActualPrefixNodeCases data wf node)
+    (epsilon : ℝ) {d : ℕ}
+    (state : Definition73AllEdgeRealAssociatedVariables d data.incidence)
+    (regular : ∀ atom, state ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon) :
+    (∑ edge ∈ (generalCutOutputData data wf node.selection true).incidence.bottomEndEdges,
+      ‖((ActualNativeKeptFreeReadback.freeReader data wf node.selection d state).1 edge).2‖ ^ 2) ≤
+      ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2 := by
+  exact actual_node_free_bottom_energy_le data wf full node nodeCases epsilon state regular
+
 end
 end Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
