@@ -584,6 +584,7 @@ import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 import Boltzmann.Estimates.Prop97ActualDirectGainDominantProducer
 import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
 import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
+import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -50062,3 +50063,4 @@ import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_clause_gain_dominant_small_root_producer
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_direct_gain_dominant_small_root_producer
 #print axioms Boltzmann.HardSphere.Proposition97NormalizedError.actual_gain_dominant_small_root_producer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_originalRegular_BODY_oldO_naturalContact
