@@ -727,6 +727,7 @@ import Boltzmann.Estimates.ActualWordCanonicalPrefixPhysicalLayers
 import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
 import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
+import Boltzmann.Estimates.Prop97ActualSomeNonweakNumericAbsorption
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -51901,3 +51902,6 @@ import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
 #print axioms Boltzmann.Molecule.ActualCStepOriginalFlux.bottom_incomingFlux
 #print axioms Boltzmann.Molecule.ActualCStepOriginalFlux.top_incomingFlux
 #print axioms Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed.actual_build_prefix_target_incoming_speed
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.q97_actual_some_common_power_payments
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.q97_actual_some_sparse_owner_scalar_payment
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.q97_actual_some_direct_retained_scalar_payment
