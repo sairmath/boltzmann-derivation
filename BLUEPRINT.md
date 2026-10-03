@@ -3,8 +3,8 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-03 02:08 UTC (19:08 PDT).** Published main is
-`98622ac6b`. Green means that the listed local results are proved and
+**Snapshot: 2026-10-03 03:11 UTC (20:11 PDT).** Published main is
+`5319a2d6e`. Green means that the listed local results are proved and
 merged; it never means that a whole chapter or its downstream is closed.
 Work outside main is recorded with its fixed commit and is **not** counted
 as merged.
@@ -57,7 +57,7 @@ flowchart TD
   P97["P9.7, both families<br/>P:N C:N M:p"]
   RATE["Sec 9.2 full rate (9.53) / (9.81)<br/>HUB P:N C:N M:p"]
   NATIVE["Complete native recursion, AE equal to f^A;<br/>signed, masked, BODY and single-atom readbacks<br/>NATIVE P:Y C:p M:Y"]
-  S14["(5.85) extra-O residual (leading class), (14.28),<br/>subleading budget, layer induction<br/>NATIVE P:N C:N M:p"]
+  S14["Leading residual and subleading slice bounded<br/>by whole-Q class sums (merged); finite budgets,<br/>Bol bound, (14.28), induction open<br/>NATIVE P:p C:N M:p"]
   SOURCE["Positive-layer PAPER to PLUS integral source<br/>FRONT P:Y C:p M:Y"]
   ALLSRC["(3.20) for all positive layers: physical cover and<br/>whole-class PLUS bound merged; full source open<br/>FRONT P:p C:p M:p"]
   CC15["BFK input, (15.2')-(15.5) arithmetic,<br/>DOWN count, particle-large bound<br/>cc P:Y C:p M:Y"]
@@ -105,8 +105,8 @@ flowchart TD
   classDef missing fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
   classDef critical stroke-width:4px
   class C5,P75,NORM,C13,CLOCK,NATIVE,SOURCE,CC15,CC15B,LR,I4,P818 done
-  class MIX,C12,ALLSRC,S15,UT partial
-  class P97,RATE,S14,P61,P62,P63,T1 missing
+  class MIX,C12,ALLSRC,S15,UT,S14 partial
+  class P97,RATE,P61,P62,P63,T1 missing
   class RATE,P97,MIX,S14,S15,P61,P62,P63,T1 critical
 ```
 
@@ -125,7 +125,7 @@ use almost all of Chapters 3-15, and all three share one analytic hub.
 | 1. Analytic hub | P7.5 with PLUS Q; P8.18 with PLUS Q; mixed C/O fixed-root composition; P9.1-9.3 assembly and the Def 9.4 to (9.78) dispatch; P9.8 for F^err; P9.9 application; Sec 9.2 Parts 1-6, i.e. the per-sub-case rate (9.53) | HUB (Sec 9.2); FRONT (P7.5); NATIVE (P8.18); cc (mixed C/O) | P7.5's source bridge, many Sec 9.2 pieces and the mixed C/O composition (Stage A, fixed-top Stage B, word co-spines) are in main. The (9.66) reordering in HUB's consumer shape is in main for words without {33B} leaves (`4c97ff880`); the {33B} leaves are in main (`d9a875da4`) under (9.23) on GAIN's goodness restriction, which follows from the export `LowerNoWeakExport`; W6's counts and terminal bound are in main (`98622ac6b`). Open: GAIN's producer of that export (MAINUD Stage 4's zero weak-degeneracy count, assigned to GAIN), the full legal-word rate and the (9.78) dispatch. |
 | 2. P9.7 combinatorics (parallel to 1) | corrected 12.15/12.17; Reduction 1; branches 12.3/12.5/12.11; sub-case tree and count; F^err finale | GAIN (small roots); cc (12.3 large roots) | The qualified statement (NoTwo, Prop 10.1 links) and the qualified large-root producer are in main (`a39c6b31b`). GAIN froze the Chapter 15 caps `section15Caps`. The F^err finale (p. 169) is cc's by the user's reassignment; its UP case is proved, and its other case is reduced on cc's branch to the non-gain-dominant small-root branch (`5197e2acc`, using GAIN's gain-dominant producer); the error family's Prop 10.1-normalized links, as in the paper, are in main (GAIN's interface, HUB's transfer, `6a77ca5ac`). GAIN's gain-dominant small-root producer is in main (`b5a9201c3`). Open: Reduction 1's global split and budget, the non-gain-dominant small-root branch and the final combination, the P9.7 producer for `section15Caps`. |
 | 3. P6.2 | rate from phases 1-2 into FRONT's existing sums, counts and scalar series | FRONT (composition) | Needs P6.1 at earlier layers for the (9.58)-(9.63) Bol bounds. |
-| 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (I3 interface and native step pieces in main) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. In main: the complete native recursion (AE equal to f^A), the signed and masked readbacks and the extra-O predecessors. ROOT split the (5.85) target by class (2026-10-02): the signed bound only for the leading class, the absolute whole-Q bound for the rest. |
+| 4a. P6.1 | a pinned P6.1 interface on the actual f^A; (14.2) identification; (14.28); subleading sum; induction | NATIVE (I3 interface and native step pieces in main) | The actual f^A at positive layers is an AE representative, so a pointwise Bol bound cannot be stated for it directly. In main: the complete native recursion (AE equal to f^A), the signed and masked readbacks and the extra-O predecessors. ROOT split the (5.85) target by class (2026-10-02): the signed bound only for the leading class, the absolute whole-Q bound for the rest. In main (`b059f57e4`, `5319a2d6e`): the positive leading slice's residual is at most 4(B+1) times the error whole-Q class sum, and the subleading slice is bounded by its whole-Q class sum; these sums may still be infinite. Finite budgets for them, the Bol bound, (14.28) and the induction remain. |
 | 4b. P6.3 | (3.20) for all layers; Sec 15 pp.178-179; rho'/kappa count; particle-large case; BFK subsystem input | FRONT (source side); cc (the rest) | In main: the BFK input, (15.2') arithmetic, the DOWN count and the particle-large bound. Merged: the rho'/kappa count and the layer class sum (`c25bc0e1c`), the M_{<l} qualification (`a9b3b98e6`). On cc's branch: tree files 1-6, the isolated-root removal and the artificial-root qualification, the transport back to the class, the artificial-root, particle-large and DOWN branches, and the top-core provenance read back from FRONT's merged physical cover, all conditional only on GAIN's caps producer (`8e11bdd3c`). Open: GAIN's caps producer, HUB's removal factor identity and rates (the particle-large classes need the explicit time factor), FRONT's per-class split and (6.5). |
 | 5. Theorem 1 | page-62 Steps 3-5 on actual objects; flow/evolution bridge; parameter selection; t = 0; uniformity in t; final statement | FRONT (I4) | The I4 conditional assembly and the zero-time rate are in main; their named premises are P6.1-P6.3. Uniformity in t uses the fixed-Delta payment with the physical tau = t/L kept. |
 
