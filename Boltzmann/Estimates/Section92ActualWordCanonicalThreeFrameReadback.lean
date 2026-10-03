@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
 import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
 
 /-!
 # Actual free-build frames for original C-three readback
@@ -117,6 +118,64 @@ private def BuildFrame.walkState {target : MoleculeData} (wf : target.WellFormed
   | 0, _, state => state
   | n + 1, frame, state => walkState wf dimension n (frame.advance wf)
       (frame.advanceState wf dimension state)
+
+-- These are the literal full-free STAR readers of this same walk, including
+-- edges with no incident atom. They are not chosen from a port preimage.
+private def BuildFrame.advanceEdge {target : MoleculeData} (wf : target.WellFormed) :
+    (frame : BuildFrame target) →
+      (frame.advance wf).remainder.data.incidence.Edge → frame.remainder.data.incidence.Edge
+  | ⟨_, [], _, _, _⟩ => id
+  | ⟨_, [_], _, _, _⟩ => id
+  | ⟨R, B :: B' :: rest, valid, image, _⟩ =>
+      ActualFreeOriginalPositionTube.originalFreeEdge R.data R.wf
+        (peelNode wf R B (∅ ∪ atomsOf (B' :: rest)) valid.1 valid.2.1
+          (image_head image)).selection R.full
+
+private def BuildFrame.walkEdge {target : MoleculeData} (wf : target.WellFormed) :
+    (n : ℕ) → (frame : BuildFrame target) →
+      (frame.walk wf n).remainder.data.incidence.Edge → frame.remainder.data.incidence.Edge
+  | 0, _ => id
+  | n + 1, frame => frame.advanceEdge wf ∘ (frame.advance wf).walkEdge wf n
+
+private theorem BuildFrame.advanceState_position_box {target : MoleculeData}
+    (wf : target.WellFormed) (dimension : ℕ) (frame : BuildFrame target)
+    (center : frame.remainder.data.incidence.Edge → Position dimension)
+    (radius : frame.remainder.data.incidence.Edge → ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence)
+    (inside : state ∈ ActualFreeSpatialBoxDescent.edgePositionBox
+      frame.remainder.data.incidence center radius) :
+    frame.advanceState wf dimension state ∈ ActualFreeSpatialBoxDescent.edgePositionBox
+      (frame.advance wf).remainder.data.incidence
+      (center ∘ frame.advanceEdge wf) (radius ∘ frame.advanceEdge wf) := by
+  rcases frame with ⟨R, reversed, valid, image, complete⟩
+  cases reversed with
+  | nil => exact inside
+  | cons B rest =>
+      cases rest with
+      | nil => exact inside
+      | cons B' rest =>
+          exact ActualFreeSpatialBoxDescent.freeReader_mem_pullback_positionBox
+            R.data R.wf
+            (peelNode wf R B (∅ ∪ atomsOf (B' :: rest)) valid.1 valid.2.1
+              (image_head image)).selection R.full center radius state inside
+
+private theorem BuildFrame.walkState_position_box {target : MoleculeData}
+    (wf : target.WellFormed) (dimension : ℕ) :
+    ∀ (n : ℕ) (frame : BuildFrame target)
+      (center : frame.remainder.data.incidence.Edge → Position dimension)
+      (radius : frame.remainder.data.incidence.Edge → ℝ)
+      (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence),
+      state ∈ ActualFreeSpatialBoxDescent.edgePositionBox
+        frame.remainder.data.incidence center radius →
+      frame.walkState wf dimension n state ∈ ActualFreeSpatialBoxDescent.edgePositionBox
+        (frame.walk wf n).remainder.data.incidence
+        (center ∘ frame.walkEdge wf n) (radius ∘ frame.walkEdge wf n)
+  | 0, _, _, _, _, inside => inside
+  | n + 1, frame, center, radius, state, inside => by
+      exact BuildFrame.walkState_position_box wf dimension n (frame.advance wf)
+        (center ∘ frame.advanceEdge wf) (radius ∘ frame.advanceEdge wf)
+        (frame.advanceState wf dimension state)
+        (BuildFrame.advanceState_position_box wf dimension frame center radius state inside)
 
 /-- The dependent frame and its state move together along the literal
 build. This private pair avoids assuming an alignment at a later frame. -/
@@ -428,6 +487,34 @@ def actualBuildPrefixState (output : Output constants input) (leaf : Leaf output
       (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence :=
   (initialFrame output leaf no33B).walkState (output.word.trace leaf.1).target_wellFormed
     dimension n state
+
+/-- Every edge of this literal prefix has its full-free original STAR
+reader in the same target molecule, including empty edges. -/
+def actualBuildPrefixOriginalEdge (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ) :
+    (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence.Edge →
+      (output.word.target leaf.1).incidence.Edge :=
+  (initialFrame output leaf no33B).walkEdge (output.word.trace leaf.1).target_wellFormed n
+
+/-- The original all-edge position box descends through this actual walk.
+This is a pointwise free-reader law, before any source support or OWN-law
+integration; no fixed-fiber or caller alignment is imposed. -/
+theorem actual_build_prefix_position_box
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n dimension : ℕ)
+    (center : (output.word.target leaf.1).incidence.Edge → Position dimension)
+    (radius : (output.word.target leaf.1).incidence.Edge → ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence)
+    (inside : state ∈ ActualFreeSpatialBoxDescent.edgePositionBox
+      (output.word.target leaf.1).incidence center radius) :
+    actualBuildPrefixState output leaf no33B n dimension state ∈
+      ActualFreeSpatialBoxDescent.edgePositionBox
+        (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence
+        (center ∘ actualBuildPrefixOriginalEdge output leaf no33B n)
+        (radius ∘ actualBuildPrefixOriginalEdge output leaf no33B n) :=
+  BuildFrame.walkState_position_box (output.word.trace leaf.1).target_wellFormed dimension
+    n (initialFrame output leaf no33B) center radius state inside
 
 /-- The zero prefix is exactly the existing word spine and identity reader. -/
 theorem actual_build_prefix_zero (output : Output constants input) (leaf : Leaf output.word)

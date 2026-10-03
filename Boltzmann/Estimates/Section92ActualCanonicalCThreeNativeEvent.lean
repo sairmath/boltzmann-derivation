@@ -9,6 +9,8 @@ import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
 import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
 import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.Section92ActualWordCanonicalPartnerBudget
+import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+import Boltzmann.Molecule.Definition818FinitePiDensity
 
 /-!
 # The actual canonical C-three head on its own native primitive law
@@ -3070,6 +3072,227 @@ theorem actual_restored_initial_gaussian_inventory
     (ENNReal.div_ne_top (ENNReal.mul_ne_top ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top)
       (ne_of_gt (ENNReal.ofReal_pos.mpr tailPositive))) bound
 
+
+
+section OriginalBottomMass
+
+attribute [local instance] Fintype.ofFinite
+
+private theorem original_bottom_box_gaussian_mass
+    {d : ℕ} (M : RawIncidence) (gamma : ℝ)
+    (center : M.BottomEnd → Position d) (radius : M.BottomEnd → ℝ) :
+    let factors := fun bottom : M.BottomEnd => fun phase : PhasePoint d =>
+      (Metric.closedBall (center bottom) (radius bottom)).indicator
+        (fun _ => (1 : ℝ≥0∞)) phase.1 *
+          ENNReal.ofReal (Real.exp (-gamma * ‖phase.2‖ ^ 2))
+    (∫⁻ bottom : Definition73BottomEndPhaseConfiguration d M,
+      ∏ edge : M.BottomEnd, factors edge (bottom edge) ∂volume) =
+      ∏ edge : M.BottomEnd,
+        (volume : Measure (Position d)) (Metric.closedBall (center edge) (radius edge)) *
+          gaussianMass gamma d := by
+  intro factors
+  have measurableFactors (edge : M.BottomEnd) : Measurable (factors edge) := by
+    exact (((measurable_const.indicator measurableSet_closedBall).comp measurable_fst).mul
+      (by fun_prop))
+  rw [volume_pi, FinitePiDensity.lintegral_pi_prod _ factors measurableFactors]
+  apply Finset.prod_congr rfl
+  intro edge _
+  rw [phasePoint_volume_eq_prod]
+  calc
+    _ = (∫⁻ position : Position d,
+          (Metric.closedBall (center edge) (radius edge)).indicator
+            (fun _ => (1 : ℝ≥0∞)) position ∂volume) *
+        ∫⁻ velocity : Velocity d,
+          ENNReal.ofReal (Real.exp (-gamma * ‖velocity‖ ^ 2)) ∂volume :=
+      lintegral_prod_mul
+        (measurable_const.indicator measurableSet_closedBall).aemeasurable
+        (by fun_prop)
+    _ = _ := by
+      rw [lintegral_indicator_const measurableSet_closedBall, one_mul]
+      rfl
+
+private theorem original_source_box_gaussian_bound
+    {d : ℕ} (data : MoleculeData) (wf : data.WellFormed) (epsilon gamma : ℝ)
+    (gammaPositive : 0 < gamma) (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (center : data.incidence.Edge → Position d) (radius : data.incidence.Edge → ℝ)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (box : ∀ state, U state ≠ 0 →
+      state ∈ ActualFreeSpatialBoxDescent.edgePositionBox data.incidence center radius)
+    (density : ∀ state, U state ≤ C * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2))) :
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) *
+        (∫⁻ state, U state ∂actualSource data wf d epsilon) ≤
+      ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) *
+        (C * ∏ edge : data.incidence.BottomEnd,
+          (volume : Measure (Position d)) (Metric.closedBall (center edge.1) (radius edge.1)) *
+            gaussianMass gamma d) ∧
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) *
+        (∫⁻ state, U state ∂actualSource data wf d epsilon) ≠ ⊤ := by
+  let factors := fun edge : data.incidence.BottomEnd => fun phase : PhasePoint d =>
+    (Metric.closedBall (center edge.1) (radius edge.1)).indicator
+      (fun _ => (1 : ℝ≥0∞)) phase.1 *
+        ENNReal.ofReal (Real.exp (-gamma * ‖phase.2‖ ^ 2))
+  let weight : Definition73BottomEndPhaseConfiguration d data.incidence → ℝ≥0∞ :=
+    fun bottom => ∏ edge : data.incidence.BottomEnd, factors edge (bottom edge)
+  have measurableFactor (edge : data.incidence.BottomEnd) : Measurable (factors edge) := by
+    dsimp only [factors]
+    exact (((measurable_const.indicator measurableSet_closedBall).comp measurable_fst).mul
+      (by fun_prop))
+  have measurableWeight : Measurable weight :=
+    Finset.measurable_prod Finset.univ (fun edge _ =>
+      (measurableFactor edge).comp (measurable_pi_apply edge))
+  let reader := fun state : Definition73AllEdgeRealAssociatedVariables d data.incidence =>
+    definition73BottomEndPhaseRestriction state.1
+  have measurableReader : Measurable reader :=
+    measurable_definition73BottomEndPhaseRestriction.comp measurable_fst
+  let extensions := definition73RegularExtensionBottomSet (canonicalFamily wf) epsilon
+    (Set.univ : Set (Definition73AllEdgeRealAssociatedVariables d data.incidence))
+  have bottomMap : (actualSource data wf d epsilon).map reader =
+      (volume : Measure (Definition73BottomEndPhaseConfiguration d data.incidence)).restrict
+        extensions := by
+    have originalMap := (canonicalSchedule wf).definition73ScheduledRegularJointMeasure_restrict_map_bottom
+      wf.linePathWellFormed (canonicalFamily wf) epsilon
+      (Set.univ : Set (Definition73AllEdgeRealAssociatedVariables d data.incidence))
+      MeasurableSet.univ
+    have sameFintype : Fintype.ofFinite data.incidence.BottomEnd =
+        (inferInstance : Fintype data.incidence.BottomEnd) := Subsingleton.elim _ _
+    rw [sameFintype] at originalMap
+    simpa only [Measure.restrict_univ, actualSource, reader, extensions] using originalMap
+  have pointwise (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
+      U state ≤ C * weight (reader state) := by
+    by_cases nonzero : U state = 0
+    · rw [nonzero]
+      exact bot_le
+    · have inside := box state nonzero
+      have weightEquals : weight (reader state) = ENNReal.ofReal (Real.exp (-gamma *
+          ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2)) := by
+        have factorEquals (edge : data.incidence.BottomEnd) :
+            factors edge (reader state edge) =
+              ENNReal.ofReal (Real.exp (-gamma * ‖(state.1 edge.1).2‖ ^ 2)) := by
+          have member : (state.1 edge.1).1 ∈ Metric.closedBall (center edge.1) (radius edge.1) := by
+            simpa only [Metric.mem_closedBall, dist_eq_norm] using inside edge.1
+          change (Metric.closedBall (center edge.1) (radius edge.1)).indicator
+            (fun _ => (1 : ℝ≥0∞)) (state.1 edge.1).1 * _ = _
+          rw [Set.indicator_of_mem member, one_mul]
+          rfl
+        change (∏ edge : data.incidence.BottomEnd, factors edge (reader state edge)) = _
+        simp_rw [factorEquals]
+        rw [← ENNReal.ofReal_prod_of_nonneg (fun _ _ => Real.exp_nonneg _),
+          ← Real.exp_sum, ← Finset.mul_sum]
+        have sumEquals : (∑ edge : data.incidence.BottomEnd, ‖(state.1 edge.1).2‖ ^ 2) =
+            ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2 := by
+          letI : Fintype data.incidence.BottomEnd :=
+            Finset.fintypeCoeSort data.incidence.bottomEndEdges
+          calc
+            _ = ∑ edge : data.incidence.BottomEnd, ‖(state.1 edge.1).2‖ ^ 2 := by
+              apply Finset.sum_congr
+              · ext edge
+                simp only [Finset.mem_univ]
+              · intro edge _
+                rfl
+            _ = _ := Finset.sum_coe_sort data.incidence.bottomEndEdges
+              (fun edge : data.incidence.Edge => ‖(state.1 edge).2‖ ^ 2)
+        exact congrArg (fun energy : ℝ => ENNReal.ofReal (Real.exp (-gamma * energy))) sumEquals
+      exact (density state).trans_eq (congrArg (C * ·) weightEquals.symm)
+  have rawBound : (∫⁻ state, U state ∂actualSource data wf d epsilon) ≤
+      C * ∏ edge : data.incidence.BottomEnd,
+        (volume : Measure (Position d)) (Metric.closedBall (center edge.1) (radius edge.1)) *
+          gaussianMass gamma d := by
+    calc
+      _ ≤ ∫⁻ state, C * weight (reader state) ∂actualSource data wf d epsilon :=
+        lintegral_mono pointwise
+      _ = C * ∫⁻ state, weight (reader state) ∂actualSource data wf d epsilon :=
+        lintegral_const_mul' C _ finiteC
+      _ = C * ∫⁻ bottom, weight bottom
+          ∂(volume : Measure (Definition73BottomEndPhaseConfiguration d data.incidence)).restrict
+            extensions := by
+        rw [← bottomMap, lintegral_map measurableWeight measurableReader]
+      _ ≤ C * ∫⁻ bottom, weight bottom
+          ∂(volume : Measure (Definition73BottomEndPhaseConfiguration d data.incidence)) :=
+        mul_le_mul_right (lintegral_mono' Measure.restrict_le_self le_rfl) C
+      _ = _ := congrArg (C * ·) (original_bottom_box_gaussian_mass data.incidence gamma
+        (fun edge => center edge.1) (fun edge => radius edge.1))
+  have finiteMass : (∏ edge : data.incidence.BottomEnd,
+      (volume : Measure (Position d)) (Metric.closedBall (center edge.1) (radius edge.1)) *
+        gaussianMass gamma d) ≠ ⊤ := by
+    apply ENNReal.prod_ne_top
+    intro edge _
+    exact ENNReal.mul_ne_top (isCompact_closedBall _ _).measure_lt_top.ne
+      (gaussianMass_ne_top gammaPositive d)
+  have normalized := mul_le_mul_right rawBound
+    (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon))
+  exact ⟨normalized, ne_top_of_le_ne_top
+    (ENNReal.mul_ne_top ENNReal.ofReal_ne_top (ENNReal.mul_ne_top finiteC finiteMass)) normalized⟩
+
+/-- The literal initial Gaussian test has finite actual source mass. Its
+spatial support is produced by the SAME original weighted prefix current,
+not an added box indicator or a replacement measure. Every original empty
+bottom coordinate and the exact associated epsilon factor remain. This is
+the initial/base numerical value, not a whole-word or uniform rate. -/
+theorem actual_restored_initial_gaussian_mass
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B 0
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    let C := ENNReal.ofReal (source.gain.factor d p.epsilon *
+      (Bq + 1) ^ source.molecule.data.incidence.lineCount)
+    let center := fun edge : R.data.incidence.Edge => latticePosition (alpha
+      (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+        (source.molecule.data.incidence.lineOfEdge
+          (actualPrefixSourceEdge p output leaf no33B 0 edge))))
+    let radius := fun edge : R.data.incidence.Edge =>
+      ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+        source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+          (source.molecule.data.incidence.lineOfEdge
+            (actualPrefixSourceEdge p output leaf no33B 0 edge))
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
+        (∫⁻ state, G state ∂actualSource R.data R.wf d p.epsilon) ≤
+      ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
+        (C * ∏ edge : R.data.incidence.BottomEnd,
+          (volume : Measure (Position d)) (Metric.closedBall (center edge.1) (radius edge.1)) *
+            gaussianMass gamma d) ∧
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
+        (∫⁻ state, G state ∂actualSource R.data R.wf d p.epsilon) ≠ ⊤ := by
+  intro R G C center radius
+  apply original_source_box_gaussian_bound R.data R.wf p.epsilon gamma gammaPositive
+    C ENNReal.ofReal_ne_top center radius G
+  · intro state nonzero
+    have initialLiftNonzero :
+        (coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+          orientations schedule theta beta q ell before highest 0 (Or.inr rfl)).1.lift
+            (fun _ original => G original * 1) 0 state ≠ 0 := by
+      change G state * 1 ≠ 0
+      simpa only [mul_one] using nonzero
+    exact covered_speed_gaussian_actual_prefix_position_box p hd two f0 finite output leaf
+      no33B choices orientations schedule theta tau_same beta betaPositive q ell before highest
+        T horizon Bq BqNonnegative solutionBound alpha Cv 0 (Or.inr rfl)
+          (fun _ _ => 1) 0 state initialLiftNonzero
+  · intro state
+    have initial := (actual_restored_initial_gaussian_inventory p hd two f0 finite output leaf
+      no33B choices orientations schedule theta beta Bq gamma betaPositive.le gammaUpper
+        alpha Cv q ell before highest state).1
+    have inverseBound :
+        (ENNReal.ofReal (nativeUnpaidSpeed (actualBuildPrefixSpine output leaf no33B 0).2 d state))⁻¹ ≤ 1 :=
+      ENNReal.inv_le_one.mpr (by
+        simpa only [ENNReal.ofReal_one] using ENNReal.ofReal_le_ofReal
+          (native_unpaid_speed_one (actualBuildPrefixSpine output leaf no33B 0).2 d state))
+    exact initial.trans ((mul_le_mul_right inverseBound _).trans_eq (mul_one _))
+
+end OriginalBottomMass
 
 end
 end Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
