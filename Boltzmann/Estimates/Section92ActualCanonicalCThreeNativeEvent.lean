@@ -12,6 +12,7 @@ import Boltzmann.Estimates.Section92ActualWordCanonicalPartnerBudget
 import Boltzmann.Molecule.Definition73RegularExtensionIntegral
 import Boltzmann.Molecule.Definition818FinitePiDensity
 import Boltzmann.Molecule.MixedFixedRootCompositionReorderKeptMass
+import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
 
 /-!
 # The actual canonical C-three head on its own native primitive law
@@ -3603,6 +3604,148 @@ theorem two_kept_gaussian_inventory_step {target : MoleculeData} {dimension : �
   · exact ENNReal.mul_ne_top finiteC ENNReal.ofReal_ne_top
   · exact ne_of_gt (ENNReal.ofReal_pos.mpr
       (zero_lt_one.trans_le (native_unpaid_speed_one next.2 dimension free)))
+
+
+-- Literal canonical C kept operation in the actual numerical fold. Its
+-- measurable integrand, support and previous bound are the local IH of
+-- THIS current; no second lift or standalone chosen source is introduced.
+theorem normal_c_kept_gaussian_inventory_step
+    {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry R.data site)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .kept (Finset.univ.erase site) (.normalC site kind shape geometry) next.1 next.2⟩)
+    (positiveDimension : 0 < dimension) (epsilon gamma a b : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.kept (Finset.univ.erase site) (.normalC site kind shape geometry) next.1 next.2)
+            dimension parent))
+    (clock : ∀ scalar parent,
+      current.lift (fun _ original => G original) scalar parent ≠ 0 →
+        parent.2 site ∈ Set.Ioo a b)
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension
+      (R.peel (Finset.univ.erase site)).data.incidence) :
+    let Cnext := volume (Set.Ioo a b) * collisionLocalizationMass gamma dimension * C
+    let value := (current.afterKept R (Finset.univ.erase site)
+      (.normalC site kind shape geometry) next epsilon).lift
+        (fun _ original => G original) scalar free
+    value ≤ (Cnext * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (R.peel (Finset.univ.erase site)).data.incidence.bottomEndEdges,
+        ‖(free.1 edge).2‖ ^ 2))) /
+      ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) ∧ Cnext ≠ ⊤ ∧ value ≠ ⊤ := by
+  intro Cnext value
+  have measurableU : Measurable (fun parent =>
+      current.lift (fun _ original => G original) scalar parent) :=
+    (measurableCurrent (fun _ original => G original)
+      (measurableG.comp measurable_snd)).comp (measurable_const.prodMk measurable_id)
+  have clocks (child : Definition73AllEdgeRealAssociatedVariables dimension
+      (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence)
+      (nonzero : current.lift (fun _ original => G original) scalar
+        (recoverOriginalCutPair R.data R.wf (Finset.univ.erase site) dimension (free, child)) ≠ 0)
+      (atom : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.Atom) :
+      child.2 atom ∈ Set.Ioo a b := by
+    have sameClock := GeneralCutRecoveredOutputCoordinates.recoverOriginalCutPair_fixed_time R.data R.wf
+      (Finset.univ.erase site) (free, child) atom
+    rw [ActualNormalCFixedReadback.fixedAtom_original R.data R.wf site atom] at sameClock
+    exact sameClock ▸ clock scalar _ nonzero
+  have estimate := canonical_kept_gaussian_inventory_step (data := R.data) (wf := R.wf)
+    (site := site) positiveDimension R.full kind shape geometry next.1 next.2
+      epsilon gamma a b positive gammaPositive C finiteC free
+        (fun parent => current.lift (fun _ original => G original) scalar parent)
+          measurableU (supported scalar) (previous scalar) clocks
+  refine ⟨estimate.1.trans_eq ?_, ?_, estimate.2⟩
+  · dsimp only [Cnext]
+    simp only [div_eq_mul_inv]
+    ac_rfl
+  · have windowFinite : volume (Set.Ioo a b) ≠ ⊤ := by
+      rw [Real.volume_Ioo]
+      exact ENNReal.ofReal_ne_top
+    exact ENNReal.mul_ne_top
+      (ENNReal.mul_ne_top windowFinite (collisionLocalizationMass_ne_top gammaPositive)) finiteC
+
+
+-- Literal normal O-three kept operation in the actual numerical fold. Its
+-- measurable integrand, support and previous bound are the local IH of
+-- THIS current; no second lift or standalone chosen source is introduced.
+theorem normal_o_three_kept_gaussian_inventory_step
+    {target child : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .kept (Finset.univ.erase deletion.site.atom) (.normalThree deletion shape) next.1 next.2⟩)
+    (positiveDimension : 0 < dimension) (epsilon gamma a b : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.kept (Finset.univ.erase deletion.site.atom) (.normalThree deletion shape) next.1 next.2)
+            dimension parent))
+    (clock : ∀ scalar parent,
+      current.lift (fun _ original => G original) scalar parent ≠ 0 →
+        parent.2 deletion.site.atom ∈ Set.Ioo a b)
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension
+      (R.peel (Finset.univ.erase deletion.site.atom)).data.incidence) :
+    let Cnext := volume (Set.Ioo a b) * collisionLocalizationMass gamma dimension * C
+    let value := (current.afterKept R (Finset.univ.erase deletion.site.atom)
+      (.normalThree deletion shape) next epsilon).lift
+        (fun _ original => G original) scalar free
+    value ≤ (Cnext * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (R.peel (Finset.univ.erase deletion.site.atom)).data.incidence.bottomEndEdges,
+        ‖(free.1 edge).2‖ ^ 2))) /
+      ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) ∧ Cnext ≠ ⊤ ∧ value ≠ ⊤ := by
+  intro Cnext value
+  have measurableU : Measurable (fun parent =>
+      current.lift (fun _ original => G original) scalar parent) :=
+    (measurableCurrent (fun _ original => G original)
+      (measurableG.comp measurable_snd)).comp (measurable_const.prodMk measurable_id)
+  have clocks (child : Definition73AllEdgeRealAssociatedVariables dimension
+      (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence)
+      (nonzero : current.lift (fun _ original => G original) scalar
+        (recoverOriginalCutPair R.data R.wf (Finset.univ.erase deletion.site.atom) dimension (free, child)) ≠ 0)
+      (atom : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.Atom) :
+      child.2 atom ∈ Set.Ioo a b := by
+    have sameClock := GeneralCutRecoveredOutputCoordinates.recoverOriginalCutPair_fixed_time R.data R.wf
+      (Finset.univ.erase deletion.site.atom) (free, child) atom
+    rw [ActualNormalCFixedReadback.fixedAtom_original R.data R.wf deletion.site.atom atom] at sameClock
+    exact sameClock ▸ clock scalar _ nonzero
+  have estimate := Section92ActualOriginalNormalThreeGaussianInventory.normal_three_gaussian_inventory_step
+    deletion R.full shape next.1 next.2 positiveDimension
+      epsilon gamma a b positive gammaPositive C finiteC free
+        (fun parent => current.lift (fun _ original => G original) scalar parent)
+          measurableU (supported scalar) (previous scalar) clocks
+  refine ⟨estimate.1.trans_eq ?_, ?_, estimate.2⟩
+  · dsimp only [Cnext]
+    simp only [div_eq_mul_inv]
+    ac_rfl
+  · have windowFinite : volume (Set.Ioo a b) ≠ ⊤ := by
+      rw [Real.volume_Ioo]
+      exact ENNReal.ofReal_ne_top
+    exact ENNReal.mul_ne_top
+      (ENNReal.mul_ne_top windowFinite (collisionLocalizationMass_ne_top gammaPositive)) finiteC
 
 end SelectedNumericalStep
 
