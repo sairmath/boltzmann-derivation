@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
 import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
 import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupport
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
 import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
 import Boltzmann.Molecule.ActualSelectedOReadback
 import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
@@ -1203,6 +1204,140 @@ theorem covered_weighted_unweighted_actual_prefix_joint_integral
     (actualBuildPrefixFreeRemainder output leaf no33B n).full d p.epsilon tailTheta)
   funext obs
   exact joint H obs.1 obs.2
+
+private theorem covered_weighted_payload_zero_outside_time
+    (beta : ℝ)
+    (original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
+    (outside : original.2 ∉ definition73RealAssociatedTimeDomain
+      source.molecule.data.layers input.tau) :
+    Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
+      p hd two f0 finite input beta original = 0 := by
+  have qZero : coveredPlusQ p hd two f0 finite input original = 0 := by
+    unfold coveredPlusQ
+    rw [if_neg outside, mul_zero]
+  have payloadZero : coveredPlusPayload p hd two f0 finite input original = 0 := by
+    unfold coveredPlusPayload
+    by_cases member : original ∈
+        (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm ⁻¹'
+          input.support
+    · rw [Set.indicator_of_mem member, qZero, ENNReal.ofReal_zero]
+    · exact Set.indicator_of_notMem member _
+  unfold Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
+  rw [payloadZero, zero_mul]
+
+/-- The actual9.75 leaf pairing is zero outside its COMPLETE original
+projected clock domain. The sourceSelectedAtoms product is exactly the one
+in the published same-choice wordReorder statement; no additional scalar
+flux is multiplied. This preserves all clock correlations, including the
+empty-selected/full-omitted case, before commonB is paid at fixed Delta. -/
+theorem covered_weighted_original_flux_J_zero_outside_projected_clocks
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (omega : ↥(selectedTerminalComponents (wordSpine output leaf no33B).2) →
+      HardSphere.CollisionNormal d)
+    (time : ↥(selectedTerminalComponents (wordSpine output leaf no33B).2) → ℝ)
+    (velocity : ↥(selectedTerminalComponents (wordSpine output leaf no33B).2) → Velocity d)
+    (beta : ℝ)
+    (outside : wordSelectedClocks output leaf no33B time ∉
+      ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
+        (Finset.univ \ sourceSelectedAtoms output leaf no33B)) :
+    let theta := (terminalCoordinates (wordSpine output leaf no33B).2 d).symm
+      (fun terminal => (time terminal, (omega terminal, velocity terminal)))
+    wordPairing output leaf no33B choices schedule input.presentations theta
+      (fun obs => (∏ atom ∈ sourceSelectedAtoms output leaf no33B,
+          definition73IncomingFlux p.epsilon
+            (obs.2.2 atom, (input.presentations atom).incomingPhasePair obs.2.1)) *
+        if (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
+            wordReadbackGraph output leaf no33B choices orientations input.presentations then
+          Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
+            p hd two f0 finite input beta obs.2 else 0) = 0 := by
+  intro theta
+  have testZero : (fun obs : ℝ≥0∞ ×
+        Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence =>
+      (∏ atom ∈ sourceSelectedAtoms output leaf no33B,
+        definition73IncomingFlux p.epsilon
+          (obs.2.2 atom, (input.presentations atom).incomingPhasePair obs.2.1)) *
+      if (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
+          wordReadbackGraph output leaf no33B choices orientations input.presentations then
+        Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
+          p hd two f0 finite input beta obs.2 else 0) = fun _ => 0 := by
+    funext obs
+    by_cases graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
+        wordReadbackGraph output leaf no33B choices orientations input.presentations
+    · rw [if_pos graph]
+      have outsideTime : obs.2.2 ∉ definition73RealAssociatedTimeDomain
+          source.molecule.data.layers input.tau := by
+        intro intime
+        exact outside (wordSelectedClocks_mem_projectedDomain_of_graph output leaf
+          no33B choices orientations input.presentations omega time velocity obs.2 graph
+          input.tau intime)
+      rw [covered_weighted_payload_zero_outside_time p hd two f0 finite beta obs.2 outsideTime,
+        mul_zero]
+    · rw [if_neg graph, mul_zero]
+  rw [testZero]
+  have zeroPair := wordPairing_const_mul output leaf no33B choices schedule
+    input.presentations theta (0 : ℝ≥0∞) (by simp)
+    (W := fun _ => 1) measurable_const
+  simpa only [zero_mul] using zeroPair
+
+private def selected_word_clock_index_equiv
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
+      (Finset.univ \ sourceSelectedAtoms output leaf no33B)) ≃
+      ↥(selectedTerminalComponents (wordSpine output leaf no33B).2) :=
+  let doubleComplement :
+      ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
+        (Finset.univ \ sourceSelectedAtoms output leaf no33B)) ≃
+        ↥(sourceSelectedAtoms output leaf no33B) :=
+    { toFun := fun atom => ⟨atom.val, by
+        by_contra absent
+        exact (Finset.mem_sdiff.mp atom.property).2
+          (Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, absent⟩)⟩
+      invFun := fun atom => ⟨atom.val, Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, by
+        intro omitted
+        exact (Finset.mem_sdiff.mp omitted).2 atom.property⟩⟩
+      left_inv := fun _ => Subtype.ext rfl
+      right_inv := fun _ => Subtype.ext rfl }
+  (doubleComplement.trans (sourceSelectedEquiv output leaf no33B).symm).trans
+    (selectedAtomTerminalEquiv (wordSpine output leaf no33B).2)
+
+/-- The literal selected clocks preserve product Lebesgue measure. This
+is just the actual retained-atom/terminal bijection, including an empty
+selected set; no independent clock domains are introduced. -/
+theorem measurePreserving_wordSelectedClocks
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    MeasurePreserving (wordSelectedClocks output leaf no33B) volume volume := by
+  let e := selected_word_clock_index_equiv p output leaf no33B
+  have same : wordSelectedClocks output leaf no33B =
+      MeasurableEquiv.piCongrLeft (fun _ :
+        ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
+          (Finset.univ \ sourceSelectedAtoms output leaf no33B)) => ℝ) e.symm := by
+    funext time atom
+    change time (e atom) = (MeasurableEquiv.piCongrLeft (fun _ => ℝ) e.symm) time atom
+    have reindex := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ => ℝ) e.symm time (e atom)
+    simpa only [Equiv.symm_apply_apply] using reindex.symm
+  rw [same]
+  exact volume_measurePreserving_piCongrLeft _ e.symm
+
+/-- The SAME complete projected-clock domain has the same volume under
+the actual terminal-named clocks used by9.75. All omitted coordinates,
+including the full-omitted zero-dimensional case, remain in this domain. -/
+theorem volume_wordSelectedClocks_projected_domain
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    volume {time | wordSelectedClocks output leaf no33B time ∈
+      ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
+        (Finset.univ \ sourceSelectedAtoms output leaf no33B)} =
+      volume (ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
+        (Finset.univ \ sourceSelectedAtoms output leaf no33B)) := by
+  exact (measurePreserving_wordSelectedClocks p output leaf no33B).measure_preimage
+    (ActualProjectedClockDomain.measurableSet_projectedDomain
+      source.molecule.data.layers input.tau
+        (Finset.univ \ sourceSelectedAtoms output leaf no33B)).nullMeasurableSet
 
 end
 end Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
