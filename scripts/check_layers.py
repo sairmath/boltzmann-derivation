@@ -55,6 +55,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
+    "Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadback": 8,
     "Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent": 8,
