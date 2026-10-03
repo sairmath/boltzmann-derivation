@@ -163,6 +163,24 @@ theorem incomingFlux_restore
               source wf site full kind shape last.val P state
           rw [anchorRead]
 
+/-- The published bottom angular flux, exposed for the same native-law consumer. -/
+theorem bottom_incomingFlux {d : ℕ} {epsilon : ℝ} (he : 0 < epsilon)
+    (anchor : PhasePoint d) (theta : AngularVariables d) :
+    definition73IncomingFlux epsilon
+      (theta.1, (anchor, (anchor.1 + theta.1 • (anchor.2 - theta.2.2) -
+        epsilon • (theta.2.1 : Velocity d), theta.2.2))) =
+      ENNReal.ofReal (-min (⟪anchor.2 - theta.2.2, (theta.2.1 : Velocity d)⟫_ℝ) 0) :=
+  bottom_flux he anchor theta
+
+/-- The published top angular flux, exposed for the same native-law consumer. -/
+theorem top_incomingFlux {d : ℕ} {epsilon : ℝ} (he : 0 < epsilon)
+    (anchor : PhasePoint d) (theta : AngularVariables d) :
+    definition73IncomingFlux epsilon
+      (theta.1, definition73SerialOutput .C epsilon
+        (theta.1, (anchor, ActualTopCAngularVariables.partner epsilon anchor theta))) =
+      ActualTopCAngularVariables.flux anchor theta :=
+  top_flux he anchor theta
+
 end
 
 end Boltzmann.Molecule.ActualCStepOriginalFlux
