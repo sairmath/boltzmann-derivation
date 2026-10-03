@@ -1932,6 +1932,7 @@ import Boltzmann.Estimates.Section14VelocityTailWeights
 import Boltzmann.Estimates.Section14ZeroInputBol
 import Boltzmann.Estimates.Section14ZeroSignedInputBol
 import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
+import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
 import Boltzmann.Estimates.Section15QuantitativeActualTopPieceReadback
 import Boltzmann.Estimates.Section15QuantitativeClassSum
 import Boltzmann.Estimates.Section15QuantitativeCountCard
