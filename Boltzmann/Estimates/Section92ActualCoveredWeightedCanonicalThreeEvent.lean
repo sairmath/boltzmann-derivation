@@ -123,7 +123,8 @@ private theorem actual_weighted_original_component_clock_support
     state testMeasurable nonzero
   exact ⟨facts.2.2.2.1, facts.2.2.2.2.2⟩
 
-private theorem refined_three_suffix_shorter {M : RawIncidence}
+/-- An actual Three leaves a strictly shorter later refined prefix. -/
+theorem refined_three_suffix_shorter {M : RawIncidence}
     (select : ℕ → Bool) (mol : M.CutMolecule) :
     ∀ (k j : ℕ) (X : M.CutComponent), mol[j]? = some X → X.IsThree →
       (refinePlanFrom select (k + j + 1) (mol.drop (j + 1))).length <
