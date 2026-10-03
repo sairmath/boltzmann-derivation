@@ -1478,6 +1478,8 @@ import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeak
 import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
 import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 import Boltzmann.Estimates.Prop97BlueprintInterface
+import Boltzmann.Estimates.Prop97C12CertifiedLowerNoWeakTransport
+import Boltzmann.Estimates.Prop97C12CertifiedOutput
 import Boltzmann.Estimates.Prop97ClassSizeBounds
 import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
 import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
