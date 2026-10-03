@@ -4,6 +4,9 @@ import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
 import Boltzmann.Estimates.Prop1217ActualWitnessAnalyticEvents
 import Boltzmann.Estimates.ActualWordCanonicalPrefixPhysicalLayers
 import Boltzmann.Molecule.ActualCStepOriginalFlux
+import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
+import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
+import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
 
 /-!
 # The actual canonical C-three head on its own native primitive law
@@ -33,6 +36,59 @@ open Section92ActualCoveredWeightedCanonicalThreeEvent ActualProfileCutTree.P818
 open scoped ENNReal InnerProductSpace
 
 noncomputable section
+
+private theorem same_q_lift_current_weight
+    {Original Current : Type*}
+    (Q : Original → ℝ≥0∞) (reader : Original → Current)
+    (lift : (ℝ≥0∞ → Original → ℝ≥0∞) → ℝ≥0∞ → Current → ℝ≥0∞)
+    (joint : ∀ H : ℝ≥0∞ → Current → Original → ℝ≥0∞,
+      ∀ scalar current,
+        lift (fun b original => Q original * H b (reader original) original) scalar current =
+        lift (fun b original => Q original * H b current original) scalar current)
+    (finiteMul : ∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar current,
+      lift (fun b original => a * F b original) scalar current = a * lift F scalar current)
+    (weight : Current → ℝ) (H : ℝ≥0∞ → Original → ℝ≥0∞)
+    (scalar : ℝ≥0∞) (current : Current) :
+    lift (fun b original => Q original *
+      (H b original * ENNReal.ofReal (weight (reader original)))) scalar current =
+      ENNReal.ofReal (weight current) *
+        lift (fun b original => Q original * H b original) scalar current := by
+  have replace := joint (fun b state original =>
+    H b original * ENNReal.ofReal (weight state)) scalar current
+  have order : (fun b original => Q original *
+      (H b original * ENNReal.ofReal (weight current))) =
+      (fun b original => ENNReal.ofReal (weight current) *
+        (Q original * H b original)) := by
+    funext b original
+    ac_rfl
+  exact replace.trans ((congrArg (fun F => lift F scalar current) order).trans
+    (finiteMul (ENNReal.ofReal (weight current)) ENNReal.ofReal_ne_top
+      (fun b original => Q original * H b original) scalar current))
+
+private theorem current_flux_le_speed {M : RawIncidence} {d : ℕ}
+    (presentations : M.Definition73AtomBranchPresentationFamily)
+    (epsilon : ℝ) (positive : 0 < epsilon)
+    (raw : Definition73AllEdgeRealAssociatedVariables d M)
+    (regular : ∀ atom, raw ∈
+      (presentations atom).definition73RegularContactStateSet epsilon) (atom : M.Atom) :
+    let pair := (presentations atom).incomingPhasePair raw.1
+    definition73IncomingFlux epsilon (raw.2 atom, pair) ≤
+      ENNReal.ofReal (1 + ‖pair.1.2 - pair.2.2‖) := by
+  intro phases
+  let pair : ℝ × (PhasePoint d × PhasePoint d) := (raw.2 atom, phases)
+  have radius : ‖pair.2.1.1 - pair.2.2.1 +
+      pair.1 • (pair.2.1.2 - pair.2.2.2)‖ = epsilon := (regular atom).2.1
+  have unit := norm_definition73ContactNormal positive pair radius
+  have innerBound : |⟪pair.2.1.2 - pair.2.2.2,
+      definition73ContactNormal epsilon pair⟫_ℝ| ≤ ‖pair.2.1.2 - pair.2.2.2‖ := by
+    simpa only [unit, mul_one] using abs_real_inner_le_norm
+      (pair.2.1.2 - pair.2.2.2) (definition73ContactNormal epsilon pair)
+  have negativeBound : -min (⟪pair.2.1.2 - pair.2.2.2,
+      definition73ContactNormal epsilon pair⟫_ℝ) 0 ≤ ‖pair.2.1.2 - pair.2.2.2‖ := by
+    rw [← max_neg_neg, neg_zero]
+    exact max_le ((neg_le_abs _).trans innerBound) (norm_nonneg _)
+  exact ENNReal.ofReal_le_ofReal
+    (negativeBound.trans (le_add_of_nonneg_left zero_le_one))
 
 variable (data : MoleculeData) (wf : data.WellFormed) (site : data.incidence.Atom)
 
@@ -811,6 +867,81 @@ private def canonicalCopiedAngularSource {d : ℕ}
           (parent.2 site, (canonicalFamily wf site).incomingPhasePair parent.1) * test child
         ∂volume ∂collisionSphereMeasure d
 
+private def canonicalCopiedAngularMass {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (epsilon : ℝ) (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞) : ℝ≥0∞ :=
+  let test := (copiedChildSet data wf site full free).indicator
+    (fun child => U (recoverOriginalCutPair data wf S d (free, child)))
+  match geometry with
+  | Sum.inl first =>
+      ∫⁻ theta, test (topAngularChild data wf site full kind shape first.1 first.2 epsilon free theta)
+        ∂ActualNormalThreeAngularChart.angularMeasure d
+  | Sum.inr last =>
+      ∫⁻ time : ℝ, ∫⁻ omega : CollisionNormal d, ∫⁻ velocity : Velocity d,
+        test (bottomAngularChild data wf site full kind shape last.1 last.2 epsilon free
+          (time, (omega, velocity))) ∂volume ∂collisionSphereMeasure d
+
+private theorem canonical_copied_angular_le_mass {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (epsilon : ℝ) (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (U V : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (paid : ∀ current, definition73IncomingFlux epsilon
+      (current.2 site, (canonicalFamily wf site).incomingPhasePair current.1) * U current ≤ V current) :
+    canonicalCopiedAngularSource data wf site full kind shape geometry epsilon free U ≤
+      canonicalCopiedAngularMass data wf site full kind shape geometry epsilon free V := by
+  let parent := fun child : Definition73AllEdgeRealAssociatedVariables d (Fixed).incidence =>
+    recoverOriginalCutPair data wf S d (free, child)
+  let copied := copiedChildSet data wf site full free
+  have bound : ∀ child,
+      definition73IncomingFlux epsilon
+        ((parent child).2 site, (canonicalFamily wf site).incomingPhasePair (parent child).1) *
+          copied.indicator (U ∘ parent) child ≤ copied.indicator (V ∘ parent) child := by
+    intro child
+    by_cases member : child ∈ copied
+    · simpa only [Set.indicator_of_mem member, Function.comp_apply] using paid (parent child)
+    · simp only [Set.indicator_of_notMem member, mul_zero, le_refl]
+  cases geometry with
+  | inl first =>
+      dsimp only [canonicalCopiedAngularSource, canonicalCopiedAngularMass]
+      apply lintegral_mono
+      intro theta
+      simpa only [parent, copied, Function.comp_def] using
+        bound (topAngularChild data wf site full kind shape first.1 first.2 epsilon free theta)
+  | inr last =>
+      dsimp only [canonicalCopiedAngularSource, canonicalCopiedAngularMass]
+      apply lintegral_mono
+      intro time
+      apply lintegral_mono
+      intro omega
+      apply lintegral_mono
+      intro velocity
+      simpa only [parent, copied, Function.comp_def] using
+        bound (bottomAngularChild data wf site full kind shape
+          last.1 last.2 epsilon free (time, (omega, velocity)))
+
+private def canonicalCopiedPrimitiveSpeedPayment {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (epsilon : ℝ) (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (U V : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞) : Prop :=
+  let law := match geometry with
+    | Sum.inl _ => retainedFixedTopKernel (ActualTopCFixedState.nativeSchedule data wf site)
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedTop data wf site full free)
+    | Sum.inr _ => retainedFixedBottomKernel (ActualNormalCNativeSource.nativeSchedule data wf site)
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedBottom data wf site full free)
+  ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) *
+      (∫⁻ child, U (recoverOriginalCutPair data wf S d (free, child)) ∂law) ≤
+    canonicalCopiedAngularMass data wf site full kind shape geometry epsilon free V
+
 /-- The actual primitive source is only restricted to its own copied-boundary
 consistency set. The corresponding indicator is one on this native law. -/
 private def canonicalCopiedPhaseSource {d : ℕ}
@@ -912,6 +1043,16 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
   (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
   {source : InitialGainMolecule} {family : Family} {constants : Constants}
   {input : QualifiedSourceInput source family d p.epsilon}
+
+private def restoredOriginalAtomSpeed
+    (output : Output constants input) (leaf : Leaf output.word)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) : ℝ :=
+  let original := ActualODeletionContactReconstruction.prefixContactExpansion
+    (output.word.trace leaf.1) input.presentations p.epsilon state
+  let pair := (input.presentations
+    ((output.word.trace leaf.1).retainedAtomEmbedding site)).incomingPhasePair original.1
+  1 + ‖pair.1.2 - pair.2.2‖
 
 /-- The actual complete weighted J has its unchanged initial gain or owned
 links, or the original event head on the SAME canonical C native law. Its
@@ -1413,6 +1554,16 @@ theorem actual_weighted_c_three_sector_joint_physical_J_native_primitive_restric
                   ∀ scalar current, lift F scalar current ≤ lift G scalar current) ∧
                 (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar current,
                   lift (fun b original => a * F b original) scalar current = a * lift F scalar current) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  ∀ scalar current,
+                    definition73IncomingFlux p.epsilon
+                      (current.2 s, (canonicalFamily R.wf s).incomingPhasePair current.1) *
+                        lift (fun b original => restored original * H b original) scalar current ≤
+                    lift (fun b original => restored original * (H b original *
+                      ENNReal.ofReal (restoredOriginalAtomSpeed p output leaf site original))) scalar current) ∧
+                (output.word.trace leaf.1).retainedAtomEmbedding (R.atom s) ∈
+                  Finset.univ \ sourceSelectedAtoms output leaf no33B ∧
                 ∃ originalEdge : fixed.incidence.Edge → source.molecule.data.incidence.Edge,
                 (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
                     (output.word.target leaf.1).incidence → ℝ≥0∞,
@@ -1469,7 +1620,7 @@ theorem actual_weighted_c_three_sector_joint_physical_J_native_primitive_restric
                       canonicalPrimitiveRestriction R.data R.wf s R.full kindR shape geometry
                         port external p.epsilon (farThreshold d p.epsilon)
                         (nearThreshold d p.epsilon) U c) ∧
-                  ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+                  (∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
                     (V : ℝ), 0 ≤ V →
                     ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
                         (output.word.target leaf.1).incidence → ℝ≥0∞,
@@ -1485,7 +1636,23 @@ theorem actual_weighted_c_three_sector_joint_physical_J_native_primitive_restric
                             source.molecule.data source.molecule.wellFormed.linePathWellFormed input.tau V
                               (source.molecule.data.incidence.lineOfEdge (originalEdge edge))) V
                           (fun current => lift (fun b original => restored original *
-                            plusSectorCapTest p output leaf alpha V H b original) scalar current) := by
+                            plusSectorCapTest p output leaf alpha V H b original) scalar current)) ∧
+                  ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+                    (V : ℝ), 0 ≤ V →
+                    ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                        (output.word.target leaf.1).incidence → ℝ≥0∞,
+                      Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                        (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                      ∀ (scalar : ℝ≥0∞)
+                        (freeState : Definition73AllEdgeRealAssociatedVariables d F.data.incidence),
+                        canonicalCopiedPrimitiveSpeedPayment R.data R.wf s R.full kindR shape geometry
+                          p.epsilon freeState
+                          (fun current => lift (fun b original => restored original *
+                            plusSectorCapTest p output leaf alpha V H b original) scalar current)
+                          (fun current => lift (fun b original => restored original *
+                            (plusSectorCapTest p output leaf alpha V H b original *
+                              ENNReal.ofReal (restoredOriginalAtomSpeed p output leaf site original)))
+                            scalar current) := by
   intro restored
   rcases restored_weighted_covered_c_three_sector_joint_event_or_original_payment
     p hd two f0 finite output leaf no33B i X site lookup atoms three kind unselected
@@ -1524,42 +1691,121 @@ theorem actual_weighted_c_three_sector_joint_physical_J_native_primitive_restric
       rw [← layer s] at window
       exact recovered_child_timeDomain_of_site_window R.data R.wf s shape input.tau
         freeState child window
+    have speedPayment : ∀ (H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+        (output.word.target leaf.1).incidence → ℝ≥0∞) (scalar : ℝ≥0∞)
+        (current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence),
+        definition73IncomingFlux p.epsilon
+          (current.2 s, (canonicalFamily R.wf s).incomingPhasePair current.1) *
+            lift (fun b original => restored original * H b original) scalar current ≤
+          lift (fun b original => restored original * (H b original *
+            ENNReal.ofReal (restoredOriginalAtomSpeed p output leaf site original))) scalar current := by
+      intro H scalar current
+      let weight (state : Definition73AllEdgeRealAssociatedVariables d R.data.incidence) : ℝ :=
+        let pair := (canonicalFamily R.wf s).incomingPhasePair state.1
+        1 + ‖pair.1.2 - pair.2.2‖
+      let originalWeight := restoredOriginalAtomSpeed p output leaf site
+      let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+        ((outputMolecule output.word leaf).drop (i + 1))).length
+      have bound : n < (refinePlan (normalThreeSelect output leaf)
+          (outputMolecule output.word leaf)).length := by
+        simpa only [Nat.zero_add, refinePlan] using
+          refined_three_suffix_shorter (normalThreeSelect output leaf)
+            (outputMolecule output.word leaf) 0 i X lookup three
+      have weights : (fun b original => restored original * (H b original *
+          ENNReal.ofReal (weight (actualComponentState output leaf no33B i d original)))) =
+          (fun b original => restored original * (H b original *
+            ENNReal.ofReal (originalWeight original))) := by
+        funext b original
+        by_cases sourceNonzero : restored original ≠ 0
+        · obtain ⟨_, graph, transported⟩ :=
+            Section92ActualCoveredRestoredWordGaussian.restored_coveredWeightedPlusPayload_nonzero_readback
+              p hd two f0 finite input beta q ell before highest output leaf no33B choices
+                orientations theta schedule original sourceNonzero
+          let expanded := ActualODeletionContactReconstruction.prefixContactExpansion
+            (output.word.trace leaf.1) input.presentations p.epsilon original
+          have speed := Section92ActualCanonicalOriginalHeadSpeed.actual_build_prefix_original_incoming_speed
+            output leaf no33B choices orientations theta n (Or.inr bound) expanded graph s
+          rw [transported] at speed
+          change ‖((canonicalFamily R.wf s).incomingPhasePair
+            (actualComponentState output leaf no33B i d original).1).1.2 -
+            ((canonicalFamily R.wf s).incomingPhasePair
+              (actualComponentState output leaf no33B i d original).1).2.2‖ =
+            ‖((input.presentations ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom s))).incomingPhasePair expanded.1).1.2 -
+              ((input.presentations ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom s))).incomingPhasePair expanded.1).2.2‖ at speed
+          rw [read] at speed
+          dsimp only [weight, originalWeight, restoredOriginalAtomSpeed, expanded]
+          rw [speed]
+        · rw [not_ne_iff.mp sourceNonzero, zero_mul, zero_mul]
+      have pull := same_q_lift_current_weight restored
+        (actualComponentState output leaf no33B i d) lift joint finiteMul weight H scalar current
+      rw [weights] at pull
+      by_cases zeroLift : lift (fun b original => restored original * H b original)
+          scalar current = 0
+      · rw [zeroLift, mul_zero]
+        exact bot_le
+      · have flux := current_flux_le_speed (canonicalFamily R.wf) p.epsilon
+          p.epsilon_positive current (clockSupport H scalar current zeroLift).1 s
+        exact (mul_le_mul' flux le_rfl).trans_eq pull.symm
     refine Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
       ownsExternal, support, tailChoices, tailTheta, lift, joint, monotoneLift, finiteMul,
-      originalEdge, clockSupport, childDomain, measurableLift, sameJ, ?_⟩)
-    obtain ⟨s', read', _kind', _shape', free, next, head⟩ :=
-      actual_unselected_c_three_frame_head output leaf no33B i X site
-        lookup atoms three kind unselected
-    have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
-    subst s'
-    let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
-    have actualHead : actualComponentSpine output leaf no33B i =
-        ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
-          CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ := by
-      exact head
-    refine ⟨geometry, free, next, actualHead, ?_, ?_⟩
-    · intro H hH scalar U c
-      have pairMeas : Measurable
-          (fun current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
-            (scalar, current)) := measurable_const.prodMk measurable_id
-      have sliced := (measurableLift H hH).comp pairMeas
-      have measurableW : Measurable ((framePortEvent R.data R.wf s port external
-          (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
-        simpa only [framePortEvent, Function.comp_def, U, R, restored,
-          FreeRemainder.peel] using sliced
-      exact canonical_primitive_restriction R.data R.wf s R.full kindR shape geometry
-        port fixedPort external p.epsilon (farThreshold d p.epsilon)
-        (nearThreshold d p.epsilon) U measurableW c
-    · intro alpha V nonnegativeV H hH scalar
-      have hCap := measurable_plusSectorCapTest p output leaf alpha V H hH
-      have sliced := (rawMeasurableLift (plusSectorCapTest p output leaf alpha V H) hCap).comp
-        ((measurable_const (a := scalar)).prodMk measurable_id)
-      exact canonical_copied_phase_source R.data R.wf s (by omega) R.full kindR shape geometry
-        p.epsilon p.epsilon_positive input.tau _ _ V _ sliced
-        (fun current nonzero =>
-          (clockSupport (plusSectorCapTest p output leaf alpha V H) scalar current nonzero).1)
-        (childDomain (plusSectorCapTest p output leaf alpha V H) scalar)
-        (boxSupport alpha V nonnegativeV H scalar)
+      speedPayment, ?_, originalEdge, clockSupport, childDomain, measurableLift, sameJ, ?_⟩)
+    · rw [read]
+      exact Section92ActualOriginalKeptSpeedAtoms.actual_unselected_three_original_speed_atom
+        output leaf no33B i X site lookup atoms three unselected
+    · obtain ⟨s', read', _kind', _shape', free, next, head⟩ :=
+        actual_unselected_c_three_frame_head output leaf no33B i X site
+          lookup atoms three kind unselected
+      have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
+      subst s'
+      let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
+      have actualHead : actualComponentSpine output leaf no33B i =
+          ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+            CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ := by
+        exact head
+      refine ⟨geometry, free, next, actualHead, ?_, ?_, ?_⟩
+      · intro H hH scalar U c
+        have pairMeas : Measurable
+            (fun current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
+              (scalar, current)) := measurable_const.prodMk measurable_id
+        have sliced := (measurableLift H hH).comp pairMeas
+        have measurableW : Measurable ((framePortEvent R.data R.wf s port external
+            (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
+          simpa only [framePortEvent, Function.comp_def, U, R, restored,
+            FreeRemainder.peel] using sliced
+        exact canonical_primitive_restriction R.data R.wf s R.full kindR shape geometry
+          port fixedPort external p.epsilon (farThreshold d p.epsilon)
+          (nearThreshold d p.epsilon) U measurableW c
+      · intro alpha V nonnegativeV H hH scalar
+        have hCap := measurable_plusSectorCapTest p output leaf alpha V H hH
+        have sliced := (rawMeasurableLift (plusSectorCapTest p output leaf alpha V H) hCap).comp
+          ((measurable_const (a := scalar)).prodMk measurable_id)
+        exact canonical_copied_phase_source R.data R.wf s (by omega) R.full kindR shape geometry
+          p.epsilon p.epsilon_positive input.tau _ _ V _ sliced
+          (fun current nonzero =>
+            (clockSupport (plusSectorCapTest p output leaf alpha V H) scalar current nonzero).1)
+          (childDomain (plusSectorCapTest p output leaf alpha V H) scalar)
+          (boxSupport alpha V nonnegativeV H scalar)
+
+      · intro alpha V nonnegativeV H hH scalar freeState
+        have hCap := measurable_plusSectorCapTest p output leaf alpha V H hH
+        have sliced := (rawMeasurableLift (plusSectorCapTest p output leaf alpha V H) hCap).comp
+          ((measurable_const (a := scalar)).prodMk measurable_id)
+        have phaseSource := canonical_copied_phase_source R.data R.wf s (by omega) R.full
+          kindR shape geometry p.epsilon p.epsilon_positive input.tau
+          (fun edge => latticePosition
+            (alpha (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+              (source.molecule.data.incidence.lineOfEdge (originalEdge edge)))))
+          (fun edge => ActualOriginalClockHorizon.originalLineTubeRadius d
+            source.molecule.data source.molecule.wellFormed.linePathWellFormed input.tau V
+              (source.molecule.data.incidence.lineOfEdge (originalEdge edge))) V _ sliced
+          (fun current nonzero =>
+            (clockSupport (plusSectorCapTest p output leaf alpha V H) scalar current nonzero).1)
+          (childDomain (plusSectorCapTest p output leaf alpha V H) scalar)
+          (boxSupport alpha V nonnegativeV H scalar)
+        exact (phaseSource freeState).2.2.2.le.trans
+          (canonical_copied_angular_le_mass R.data R.wf s R.full kindR shape geometry
+            p.epsilon freeState _ _
+            (speedPayment (plusSectorCapTest p output leaf alpha V H) scalar))
 
 /-- The original actual sector primitive interface is obtained by forgetting
 only the SAME lift's joint/monotonicity/finite-scalar payment fields. -/
@@ -1710,9 +1956,9 @@ theorem actual_weighted_c_three_sector_physical_J_native_primitive_restriction
   · exact Or.inl marked
   · exact Or.inr (Or.inl linked)
   · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
-      ownsExternal, support, tailChoices, tailTheta, lift, _joint, _mono, _finiteMul,
+      ownsExternal, support, tailChoices, tailTheta, lift, _joint, _mono, _finiteMul, _speedPayment, _remainingAtom,
       originalEdge, clockSupport, childDomain, measurableLift, sameJ,
-      geometry, free, next, actualHead, primitive, phaseSource⟩
+      geometry, free, next, actualHead, primitive, phaseSource, _angularPayment⟩
     exact Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
       ownsExternal, support, tailChoices, tailTheta, lift, originalEdge, clockSupport,
       childDomain, measurableLift, sameJ, geometry, free, next, actualHead, primitive, phaseSource⟩)
