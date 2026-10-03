@@ -5,6 +5,7 @@ import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
 import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
 import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
+import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtoms
 
 /-!
 # One original speed budget in the actual weighted word
@@ -929,6 +930,138 @@ theorem actual_unselected_three_gaussian_source_speed_payment
     orientations theta beta Bq alpha Cv _
     (Section92ActualOriginalKeptSpeedAtoms.actual_unselected_three_original_speed_atom
       output leaf no33B i X site lookup atoms three unselected) obs
+
+private def prefixUnpaidSpeed
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables d
+      (Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixFreeRemainder
+        output leaf no33B n).data.incidence) : ℝ :=
+  ∏ atom ∈ Finset.univ \ selectedAtoms
+      (Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixSpine
+        output leaf no33B n).2,
+    originalSpeed (ActualNativeFreeSpine.canonicalFamily
+      (Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixFreeRemainder
+        output leaf no33B n).wf) state atom
+
+private theorem prefix_unpaid_speed_le_remaining
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (n : ℕ) (guard : n = 0 ∨ n <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length)
+    (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
+    (graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, raw) ∈
+      wordReadbackGraph output leaf no33B choices orientations input.presentations) :
+    prefixUnpaidSpeed p output leaf no33B n
+      (Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixState
+        output leaf no33B n d ((output.word.trace leaf.1).stateTransport raw)) ≤
+      remainingSpeed p output leaf no33B raw := by
+  let R := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixFreeRemainder
+    output leaf no33B n
+  let S := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixSpine
+    output leaf no33B n
+  let e := R.atom.trans (output.word.trace leaf.1).retainedAtomEmbedding
+  let kept := (Finset.univ \ selectedAtoms S.2).map e
+  have selected := Section92ActualOriginalPrefixUnpaidSpeedAtoms.actual_build_prefix_selected_readback
+    output leaf no33B n guard
+  have subset : kept ⊆ Finset.univ \ sourceSelectedAtoms output leaf no33B := by
+    intro original member
+    obtain ⟨atom, unpaid, rfl⟩ := Finset.mem_map.mp member
+    refine Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, ?_⟩
+    intro paid
+    unfold sourceSelectedAtoms at paid
+    obtain ⟨other, rootPaid, same⟩ := Finset.mem_map.mp paid
+    have decoded : other = R.atom atom :=
+      (output.word.trace leaf.1).retainedAtomEmbedding.injective same
+    rw [decoded] at rootPaid
+    exact (Finset.mem_sdiff.mp unpaid).2 ((selected atom).mp rootPaid)
+  have speeds := Section92ActualCanonicalOriginalHeadSpeed.actual_build_prefix_original_incoming_speed
+    output leaf no33B choices orientations theta n guard raw graph
+  calc
+    _ = ∏ atom ∈ kept, originalSpeed input.presentations raw atom := by
+      dsimp only [prefixUnpaidSpeed, kept]
+      rw [Finset.prod_map]
+      apply Finset.prod_congr rfl
+      intro atom _
+      exact congrArg (fun r : ℝ => 1 + r) (speeds atom)
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+      (fun atom _ => zero_le_one.trans (originalSpeed_one input.presentations raw atom))
+      (fun atom _ _ => originalSpeed_one input.presentations raw atom)
+
+private theorem sector_gaussian_actual_prefix_unpaid_bound
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq : ℝ)
+    (nonnegative : 0 ≤ beta)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) (guard : n = 0 ∨ n <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length)
+    (obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
+    let R := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixFreeRemainder
+      output leaf no33B n
+    let read := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixState
+      output leaf no33B n d ((output.word.trace leaf.1).stateTransport obs.2)
+    sectorSpeedGaussianTest p hd two f0 finite output leaf no33B choices orientations
+        theta beta Bq alpha Cv obs ≤
+      (ENNReal.ofReal (source.gain.factor d p.epsilon *
+          (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
+        ENNReal.ofReal (Real.exp (-(beta / 40) *
+          ∑ edge ∈ source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge).2‖ ^ 2)) *
+        ENNReal.ofReal (Real.exp (-(beta / 10) *
+          ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(read.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (prefixUnpaidSpeed p output leaf no33B n read) := by
+  intro R read
+  by_cases graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
+      wordReadbackGraph output leaf no33B choices orientations input.presentations
+  · exact (sector_gaussian_actual_prefix_bound p hd two f0 finite output leaf no33B choices
+      orientations theta beta Bq nonnegative alpha Cv n guard obs).trans
+        (ENNReal.div_le_div_left (ENNReal.ofReal_le_ofReal
+          (prefix_unpaid_speed_le_remaining p output leaf no33B choices orientations theta
+            n guard obs.2 graph)) _)
+  · unfold sectorSpeedGaussianTest
+    rw [if_neg (fun paid => graph paid.1)]
+    exact bot_le
+
+/-- The same actual prefix retains every future unpaid speed.  The original
+trace and the selected inventory produce the denominator; no caller
+supplies an exclusion, alignment, or integral bound. -/
+theorem actual_sector_gaussian_prefix_unpaid_bound
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq : ℝ)
+    (nonnegative : 0 ≤ beta)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) (guard : n = 0 ∨ n <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length)
+    (obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
+    let R := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixFreeRemainder
+      output leaf no33B n
+    let S := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixSpine
+      output leaf no33B n
+    let read := Section92ActualWordCanonicalThreeFrameReadback.actualBuildPrefixState
+      output leaf no33B n d ((output.word.trace leaf.1).stateTransport obs.2)
+    sectorSpeedGaussianTest p hd two f0 finite output leaf no33B choices orientations
+        theta beta Bq alpha Cv obs ≤
+      (ENNReal.ofReal (source.gain.factor d p.epsilon *
+          (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
+        ENNReal.ofReal (Real.exp (-(beta / 40) *
+          ∑ edge ∈ source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge).2‖ ^ 2)) *
+        ENNReal.ofReal (Real.exp (-(beta / 10) *
+          ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(read.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (∏ atom ∈ Finset.univ \ selectedAtoms S.2,
+          (1 + ‖(((ActualNativeFreeSpine.canonicalFamily R.wf atom).incomingPhasePair
+              read.1).1.2) -
+            (((ActualNativeFreeSpine.canonicalFamily R.wf atom).incomingPhasePair
+              read.1).2.2)‖)) := by
+  exact sector_gaussian_actual_prefix_unpaid_bound p hd two f0 finite output leaf no33B
+    choices orientations theta beta Bq nonnegative alpha Cv n guard obs
 
 end
 end Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
