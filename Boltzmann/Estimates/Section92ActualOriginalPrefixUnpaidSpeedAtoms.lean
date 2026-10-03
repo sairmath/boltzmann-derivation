@@ -169,5 +169,21 @@ theorem actual_build_prefix_head_unpaid_speed_atoms
   rw [decoded] at member
   exact unselected (readback.mp member)
 
+
+/-- Selected-atom membership for the same actual guarded prefix.
+The root word inventory and current continuation are read through the
+literal remainder embedding. This exposes the existing proof for the
+remaining-speed invariant in HUB's Gaussian recursion. -/
+theorem actual_build_prefix_selected_readback
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ)
+    (guard : n = 0 ∨ n <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    ∀ atom : R.data.incidence.Atom,
+      R.atom atom ∈ selectedAtoms (wordSpine output leaf no33B).2 ↔
+        atom ∈ selectedAtoms (actualBuildPrefixSpine output leaf no33B n).2 := by
+  exact actual_prefix_selected_readback output leaf no33B n guard
+
 end
 end Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtoms
