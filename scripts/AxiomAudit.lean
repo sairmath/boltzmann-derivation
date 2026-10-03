@@ -630,6 +630,9 @@ import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOInteraction
 import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOrderedContact
 import Boltzmann.HardSphere.Section14ActualLeadingCollisionCaps
 import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordCount
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTerminalCount
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.continuous_collisionMap
@@ -50815,3 +50818,42 @@ import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
 #print axioms Boltzmann.Main.Section14ActualLeadingFullSourceBridge.actualLeadingFullSourceBoundary_freeEndRetag
 #print axioms Boltzmann.Main.Section14ActualLeadingFullSourceBridge.actualLeadingFullSourceBoundary_jointMeasure
 #print axioms Boltzmann.Main.Section14ActualLeadingFullSourceBridge.actualLeadingFullSourceBoundary_readers
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.componentAtoms
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.componentAtoms_of_getElem?
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.mem_atomsUnion
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_atoms_le_two_of_isElementary
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.normalThreeCount
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.notNormalThreeCount
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.normalThreeCount_add_notNormalThreeCount
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.selectedAtoms_wordSpine_eq_biUnion
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_selectedAtoms_wordSpine
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_sourceSelectedAtoms
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_selectedTerminalComponents_wordSpine
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_unselectedAtoms_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_sourceUnselectedAtoms_add
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_sourceUnselectedAtoms_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.LeafShape
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.AllLeafShapes
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.component_fortyFour
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.terminal_shapes_of_allLeafShapes
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.SeesFaithful
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.PortsComplete
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.seesFaithful_root
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.portsComplete_root
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.SeesFaithful.peel
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.PortsComplete.peel
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.IsolatedWitness
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.build_allLeafShapes
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.isolatedWitness_of_mem_refineComponent
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.isolatedWitness_of_mem_refinePlan
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.wordTerminalShapes
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.wordShapes
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.emptyEndCount_fixedOutput
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.emptyEndCount_freeOutput
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_atomFreeComponents_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_atomComponents_le_one
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_moleculeComponent_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_moleculeComponent_le_of_atomFree
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.build_terminalCount_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.length_refinePlan_le
+#print axioms Boltzmann.Molecule.MixedFixedRootComposition.Reorder.Word.card_unselectedTerminals_le
