@@ -492,7 +492,7 @@ private theorem measurable_reservedGaussian (output : Output constants input)
       (Bq + 1) ^ source.molecule.data.incidence.lineCount))).mul
         (Finset.measurable_prod _ fun terminal _ => terminalGaussian terminal)
 
-private theorem measurable_sector_tests
+theorem measurable_sector_tests
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output)
     (choices : Choices (wordSpine output leaf no33B).2)
