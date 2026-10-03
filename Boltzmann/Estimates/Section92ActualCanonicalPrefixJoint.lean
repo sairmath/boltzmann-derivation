@@ -1,0 +1,1103 @@
+import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupport
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
+import Boltzmann.Molecule.ActualSelectedOReadback
+import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
+
+/-!
+# The same original masked Q through its actual build prefix
+
+The prefix continuation uses only the existing unweighted operator and its
+literal kept or selected nodes. Original support and the same selected
+parameter graph stay in the complete observable; original states are not
+replaced by separately chosen readers. Kept readback is on each node's own
+kernel at every supplied free state. Selected readback is pointwise only
+where this original masked test supplies regular contact.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+
+open Classical MeasureTheory ProbabilityTheory Boltzmann.Molecule Boltzmann.HardSphere
+open Boltzmann.Statistical Boltzmann.Kinetic
+open HardSphere.Proposition97Qualified BlueprintActualCoveredNativeLayerRecursion
+open MixedFixedRootComposition MixedFixedRootComposition.Reorder
+open MixedFixedRootComposition.Reorder.Word ActualNativeFreeSpine
+open MoleculeData.GeneralCutData MoleculeData.GeneralCutComponents ActualGeneralFreeFullness
+open RawIncidence.OvSegment.GeneralCutRegularContactSupport
+open ActualNormalThreeAngularChart
+open Section92ActualCoveredOriginalPlusSource Section92ActualWordCanonicalThreeFrameReadback
+open ActualWordRestoredCanonicalClockSupport ActualODeletionPrefixClockBlock
+open scoped ENNReal BigOperators
+
+noncomputable section
+
+variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
+  (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
+  (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
+  {source : InitialGainMolecule} {family : Family} {constants : Constants}
+  {input : QualifiedSourceInput source family d p.epsilon}
+
+/-- The literal Covered source under its SAME original word cell and
+fixed-theta parameter graph. Its original support and single gain stay. -/
+def coveredGraphOriginalTest (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) :
+    Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞ :=
+  (allEdgeCell output leaf).indicator fun original =>
+    if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+        wordReadbackGraph output leaf no33B choices orientations input.presentations then
+      coveredPlusPayload p hd two f0 finite input original else 0
+
+/-- The actual deletion restoration of this same graph-masked source. -/
+def coveredGraphRestoredTest (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) :
+    Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
+  restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
+    (coveredGraphOriginalTest p hd two f0 finite output leaf no33B choices orientations theta)
+
+private theorem measurable_original_graph_test
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    Measurable (coveredGraphOriginalTest p hd two f0 finite output leaf no33B
+      choices orientations theta) := by
+  have graph : MeasurableSet
+      {original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
+        (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+          wordReadbackGraph output leaf no33B choices orientations input.presentations} :=
+    (measurableSet_wordReadbackGraph output leaf no33B choices orientations
+      input.presentations).preimage (measurable_const.prodMk measurable_id)
+  exact ((measurable_coveredPlusPayload p hd two f0 finite input beta q ell before highest).ite
+    graph measurable_const).indicator (measurableSet_allEdgeCell output leaf)
+
+private theorem original_graph_test_eq_masked
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) :
+    coveredGraphOriginalTest p hd two f0 finite output leaf no33B choices orientations theta =
+      (allEdgeCell output leaf).indicator
+        (((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm ⁻¹'
+          input.support).indicator fun original =>
+          if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+              wordReadbackGraph output leaf no33B choices orientations input.presentations then
+            ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) else 0) := by
+  funext original
+  classical
+  simp only [coveredGraphOriginalTest, coveredPlusPayload, Set.indicator_apply]
+  split_ifs <;> rfl
+
+/-- Nonzero of the actual test PRODUCES regularity of its same restored
+target; this is not a qualification supplied at a fixed angular fiber. -/
+theorem covered_graph_restored_nonzero_regular
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
+    (nonzero : coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta state ≠ 0) :
+    ∀ atom, state ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon := by
+  have measurableTest := measurable_original_graph_test p hd two f0 finite output leaf no33B
+    choices orientations theta beta q ell before highest
+  have mask := original_graph_test_eq_masked p hd two f0 finite output leaf no33B
+    choices orientations theta
+  rw [mask] at measurableTest
+  unfold coveredGraphRestoredTest at nonzero
+  rw [mask] at nonzero
+  exact (restored_masked_payload_actual_clock_support output leaf no33B 0 schedule
+    (fun original =>
+      if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+          wordReadbackGraph output leaf no33B choices orientations input.presentations then
+        ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) else 0)
+    state measurableTest nonzero).1
+
+private theorem kept_lift_joint_readback {data : MoleculeData} {wf : data.WellFormed}
+    {selection : Finset data.incidence.Atom} (step : KeptStep data wf selection)
+    (full : data.IsFull) (dimension : ℕ) (epsilon : ℝ) (scalar : ℝ≥0∞)
+    (current : Definition73AllEdgeRealAssociatedVariables dimension
+      (generalCutOutputData data wf selection true).incidence)
+    (W : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension
+        (generalCutOutputData data wf selection true).incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension data.incidence → ℝ≥0∞) :
+    (∫⁻ original, W scalar (ActualNativeKeptFreeReadback.freeReader data wf selection dimension
+        original) original ∂step.kernel full dimension epsilon current) =
+      ∫⁻ original, W scalar current original ∂step.kernel full dimension epsilon current := by
+  apply lintegral_congr_ae
+  filter_upwards [step.ae_kernel_freeReader full dimension epsilon current] with original reader
+  rw [reader]
+
+private theorem selected_c_restore_reader
+    (data : MoleculeData) (wf : data.WellFormed) (site : data.incidence.Atom)
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData data wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (epsilon : ℝ)
+    (current : Definition73AllEdgeRealAssociatedVariables d
+      (generalCutOutputData data wf (Finset.univ.erase site) true).incidence)
+    (theta : ActualNormalThreeAngularChart.AngularVariables d)
+    (regular : ∀ atom, ActualNormalCStepAngular.restore data wf site full kind shape
+        geometry epsilon current theta ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon) :
+    ActualNativeKeptFreeReadback.freeReader data wf (Finset.univ.erase site) d
+      (ActualNormalCStepAngular.restore data wf site full kind shape geometry epsilon
+        current theta) = current := by
+  have diagonal := originalAffectedBondDiagonal_of_regularContact wf.linePathWellFormed
+      (Finset.univ.erase site) d (canonicalFamily wf) epsilon _ regular
+  cases geometry with
+  | inl first =>
+      exact ActualTopCFreeBottom.actualFreeReader_restore_of_diagonal data wf site full kind shape
+        first.val first.property (canonicalFamily wf) epsilon current theta diagonal
+  | inr last =>
+      exact ActualNormalCFreeReadback.actualFreeReader_restore_of_diagonal data wf site full kind
+        shape last.val last.property
+        (ActualNormalCBottomAngular.chosenPresentations data wf site full kind shape
+          (canonicalFamily wf)) epsilon current theta.1 theta.2.1 theta.2.2 diagonal
+
+private theorem supported_reader_congr {X Y : Type*}
+    (regular : Y → Prop) (W : X → Y → ℝ≥0∞)
+    (support : ∀ current original, W current original ≠ 0 → regular original)
+    (reader : Y → X) (current : X) (original : Y)
+    (readback : regular original → reader original = current) :
+    W (reader original) original = W current original := by
+  by_cases inside : regular original
+  · rw [readback inside]
+  · have left : W (reader original) original = 0 := by
+      by_contra nonzero
+      exact inside (support _ _ nonzero)
+    have right : W current original = 0 := by
+      by_contra nonzero
+      exact inside (support _ _ nonzero)
+    rw [left, right]
+
+private theorem regular_of_remainder_heq {target : MoleculeData}
+    {R₁ R₂ : MixedFixedRootComposition.Blocks.FreeRemainder target}
+    (sameR : R₁ = R₂)
+    (state₁ : Definition73AllEdgeRealAssociatedVariables d R₁.data.incidence)
+    (state₂ : Definition73AllEdgeRealAssociatedVariables d R₂.data.incidence)
+    (sameState : HEq state₁ state₂) (epsilon : ℝ)
+    (regular : ∀ atom, state₂ ∈
+      (canonicalFamily R₂.wf atom).definition73RegularContactStateSet epsilon) :
+    ∀ atom, state₁ ∈ (canonicalFamily R₁.wf atom).definition73RegularContactStateSet epsilon := by
+  cases sameR
+  cases sameState
+  exact regular
+
+private theorem actual_prefix_regular
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
+    (originalRegular : ∀ atom, state ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon) :
+    ∀ n, n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length →
+      ∀ atom, actualBuildPrefixState output leaf no33B n d state ∈
+        (canonicalFamily (actualBuildPrefixFreeRemainder output leaf no33B n).wf atom).definition73RegularContactStateSet
+          p.epsilon
+  | 0, _ => by
+      rw [(actual_build_prefix_zero output leaf no33B).2 d state]
+      exact originalRegular
+  | n + 1, bound => by
+      obtain ⟨node, sameR, _nodeCases, _spine, readback⟩ :=
+        actual_build_prefix_head output leaf no33B n bound
+      let R := actualBuildPrefixFreeRemainder output leaf no33B n
+      have parentRegular := actual_prefix_regular output leaf no33B state originalRegular n
+        (by omega)
+      have freeRegular := ActualRawTerminalFreeDescent.freeReader_regularContact R.data R.wf
+        node.selection d p.epsilon (actualBuildPrefixState output leaf no33B n d state)
+        (canonicalFamily R.wf) (canonicalFamily (R.peel node.selection).wf) parentRegular
+      exact regular_of_remainder_heq sameR
+        (actualBuildPrefixState output leaf no33B (n + 1) d state)
+        (ActualNativeKeptFreeReadback.freeReader R.data R.wf node.selection d
+          (actualBuildPrefixState output leaf no33B n d state))
+        (readback d state) p.epsilon freeRegular
+
+
+/-- The literal Native weighted-Q on its SAME original support, word cell
+and fixed-theta graph. The single original gain is unchanged. -/
+def coveredWeightedGraphOriginalTest
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta : ℝ) :
+    Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞ :=
+  (allEdgeCell output leaf).indicator fun original =>
+    if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+        wordReadbackGraph output leaf no33B choices orientations input.presentations then
+      Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
+        p hd two f0 finite input beta original else 0
+
+/-- The actual word restoration of that same weighted source. -/
+def coveredWeightedGraphRestoredTest
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta : ℝ) :
+    Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
+  restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
+    (coveredWeightedGraphOriginalTest p hd two f0 finite output leaf no33B choices orientations
+      theta beta)
+
+private theorem measurable_weighted_original_graph_test
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    Measurable (coveredWeightedGraphOriginalTest p hd two f0 finite output leaf no33B
+      choices orientations theta beta) := by
+  have graph : MeasurableSet
+      {original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
+        (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+          wordReadbackGraph output leaf no33B choices orientations input.presentations} :=
+    (measurableSet_wordReadbackGraph output leaf no33B choices orientations
+      input.presentations).preimage (measurable_const.prodMk measurable_id)
+  exact ((Section92ActualCoveredWordGaussianAmplitude.measurable_coveredWeightedPlusPayload
+    p hd two f0 finite input beta q ell before highest).ite graph measurable_const).indicator
+      (measurableSet_allEdgeCell output leaf)
+
+private theorem weighted_original_graph_test_eq_masked
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta : ℝ) :
+    coveredWeightedGraphOriginalTest p hd two f0 finite output leaf no33B choices orientations
+        theta beta =
+      (allEdgeCell output leaf).indicator
+        (((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm ⁻¹'
+          input.support).indicator fun original =>
+          if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+              wordReadbackGraph output leaf no33B choices orientations input.presentations then
+            ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) *
+              ENNReal.ofReal (Real.exp ((beta / 5) *
+                ∑ edge ∈ source.molecule.data.incidence.bottomEndEdges,
+                  ‖(original.1 edge).2‖ ^ 2)) else 0) := by
+  funext original
+  classical
+  simp only [coveredWeightedGraphOriginalTest,
+    Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload,
+    coveredPlusPayload, Set.indicator_apply]
+  split_ifs <;> simp only [zero_mul]
+
+private theorem covered_weighted_graph_restored_nonzero_regular
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
+    (nonzero : coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta state ≠ 0) :
+    ∀ atom, state ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon := by
+  have measurableTest := measurable_weighted_original_graph_test p hd two f0 finite output leaf
+    no33B choices orientations theta beta q ell before highest
+  have mask := weighted_original_graph_test_eq_masked p hd two f0 finite output leaf no33B
+    choices orientations theta beta
+  rw [mask] at measurableTest
+  unfold coveredWeightedGraphRestoredTest at nonzero
+  rw [mask] at nonzero
+  exact (restored_masked_payload_actual_clock_support output leaf no33B 0 schedule
+    (fun original =>
+      if (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
+          wordReadbackGraph output leaf no33B choices orientations input.presentations then
+        ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) *
+          ENNReal.ofReal (Real.exp ((beta / 5) *
+            ∑ edge ∈ source.molecule.data.incidence.bottomEndEdges,
+              ‖(original.1 edge).2‖ ^ 2)) else 0)
+    state measurableTest nonzero).1
+
+/-- A private continuation package for the actual prefix recursion. The
+lift carries the ORIGINAL whole observable, never a new kernel. -/
+private structure CPSAt {target : MoleculeData} (dimension : ℕ)
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (S : CoSpineOn R.data R.wf) where
+  choices : Choices S.2
+  theta : Angles S.2 dimension
+  lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) →
+    ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence → ℝ≥0∞
+
+private def CPSAt.reindexSpine {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S S' : CoSpineOn R.data R.wf}
+    (same : S = S') : CPSAt dimension R S → CPSAt dimension R S' := by
+  cases same
+  exact id
+
+private def CPSAt.undoRemainderCast {target : MoleculeData} {dimension : ℕ}
+    {R' R : MixedFixedRootComposition.Blocks.FreeRemainder target} (same : R' = R)
+    (S' : CoSpineOn R'.data R'.wf) :
+    CPSAt dimension R
+        (Eq.mp (congrArg (fun R : MixedFixedRootComposition.Blocks.FreeRemainder target =>
+          CoSpineOn R.data R.wf) same) S') → CPSAt dimension R' S' := by
+  cases same
+  exact id
+
+private def CPSAt.afterKept {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩) :
+    CPSAt dimension (R.peel selection) next where
+  choices := current.choices
+  theta := current.theta
+  lift F scalar state :=
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      ∫⁻ parent, current.lift F scalar parent ∂step.kernel R.full dimension epsilon state
+
+private def CPSAt.afterSelectedO {target child : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩) :
+    CPSAt dimension (R.peel (Finset.univ.erase deletion.site.atom)) next where
+  choices := current.choices.2
+  theta := current.theta.2
+  lift F scalar state := current.lift F
+    (flux deletion current.choices.1 state current.theta.1 * scalar)
+    (restore deletion current.choices.1 epsilon state current.theta.1)
+
+private def CPSAt.afterSelectedC {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩) :
+    CPSAt dimension (R.peel (Finset.univ.erase site)) next where
+  choices := current.choices.2
+  theta := current.theta.2
+  lift F scalar state := current.lift F
+    (ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape current.choices.1
+      state current.theta.1 * scalar)
+    (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+      epsilon state current.theta.1)
+
+private def CPSAt.Zero {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R S) : Prop :=
+  ∀ scalar state, current.lift (fun _ _ => 0) scalar state = 0
+
+private def CPSAt.Joint {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R S)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence) : Prop :=
+  ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞,
+    ∀ scalar state,
+      current.lift (fun b original => Q original * H b (reader original) original) scalar state =
+        current.lift (fun b original => Q original * H b state original) scalar state
+
+private theorem CPSAt.support {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R S) (zero : current.Zero)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (joint : current.Joint Q reader)
+    (regular : Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence → Prop)
+    (originalSupport : ∀ original, Q original ≠ 0 → regular (reader original))
+    (H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (scalar : ℝ≥0∞) (state : Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (nonzero : current.lift (fun b original => Q original * H b original) scalar state ≠ 0) :
+    regular state := by
+  by_contra outside
+  have gate : (fun b original => Q original * H b original) =
+      (fun b original => Q original *
+        (if regular (reader original) then H b original else 0)) := by
+    funext b original
+    by_cases hQ : Q original = 0
+    · simp only [hQ, zero_mul]
+    · rw [if_pos (originalSupport original hQ)]
+  have same := joint (fun b state original => if regular state then H b original else 0)
+    scalar state
+  rw [← gate] at same
+  have vanishes : current.lift
+      (fun b original => Q original * (if regular state then H b original else 0))
+      scalar state = 0 := by
+    simpa only [if_neg outside, mul_zero] using zero scalar state
+  exact nonzero (same.trans vanishes)
+
+private theorem CPSAt.afterKept_zero {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (zero : current.Zero) : (current.afterKept R selection step next epsilon).Zero := by
+  intro scalar state
+  change ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+    (∫⁻ parent, current.lift (fun _ _ => 0) scalar parent
+      ∂step.kernel R.full dimension epsilon state) = 0
+  have integralZero : (∫⁻ parent, current.lift (fun _ _ => 0) scalar parent
+      ∂step.kernel R.full dimension epsilon state) = 0 := by
+    calc
+      _ = ∫⁻ _, (0 : ℝ≥0∞) ∂step.kernel R.full dimension epsilon state :=
+        lintegral_congr (fun parent => zero scalar parent)
+      _ = 0 := lintegral_zero
+  rw [integralZero, mul_zero]
+
+private theorem CPSAt.afterKept_joint {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (joint : current.Joint Q reader) :
+    (current.afterKept R selection step next epsilon).Joint Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf selection dimension
+        (reader original)) := by
+  intro H scalar state
+  dsimp only [CPSAt.afterKept]
+  apply congrArg (fun value : ℝ≥0∞ =>
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData R.data R.wf selection false).incidence epsilon) * value)
+  apply lintegral_congr_ae
+  filter_upwards [step.ae_kernel_freeReader R.full dimension epsilon state] with parent readback
+  have same := joint (fun b parent original => H b
+    (ActualNativeKeptFreeReadback.freeReader R.data R.wf selection dimension parent) original)
+    scalar parent
+  simpa only [readback] using same
+
+private theorem CPSAt.afterSelectedO_zero {target child : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (zero : current.Zero) : (current.afterSelectedO R deletion shape next epsilon).Zero := by
+  intro scalar state
+  exact zero _ _
+
+private theorem CPSAt.afterSelectedO_joint {target child : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (zero : current.Zero)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (joint : current.Joint Q reader)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, reader original ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) :
+    (current.afterSelectedO R deletion shape next epsilon).Joint Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf
+        (Finset.univ.erase deletion.site.atom) dimension (reader original)) := by
+  intro H scalar state
+  let parent := restore deletion current.choices.1 epsilon state current.theta.1
+  let b := flux deletion current.choices.1 state current.theta.1 * scalar
+  have same := joint (fun b parent original => H b
+    (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+      (Finset.univ.erase deletion.site.atom) dimension parent) original) b parent
+  change current.lift
+      (fun b original => Q original * H b
+        (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+          (Finset.univ.erase deletion.site.atom) dimension (reader original)) original) b parent =
+    current.lift (fun b original => Q original * H b state original) b parent
+  refine same.trans ?_
+  exact supported_reader_congr
+    (fun parent => ∀ atom, parent ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (fun free parent => current.lift (fun b original => Q original * H b free original) b parent)
+    (fun free parent nonzero => current.support zero Q reader joint
+      (fun parent => ∀ atom, parent ∈
+        (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) originalSupport
+      (fun b original => H b free original) b parent nonzero)
+    (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+      (Finset.univ.erase deletion.site.atom) dimension) state parent
+    (fun regular => ActualSelectedOReadback.freeReader_restore_of_original_regular deletion
+      (canonicalFamily R.wf) current.choices.1 epsilon state current.theta.1 regular)
+
+private theorem CPSAt.afterSelectedC_zero {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (zero : current.Zero) : (current.afterSelectedC R site kind shape next epsilon).Zero := by
+  intro scalar state
+  exact zero _ _
+
+private theorem CPSAt.afterSelectedC_joint {target : MoleculeData}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf) (epsilon : ℝ)
+    (current : CPSAt d R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (zero : current.Zero)
+    (Q : Definition73AllEdgeRealAssociatedVariables d target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables d target.incidence →
+      Definition73AllEdgeRealAssociatedVariables d R.data.incidence)
+    (joint : current.Joint Q reader)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, reader original ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) :
+    (current.afterSelectedC R site kind shape next epsilon).Joint Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf
+        (Finset.univ.erase site) d (reader original)) := by
+  intro H scalar state
+  let parent := ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape
+    current.choices.1 epsilon state current.theta.1
+  let b := ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape
+    current.choices.1 state current.theta.1 * scalar
+  have same := joint (fun b parent original => H b
+    (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+      (Finset.univ.erase site) d parent) original) b parent
+  change current.lift
+      (fun b original => Q original * H b
+        (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+          (Finset.univ.erase site) d (reader original)) original) b parent =
+    current.lift (fun b original => Q original * H b state original) b parent
+  refine same.trans ?_
+  exact supported_reader_congr
+    (fun parent => ∀ atom, parent ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (fun free parent => current.lift (fun b original => Q original * H b free original) b parent)
+    (fun free parent nonzero => current.support zero Q reader joint
+      (fun parent => ∀ atom, parent ∈
+        (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) originalSupport
+      (fun b original => H b free original) b parent nonzero)
+    (ActualNativeKeptFreeReadback.freeReader R.data R.wf
+      (Finset.univ.erase site) d) state parent
+    (fun regular => selected_c_restore_reader R.data R.wf site R.full kind shape
+      current.choices.1 epsilon state current.theta.1 regular)
+
+private structure CPSAt.Good {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R S)
+    (epsilon : ℝ)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence) : Prop where
+  zero : current.Zero
+  joint : current.Joint Q reader
+  factor : ∀ F, originalIntegral F =
+    unweighted S.2 current.choices R.full dimension epsilon current.theta
+      (fun obs => current.lift F obs.1 obs.2)
+  mono : ∀ F G, (∀ b original, F b original ≤ G b original) →
+    ∀ scalar state, current.lift F scalar state ≤ current.lift G scalar state
+  finite_mul : ∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
+    current.lift (fun b original => a * F b original) scalar state =
+      a * current.lift F scalar state
+
+private theorem CPSAt.good_reindex {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S S' : CoSpineOn R.data R.wf}
+    (same : S = S') (current : CPSAt dimension R S)
+    (epsilon : ℝ)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (good : current.Good epsilon originalIntegral Q reader) :
+    (current.reindexSpine same).Good epsilon originalIntegral Q reader := by
+  cases same
+  exact good
+
+private theorem CPSAt.good_undoRemainderCast {target : MoleculeData} {dimension : ℕ}
+    {R' R : MixedFixedRootComposition.Blocks.FreeRemainder target} (same : R' = R)
+    (S' : CoSpineOn R'.data R'.wf)
+    (current : CPSAt dimension R
+      (Eq.mp (congrArg (fun R : MixedFixedRootComposition.Blocks.FreeRemainder target =>
+        CoSpineOn R.data R.wf) same) S'))
+    (epsilon : ℝ)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader' : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R'.data.incidence)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (sameRead : ∀ original, HEq (reader' original) (reader original))
+    (good : current.Good epsilon originalIntegral Q reader) :
+    (current.undoRemainderCast same S').Good epsilon originalIntegral Q reader' := by
+  cases same
+  have readers : reader' = reader := funext (fun original => eq_of_heq (sameRead original))
+  cases readers
+  exact good
+
+private theorem CPSAt.afterKept_good {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (good : current.Good epsilon originalIntegral Q reader) :
+    (current.afterKept R selection step next epsilon).Good epsilon originalIntegral Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf selection dimension
+        (reader original)) := by
+  refine ⟨CPSAt.afterKept_zero R selection step next epsilon current good.zero,
+    CPSAt.afterKept_joint R selection step next epsilon current Q reader good.joint, ?_, ?_, ?_⟩
+  · intro F
+    exact (good.factor F).trans rfl
+  · intro F G dominated scalar state
+    change ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      (∫⁻ parent, current.lift F scalar parent ∂step.kernel R.full dimension epsilon state) ≤
+      ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      (∫⁻ parent, current.lift G scalar parent ∂step.kernel R.full dimension epsilon state)
+    exact mul_le_mul_right (lintegral_mono (fun parent => good.mono F G dominated scalar parent)) _
+  · intro a finiteA F scalar state
+    change ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      (∫⁻ parent, current.lift (fun b original => a * F b original) scalar parent
+        ∂step.kernel R.full dimension epsilon state) =
+      a * (ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+        (∫⁻ parent, current.lift F scalar parent ∂step.kernel R.full dimension epsilon state))
+    calc
+      _ = ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+          (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+          (∫⁻ parent, a * current.lift F scalar parent
+            ∂step.kernel R.full dimension epsilon state) :=
+        congrArg (fun value : ℝ≥0∞ => ENNReal.ofReal
+          (definition73AssociatedEpsilonFactor dimension
+            (generalCutOutputData R.data R.wf selection false).incidence epsilon) * value)
+          (lintegral_congr (fun parent => good.finite_mul a finiteA F scalar parent))
+      _ = _ := by
+        rw [lintegral_const_mul' a (fun parent => current.lift F scalar parent) finiteA,
+          mul_left_comm]
+
+private theorem CPSAt.afterSelectedO_good {target child : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (good : current.Good epsilon originalIntegral Q reader)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, reader original ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) :
+    (current.afterSelectedO R deletion shape next epsilon).Good epsilon originalIntegral Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf
+        (Finset.univ.erase deletion.site.atom) dimension (reader original)) := by
+  refine ⟨CPSAt.afterSelectedO_zero R deletion shape next epsilon current good.zero,
+    CPSAt.afterSelectedO_joint R deletion shape next epsilon current good.zero Q reader
+      good.joint originalSupport, ?_, ?_, ?_⟩
+  · intro F
+    exact (good.factor F).trans rfl
+  · intro F G dominated scalar state
+    exact good.mono F G dominated _ _
+  · intro a finiteA F scalar state
+    exact good.finite_mul a finiteA F _ _
+
+private theorem CPSAt.afterSelectedC_good {target : MoleculeData}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf) (epsilon : ℝ)
+    (current : CPSAt d R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables d target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables d target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables d target.incidence →
+      Definition73AllEdgeRealAssociatedVariables d R.data.incidence)
+    (good : current.Good epsilon originalIntegral Q reader)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, reader original ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) :
+    (current.afterSelectedC R site kind shape next epsilon).Good epsilon originalIntegral Q
+      (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf
+        (Finset.univ.erase site) d (reader original)) := by
+  refine ⟨CPSAt.afterSelectedC_zero R site kind shape next epsilon current good.zero,
+    CPSAt.afterSelectedC_joint R site kind shape next epsilon current good.zero Q reader
+      good.joint originalSupport, ?_, ?_, ?_⟩
+  · intro F
+    exact (good.factor F).trans rfl
+  · intro F G dominated scalar state
+    exact good.mono F G dominated _ _
+  · intro a finiteA F scalar state
+    exact good.finite_mul a finiteA F _ _
+
+private theorem exists_actual_prefix_lift
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (Q : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon) :
+    ∀ n, n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length ∨ n = 0 →
+      ∃ current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B n)
+          (actualBuildPrefixSpine output leaf no33B n),
+        current.Good p.epsilon
+          (fun F => unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+            p.epsilon theta (fun obs => F obs.1 obs.2)) Q
+          (actualBuildPrefixState output leaf no33B n d)
+  | 0, _ => by
+      let current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B 0)
+          (actualBuildPrefixSpine output leaf no33B 0) :=
+        ⟨choices, theta, fun F scalar state => F scalar state⟩
+      refine ⟨current, ⟨?_, ?_, ?_, ?_, ?_⟩⟩
+      · intro scalar state
+        rfl
+      · intro H scalar state
+        rfl
+      · intro F
+        rfl
+      · intro F G dominated scalar state
+        exact dominated scalar state
+      · intro a finiteA F scalar state
+        rfl
+  | n + 1, bound => by
+      have actualBound : n + 1 <
+          (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+            (outputMolecule output.word leaf)).length := bound.resolve_right (by omega)
+      obtain ⟨current, good⟩ := exists_actual_prefix_lift output leaf no33B choices theta Q
+        originalSupport n (Or.inl (by omega))
+      obtain ⟨node, sameR, nodeCases, spineEq, readback⟩ :=
+        actual_build_prefix_head output leaf no33B n actualBound
+      let R := actualBuildPrefixFreeRemainder output leaf no33B n
+      let next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf :=
+        Eq.mp (congrArg (fun R : MixedFixedRootComposition.Blocks.FreeRemainder
+            (output.word.target leaf.1) => CoSpineOn R.data R.wf) sameR)
+          (actualBuildPrefixSpine output leaf no33B (n + 1))
+      let head := current.reindexSpine spineEq
+      let originalIntegral := fun F : ℝ≥0∞ →
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ =>
+        unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d p.epsilon
+          theta (fun obs => F obs.1 obs.2)
+      have headGood : head.Good p.epsilon originalIntegral Q
+          (actualBuildPrefixState output leaf no33B n d) :=
+        CPSAt.good_reindex spineEq current p.epsilon originalIntegral Q _ good
+      have prefixSupport : ∀ original, Q original ≠ 0 → ∀ atom,
+          actualBuildPrefixState output leaf no33B n d original ∈
+            (canonicalFamily R.wf atom).definition73RegularContactStateSet p.epsilon := by
+        intro original nonzero
+        exact actual_prefix_regular p output leaf no33B original (originalSupport original nonzero)
+          n (by omega)
+      rcases nodeCases with ⟨selection, step, nodeEq⟩ |
+        ⟨child, deletion, shape, nodeEq⟩ | ⟨site, kind, shape, nodeEq⟩
+      · subst node
+        let after := CPSAt.afterKept R selection step next p.epsilon head
+        have afterGood := CPSAt.afterKept_good R selection step next p.epsilon head
+          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood
+        refine ⟨after.undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
+        exact CPSAt.good_undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
+          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
+      · subst node
+        let after := CPSAt.afterSelectedO R deletion shape next p.epsilon head
+        have afterGood := CPSAt.afterSelectedO_good R deletion shape next p.epsilon head
+          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood prefixSupport
+        refine ⟨after.undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
+        exact CPSAt.good_undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
+          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
+      · subst node
+        let after := CPSAt.afterSelectedC R site kind shape next p.epsilon head
+        have afterGood := CPSAt.afterSelectedC_good R site kind shape next p.epsilon head
+          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood prefixSupport
+        refine ⟨after.undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
+        exact CPSAt.good_undoRemainderCast sameR
+          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
+          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
+
+/-- The SAME actual word's complete correlated state is read inside its
+actual prefix continuation. The complete lift is constructed by the real
+kept kernels and selected flux/restorations; no other kernel is selected.
+The joint assertion is restricted to the literal original support/cell and
+fixed-theta graph of the Covered PLUS source. -/
+theorem exists_covered_actual_prefix_joint_lift
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (n : ℕ)
+    (bound : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let S := actualBuildPrefixSpine output leaf no33B n
+    let Q := coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta
+    ∃ (tailChoices : Choices S.2) (tailTheta : Angles S.2 d)
+      (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞) →
+        ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+      (∀ F, unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+          p.epsilon theta (fun obs => F obs.1 obs.2) =
+        unweighted S.2 tailChoices R.full d p.epsilon tailTheta
+          (fun obs => lift F obs.1 obs.2)) ∧
+      (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence →
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞,
+        ∀ scalar state,
+          lift (fun b original => Q original *
+              H b (actualBuildPrefixState output leaf no33B n d original) original) scalar state =
+            lift (fun b original => Q original * H b state original) scalar state) ∧
+      (∀ scalar state, lift (fun _ _ => 0) scalar state = 0) ∧
+      (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞,
+        ∀ scalar state, lift (fun b original => Q original * H b original) scalar state ≠ 0 →
+        ∀ atom, state ∈
+          (canonicalFamily R.wf atom).definition73RegularContactStateSet p.epsilon) ∧
+      (∀ F G, (∀ b original, F b original ≤ G b original) →
+        ∀ scalar state, lift F scalar state ≤ lift G scalar state) ∧
+      (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
+        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) := by
+  let Q := coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+    schedule theta
+  have originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon := by
+    intro original nonzero
+    exact covered_graph_restored_nonzero_regular p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest original nonzero
+  obtain ⟨current, good⟩ := exists_actual_prefix_lift p output leaf no33B choices theta Q
+    originalSupport n bound
+  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul⟩
+  intro H scalar state nonzero
+  exact current.support good.zero Q (actualBuildPrefixState output leaf no33B n d) good.joint
+    (fun state => ∀ atom, state ∈
+      (canonicalFamily (actualBuildPrefixFreeRemainder output leaf no33B n).wf atom).definition73RegularContactStateSet
+        p.epsilon)
+    (fun original sourceNonzero => by
+      rcases bound with stepBound | zeroPrefix
+      · exact actual_prefix_regular p output leaf no33B original
+          (originalSupport original sourceNonzero) n stepBound
+      · subst n
+        rw [(actual_build_prefix_zero output leaf no33B).2 d original]
+        exact originalSupport original sourceNonzero) H scalar state nonzero
+
+/-- The original unweighted integral itself now consumes the actual prefix
+reader, while the SAME original state remains inside the lifted observable.
+This is the canonical joint transport needed before the primitive estimate
+(9.78), not an estimate or the full (9.75)/(9.81) rate. -/
+theorem covered_unweighted_actual_prefix_joint_integral
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (n : ℕ)
+    (bound : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let S := actualBuildPrefixSpine output leaf no33B n
+    let Q := coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta
+    ∃ (tailChoices : Choices S.2) (tailTheta : Angles S.2 d)
+      (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞) →
+        ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+      ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence →
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞,
+        unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d p.epsilon
+          theta (fun obs => Q obs.2 *
+            H obs.1 (actualBuildPrefixState output leaf no33B n d obs.2) obs.2) =
+          unweighted S.2 tailChoices R.full d p.epsilon tailTheta
+            (fun obs => lift (fun b original => Q original * H b obs.2 original) obs.1 obs.2) := by
+  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul⟩ :=
+    exists_covered_actual_prefix_joint_lift p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n bound
+  refine ⟨tailChoices, tailTheta, lift, ?_⟩
+  intro H
+  refine (factor (fun b original =>
+    coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta original * H b (actualBuildPrefixState output leaf no33B n d original)
+        original)).trans ?_
+  apply congrArg (unweighted (actualBuildPrefixSpine output leaf no33B n).2 tailChoices
+    (actualBuildPrefixFreeRemainder output leaf no33B n).full d p.epsilon tailTheta)
+  funext obs
+  exact joint H obs.1 obs.2
+/-- The SAME weighted actual word's complete correlated state is read inside its
+actual prefix continuation. The complete lift is constructed by the real
+kept kernels and selected flux/restorations; no other kernel is selected.
+The joint assertion is restricted to the literal original support/cell and
+fixed-theta graph of the Covered PLUS source. -/
+theorem exists_covered_weighted_actual_prefix_joint_lift
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (n : ℕ)
+    (bound : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let S := actualBuildPrefixSpine output leaf no33B n
+    let Q := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta beta
+    ∃ (tailChoices : Choices S.2) (tailTheta : Angles S.2 d)
+      (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞) →
+        ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+      (∀ F, unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+          p.epsilon theta (fun obs => F obs.1 obs.2) =
+        unweighted S.2 tailChoices R.full d p.epsilon tailTheta
+          (fun obs => lift F obs.1 obs.2)) ∧
+      (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence →
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞,
+        ∀ scalar state,
+          lift (fun b original => Q original *
+              H b (actualBuildPrefixState output leaf no33B n d original) original) scalar state =
+            lift (fun b original => Q original * H b state original) scalar state) ∧
+      (∀ scalar state, lift (fun _ _ => 0) scalar state = 0) ∧
+      (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞,
+        ∀ scalar state, lift (fun b original => Q original * H b original) scalar state ≠ 0 →
+        ∀ atom, state ∈
+          (canonicalFamily R.wf atom).definition73RegularContactStateSet p.epsilon) ∧
+      (∀ F G, (∀ b original, F b original ≤ G b original) →
+        ∀ scalar state, lift F scalar state ≤ lift G scalar state) ∧
+      (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
+        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) := by
+  let Q := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+    schedule theta beta
+  have originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon := by
+    intro original nonzero
+    exact covered_weighted_graph_restored_nonzero_regular p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest original nonzero
+  obtain ⟨current, good⟩ := exists_actual_prefix_lift p output leaf no33B choices theta Q
+    originalSupport n bound
+  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul⟩
+  intro H scalar state nonzero
+  exact current.support good.zero Q (actualBuildPrefixState output leaf no33B n d) good.joint
+    (fun state => ∀ atom, state ∈
+      (canonicalFamily (actualBuildPrefixFreeRemainder output leaf no33B n).wf atom).definition73RegularContactStateSet
+        p.epsilon)
+    (fun original sourceNonzero => by
+      rcases bound with stepBound | zeroPrefix
+      · exact actual_prefix_regular p output leaf no33B original
+          (originalSupport original sourceNonzero) n stepBound
+      · subst n
+        rw [(actual_build_prefix_zero output leaf no33B).2 d original]
+        exact originalSupport original sourceNonzero) H scalar state nonzero
+
+/-- The original weighted unweighted integral itself now consumes the actual prefix
+reader, while the SAME original state remains inside the lifted observable.
+This is the canonical joint transport needed before the primitive estimate
+(9.78), not an estimate or the full (9.75)/(9.81) rate. -/
+theorem covered_weighted_unweighted_actual_prefix_joint_integral
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (n : ℕ)
+    (bound : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let S := actualBuildPrefixSpine output leaf no33B n
+    let Q := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta beta
+    ∃ (tailChoices : Choices S.2) (tailTheta : Angles S.2 d)
+      (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞) →
+        ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+      ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence →
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞,
+        unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d p.epsilon
+          theta (fun obs => Q obs.2 *
+            H obs.1 (actualBuildPrefixState output leaf no33B n d obs.2) obs.2) =
+          unweighted S.2 tailChoices R.full d p.epsilon tailTheta
+            (fun obs => lift (fun b original => Q original * H b obs.2 original) obs.1 obs.2) := by
+  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul⟩ :=
+    exists_covered_weighted_actual_prefix_joint_lift p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n bound
+  refine ⟨tailChoices, tailTheta, lift, ?_⟩
+  intro H
+  refine (factor (fun b original =>
+    coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+      schedule theta beta original * H b (actualBuildPrefixState output leaf no33B n d original)
+        original)).trans ?_
+  apply congrArg (unweighted (actualBuildPrefixSpine output leaf no33B n).2 tailChoices
+    (actualBuildPrefixFreeRemainder output leaf no33B n).full d p.epsilon tailTheta)
+  funext obs
+  exact joint H obs.1 obs.2
+
+end
+end Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
