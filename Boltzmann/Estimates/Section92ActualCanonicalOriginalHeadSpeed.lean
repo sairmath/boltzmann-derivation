@@ -241,5 +241,24 @@ theorem actual_build_prefix_original_incoming_speed
       (ActualNativeFreeSpine.canonicalFamily trace.target_wellFormed) epsilon raw regular
       (R.atom site))
 
+/-- The actual canonical prefix reads the same target incoming speed, retaining
+its regular-contact qualification and the actual root-or-prefix guard. -/
+theorem actual_build_prefix_target_incoming_speed
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
+    (regular : ∀ atom, state ∈ (ActualNativeFreeSpine.canonicalFamily
+      (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet epsilon)
+    (n : ℕ) (guard : n = 0 ∨ n <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let read := actualBuildPrefixState output leaf no33B n d state
+    (∀ atom, read ∈
+      (ActualNativeFreeSpine.canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) ∧
+      ∀ atom, incomingSpeed (ActualNativeFreeSpine.canonicalFamily R.wf atom) read.1 =
+        incomingSpeed (ActualNativeFreeSpine.canonicalFamily
+          (output.word.trace leaf.1).target_wellFormed (R.atom atom)) state.1 :=
+  actual_prefix_incomingSpeed_target output leaf no33B state regular n guard
+
 end
 end Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
