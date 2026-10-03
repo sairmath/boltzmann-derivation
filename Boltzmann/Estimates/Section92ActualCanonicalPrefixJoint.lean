@@ -527,9 +527,9 @@ private theorem covered_weighted_graph_restored_nonzero_regular
               ‖(original.1 edge).2‖ ^ 2)) else 0)
     state measurableTest nonzero).1
 
-/-- A private continuation package for the actual prefix recursion. The
+/-- The literal continuation package for the actual prefix recursion. The
 lift carries the ORIGINAL whole observable, never a new kernel. -/
-private structure CPSAt {target : MoleculeData} (dimension : ℕ)
+structure CPSAt {target : MoleculeData} (dimension : ℕ)
     (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
     (S : CoSpineOn R.data R.wf) where
   choices : Choices S.2
@@ -537,13 +537,13 @@ private structure CPSAt {target : MoleculeData} (dimension : ℕ)
   lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) →
     ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence → ℝ≥0∞
 
-private def CPSAt.reindexSpine {target : MoleculeData} {dimension : ℕ}
+def CPSAt.reindexSpine {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S S' : CoSpineOn R.data R.wf}
     (same : S = S') : CPSAt dimension R S → CPSAt dimension R S' := by
   cases same
   exact id
 
-private def CPSAt.undoRemainderCast {target : MoleculeData} {dimension : ℕ}
+def CPSAt.undoRemainderCast {target : MoleculeData} {dimension : ℕ}
     {R' R : MixedFixedRootComposition.Blocks.FreeRemainder target} (same : R' = R)
     (S' : CoSpineOn R'.data R'.wf) :
     CPSAt dimension R
@@ -552,7 +552,7 @@ private def CPSAt.undoRemainderCast {target : MoleculeData} {dimension : ℕ}
   cases same
   exact id
 
-private def CPSAt.afterKept {target : MoleculeData} {dimension : ℕ}
+def CPSAt.afterKept {target : MoleculeData} {dimension : ℕ}
     (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
     (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
     (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
@@ -566,7 +566,7 @@ private def CPSAt.afterKept {target : MoleculeData} {dimension : ℕ}
         (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
       ∫⁻ parent, current.lift F scalar parent ∂step.kernel R.full dimension epsilon state
 
-private def CPSAt.afterSelectedO {target child : MoleculeData} {dimension : ℕ}
+def CPSAt.afterSelectedO {target child : MoleculeData} {dimension : ℕ}
     (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
     (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
       Finset.univ Finset.univ)
@@ -582,7 +582,7 @@ private def CPSAt.afterSelectedO {target child : MoleculeData} {dimension : ℕ}
     (flux deletion current.choices.1 state current.theta.1 * scalar)
     (restore deletion current.choices.1 epsilon state current.theta.1)
 
-private def CPSAt.afterSelectedC {target : MoleculeData} {dimension : ℕ}
+def CPSAt.afterSelectedC {target : MoleculeData} {dimension : ℕ}
     (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
     (kind : R.data.incidence.atomKind site = .C)
     (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
@@ -601,7 +601,7 @@ private def CPSAt.afterSelectedC {target : MoleculeData} {dimension : ℕ}
     (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
       epsilon state current.theta.1)
 
-private def CPSAt.JointMeasurable {target : MoleculeData} {dimension : ℕ}
+def CPSAt.JointMeasurable {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S) : Prop :=
   ∀ F : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞,
@@ -685,12 +685,12 @@ private theorem CPSAt.afterSelectedC_measurable {target : MoleculeData} {dimensi
     kind shape current.choices.1 epsilon).comp pairMeasurable
   exact (hcurrent F hF).comp ((fluxMeasurable.mul measurable_fst).prodMk restoreMeasurable)
 
-private def CPSAt.Zero {target : MoleculeData} {dimension : ℕ}
+def CPSAt.Zero {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S) : Prop :=
   ∀ scalar state, current.lift (fun _ _ => 0) scalar state = 0
 
-private def CPSAt.Joint {target : MoleculeData} {dimension : ℕ}
+def CPSAt.Joint {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S)
     (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
@@ -702,7 +702,8 @@ private def CPSAt.Joint {target : MoleculeData} {dimension : ℕ}
       current.lift (fun b original => Q original * H b (reader original) original) scalar state =
         current.lift (fun b original => Q original * H b state original) scalar state
 
-private theorem CPSAt.support {target : MoleculeData} {dimension : ℕ}
+/-- Nonzero lift support follows from this same current's zero and joint certificates. -/
+theorem CPSAt.support {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S) (zero : current.Zero)
     (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
@@ -895,7 +896,7 @@ private theorem CPSAt.afterSelectedC_joint {target : MoleculeData}
     (fun regular => selected_c_restore_reader R.data R.wf site R.full kind shape
       current.choices.1 epsilon state current.theta.1 regular)
 
-private structure CPSAt.Good {target : MoleculeData} {dimension : ℕ}
+structure CPSAt.Good {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S)
     (epsilon : ℝ)
@@ -1064,7 +1065,95 @@ private theorem CPSAt.afterSelectedC_good {target : MoleculeData}
   · intro a finiteA F scalar state
     exact good.finite_mul a finiteA F _ _
 
-private theorem exists_actual_prefix_lift
+/-- One step of this SAME prefix factory, with the actual node's
+kept or selected certificate. Only the existing after-operators are used;
+all branch witnesses come from this node's real classification. -/
+def CPSAt.afterActualNode {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (node : MixedFixedRootComposition.Blocks.PeelNode R.data R.wf)
+    (next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩)
+    (originalIntegral : (ℝ≥0∞ →
+      Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) → ℝ≥0∞)
+    (Q : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (reader : Definition73AllEdgeRealAssociatedVariables dimension target.incidence →
+      Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence)
+    (good : current.Good epsilon originalIntegral Q reader)
+    (nodeCases : ActualPrefixNodeCases R.data R.wf node)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, reader original ∈
+      (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) :
+    {after : CPSAt dimension (R.peel node.selection) next //
+      after.Good epsilon originalIntegral Q
+        (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf
+          node.selection dimension (reader original))} := by
+  classical
+  by_cases kept : ∃ (selection : Finset R.data.incidence.Atom)
+      (step : KeptStep R.data R.wf selection),
+      node = MixedFixedRootComposition.Blocks.PeelNode.ofKept selection step
+  · let selection := Classical.choose kept
+    let step : KeptStep R.data R.wf selection :=
+      Classical.choose (Classical.choose_spec kept)
+    have nodeEq : node = MixedFixedRootComposition.Blocks.PeelNode.ofKept selection step :=
+      Classical.choose_spec (Classical.choose_spec kept)
+    clear_value step
+    clear_value selection
+    subst node
+    exact ⟨current.afterKept R selection step next epsilon,
+      CPSAt.afterKept_good R selection step next epsilon current originalIntegral Q reader good⟩
+  · by_cases selectedO : ∃ (child : MoleculeData) (deletion : ODeletion R.data child)
+        (shape : (generalCutOutputData R.data R.wf
+          (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+            Finset.univ Finset.univ),
+        node = ⟨Finset.univ.erase deletion.site.atom,
+          fun free next => .normalSelect deletion shape free next⟩
+    · let child := Classical.choose selectedO
+      let deletion : ODeletion R.data child :=
+        Classical.choose (Classical.choose_spec selectedO)
+      have shape : (generalCutOutputData R.data R.wf
+          (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+            Finset.univ Finset.univ :=
+        Classical.choose (Classical.choose_spec (Classical.choose_spec selectedO))
+      have nodeEq : node = ⟨Finset.univ.erase deletion.site.atom,
+          fun free next => .normalSelect deletion shape free next⟩ :=
+        Classical.choose_spec (Classical.choose_spec (Classical.choose_spec selectedO))
+      clear_value deletion
+      clear_value child
+      subst node
+      exact ⟨current.afterSelectedO R deletion shape next epsilon,
+        CPSAt.afterSelectedO_good R deletion shape next epsilon current originalIntegral Q reader
+          good originalSupport⟩
+    · have selectedC : ∃ (site : R.data.incidence.Atom)
+          (kind : R.data.incidence.atomKind site = .C)
+          (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+            false).incidence.PieceIsThree Finset.univ Finset.univ),
+          node = ⟨Finset.univ.erase site,
+            fun free next => .collisionSelect R.wf site kind shape free next⟩ := by
+        rcases nodeCases with candidate | candidate | candidate
+        · exact False.elim (kept candidate)
+        · exact False.elim (selectedO candidate)
+        · exact candidate
+      let site := Classical.choose selectedC
+      have kind : R.data.incidence.atomKind site = .C :=
+        Classical.choose (Classical.choose_spec selectedC)
+      have shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+          false).incidence.PieceIsThree Finset.univ Finset.univ :=
+        Classical.choose (Classical.choose_spec (Classical.choose_spec selectedC))
+      have nodeEq : node = ⟨Finset.univ.erase site,
+          fun free next => .collisionSelect R.wf site kind shape free next⟩ :=
+        Classical.choose_spec (Classical.choose_spec (Classical.choose_spec selectedC))
+      clear_value site
+      subst node
+      exact ⟨current.afterSelectedC R site kind shape next epsilon,
+        CPSAt.afterSelectedC_good R site kind shape next epsilon current originalIntegral Q reader
+          good originalSupport⟩
+
+/-- The SAME actual prefix current with its original joint and measurable
+certificate, chosen recursively through the actual build. Numerical
+consumers use this value directly instead of choosing a new existential
+witness at each index. -/
+def actualPrefix
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
     (theta : Angles (wordSpine output leaf no33B).2 d)
@@ -1074,12 +1163,12 @@ private theorem exists_actual_prefix_lift
         p.epsilon) :
     ∀ n, n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
         (outputMolecule output.word leaf)).length ∨ n = 0 →
-      ∃ current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B n)
-          (actualBuildPrefixSpine output leaf no33B n),
-        current.Good p.epsilon
+      {current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B n)
+          (actualBuildPrefixSpine output leaf no33B n)
+        // current.Good p.epsilon
           (fun F => unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
             p.epsilon theta (fun obs => F obs.1 obs.2)) Q
-          (actualBuildPrefixState output leaf no33B n d)
+          (actualBuildPrefixState output leaf no33B n d)}
   | 0, _ => by
       let current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B 0)
           (actualBuildPrefixSpine output leaf no33B 0) :=
@@ -1101,10 +1190,18 @@ private theorem exists_actual_prefix_lift
       have actualBound : n + 1 <
           (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
             (outputMolecule output.word leaf)).length := bound.resolve_right (by omega)
-      obtain ⟨current, good⟩ := exists_actual_prefix_lift output leaf no33B choices theta Q
-        originalSupport n (Or.inl (by omega))
-      obtain ⟨node, sameR, nodeCases, spineEq, readback⟩ :=
-        actual_build_prefix_head output leaf no33B n actualBound
+      let previous := actualPrefix output leaf no33B choices theta Q originalSupport
+        n (Or.inl (by omega))
+      let current := previous.1
+      have good := previous.2
+      let exposed := actual_build_prefix_head output leaf no33B n actualBound
+      let node := Classical.choose exposed
+      let remainder := Classical.choose_spec exposed
+      let sameR := Classical.choose remainder
+      have facts := Classical.choose_spec remainder
+      have nodeCases := facts.1
+      have spineEq := facts.2.1
+      have readback := facts.2.2
       let R := actualBuildPrefixFreeRemainder output leaf no33B n
       let next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf :=
         Eq.mp (congrArg (fun R : MixedFixedRootComposition.Blocks.FreeRemainder
@@ -1124,35 +1221,34 @@ private theorem exists_actual_prefix_lift
         intro original nonzero
         exact actual_prefix_regular p output leaf no33B original (originalSupport original nonzero)
           n (by omega)
-      rcases nodeCases with ⟨selection, step, nodeEq⟩ |
-        ⟨child, deletion, shape, nodeEq⟩ | ⟨site, kind, shape, nodeEq⟩
-      · subst node
-        let after := CPSAt.afterKept R selection step next p.epsilon head
-        have afterGood := CPSAt.afterKept_good R selection step next p.epsilon head
-          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood
-        refine ⟨after.undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
-        exact CPSAt.good_undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
-          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
-      · subst node
-        let after := CPSAt.afterSelectedO R deletion shape next p.epsilon head
-        have afterGood := CPSAt.afterSelectedO_good R deletion shape next p.epsilon head
-          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood prefixSupport
-        refine ⟨after.undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
-        exact CPSAt.good_undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
-          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
-      · subst node
-        let after := CPSAt.afterSelectedC R site kind shape next p.epsilon head
-        have afterGood := CPSAt.afterSelectedC_good R site kind shape next p.epsilon head
-          originalIntegral Q (actualBuildPrefixState output leaf no33B n d) headGood prefixSupport
-        refine ⟨after.undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
-        exact CPSAt.good_undoRemainderCast sameR
-          (actualBuildPrefixSpine output leaf no33B (n + 1)) after p.epsilon originalIntegral Q
-          (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) afterGood
+      let after := CPSAt.afterActualNode R node next p.epsilon head originalIntegral Q
+        (actualBuildPrefixState output leaf no33B n d) headGood nodeCases prefixSupport
+      refine ⟨after.1.undoRemainderCast sameR
+        (actualBuildPrefixSpine output leaf no33B (n + 1)), ?_⟩
+      exact CPSAt.good_undoRemainderCast sameR
+        (actualBuildPrefixSpine output leaf no33B (n + 1)) after.1 p.epsilon originalIntegral Q
+        (actualBuildPrefixState output leaf no33B (n + 1) d) _ (readback d) after.2
+
+
+private theorem exists_actual_prefix_lift
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (Q : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞)
+    (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
+      (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet
+        p.epsilon) :
+    ∀ n, n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length ∨ n = 0 →
+      ∃ current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B n)
+          (actualBuildPrefixSpine output leaf no33B n),
+        current.Good p.epsilon
+          (fun F => unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+            p.epsilon theta (fun obs => F obs.1 obs.2)) Q
+          (actualBuildPrefixState output leaf no33B n d) := by
+  intro n bound
+  let packet := actualPrefix p output leaf no33B choices theta Q originalSupport n bound
+  exact ⟨packet.1, packet.2⟩
 
 /-- The SAME actual word's complete correlated state is read inside its
 actual prefix continuation. The complete lift is constructed by the real
