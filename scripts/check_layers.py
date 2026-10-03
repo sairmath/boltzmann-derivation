@@ -52,6 +52,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource": 8,
     "Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
     "Boltzmann.Estimates.Section14ActualFNativePaperStep": 8,
     "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
