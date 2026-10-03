@@ -2202,5 +2202,264 @@ theorem actual_c_three_sector_speed_gaussian_native_payment
       rw [cappedFunction H, speedFunction H] at payment
       exact payment
 
+open ActualODeletionPrefixClockBlock
+
+/-- The literal original Gaussian test after THIS kept atom is paid,
+restored through the same contact prefix and original leaf cell. -/
+def coveredGaussianAfterAtomRestoredTest
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq : ℝ)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (site : (output.word.target leaf.1).incidence.Atom) :
+    Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
+  restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
+    ((allEdgeCell output leaf).indicator fun original =>
+      Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianAfterAtomTest
+        p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv
+          ((output.word.trace leaf.1).retainedAtomEmbedding site) (0, original))
+
+private theorem restored_gaussian_unpaid_atom
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq : ℝ)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) :
+    coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+        orientations schedule theta beta Bq alpha Cv state *
+          ENNReal.ofReal (restoredOriginalAtomSpeed p output leaf site state) =
+      coveredGaussianAfterAtomRestoredTest p hd two f0 finite output leaf no33B choices
+        orientations schedule theta beta Bq alpha Cv site state := by
+  let Q := coveredSpeedGaussianGraphOriginalTest p hd two f0 finite output leaf no33B
+    choices orientations theta beta Bq alpha Cv
+  let speed := fun original : Definition73AllEdgeRealAssociatedVariables d
+      source.molecule.data.incidence =>
+    let pair := (input.presentations
+      ((output.word.trace leaf.1).retainedAtomEmbedding site)).incomingPhasePair original.1
+    1 + ‖pair.1.2 - pair.2.2‖
+  let A := (allEdgeCell output leaf).indicator fun original =>
+    Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianAfterAtomTest
+      p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv
+        ((output.word.trace leaf.1).retainedAtomEmbedding site) (0, original)
+  have originalPayment (original) : Q original * ENNReal.ofReal (speed original) =
+      A original := by
+    dsimp only [Q, coveredSpeedGaussianGraphOriginalTest, A]
+    by_cases cell : original ∈ allEdgeCell output leaf
+    · rw [Set.indicator_of_mem cell, Set.indicator_of_mem cell]
+      exact Section92ActualCoveredWordSpeedGaussian.actual_unselected_three_gaussian_source_speed_payment
+        p hd two f0 finite output leaf no33B i X site lookup atoms three unselected choices
+          orientations theta beta Bq alpha Cv (0, original)
+    · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell, zero_mul]
+  have qMeas : Measurable Q := by
+    exact ((Section92ActualCoveredWordSpeedGaussian.measurable_sector_tests
+      p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv
+        q ell before highest).2.comp (measurable_const.prodMk measurable_id)).indicator
+          (measurableSet_allEdgeCell output leaf)
+  have speedMeas : Measurable (fun original => ENNReal.ofReal (speed original)) := by
+    dsimp only [speed]
+    unfold RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair
+    fun_prop
+  have aMeas : Measurable A := by
+    have eq : A = fun original => Q original * ENNReal.ofReal (speed original) := by
+      funext original
+      exact (originalPayment original).symm
+    rw [eq]
+    exact qMeas.mul speedMeas
+  change restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon Q
+      state * ENNReal.ofReal (restoredOriginalAtomSpeed p output leaf site state) =
+    restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon A state
+  rw [restoredObservable_eq_indicator _ _ _ _ _ qMeas,
+    restoredObservable_eq_indicator _ _ _ _ _ aMeas]
+  by_cases contact : state ∈ prefixContactSupport (output.word.trace leaf.1)
+      input.presentations p.epsilon
+  · rw [Set.indicator_of_mem contact, Set.indicator_of_mem contact]
+    exact originalPayment (ActualODeletionContactReconstruction.prefixContactExpansion
+      (output.word.trace leaf.1) input.presentations p.epsilon state)
+  · rw [Set.indicator_of_notMem contact, Set.indicator_of_notMem contact, zero_mul]
+
+/-- The SAME native angular mass consumes exactly the actual head's
+original unpaid speed. The remaining original denominator, Gaussian,
+contact support, leaf cell and all witnesses stay in the same packet. -/
+theorem actual_c_three_sector_unpaid_speed_native_payment
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    let A := coveredGaussianAfterAtomRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv site
+    let V := |Real.log p.epsilon| ^ Cv
+    InitialGainGoodness.HasGainAt (inheritedGain output.word leaf) X.atoms ∨
+      ((∃ (old : (output.word.target leaf.1).incidence.Atom)
+          (q p e1 : (output.word.target leaf.1).incidence.Port),
+          GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i) old q ∧
+          X.IsFixedPort e1 ∧ X.IsFreePort p ∧
+          (output.word.target leaf.1).incidence.portAtom p = site ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+        ∃ p q : (output.word.target leaf.1).incidence.Port,
+          X.EndPairAt site p q ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ kindR : R.data.incidence.atomKind s = .C,
+          let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+          let F := R.peel (Finset.univ.erase s)
+          ∃ (shape : fixed.incidence.PieceIsThree Finset.univ Finset.univ)
+            (port : fixed.incidence.Port),
+            fixed.incidence.edgeForm (fixed.incidence.portEdge port) = .nonemptyEnd .fixed ∧
+            (∀ atom : fixed.incidence.Atom,
+              let p := nativePresentations R.data R.wf s R.full kindR shape
+                (ActualNativeFreeSpine.canonicalFamily R.wf) atom
+              (if fixed.incidence.portSide port = .bottom then p.bottomPortAtSlot 0
+                else p.topPortAtSlot 0) = port) ∧
+            ∃ external : Option (F.data.incidence.Atom × F.data.incidence.Port),
+              (∀ a p, external = some (a, p) →
+                F.data.incidence.portAtom p = a ∧
+                GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i)
+                  (F.atom a) (F.port p)) ∧
+              let event := framePortEvent R.data R.wf s port external
+                (farThreshold d p.epsilon) (nearThreshold d p.epsilon)
+              ∃ (tailChoices : Choices (actualComponentSpine output leaf no33B i).2)
+                (tailTheta : Angles (actualComponentSpine output leaf no33B i).2 d)
+                (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞) →
+                  ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞)
+                (originalEdge : fixed.incidence.Edge → source.molecule.data.incidence.Edge)
+                (geometry : ActualMixedNormalAngularPrefix.CGeometry R.data s)
+                (free : ActualProfileCutTree.CutTree
+                  (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+                  (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+                (next : CoSpine free),
+                actualComponentSpine output leaf no33B i =
+                  ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+                    CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ ∧
+                (output.word.trace leaf.1).retainedAtomEmbedding (R.atom s) ∈
+                  Finset.univ \ sourceSelectedAtoms output leaf no33B ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence →
+                    Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  ∀ scalar current,
+                    lift (fun b original => G original *
+                      H b (actualComponentState output leaf no33B i d original) original) scalar current =
+                    lift (fun b original => G original * H b current original) scalar current) ∧
+                (∀ F G, (∀ b original, F b original ≤ G b original) →
+                  ∀ scalar current, lift F scalar current ≤ lift G scalar current) ∧
+                (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar current,
+                  lift (fun b original => a * F b original) scalar current = a * lift F scalar current) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    R.data.incidence => event.indicator (fun current =>
+                      lift (fun b original => G original * H b original) obs.1 current) obs.2)) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+                      p.epsilon theta (fun obs => G obs.2 * H obs.1 obs.2) =
+                    unweighted (actualComponentSpine output leaf no33B i).2 tailChoices R.full d
+                      p.epsilon tailTheta (fun obs => event.indicator (fun current =>
+                        lift (fun b original => G original * H b original) obs.1 current) obs.2)) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  ∀ scalar : ℝ≥0∞,
+                    canonicalPrimitiveRestriction R.data R.wf s R.full kindR shape geometry
+                      port external p.epsilon (farThreshold d p.epsilon) (nearThreshold d p.epsilon)
+                      (fun current => lift (fun b original => G original * H b original)
+                        scalar current)
+                      (ENNReal.ofReal (definition73AssociatedEpsilonFactor d fixed.incidence p.epsilon))) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  ∀ scalar : ℝ≥0∞,
+                    canonicalCopiedPhaseSource R.data R.wf s R.full kindR shape geometry
+                      p.epsilon input.tau
+                      (fun edge => latticePosition
+                        (alpha (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+                          (source.molecule.data.incidence.lineOfEdge (originalEdge edge)))))
+                      (fun edge => ActualOriginalClockHorizon.originalLineTubeRadius d
+                        source.molecule.data source.molecule.wellFormed.linePathWellFormed input.tau V
+                          (source.molecule.data.incidence.lineOfEdge (originalEdge edge))) V
+                      (fun current => lift (fun b original => G original * H b original)
+                        scalar current)) ∧
+                ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  ∀ (scalar : ℝ≥0∞)
+                    (freeState : Definition73AllEdgeRealAssociatedVariables d F.data.incidence),
+                    canonicalCopiedPrimitiveSpeedPayment R.data R.wf s R.full kindR shape geometry
+                      p.epsilon freeState
+                      (fun current => lift (fun b original => G original * H b original) scalar current)
+                      (fun current => lift (fun b original => A original * H b original)
+                        scalar current) := by
+  intro G A V
+  have paid (state) : G state * ENNReal.ofReal
+      (restoredOriginalAtomSpeed p output leaf site state) = A state :=
+    restored_gaussian_unpaid_atom p hd two f0 finite output leaf no33B i X site lookup
+      atoms three unselected choices orientations schedule theta beta Bq alpha Cv q ell
+        before highest state
+  have density (H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+      (output.word.target leaf.1).incidence → ℝ≥0∞) :
+      (fun b original => G original * (H b original * ENNReal.ofReal
+        (restoredOriginalAtomSpeed p output leaf site original))) =
+      (fun b original => A original * H b original) := by
+    funext b original
+    rw [mul_comm (H b original), ← mul_assoc, paid original]
+  rcases actual_c_three_sector_speed_gaussian_native_payment p hd two f0 finite output
+    leaf no33B i X site lookup atoms three kind unselected choices orientations schedule
+      theta tau_same beta betaPositive q ell before highest T horizon Bq BqNonnegative
+        solutionBound alpha Cv with marked | linked | native
+  · exact Or.inl marked
+  · exact Or.inr (Or.inl linked)
+  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
+      ownsExternal, tailChoices, tailTheta, lift, originalEdge, geometry, free, next,
+      actualHead, remainingAtom, joint, monotoneLift, finiteMul, measurableLift, sameJ,
+      primitive, phaseSource, angularPayment⟩
+    refine Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
+      ownsExternal, tailChoices, tailTheta, lift, originalEdge, geometry, free, next,
+      actualHead, remainingAtom, joint, monotoneLift, finiteMul, measurableLift, sameJ,
+      primitive, phaseSource, ?_⟩)
+    intro H hH scalar freeState
+    have payment := angularPayment H hH scalar freeState
+    rw [density H] at payment
+    exact payment
+
 end
 end Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent

@@ -1253,6 +1253,65 @@ private theorem measurable_speed_gaussian_original_test
   exact (paid.comp (measurable_const.prodMk measurable_id)).indicator
     (measurableSet_allEdgeCell output leaf)
 
+/-- THIS restored Gaussian source controls the actual build prefix with
+the unchanged beta/10 coefficient. The original contact/cell masks supply
+the readback; no arbitrary restored support or finite CPS is assumed. -/
+theorem covered_speed_gaussian_actual_prefix_bound
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq : ℝ)
+    (nonnegative : 0 ≤ beta)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (n : ℕ) (guard : n = 0 ∨ n <
+      (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let read := actualBuildPrefixState output leaf no33B n d state
+    let original := ActualODeletionContactReconstruction.prefixContactExpansion
+      (output.word.trace leaf.1) input.presentations p.epsilon state
+    coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+        orientations schedule theta beta Bq alpha Cv state ≤
+      (ENNReal.ofReal (source.gain.factor d p.epsilon *
+          (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
+        ENNReal.ofReal (Real.exp (-(beta / 40) *
+          ∑ edge ∈ source.molecule.data.incidence.endEdges, ‖(original.1 edge).2‖ ^ 2)) *
+        ENNReal.ofReal (Real.exp (-(beta / 10) *
+          ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(read.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (∏ atom ∈ Finset.univ \ sourceSelectedAtoms output leaf no33B,
+          (1 + ‖((input.presentations atom).incomingPhasePair original.1).1.2 -
+            ((input.presentations atom).incomingPhasePair original.1).2.2‖)) := by
+  intro R read original
+  have paidMeas := measurable_speed_gaussian_original_test p hd two f0 finite output leaf
+    no33B choices orientations theta beta Bq alpha Cv q ell before highest
+  unfold coveredSpeedGaussianGraphRestoredTest
+  rw [restoredObservable_eq_indicator _ schedule input.presentations p.epsilon _ paidMeas]
+  by_cases support : state ∈ prefixContactSupport (output.word.trace leaf.1)
+      input.presentations p.epsilon
+  · rw [Set.indicator_of_mem support]
+    unfold coveredSpeedGaussianGraphOriginalTest
+    by_cases cell : original ∈ allEdgeCell output leaf
+    · change (allEdgeCell output leaf).indicator _ original ≤ _
+      rw [Set.indicator_of_mem cell]
+      have bound := Section92ActualCoveredWordSpeedGaussian.actual_sector_gaussian_prefix_bound
+        p hd two f0 finite output leaf no33B choices orientations theta beta Bq nonnegative
+          alpha Cv n guard (0, original)
+      have recover := ActualODeletionContactReconstruction.stateTransport_prefixContactExpansion
+        (output.word.trace leaf.1) input.presentations p.epsilon state
+      dsimp only [original] at bound
+      rw [recover] at bound
+      exact bound
+    · change (allEdgeCell output leaf).indicator _ original ≤ _
+      rw [Set.indicator_of_notMem cell]
+      exact bot_le
+  · rw [Set.indicator_of_notMem support]
+    exact bot_le
+
 private theorem speed_gaussian_original_zero_of_weighted_zero
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
