@@ -409,6 +409,90 @@ private def CPSAt.afterSelectedC {target : MoleculeData} {dimension : ℕ}
     (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
       epsilon state current.theta.1)
 
+private def CPSAt.JointMeasurable {target : MoleculeData} {dimension : ℕ}
+    {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R S) : Prop :=
+  ∀ F : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞,
+    Measurable (fun obs : ℝ≥0∞ ×
+        Definition73AllEdgeRealAssociatedVariables dimension target.incidence => F obs.1 obs.2) →
+      Measurable (fun obs : ℝ≥0∞ ×
+        Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+          current.lift F obs.1 obs.2)
+
+private theorem CPSAt.afterKept_measurable {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom) (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (hcurrent : current.JointMeasurable) :
+    (current.afterKept R selection step next epsilon).JointMeasurable := by
+  intro F hF
+  let X := Definition73AllEdgeRealAssociatedVariables dimension
+    (generalCutOutputData R.data R.wf selection true).incidence
+  let Y := Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence
+  let K : Kernel X Y := step.kernel R.full dimension epsilon
+  let lifted : Kernel (ℝ≥0∞ × X) Y := K.comap Prod.snd measurable_snd
+  letI : IsSFiniteKernel lifted := by
+    dsimp only [lifted, K]
+    infer_instance
+  have hBody : Measurable (fun point : (ℝ≥0∞ × X) × Y =>
+      current.lift F point.1.1 point.2) :=
+    (hcurrent F hF).comp (measurable_fst.fst.prodMk measurable_snd)
+  have integral : Measurable (fun obs : ℝ≥0∞ × X =>
+      ∫⁻ parent, current.lift F obs.1 parent ∂K obs.2) := by
+    simpa only [lifted, Kernel.comap_apply] using
+      (hBody.lintegral_kernel_prod_right' (κ := lifted))
+  change Measurable (fun obs : ℝ≥0∞ × X =>
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      ∫⁻ parent, current.lift F obs.1 parent ∂K obs.2)
+  exact measurable_const.mul integral
+
+private theorem CPSAt.afterSelectedO_measurable {target child : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (hcurrent : current.JointMeasurable) :
+    (current.afterSelectedO R deletion shape next epsilon).JointMeasurable := by
+  intro F hF
+  let X := Definition73AllEdgeRealAssociatedVariables dimension
+    (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom) true).incidence
+  have pairMeasurable : Measurable (fun obs : ℝ≥0∞ × X => (obs.2, current.theta.1)) :=
+    measurable_snd.prodMk measurable_const
+  have fluxMeasurable := (measurable_flux deletion current.choices.1).comp pairMeasurable
+  have restoreMeasurable :=
+    (measurable_restore deletion current.choices.1 epsilon).comp pairMeasurable
+  exact (hcurrent F hF).comp ((fluxMeasurable.mul measurable_fst).prodMk restoreMeasurable)
+
+private theorem CPSAt.afterSelectedC_measurable {target : MoleculeData} {dimension : ℕ}
+    (R : MixedFixedRootComposition.Blocks.FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf) (epsilon : ℝ)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (hcurrent : current.JointMeasurable) :
+    (current.afterSelectedC R site kind shape next epsilon).JointMeasurable := by
+  intro F hF
+  let X := Definition73AllEdgeRealAssociatedVariables dimension
+    (generalCutOutputData R.data R.wf (Finset.univ.erase site) true).incidence
+  have pairMeasurable : Measurable (fun obs : ℝ≥0∞ × X => (obs.2, current.theta.1)) :=
+    measurable_snd.prodMk measurable_const
+  have fluxMeasurable := (ActualNormalCStepAngular.measurable_flux R.data R.wf site R.full kind
+    shape current.choices.1).comp pairMeasurable
+  have restoreMeasurable := (ActualNormalCStepAngular.measurable_restore R.data R.wf site R.full
+    kind shape current.choices.1 epsilon).comp pairMeasurable
+  exact (hcurrent F hF).comp ((fluxMeasurable.mul measurable_fst).prodMk restoreMeasurable)
+
 private def CPSAt.Zero {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S : CoSpineOn R.data R.wf}
     (current : CPSAt dimension R S) : Prop :=
@@ -638,6 +722,7 @@ private structure CPSAt.Good {target : MoleculeData} {dimension : ℕ}
   finite_mul : ∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
     current.lift (fun b original => a * F b original) scalar state =
       a * current.lift F scalar state
+  joint_measurable : current.JointMeasurable
 
 private theorem CPSAt.good_reindex {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S S' : CoSpineOn R.data R.wf}
@@ -691,7 +776,8 @@ private theorem CPSAt.afterKept_good {target : MoleculeData} {dimension : ℕ}
       (fun original => ActualNativeKeptFreeReadback.freeReader R.data R.wf selection dimension
         (reader original)) := by
   refine ⟨CPSAt.afterKept_zero R selection step next epsilon current good.zero,
-    CPSAt.afterKept_joint R selection step next epsilon current Q reader good.joint, ?_, ?_, ?_⟩
+    CPSAt.afterKept_joint R selection step next epsilon current Q reader good.joint, ?_, ?_, ?_,
+    CPSAt.afterKept_measurable R selection step next epsilon current good.joint_measurable⟩
   · intro F
     exact (good.factor F).trans rfl
   · intro F G dominated scalar state
@@ -745,7 +831,8 @@ private theorem CPSAt.afterSelectedO_good {target child : MoleculeData} {dimensi
         (Finset.univ.erase deletion.site.atom) dimension (reader original)) := by
   refine ⟨CPSAt.afterSelectedO_zero R deletion shape next epsilon current good.zero,
     CPSAt.afterSelectedO_joint R deletion shape next epsilon current good.zero Q reader
-      good.joint originalSupport, ?_, ?_, ?_⟩
+      good.joint originalSupport, ?_, ?_, ?_,
+    CPSAt.afterSelectedO_measurable R deletion shape next epsilon current good.joint_measurable⟩
   · intro F
     exact (good.factor F).trans rfl
   · intro F G dominated scalar state
@@ -776,7 +863,8 @@ private theorem CPSAt.afterSelectedC_good {target : MoleculeData}
         (Finset.univ.erase site) d (reader original)) := by
   refine ⟨CPSAt.afterSelectedC_zero R site kind shape next epsilon current good.zero,
     CPSAt.afterSelectedC_joint R site kind shape next epsilon current good.zero Q reader
-      good.joint originalSupport, ?_, ?_, ?_⟩
+      good.joint originalSupport, ?_, ?_, ?_,
+    CPSAt.afterSelectedC_measurable R site kind shape next epsilon current good.joint_measurable⟩
   · intro F
     exact (good.factor F).trans rfl
   · intro F G dominated scalar state
@@ -804,7 +892,7 @@ private theorem exists_actual_prefix_lift
       let current : CPSAt d (actualBuildPrefixFreeRemainder output leaf no33B 0)
           (actualBuildPrefixSpine output leaf no33B 0) :=
         ⟨choices, theta, fun F scalar state => F scalar state⟩
-      refine ⟨current, ⟨?_, ?_, ?_, ?_, ?_⟩⟩
+      refine ⟨current, ⟨?_, ?_, ?_, ?_, ?_, ?_⟩⟩
       · intro scalar state
         rfl
       · intro H scalar state
@@ -815,6 +903,8 @@ private theorem exists_actual_prefix_lift
         exact dominated scalar state
       · intro a finiteA F scalar state
         rfl
+      · intro F hF
+        exact hF
   | n + 1, bound => by
       have actualBound : n + 1 <
           (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
@@ -916,7 +1006,13 @@ theorem exists_covered_actual_prefix_joint_lift
       (∀ F G, (∀ b original, F b original ≤ G b original) →
         ∀ scalar state, lift F scalar state ≤ lift G scalar state) ∧
       (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
-        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) := by
+        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) ∧
+      (∀ F : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞,
+        Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            (output.word.target leaf.1).incidence => F obs.1 obs.2) →
+          Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            R.data.incidence => lift F obs.1 obs.2)) := by
   let Q := coveredGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
     schedule theta
   have originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
@@ -927,7 +1023,8 @@ theorem exists_covered_actual_prefix_joint_lift
       orientations schedule theta beta q ell before highest original nonzero
   obtain ⟨current, good⟩ := exists_actual_prefix_lift p output leaf no33B choices theta Q
     originalSupport n bound
-  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul⟩
+  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul,
+    good.joint_measurable⟩
   intro H scalar state nonzero
   exact current.support good.zero Q (actualBuildPrefixState output leaf no33B n d) good.joint
     (fun state => ∀ atom, state ∈
@@ -972,7 +1069,7 @@ theorem covered_unweighted_actual_prefix_joint_integral
             H obs.1 (actualBuildPrefixState output leaf no33B n d obs.2) obs.2) =
           unweighted S.2 tailChoices R.full d p.epsilon tailTheta
             (fun obs => lift (fun b original => Q original * H b obs.2 original) obs.1 obs.2) := by
-  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul⟩ :=
+  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul, _measurable⟩ :=
     exists_covered_actual_prefix_joint_lift p hd two f0 finite output leaf no33B choices
       orientations schedule theta beta q ell before highest n bound
   refine ⟨tailChoices, tailTheta, lift, ?_⟩
@@ -1029,7 +1126,13 @@ theorem exists_covered_weighted_actual_prefix_joint_lift
       (∀ F G, (∀ b original, F b original ≤ G b original) →
         ∀ scalar state, lift F scalar state ≤ lift G scalar state) ∧
       (∀ a : ℝ≥0∞, a ≠ ⊤ → ∀ F scalar state,
-        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) := by
+        lift (fun b original => a * F b original) scalar state = a * lift F scalar state) ∧
+      (∀ F : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+          (output.word.target leaf.1).incidence → ℝ≥0∞,
+        Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            (output.word.target leaf.1).incidence => F obs.1 obs.2) →
+          Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            R.data.incidence => lift F obs.1 obs.2)) := by
   let Q := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
     schedule theta beta
   have originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
@@ -1040,7 +1143,8 @@ theorem exists_covered_weighted_actual_prefix_joint_lift
       orientations schedule theta beta q ell before highest original nonzero
   obtain ⟨current, good⟩ := exists_actual_prefix_lift p output leaf no33B choices theta Q
     originalSupport n bound
-  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul⟩
+  refine ⟨current.choices, current.theta, current.lift, good.factor, good.joint, good.zero, ?_, good.mono, good.finite_mul,
+    good.joint_measurable⟩
   intro H scalar state nonzero
   exact current.support good.zero Q (actualBuildPrefixState output leaf no33B n d) good.joint
     (fun state => ∀ atom, state ∈
@@ -1085,7 +1189,7 @@ theorem covered_weighted_unweighted_actual_prefix_joint_integral
             H obs.1 (actualBuildPrefixState output leaf no33B n d obs.2) obs.2) =
           unweighted S.2 tailChoices R.full d p.epsilon tailTheta
             (fun obs => lift (fun b original => Q original * H b obs.2 original) obs.1 obs.2) := by
-  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul⟩ :=
+  obtain ⟨tailChoices, tailTheta, lift, factor, joint, _zero, _support, _mono, _finiteMul, _measurable⟩ :=
     exists_covered_weighted_actual_prefix_joint_lift p hd two f0 finite output leaf no33B choices
       orientations schedule theta beta q ell before highest n bound
   refine ⟨tailChoices, tailTheta, lift, ?_⟩
