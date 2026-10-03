@@ -1,0 +1,751 @@
+import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
+import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+
+/-!
+# Actual free-build frames for original C-three readback
+
+Every frame below is obtained by reading the actual reversed build from
+its own Output and leaf. Advance uses its literal peelNode and free output;
+it does not choose another native kernel. The original component index,
+chronological earlier atoms and original ports remain attached to that run.
+The required canonical fixed-port and same-tree phase consumers are built
+on these literal frames; other component types keep their own dispatch.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+
+open Classical Boltzmann.Molecule
+open HardSphere.Proposition97Qualified
+open RawIncidence RawIncidence.CutComponent RawIncidence.OperationTree
+open MixedFixedRootComposition MixedFixedRootComposition.Blocks
+open MixedFixedRootComposition.Reorder.Word
+open MoleculeData.GeneralCutComponents ActualProfileCutTree
+open MoleculeData.GeneralCutOutputCarriers GeneralCutOutputRegular ActualNormalCNativeState
+open MoleculeData.GeneralCutData ActualProfileCutTree.P818
+open MoleculeData.GeneralCutOutputFactors
+open RawIncidence.OvSegment.GeneralCutPhaseReader
+open RawIncidence.OvSegment.GeneralCutOriginalFactors
+open RawIncidence.OvSegment.GeneralCutRegularContactSupport
+
+noncomputable section
+
+private structure BuildFrame (target : MoleculeData) where
+  remainder : FreeRemainder target
+  reversed : List (Block target.incidence)
+  valid : RevValid ∅ reversed
+  image : ∀ x, x ∈ atomsOf reversed ↔ x ∈ Set.range remainder.atom
+  complete : PortsComplete remainder
+
+private def BuildFrame.advance {target : MoleculeData} (wf : target.WellFormed) :
+    BuildFrame target → BuildFrame target
+  | ⟨R, B :: B' :: rest, valid, image, complete⟩ =>
+      let node := peelNode wf R B (∅ ∪ atomsOf (B' :: rest))
+        valid.1 valid.2.1 (image_head image)
+      ⟨R.peel node.selection, B' :: rest, valid.2.2,
+        image_next wf R B (B' :: rest) valid.1 valid.2.1 image,
+        complete.peel node.selection⟩
+  | frame => frame
+
+private def BuildFrame.walk {target : MoleculeData} (wf : target.WellFormed) :
+    ℕ → BuildFrame target → BuildFrame target
+  | 0, frame => frame
+  | n + 1, frame => walk wf n (frame.advance wf)
+
+private theorem BuildFrame.walk_drop {target : MoleculeData} (wf : target.WellFormed) :
+    ∀ (n : ℕ) (frame : BuildFrame target), n < frame.reversed.length →
+      (frame.walk wf n).reversed = frame.reversed.drop n
+  | 0, _, _ => rfl
+  | n + 1, ⟨_, [], _, _, _⟩, bound => by simp only [List.length_nil] at bound; omega
+  | n + 1, ⟨_, [B], _, _, _⟩, bound => by
+      simp only [List.length_cons, List.length_nil] at bound; omega
+  | n + 1, ⟨R, B :: B' :: rest, valid, image, complete⟩, bound => by
+      let frame : BuildFrame target := ⟨R, B :: B' :: rest, valid, image, complete⟩
+      change ((frame.advance wf).walk wf n).reversed = (B' :: rest).drop n
+      exact BuildFrame.walk_drop wf n (frame.advance wf) (by
+        change n < (B' :: rest).length
+        simp only [List.length_cons] at bound ⊢
+        omega)
+
+private def initialFrame {source : InitialGainMolecule} {family : Family} {d : ℕ}
+    {epsilon : ℝ} {constants : Constants}
+    {input : QualifiedSourceInput source family d epsilon}
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) : BuildFrame (output.word.target leaf.1) :=
+  let target := output.word.target leaf.1
+  let wf := (output.word.trace leaf.1).target_wellFormed
+  let full := targetFull output leaf
+  let chronology := chronoValid_refinePlan_run wf.linePathWellFormed wf.parentAcyclic
+    (target.incidence.isRegular_of_isFull full) (normalThreeSelect output leaf)
+    leaf.2 Set.univ (output.legal leaf) (output_shapes output leaf (no33B leaf))
+  ⟨FreeRemainder.root target wf full,
+    (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).reverse,
+    revValid_reverse_of_chronoValid ∅ _ chronology.1,
+    image_root wf full chronology.2, portsComplete_root wf full⟩
+
+private def BuildFrame.spine {target : MoleculeData} (wf : target.WellFormed)
+    (frame : BuildFrame target) : CoSpineOn frame.remainder.data frame.remainder.wf :=
+  build wf frame.remainder frame.reversed frame.valid frame.image
+
+private theorem initialFrame_spine {source : InitialGainMolecule} {family : Family} {d : ℕ}
+    {epsilon : ℝ} {constants : Constants}
+    {input : QualifiedSourceInput source family d epsilon}
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    (initialFrame output leaf no33B).spine (output.word.trace leaf.1).target_wellFormed =
+      wordSpine output leaf no33B := rfl
+
+private def BuildFrame.advanceState {target : MoleculeData} (wf : target.WellFormed) :
+    (frame : BuildFrame target) → (dimension : ℕ) →
+    Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence →
+    Definition73AllEdgeRealAssociatedVariables dimension (frame.advance wf).remainder.data.incidence
+  | ⟨_, [], _, _, _⟩, _, state => state
+  | ⟨_, [_], _, _, _⟩, _, state => state
+  | ⟨R, B :: B' :: rest, valid, image, _⟩, dimension, state =>
+      ActualNativeKeptFreeReadback.freeReader R.data R.wf
+        (peelNode wf R B (∅ ∪ atomsOf (B' :: rest)) valid.1 valid.2.1
+          (image_head image)).selection dimension state
+
+private def BuildFrame.walkState {target : MoleculeData} (wf : target.WellFormed)
+    (dimension : ℕ) : (n : ℕ) → (frame : BuildFrame target) →
+    Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence →
+    Definition73AllEdgeRealAssociatedVariables dimension (frame.walk wf n).remainder.data.incidence
+  | 0, _, state => state
+  | n + 1, frame, state => walkState wf dimension n (frame.advance wf)
+      (frame.advanceState wf dimension state)
+
+private theorem cut_reader_port_phase (target : MoleculeData) (wf : target.WellFormed)
+    (selection : Finset target.incidence.Atom) (side : Bool) (dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension target.incidence)
+    (threshold : ℝ)
+    (regular : ∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily wf atom).definition73RegularContactStateSet threshold)
+    (p : (generalCutOutputData target wf selection side).incidence.Port) :
+    (generalCutOutputState target wf selection side
+      (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state)).1
+        ((generalCutOutputData target wf selection side).incidence.portEdge p) =
+      state.1 (target.incidence.portEdge
+        (generalCutOutputPortEquiv target wf selection side p).val) := by
+  let restriction := generalCutOutputRealization target wf selection side
+  have mapped := restriction.portEdge_map (restriction.portEquiv.symm p)
+  have edgeRead := congrArg (fun edge => (restriction.edgeEquiv.symm edge).val) mapped
+  simp only [Equiv.symm_apply_apply, Equiv.apply_symm_apply] at edgeRead
+  change (generalCutOutputEdgeEquiv target wf selection side
+    ((generalCutOutputData target wf selection side).incidence.portEdge p)).val =
+      (generalCutData target wf selection).incidence.portEdge
+        (generalCutOutputPortEquiv target wf selection side p).val at edgeRead
+  rw [generalCutOutputState_phase, edgeRead]
+  exact generalCutPhaseReader_port wf.linePathWellFormed wf.parentAcyclic selection dimension
+    state.1 (originalAffectedBondDiagonal_of_regularContact wf.linePathWellFormed selection dimension
+      (ActualNativeFreeSpine.canonicalFamily wf) threshold state regular) _
+
+private theorem BuildFrame.advanceState_facts {target : MoleculeData} (wf : target.WellFormed)
+    (frame : BuildFrame target) (dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence)
+    (original : Definition73AllEdgeRealAssociatedVariables dimension target.incidence)
+    (threshold : ℝ)
+    (regular : ∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily frame.remainder.wf atom).definition73RegularContactStateSet
+        threshold)
+    (portReads : ∀ p, state.1 (frame.remainder.data.incidence.portEdge p) =
+      original.1 (target.incidence.portEdge (frame.remainder.port p)))
+    (timeReads : ∀ a, state.2 a = original.2 (frame.remainder.atom a)) :
+    (∀ atom, frame.advanceState wf dimension state ∈
+      (ActualNativeFreeSpine.canonicalFamily (frame.advance wf).remainder.wf atom).definition73RegularContactStateSet threshold) ∧
+      (∀ p, (frame.advanceState wf dimension state).1
+          ((frame.advance wf).remainder.data.incidence.portEdge p) =
+        original.1 (target.incidence.portEdge ((frame.advance wf).remainder.port p))) ∧
+      ∀ a, (frame.advanceState wf dimension state).2 a =
+        original.2 ((frame.advance wf).remainder.atom a) := by
+  cases frame with
+  | mk R rev valid image complete =>
+      cases rev with
+      | nil => exact ⟨regular, portReads, timeReads⟩
+      | cons B tail =>
+          cases tail with
+          | nil => exact ⟨regular, portReads, timeReads⟩
+          | cons B' rest =>
+              simp only [BuildFrame.advanceState, BuildFrame.advance]
+              refine ⟨ActualRawTerminalFreeDescent.freeReader_regularContact _ _ _ dimension threshold
+                state (ActualNativeFreeSpine.canonicalFamily R.wf) _ regular, ?_, ?_⟩
+              · intro p
+                exact (cut_reader_port_phase _ _ _ true _ state threshold regular p).trans (portReads _)
+              · intro a
+                exact timeReads (outputAtomEmbedding R.data R.wf _ true a)
+
+private theorem BuildFrame.walkState_facts {target : MoleculeData} (wf : target.WellFormed)
+    (dimension : ℕ) (original : Definition73AllEdgeRealAssociatedVariables dimension target.incidence)
+    (threshold : ℝ) : ∀ (n : ℕ) (frame : BuildFrame target)
+      (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence),
+    (∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily frame.remainder.wf atom).definition73RegularContactStateSet
+        threshold) →
+    (∀ p, state.1 (frame.remainder.data.incidence.portEdge p) =
+      original.1 (target.incidence.portEdge (frame.remainder.port p))) →
+    (∀ a, state.2 a = original.2 (frame.remainder.atom a)) →
+    (∀ atom, frame.walkState wf dimension n state ∈
+      (ActualNativeFreeSpine.canonicalFamily (frame.walk wf n).remainder.wf atom).definition73RegularContactStateSet threshold) ∧
+      (∀ p, (frame.walkState wf dimension n state).1
+          ((frame.walk wf n).remainder.data.incidence.portEdge p) =
+        original.1 (target.incidence.portEdge ((frame.walk wf n).remainder.port p))) ∧
+      ∀ a, (frame.walkState wf dimension n state).2 a =
+        original.2 ((frame.walk wf n).remainder.atom a)
+  | 0, _, _, regular, portReads, timeReads => ⟨regular, portReads, timeReads⟩
+  | n + 1, frame, state, regular, portReads, timeReads => by
+      obtain ⟨advancedRegular, advancedPorts, advancedTimes⟩ :=
+        frame.advanceState_facts wf dimension state original threshold regular portReads timeReads
+      exact BuildFrame.walkState_facts wf dimension original threshold n (frame.advance wf)
+        (frame.advanceState wf dimension state) advancedRegular advancedPorts advancedTimes
+
+private theorem refinePlanFrom_append {M : RawIncidence} (select : ℕ → Bool) :
+    ∀ (i : ℕ) (left right : M.CutMolecule),
+      refinePlanFrom select i (left ++ right) = refinePlanFrom select i left ++
+        refinePlanFrom select (i + left.length) right
+  | _, [], _ => by simp only [List.nil_append, List.length_nil, Nat.add_zero,
+      refinePlanFrom]
+  | i, X :: left, right => by
+      simp only [List.cons_append, refinePlanFrom]
+      rw [refinePlanFrom_append select (i + 1) left right, List.append_assoc]
+      have index : i + 1 + left.length = i + (X :: left).length := by
+        simp only [List.length_cons]
+        omega
+      rw [index]
+
+private theorem not_two_of_three {M : RawIncidence} {X : M.CutComponent}
+    (three : X.IsThree) : ¬ X.IsTwo := by
+  intro two
+  obtain ⟨n, atomsN, degree⟩ := three
+  obtain ⟨m, atomsM, twoAt⟩ := two
+  have same : m = n := by
+    have member : m ∈ X.atoms := by rw [atomsM]; simp
+    rw [atomsN] at member
+    exact Finset.mem_singleton.mp member
+  subst same
+  have := twoAt.1
+  omega
+
+private theorem three_reverse_split {M : RawIncidence} (select : ℕ → Bool)
+    (mol : M.CutMolecule) (i : ℕ) (X : M.CutComponent) (site : M.Atom)
+    (lookup : mol[i]? = some X) (atoms : X.atoms = {site}) (three : X.IsThree) :
+    (refinePlan select mol).reverse =
+      (refinePlanFrom select (i + 1) (mol.drop (i + 1))).reverse ++
+        (⟨{site}, .three, select i, i⟩ : Block M) ::
+          (refinePlanFrom select 0 (mol.take i)).reverse := by
+  have takeLength : (mol.take i).length = i := by
+    rw [List.length_take, Nat.min_eq_left]
+    exact Nat.le_of_lt (List.getElem?_eq_some_iff.mp lookup).1
+  have component : refineComponent (select i) i X =
+      [⟨{site}, .three, select i, i⟩] := by
+    unfold refineComponent
+    rw [if_neg (not_two_of_three three), if_pos three, atoms]
+  unfold refinePlan
+  conv_lhs => rw [split_at lookup]
+  rw [refinePlanFrom_append]
+  simp only [Nat.zero_add, takeLength, refinePlanFrom, component,
+    List.reverse_append, List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem atomsOf_map_fold {M : RawIncidence} : ∀ L : List (Block M),
+    atomsOf L = (L.map Block.atoms).foldr (fun A B => A ∪ B) ∅
+  | [] => rfl
+  | B :: rest => by rw [atomsOf, List.map_cons, List.foldr_cons, atomsOf_map_fold rest]
+
+private theorem atomsOf_refineComponent {M : RawIncidence} (select : Bool) (i : ℕ)
+    (X : M.CutComponent) (elementary : X.IsElementary) (no33B : ¬ X.IsThirtyThreeB) :
+    atomsOf (refineComponent select i X) = X.atoms := by
+  obtain same | ⟨m, n, _, atoms, _, same⟩ := refineComponent_atoms select i X elementary no33B
+  · rw [atomsOf_map_fold, same]
+    exact Finset.union_empty _
+  · rw [atomsOf_map_fold, same]
+    simp only [List.foldr_cons, List.foldr_nil, Finset.union_empty,
+      Finset.singleton_union, atoms]
+
+private theorem atomsOf_refinePlanFrom {M : RawIncidence} (select : ℕ → Bool) :
+    ∀ (i : ℕ) (mol : M.CutMolecule),
+      (∀ X ∈ mol, X.IsElementary ∧ ¬ X.IsThirtyThreeB) →
+      atomsOf (refinePlanFrom select i mol) = CutMolecule.atomsUnion mol
+  | _, [], _ => rfl
+  | i, X :: rest, shapes => by
+      rw [refinePlanFrom, atomsOf_append,
+        atomsOf_refineComponent _ _ _ (shapes X List.mem_cons_self).1
+          (shapes X List.mem_cons_self).2,
+        atomsOf_refinePlanFrom select (i + 1) rest
+          (fun Y member => shapes Y (List.mem_cons_of_mem X member)), atomsUnion_cons]
+
+variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
+  {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
+
+private def componentFrame (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ) : BuildFrame (output.word.target leaf.1) :=
+  (initialFrame output leaf no33B).walk (output.word.trace leaf.1).target_wellFormed
+    (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))).length
+
+/-- The actual free remainder reached after the later refined blocks of
+the same legal-word output have been peeled. The caller supplies no frame. -/
+def actualComponentFreeRemainder (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ) : FreeRemainder (output.word.target leaf.1) :=
+  (componentFrame output leaf no33B i).remainder
+
+/-- The continuation uses the existing build on exactly that computed
+remainder and the same remaining reversed blocks. -/
+def actualComponentSpine (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ) :
+    CoSpineOn (actualComponentFreeRemainder output leaf no33B i).data
+      (actualComponentFreeRemainder output leaf no33B i).wf :=
+  (componentFrame output leaf no33B i).spine (output.word.trace leaf.1).target_wellFormed
+
+/-- Read the complete original state through exactly the free outputs that
+the same reversed build has already peeled. Fixed copies retain their
+actual correlated values; signed clocks are never shifted. -/
+def actualComponentState (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence) :
+    Definition73AllEdgeRealAssociatedVariables dimension
+      (actualComponentFreeRemainder output leaf no33B i).data.incidence :=
+  (initialFrame output leaf no33B).walkState (output.word.trace leaf.1).target_wellFormed
+    dimension (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))).length state
+
+/-- Pointwise regular-contact, all-port phase and signed-clock readback
+for the computed actual frame. No ambient AE assertion is restricted to
+a fixed fiber, and no phase alignment is assumed at a caller's remainder. -/
+theorem actual_component_frame_source_readback (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence)
+    (regular : ∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet epsilon) :
+    let R := actualComponentFreeRemainder output leaf no33B i
+    let read := actualComponentState output leaf no33B i dimension state
+    (∀ atom, read ∈ (ActualNativeFreeSpine.canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) ∧
+      (∀ p, read.1 (R.data.incidence.portEdge p) =
+        state.1 ((output.word.target leaf.1).incidence.portEdge (R.port p))) ∧
+      ∀ a, read.2 a = state.2 (R.atom a) := by
+  exact BuildFrame.walkState_facts (output.word.trace leaf.1).target_wellFormed dimension
+    state epsilon _ (initialFrame output leaf no33B) state regular
+      (fun _ => rfl) (fun _ => rfl)
+
+private theorem componentFrame_three (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree) :
+    (componentFrame output leaf no33B i).reversed =
+      (⟨{site}, .three, normalThreeSelect output leaf i, i⟩ :
+        Block (output.word.target leaf.1).incidence) ::
+        (refinePlanFrom (normalThreeSelect output leaf) 0
+          ((outputMolecule output.word leaf).take i)).reverse := by
+  have split := three_reverse_split (normalThreeSelect output leaf)
+    (outputMolecule output.word leaf) i X site lookup atoms three
+  unfold componentFrame
+  rw [BuildFrame.walk_drop _ _ _ (by
+    change _ < (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).reverse.length
+    rw [split, List.length_append, List.length_reverse, List.length_cons]
+    omega)]
+  change (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).reverse.drop
+    (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))).length = _
+  rw [split, ← List.length_reverse (as :=
+    refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))), List.drop_left]
+
+private theorem componentFrame_rest_atoms (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ) :
+    atomsOf ((refinePlanFrom (normalThreeSelect output leaf) 0
+      ((outputMolecule output.word leaf).take i)).reverse) =
+        CutMolecule.atomsUnion ((outputMolecule output.word leaf).take i) := by
+  rw [atomsOf_reverse]
+  exact atomsOf_refinePlanFrom _ _ _
+    (fun X member => output_shapes output leaf (no33B leaf) X (List.mem_of_mem_take member))
+
+/-- The actual Three frame contains precisely its original site and the
+original earlier components' atoms. This is the computed build's image. -/
+theorem actual_component_three_frame_atom_range (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree) :
+    ∀ x, x ∈ Set.range (actualComponentFreeRemainder output leaf no33B i).atom ↔
+      x ∈ {site} ∪ CutMolecule.atomsUnion ((outputMolecule output.word leaf).take i) := by
+  intro x
+  have image := (componentFrame output leaf no33B i).image x
+  rw [componentFrame_three output leaf no33B i X site lookup atoms three] at image
+  change (x ∈ {site} ∪ atomsOf _) ↔ _ at image
+  rw [componentFrame_rest_atoms output leaf no33B i] at image
+  exact image.symm
+
+/-- Every original port at a surviving atom lifts through the literal
+constructed free frame; completeness is inherited at every actual peel. -/
+theorem actual_component_frame_ports_complete (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ) :
+    PortsComplete (actualComponentFreeRemainder output leaf no33B i) :=
+  (componentFrame output leaf no33B i).complete
+
+private theorem original_fixed_port (output : Output constants input)
+    (leaf : Leaf output.word) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site})
+    (q : (output.word.target leaf.1).incidence.Port)
+    (owner : (output.word.target leaf.1).incidence.portAtom q = site) :
+    X.IsFixedPort q ↔ (output.word.target leaf.1).incidence.portForm
+      (Finset.univ \ CutMolecule.atomsUnion ((outputMolecule output.word leaf).take i)) q =
+        .nonemptyEnd .fixed := by
+  let target := output.word.target leaf.1
+  let wf := (output.word.trace leaf.1).target_wellFormed
+  let S := Finset.univ \ CutMolecule.atomsUnion ((outputMolecule output.word leaf).take i)
+  have chronological := equiv_chronologicalPiece
+    (deadEarlier_run leaf.2 (initialState target) (output.legal leaf)
+      (deadEarlier_initial target.incidence)) lookup
+  change X.Equiv ((remainderOf target.incidence S).piece X.atoms) at chronological
+  have inside : target.incidence.portAtom q ∈ X.atoms := by rw [atoms, owner]; simp
+  have form : X.portForm q = target.incidence.piecePortForm S {site} q := by
+    rw [chronological.portForm_eq inside,
+      piece_remainderOf_portForm target.incidence wf.linePathWellFormed wf.parentAcyclic
+        (target.incidence.isRegular_of_isFull (targetFull output leaf)) S X.atoms inside, atoms]
+  have sets := target.incidence.fixedPiecePortsAt_eq wf.linePathWellFormed
+    (target.incidence.isRegular_of_isFull (targetFull output leaf))
+    (S := S) (Finset.mem_singleton_self site)
+  have ownerT : target.incidence.portAtom q = site := owner
+  have forms : target.incidence.piecePortForm S {site} q = .nonemptyEnd .fixed ↔
+      target.incidence.portForm S q = .nonemptyEnd .fixed := by
+    have same : q ∈ target.incidence.fixedPiecePortsAt S {site} site ↔
+        q ∈ target.incidence.fixedPortsIn S site := by rw [sets]
+    simpa only [target.incidence.mem_fixedPiecePortsAt, target.incidence.mem_fixedPortsIn,
+      ownerT, true_and] using same
+  change (target.incidence.portAtom q ∈ X.atoms ∧ X.portForm q = _) ↔ _
+  rw [form]
+  exact (and_iff_right inside).trans forms
+
+private theorem original_three_peel {target : MoleculeData} (wf : target.WellFormed)
+    (R : FreeRemainder target) (site : target.incidence.Atom)
+    (kind : target.incidence.atomKind site = .C) (i : ℕ)
+    (rest : Finset target.incidence.Atom)
+    (valid : (⟨{site}, .three, false, i⟩ : Block target.incidence).Valid
+      (Finset.univ \ rest)) (disjoint : Disjoint ({site} : Finset target.incidence.Atom) rest)
+    (image : ∀ x, x ∈ {site} ∪ rest ↔ x ∈ Set.range R.atom) :
+    ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+      ∃ kindR : R.data.incidence.atomKind s = .C,
+        ∃ shape : (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.PieceIsThree Finset.univ Finset.univ,
+          peelNode wf R ⟨{site}, .three, false, i⟩ rest valid disjoint image =
+            threeCNode R.data R.wf R.full s kindR shape false := by
+  change ThreeValid (⟨{site}, .three, false, i⟩ : Block target.incidence) rest at valid
+  have chosen : Classical.choose valid = site :=
+    Finset.singleton_injective (Classical.choose_spec valid).1.symm
+  let s := blockAtom R (Classical.choose_spec valid).1 image
+  have read : R.atom s = site := (blockAtom_spec R (Classical.choose_spec valid).1 image).trans chosen
+  have kindR : R.data.incidence.atomKind s = .C := by rw [R.atomKind, read]; exact kind
+  refine ⟨s, read, kindR, ?_⟩
+  change ∃ shape, threeNode R ⟨{site}, .three, false, i⟩ rest valid disjoint image = _
+  unfold threeNode
+  dsimp only
+  rw [dif_pos kindR]
+  exact ⟨_, rfl⟩
+
+private theorem normalC_continuation (data : MoleculeData) (wf : data.WellFormed)
+    (full : data.IsFull) (s : data.incidence.Atom) (kind : data.incidence.atomKind s = .C)
+    (shape : (generalCutOutputData data wf (Finset.univ.erase s) false).incidence.PieceIsThree
+      Finset.univ Finset.univ) (node : PeelNode data wf)
+    (same : node = threeCNode data wf full s kind shape false)
+    (tail : CoSpineOn (generalCutOutputData data wf node.selection true)
+      (generalCutOutputData_wellFormed data wf node.selection true)) :
+    ∃ (free : ActualProfileCutTree.CutTree (generalCutOutputData data wf (Finset.univ.erase s) true)
+        (generalCutOutputData_wellFormed data wf (Finset.univ.erase s) true))
+      (next : CoSpine free),
+      (⟨ActualProfileCutTree.CutTree.cut node.selection tail.1 (.leaf _ _),
+        node.node tail.1 tail.2⟩ : CoSpineOn data wf) =
+      ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+        CoSpine.kept (Finset.univ.erase s)
+          (.normalC s kind shape (Classical.choice (exists_collisionGeometry data wf s full kind shape)))
+          free next⟩ := by
+  subst node
+  exact ⟨tail.1, tail.2, rfl⟩
+
+private theorem frame_three_head {target : MoleculeData} (wf : target.WellFormed)
+    (full : target.IsFull) (R : FreeRemainder target) (site : target.incidence.Atom)
+    (kind : target.incidence.atomKind site = .C) (i : ℕ)
+    (rest : List (Block target.incidence))
+    (valid : RevValid ∅ ((⟨{site}, .three, false, i⟩ : Block target.incidence) :: rest))
+    (image : ∀ x, x ∈ atomsOf ((⟨{site}, .three, false, i⟩ : Block target.incidence) :: rest) ↔
+      x ∈ Set.range R.atom) :
+    ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+      ∃ kindR : R.data.incidence.atomKind s = .C,
+        ∃ (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.PieceIsThree Finset.univ Finset.univ)
+          (free : ActualProfileCutTree.CutTree (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+            (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+          (next : CoSpine free),
+          build wf R (⟨{site}, .three, false, i⟩ :: rest) valid image =
+            ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+              CoSpine.kept (Finset.univ.erase s)
+                (.normalC s kindR shape
+                  (Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)))
+                free next⟩ := by
+  cases rest with
+  | nil =>
+      have head := valid.1
+      change ∃ x : target.incidence.Atom, ({site} : Finset target.incidence.Atom) = {x} ∧
+        target.incidence.degreeIn (Finset.univ \ (∅ ∪ ∅)) x = 3 at head
+      obtain ⟨x, _, degree⟩ := head
+      rw [Finset.empty_union, Finset.sdiff_empty,
+        degreeIn_univ_of_isFull wf.atomsHaveTwoTopPorts wf.atomsHaveTwoBottomPorts full] at degree
+      norm_num at degree
+  | cons B' tail =>
+      rw [build_cons_cons]
+      obtain ⟨s, read, kindR, shape, nodeEq⟩ := original_three_peel wf R site kind i
+        (∅ ∪ atomsOf (B' :: tail)) valid.1 valid.2.1 (image_head image)
+      let node := peelNode wf R ⟨{site}, .three, false, i⟩ (∅ ∪ atomsOf (B' :: tail))
+        valid.1 valid.2.1 (image_head image)
+      let next := build wf (R.peel node.selection) (B' :: tail) valid.2.2
+        (image_next wf R ⟨{site}, .three, false, i⟩ (B' :: tail) valid.1 valid.2.1 image)
+      exact ⟨s, read, kindR, shape, normalC_continuation R.data R.wf R.full s kindR
+        shape node nodeEq next⟩
+
+/-- The computed nonroot Three frame really is the same existing build's
+canonical kept C node at that original site, with its own actual free
+continuation. A separately existing kernel is never substituted. -/
+theorem actual_unselected_c_three_frame_head (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false) :
+    let R := actualComponentFreeRemainder output leaf no33B i
+    ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+      ∃ kindR : R.data.incidence.atomKind s = .C,
+        ∃ (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.PieceIsThree Finset.univ Finset.univ)
+          (free : ActualProfileCutTree.CutTree (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+            (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+          (next : CoSpine free),
+          actualComponentSpine output leaf no33B i =
+            ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+              CoSpine.kept (Finset.univ.erase s)
+                (.normalC s kindR shape
+                  (Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)))
+                free next⟩ := by
+  let frame := componentFrame output leaf no33B i
+  have remaining := componentFrame_three output leaf no33B i X site lookup atoms three
+  rw [unselected] at remaining
+  have valid := frame.valid
+  have image := frame.image
+  change ∃ s, frame.remainder.atom s = site ∧ ∃ kindR shape free next,
+    build (output.word.trace leaf.1).target_wellFormed frame.remainder frame.reversed valid image = _
+  revert valid image
+  generalize revEq : frame.reversed = rev
+  intro valid image
+  have same := revEq.symm.trans remaining
+  clear revEq
+  subst rev
+  exact frame_three_head (output.word.trace leaf.1).target_wellFormed
+    (targetFull output leaf) frame.remainder site kind i _ valid image
+
+/-- Every original Three is read at its computed frame, not only at the
+root head. Its original fixed ports are exactly the fixed ports of that
+frame's canonical C child, and every original port at the site lifts to the
+same child. All maps are the actual iterated free-output decoders. -/
+theorem actual_original_c_three_frame_ports (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C) :
+    let R := actualComponentFreeRemainder output leaf no33B i
+    ∃ s : R.data.incidence.Atom, R.atom s = site ∧ R.data.incidence.atomKind s = .C ∧
+      let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+      fixed.incidence.PieceIsThree Finset.univ Finset.univ ∧
+        (∀ p : fixed.incidence.Port,
+          X.IsFixedPort (R.port
+            (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false p).val) ↔
+              fixed.incidence.edgeForm (fixed.incidence.portEdge p) = .nonemptyEnd .fixed) ∧
+        ∀ q : (output.word.target leaf.1).incidence.Port,
+          (output.word.target leaf.1).incidence.portAtom q = site →
+          ∃ p : fixed.incidence.Port,
+            R.port (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false p).val = q := by
+  let frame := componentFrame output leaf no33B i
+  let R := actualComponentFreeRemainder output leaf no33B i
+  let before := CutMolecule.atomsUnion ((outputMolecule output.word leaf).take i)
+  have remaining := componentFrame_three output leaf no33B i X site lookup atoms three
+  have restAtoms := componentFrame_rest_atoms output leaf no33B i
+  have image : ∀ x, x ∈ ({site} : Finset (output.word.target leaf.1).incidence.Atom) ∪ before ↔
+      x ∈ Set.range R.atom := by
+    intro x
+    have same := frame.image x
+    rw [remaining] at same
+    change (x ∈ {site} ∪ atomsOf _) ↔ _ at same
+    rw [restAtoms] at same
+    exact same
+  have valid := frame.valid
+  rw [remaining] at valid
+  have absent : site ∉ before := by
+    intro member
+    exact Finset.disjoint_left.mp valid.2.1 (Finset.mem_singleton_self site)
+      (Finset.mem_union_right _ (restAtoms.symm ▸ member))
+  obtain ⟨s, read⟩ := (image site).mp (Finset.mem_union_left _ (Finset.mem_singleton_self site))
+  have hs : R.atom s ∉ before := by rw [read]; exact absent
+  have imageS : ∀ x, x ∈ {R.atom s} ∪ before ↔ x ∈ Set.range R.atom := by
+    rw [read]; exact image
+  have degreeOriginal : (output.word.target leaf.1).incidence.degreeIn
+      (Finset.univ \ before) site = 3 := by
+    have shape := valid.1
+    change ∃ n, ({site} : Finset (output.word.target leaf.1).incidence.Atom) = {n} ∧
+      (output.word.target leaf.1).incidence.degreeIn
+        (Finset.univ \ (∅ ∪ atomsOf _)) n = 3 at shape
+    obtain ⟨n, singleton, degree⟩ := shape
+    have same : site = n := Finset.singleton_injective singleton
+    simpa only [← same, Finset.empty_union, restAtoms] using degree
+  have degreeR : R.data.incidence.degreeIn {s} s = 3 := by
+    rw [R.degree_singleton s before hs imageS, read]
+    exact degreeOriginal
+  have localShape : R.data.incidence.PieceIsThree {s} {s} := by
+    refine ⟨s, rfl, ?_⟩
+    rw [R.data.incidence.pieceDegree_eq_degreeIn R.wf.linePathWellFormed
+      (R.data.incidence.isRegular_of_isFull R.full) (Finset.mem_singleton_self s)]
+    exact degreeR
+  have shape := (fixedLeaf_shapes R.data R.wf
+    (R.data.incidence.isRegular_of_isFull R.full) s).2 localShape
+  have kindR : R.data.incidence.atomKind s = .C := by rw [R.atomKind, read]; exact kind
+  refine ⟨s, read, kindR, shape, ?_, ?_⟩
+  · intro p
+    let q := (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false p).val
+    have ownerR : R.data.incidence.portAtom q = s := by
+      have outside := of_decide_eq_false
+        (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false p).property
+      by_contra different
+      exact outside (Finset.mem_erase.mpr ⟨different, Finset.mem_univ _⟩)
+    have owner : (output.word.target leaf.1).incidence.portAtom (R.port q) = site := by
+      rw [← R.portAtom, ownerR, read]
+    have original := original_fixed_port output leaf i X site lookup atoms (R.port q) owner
+    have singleton := R.fixed_singleton s before hs imageS q
+    have bridge := p1218_actual_fixed_cPort_fixed_sdiff_iff R.data R.wf {s} ∅
+    dsimp only at bridge
+    rw [Finset.compl_singleton] at bridge
+    have child : (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.portForm
+        Finset.univ p = .nonemptyEnd .fixed ↔
+        R.data.incidence.portForm {s} q = .nonemptyEnd .fixed := by
+      simpa only [Finset.notMem_empty, not_false_eq_true, Finset.filter_true, Finset.sdiff_empty]
+        using bridge p (Finset.notMem_empty _) (by rw [ownerR]; exact kindR)
+    rw [(generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.portForm_of_intact
+      ((generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.segmentIntact_univ _)]
+      at child
+    exact original.trans (singleton.symm.trans child.symm)
+  · intro q owner
+    have complete : PortsComplete R := frame.complete
+    obtain ⟨r, decoded⟩ := complete q s (owner.trans read.symm)
+    have ownerR : R.data.incidence.portAtom r = s := by
+      apply R.atom.injective
+      rw [R.portAtom, decoded]
+      exact owner.trans read.symm
+    have allocation : decide (R.data.incidence.portAtom r ∈ Finset.univ.erase s) = false := by
+      rw [ownerR]; simp
+    refine ⟨(generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false).symm
+      ⟨r, allocation⟩, ?_⟩
+    change R.port ((generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false)
+      ((generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false).symm
+        ⟨r, allocation⟩)).val = q
+    rw [Equiv.apply_symm_apply]
+    exact decoded
+
+/-- An original unselected C-three supplies corrected goodness and its
+unique original fixed end is the SAME computed child's native fixed slot
+zero. The original component is not a separately classified 33A half. -/
+theorem actual_unselected_c_three_frame_fixed_slot (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false) :
+    InitialGainGoodness.Component.IsGoodThree (inheritedGain output.word leaf)
+        (goodnessContext input output.word leaf) ((outputMolecule output.word leaf).take i) X ∧
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ kindR : R.data.incidence.atomKind s = .C,
+          let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+          ∃ shape : fixed.incidence.PieceIsThree Finset.univ Finset.univ,
+            ∃ port : fixed.incidence.Port,
+              X.IsFixedPort (R.port
+                (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false port).val) ∧
+              (∀ e1, X.IsFixedPort e1 → e1 = R.port
+                (generalCutOutputPortEquiv R.data R.wf (Finset.univ.erase s) false port).val) ∧
+              (∀ atom : fixed.incidence.Atom,
+                let p := nativePresentations R.data R.wf s R.full kindR shape
+                  (ActualNativeFreeSpine.canonicalFamily R.wf) atom
+                (if fixed.incidence.portSide port = .bottom then p.bottomPortAtSlot 0
+                  else p.topPortAtSlot 0) = port) ∧
+              ∀ (dimension : ℕ)
+                (state : Definition73AllEdgeRealAssociatedVariables dimension
+                  (output.word.target leaf.1).incidence),
+                (∀ atom, state ∈
+                  (ActualNativeFreeSpine.canonicalFamily
+                    (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet epsilon) →
+                (∀ q : fixed.incidence.Port,
+                  (ActualNormalCFixedReadback.actualFixedReader R.data R.wf s
+                    (actualComponentState output leaf no33B i dimension state)).1
+                      (fixed.incidence.portEdge q) =
+                    state.1 ((output.word.target leaf.1).incidence.portEdge
+                      (R.port (generalCutOutputPortEquiv R.data R.wf
+                        (Finset.univ.erase s) false q).val))) ∧
+                ∀ atom : fixed.incidence.Atom,
+                  (ActualNormalCFixedReadback.actualFixedReader R.data R.wf s
+                    (actualComponentState output leaf no33B i dimension state)).2 atom =
+                    state.2 site := by
+  have good : InitialGainGoodness.Component.IsGoodThree (inheritedGain output.word leaf)
+      (goodnessContext input output.word leaf) ((outputMolecule output.word leaf).take i) X := by
+    by_contra notGood
+    have normal : InitialGainGoodness.Component.IsNormal (inheritedGain output.word leaf)
+        (goodnessContext input output.word leaf) ((outputMolecule output.word leaf).take i) X :=
+      Or.inr (Or.inl ⟨three, notGood⟩)
+    have flagged := (normalThreeSelect_iff output leaf i).mpr ⟨X, lookup, three, normal⟩
+    rw [unselected] at flagged
+    cases flagged
+  refine ⟨good, ?_⟩
+  let R := actualComponentFreeRemainder output leaf no33B i
+  obtain ⟨s, read, kindR, shape, portReader, portComplete⟩ :=
+    actual_original_c_three_frame_ports output leaf no33B i X site lookup atoms three kind
+  obtain ⟨port, _schedule, fixedForm, uniqueFixed, geometry⟩ :=
+    ActualNormalCNativeFactory.exists_extreme_native_source R.data R.wf s
+      R.full kindR shape (ActualNativeFreeSpine.canonicalFamily R.wf)
+  refine ⟨s, read, kindR, shape, port, (portReader port).mpr fixedForm, ?_, ?_, ?_⟩
+  · intro e1 fixedEnd
+    have owner : (output.word.target leaf.1).incidence.portAtom e1 = site := by
+      change (_ ∈ X.atoms ∧ _) at fixedEnd
+      rw [atoms] at fixedEnd
+      exact Finset.mem_singleton.mp fixedEnd.1
+    obtain ⟨q, decoded⟩ := portComplete e1 owner
+    have qFixed := (portReader q).mp (decoded ▸ fixedEnd)
+    have same := (uniqueFixed q).mp qFixed
+    rw [same] at decoded
+    exact decoded.symm
+  · intro atom
+    dsimp only
+    rcases geometry with top | bottom
+    · rw [if_neg (by rw [top.1]; decide)]
+      exact top.2.2.1 atom
+    · rw [if_pos bottom.1]
+      exact bottom.2.2.1 atom
+  · intro dimension state regular
+    obtain ⟨frameRegular, framePorts, frameTimes⟩ :=
+      actual_component_frame_source_readback output leaf no33B i dimension state regular
+    refine ⟨?_, ?_⟩
+    · intro q
+      exact (cut_reader_port_phase R.data R.wf (Finset.univ.erase s) false dimension
+        (actualComponentState output leaf no33B i dimension state) epsilon frameRegular q).trans (framePorts _)
+    · intro atom
+      exact (ActualNormalCFixedReadback.actualFixedReader_time R.data R.wf s
+        (actualComponentState output leaf no33B i dimension state) atom).trans ((frameTimes s).trans (congrArg state.2 read))
+
+end
+
+end Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
