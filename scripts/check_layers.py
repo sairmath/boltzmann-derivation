@@ -69,6 +69,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback": 8,
     "Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback": 8,
     "Boltzmann.Estimates.Section6ActualFullTruncationClassReadback": 8,
+    "Boltzmann.Estimates.Section15QuantitativeActualTopPieceReadback": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerAmbientTail": 8,
     "Boltzmann.Estimates.Section6ActualFirstLayerTruncationClassSum": 8,
     "Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification": 8,
