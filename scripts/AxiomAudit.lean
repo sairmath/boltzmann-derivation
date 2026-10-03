@@ -662,6 +662,7 @@ import Boltzmann.Estimates.Prop97ErrorFinaleTarget
 import Boltzmann.Estimates.Prop97ErrorFinaleRelaxedUP
 import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
 import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
+import Boltzmann.Main.Section14ActualFullSourceNativeBudget
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -50972,3 +50973,5 @@ import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
 #print axioms Boltzmann.HardSphere.Proposition97ErrorFinale.actualNormalizedErrorProducer_of_complementary
 #print axioms Boltzmann.HardSphere.Proposition97ErrorFinale.ComplementarySmallRootProducer
 #print axioms Boltzmann.HardSphere.Proposition97ErrorFinale.smallRootProducer_of_complementary
+#print axioms Boltzmann.Main.Section14ActualFullSourceNativeBudget.ae_actualNative_atomFreeSlice_eq_free
+#print axioms Boltzmann.Main.Section14ActualFullSourceNativeBudget.actualNextLayerFactor_setIntegral_sub_le_wholeQBudget
