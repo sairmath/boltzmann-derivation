@@ -1472,6 +1472,12 @@ import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
 import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 import Boltzmann.Estimates.Prop97BlueprintInterface
 import Boltzmann.Estimates.Prop97ClassSizeBounds
+import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
+import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
+import Boltzmann.Estimates.Prop97ErrorFinalePackage
+import Boltzmann.Estimates.Prop97ErrorFinaleRelaxedUP
+import Boltzmann.Estimates.Prop97ErrorFinaleTarget
+import Boltzmann.Estimates.Prop97ErrorFinaleUP
 import Boltzmann.Estimates.Prop97InitialGainLeafLedger
 import Boltzmann.Estimates.Prop97LargeRootCount
 import Boltzmann.Estimates.Prop97LargeRootGoods
