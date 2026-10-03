@@ -1,0 +1,508 @@
+import Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent
+import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
+import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+import Boltzmann.Estimates.Prop1217ActualWitnessAnalyticEvents
+
+/-!
+# The actual canonical C-three head on its own native primitive law
+
+The complete original test and its scalar remain inside the SAME lift.
+The actual fixed/free readers of a recovered parent use the full copied
+boundary of that current free state on the OWN retained native law.
+No ambient almost-everywhere assertion is restricted to a fiber.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+
+open Classical MeasureTheory ProbabilityTheory Boltzmann.Molecule Boltzmann.HardSphere Boltzmann.Statistical
+open MoleculeData.GeneralCutData MoleculeData.GeneralCutComponents
+open MoleculeData.GeneralCutOutputCarriers MoleculeData.GeneralCutOutputFactors
+open GeneralCutRawStateRecovery ActualNativeFreeSpine
+open MixedFixedRootComposition ActualNormalCNativeState ActualTopCCopiedAnchor
+open RetainedFixedBottomDisintegration RetainedFixedTopDisintegration
+open Kinetic Proposition97Qualified BlueprintActualCoveredNativeLayerRecursion
+open RawIncidence RawIncidence.CutComponent RawIncidence.OperationTree
+open MixedFixedRootComposition.Blocks MixedFixedRootComposition.Reorder MixedFixedRootComposition.Reorder.Word
+open Section92ActualWordCanonicalThreeFrameReadback Section92ActualCanonicalPrefixJoint
+open Section92ActualCoveredWeightedCanonicalThreeEvent ActualProfileCutTree.P818
+open scoped ENNReal
+
+noncomputable section
+
+variable (data : MoleculeData) (wf : data.WellFormed) (site : data.incidence.Atom)
+
+local notation "S" => Finset.univ.erase site
+local notation "Free" => generalCutOutputData data wf S true
+local notation "Fixed" => generalCutOutputData data wf S false
+
+private theorem bottom_native_readers
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (last : (schedule.indexOf site).val + 1 = data.incidence.atomCount)
+    (d : ℕ) (epsilon : ℝ)
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence) :
+    ∀ᵐ child ∂retainedFixedBottomKernel
+        (ActualNormalCNativeSource.nativeSchedule data wf site)
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedBottom data wf site full free),
+      ActualNativeKeptFreeReadback.freeReader data wf S d
+          (recoverOriginalCutPair data wf S d (free, child)) = free ∧
+        ActualNormalCFixedReadback.actualFixedReader data wf site
+          (recoverOriginalCutPair data wf S d (free, child)) = child := by
+  filter_upwards [Section92CanonicalNormalCOriginalObservable.canonical_bottom_native_ae_fixed
+    data wf site full kind shape schedule last d epsilon free] with child read
+  have copied : ∀ edge : Definition73FixedEdge (Fixed).incidence,
+      child.1 edge.val = copiedBoundary data wf S full d free edge := by
+    intro edge
+    exact congrFun read edge
+  have fixed := ThirtyThreeB.leafReader_recover data wf S full (free, child) copied
+  refine ⟨ActualNativeKeptFreeReadback.freeReader_recover_of_full data wf S d full
+    (free, child), ?_⟩
+  simpa only [ThirtyThreeB.leafReader, ActualNormalCFixedReadback.actualFixedReader] using fixed
+
+private theorem top_native_readers
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (first : (schedule.indexOf site).val = 0)
+    (d : ℕ) (epsilon : ℝ)
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence) :
+    ∀ᵐ child ∂retainedFixedTopKernel
+        (ActualTopCFixedState.nativeSchedule data wf site)
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedTop data wf site full free),
+      ActualNativeKeptFreeReadback.freeReader data wf S d
+          (recoverOriginalCutPair data wf S d (free, child)) = free ∧
+        ActualNormalCFixedReadback.actualFixedReader data wf site
+          (recoverOriginalCutPair data wf S d (free, child)) = child := by
+  filter_upwards [Section92CanonicalNormalCOriginalObservable.canonical_top_native_ae_fixed
+    data wf site full kind shape schedule first d epsilon free] with child read
+  have copied : ∀ edge : Definition73FixedEdge (Fixed).incidence,
+      child.1 edge.val = copiedBoundary data wf S full d free edge := by
+    intro edge
+    exact congrFun read edge
+  have fixed := ThirtyThreeB.leafReader_recover data wf S full (free, child) copied
+  refine ⟨ActualNativeKeptFreeReadback.freeReader_recover_of_full data wf S d full
+    (free, child), ?_⟩
+  simpa only [ThirtyThreeB.leafReader, ActualNormalCFixedReadback.actualFixedReader] using fixed
+
+private theorem bottom_fixed_port
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (last : (schedule.indexOf site).val + 1 = data.incidence.atomCount)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (atom : (Fixed).incidence.Atom) :
+    port = (nativePresentations data wf site full kind shape (canonicalFamily wf) atom).bottomPortAtSlot 0 := by
+  let p := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+  have member : (Fixed).incidence.portEdge port ∈ (Fixed).incidence.fixedEndEdges :=
+    ((Fixed).incidence.mem_fixedEndEdges _).mpr form
+  have same := (ActualNormalCNativeState.fixedShape data wf site full kind shape
+    schedule last (canonicalFamily wf) atom _).mp member
+  have owner : (Fixed).incidence.portAtom port = atom := fixed_onlyAtom data wf site shape atom ((Fixed).incidence.portAtom port)
+  have firstOwner : (Fixed).incidence.portAtom (p.bottomPortAtSlot 0) = atom := by
+    simpa only [RawIncidence.Definition73AtomBranchPresentation.bottomPortAtSlot_zero] using
+      (((Fixed).incidence.mem_bottomPortsAt atom p.bottomFirst).mp p.bottomFirst_mem).1
+  exact (Fixed).incidence.portEdge_injOn_portsAtAtom
+    (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+    (generalCutOutputData_wellFormed data wf S false).parentAcyclic atom
+    (((Fixed).incidence.mem_portsAtAtom atom port).mpr owner)
+    (((Fixed).incidence.mem_portsAtAtom atom (p.bottomPortAtSlot 0)).mpr firstOwner) same
+
+private theorem top_fixed_port
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (first : (schedule.indexOf site).val = 0)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (atom : (Fixed).incidence.Atom) :
+    port = (nativePresentations data wf site full kind shape (canonicalFamily wf) atom).topPortAtSlot 0 := by
+  let p := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+  have member : (Fixed).incidence.portEdge port ∈ (Fixed).incidence.fixedEndEdges :=
+    ((Fixed).incidence.mem_fixedEndEdges _).mpr form
+  have same := (ActualTopCNativeGeometry.fixedShape data wf site full kind shape
+    schedule first (canonicalFamily wf) atom _).mp member
+  have owner : (Fixed).incidence.portAtom port = atom := fixed_onlyAtom data wf site shape atom ((Fixed).incidence.portAtom port)
+  have firstOwner : (Fixed).incidence.portAtom (p.topPortAtSlot 0) = atom := by
+    simpa only [RawIncidence.Definition73AtomBranchPresentation.topPortAtSlot_zero] using
+      (((Fixed).incidence.mem_topPortsAt atom p.topFirst).mp p.topFirst_mem).1
+  exact (Fixed).incidence.portEdge_injOn_portsAtAtom
+    (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+    (generalCutOutputData_wellFormed data wf S false).parentAcyclic atom
+    (((Fixed).incidence.mem_portsAtAtom atom port).mpr owner)
+    (((Fixed).incidence.mem_portsAtAtom atom (p.topPortAtSlot 0)).mpr firstOwner) same
+
+private def framePortEvent {d : ℕ} (port : (Fixed).incidence.Port)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (r radius : ℝ) : Set (Definition73AllEdgeRealAssociatedVariables d data.incidence) :=
+  {current |
+    let free := ActualNativeKeptFreeReadback.freeReader data wf S d current
+    let child := ActualNormalCFixedReadback.actualFixedReader data wf site current
+    ∀ atom : (Fixed).incidence.Atom,
+      q1217ThreePortEvent atom port r radius
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0) child}
+
+private def primitivePortEvent {d : ℕ} (atom : (Fixed).incidence.Atom)
+    (port : (Fixed).incidence.Port) (r radius tstar : ℝ) (center : Position d) :
+    Set (Definition73AllEdgeRealAssociatedVariables d (Fixed).incidence) :=
+  {child | |child.2 atom - tstar| ≤ r ∨
+    child ∈ OriginalWeakVelocityEvent.event atom r ∨
+    (∃ edge : (Fixed).incidence.Edge,
+      edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+      edge ≠ (Fixed).incidence.portEdge port ∧ ‖(child.1 edge).1 - center‖ ≤ radius) ∨
+    ∃ edge edge' : (Fixed).incidence.Edge,
+      edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+      edge' ∈ (Fixed).incidence.edgesAtAtom atom ∧ edge ≠ edge' ∧
+      ‖(child.1 edge).1 - (child.1 edge').1‖ ≤ radius}
+
+private theorem recovered_port_event_lintegral_le {d : ℕ}
+    (port : (Fixed).incidence.Port) (atom : (Fixed).incidence.Atom)
+    (owner : (Fixed).incidence.portAtom port = atom)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (r radius : ℝ) (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (mu : Measure (Definition73AllEdgeRealAssociatedVariables d (Fixed).incidence))
+    (readers : ∀ᵐ child ∂mu,
+      ActualNativeKeptFreeReadback.freeReader data wf S d
+          (recoverOriginalCutPair data wf S d (free, child)) = free ∧
+        ActualNormalCFixedReadback.actualFixedReader data wf site
+          (recoverOriginalCutPair data wf S d (free, child)) = child)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞) :
+    (∫⁻ child, (framePortEvent data wf site port external r radius).indicator U
+        (recoverOriginalCutPair data wf S d (free, child)) ∂mu) ≤
+      ∫⁻ child, (primitivePortEvent data wf site atom port r radius
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0)).indicator
+          (fun child => U (recoverOriginalCutPair data wf S d (free, child))) child ∂mu := by
+  apply lintegral_mono_ae
+  filter_upwards [readers] with child read
+  by_cases member : recoverOriginalCutPair data wf S d (free, child) ∈
+      framePortEvent data wf site port external r radius
+  · have atAtom := member
+    simp only [framePortEvent, Set.mem_setOf_eq, read.1, read.2] at atAtom
+    have primitive : child ∈ primitivePortEvent data wf site atom port r radius
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0) :=
+      q1217_three_port_event_implies_C_event
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (generalCutOutputData_wellFormed data wf S false).parentAcyclic
+        atom port owner r radius _ _ child (atAtom atom)
+    rw [Set.indicator_of_mem member, Set.indicator_of_mem primitive]
+  · rw [Set.indicator_of_notMem member]
+    exact bot_le
+
+private theorem bottom_head_primitive_lintegral_le {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (last : (schedule.indexOf site).val + 1 = data.incidence.atomCount)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (epsilon r radius : ℝ)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (measurableW : Measurable ((framePortEvent data wf site port external r radius).indicator U))
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence) :
+    let atom := (ActualNormalCNativeSource.nativeSchedule data wf site).atomAt
+      (Fin.cast (fixed_one data wf site shape).symm (0 : Fin 1))
+    let presentation := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+    (∫⁻ original, (framePortEvent data wf site port external r radius).indicator U original
+        ∂(KeptStep.normalC (wf := wf) site kind shape (Sum.inr ⟨schedule, last⟩)).kernel
+          full d epsilon free) ≤
+      ∫⁻ child, (ActualCompositeWeakEvent.event presentation r radius
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0)).indicator
+        (fun child => U (recoverOriginalCutPair data wf S d (free, child))) child
+          ∂retainedFixedBottomKernel (ActualNormalCNativeSource.nativeSchedule data wf site)
+            (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+            (copiedBottom data wf site full free) := by
+  intro atom presentation
+  rw [Section92CanonicalNormalCOriginalObservable.canonical_bottom_lintegral
+    data wf site full kind shape schedule last d epsilon free _ measurableW]
+  have comparison := recovered_port_event_lintegral_le data wf site port atom
+    (fixed_onlyAtom data wf site shape atom ((Fixed).incidence.portAtom port)) external r radius free _
+    (bottom_native_readers data wf site full kind shape schedule last d epsilon free) U
+  have samePort := bottom_fixed_port data wf site full kind shape schedule last port form atom
+  simpa only [primitivePortEvent, ActualCompositeWeakEvent.event, samePort,
+    RawIncidence.Definition73AtomBranchPresentation.bottomEdgeAtSlot] using comparison
+
+private theorem top_head_primitive_lintegral_le {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (first : (schedule.indexOf site).val = 0)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (epsilon r radius : ℝ)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (measurableW : Measurable ((framePortEvent data wf site port external r radius).indicator U))
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence) :
+    let atom := (ActualTopCFixedState.nativeSchedule data wf site).atomAt
+      (Fin.cast (fixed_one data wf site shape).symm (0 : Fin 1))
+    let presentation := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+    (∫⁻ original, (framePortEvent data wf site port external r radius).indicator U original
+        ∂(KeptStep.normalC (wf := wf) site kind shape (Sum.inl ⟨schedule, first⟩)).kernel
+          full d epsilon free) ≤
+      ∫⁻ child, {child | |child.2 atom - (external.map fun pair => free.2 pair.1).getD 0| ≤ r ∨
+        child ∈ OriginalWeakVelocityEvent.event atom r ∨
+        (∃ edge : (Fixed).incidence.Edge, edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+          edge ≠ presentation.topEdgeAtSlot 0 ∧
+          ‖(child.1 edge).1 - (external.map fun pair =>
+            (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0‖ ≤ radius) ∨
+        ∃ edge edge' : (Fixed).incidence.Edge, edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+          edge' ∈ (Fixed).incidence.edgesAtAtom atom ∧ edge ≠ edge' ∧
+          ‖(child.1 edge).1 - (child.1 edge').1‖ ≤ radius}.indicator
+        (fun child => U (recoverOriginalCutPair data wf S d (free, child))) child
+          ∂retainedFixedTopKernel (ActualTopCFixedState.nativeSchedule data wf site)
+            (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+            (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+            (copiedTop data wf site full free) := by
+  intro atom presentation
+  rw [Section92CanonicalNormalCOriginalObservable.canonical_top_lintegral
+    data wf site full kind shape schedule first d epsilon free _ measurableW]
+  have comparison := recovered_port_event_lintegral_le data wf site port atom
+    (fixed_onlyAtom data wf site shape atom ((Fixed).incidence.portAtom port)) external r radius free _
+    (top_native_readers data wf site full kind shape schedule first d epsilon free) U
+  have samePort := top_fixed_port data wf site full kind shape schedule first port form atom
+  simpa only [primitivePortEvent, samePort,
+    RawIncidence.Definition73AtomBranchPresentation.topEdgeAtSlot] using comparison
+
+/-- Keep the literal top/bottom primitive assertion local to its actual
+source, so the large Output packet does not repeat its dependent kernel
+conversions. This is a transparent abbreviation of the SAME restriction. -/
+private def canonicalPrimitiveRestriction {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (port : (Fixed).incidence.Port)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (epsilon r radius : ℝ)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (c : ℝ≥0∞) : Prop :=
+  match geometry with
+  | Sum.inl ⟨schedule, first⟩ =>
+    ∀ current : Definition73AllEdgeRealAssociatedVariables d (Free).incidence,
+      let atom := (ActualTopCFixedState.nativeSchedule data wf site).atomAt
+        (Fin.cast (fixed_one data wf site shape).symm (0 : Fin 1))
+      let presentation := nativePresentations data wf site full kind shape
+        (canonicalFamily wf) atom
+      c * (∫⁻ original, (framePortEvent data wf site port external r radius).indicator U original
+        ∂(KeptStep.normalC (wf := wf) site kind shape
+          (Sum.inl ⟨schedule, first⟩)).kernel full d epsilon current) ≤
+        c * ∫⁻ child, {child |
+          |child.2 atom - (external.map fun pair => current.2 pair.1).getD 0| ≤
+            r ∨
+          child ∈ OriginalWeakVelocityEvent.event atom r ∨
+          (∃ edge : (Fixed).incidence.Edge, edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+            edge ≠ presentation.topEdgeAtSlot 0 ∧
+            ‖(child.1 edge).1 - (external.map fun pair =>
+              (current.1 ((Free).incidence.portEdge pair.2)).1).getD 0‖ ≤ radius) ∨
+          ∃ edge edge' : (Fixed).incidence.Edge, edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+            edge' ∈ (Fixed).incidence.edgesAtAtom atom ∧ edge ≠ edge' ∧
+            ‖(child.1 edge).1 - (child.1 edge').1‖ ≤ radius}.indicator
+          (fun child => U (recoverOriginalCutPair data wf S d
+            (current, child))) child
+          ∂retainedFixedTopKernel (ActualTopCFixedState.nativeSchedule data wf site)
+            (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+            (nativePresentations data wf site full kind shape (canonicalFamily wf))
+            epsilon (copiedTop data wf site full current)
+  | Sum.inr ⟨schedule, last⟩ =>
+    ∀ current : Definition73AllEdgeRealAssociatedVariables d (Free).incidence,
+      let atom := (ActualNormalCNativeSource.nativeSchedule data wf site).atomAt
+        (Fin.cast (fixed_one data wf site shape).symm (0 : Fin 1))
+      let presentation := nativePresentations data wf site full kind shape
+        (canonicalFamily wf) atom
+      c * (∫⁻ original, (framePortEvent data wf site port external r radius).indicator U original
+        ∂(KeptStep.normalC (wf := wf) site kind shape
+          (Sum.inr ⟨schedule, last⟩)).kernel full d epsilon current) ≤
+        c * ∫⁻ child, (ActualCompositeWeakEvent.event presentation
+          r radius
+          ((external.map fun pair => current.2 pair.1).getD 0)
+          ((external.map fun pair => (current.1 ((Free).incidence.portEdge pair.2)).1).getD 0)).indicator
+          (fun child => U (recoverOriginalCutPair data wf S d
+            (current, child))) child
+          ∂retainedFixedBottomKernel (ActualNormalCNativeSource.nativeSchedule data wf site)
+            (nativePresentations data wf site full kind shape (canonicalFamily wf))
+            epsilon (copiedBottom data wf site full current)
+
+private theorem canonical_primitive_restriction {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (epsilon r radius : ℝ)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (measurableW : Measurable ((framePortEvent data wf site port external r radius).indicator U))
+    (c : ℝ≥0∞) :
+    canonicalPrimitiveRestriction data wf site full kind shape geometry port external
+      epsilon r radius U c := by
+  cases geometry with
+  | inl first =>
+      rcases first with ⟨schedule, first⟩
+      dsimp only [canonicalPrimitiveRestriction]
+      intro current
+      exact mul_le_mul_right (top_head_primitive_lintegral_le data wf site full
+        kind shape schedule first port form external epsilon r radius U measurableW current) c
+  | inr last =>
+      rcases last with ⟨schedule, last⟩
+      dsimp only [canonicalPrimitiveRestriction]
+      intro current
+      exact mul_le_mul_right (bottom_head_primitive_lintegral_le data wf site full
+        kind shape schedule last port form external epsilon r radius U measurableW current) c
+
+variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
+  (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
+  (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
+  {source : InitialGainMolecule} {family : Family} {constants : Constants}
+  {input : QualifiedSourceInput source family d p.epsilon}
+
+/-- The actual complete weighted J has its unchanged initial gain or owned
+links, or the original event head on the SAME canonical C native law. Its
+primitive restriction keeps the current free tuple and scalar, and the
+original epsilon factor. No numerical amplitude or rate is a premise. -/
+theorem actual_weighted_c_three_J_native_primitive_restriction
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    let restored := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta
+    InitialGainGoodness.HasGainAt (inheritedGain output.word leaf) X.atoms ∨
+      ((∃ (old : (output.word.target leaf.1).incidence.Atom)
+          (q p e1 : (output.word.target leaf.1).incidence.Port),
+          GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i) old q ∧
+          X.IsFixedPort e1 ∧ X.IsFreePort p ∧
+          (output.word.target leaf.1).incidence.portAtom p = site ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+        ∃ p q : (output.word.target leaf.1).incidence.Port,
+          X.EndPairAt site p q ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ kindR : R.data.incidence.atomKind s = .C,
+          let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+          let F := R.peel (Finset.univ.erase s)
+          ∃ (shape : fixed.incidence.PieceIsThree Finset.univ Finset.univ)
+            (port : fixed.incidence.Port),
+            fixed.incidence.edgeForm (fixed.incidence.portEdge port) = .nonemptyEnd .fixed ∧
+            (∀ atom : fixed.incidence.Atom,
+              let p := nativePresentations R.data R.wf s R.full kindR shape
+                (ActualNativeFreeSpine.canonicalFamily R.wf) atom
+              (if fixed.incidence.portSide port = .bottom then p.bottomPortAtSlot 0
+                else p.topPortAtSlot 0) = port) ∧
+            ∃ external : Option (F.data.incidence.Atom × F.data.incidence.Port),
+              (∀ a p, external = some (a, p) →
+                F.data.incidence.portAtom p = a ∧
+                GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i)
+                  (F.atom a) (F.port p)) ∧
+              let event : Set (Definition73AllEdgeRealAssociatedVariables d R.data.incidence) :=
+                {current |
+                  let value := ActualNativeKeptFreeReadback.freeReader R.data R.wf
+                    (Finset.univ.erase s) d current
+                  let child := ActualNormalCFixedReadback.actualFixedReader R.data R.wf s current
+                  ∀ atom : fixed.incidence.Atom,
+                    q1217ThreePortEvent atom port (farThreshold d p.epsilon) (nearThreshold d p.epsilon)
+                      ((external.map fun pair => value.2 pair.1).getD 0)
+                      ((external.map fun pair =>
+                        (value.1 (F.data.incidence.portEdge pair.2)).1).getD 0) child}
+              (∀ state, restored state ≠ 0 →
+                actualComponentState output leaf no33B i d state ∈ event) ∧
+              ∃ (tailChoices : Choices (actualComponentSpine output leaf no33B i).2)
+                (tailTheta : Angles (actualComponentSpine output leaf no33B i).2 d)
+                (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞) →
+                  ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    R.data.incidence => event.indicator (fun current =>
+                      lift (fun b original => restored original * H b original) obs.1 current) obs.2)) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+                      p.epsilon theta (fun obs => restored obs.2 * H obs.1 obs.2) =
+                    unweighted (actualComponentSpine output leaf no33B i).2 tailChoices R.full d
+                      p.epsilon tailTheta (fun obs => event.indicator (fun current =>
+                        lift (fun b original => restored original * H b original) obs.1 current) obs.2)) ∧
+                ∃ (geometry : ActualMixedNormalAngularPrefix.CGeometry R.data s)
+                  (free : ActualProfileCutTree.CutTree
+                    (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+                    (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+                  (next : CoSpine free),
+                  actualComponentSpine output leaf no33B i =
+                    ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+                      CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ ∧
+                  ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                      (output.word.target leaf.1).incidence → ℝ≥0∞,
+                    Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                      (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                    ∀ scalar : ℝ≥0∞,
+                      let U := fun current => lift (fun b original => restored original * H b original) scalar current
+                      let c := ENNReal.ofReal (definition73AssociatedEpsilonFactor d fixed.incidence p.epsilon)
+                      canonicalPrimitiveRestriction R.data R.wf s R.full kindR shape geometry
+                        port external p.epsilon (farThreshold d p.epsilon)
+                        (nearThreshold d p.epsilon) U c := by
+  intro restored
+  rcases restored_weighted_covered_c_three_fixed_event_or_original_payment
+    p hd two f0 finite output leaf no33B i X site lookup atoms three kind unselected
+    choices orientations schedule theta beta q ell before highest with marked | linked | native
+  · exact Or.inl marked
+  · exact Or.inr (Or.inl linked)
+  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
+      external, ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ⟩
+    refine Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
+      external, ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ, ?_⟩)
+    let R := actualComponentFreeRemainder output leaf no33B i
+    obtain ⟨s', read', _kind', _shape', free, next, head⟩ :=
+      actual_unselected_c_three_frame_head output leaf no33B i X site
+        lookup atoms three kind unselected
+    have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
+    subst s'
+    let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
+    have actualHead : actualComponentSpine output leaf no33B i =
+        ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+          CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ := by
+      exact head
+    refine ⟨geometry, free, next, actualHead, ?_⟩
+    intro H hH scalar U c
+    have pairMeas : Measurable
+        (fun current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
+          (scalar, current)) := measurable_const.prodMk measurable_id
+    have sliced := (measurableLift H hH).comp pairMeas
+    have measurableW : Measurable ((framePortEvent R.data R.wf s port external
+        (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
+      simpa only [framePortEvent, Function.comp_def, U, R, restored,
+        FreeRemainder.peel] using sliced
+    exact canonical_primitive_restriction R.data R.wf s R.full kindR shape geometry
+      port fixedPort external p.epsilon (farThreshold d p.epsilon)
+      (nearThreshold d p.epsilon) U measurableW c
+
+end
+end Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
