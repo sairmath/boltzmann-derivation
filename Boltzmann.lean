@@ -445,6 +445,7 @@ import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
 import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
 import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 import Boltzmann.Estimates.ActualWordBoxUniformBound
+import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupport
 import Boltzmann.Estimates.ActualZeroThinCount
 import Boltzmann.Estimates.ActualZeroThinRoot
 import Boltzmann.Estimates.AllBottomStrongCloseJointBound
