@@ -11,6 +11,7 @@ import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.Section92ActualWordCanonicalPartnerBudget
 import Boltzmann.Molecule.Definition73RegularExtensionIntegral
 import Boltzmann.Molecule.Definition818FinitePiDensity
+import Boltzmann.Molecule.MixedFixedRootCompositionReorderKeptMass
 
 /-!
 # The actual canonical C-three head on its own native primitive law
@@ -3544,6 +3545,64 @@ theorem selected_c_gaussian_inventory_step {target : MoleculeData} {dimension : 
     (supported b) (previous b) parent free
     (fun regular => Section92ActualCanonicalPrefixJoint.selected_c_restore_reader R.data R.wf
       site R.full kind shape current.choices.1 epsilon free current.theta.1 regular)
+
+
+-- The three kept {2} constructors consume their own published unit-mass
+-- law inside THIS continuation. The structural case proof will be supplied
+-- by the actual node dispatch; no unit bound or new kernel is a premise.
+theorem two_kept_gaussian_inventory_step {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection)
+    (two : match step with
+      | .sameSideTwo _ _ _ => True
+      | .mixedTwo _ _ _ _ _ _ _ _ => True
+      | .twoC _ _ _ _ _ => True
+      | _ => False)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma) (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (nativeUnpaidSpeed (.kept selection step next.1 next.2) dimension parent))
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension (R.peel selection).data.incidence) :
+    let value := (current.afterKept R selection step next epsilon).lift
+      (fun _ original => G original) scalar free
+    value ≤ (C * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (R.peel selection).data.incidence.bottomEndEdges, ‖(free.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) ∧ value ≠ ⊤ := by
+  intro value
+  have unit : ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      step.kernel R.full dimension epsilon free Set.univ ≤ 1 := by
+    cases step with
+    | normalThree deletion shape => exact False.elim two
+    | normalC site kind shape geometry => exact False.elim two
+    | isolated selection unaffected => exact False.elim two
+    | sameSideTwo deletion shape sameSide =>
+        exact MixedFixedRootComposition.sameSideTwo_normalizedMass_le_one deletion shape sameSide R.full
+          dimension epsilon free
+    | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed =>
+        exact MixedFixedRootComposition.mixedTwo_normalizedMass_le_one deletion shape upper lower upperSide
+          lowerSide upperFixed lowerFixed R.full dimension epsilon free
+    | twoC site kind shape side sideShape =>
+        exact MixedFixedRootComposition.twoC_normalizedMass_le_one site kind shape side sideShape R.full
+          dimension epsilon free
+  have bound := Section92ActualCanonicalPrefixJoint.own_unit_kernel_gaussian_inventory_step
+    R.data R.wf R.full selection step next.1 next.2 dimension epsilon gamma gammaNonnegative
+      C (fun parent => current.lift (fun _ original => G original) scalar parent)
+        (supported scalar) (previous scalar) free unit
+  change value ≤ _ at bound
+  refine ⟨bound, ne_top_of_le_ne_top ?_ bound⟩
+  apply ENNReal.div_ne_top
+  · exact ENNReal.mul_ne_top finiteC ENNReal.ofReal_ne_top
+  · exact ne_of_gt (ENNReal.ofReal_pos.mpr
+      (zero_lt_one.trans_le (native_unpaid_speed_one next.2 dimension free)))
 
 end SelectedNumericalStep
 

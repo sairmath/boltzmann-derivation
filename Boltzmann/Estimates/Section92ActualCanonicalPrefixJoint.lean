@@ -159,7 +159,7 @@ theorem native_unpaid_speed_factor_kept_singleton
     (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
       data wf (Finset.univ.erase site) dimension epsilon state regular atom)).symm
 
-private theorem own_unit_kernel_gaussian_inventory_step
+theorem own_unit_kernel_gaussian_inventory_step
     (data : MoleculeData) (wf : data.WellFormed) (full : data.IsFull)
     (selection : Finset data.incidence.Atom) (step : KeptStep data wf selection)
     (freeTree : ActualProfileCutTree.CutTree
