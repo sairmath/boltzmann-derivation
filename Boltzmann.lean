@@ -1512,6 +1512,7 @@ import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
 import Boltzmann.Estimates.Prop97QualifiedErrorSupport
 import Boltzmann.Estimates.Prop97QualifiedGainLedger
 import Boltzmann.Estimates.Prop97QualifiedInterface
+import Boltzmann.Estimates.Prop97Section15CapsAtomLogBound
 import Boltzmann.Estimates.Prop97WordRealization
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
