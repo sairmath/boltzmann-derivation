@@ -36,6 +36,7 @@ open GeneralCutFreeFixedParameters MoleculeData.GeneralCutAnchoredIntegral
 open MoleculeData.GeneralCutOrderedCoordinates
 open MixedFixedRootComposition ActualNormalCNativeState ActualTopCCopiedAnchor
 open RetainedFixedBottomDisintegration RetainedFixedTopDisintegration
+open ActualNormalThreeAngularChart GeneralCutOutputKernelComposition
 open Kinetic Proposition97Qualified BlueprintActualCoveredNativeLayerRecursion
 open RawIncidence RawIncidence.CutComponent RawIncidence.OperationTree
 open MixedFixedRootComposition.Blocks MixedFixedRootComposition.Reorder MixedFixedRootComposition.Reorder.Word
@@ -3293,6 +3294,258 @@ theorem actual_restored_initial_gaussian_mass
     exact initial.trans ((mul_le_mul_right inverseBound _).trans_eq (mul_one _))
 
 end OriginalBottomMass
+
+
+-- For an unaffected cut, the existing raw inverse reads BOTH supplied
+-- outputs pointwise. The proof uses this exact cut's old inverse law;
+-- no own-source AE fact is promoted to an arbitrary fixed fiber.
+private theorem isolated_output_readback
+    (M : MoleculeData) (path : M.WellFormed) (selection : Finset M.incidence.Atom)
+    (unaffected : IsEmpty (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+      path.linePathWellFormed selection)) (dimension : ℕ)
+    (pair : Definition73AllEdgeRealAssociatedVariables dimension
+        (generalCutOutputData M path selection true).incidence ×
+      Definition73AllEdgeRealAssociatedVariables dimension
+        (generalCutOutputData M path selection false).incidence) :
+    generalCutJointOutputState M path selection
+      (generalCutOriginalState path.linePathWellFormed path.parentAcyclic selection
+        (recoverOriginalCutPair M path selection dimension pair)) = pair := by
+  let whole := MixedFixedRootComposition.wholeOf M path selection pair
+  let original := MixedFixedRootComposition.unaffectedInverseState M path selection
+    unaffected dimension whole
+  have inverse := MixedFixedRootComposition.originalState_unaffectedInverseState M path
+    selection unaffected dimension whole
+  have outputs : generalCutJointOutputState M path selection
+      (generalCutOriginalState path.linePathWellFormed path.parentAcyclic selection original) = pair := by
+    rw [inverse]
+    exact Prod.ext (MixedFixedRootComposition.outputState_wholeOf_true M path selection pair)
+      (MixedFixedRootComposition.outputState_wholeOf_false M path selection pair)
+  have recover := recoverOriginalCutPair_read M path selection dimension original
+  rw [outputs] at recover
+  rw [recover]
+  exact outputs
+
+private def isolatedFixedOriginalEdge
+    (M : MoleculeData) (path : M.WellFormed) (selection : Finset M.incidence.Atom)
+    (unaffected : IsEmpty (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+      path.linePathWellFormed selection))
+    (edge : (generalCutOutputData M path selection false).incidence.Edge) : M.incidence.Edge :=
+  (MixedFixedRootComposition.unaffectedEdgeEquiv M path selection unaffected).symm
+    (generalCutOutputEdgeEquiv M path selection false edge).val
+
+-- The isolated child's ALL edges inherit the actual parent box, including
+-- empty edges. The representatives and fields are fixed before states.
+private theorem isolated_fixed_position_box
+    (M : MoleculeData) (path : M.WellFormed) (selection : Finset M.incidence.Atom)
+    (unaffected : IsEmpty (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+      path.linePathWellFormed selection)) (dimension : ℕ)
+    (center : M.incidence.Edge → Position dimension) (radius : M.incidence.Edge → ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension M.incidence)
+    (member : state ∈ ActualFreeSpatialBoxDescent.edgePositionBox M.incidence center radius) :
+    generalCutOutputState M path selection false
+        (generalCutOriginalState path.linePathWellFormed path.parentAcyclic selection state) ∈
+      ActualFreeSpatialBoxDescent.edgePositionBox
+        (generalCutOutputData M path selection false).incidence
+        (center ∘ isolatedFixedOriginalEdge M path selection unaffected)
+        (radius ∘ isolatedFixedOriginalEdge M path selection unaffected) := by
+  intro edge
+  have read := MixedFixedRootComposition.phaseReader_unaffectedEdgeEquiv M path selection
+    unaffected dimension state.1 (isolatedFixedOriginalEdge M path selection unaffected edge)
+  dsimp only [isolatedFixedOriginalEdge] at read
+  rw [Equiv.apply_symm_apply] at read
+  change ‖((RawIncidence.OvSegment.GeneralCutPhaseReader.generalCutPhaseReader
+      path.linePathWellFormed path.parentAcyclic selection dimension state.1)
+      (generalCutOutputEdgeEquiv M path selection false edge).val).1 -
+    center (isolatedFixedOriginalEdge M path selection unaffected edge)‖ ≤
+      radius (isolatedFixedOriginalEdge M path selection unaffected edge)
+  rw [read]
+  exact member (isolatedFixedOriginalEdge M path selection unaffected edge)
+
+
+section SelectedNumericalStep
+
+-- A selected head is already removed from the unpaid inventory. The
+-- SAME free reader preserves every remaining incoming-relative norm.
+private theorem selected_unpaid_speed_le
+    (M : MoleculeData) (path : M.WellFormed) (atom : M.incidence.Atom)
+    {tree : ActualProfileCutTree.CutTree M path} (parentSpine : CoSpine tree)
+    (freeTree : ActualProfileCutTree.CutTree
+      (generalCutOutputData M path (Finset.univ.erase atom) true)
+      (generalCutOutputData_wellFormed M path (Finset.univ.erase atom) true))
+    (next : CoSpine freeTree)
+    (selected : selectedAtoms parentSpine = insert atom
+      ((selectedAtoms next).map (outputAtomEmbedding M path (Finset.univ.erase atom) true)))
+    (dimension : ℕ) (epsilon : ℝ)
+    (parent : Definition73AllEdgeRealAssociatedVariables dimension M.incidence)
+    (regular : ∀ site, parent ∈
+      (canonicalFamily path site).definition73RegularContactStateSet epsilon) :
+    nativeUnpaidSpeed next dimension
+      (ActualNativeKeptFreeReadback.freeReader M path (Finset.univ.erase atom) dimension parent) ≤
+        nativeUnpaidSpeed parentSpine dimension parent := by
+  let e := outputAtomEmbedding M path (Finset.univ.erase atom) true
+  let inventory := (Finset.univ \ selectedAtoms next).map e
+  have imageDifferent (site) : e site ≠ atom := by
+    have member := (generalCutOutputAtomEquiv M path (Finset.univ.erase atom) true site).property
+    change decide (e site ∈ Finset.univ.erase atom) = true at member
+    exact (Finset.mem_erase.mp (of_decide_eq_true member)).1
+  have subset : inventory ⊆ Finset.univ \ selectedAtoms parentSpine := by
+    intro original member
+    obtain ⟨site, unpaid, rfl⟩ := Finset.mem_map.mp member
+    refine Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, ?_⟩
+    rw [selected]
+    intro paid
+    rcases Finset.mem_insert.mp paid with same | paid
+    · exact imageDifferent site same
+    · obtain ⟨other, paid, same⟩ := Finset.mem_map.mp paid
+      have sameAtom : other = site := e.injective same
+      exact (Finset.mem_sdiff.mp unpaid).2 (sameAtom ▸ paid)
+  calc
+    _ = ∏ site ∈ inventory,
+        (1 + ‖((canonicalFamily path site).incomingPhasePair parent.1).1.2 -
+          ((canonicalFamily path site).incomingPhasePair parent.1).2.2‖) := by
+      dsimp only [nativeUnpaidSpeed, inventory]
+      rw [Finset.prod_map]
+      apply Finset.prod_congr rfl
+      intro site _
+      exact congrArg (fun r : ℝ => 1 + r)
+        (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
+          M path (Finset.univ.erase atom) dimension epsilon parent regular site)
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+      (fun _ _ => zero_le_one.trans (le_add_of_nonneg_right (norm_nonneg _)))
+      (fun _ _ _ => le_add_of_nonneg_right (norm_nonneg _))
+
+-- This local step is used inside the actual numerical induction. Its
+-- previous estimate is an IH; no whole-word rate or finite CPS is assumed.
+private theorem selected_parent_gaussian_inventory_bound
+    (M : MoleculeData) (path : M.WellFormed) (full : M.IsFull)
+    (atom : M.incidence.Atom)
+    {tree : ActualProfileCutTree.CutTree M path} (parentSpine : CoSpine tree)
+    (freeTree : ActualProfileCutTree.CutTree
+      (generalCutOutputData M path (Finset.univ.erase atom) true)
+      (generalCutOutputData_wellFormed M path (Finset.univ.erase atom) true))
+    (next : CoSpine freeTree)
+    (selected : selectedAtoms parentSpine = insert atom
+      ((selectedAtoms next).map (outputAtomEmbedding M path (Finset.univ.erase atom) true)))
+    (node : PeelNode M path) (nodeCases : ActualPrefixNodeCases M path node)
+    (sameSelection : node.selection = Finset.univ.erase atom)
+    (dimension : ℕ) (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (C : ℝ≥0∞)
+    (U : Definition73AllEdgeRealAssociatedVariables dimension M.incidence → ℝ≥0∞)
+    (supported : ∀ parent, U parent ≠ 0 → ∀ site, parent ∈
+      (canonicalFamily path site).definition73RegularContactStateSet epsilon)
+    (previous : ∀ parent, U parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ M.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2))) /
+          ENNReal.ofReal (nativeUnpaidSpeed parentSpine dimension parent))
+    (parent : Definition73AllEdgeRealAssociatedVariables dimension M.incidence)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension
+      (generalCutOutputData M path (Finset.univ.erase atom) true).incidence)
+    (readback : (∀ site, parent ∈
+      (canonicalFamily path site).definition73RegularContactStateSet epsilon) →
+      ActualNativeKeptFreeReadback.freeReader M path (Finset.univ.erase atom) dimension parent = free) :
+    U parent ≤ (C * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (generalCutOutputData M path (Finset.univ.erase atom) true).incidence.bottomEndEdges,
+        ‖(free.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed next dimension free) := by
+  by_cases nonzero : U parent ≠ 0
+  · have contacts := supported parent nonzero
+    have energy := Section92ActualOriginalPrefixBottomEnergy.actual_node_free_bottom_energy_le_of_cases
+      M path full node nodeCases epsilon parent contacts
+    rw [sameSelection, readback contacts] at energy
+    have inventory := selected_unpaid_speed_le M path atom parentSpine freeTree next selected
+      dimension epsilon parent contacts
+    rw [readback contacts] at inventory
+    have exponential : Real.exp (-gamma *
+        ∑ edge ∈ M.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2) ≤
+      Real.exp (-gamma *
+        ∑ edge ∈ (generalCutOutputData M path (Finset.univ.erase atom) true).incidence.bottomEndEdges,
+          ‖(free.1 edge).2‖ ^ 2) := by
+      apply Real.exp_le_exp.mpr
+      simpa only [neg_mul] using neg_le_neg
+        (mul_le_mul_of_nonneg_left energy gammaNonnegative)
+    exact (previous parent).trans
+      ((ENNReal.div_le_div_right
+        (mul_le_mul' le_rfl (ENNReal.ofReal_le_ofReal exponential)) _).trans
+          (ENNReal.div_le_div_left (ENNReal.ofReal_le_ofReal inventory) _))
+  · rw [not_ne_iff.mp nonzero]
+    exact bot_le
+
+theorem selected_o_gaussian_inventory_step {target child : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma) (C : ℝ≥0∞)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ site, parent ∈ (canonicalFamily R.wf site).definition73RegularContactStateSet epsilon)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.normalSelect deletion shape next.1 next.2) dimension parent))
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension
+      (R.peel (Finset.univ.erase deletion.site.atom)).data.incidence) :
+    (current.afterSelectedO R deletion shape next epsilon).lift (fun _ original => G original)
+        scalar free ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ (R.peel (Finset.univ.erase deletion.site.atom)).data.incidence.bottomEndEdges,
+          ‖(free.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) := by
+  let parent := restore deletion current.choices.1 epsilon free current.theta.1
+  let b := flux deletion current.choices.1 free current.theta.1 * scalar
+  let node : PeelNode R.data R.wf := ⟨Finset.univ.erase deletion.site.atom,
+    fun tree next => .normalSelect deletion shape tree next⟩
+  exact selected_parent_gaussian_inventory_bound R.data R.wf R.full deletion.site.atom
+    (.normalSelect deletion shape next.1 next.2) next.1 next.2 rfl node
+    (Or.inr (Or.inl ⟨child, deletion, shape, rfl⟩)) rfl dimension epsilon gamma gammaNonnegative C
+    (fun state => current.lift (fun _ original => G original) b state)
+    (supported b) (previous b) parent free
+    (fun regular => ActualSelectedOReadback.freeReader_restore_of_original_regular deletion
+      (canonicalFamily R.wf) current.choices.1 epsilon free current.theta.1 regular)
+
+theorem selected_c_gaussian_inventory_step {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma) (C : ℝ≥0∞)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.collisionSelect R.wf site kind shape next.1 next.2) dimension parent))
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension (R.peel (Finset.univ.erase site)).data.incidence) :
+    (current.afterSelectedC R site kind shape next epsilon).lift (fun _ original => G original)
+        scalar free ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ (R.peel (Finset.univ.erase site)).data.incidence.bottomEndEdges,
+          ‖(free.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) := by
+  let parent := ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape
+    current.choices.1 epsilon free current.theta.1
+  let b := ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape
+    current.choices.1 free current.theta.1 * scalar
+  let node : PeelNode R.data R.wf := ⟨Finset.univ.erase site,
+    fun tree next => .collisionSelect R.wf site kind shape tree next⟩
+  exact selected_parent_gaussian_inventory_bound R.data R.wf R.full site
+    (.collisionSelect R.wf site kind shape next.1 next.2) next.1 next.2 rfl node
+    (Or.inr (Or.inr ⟨site, kind, shape, rfl⟩)) rfl dimension epsilon gamma gammaNonnegative C
+    (fun state => current.lift (fun _ original => G original) b state)
+    (supported b) (previous b) parent free
+    (fun regular => Section92ActualCanonicalPrefixJoint.selected_c_restore_reader R.data R.wf
+      site R.full kind shape current.choices.1 epsilon free current.theta.1 regular)
+
+end SelectedNumericalStep
 
 end
 end Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent

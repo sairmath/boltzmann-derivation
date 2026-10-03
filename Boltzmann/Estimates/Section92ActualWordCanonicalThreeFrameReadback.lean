@@ -92,6 +92,39 @@ private def BuildFrame.spine {target : MoleculeData} (wf : target.WellFormed)
     (frame : BuildFrame target) : CoSpineOn frame.remainder.data frame.remainder.wf :=
   build wf frame.remainder frame.reversed frame.valid frame.image
 
+private theorem BuildFrame.walk_terminal {target : MoleculeData} (wf : target.WellFormed) :
+    ∀ (n : ℕ) (frame : BuildFrame target), frame.reversed.length ≤ n + 1 →
+      (frame.walk wf n).spine wf =
+        ⟨.leaf (frame.walk wf n).remainder.data (frame.walk wf n).remainder.wf,
+          .leaf (frame.walk wf n).remainder.data (frame.walk wf n).remainder.wf⟩ := by
+  intro n
+  induction n with
+  | zero =>
+      intro frame bound
+      rcases frame with ⟨R, reversed, valid, image, complete⟩
+      cases reversed with
+      | nil => exact build_nil wf R valid image
+      | cons B rest =>
+          cases rest with
+          | nil => exact build_singleton wf R B valid image
+          | cons B' rest =>
+              simp only [List.length_cons] at bound
+              omega
+  | succ n previous =>
+      intro frame bound
+      change ((frame.advance wf).walk wf n).spine wf = _
+      apply previous
+      rcases frame with ⟨R, reversed, valid, image, complete⟩
+      cases reversed with
+      | nil => simp only [BuildFrame.advance, List.length_nil]; omega
+      | cons B rest =>
+          cases rest with
+          | nil => simp only [BuildFrame.advance, List.length_cons, List.length_nil]; omega
+          | cons B' rest =>
+              change (B' :: rest).length ≤ n + 1
+              simp only [List.length_cons] at bound ⊢
+              omega
+
 private theorem initialFrame_spine {source : InitialGainMolecule} {family : Family} {d : ℕ}
     {epsilon : ℝ} {constants : Constants}
     {input : QualifiedSourceInput source family d epsilon}
@@ -515,6 +548,46 @@ theorem actual_build_prefix_position_box
         (radius ∘ actualBuildPrefixOriginalEdge output leaf no33B n) :=
   BuildFrame.walkState_position_box (output.word.trace leaf.1).target_wellFormed dimension
     n (initialFrame output leaf no33B) center radius state inside
+
+/-- The SAME literal prefix walk retains regular contact, original port
+phases and signed clocks. This exposes its existing joint state proof for
+the actual numerical CPS fold; the caller supplies only original contact,
+never a remainder alignment or a new reader. -/
+theorem actual_build_prefix_frame_source_readback
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence)
+    (regular : ∀ atom, state ∈
+      (ActualNativeFreeSpine.canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet epsilon) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let read := actualBuildPrefixState output leaf no33B n dimension state
+    (∀ atom, read ∈
+      (ActualNativeFreeSpine.canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon) ∧
+      (∀ port, read.1 (R.data.incidence.portEdge port) =
+        state.1 ((output.word.target leaf.1).incidence.portEdge (R.port port))) ∧
+      ∀ atom, read.2 atom = state.2 (R.atom atom) := by
+  exact BuildFrame.walkState_facts (output.word.trace leaf.1).target_wellFormed dimension
+    state epsilon n (initialFrame output leaf no33B) state regular
+      (fun _ => rfl) (fun _ => rfl)
+
+/-- The actual final prefix is its literal base leaf, including an empty
+plan. The stage is computed from the original refinement plan; no caller
+supplies a terminal alignment or a replacement tree. -/
+theorem actual_build_prefix_terminal_spine
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    let n := (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length - 1
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    actualBuildPrefixSpine output leaf no33B n = ⟨.leaf R.data R.wf, .leaf R.data R.wf⟩ := by
+  intro n R
+  apply BuildFrame.walk_terminal
+  change (refinePlan (normalThreeSelect output leaf)
+    (outputMolecule output.word leaf)).reverse.length ≤ n + 1
+  rw [List.length_reverse]
+  dsimp only [n]
+  omega
 
 /-- The zero prefix is exactly the existing word spine and identity reader. -/
 theorem actual_build_prefix_zero (output : Output constants input) (leaf : Leaf output.word)
