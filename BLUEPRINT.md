@@ -3,8 +3,8 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-03 23:25 UTC (16:25 PDT).** Published main is
-`3035523dd`. Green means that the listed local results are proved and
+**Snapshot: 2026-10-03 23:55 UTC (16:55 PDT).** Published main is
+`867f73d51`. Green means that the listed local results are proved and
 merged; it never means that a whole chapter or its downstream is closed.
 Work outside main is recorded with its fixed commit and is **not** counted
 as merged.
