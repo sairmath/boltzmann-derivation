@@ -718,5 +718,27 @@ theorem actual_build_prefix_bottom_energy_le
         exact transport_prefix_energy property next (readEq d state) peeled
   exact prefixes n guard
 
+
+/-- The literal signed end-energy balance, exposed for HUB's same-gamma Gaussian recursion. -/
+theorem actual_cut_signed_end_energy_add
+    (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (d : ℕ) (epsilon : ℝ)
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
+    (state : Definition73AllEdgeRealAssociatedVariables d data.incidence)
+    (regular : ∀ atom, state ∈
+      (presentations atom).definition73RegularContactStateSet epsilon) :
+    let free := generalCutOutputData data wf selection true
+    let fixed := generalCutOutputData data wf selection false
+    let freeState := ActualNativeKeptFreeReadback.freeReader data wf selection d state
+    let fixedState := generalCutOutputState data wf selection false
+      (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state)
+    ((∑ edge ∈ free.incidence.bottomEndEdges, ‖(freeState.1 edge).2‖ ^ 2) -
+        ∑ edge ∈ free.incidence.fixedEndEdges, ‖(freeState.1 edge).2‖ ^ 2) +
+      ((∑ edge ∈ fixed.incidence.bottomEndEdges, ‖(fixedState.1 edge).2‖ ^ 2) -
+        ∑ edge ∈ fixed.incidence.fixedEndEdges, ‖(fixedState.1 edge).2‖ ^ 2) =
+      ((∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2) -
+        ∑ edge ∈ data.incidence.fixedEndEdges, ‖(state.1 edge).2‖ ^ 2) := by
+  exact actual_cut_signedEnergy_add data wf selection d epsilon presentations state regular
+
 end
 end Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
