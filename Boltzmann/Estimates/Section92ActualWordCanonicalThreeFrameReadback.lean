@@ -118,6 +118,124 @@ private def BuildFrame.walkState {target : MoleculeData} (wf : target.WellFormed
   | n + 1, frame, state => walkState wf dimension n (frame.advance wf)
       (frame.advanceState wf dimension state)
 
+/-- The dependent frame and its state move together along the literal
+build. This private pair avoids assuming an alignment at a later frame. -/
+private def BuildFrame.walkedState {target : MoleculeData} (wf : target.WellFormed)
+    (dimension n : ℕ) (frame : BuildFrame target)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence) :
+    Σ next : BuildFrame target,
+      Definition73AllEdgeRealAssociatedVariables dimension next.remainder.data.incidence :=
+  ⟨frame.walk wf n, frame.walkState wf dimension n state⟩
+
+private theorem BuildFrame.walkedState_succ_right {target : MoleculeData}
+    (wf : target.WellFormed) (dimension : ℕ) :
+    ∀ (n : ℕ) (frame : BuildFrame target)
+      (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence),
+      frame.walkedState wf dimension (n + 1) state =
+        let current := frame.walk wf n
+        ⟨current.advance wf,
+          current.advanceState wf dimension (frame.walkState wf dimension n state)⟩
+  | 0, _, _ => rfl
+  | n + 1, frame, state => by
+      exact BuildFrame.walkedState_succ_right wf dimension n (frame.advance wf)
+        (frame.advanceState wf dimension state)
+
+private theorem BuildFrame.walk_succ_right {target : MoleculeData}
+    (wf : target.WellFormed) : ∀ (n : ℕ) (frame : BuildFrame target),
+      frame.walk wf (n + 1) = (frame.walk wf n).advance wf
+  | 0, _ => rfl
+  | n + 1, frame => BuildFrame.walk_succ_right wf n (frame.advance wf)
+
+/-- The actual prefix node keeps its supplied continuation literally.
+These are constructors of the existing co-spine, not new kernels. -/
+def ActualPrefixNodeCases (data : MoleculeData) (wf : data.WellFormed)
+    (node : PeelNode data wf) : Prop :=
+  (∃ (selection : Finset data.incidence.Atom) (step : KeptStep data wf selection),
+      node = PeelNode.ofKept selection step) ∨
+    (∃ (target : MoleculeData) (deletion : ODeletion data target)
+        (shape : (generalCutOutputData data wf (Finset.univ.erase deletion.site.atom)
+          false).incidence.PieceIsThree Finset.univ Finset.univ),
+      node = ⟨Finset.univ.erase deletion.site.atom,
+        fun free next => .normalSelect deletion shape free next⟩) ∨
+    (∃ (site : data.incidence.Atom) (kind : data.incidence.atomKind site = .C)
+        (shape : (generalCutOutputData data wf (Finset.univ.erase site)
+          false).incidence.PieceIsThree Finset.univ Finset.univ),
+      node = ⟨Finset.univ.erase site,
+        fun free next => .collisionSelect wf site kind shape free next⟩)
+
+private theorem actual_peel_node_cases {target : MoleculeData} (wf : target.WellFormed)
+    (R : FreeRemainder target) (B : Block target.incidence) (rest : Finset target.incidence.Atom)
+    (valid : B.Valid (Finset.univ \ rest)) (disjoint : Disjoint B.atoms rest)
+    (image : ∀ y, y ∈ B.atoms ∪ rest ↔ y ∈ Set.range R.atom) :
+    ActualPrefixNodeCases R.data R.wf (peelNode wf R B rest valid disjoint image) := by
+  have key : ∀ (tag : Tag) (htag : B.tag = tag),
+      ActualPrefixNodeCases R.data R.wf
+        (peelNodeOfTag wf R B rest tag htag valid disjoint image) := by
+    intro tag htag
+    cases tag with
+    | two =>
+        simp only [peelNodeOfTag, twoNode]
+        split_ifs
+        · exact Or.inl ⟨_, _, rfl⟩
+        · unfold twoONode
+          dsimp only
+          split_ifs <;> exact Or.inl ⟨_, _, rfl⟩
+    | three =>
+        simp only [peelNodeOfTag, threeNode]
+        split_ifs
+        · unfold threeCNode
+          split_ifs
+          · exact Or.inr (Or.inr ⟨_, _, _, rfl⟩)
+          · exact Or.inl ⟨_, _, rfl⟩
+        · unfold threeONode
+          dsimp only
+          split_ifs
+          · exact Or.inr (Or.inl ⟨_, _, _, rfl⟩)
+          · exact Or.inl ⟨_, _, rfl⟩
+    | isolated => exact Or.inl ⟨_, _, rfl⟩
+  exact key B.tag rfl
+
+private theorem transported_spine_eq {target : MoleculeData}
+    {R₁ R₂ R₃ : FreeRemainder target} (h₁ : R₁ = R₃) (h₂ : R₂ = R₃)
+    (s₁ : CoSpineOn R₁.data R₁.wf) (s₂ : CoSpineOn R₂.data R₂.wf)
+    (same : HEq s₁ s₂) :
+    Eq.mp (congrArg (fun R : FreeRemainder target => CoSpineOn R.data R.wf) h₁) s₁ =
+      Eq.mp (congrArg (fun R : FreeRemainder target => CoSpineOn R.data R.wf) h₂) s₂ := by
+  cases h₁
+  cases h₂
+  exact eq_of_heq same
+
+private theorem BuildFrame.head {target : MoleculeData} (wf : target.WellFormed)
+    (frame : BuildFrame target) (more : 2 ≤ frame.reversed.length) :
+    ∃ node : PeelNode frame.remainder.data frame.remainder.wf,
+      ∃ remainderEq : (frame.advance wf).remainder = frame.remainder.peel node.selection,
+        let next : CoSpineOn (frame.remainder.peel node.selection).data
+            (frame.remainder.peel node.selection).wf :=
+          Eq.mp (congrArg (fun R : FreeRemainder target => CoSpineOn R.data R.wf) remainderEq)
+            ((frame.advance wf).spine wf)
+        ActualPrefixNodeCases frame.remainder.data frame.remainder.wf node ∧
+          frame.spine wf =
+            ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩ ∧
+          ∀ dimension
+            (state : Definition73AllEdgeRealAssociatedVariables dimension
+              frame.remainder.data.incidence),
+            HEq (frame.advanceState wf dimension state)
+              (ActualNativeKeptFreeReadback.freeReader frame.remainder.data frame.remainder.wf
+                node.selection dimension state) := by
+  cases frame with
+  | mk R reversed valid image complete =>
+      cases reversed with
+      | nil => simp only [List.length_nil] at more; omega
+      | cons B tail =>
+          cases tail with
+          | nil => simp only [List.length_cons, List.length_nil] at more; omega
+          | cons B' rest =>
+              let node := peelNode wf R B (∅ ∪ atomsOf (B' :: rest))
+                valid.1 valid.2.1 (image_head image)
+              refine ⟨node, rfl, actual_peel_node_cases wf R B _ valid.1 valid.2.1
+                (image_head image), ?_, fun _ _ => HEq.rfl⟩
+              exact build_cons_cons wf R B B' rest valid image
+
 private theorem cut_reader_port_phase (target : MoleculeData) (wf : target.WellFormed)
     (selection : Finset target.incidence.Atom) (side : Bool) (dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension target.incidence)
@@ -284,6 +402,98 @@ private def componentFrame (output : Output constants input) (leaf : Leaf output
     (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
       ((outputMolecule output.word leaf).drop (i + 1))).length
 
+/-- The remainder after exactly n steps of this actual reversed build.
+No remainder or build is chosen by the caller. -/
+def actualBuildPrefixFreeRemainder (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ) : FreeRemainder (output.word.target leaf.1) :=
+  ((initialFrame output leaf no33B).walk
+    (output.word.trace leaf.1).target_wellFormed n).remainder
+
+/-- The literal continuation of the same actual build at this prefix. -/
+def actualBuildPrefixSpine (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ) :
+    CoSpineOn (actualBuildPrefixFreeRemainder output leaf no33B n).data
+      (actualBuildPrefixFreeRemainder output leaf no33B n).wf :=
+  ((initialFrame output leaf no33B).walk
+    (output.word.trace leaf.1).target_wellFormed n).spine
+      (output.word.trace leaf.1).target_wellFormed
+
+/-- Read through these same literal prefix cuts, keeping the complete
+correlated state and original signed clocks. -/
+def actualBuildPrefixState (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence) :
+    Definition73AllEdgeRealAssociatedVariables dimension
+      (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence :=
+  (initialFrame output leaf no33B).walkState (output.word.trace leaf.1).target_wellFormed
+    dimension n state
+
+/-- The zero prefix is exactly the existing word spine and identity reader. -/
+theorem actual_build_prefix_zero (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    actualBuildPrefixSpine output leaf no33B 0 = wordSpine output leaf no33B ∧
+      ∀ dimension (state : Definition73AllEdgeRealAssociatedVariables dimension
+        (output.word.target leaf.1).incidence),
+        actualBuildPrefixState output leaf no33B 0 dimension state = state :=
+  ⟨rfl, fun _ _ => rfl⟩
+
+/-- A real nonterminal prefix exposes its literal peel node, continuation
+and complete free reader. The only index condition says this actual plan
+still has a fixed block and a remaining base; no alignment is assumed. -/
+theorem actual_build_prefix_head (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n : ℕ)
+    (more : n + 1 <
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length) :
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    ∃ node : PeelNode R.data R.wf,
+      ∃ remainderEq : actualBuildPrefixFreeRemainder output leaf no33B (n + 1) =
+          R.peel node.selection,
+        let next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf :=
+          Eq.mp (congrArg (fun R : FreeRemainder (output.word.target leaf.1) =>
+              CoSpineOn R.data R.wf) remainderEq)
+            (actualBuildPrefixSpine output leaf no33B (n + 1))
+        ActualPrefixNodeCases R.data R.wf node ∧
+          actualBuildPrefixSpine output leaf no33B n =
+            ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩ ∧
+          ∀ dimension
+            (state : Definition73AllEdgeRealAssociatedVariables dimension
+              (output.word.target leaf.1).incidence),
+            HEq (actualBuildPrefixState output leaf no33B (n + 1) dimension state)
+              (ActualNativeKeptFreeReadback.freeReader R.data R.wf node.selection dimension
+                (actualBuildPrefixState output leaf no33B n dimension state)) := by
+  let root := initialFrame output leaf no33B
+  let wf := (output.word.trace leaf.1).target_wellFormed
+  let frame := root.walk wf n
+  have rootLength : root.reversed.length =
+      (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length :=
+    List.length_reverse
+  have bound : n < root.reversed.length := by rw [rootLength]; omega
+  have drop := root.walk_drop wf n bound
+  have frameLength : 2 ≤ frame.reversed.length := by
+    change 2 ≤ (root.walk wf n).reversed.length
+    rw [drop, List.length_drop, rootLength]
+    omega
+  obtain ⟨node, remainderEq, nodeCases, spineEq, readEq⟩ := frame.head wf frameLength
+  have nextR : actualBuildPrefixFreeRemainder output leaf no33B (n + 1) =
+      (actualBuildPrefixFreeRemainder output leaf no33B n).peel node.selection :=
+    (congrArg BuildFrame.remainder (root.walk_succ_right wf n)).trans remainderEq
+  refine ⟨node, nextR, nodeCases, ?_, ?_⟩
+  · have pairEq := congrArg (fun next : BuildFrame (output.word.target leaf.1) =>
+        (⟨next.remainder, next.spine wf⟩ :
+          Σ R : FreeRemainder (output.word.target leaf.1), CoSpineOn R.data R.wf))
+      (root.walk_succ_right wf n)
+    have sameNext := (Sigma.mk.inj_iff.mp pairEq).2
+    have transported := transported_spine_eq nextR remainderEq
+      (actualBuildPrefixSpine output leaf no33B (n + 1))
+      ((frame.advance wf).spine wf) sameNext
+    rw [transported]
+    exact spineEq
+  · intro dimension state
+    have stateEq := (Sigma.mk.inj_iff.mp
+      (root.walkedState_succ_right wf dimension n state)).2
+    exact stateEq.trans (readEq dimension (root.walkState wf dimension n state))
+
 /-- The actual free remainder reached after the later refined blocks of
 the same legal-word output have been peeled. The caller supplies no frame. -/
 def actualComponentFreeRemainder (output : Output constants input) (leaf : Leaf output.word)
@@ -310,6 +520,31 @@ def actualComponentState (output : Output constants input) (leaf : Leaf output.w
   (initialFrame output leaf no33B).walkState (output.word.trace leaf.1).target_wellFormed
     dimension (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
       ((outputMolecule output.word leaf).drop (i + 1))).length state
+
+/-- The component remainder is the actual build prefix determined by the
+later refined blocks of the same output. -/
+theorem actual_component_remainder_eq_build_prefix (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ) :
+    actualComponentFreeRemainder output leaf no33B i =
+      actualBuildPrefixFreeRemainder output leaf no33B
+        (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+          ((outputMolecule output.word leaf).drop (i + 1))).length := rfl
+
+theorem actual_component_spine_eq_build_prefix (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i : ℕ) :
+    actualComponentSpine output leaf no33B i =
+      actualBuildPrefixSpine output leaf no33B
+        (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+          ((outputMolecule output.word leaf).drop (i + 1))).length := rfl
+
+theorem actual_component_state_eq_build_prefix (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (i dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence) :
+    actualComponentState output leaf no33B i dimension state =
+      actualBuildPrefixState output leaf no33B
+        (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+          ((outputMolecule output.word leaf).drop (i + 1))).length dimension state := rfl
 
 /-- Pointwise regular-contact, all-port phase and signed-clock readback
 for the computed actual frame. No ambient AE assertion is restricted to
