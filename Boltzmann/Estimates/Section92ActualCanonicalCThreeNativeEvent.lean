@@ -370,6 +370,155 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
 links, or the original event head on the SAME canonical C native law. Its
 primitive restriction keeps the current free tuple and scalar, and the
 original epsilon factor. No numerical amplitude or rate is a premise. -/
+theorem actual_weighted_c_three_supported_J_native_primitive_restriction
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    let restored := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta
+    InitialGainGoodness.HasGainAt (inheritedGain output.word leaf) X.atoms ∨
+      ((∃ (old : (output.word.target leaf.1).incidence.Atom)
+          (q p e1 : (output.word.target leaf.1).incidence.Port),
+          GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i) old q ∧
+          X.IsFixedPort e1 ∧ X.IsFreePort p ∧
+          (output.word.target leaf.1).incidence.portAtom p = site ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+        ∃ p q : (output.word.target leaf.1).incidence.Port,
+          X.EndPairAt site p q ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ kindR : R.data.incidence.atomKind s = .C,
+          let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+          let F := R.peel (Finset.univ.erase s)
+          ∃ (shape : fixed.incidence.PieceIsThree Finset.univ Finset.univ)
+            (port : fixed.incidence.Port),
+            fixed.incidence.edgeForm (fixed.incidence.portEdge port) = .nonemptyEnd .fixed ∧
+            (∀ atom : fixed.incidence.Atom,
+              let p := nativePresentations R.data R.wf s R.full kindR shape
+                (ActualNativeFreeSpine.canonicalFamily R.wf) atom
+              (if fixed.incidence.portSide port = .bottom then p.bottomPortAtSlot 0
+                else p.topPortAtSlot 0) = port) ∧
+            ∃ external : Option (F.data.incidence.Atom × F.data.incidence.Port),
+              (∀ a p, external = some (a, p) →
+                F.data.incidence.portAtom p = a ∧
+                GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i)
+                  (F.atom a) (F.port p)) ∧
+              let event : Set (Definition73AllEdgeRealAssociatedVariables d R.data.incidence) :=
+                {current |
+                  let value := ActualNativeKeptFreeReadback.freeReader R.data R.wf
+                    (Finset.univ.erase s) d current
+                  let child := ActualNormalCFixedReadback.actualFixedReader R.data R.wf s current
+                  ∀ atom : fixed.incidence.Atom,
+                    q1217ThreePortEvent atom port (farThreshold d p.epsilon) (nearThreshold d p.epsilon)
+                      ((external.map fun pair => value.2 pair.1).getD 0)
+                      ((external.map fun pair =>
+                        (value.1 (F.data.incidence.portEdge pair.2)).1).getD 0) child}
+              (∀ state, restored state ≠ 0 →
+                actualComponentState output leaf no33B i d state ∈ event) ∧
+              ∃ (tailChoices : Choices (actualComponentSpine output leaf no33B i).2)
+                (tailTheta : Angles (actualComponentSpine output leaf no33B i).2 d)
+                (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞) →
+                  ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  ∀ scalar current, lift (fun b original => restored original * H b original)
+                    scalar current ≠ 0 →
+                  (∀ atom, current ∈
+                    (ActualNativeFreeSpine.canonicalFamily R.wf atom).definition73RegularContactStateSet
+                      p.epsilon) ∧
+                  ∀ atom, current.2 atom ∈ Set.Ioo
+                    ((((source.molecule.data.layers.atomLayer
+                      ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) - 1) *
+                      (input.tau.1 : ℝ))
+                    (((source.molecule.data.layers.atomLayer
+                      ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) *
+                      (input.tau.1 : ℝ))) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    R.data.incidence => event.indicator (fun current =>
+                      lift (fun b original => restored original * H b original) obs.1 current) obs.2)) ∧
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+                      p.epsilon theta (fun obs => restored obs.2 * H obs.1 obs.2) =
+                    unweighted (actualComponentSpine output leaf no33B i).2 tailChoices R.full d
+                      p.epsilon tailTheta (fun obs => event.indicator (fun current =>
+                        lift (fun b original => restored original * H b original) obs.1 current) obs.2)) ∧
+                ∃ (geometry : ActualMixedNormalAngularPrefix.CGeometry R.data s)
+                  (free : ActualProfileCutTree.CutTree
+                    (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+                    (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+                  (next : CoSpine free),
+                  actualComponentSpine output leaf no33B i =
+                    ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+                      CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ ∧
+                  ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                      (output.word.target leaf.1).incidence → ℝ≥0∞,
+                    Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                      (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                    ∀ scalar : ℝ≥0∞,
+                      let U := fun current => lift (fun b original => restored original * H b original) scalar current
+                      let c := ENNReal.ofReal (definition73AssociatedEpsilonFactor d fixed.incidence p.epsilon)
+                      canonicalPrimitiveRestriction R.data R.wf s R.full kindR shape geometry
+                        port external p.epsilon (farThreshold d p.epsilon)
+                        (nearThreshold d p.epsilon) U c := by
+  intro restored
+  rcases restored_weighted_covered_c_three_supported_event_or_original_payment
+    p hd two f0 finite output leaf no33B i X site lookup atoms three kind unselected
+    choices orientations schedule theta beta q ell before highest with marked | linked | native
+  · exact Or.inl marked
+  · exact Or.inr (Or.inl linked)
+  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
+      external, ownsExternal, support, tailChoices, tailTheta, lift, clockSupport, measurableLift, sameJ⟩
+    refine Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
+      external, ownsExternal, support, tailChoices, tailTheta, lift, clockSupport, measurableLift, sameJ, ?_⟩)
+    let R := actualComponentFreeRemainder output leaf no33B i
+    obtain ⟨s', read', _kind', _shape', free, next, head⟩ :=
+      actual_unselected_c_three_frame_head output leaf no33B i X site
+        lookup atoms three kind unselected
+    have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
+    subst s'
+    let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
+    have actualHead : actualComponentSpine output leaf no33B i =
+        ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
+          CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ := by
+      exact head
+    refine ⟨geometry, free, next, actualHead, ?_⟩
+    intro H hH scalar U c
+    have pairMeas : Measurable
+        (fun current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
+          (scalar, current)) := measurable_const.prodMk measurable_id
+    have sliced := (measurableLift H hH).comp pairMeas
+    have measurableW : Measurable ((framePortEvent R.data R.wf s port external
+        (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
+      simpa only [framePortEvent, Function.comp_def, U, R, restored,
+        FreeRemainder.peel] using sliced
+    exact canonical_primitive_restriction R.data R.wf s R.full kindR shape geometry
+      port fixedPort external p.epsilon (farThreshold d p.epsilon)
+      (nearThreshold d p.epsilon) U measurableW c
+
+/-- The old primitive-restriction arity forgets only the same-lift physical clock support. -/
 theorem actual_weighted_c_three_J_native_primitive_restriction
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (i : ℕ)
@@ -470,39 +619,17 @@ theorem actual_weighted_c_three_J_native_primitive_restriction
                         port external p.epsilon (farThreshold d p.epsilon)
                         (nearThreshold d p.epsilon) U c := by
   intro restored
-  rcases restored_weighted_covered_c_three_fixed_event_or_original_payment
+  rcases actual_weighted_c_three_supported_J_native_primitive_restriction
     p hd two f0 finite output leaf no33B i X site lookup atoms three kind unselected
     choices orientations schedule theta beta q ell before highest with marked | linked | native
   · exact Or.inl marked
   · exact Or.inr (Or.inl linked)
-  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
-      external, ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ⟩
-    refine Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot,
-      external, ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ, ?_⟩)
-    let R := actualComponentFreeRemainder output leaf no33B i
-    obtain ⟨s', read', _kind', _shape', free, next, head⟩ :=
-      actual_unselected_c_three_frame_head output leaf no33B i X site
-        lookup atoms three kind unselected
-    have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
-    subst s'
-    let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
-    have actualHead : actualComponentSpine output leaf no33B i =
-        ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) free (.leaf _ _),
-          CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) free next⟩ := by
-      exact head
-    refine ⟨geometry, free, next, actualHead, ?_⟩
-    intro H hH scalar U c
-    have pairMeas : Measurable
-        (fun current : Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
-          (scalar, current)) := measurable_const.prodMk measurable_id
-    have sliced := (measurableLift H hH).comp pairMeas
-    have measurableW : Measurable ((framePortEvent R.data R.wf s port external
-        (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
-      simpa only [framePortEvent, Function.comp_def, U, R, restored,
-        FreeRemainder.peel] using sliced
-    exact canonical_primitive_restriction R.data R.wf s R.full kindR shape geometry
-      port fixedPort external p.epsilon (farThreshold d p.epsilon)
-      (nearThreshold d p.epsilon) U measurableW c
+  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
+      ownsExternal, support, tailChoices, tailTheta, lift, _clockSupport,
+      measurableLift, sameJ, geometry, free, next, actualHead, primitive⟩
+    exact Or.inr (Or.inr ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
+      ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ,
+      geometry, free, next, actualHead, primitive⟩)
 
 end
 end Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent

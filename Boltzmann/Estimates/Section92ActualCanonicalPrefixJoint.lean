@@ -280,7 +280,8 @@ private theorem measurable_weighted_original_graph_test
     p hd two f0 finite input beta q ell before highest).ite graph measurable_const).indicator
       (measurableSet_allEdgeCell output leaf)
 
-private theorem weighted_original_graph_test_eq_masked
+/-- The literal weighted original graph test keeps its original qualified support mask. -/
+theorem weighted_original_graph_test_eq_masked
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
     (orientations : Orientations (wordSpine output leaf no33B).2)
