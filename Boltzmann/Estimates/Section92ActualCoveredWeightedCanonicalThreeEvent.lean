@@ -129,6 +129,158 @@ private theorem lift_event_indicator {X Y : Type*}
 actual canonical C-three port event. The fixed port and external free-child
 port are chosen before every target state, and nonzero of the original
 observable supplies all source membership and transport facts. -/
+theorem restored_weighted_covered_c_three_fixed_event_or_original_payment
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    let restored := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta
+    InitialGainGoodness.HasGainAt (inheritedGain output.word leaf) X.atoms ∨
+      ((∃ (old : (output.word.target leaf.1).incidence.Atom)
+          (q p e1 : (output.word.target leaf.1).incidence.Port),
+          GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i) old q ∧
+          X.IsFixedPort e1 ∧ X.IsFreePort p ∧
+          (output.word.target leaf.1).incidence.portAtom p = site ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+        ∃ p q : (output.word.target leaf.1).incidence.Port,
+          X.EndPairAt site p q ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ kindR : R.data.incidence.atomKind s = .C,
+          let fixed := generalCutOutputData R.data R.wf (Finset.univ.erase s) false
+          let F := R.peel (Finset.univ.erase s)
+          ∃ (shape : fixed.incidence.PieceIsThree Finset.univ Finset.univ)
+            (port : fixed.incidence.Port),
+            fixed.incidence.edgeForm (fixed.incidence.portEdge port) = .nonemptyEnd .fixed ∧
+            (∀ atom : fixed.incidence.Atom,
+              let p := nativePresentations R.data R.wf s R.full kindR shape
+                (ActualNativeFreeSpine.canonicalFamily R.wf) atom
+              (if fixed.incidence.portSide port = .bottom then p.bottomPortAtSlot 0
+                else p.topPortAtSlot 0) = port) ∧
+            ∃ external : Option (F.data.incidence.Atom × F.data.incidence.Port),
+              (∀ a p, external = some (a, p) →
+                F.data.incidence.portAtom p = a ∧
+                GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i)
+                  (F.atom a) (F.port p)) ∧
+              let event : Set (Definition73AllEdgeRealAssociatedVariables d R.data.incidence) :=
+                {current |
+                  let value := ActualNativeKeptFreeReadback.freeReader R.data R.wf
+                    (Finset.univ.erase s) d current
+                  let child := ActualNormalCFixedReadback.actualFixedReader R.data R.wf s current
+                  ∀ atom : fixed.incidence.Atom,
+                    q1217ThreePortEvent atom port (farThreshold d p.epsilon) (nearThreshold d p.epsilon)
+                      ((external.map fun pair => value.2 pair.1).getD 0)
+                      ((external.map fun pair =>
+                        (value.1 (F.data.incidence.portEdge pair.2)).1).getD 0) child}
+              (∀ state, restored state ≠ 0 →
+                actualComponentState output leaf no33B i d state ∈ event) ∧
+              ∃ (tailChoices : Choices (actualComponentSpine output leaf no33B i).2)
+                (tailTheta : Angles (actualComponentSpine output leaf no33B i).2 d)
+                (lift : (ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞) →
+                  ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d R.data.incidence → ℝ≥0∞),
+                (∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence => H obs.1 obs.2) →
+                  Measurable (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+                    R.data.incidence => event.indicator (fun current =>
+                      lift (fun b original => restored original * H b original) obs.1 current) obs.2)) ∧
+                ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+                    (output.word.target leaf.1).incidence → ℝ≥0∞,
+                  unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d
+                      p.epsilon theta (fun obs => restored obs.2 * H obs.1 obs.2) =
+                    unweighted (actualComponentSpine output leaf no33B i).2 tailChoices R.full d
+                      p.epsilon tailTheta (fun obs => event.indicator (fun current =>
+                        lift (fun b original => restored original * H b original) obs.1 current) obs.2) := by
+  intro restored
+  rcases actual_c_three_geometric_fixed_event_or_original_payment output leaf no33B i X site
+      lookup atoms three kind unselected with marked | linked | native
+  · exact Or.inl marked
+  · exact Or.inr (Or.inl linked)
+  · right; right
+    obtain ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external, ownsExternal, originalEvent⟩ := native
+    refine ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external, ownsExternal, ?_⟩
+    intro event
+    have support : ∀ state, restored state ≠ 0 →
+        actualComponentState output leaf no33B i d state ∈ event := by
+      intro state nonzero
+      obtain ⟨inside, _graph, transport⟩ :=
+        Section92ActualCoveredRestoredWordGaussian.restored_coveredWeightedPlusPayload_nonzero_readback
+          p hd two f0 finite input beta q ell before highest output leaf no33B
+            choices orientations theta schedule state nonzero
+      have transportChart : (output.word.trace leaf.1).stateTransport
+          (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full
+            ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
+              (prefixContactExpansion (output.word.trace leaf.1) input.presentations
+                p.epsilon state))) = state := by
+        rw [(definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).apply_symm_apply]
+        exact transport
+      have selected := originalEvent
+        ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
+          (prefixContactExpansion (output.word.trace leaf.1) input.presentations p.epsilon state))
+        inside
+      simpa only [event, Set.mem_setOf_eq, transportChart] using selected
+    refine ⟨support, ?_⟩
+    let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))).length
+    have bound : n < (refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length := by
+      simpa only [Nat.zero_add, refinePlan] using
+        refined_three_suffix_shorter (normalThreeSelect output leaf)
+          (outputMolecule output.word leaf) 0 i X lookup three
+    obtain ⟨tailChoices, tailTheta, lift, factor, joint, zero, _regular, _mono, _finiteMul,
+        measurableLift⟩ :=
+      exists_covered_weighted_actual_prefix_joint_lift p hd two f0 finite output leaf no33B
+        choices orientations schedule theta beta q ell before highest n (Or.inl bound)
+    refine ⟨tailChoices, tailTheta, lift, ?_, ?_⟩
+    · intro H hH
+      have measurableQ := measurable_actual_weighted_restored p hd two f0 finite output leaf
+        no33B choices orientations schedule theta beta q ell before highest
+      have sourceTest : Measurable (fun obs : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence =>
+          restored obs.2 * H obs.1 obs.2) := (measurableQ.comp measurable_snd).mul hH
+      have rawLift := measurableLift (fun b original => restored original * H b original) sourceTest
+      have same : (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            (actualComponentFreeRemainder output leaf no33B i).data.incidence =>
+          event.indicator (fun current =>
+            lift (fun b original => restored original * H b original) obs.1 current) obs.2) =
+          (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
+            (actualComponentFreeRemainder output leaf no33B i).data.incidence =>
+          lift (fun b original => restored original * H b original) obs.1 obs.2) := by
+        funext obs
+        exact (lift_event_indicator lift restored
+          (actualComponentState output leaf no33B i d) event support joint zero H obs.1 obs.2).symm
+      rw [same]
+      exact rawLift
+    · intro H
+      refine (factor (fun b original => restored original * H b original)).trans ?_
+      apply congrArg (unweighted (actualComponentSpine output leaf no33B i).2 tailChoices
+        (actualComponentFreeRemainder output leaf no33B i).full d p.epsilon tailTheta)
+      funext obs
+      exact lift_event_indicator lift restored
+        (actualComponentState output leaf no33B i d) event support joint zero H obs.1 obs.2
+
+/-- The original public weighted event/J statement keeps its exact arity.
+The strengthened producer supplies this same event, external witness and
+same lift, with only its fixed-end provenance forgotten here. -/
 theorem restored_weighted_covered_c_three_event_or_original_payment
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (i : ℕ)
@@ -210,72 +362,15 @@ theorem restored_weighted_covered_c_three_event_or_original_payment
                       p.epsilon tailTheta (fun obs => event.indicator (fun current =>
                         lift (fun b original => restored original * H b original) obs.1 current) obs.2) := by
   intro restored
-  rcases actual_c_three_geometric_event_or_original_payment output leaf no33B i X site
-      lookup atoms three kind unselected with marked | linked | native
+  rcases restored_weighted_covered_c_three_fixed_event_or_original_payment
+    p hd two f0 finite output leaf no33B i X site lookup atoms three kind unselected
+    choices orientations schedule theta beta q ell before highest with marked | linked | native
   · exact Or.inl marked
   · exact Or.inr (Or.inl linked)
-  · right; right
-    obtain ⟨s, read, kindR, shape, port, nativeSlot, external, ownsExternal, originalEvent⟩ := native
-    refine ⟨s, read, kindR, shape, port, nativeSlot, external, ownsExternal, ?_⟩
-    intro event
-    have support : ∀ state, restored state ≠ 0 →
-        actualComponentState output leaf no33B i d state ∈ event := by
-      intro state nonzero
-      obtain ⟨inside, _graph, transport⟩ :=
-        Section92ActualCoveredRestoredWordGaussian.restored_coveredWeightedPlusPayload_nonzero_readback
-          p hd two f0 finite input beta q ell before highest output leaf no33B
-            choices orientations theta schedule state nonzero
-      have transportChart : (output.word.trace leaf.1).stateTransport
-          (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full
-            ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
-              (prefixContactExpansion (output.word.trace leaf.1) input.presentations
-                p.epsilon state))) = state := by
-        rw [(definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).apply_symm_apply]
-        exact transport
-      have selected := originalEvent
-        ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
-          (prefixContactExpansion (output.word.trace leaf.1) input.presentations p.epsilon state))
-        inside
-      simpa only [event, Set.mem_setOf_eq, transportChart] using selected
-    refine ⟨support, ?_⟩
-    let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
-      ((outputMolecule output.word leaf).drop (i + 1))).length
-    have bound : n < (refinePlan (normalThreeSelect output leaf)
-        (outputMolecule output.word leaf)).length := by
-      simpa only [Nat.zero_add, refinePlan] using
-        refined_three_suffix_shorter (normalThreeSelect output leaf)
-          (outputMolecule output.word leaf) 0 i X lookup three
-    obtain ⟨tailChoices, tailTheta, lift, factor, joint, zero, _regular, _mono, _finiteMul,
-        measurableLift⟩ :=
-      exists_covered_weighted_actual_prefix_joint_lift p hd two f0 finite output leaf no33B
-        choices orientations schedule theta beta q ell before highest n (Or.inl bound)
-    refine ⟨tailChoices, tailTheta, lift, ?_, ?_⟩
-    · intro H hH
-      have measurableQ := measurable_actual_weighted_restored p hd two f0 finite output leaf
-        no33B choices orientations schedule theta beta q ell before highest
-      have sourceTest : Measurable (fun obs : ℝ≥0∞ ×
-          Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence =>
-          restored obs.2 * H obs.1 obs.2) := (measurableQ.comp measurable_snd).mul hH
-      have rawLift := measurableLift (fun b original => restored original * H b original) sourceTest
-      have same : (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
-            (actualComponentFreeRemainder output leaf no33B i).data.incidence =>
-          event.indicator (fun current =>
-            lift (fun b original => restored original * H b original) obs.1 current) obs.2) =
-          (fun obs : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
-            (actualComponentFreeRemainder output leaf no33B i).data.incidence =>
-          lift (fun b original => restored original * H b original) obs.1 obs.2) := by
-        funext obs
-        exact (lift_event_indicator lift restored
-          (actualComponentState output leaf no33B i d) event support joint zero H obs.1 obs.2).symm
-      rw [same]
-      exact rawLift
-    · intro H
-      refine (factor (fun b original => restored original * H b original)).trans ?_
-      apply congrArg (unweighted (actualComponentSpine output leaf no33B i).2 tailChoices
-        (actualComponentFreeRemainder output leaf no33B i).full d p.epsilon tailTheta)
-      funext obs
-      exact lift_event_indicator lift restored
-        (actualComponentState output leaf no33B i d) event support joint zero H obs.1 obs.2
+  · rcases native with ⟨s, read, kindR, shape, port, _fixedPort, nativeSlot,
+      external, ownsExternal, support, tailChoices, tailTheta, lift, measurableLift, sameJ⟩
+    exact Or.inr (Or.inr ⟨s, read, kindR, shape, port, nativeSlot, external, ownsExternal,
+      support, tailChoices, tailTheta, lift, measurableLift, sameJ⟩)
 
 
 end
