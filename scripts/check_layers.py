@@ -48,6 +48,7 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.BlueprintUniformClassRateSums": 8,
     "Boltzmann.Estimates.BlueprintNativeLayerRecursion": 8,
     "Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredOriginalPlusAmplitude": 8,
     "Boltzmann.Estimates.Section14ActualFNativePaperStep": 8,
     "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
     "Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum": 8,
