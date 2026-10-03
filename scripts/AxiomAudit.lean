@@ -732,6 +732,7 @@ import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
 import Boltzmann.Estimates.Prop97C12CertifiedLowerNoWeakTransport
 import Boltzmann.Estimates.Prop97C12CertifiedOutput
 import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
+import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -51918,3 +51919,4 @@ import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
 #print axioms Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian.sectorOriginalTest
 #print axioms Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianTest
 #print axioms Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian.exists_sector_word_speed_gaussian_payment
+#print axioms Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy.actual_build_prefix_bottom_energy_le
