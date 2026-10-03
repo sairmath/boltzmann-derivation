@@ -67,7 +67,7 @@ local notation "A" => generalCutOutputData source wf S true
 local notation "B" => generalCutOutputData source wf S false
 local notation "bwf" => generalCutOutputData_wellFormed source wf S false
 
-private theorem canonical_bottom_signed_energy
+theorem canonical_bottom_signed_energy
     (full : source.IsFull) (kind : source.incidence.atomKind site = .C)
     (shape : (B).incidence.PieceIsThree Finset.univ Finset.univ)
     (schedule : source.incidence.Definition73AtomLinearization)
@@ -90,7 +90,7 @@ private theorem canonical_bottom_signed_energy
   rw [bottom, fixed]
   ring
 
-private theorem canonical_top_signed_energy
+theorem canonical_top_signed_energy
     (full : source.IsFull) (kind : source.incidence.atomKind site = .C)
     (shape : (B).incidence.PieceIsThree Finset.univ Finset.univ)
     (schedule : source.incidence.Definition73AtomLinearization)

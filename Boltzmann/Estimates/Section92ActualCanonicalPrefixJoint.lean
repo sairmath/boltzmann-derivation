@@ -39,6 +39,194 @@ open scoped ENNReal BigOperators
 
 noncomputable section
 
+/-- The literal current-spine unpaid speed product, used by the SAME
+canonical native numerical step. -/
+def nativeUnpaidSpeed {data : MoleculeData} {wf : data.WellFormed}
+    {tree : ActualProfileCutTree.CutTree data wf}
+    (spine : CoSpine tree) (dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence) : ℝ :=
+  ∏ atom ∈ Finset.univ \ selectedAtoms spine,
+    (1 + ‖((canonicalFamily wf atom).incomingPhasePair state.1).1.2 -
+      ((canonicalFamily wf atom).incomingPhasePair state.1).2.2‖)
+
+/-- Every actual unpaid speed factor is positive and at least one. -/
+theorem native_unpaid_speed_one {data : MoleculeData} {wf : data.WellFormed}
+    {tree : ActualProfileCutTree.CutTree data wf}
+    (spine : CoSpine tree) (dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence) :
+    1 ≤ nativeUnpaidSpeed spine dimension state :=
+  Finset.one_le_prod (fun _ _ => le_add_of_nonneg_right (norm_nonneg _))
+
+private theorem native_unpaid_speed_after_kept_le
+    (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (step : KeptStep data wf selection)
+    (free : ActualProfileCutTree.CutTree
+      (generalCutOutputData data wf selection true)
+      (generalCutOutputData_wellFormed data wf selection true))
+    (next : CoSpine free) (dimension : ℕ) (epsilon : ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence)
+    (regular : ∀ atom, state ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon) :
+    nativeUnpaidSpeed next dimension
+        (ActualNativeKeptFreeReadback.freeReader data wf selection dimension state) ≤
+      nativeUnpaidSpeed (.kept selection step free next) dimension state := by
+  let e := ActualProfileCutTree.P818.outputAtomEmbedding data wf selection true
+  let inventory := (Finset.univ \ selectedAtoms next).map e
+  have subset : inventory ⊆
+      Finset.univ \ selectedAtoms (.kept selection step free next) := by
+    intro original member
+    obtain ⟨atom, unpaid, rfl⟩ := Finset.mem_map.mp member
+    refine Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, ?_⟩
+    intro selected
+    change e atom ∈ (selectedAtoms next).map e at selected
+    obtain ⟨other, paid, same⟩ := Finset.mem_map.mp selected
+    have sameAtom : other = atom := e.injective same
+    exact (Finset.mem_sdiff.mp unpaid).2 (sameAtom ▸ paid)
+  calc
+    _ = ∏ atom ∈ inventory,
+        (1 + ‖((canonicalFamily wf atom).incomingPhasePair state.1).1.2 -
+          ((canonicalFamily wf atom).incomingPhasePair state.1).2.2‖) := by
+      dsimp only [nativeUnpaidSpeed, inventory]
+      rw [Finset.prod_map]
+      apply Finset.prod_congr rfl
+      intro atom _
+      exact congrArg (fun r : ℝ => 1 + r)
+        (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
+          data wf selection dimension epsilon state regular atom)
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+      (fun _ _ => zero_le_one.trans (le_add_of_nonneg_right (norm_nonneg _)))
+      (fun _ _ _ => le_add_of_nonneg_right (norm_nonneg _))
+
+-- This literal factorization keeps the still-unpaid tail before paying
+-- the canonical head flux.  No division by flux is used.
+theorem native_unpaid_speed_factor_kept_singleton
+    (data : MoleculeData) (wf : data.WellFormed) (site : data.incidence.Atom)
+    (step : KeptStep data wf (Finset.univ.erase site))
+    (free : ActualProfileCutTree.CutTree
+      (generalCutOutputData data wf (Finset.univ.erase site) true)
+      (generalCutOutputData_wellFormed data wf (Finset.univ.erase site) true))
+    (next : CoSpine free) (dimension : ℕ) (epsilon : ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence)
+    (regular : ∀ atom, state ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon) :
+    nativeUnpaidSpeed (.kept (Finset.univ.erase site) step free next) dimension state =
+      (1 + ‖((canonicalFamily wf site).incomingPhasePair state.1).1.2 -
+        ((canonicalFamily wf site).incomingPhasePair state.1).2.2‖) *
+      nativeUnpaidSpeed next dimension
+        (ActualNativeKeptFreeReadback.freeReader data wf (Finset.univ.erase site) dimension state) := by
+  let e := ActualProfileCutTree.P818.outputAtomEmbedding data wf (Finset.univ.erase site) true
+  let inventory := (Finset.univ \ selectedAtoms next).map e
+  have imageDifferent : ∀ atom, e atom ≠ site := by
+    intro atom same
+    have member := (generalCutOutputAtomEquiv data wf (Finset.univ.erase site) true atom).property
+    change decide (e atom ∈ Finset.univ.erase site) = true at member
+    have belongs : e atom ∈ Finset.univ.erase site := of_decide_eq_true member
+    exact (Finset.mem_erase.mp belongs).1 same
+  have siteNot : site ∉ inventory := by
+    intro member
+    obtain ⟨atom, _, same⟩ := Finset.mem_map.mp member
+    exact imageDifferent atom same
+  have atoms : Finset.univ \ selectedAtoms (.kept (Finset.univ.erase site) step free next) =
+      insert site inventory := by
+    ext atom
+    change atom ∈ Finset.univ \ (selectedAtoms next).map e ↔ atom ∈ insert site inventory
+    by_cases atHead : atom = site
+    · subst atom
+      have notSelected : site ∉ (selectedAtoms next).map e := by
+        intro member
+        obtain ⟨other, _, same⟩ := Finset.mem_map.mp member
+        exact imageDifferent other same
+      simp only [Finset.mem_sdiff, Finset.mem_univ, notSelected, not_false_eq_true,
+        and_self, Finset.mem_insert, true_or]
+    · obtain ⟨child, same⟩ :=
+        (ActualProfileCutTree.P818.outputAtomEmbedding_mem_iff data wf
+          (Finset.univ.erase site) true atom).mpr
+          (by simpa only [Finset.mem_erase, Finset.mem_univ, and_true] using
+            (show decide (atom ≠ site) = true from decide_eq_true atHead))
+      subst atom
+      simp only [Finset.mem_sdiff, Finset.mem_univ, true_and, Finset.mem_insert, inventory]
+      change (e child ∉ (selectedAtoms next).map e) ↔
+        e child = site ∨ e child ∈ (Finset.univ \ selectedAtoms next).map e
+      simp only [Finset.mem_map' e, Finset.mem_sdiff, Finset.mem_univ, true_and,
+        imageDifferent child, false_or]
+  rw [nativeUnpaidSpeed, atoms, Finset.prod_insert siteNot]
+  congr 1
+  dsimp only [nativeUnpaidSpeed, inventory]
+  rw [Finset.prod_map]
+  apply Finset.prod_congr rfl
+  intro atom _
+  exact (congrArg (fun r : ℝ => 1 + r)
+    (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
+      data wf (Finset.univ.erase site) dimension epsilon state regular atom)).symm
+
+private theorem own_unit_kernel_gaussian_inventory_step
+    (data : MoleculeData) (wf : data.WellFormed) (full : data.IsFull)
+    (selection : Finset data.incidence.Atom) (step : KeptStep data wf selection)
+    (freeTree : ActualProfileCutTree.CutTree
+      (generalCutOutputData data wf selection true)
+      (generalCutOutputData_wellFormed data wf selection true))
+    (next : CoSpine freeTree) (dimension : ℕ) (epsilon gamma : ℝ)
+    (gammaNonnegative : 0 ≤ gamma) (C : ℝ≥0∞)
+    (U : Definition73AllEdgeRealAssociatedVariables dimension data.incidence → ℝ≥0∞)
+    (supported : ∀ parent, U parent ≠ 0 → ∀ atom, parent ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ parent,
+      U parent ≤ (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ data.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2))) /
+          ENNReal.ofReal (nativeUnpaidSpeed (.kept selection step freeTree next) dimension parent))
+    (free : Definition73AllEdgeRealAssociatedVariables dimension
+      (generalCutOutputData data wf selection true).incidence)
+    (unit : ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData data wf selection false).incidence epsilon) *
+        step.kernel full dimension epsilon free Set.univ ≤ 1) :
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      (generalCutOutputData data wf selection false).incidence epsilon) *
+        (∫⁻ parent, U parent ∂step.kernel full dimension epsilon free) ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
+          ‖(free.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (nativeUnpaidSpeed next dimension free) := by
+  let D : ℝ≥0∞ := (C * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
+        ‖(free.1 edge).2‖ ^ 2))) /
+      ENNReal.ofReal (nativeUnpaidSpeed next dimension free)
+  have bounded : ∀ᵐ parent ∂step.kernel full dimension epsilon free, U parent ≤ D := by
+    filter_upwards [step.ae_kernel_freeReader full dimension epsilon free] with parent read
+    by_cases nonzero : U parent ≠ 0
+    · have contacts := supported parent nonzero
+      have energy := Section92ActualOriginalPrefixBottomEnergy.actual_node_free_bottom_energy_le_of_cases data wf full
+          (MixedFixedRootComposition.Blocks.PeelNode.ofKept selection step) (Or.inl ⟨selection, step, rfl⟩)
+            epsilon parent contacts
+      have inventory := native_unpaid_speed_after_kept_le data wf selection step freeTree next
+        dimension epsilon parent contacts
+      dsimp only [MixedFixedRootComposition.Blocks.PeelNode.ofKept] at energy
+      rw [read] at energy inventory
+      have exponential : Real.exp (-gamma *
+          ∑ edge ∈ data.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2) ≤
+          Real.exp (-gamma *
+            ∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
+              ‖(free.1 edge).2‖ ^ 2) := by
+        apply Real.exp_le_exp.mpr
+        simpa only [neg_mul] using neg_le_neg
+          (mul_le_mul_of_nonneg_left energy gammaNonnegative)
+      exact (previous parent).trans
+        ((ENNReal.div_le_div_right
+          (mul_le_mul' le_rfl (ENNReal.ofReal_le_ofReal exponential)) _).trans
+          (ENNReal.div_le_div_left (ENNReal.ofReal_le_ofReal inventory) _))
+    · rw [not_ne_iff.mp nonzero]
+      exact bot_le
+  calc
+    _ ≤ ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData data wf selection false).incidence epsilon) *
+          (∫⁻ _, D ∂step.kernel full dimension epsilon free) :=
+      mul_le_mul' le_rfl (lintegral_mono_ae bounded)
+    _ = D * (ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData data wf selection false).incidence epsilon) *
+          step.kernel full dimension epsilon free Set.univ) := by
+      rw [lintegral_const]
+      ac_rfl
+    _ ≤ D := (mul_le_mul' le_rfl unit).trans_eq (mul_one D)
+
 variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
   (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
   (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
