@@ -392,5 +392,31 @@ theorem q97_actual_recLarge_top_interval_component_budget_real
       add_le_add (add_le_add_right prefixPaid _) positivePaid
     _ = _ := by ring
 
+/-- Public readback of the existing same-prefix upper-only inventory.
+The original private producer and proof remain unchanged; this export is
+used by the same-original U context through inventory comparison. -/
+theorem q97_actual_recLarge_upper_ascent_inventory
+    {parameters : MoleculeData.Definition320Parameters} (M N : LabeledMolecule)
+    (clauseB : ∀ layer, M.data.Definition320ClauseBAt M.wellFormed layer)
+    (forests : ∀ layer, M.data.ExactLayerClusterGraphIsForest M.wellFormed layer)
+    (trace : ODeletionPrefix M.data N.data) (one : AtomLayer M.data.layers.bounds)
+    (L : ℕ) (K : LayerSelectionConstants)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource M N trace one L parameters.recollisionCap K indices)
+    (ground : Finset N.data.incidence.Atom) (lo hi : AtomLayer N.data.layers.bounds) (cut : ℕ)
+    (region : q1213AscentRegion N.data (actualGlobalThinRefinement N.data N.wellFormed indices)
+      parameters.recollisionCap ground lo hi cut) :
+    let R := actualGlobalThinRefinement N.data N.wellFormed indices
+    let C := q1213ActualAscentContext N.data R parameters.recollisionCap ground lo hi cut actual.cap region
+    (∑ k ∈ Finset.Icc C.lo C.hi,
+      ((C.lineExc k).card + 2 * N.data.incidence.bondComponentNumber (C.posThin k))) ≤
+      2 * trace.stepCount + 2 * ((parameters.recollisionCap + 1) *
+        (∑ layer : AtomLayer N.data.layers.bounds,
+          if one.val < layer.val then
+            layerSelectionLayerRecollisions N.data.layers N.wellFormed.bondOrientation layer else 0)) := by
+  exact upper_only_ascent_charge M N clauseB forests trace one L K indices actual
+    ground lo hi cut region
+
 end
 end Boltzmann.HardSphere
