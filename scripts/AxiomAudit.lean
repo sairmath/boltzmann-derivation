@@ -823,6 +823,7 @@ import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoRegion
 import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoState
 import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
 import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -52577,3 +52578,4 @@ import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_same_owner_original_good_J_count
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_same_selected_owner_complement_directions
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_same_selected_owner_complement_tail
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_same_owner_small_bottom_choice_two_root_ledger
