@@ -190,11 +190,17 @@ def EndPairAt (X : M.CutComponent) (n : M.Atom) (ei ej : M.Port) : Prop :=
     (M.atomKind n = .O → ¬ M.SerialPortsAt ei ej)
 
 /-- After turning the free end `f` at `k` into a fixed end and cutting the
-other atom `m` of a two-atom component as free, the port `p` of `k` carries a
-fixed end (Definition 8.3(2b) on the bonds to `m`). -/
+other atoms of the component as free, the port `p` of `k` carries a fixed end.
+
+The fixed side is read from the actual cut `X.remainder (X.atoms.erase k)`
+(Definition 8.3(2a,b)), the same remainder through which
+`CutComponent.IsThirtyThreeA` decides `{33A}`. The cut breaks every affected
+maximal ov-segment, so at an O-atom it also fixes the originally free serial
+bottom port of a lane whose top bond met a removed atom; the former reader,
+which only fixed bonds (bottom bonds at an O-atom), missed that port.
+The cut, the physical Q, the constants and the near thresholds are unchanged. -/
 def FixedAfterFixing (X : M.CutComponent) (k : M.Atom) (f p : M.Port) : Prop :=
-  p = f ∨ X.portForm p = .nonemptyEnd .fixed ∨
-    (X.portForm p = .bond ∧ (M.atomKind k = .C ∨ M.portSide p = .bottom))
+  p = f ∨ (X.remainder (X.atoms.erase k)).portForm p = .nonemptyEnd .fixed
 
 /-- After fixing `f` at `k` and cutting the other atom as free, `k` is a `{2}`
 molecule in the sense of Definition 8.11(1). -/
