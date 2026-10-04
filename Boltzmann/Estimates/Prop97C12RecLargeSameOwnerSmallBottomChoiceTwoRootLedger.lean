@@ -191,6 +191,63 @@ private theorem class_mem_owner (N : LabeledMolecule) (layer : AtomLayer N.data.
     refine ⟨mem, raw_owner_injective N layer ?_⟩
     exact owner
 
+abbrev c12_recLarge_same_owner_raw_component_owner
+    (N : LabeledMolecule) (layer : AtomLayer N.data.layers.bounds) :
+    N.data.incidence.BondComponent (N.data.layers.atomsAt layer) →
+      N.data.ExactLayerComponent layer :=
+  raw_owner N layer
+
+theorem c12_recLarge_same_owner_raw_component_owner_readback
+    (N : LabeledMolecule) (layer : AtomLayer N.data.layers.bounds) :
+    Function.Injective (c12_recLarge_same_owner_raw_component_owner N layer) ∧
+      (∀ (component : N.data.incidence.BondComponent (N.data.layers.atomsAt layer))
+          (a : N.data.incidence.Atom),
+        a ∈ N.data.incidence.componentOfClass (N.data.layers.atomsAt layer) component ↔
+          ∃ h : N.data.layers.atomLayer a = layer,
+            atomComponent N.data N.wellFormed layer a h =
+              c12_recLarge_same_owner_raw_component_owner N layer component) ∧
+      (∀ (component : N.data.incidence.BondComponent (N.data.layers.atomsAt layer))
+          (a : N.data.incidence.AtomIn
+            (N.data.incidence.componentOfClass (N.data.layers.atomsAt layer) component))
+          (line : N.data.ExactLayerLine layer),
+        N.data.incidence.AtomOnLine a.val line.val →
+          N.data.exactLayerComponentOfLine layer line =
+            c12_recLarge_same_owner_raw_component_owner N layer component) ∧
+      (∀ (component : N.data.incidence.BondComponent (N.data.layers.atomsAt layer))
+          (a : N.data.incidence.AtomIn (N.data.layers.atomsAt layer)),
+        N.data.layerCutAtomEquivIdentity layer a ∈
+          (N.layerCut layer).data.incidence.moleculeComponentAtoms
+            (layerCutDefinition57ComponentEquiv N layer
+              (c12_recLarge_same_owner_raw_component_owner N layer component)) ↔
+          a.val ∈ N.data.incidence.componentOfClass (N.data.layers.atomsAt layer) component) := by
+  refine ⟨raw_owner_injective N layer, ?_, ?_, ?_⟩
+  · intro component a
+    exact class_mem_owner N layer component a
+  · intro component a line on
+    obtain ⟨h, owner⟩ :=
+      (class_mem_owner N layer component a.val).mp a.property
+    exact (atom_owner_on_line N layer a.val h line on).symm.trans owner
+  · intro component a
+    constructor
+    · intro member
+      have read :=
+        (component_atoms_mem (N.layerCut layer).wellFormed
+          (layerCutDefinition57ComponentEquiv N layer
+            (c12_recLarge_same_owner_raw_component_owner N layer component))
+          (N.data.layerCutAtomEquivIdentity layer a)).mp member
+      have ownerEq := (layerCutDefinition57ComponentEquiv N layer).injective
+        ((cut_atom_owner N layer a).symm.trans read)
+      exact (class_mem_owner N layer component a.val).mpr
+        ⟨(N.data.layers.mem_atomsAt layer a.val).mp a.property, ownerEq⟩
+    · intro member
+      obtain ⟨h, owner⟩ := (class_mem_owner N layer component a.val).mp member
+      exact (component_atoms_mem (N.layerCut layer).wellFormed
+        (layerCutDefinition57ComponentEquiv N layer
+          (c12_recLarge_same_owner_raw_component_owner N layer component))
+        (N.data.layerCutAtomEquivIdentity layer a)).mpr
+          ((cut_atom_owner N layer a).trans
+            (congrArg (layerCutDefinition57ComponentEquiv N layer) owner))
+
 private theorem seed_mem_owner (M N : LabeledMolecule) (trace : ODeletionPrefix M.data N.data)
     (one : AtomLayer M.data.layers.bounds) (cluster : M.data.ExactLayerCluster one)
     (a : N.data.incidence.Atom) :
