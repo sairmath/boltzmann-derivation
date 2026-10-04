@@ -57,6 +57,8 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
     "Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadback": 8,
     "Boltzmann.Estimates.Prop97ActualSourceFamilyQualification": 8,
+    "Boltzmann.Estimates.Prop97ActualRegularImagePlusIngress": 8,
+    "Boltzmann.Estimates.Prop97ActualFirstErrorImagePlusIngress": 8,
     "Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent": 8,
