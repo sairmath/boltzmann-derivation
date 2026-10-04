@@ -1588,6 +1588,7 @@ import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileProgram
 import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramGeometry
 import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramWord
 import Boltzmann.Estimates.Prop97C12RecLargeOwnerInterval
+import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
 import Boltzmann.Estimates.Prop97C12RhoReduction
 import Boltzmann.Estimates.Prop97ClassSizeBounds
 import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
