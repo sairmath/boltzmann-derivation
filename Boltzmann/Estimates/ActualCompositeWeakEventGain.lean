@@ -46,6 +46,53 @@ def thresholdCoefficient (d : ℕ) (tau : PositiveLayerWidth) : ℝ :=
   max 11 (max (ActualWeakVelocityUnionGain.thresholdCoefficient d tau)
     (max (4 * sigma * c) (max full (max normal perpendicular))))
 
+/-- Increasing the numerical width preserves the original composite-event
+threshold, including the same six-pair velocity-union coefficient. -/
+theorem thresholdCoefficient_mono (d : ℕ) (tau width : PositiveLayerWidth)
+    (hwidth : (tau.1 : ℝ) ≤ (width.1 : ℝ)) :
+    thresholdCoefficient d tau ≤ thresholdCoefficient d width := by
+  have sphereNonnegative :
+      0 ≤ (HardSphere.collisionSphereMeasure d Set.univ).toReal :=
+    ENNReal.toReal_nonneg
+  have ballNonnegative : 0 ≤ (Estimates.euclideanBallVolumeConstant d).toReal :=
+    ENNReal.toReal_nonneg
+  have twoNonnegative : (0 : ℝ) ≤ 2 := by norm_num
+  have doubleWidth : 2 * (tau.1 : ℝ) ≤ 2 * (width.1 : ℝ) :=
+    mul_le_mul_of_nonneg_left hwidth twoNonnegative
+  have unionCoefficient :
+      ActualWeakVelocityUnionGain.thresholdCoefficient d tau ≤
+        ActualWeakVelocityUnionGain.thresholdCoefficient d width := by
+    dsimp only [ActualWeakVelocityUnionGain.thresholdCoefficient]
+    apply max_le_max le_rfl
+    apply max_le_max
+    · exact mul_le_mul_of_nonneg_right
+        (mul_le_mul_of_nonneg_right hwidth sphereNonnegative) ballNonnegative
+    · exact mul_le_mul_of_nonneg_right
+        (mul_le_mul_of_nonneg_left hwidth (pow_nonneg twoNonnegative (d + 1)))
+        sphereNonnegative
+  dsimp only [thresholdCoefficient]
+  apply max_le_max le_rfl
+  apply max_le_max unionCoefficient
+  apply max_le_max le_rfl
+  apply max_le_max
+  · exact mul_le_mul_of_nonneg_left
+      (add_le_add le_rfl
+        (mul_le_mul_of_nonneg_left
+          (add_le_add le_rfl doubleWidth) (pow_nonneg twoNonnegative d)))
+      (mul_nonneg sphereNonnegative ballNonnegative)
+  · apply max_le_max
+    · exact mul_le_mul_of_nonneg_left
+        (add_le_add le_rfl
+          (mul_le_mul_of_nonneg_left
+            (add_le_add le_rfl hwidth) (pow_nonneg twoNonnegative (d + 1))))
+        sphereNonnegative
+    · exact mul_le_mul_of_nonneg_left
+        (add_le_add le_rfl
+          (mul_le_mul_of_nonneg_left
+            (add_le_add le_rfl doubleWidth)
+            (pow_nonneg twoNonnegative (2 * d - 1))))
+        sphereNonnegative
+
 private theorem integrable_cover_and_abs_scaled_integral_le
     {α : Type*} [MeasurableSpace α] (μ : Measure α)
     (event : Set α) (measurableEvent : MeasurableSet event)
