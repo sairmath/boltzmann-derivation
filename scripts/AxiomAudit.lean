@@ -807,6 +807,7 @@ import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 import Boltzmann.Molecule.Cutting.Definition94PairRemainderBridge
 import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
 import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramWord
+import Boltzmann.Estimates.Prop97C12GlobalRawBranchCoverage
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -52273,3 +52274,5 @@ import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramWord
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_frame_card
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12RecLargeMarkedProgramWord
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_marked_program_word_readback
+
+#print axioms Boltzmann.HardSphere.Proposition97C12.actual_raw_original_branch_coverage

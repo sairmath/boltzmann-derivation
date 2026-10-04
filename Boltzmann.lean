@@ -1542,6 +1542,7 @@ import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 import Boltzmann.Estimates.Prop97BlueprintInterface
 import Boltzmann.Estimates.Prop97C12CertifiedLowerNoWeakTransport
 import Boltzmann.Estimates.Prop97C12CertifiedOutput
+import Boltzmann.Estimates.Prop97C12GlobalRawBranchCoverage
 import Boltzmann.Estimates.Prop97C12HalfNoneCertifiedOutput
 import Boltzmann.Estimates.Prop97C12NoneCredit
 import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
