@@ -477,18 +477,20 @@ private theorem actual_mixedTwo_signed_zero
 
 -- Isolated branch: a true bottom-carrier bijection and literal phase readback.
 -- No source fullness, contact, signed-energy lemma or no-empty assumption is
--- needed for this direct inequality. Empty ends remain in the source/free
+-- needed for this exact identity. Empty ends remain in the source/free
 -- carrier, since the original allocation already sends every empty to free.
-private theorem isolated_free_bottom_energy_le
+theorem actual_isolated_bottom_energy_add
     (data : MoleculeData) (wf : data.WellFormed)
     (selection : Finset data.incidence.Atom)
-    (unaffected : IsEmpty
-      (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
-        wf.linePathWellFormed selection))
-    (d : Nat) (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
-    (∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
-      ‖((freeReader data wf selection d state).1 edge).2‖ ^ 2) ≤
-    ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2 := by
+    (unaffected : IsEmpty (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+      wf.linePathWellFormed selection))
+    (d : ℕ) (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
+    (∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2) =
+      (∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
+        ‖((ActualNativeKeptFreeReadback.freeReader data wf selection d state).1 edge).2‖ ^ 2) +
+      (∑ edge ∈ (generalCutOutputData data wf selection false).incidence.bottomEndEdges,
+        ‖((generalCutOutputState data wf selection false
+          (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state)).1 edge).2‖ ^ 2) := by
   let F := (generalCutOutputData data wf selection true).incidence
   let K := (generalCutOutputData data wf selection false).incidence
   let W := (generalCutData data wf selection).incidence
@@ -558,11 +560,27 @@ private theorem isolated_free_bottom_energy_le
     exact Finset.sum_coe_sort data.incidence.bottomEndEdges
       (fun edge : data.incidence.Edge => ‖(state.1 edge).2‖ ^ 2)
   rw [freeSum, fixedSum, sourceSum] at reindex
+  exact reindex.symm
+
+
+private theorem isolated_free_bottom_energy_le
+    (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom)
+    (unaffected : IsEmpty
+      (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+        wf.linePathWellFormed selection))
+    (d : Nat) (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
+    (∑ edge ∈ (generalCutOutputData data wf selection true).incidence.bottomEndEdges,
+      ‖((freeReader data wf selection d state).1 edge).2‖ ^ 2) ≤
+    ∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2 := by
+  have balance := actual_isolated_bottom_energy_add data wf selection unaffected d state
   have nonnegative : 0 ≤
-      ∑ edge ∈ K.bottomEndEdges, ‖(right.1 edge).2‖ ^ 2 :=
+      ∑ edge ∈ (generalCutOutputData data wf selection false).incidence.bottomEndEdges,
+        ‖((generalCutOutputState data wf selection false
+          (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state)).1
+            edge).2‖ ^ 2 :=
     Finset.sum_nonneg (fun _ _ => sq_nonneg _)
-  change (∑ edge ∈ F.bottomEndEdges, ‖(left.1 edge).2‖ ^ 2) ≤ _
-  linarith only [reindex, nonnegative]
+  linarith only [balance, nonnegative]
 
 
 private theorem free_bottom_energy_le_of_fixed_nonnegative
