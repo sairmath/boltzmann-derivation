@@ -319,5 +319,83 @@ theorem actual_half_sparse_classifier_uniform_case_cost_of_source_clauses
   exact actual
 
 
+/-- Pay the same actual sparse classifier on the supplied atom selection.
+The original half-witness budget supplies the exponent payment independently
+of this selection; no desired classifier or corrected-rho budget is assumed. -/
+theorem actual_some_band_sparse_classifier_uniform_case_cost_of_source_clauses
+    (d L Gamma : ℕ) (dimension : 2 ≤ d)
+    (Kselect : LayerSelectionConstants) (sixTwo : 2 ≤ Kselect.cSix) :
+    let _K : ℕ := L * (Gamma + 2)
+    let B : ℕ := ((10 * d) ^ 2) ^ (L - 1) * (1 + 20 * d)
+    let Cstar : ℝ := (7 * (B : ℝ) + 1) / 160
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧ epsilon0 ≤ 1 ∧
+      ∀ (parameters : Proposition325Parameters)
+        (_compatible : parameters.DimensionCompatible d)
+        (_sameL : parameters.L = L) (_sameGamma : parameters.Gamma = Gamma)
+        (_small : parameters.epsilon < epsilon0)
+        (ell : PositiveCumulantLayerIndex parameters.L)
+        (source : InitialGainMolecule)
+        (_lowest : source.molecule.data.layers.bounds.ellLo = 1)
+        (_highest : source.molecule.data.layers.bounds.ellHi = (parameters.fParameters ell).ell)
+        (_lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+        (_carrier : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+          ExactLayerCarrierBounded source.molecule.data source.molecule.wellFormed layer
+            ((parameters.fParameters ell).particleCap layer.1)
+            ((parameters.fParameters ell).clusterCap layer.1) (parameters.fParameters ell).recollisionCap)
+        (_clauseB : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+          source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+        (_forests : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+          source.molecule.data.ExactLayerClusterGraphIsForest source.molecule.wellFormed layer)
+        (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+        (R : N.data.layers.Refinement)
+        (upper : q1213OriginalHalfUpper N R parameters.Gamma Kselect)
+        (lower : q1213OriginalHalfLower upper)
+        (originalD : source.molecule.data.incidence.SplittingData d)
+        (_originalEpsilon : originalD.eps = parameters.epsilon)
+        (A : Finset N.data.incidence.Atom),
+        let F := generalCutOutputData N.data N.wellFormed A true
+        let sourceD := q97ActualFreeSparseSourceData source.molecule.data originalD
+        let nativeD := q1218_actual_prefix_splittingData trace sourceD
+        let freeD := p1218_actual_output_splittingData N.data N.wellFormed A true nativeD
+        let s := lower.rhoThird
+        let k := ⌊(s : ℝ) / 160⌋₊ + 1
+        ∀ tally : F.incidence.proposition1217Tally,
+          let splitting := q1217ActualSparseWitnessSplitting freeD tally k
+          ((splitting.numCases * 8 ^ source.molecule.data.incidence.atomCount : ℕ) : ℝ) ≤
+            (2097152 : ℝ) ^ source.molecule.data.incidence.atomCount *
+              |Real.log parameters.epsilon| ^ (Cstar * (source.definition71Rho : ℝ)) := by
+  intro _K B Cstar
+  have coefficientNonnegative : 0 ≤ Cstar := by
+    dsimp only [Cstar]
+    positivity
+  have packet := actual_sparse_classifier_case_cost_of_source_clauses
+    d L Gamma dimension Cstar coefficientNonnegative
+  dsimp only at packet
+  obtain ⟨epsilon0, positive, atMostOne, paid⟩ := packet
+  refine ⟨epsilon0, positive, atMostOne, ?_⟩
+  intro parameters compatible sameL sameGamma small ell source _lowest _highest _lifespans _carrier _clauseB
+    _forests N trace R upper lower originalD originalEpsilon A F sourceD nativeD freeD s k tally splitting
+  have nativeBudget := q1213_half_witness_budget_le_rho N R upper lower sixTwo
+  have rhoRead := q1213_actual_prefix_original_rho source.molecule N trace _forests
+  rw [rhoRead] at nativeBudget
+  have corrected : source.molecule.definition71Rho ≤ source.definition71Rho := by
+    rw [source.definition71Rho_eq]
+    omega
+  have sourceBudget : s ≤ source.definition71Rho := nativeBudget.trans corrected
+  have nonnegative : 0 ≤ (s : ℝ) / 160 := div_nonneg (Nat.cast_nonneg s) (by norm_num)
+  have exponentPaid : (7 * (B : ℝ) + 1) * ((s : ℝ) / 160) ≤
+      Cstar * (source.definition71Rho : ℝ) := by
+    calc
+      (7 * (B : ℝ) + 1) * ((s : ℝ) / 160) = Cstar * (s : ℝ) := by
+        dsimp only [Cstar]
+        ring
+      _ ≤ Cstar * (source.definition71Rho : ℝ) :=
+        mul_le_mul_of_nonneg_left (Nat.cast_le.mpr sourceBudget) coefficientNonnegative
+  have actual := paid parameters compatible sameL sameGamma small ell source
+    _lowest _highest _lifespans _carrier _clauseB _forests N.data trace originalD originalEpsilon A
+    ((s : ℝ) / 160) nonnegative exponentPaid tally
+  exact actual
+
+
 end
 end Boltzmann.HardSphere.Proposition97Qualified

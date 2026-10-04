@@ -805,6 +805,8 @@ import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramGeometry
 import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 import Boltzmann.Molecule.Cutting.Definition94PairRemainderBridge
+import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramWord
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -52266,3 +52268,8 @@ import Boltzmann.Molecule.Cutting.Definition94PairRemainderBridge
 #print axioms Boltzmann.HardSphere.q97ActualRecLargeCyclicSeed
 #print axioms Boltzmann.HardSphere.q97_actual_recLarge_cyclic_seed_source
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_actual_marked_atom_layer_ge_one
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.actual_some_band_sparse_classifier_uniform_case_cost_of_source_clauses
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12RecLargeFrameWord
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_frame_card
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12RecLargeMarkedProgramWord
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_marked_program_word_readback

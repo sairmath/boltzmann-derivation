@@ -1544,7 +1544,9 @@ import Boltzmann.Estimates.Prop97C12CertifiedLowerNoWeakTransport
 import Boltzmann.Estimates.Prop97C12CertifiedOutput
 import Boltzmann.Estimates.Prop97C12HalfNoneCertifiedOutput
 import Boltzmann.Estimates.Prop97C12NoneCredit
+import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
 import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramGeometry
+import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramWord
 import Boltzmann.Estimates.Prop97C12RhoReduction
 import Boltzmann.Estimates.Prop97ClassSizeBounds
 import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
