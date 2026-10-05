@@ -78,6 +78,23 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualWordComponentFactorB": 8,
     "Boltzmann.Estimates.Section92ActualWordVelocityImageB": 8,
     "Boltzmann.Molecule.MixedFixedRootCompositionReorderObservationB": 8,
+    # {33B} B chain, batch 2 ({33A} fold, good {3} events, event and terminal transfers, per-leaf
+    # rate and counts, full assembly, velocity tail, per-candidate leaf sum): consumes the rank-8
+    # Section 9.2 modules.
+    "Boltzmann.Estimates.Section92ActualCandidateLeafSum": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredWordFullAssemblyB": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredWordVelocityTailB": 8,
+    "Boltzmann.Estimates.Section92ActualEventTransfersB": 8,
+    "Boltzmann.Estimates.Section92ActualGoodThreeEventParent": 8,
+    "Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB": 8,
+    "Boltzmann.Estimates.Section92ActualLeafCountsB": 8,
+    "Boltzmann.Estimates.Section92ActualPerLeafRateB": 8,
+    "Boltzmann.Estimates.Section92ActualTerminalEventTransferB": 8,
+    "Boltzmann.Estimates.Section92ActualTerminalTransferB": 8,
+    "Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent": 8,
+    "Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEventO": 8,
+    "Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport": 8,
+    "Boltzmann.Estimates.Section92ActualThirtyThreeANodeCost": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
