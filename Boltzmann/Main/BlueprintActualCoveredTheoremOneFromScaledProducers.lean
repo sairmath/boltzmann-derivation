@@ -1,4 +1,5 @@
 import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
+import Boltzmann.Estimates.BlueprintActualImageCandidateRootedRates
 
 /-!
 # Covered Theorem 1 assembly from scaled producers (paper p. 62 order)
@@ -56,18 +57,23 @@ open Classical MeasureTheory Boltzmann.Molecule Boltzmann.Statistical Boltzmann.
 open Boltzmann.Estimates Boltzmann.HardSphere
 open BlueprintNativeLayerRecursion BlueprintActualCoveredNativeLayerRecursion
 open Boltzmann.Estimates.BlueprintActualImageClassRateAssembly
+open Boltzmann.Estimates.BlueprintActualImageCandidateRootedRates
+open Boltzmann.Estimates.BlueprintProposition62FromClassRates
 open Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
 open scoped ENNReal NNReal BigOperators
 
 noncomputable section
 
-/-- **The scaled uniform per-candidate rate producer** (the scaled I1 head):
-for every datum `T β A B0` there is a positive constant `C`, and at every
-layer count `L ≥ 1` a class-rate constant family with that `C`, under which
-the uniform per-candidate producer of the published I1 packaging holds at
-every payment width in `(0, 1)` with its own epsilon threshold.  The constant
-is chosen after the datum and the family after the layer count — the paper's
-page-62 order — so the Section 9.2 analysis can supply it. -/
+/-- **The scaled uniform per-candidate rate producer, ROOTED** (the scaled
+I1 head, NATIVE's obligation): for every datum `T β A B0` there is a
+positive constant `C`, and at every layer count `L ≥ 1` a class-rate
+constant family with that `C`, under which the ROOTED uniform per-candidate
+producer (`UniformActualImageCandidateRateProducerRooted`, the version the
+paper's (9.52)–(9.53) proves, with the ingress root factor retained on the
+left of each per-candidate rate) holds at every payment width in `(0, 1)`
+with its own epsilon threshold.  The constant is chosen after the datum and
+the family after the layer count — the paper's page-62 order — so the
+Section 9.2 analysis can supply it. -/
 def UniformActualImageCandidateRateProducerScaled (d Gamma : ℕ) (hd : 2 ≤ d) : Prop :=
   ∀ (T beta A B0 : ℝ), 0 ≤ T → 0 < beta → 0 ≤ A → 0 ≤ B0 →
     ∃ C : ℝ, 0 < C ∧ ∀ (L : ℕ), 1 ≤ L →
@@ -75,8 +81,90 @@ def UniformActualImageCandidateRateProducerScaled (d Gamma : ℕ) (hd : 2 ≤ d)
         classRates.C = C ∧
         ∀ (paymentWidth : ℝ), 0 < paymentWidth → paymentWidth < 1 →
           ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
-            UniformActualImageCandidateRateProducer d L Gamma hd T beta A B0
+            UniformActualImageCandidateRateProducerRooted d L Gamma hd T beta A B0
               classRates paymentWidth epsilon0
+
+/-- **The covered P6.2 composition from the ROOTED uniform per-candidate
+producer**: identical to the published composition, with the rooted D1
+packaging in place of the root-dropping one. -/
+theorem exists_pos_blueprintActualCoveredProposition62_atPaymentWidth_of_rootedUniformCandidateRateProducer
+    (d L Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ)
+    (constants : BlueprintClassIntegralRateContract.ClassIntegralRateConstants) (tauMax C14 : ℝ)
+    (tauMaxPositive : 0 < tauMax) (tauMaxSmall : tauMax < 1) (c14Positive : 0 < C14)
+    (atomSmall63 : ((3125 * 2 ^ 33 : ℝ) * constants.C) * tauMax ^ (1 / 9 : ℝ) ≤ 1 / 2)
+    (atomSmall64 : ((3125 * 2 ^ 33 : ℝ) * constants.C) * tauMax ^ (1 / 180 : ℝ) ≤ 1 / 2)
+    (hierarchy : 1 / C14 < 1 / (5 * constants.C13))
+    (paymentWidth : ℝ) (paymentPositive : 0 < paymentWidth)
+    (paymentBound : paymentWidth ≤ tauMax)
+    (rateEpsilon0 : ℝ) (ratePositive : 0 < rateEpsilon0)
+    (nonnegativeT : 0 ≤ T)
+    (positiveBeta : 0 < beta)
+    (producer : UniformActualImageCandidateRateProducerRooted d L Gamma hd T beta A B0
+      constants paymentWidth rateEpsilon0) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (parameters : Proposition325Parameters),
+        parameters.DimensionCompatible d → parameters.L = L → parameters.Gamma = Gamma →
+        parameters.epsilon ≤ epsilon0 →
+        (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon| →
+        (parameters.tau.1 : ℝ) ≤ paymentWidth → nativeGridTime parameters parameters.L ≤ T →
+        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
+          (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+          (q : TimeDependentDensity d),
+          Boltzmann.Statistical.TheoremOneClassicalInitialRegularity beta B0 f0 →
+          FiniteIntervalClassicalBoltzmannSolution T f0 q →
+          Boltzmann.Main.maxwellianEssSupBound beta A q T →
+          (∀ t ∈ paperSolutionTimeInterval T,
+            BolNormBounded beta (q t)
+              (Boltzmann.Main.theoremOneSpatialEssentialDensityCoefficient beta T A B0 d).toReal) →
+          ∀ (ell : PositiveCumulantLayerIndex parameters.L),
+            ActualCoveredProposition61Before parameters hd two f0 finite beta q ell.1 →
+            BlueprintActualEquation63 parameters hd two f0 finite C14 ell ∧
+              BlueprintActualEquation64 parameters hd two f0 ell
+                (⟨⟨paymentWidth, paymentPositive.le⟩, paymentPositive⟩ : PositiveLayerWidth) := by
+  obtain ⟨eps63, pos63, bound63⟩ :=
+    exists_pos_actualClassRates_imply_equation63_atPaymentWidth_fixedScales
+      d L (ENNReal.ofReal A * gaussianMass (2 * beta) d) hd
+      (ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+        (gaussianMass_ne_top (by linarith : 0 < 2 * beta) d))
+      (fixedCandidateCountedConstants d L constants) tauMax C14 tauMaxPositive c14Positive
+      atomSmall63 hierarchy
+  obtain ⟨eps64, pos64, bound64⟩ :=
+    exists_pos_actualClassRates_imply_equation64_atPaymentWidth_fixedScales
+      d L (ENNReal.ofReal A * gaussianMass (2 * beta) d) hd
+      (ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+        (gaussianMass_ne_top (by linarith : 0 < 2 * beta) d))
+      (fixedCandidateCountedConstants d L constants) tauMax tauMaxPositive tauMaxSmall atomSmall64
+  have d1 := earlierLayerActualCoveredClassRateStandingBoundProducer_of_rootedUniformProducer
+    d L Gamma hd T beta A B0 constants paymentWidth paymentPositive.le rateEpsilon0 producer
+  refine ⟨min (min rateEpsilon0 (min 1 (min (actualRegularSupportThreshold d L)
+      (actualBoundedErrorSupportThreshold d L)))) (min eps63 eps64),
+    lt_min (lt_min ratePositive (lt_min (by norm_num)
+      (lt_min (actualRegularSupportThreshold_pos d L)
+        (actualBoundedErrorSupportThreshold_pos d L)))) (lt_min pos63 pos64), ?_⟩
+  intro parameters compatible sameL sameGamma small logSmall widthBound gridBound two f0 finite q
+    regularity solution maxwellian standing ell coveredBefore
+  have smallD1 : parameters.epsilon ≤ min rateEpsilon0 (min 1
+      (min (actualRegularSupportThreshold d L) (actualBoundedErrorSupportThreshold d L))) :=
+    small.trans (min_le_left _ _)
+  have small63 : parameters.epsilon ≤ eps63 :=
+    (small.trans (min_le_right _ _)).trans (min_le_left _ _)
+  have small64 : parameters.epsilon ≤ eps64 :=
+    (small.trans (min_le_right _ _)).trans (min_le_right _ _)
+  have spatial : AESpatialDensityBound (fun point => f0 point)
+      (ENNReal.ofReal A * gaussianMass (2 * beta) d) :=
+    Boltzmann.Main.aeSpatialDensityBound_initial_of_finiteIntervalClassicalSolution_maxwellianEssSupBound
+      nonnegativeT f0 solution maxwellian
+  have rates := d1 parameters compatible sameL sameGamma smallD1 logSmall widthBound gridBound
+    two f0 finite q regularity solution maxwellian standing InitialLinkBoundaryConvention.near ell
+    coveredBefore
+  refine ⟨?_, ?_⟩
+  · exact bound63 parameters compatible sameL small63 logSmall (widthBound.trans paymentBound)
+      paymentWidth paymentPositive paymentBound two f0 finite spatial
+      InitialLinkBoundaryConvention.near ell rates.regular
+  · exact bound64 parameters compatible sameL small64 logSmall (widthBound.trans paymentBound)
+      paymentWidth paymentPositive paymentBound two f0 finite spatial
+      InitialLinkBoundaryConvention.near ell
+      rates.laterError rates.firstError
 
 /-- **Theorem 1 from the scaled I1 producer and the two named producers**:
 the covered contract instance with the scales selected in the paper's order —
@@ -166,7 +254,7 @@ theorem theoremOneClassicalExplicitRateStatement_of_scaledProducers
     BlueprintActualTerminalContext.exists_pos_ofFixedScales d scales hd
   obtain ⟨rateEpsilon0, ratePositive, d2⟩ := perWidth widthReal widthPositive widthSmall
   obtain ⟨eps62, pos62, p62⟩ :=
-    BlueprintActualCoveredProposition62FromCandidateRates.exists_pos_blueprintActualCoveredProposition62_atPaymentWidth_of_uniformCandidateRateProducer
+    exists_pos_blueprintActualCoveredProposition62_atPaymentWidth_of_rootedUniformCandidateRateProducer
       d L Gamma hd T beta A B0 classRates widthReal C14 widthPositive widthSmall positiveC14
       atomSmall63 atomSmall64 hierarchy
       widthReal widthPositive le_rfl rateEpsilon0 ratePositive nonnegativeT positiveBeta d2
