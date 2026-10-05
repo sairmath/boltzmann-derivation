@@ -143,7 +143,7 @@ private theorem coefficient_allocation {payload coefficient bottom reserve termi
   rw [mul_assoc]
   exact weighted.trans (mul_le_mul_right allocation coefficient)
 
-private theorem bottomGaussian_le_wordTerminalGaussian
+theorem bottomGaussian_le_wordTerminalGaussian
     (input : QualifiedSourceInput source family d p.epsilon)
     (beta : ℝ) (betaNonnegative : 0 ≤ beta)
     {constants : Constants} (output : Output constants input) (leaf : Leaf output.word)
