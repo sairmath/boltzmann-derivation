@@ -5273,6 +5273,7 @@ import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
 import Boltzmann.Main.Section14OriginalSourceFiniteApproximation
 import Boltzmann.Main.Section14OriginalSourceLeadingComparison
 import Boltzmann.Main.Section14SameRepresentativeSeries
+import Boltzmann.Main.Section92ActualCoveredPlusVelocityPropagation
 import Boltzmann.Main.SpatialDuhamelRepresentative
 import Boltzmann.Main.SpatialEssentialDensityBound
 import Boltzmann.Main.SpatialLipschitzRepresentative
