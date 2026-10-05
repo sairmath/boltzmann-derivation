@@ -5155,6 +5155,7 @@ import Boltzmann.Main.BlueprintActualZeroTimeForestSource
 import Boltzmann.Main.BlueprintActualZeroTimeRate
 import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateContract
 import Boltzmann.Main.BlueprintTheoremOneContract
+import Boltzmann.Main.BlueprintTheoremOneFromNamedProducers
 import Boltzmann.Main.CanonicalRemainderInitialLayer
 import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
 import Boltzmann.Main.ClosedHorizonIncrementPropagation
