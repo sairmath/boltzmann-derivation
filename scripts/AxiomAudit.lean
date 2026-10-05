@@ -52804,3 +52804,11 @@ import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_reduction_one_complementary_export
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_small_root_export
 #print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_prop97_regular_export
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.section15ShiftA
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.section15ShiftA_of_pos
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.section15ShiftParameters
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.section15ShiftLayer
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.section15_smallRootClauses_shift
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.nonempty_outputAtRoots_of_output
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_prop97_section15Caps_export
+#print axioms Boltzmann.HardSphere.Proposition97Qualified.c12_section15CapsStatement
