@@ -225,7 +225,7 @@ theorem covered_weighted_graph_restored_nonzero_regularB
               ‖(original.1 edge).2‖ ^ 2)) else 0)
     state measurableTest nonzero).1
 
-private theorem covered_weighted_graph_restored_nonzero_clockB
+theorem covered_weighted_graph_restored_nonzero_clockB
     (output : Output constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
@@ -456,7 +456,7 @@ private theorem weighted_restored_test_ne_topB
     (ENNReal.mul_ne_top (ENNReal.mul_ne_top ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top)
       (ENNReal.prod_ne_top fun _ _ => ENNReal.ofReal_ne_top)) amplitude
 
-private theorem speed_gaussian_restored_zero_of_weighted_zeroB
+theorem speed_gaussian_restored_zero_of_weighted_zeroB
     (output : Output constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
