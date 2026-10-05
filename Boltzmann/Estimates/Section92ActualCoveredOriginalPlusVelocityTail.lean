@@ -38,8 +38,9 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
   {source : InitialGainMolecule} {family : Family}
 
 /-- The high-velocity tail set on the all-edge chart: some edge velocity
-exceeds the literal cap. -/
-private def velocityTailSet (Cv epsilon : ℝ) :
+exceeds the literal cap. Public so the connected tail bound (NATIVE's
+actual propagation ratio) can state the same tail integral. -/
+def velocityTailSet (Cv epsilon : ℝ) :
     Set (Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :=
   {raw | ∃ edge : source.molecule.data.incidence.Edge,
     |Real.log epsilon| ^ Cv < ‖(raw.1 edge).2‖}
