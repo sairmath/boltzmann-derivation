@@ -5140,6 +5140,8 @@ import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
 import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
 import Boltzmann.Main.AllVelocityBolNormBridge
 import Boltzmann.Main.AllVelocitySpatialRepresentative
+import Boltzmann.Main.BlueprintActualCoveredTerminalProducerConstruction
+import Boltzmann.Main.BlueprintActualCoveredTheoremOneContract
 import Boltzmann.Main.BlueprintActualCumulantBridge
 import Boltzmann.Main.BlueprintActualScalarAllocation
 import Boltzmann.Main.BlueprintActualTensorOverlapBridges
@@ -5147,6 +5149,7 @@ import Boltzmann.Main.BlueprintActualTerminalContext
 import Boltzmann.Main.BlueprintActualTerminalProducers
 import Boltzmann.Main.BlueprintActualZeroTimeForestSource
 import Boltzmann.Main.BlueprintActualZeroTimeRate
+import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateContract
 import Boltzmann.Main.BlueprintTheoremOneContract
 import Boltzmann.Main.CanonicalRemainderInitialLayer
 import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
