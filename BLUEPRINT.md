@@ -3,8 +3,8 @@
 This is a manually audited proof-status map for the locked
 [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3).
 
-**Snapshot: 2026-10-05 21:00 UTC (14:00 PDT).** Published main is
-`6a32249ca`. Green means that the listed local results are proved and
+**Snapshot: 2026-10-05 21:40 UTC (14:40 PDT).** Published main is
+`797594263`. Green means that the listed local results are proved and
 merged; it never means that a whole chapter or its downstream is closed.
 Work outside main is recorded with its fixed commit and is **not** counted
 as merged.
@@ -63,7 +63,7 @@ flowchart TD
   LR["12.3 large root: core and qualified producer<br/>cc P:Y C:p M:Y"]
   C12["12.5 / 12.11, corrected 12.15 / 12.17,<br/>Reduction 1 split, global tree and count:<br/>closed at the standard caps<br/>GAIN, FRONT, cc, NATIVE P:Y C:p M:Y"]
   P97["P9.7: both families at the standard caps and the<br/>regular family at the Chapter 15 caps, every Output<br/>with the (9.23) export; not yet consumed<br/>P:Y C:N M:Y"]
-  RATE["Sec 9.2 full rate (9.53) / (9.81): prefix Gaussian<br/>fold, lattice outer integral, end reserve, capped (9.75)<br/>assembly and the {33B} word chain for every word merged,<br/>rate open<br/>HUB, cc P:N C:N M:p"]
+  RATE["Sec 9.2 full rate (9.53) / (9.81): {33B} word chain,<br/>(9.78) event gains, uncapping, velocity tail and the<br/>per-leaf (9.81) bound from transfers merged;<br/>dispatch and final assembly outside main<br/>HUB, cc P:N C:N M:p"]
   NATIVE["Complete native recursion, AE equal to f^A;<br/>signed, masked, BODY and single-atom readbacks<br/>NATIVE P:Y C:p M:Y"]
   S14["Leading residual and subleading slice bounded<br/>by whole-Q class sums (merged); finite budgets,<br/>Bol bound, (14.28), induction open<br/>NATIVE P:p C:N M:p"]
   SOURCE["Positive-layer PAPER to PLUS integral source<br/>FRONT P:Y C:p M:Y"]
