@@ -1,4 +1,6 @@
 import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusAmplitude
+import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+import Boltzmann.Estimates.Section92ActualCoveredLatticeSourceEnvelope
 
 /-!
 # The original PLUS source with its literal Covered bottom factors
@@ -350,6 +352,180 @@ theorem coveredPlusPayload_le_original_gaussian
     · simp only [mul_zero]
       exact mul_nonneg (source.gain.factor_pos d p.epsilon_positive).le
         (mul_nonneg (pow_nonneg (by linarith) _) (Real.exp_nonneg _))
+  · rw [Set.indicator_of_notMem member]
+    exact bot_le
+
+/-- The literal original bottom layers keep separate, summable cell weights.
+There is no sum over earlier layers inside any factor. -/
+def coveredBottomLatticeWeight (beta : ℝ) (q : TimeDependentDensity d)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) : ℝ≥0∞ :=
+  ∏ edge : source.molecule.data.incidence.BottomEnd,
+    Section92ActualCoveredLatticeSourceEnvelope.coveredLayerLatticeSourceEnvelope
+      p hd two f0 finite beta q
+        ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1) (alpha edge)
+
+/-- The original bottom product has lattice mass at most the standing
+coefficient to the original lineCount, including the empty product. Each
+individual coefficient is finite, produced by the same strict Before. -/
+theorem covered_bottom_lattice_weight_spec
+    (input : QualifiedSourceInput source family d p.epsilon)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq) :
+    (∑' alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ),
+      coveredBottomLatticeWeight p hd two f0 finite beta q alpha) ≤
+        ENNReal.ofReal ((Bq + 1) ^ source.molecule.data.incidence.lineCount) ∧
+      ∀ alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ),
+        coveredBottomLatticeWeight p hd two f0 finite beta q alpha ≠ ⊤ := by
+  let A := fun (edge : source.molecule.data.incidence.BottomEnd) (cell : Fin d → ℤ) =>
+    Section92ActualCoveredLatticeSourceEnvelope.coveredLayerLatticeSourceEnvelope
+      p hd two f0 finite beta q
+        ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1) cell
+  have layer (edge : source.molecule.data.incidence.BottomEnd) :=
+    Section92ActualCoveredLatticeSourceEnvelope.covered_layer_lattice_source_envelope
+      p hd two f0 finite beta betaPositive q ell before
+        ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1)
+          (bottom_earlier p input ell highest edge) Bq BqNonnegative T horizon solutionBound
+  have counting :
+      (Measure.pi (fun _ : source.molecule.data.incidence.BottomEnd =>
+        (Measure.count : Measure (Fin d → ℤ)))) =
+      (Measure.count : Measure (source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))) := by
+    apply Measure.ext_of_singleton
+    intro alpha
+    simp [Measure.pi_singleton]
+  have product := lintegral_fintype_prod_eq_prod
+    (μ := fun _ : source.molecule.data.incidence.BottomEnd =>
+      (Measure.count : Measure (Fin d → ℤ)))
+    (f := A) (fun _ => (measurable_of_countable _).aemeasurable)
+  rw [counting, lintegral_count] at product
+  have sumProduct :
+      (∑' alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ),
+        coveredBottomLatticeWeight p hd two f0 finite beta q alpha) =
+      ∏ edge : source.molecule.data.incidence.BottomEnd, ∑' cell, A edge cell := by
+    simpa only [coveredBottomLatticeWeight, A, lintegral_count] using product
+  have card : Fintype.card source.molecule.data.incidence.BottomEnd =
+      source.molecule.data.incidence.lineCount := by
+    calc
+      _ = Fintype.card source.molecule.data.incidence.Line :=
+        Fintype.card_congr source.molecule.wellFormed.lineEndWellFormed.lineEquivBottomEnd.symm
+      _ = _ := Identity.card
+  have normalized :
+      (∏ _ : source.molecule.data.incidence.BottomEnd, ENNReal.ofReal (Bq + 1)) =
+      ENNReal.ofReal ((Bq + 1) ^ source.molecule.data.incidence.lineCount) := by
+    simp only [Finset.prod_const, Finset.card_univ, card,
+      ENNReal.ofReal_pow (by linarith : 0 ≤ Bq + 1)]
+  have total :
+      (∑' alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ),
+        coveredBottomLatticeWeight p hd two f0 finite beta q alpha) ≤
+      ENNReal.ofReal ((Bq + 1) ^ source.molecule.data.incidence.lineCount) := by
+    rw [sumProduct]
+    exact (Finset.prod_le_prod' (fun edge _ => (layer edge).1)).trans_eq normalized
+  refine ⟨total, fun alpha => ?_⟩
+  exact ne_top_of_le_ne_top ENNReal.ofReal_ne_top ((ENNReal.le_tsum alpha).trans total)
+
+/-- On the ORIGINAL PLUS-shifted cell, every actual Covered bottom factor
+uses its own earlier-layer envelope. This is a pointwise product bound,
+not a rescaling of the old coarse Gaussian estimate. -/
+theorem covered_bottom_product_lattice_gaussian
+    (input : QualifiedSourceInput source family d p.epsilon)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+    (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
+    (cells : ∀ edge : source.molecule.data.incidence.BottomEnd,
+      freeTransport (definition73BottomEndStartTime input.lowest input.tau edge)
+        (raw.1 edge.val) ∈ latticeCell d (alpha edge)) :
+    ENNReal.ofReal (coveredBottomProduct p hd two f0 finite input raw) ≤
+      coveredBottomLatticeWeight p hd two f0 finite beta q alpha *
+        ENNReal.ofReal (Real.exp (-(2 * beta / 5) *
+          ∑ edge : source.molecule.data.incidence.BottomEnd, ‖(raw.1 edge.val).2‖ ^ 2)) := by
+  have factor (edge : source.molecule.data.incidence.BottomEnd) :=
+    (Section92ActualCoveredLatticeSourceEnvelope.covered_layer_lattice_source_envelope
+      p hd two f0 finite beta betaPositive q ell before
+        ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1)
+          (bottom_earlier p input ell highest edge) Bq BqNonnegative T horizon solutionBound).2.2
+            (alpha edge)
+              (freeTransport (definition73BottomEndStartTime input.lowest input.tau edge)
+                (raw.1 edge.val)) (cells edge)
+  have exponentialProduct :
+      (∏ edge : source.molecule.data.incidence.BottomEnd,
+        ENNReal.ofReal (Real.exp (-(2 * beta / 5) * ‖(raw.1 edge.val).2‖ ^ 2))) =
+      ENNReal.ofReal (Real.exp (-(2 * beta / 5) *
+        ∑ edge : source.molecule.data.incidence.BottomEnd, ‖(raw.1 edge.val).2‖ ^ 2)) := by
+    rw [← ENNReal.ofReal_prod_of_nonneg (fun _ _ => Real.exp_nonneg _),
+      ← Real.exp_sum, ← Finset.mul_sum]
+  calc
+    _ = ∏ edge : source.molecule.data.incidence.BottomEnd,
+        ENNReal.ofReal
+          |(actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite
+            ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1)).1
+              (freeTransport (definition73BottomEndStartTime input.lowest input.tau edge)
+                (raw.1 edge.val))| := by
+      exact ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)
+    _ ≤ ∏ edge : source.molecule.data.incidence.BottomEnd,
+        (Section92ActualCoveredLatticeSourceEnvelope.coveredLayerLatticeSourceEnvelope
+          p hd two f0 finite beta q
+            ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1) (alpha edge) *
+          ENNReal.ofReal (Real.exp (-(2 * beta / 5) * ‖(raw.1 edge.val).2‖ ^ 2))) := by
+      apply Finset.prod_le_prod'
+      intro edge _
+      simpa only [freeTransport] using factor edge
+    _ = _ := by
+      rw [Finset.prod_mul_distrib, exponentialProduct]
+      rfl
+
+/-- The same original support, physical clock mask, links and once-only
+gain carry the summable bottom coefficient. No cut-fiber AE or desired
+source amplitude is supplied as a premise. -/
+theorem coveredPlusPayload_le_lattice_gaussian
+    (input : QualifiedSourceInput source family d p.epsilon)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+    (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
+    (cells : ∀ edge : source.molecule.data.incidence.BottomEnd,
+      freeTransport (definition73BottomEndStartTime input.lowest input.tau edge)
+        (raw.1 edge.val) ∈ latticeCell d (alpha edge)) :
+    coveredPlusPayload p hd two f0 finite input raw ≤
+      ENNReal.ofReal (source.gain.factor d p.epsilon) *
+        (coveredBottomLatticeWeight p hd two f0 finite beta q alpha *
+          ENNReal.ofReal (Real.exp (-(2 * beta / 5) *
+            ∑ edge : source.molecule.data.incidence.BottomEnd, ‖(raw.1 edge.val).2‖ ^ 2))) := by
+  have product := covered_bottom_product_lattice_gaussian p hd two f0 finite input
+    beta betaPositive q ell before highest T horizon Bq BqNonnegative solutionBound alpha raw cells
+  have links := linkValue_bounds p input
+    (definition73BottomEndToNormalizedConfigurationMeasurableEquiv
+      source.molecule.wellFormed.lineEndWellFormed input.labels d
+        (definition73BottomEndPhaseRestriction raw.1))
+  have linkNN : ENNReal.ofReal (input.linkValue
+      (definition73BottomEndToNormalizedConfigurationMeasurableEquiv
+        source.molecule.wellFormed.lineEndWellFormed input.labels d
+          (definition73BottomEndPhaseRestriction raw.1))) ≤ 1 := by
+    simpa only [ENNReal.ofReal_one] using ENNReal.ofReal_le_ofReal links.2
+  unfold coveredPlusPayload
+  by_cases member : raw ∈
+      (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm ⁻¹' input.support
+  · rw [Set.indicator_of_mem member]
+    unfold coveredPlusQ
+    split_ifs
+    · rw [ENNReal.ofReal_mul (source.gain.factor_pos d p.epsilon_positive).le,
+        ENNReal.ofReal_mul links.1]
+      exact (mul_le_mul' le_rfl (mul_le_mul' linkNN product)).trans_eq
+        (congrArg (fun value => ENNReal.ofReal (source.gain.factor d p.epsilon) * value)
+          (one_mul _))
+    · simp only [mul_zero, ENNReal.ofReal_zero]
+      exact bot_le
   · rw [Set.indicator_of_notMem member]
     exact bot_le
 

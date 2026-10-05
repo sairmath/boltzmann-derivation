@@ -57,7 +57,7 @@ theorem native_unpaid_speed_one {data : MoleculeData} {wf : data.WellFormed}
     1 ≤ nativeUnpaidSpeed spine dimension state :=
   Finset.one_le_prod (fun _ _ => le_add_of_nonneg_right (norm_nonneg _))
 
-private theorem native_unpaid_speed_after_kept_le
+theorem native_unpaid_speed_after_kept_le
     (data : MoleculeData) (wf : data.WellFormed)
     (selection : Finset data.incidence.Atom) (step : KeptStep data wf selection)
     (free : ActualProfileCutTree.CutTree
@@ -495,7 +495,7 @@ theorem weighted_original_graph_test_eq_masked
     coveredPlusPayload, Set.indicator_apply]
   split_ifs <;> simp only [zero_mul]
 
-private theorem covered_weighted_graph_restored_nonzero_regular
+theorem covered_weighted_graph_restored_nonzero_regular
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
     (orientations : Orientations (wordSpine output leaf no33B).2)
@@ -588,7 +588,7 @@ def CPSAt.undoRemainderCast {target : MoleculeData} {dimension : ℕ}
   cases same
   exact id
 
-private theorem CPSAt.reindexSpine_lift {target : MoleculeData} {dimension : ℕ}
+theorem CPSAt.reindexSpine_lift {target : MoleculeData} {dimension : ℕ}
     {R : MixedFixedRootComposition.Blocks.FreeRemainder target} {S S' : CoSpineOn R.data R.wf}
     (same : S = S') (current : CPSAt dimension R S)
     (F : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
@@ -2213,6 +2213,94 @@ def actualPrefixSourceEdge
     source.molecule.data.incidence.Edge :=
   Classical.choose ((output.word.trace leaf.1).edgeMap_surjective
     (actualBuildPrefixOriginalEdge output leaf no33B n edge))
+
+private theorem actual_prefix_original_gaussian_velocity_cap
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
+    (nonzero : coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta Bq alpha Cv state ≠ 0) :
+    ∀ edge, ‖((actualBuildPrefixState output leaf no33B n d state).1 edge).2‖ ≤
+      |Real.log p.epsilon| ^ Cv := by
+  let trace := output.word.trace leaf.1
+  let original := ActualODeletionContactReconstruction.prefixContactExpansion trace
+    input.presentations p.epsilon state
+  have nonzeroQ : coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta state ≠ 0 := by
+    intro zeroQ
+    exact nonzero (speed_gaussian_restored_zero_of_weighted_zero p hd two f0 finite output leaf
+      no33B choices orientations schedule theta beta Bq alpha Cv q ell before highest state zeroQ)
+  have qualified := Section92ActualCoveredRestoredWordGaussian.restored_coveredWeightedPlusPayload_nonzero_readback
+    p hd two f0 finite input beta q ell before highest output leaf no33B choices orientations
+      theta schedule state nonzeroQ
+  have originalRegular : ∀ atom, original ∈
+      (input.presentations atom).definition73RegularContactStateSet p.epsilon := by
+    intro atom
+    simpa only [MeasurableEquiv.apply_symm_apply] using qualified.1.1.2 atom
+  have originalCaps := (covered_speed_gaussian_reweight_data p hd two f0 finite output leaf
+    no33B choices orientations schedule theta tau_same beta betaPositive q ell before highest
+      T horizon Bq BqNonnegative solutionBound alpha Cv).2.2.2 state nonzero
+  intro edge
+  let originalEdge := actualPrefixSourceEdge p output leaf no33B n edge
+  have mapped : trace.edgeMap originalEdge = actualBuildPrefixOriginalEdge output leaf no33B n edge :=
+    Classical.choose_spec (trace.edgeMap_surjective
+      (actualBuildPrefixOriginalEdge output leaf no33B n edge))
+  have phase := stateTransport_phase_edgeMap_of_regular trace input.presentations p.epsilon
+    original originalRegular originalEdge
+  rw [mapped, qualified.2.2] at phase
+  rw [actual_build_prefix_all_edge_phase_readback output leaf no33B n d state edge, phase]
+  exact originalCaps.2 originalEdge
+
+/-- The same actual Gaussian continuation retains the original ALLedge
+velocity cap, through its own joint and zero laws. No ambient null set is
+restricted to a copied-root fiber and no cap indicator changes the test. -/
+theorem covered_speed_gaussian_actual_prefix_velocity_cap
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ)
+    (bound : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n bound
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
+        (output.word.target leaf.1).incidence → ℝ≥0∞,
+      ∀ scalar state, packet.1.lift (fun b original => G original * H b original) scalar state ≠ 0 →
+      ∀ edge, ‖(state.1 edge).2‖ ≤ |Real.log p.epsilon| ^ Cv := by
+  intro packet G H scalar state nonzero
+  have joint := (covered_speed_gaussian_same_lift_joint p hd two f0 finite output leaf no33B
+    choices orientations schedule theta tau_same beta betaPositive q ell before highest T horizon
+      Bq BqNonnegative solutionBound alpha Cv n packet.1.lift packet.2.joint).2
+  exact packet.1.support packet.2.zero G (actualBuildPrefixState output leaf no33B n d) joint
+    (fun current => ∀ edge, ‖(current.1 edge).2‖ ≤ |Real.log p.epsilon| ^ Cv)
+    (fun original sourceNonzero => actual_prefix_original_gaussian_velocity_cap p hd two f0 finite
+      output leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell
+        before highest T horizon Bq BqNonnegative solutionBound alpha Cv n original sourceNonzero)
+    H scalar state nonzero
 
 private theorem actual_prefix_original_gaussian_position_box
     (output : Output constants input) (leaf : Leaf output.word)

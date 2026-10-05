@@ -253,7 +253,7 @@ private theorem lift_product_support {A B : Type*}
     simpa only [if_neg outside, mul_zero] using zero scalar state
   exact nonzero (same.trans vanish)
 
-private theorem actual_weighted_component_sector_box
+theorem actual_weighted_component_sector_box
     (output : Output constants input) (leaf : Leaf output.word)
     (no33B : NoThirtyThreeB output) (i : ℕ)
     (X : (output.word.target leaf.1).incidence.CutComponent)
