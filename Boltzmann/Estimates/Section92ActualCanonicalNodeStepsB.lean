@@ -956,6 +956,191 @@ theorem kept_gaussian_inventory_at_costB (R : FreeRemainder target)
 
 end Inventory
 
+/-! ## Selected nodes of the extended co-spine -/
+
+section SelectedSteps
+
+open ActualNormalThreeAngularChart Section92ActualCanonicalCThreeNativeEvent
+
+variable {target : MoleculeData} {dimension : ℕ}
+
+private theorem left_nonzero' {x w : ℝ≥0∞} (nonzero : x * w ≠ 0) : x ≠ 0 :=
+  fun zero => nonzero (by rw [zero, zero_mul])
+
+/-- **A selected O node of the extended co-spine**: the published selected
+step applied to the stand-in head, read back. The cost is unchanged. -/
+theorem selected_o_gaussian_inventory_at_costB (R : FreeRemainder target) {child : MoleculeData}
+    (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineBOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf)
+    (current : CPSAtB dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAtB current gamma G C) :
+    GaussianInventoryAtB (current.afterSelectedO R deletion shape next epsilon) gamma G C := by
+  let head := deletion.site.atom
+  let stand := standSelectedO R deletion shape next current
+  have standSupported : ∀ scalar parent, stand.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon :=
+    fun scalar parent nonzero => supported scalar parent (left_nonzero' nonzero)
+  have standPrevious : ∀ scalar parent, stand.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.normalSelect deletion shape (leafTail R (Finset.univ.erase head)).1
+            (leafTail R (Finset.univ.erase head)).2) dimension parent) := by
+    intro scalar parent
+    change current.lift (fun _ original => G original) scalar parent *
+        paidWeight R (Finset.univ.erase head) next parent ≤ _
+    by_cases nonzero : current.lift (fun _ original => G original) scalar parent = 0
+    · rw [nonzero, zero_mul]
+      exact bot_le
+    · have regular := supported scalar parent nonzero
+      have split := selected_unpaid_split R head next.2
+        (.normalSelect deletion shape (leafTail R (Finset.univ.erase head)).1
+          (leafTail R (Finset.univ.erase head)).2)
+        (by simp [MixedFixedRootComposition.Reorder.selectedAtoms, head])
+        (CoSpineB.normalSelect deletion shape next.1 next.2) rfl epsilon parent regular
+      have bound := mul_inv_le_div_mul_of_le_div
+        (a := ENNReal.ofReal (paidSpeedB next.2 dimension
+          (ActualNativeKeptFreeReadback.freeReader R.data R.wf (Finset.univ.erase head)
+            dimension parent)))
+        (ne_of_gt (ENNReal.ofReal_pos.mpr (zero_lt_one.trans_le
+          (native_unpaid_speed_oneB _ dimension parent)))) ENNReal.ofReal_ne_top
+        (previous.2 scalar parent)
+      exact bound.trans_eq (congrArg (fun t => (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2))) / t) split.symm)
+  refine ⟨previous.1, ?_⟩
+  intro scalar free
+  have published := selected_o_gaussian_inventory_step R deletion shape
+    (leafTail R (Finset.univ.erase head)) stand epsilon gamma gammaNonnegative C G
+      standSupported standPrevious scalar free
+  apply stand_readback R (Finset.univ.erase head) next free
+  refine le_trans ?_ published
+  change (current.afterSelectedO R deletion shape next epsilon).lift
+      (fun _ original => G original) scalar free *
+        (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ ≤
+    current.lift (fun _ original => G original)
+      (flux deletion current.choices.1 free current.theta.1 * scalar)
+      (restore deletion current.choices.1 epsilon free current.theta.1) *
+        paidWeight R (Finset.univ.erase head) next
+          (restore deletion current.choices.1 epsilon free current.theta.1)
+  by_cases nonzero : current.lift (fun _ original => G original)
+      (flux deletion current.choices.1 free current.theta.1 * scalar)
+      (restore deletion current.choices.1 epsilon free current.theta.1) = 0
+  · change current.lift (fun _ original => G original)
+        (flux deletion current.choices.1 free current.theta.1 * scalar)
+        (restore deletion current.choices.1 epsilon free current.theta.1) *
+          (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ ≤ _
+    rw [nonzero, zero_mul]
+    exact bot_le
+  · have regular := supported _ _ nonzero
+    have read := ActualSelectedOReadback.freeReader_restore_of_original_regular deletion
+      (canonicalFamily R.wf) current.choices.1 epsilon free current.theta.1 regular
+    have weight : paidWeight R (Finset.univ.erase head) next
+        (restore deletion current.choices.1 epsilon free current.theta.1) =
+        (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ := by
+      unfold paidWeight
+      rw [read]
+    rw [weight]
+    exact le_rfl
+
+/-- **A selected C node of the extended co-spine**, likewise. -/
+theorem selected_c_gaussian_inventory_at_costB (R : FreeRemainder target)
+    (site : R.data.incidence.Atom) (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site) false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (next : CoSpineBOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf)
+    (current : CPSAtB dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAtB current gamma G C) :
+    GaussianInventoryAtB (current.afterSelectedC R site kind shape next epsilon) gamma G C := by
+  let stand := standSelectedC R site kind shape next current
+  have standSupported : ∀ scalar parent, stand.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon :=
+    fun scalar parent nonzero => supported scalar parent (left_nonzero' nonzero)
+  have standPrevious : ∀ scalar parent, stand.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) / ENNReal.ofReal (nativeUnpaidSpeed
+          (.collisionSelect R.wf site kind shape (leafTail R (Finset.univ.erase site)).1
+            (leafTail R (Finset.univ.erase site)).2) dimension parent) := by
+    intro scalar parent
+    change current.lift (fun _ original => G original) scalar parent *
+        paidWeight R (Finset.univ.erase site) next parent ≤ _
+    by_cases nonzero : current.lift (fun _ original => G original) scalar parent = 0
+    · rw [nonzero, zero_mul]
+      exact bot_le
+    · have regular := supported scalar parent nonzero
+      have split := selected_unpaid_split R site next.2
+        (.collisionSelect R.wf site kind shape (leafTail R (Finset.univ.erase site)).1
+          (leafTail R (Finset.univ.erase site)).2)
+        (by simp [MixedFixedRootComposition.Reorder.selectedAtoms])
+        (CoSpineB.collisionSelect R.wf site kind shape next.1 next.2) rfl epsilon parent regular
+      have bound := mul_inv_le_div_mul_of_le_div
+        (a := ENNReal.ofReal (paidSpeedB next.2 dimension
+          (ActualNativeKeptFreeReadback.freeReader R.data R.wf (Finset.univ.erase site)
+            dimension parent)))
+        (ne_of_gt (ENNReal.ofReal_pos.mpr (zero_lt_one.trans_le
+          (native_unpaid_speed_oneB _ dimension parent)))) ENNReal.ofReal_ne_top
+        (previous.2 scalar parent)
+      exact bound.trans_eq (congrArg (fun t => (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2))) / t) split.symm)
+  refine ⟨previous.1, ?_⟩
+  intro scalar free
+  have published := selected_c_gaussian_inventory_step R site kind shape
+    (leafTail R (Finset.univ.erase site)) stand epsilon gamma gammaNonnegative C G
+      standSupported standPrevious scalar free
+  apply stand_readback R (Finset.univ.erase site) next free
+  refine le_trans ?_ published
+  change (current.afterSelectedC R site kind shape next epsilon).lift
+      (fun _ original => G original) scalar free *
+        (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ ≤
+    current.lift (fun _ original => G original)
+      (ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape current.choices.1
+        free current.theta.1 * scalar)
+      (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+        epsilon free current.theta.1) *
+        paidWeight R (Finset.univ.erase site) next
+          (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+            epsilon free current.theta.1)
+  by_cases nonzero : current.lift (fun _ original => G original)
+      (ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape current.choices.1
+        free current.theta.1 * scalar)
+      (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+        epsilon free current.theta.1) = 0
+  · change current.lift (fun _ original => G original)
+        (ActualNormalCStepAngular.flux R.data R.wf site R.full kind shape current.choices.1
+          free current.theta.1 * scalar)
+        (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+          epsilon free current.theta.1) *
+          (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ ≤ _
+    rw [nonzero, zero_mul]
+    exact bot_le
+  · have regular := supported _ _ nonzero
+    have read := Section92ActualCanonicalPrefixJoint.selected_c_restore_reader R.data R.wf site
+      R.full kind shape current.choices.1 epsilon free current.theta.1 regular
+    have weight : paidWeight R (Finset.univ.erase site) next
+        (ActualNormalCStepAngular.restore R.data R.wf site R.full kind shape current.choices.1
+          epsilon free current.theta.1) =
+        (ENNReal.ofReal (paidSpeedB next.2 dimension free))⁻¹ := by
+      unfold paidWeight
+      rw [read]
+    rw [weight]
+    exact le_rfl
+
+end SelectedSteps
+
 end
 
 end Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
