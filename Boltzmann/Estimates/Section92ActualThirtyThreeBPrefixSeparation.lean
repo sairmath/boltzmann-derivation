@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
 import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # (9.23) along the actual extended build prefix, at every `{33B}` node
@@ -31,10 +32,10 @@ of a word leaf to the leaf state of every `{33B}` node of the prefix.
   `case3Pairs` (`mem_thirtyThreeBPairs_of_mem_case3Pairs`).
   `thirtyThreeBPairs_outputCoSpineB`: every such pair of the extended word
   co-spine is the atom pair of a `{33B}` component of the leaf output
-  `outputMolecule` (the proof of `case3Pairs_outputCoSpineB`, for all `{33B}`
+  `outputMolecule` (the proof of `case3Pairs_outputCoSpineBCore`, for all `{33B}`
   blocks).
 * `actual_build_prefix_separatedB`: at a regular target state separated at
-  every pair of `thirtyThreeBPairs (outputCoSpineB …).2`, every guarded prefix
+  every pair of `thirtyThreeBPairs (outputCoSpineBCore …).2`, every guarded prefix
   state `actualBuildPrefixStateB … n` is regular and separated, in the
   incidence of `actualBuildPrefixFreeRemainderB … n`, at every pair of
   `thirtyThreeBPairs (actualBuildPrefixSpineB … n).2`. Each step is the literal
@@ -52,13 +53,13 @@ of a word leaf to the leaf state of every `{33B}` node of the prefix.
   `actual_build_prefix_leaf_separatedB` for the actual prefix state.
 * `thirtyThreeBPairs_separated_of_components` and
   `actual_build_prefix_separated_of_cellB`: from (9.23) on the leaf cell for
-  the `{33B}` components of the word (`ThirtyThreeBSeparatedOnCell`), all of
+  the `{33B}` components of the word (`ThirtyThreeBSeparatedOnCellCore`), all of
   the above along the actual prefix, at every regular target state at which
   the cell test does not vanish.
 
 ## Nonclaims
 
-The separation of the target state (or `ThirtyThreeBSeparatedOnCell`) is a
+The separation of the target state (or `ThirtyThreeBSeparatedOnCellCore`) is a
 hypothesis; it is not derived here. Its intended producer is GAIN's export
 "no weak degeneracy on the lower carrier" for the `{33B}` components of the
 word (printed p. 169) through HUB's
@@ -493,27 +494,27 @@ section Output
 variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
   {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
 
-/-- **`{33B}` readback of `outputCoSpineB`.** Every `{33B}` pair of the
+/-- **`{33B}` readback of `outputCoSpineBCore`.** Every `{33B}` pair of the
 extended refined co-spine of a word leaf is the atom pair of a `{33B}`
 component of the leaf's output molecule. -/
-theorem thirtyThreeBPairs_outputCoSpineB (output : Output constants input)
+theorem thirtyThreeBPairs_outputCoSpineB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    ∀ pair ∈ thirtyThreeBPairs (outputCoSpineB output leaf select noTwo).2,
+    ∀ pair ∈ thirtyThreeBPairs (outputCoSpineBCore output leaf select noTwo).2,
       ∃ X ∈ outputMolecule output.word leaf, X.IsThirtyThreeB ∧ X.atoms = {pair.1, pair.2} :=
   thirtyThreeBPairs_runCoSpineB _ _ _ select leaf.2 Set.univ (output.legal leaf)
-    (output_shapesB output leaf)
+    (output_shapesBCore output leaf)
 
 /-- **(9.23) at the `{33B}` components of a leaf output** gives (9.23) at every
 `{33B}` pair of the extended word co-spine. -/
-theorem thirtyThreeBPairs_separated_of_components (output : Output constants input)
+theorem thirtyThreeBPairs_separated_of_components (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (separated : ∀ X ∈ outputMolecule output.word leaf, X.IsThirtyThreeB →
       ∀ x y, X.atoms = {x, y} →
         SeparatedAt (output.word.target leaf.1).incidence d epsilon x y state) :
-    ∀ pair ∈ thirtyThreeBPairs (outputCoSpineB output leaf select noTwo).2,
+    ∀ pair ∈ thirtyThreeBPairs (outputCoSpineBCore output leaf select noTwo).2,
       SeparatedAt (output.word.target leaf.1).incidence d epsilon pair.1 pair.2 state := by
   intro pair member
   obtain ⟨X, hX, hB, atoms⟩ :=
@@ -524,13 +525,13 @@ theorem thirtyThreeBPairs_separated_of_components (output : Output constants inp
 state separated at every `{33B}` pair of the extended word co-spine, every
 guarded prefix state is regular and separated at every `{33B}` pair of its
 prefix spine, in the incidence of its prefix remainder. -/
-theorem actual_build_prefix_separatedB (output : Output constants input)
+theorem actual_build_prefix_separatedB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (regular : ∀ atom, state ∈ (canonicalFamily (output.word.trace leaf.1).target_wellFormed
       atom).definition73RegularContactStateSet epsilon)
-    (separated : ∀ pair ∈ thirtyThreeBPairs (outputCoSpineB output leaf select noTwo).2,
+    (separated : ∀ pair ∈ thirtyThreeBPairs (outputCoSpineBCore output leaf select noTwo).2,
       SeparatedAt (output.word.target leaf.1).incidence d epsilon pair.1 pair.2 state)
     (n : ℕ) (guard : n < (refinePlanB select (outputMolecule output.word leaf)).length ∨ n = 0) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -591,7 +592,7 @@ spine of the prefix at `n` is a `{33B}` node with selection `σ` and leaf `ℓ`,
 every regular parent state of the prefix remainder that is separated at the
 `{33B}` pairs of the prefix spine reads, through `leafReader … σ d`, a leaf
 state separated at `ℓ`'s own two atoms. -/
-theorem actual_build_prefix_parent_leaf_separatedB (output : Output constants input)
+theorem actual_build_prefix_parent_leaf_separatedB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -618,13 +619,13 @@ theorem actual_build_prefix_parent_leaf_separatedB (output : Output constants in
 regular target state separated at every `{33B}` pair of the extended word
 co-spine, the leaf state read from the actual prefix state at every guarded
 `{33B}` prefix node is separated at the leaf's own two atoms. -/
-theorem actual_build_prefix_leaf_separatedB (output : Output constants input)
+theorem actual_build_prefix_leaf_separatedB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (regular : ∀ atom, state ∈ (canonicalFamily (output.word.trace leaf.1).target_wellFormed
       atom).definition73RegularContactStateSet epsilon)
-    (separated : ∀ pair ∈ thirtyThreeBPairs (outputCoSpineB output leaf select noTwo).2,
+    (separated : ∀ pair ∈ thirtyThreeBPairs (outputCoSpineBCore output leaf select noTwo).2,
       SeparatedAt (output.word.target leaf.1).incidence d epsilon pair.1 pair.2 state)
     (n : ℕ) (guard : n < (refinePlanB select (outputMolecule output.word leaf)).length ∨ n = 0) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -651,12 +652,12 @@ regular target state at which the cell test does not vanish: every guarded
 prefix state is regular and separated at every `{33B}` pair of its prefix
 spine, and at every `{33B}` prefix node the leaf state read from it is
 separated at the leaf's own two atoms. -/
-theorem actual_build_prefix_separated_of_cellB (output : Output constants input)
+theorem actual_build_prefix_separated_of_cellB (output : PerLeafCore constants input)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
     (Q : Definition73RealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞)
     (event : Set (Definition73RealAssociatedVariables d source.molecule.data.incidence))
-    (separated : ThirtyThreeBSeparatedOnCell output sourceSchedule sourcePresentations Q event)
+    (separated : ThirtyThreeBSeparatedOnCellCore output sourceSchedule sourcePresentations Q event)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)

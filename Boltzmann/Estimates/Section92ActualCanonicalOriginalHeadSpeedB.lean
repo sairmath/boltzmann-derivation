@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
 import Boltzmann.Estimates.Section92ActualWordReadbackB
 import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original incoming speed at the actual extended canonical prefix
@@ -132,7 +133,7 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
   {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
 
 private theorem actual_prefix_incomingSpeed_targetB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (regular : ∀ atom, state ∈ (ActualNativeFreeSpine.canonicalFamily
@@ -193,15 +194,15 @@ the same graph and state. The guard admits the root and every real remaining
 prefix of the extended plan. Both branch orders are allowed; no ordered-pair
 equality is needed. -/
 theorem actual_build_prefix_original_incoming_speedB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (n : ℕ) (guard : n = 0 ∨ n <
       (refinePlanB select (outputMolecule output.word leaf)).length)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
-    (graph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+    (graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations) :
     let trace := output.word.trace leaf.1
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -226,7 +227,7 @@ theorem actual_build_prefix_original_incoming_speedB
 speed, retaining its regular-contact qualification and the actual
 root-or-prefix guard. -/
 theorem actual_build_prefix_target_incoming_speedB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (regular : ∀ atom, state ∈ (ActualNativeFreeSpine.canonicalFamily

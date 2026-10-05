@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
 import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual Gaussian inventory fold on the extended co-spine
@@ -218,12 +219,12 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
 /-- **The actual masked restored source starts the extended fold** at the
 zero prefix, with the unpaid product of the extended word spine. -/
 theorem actual_restored_initial_gaussian_inventoryB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq gamma : ℝ)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq gamma : ℝ)
     (nonnegative : 0 ≤ beta) (gammaUpper : gamma ≤ beta / 10)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (q : TimeDependentDensity d) (ell : ℕ)
@@ -311,7 +312,7 @@ private theorem nodeGaussianCostB_center_eq {target : MoleculeData} {dimension :
 
 /-- The cost of the actual node at prefix `n` (one past the last node). -/
 def actualPrefixGaussianStepCostB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv M : ℝ)
     (n : ℕ) : ℝ≥0∞ :=
@@ -339,7 +340,7 @@ def actualPrefixGaussianStepCostB
   else 1
 
 theorem actualPrefixGaussianStepCostB_ne_top
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (gamma : ℝ) (gammaPositive : 0 < gamma)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv M : ℝ) (n : ℕ) :
@@ -351,7 +352,7 @@ theorem actualPrefixGaussianStepCostB_ne_top
 
 /-- The cost of the actual prefix up to `n`. -/
 def actualPrefixGaussianCostB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
     (Cv M : ℝ) (n : ℕ) : ℝ≥0∞ :=
@@ -361,7 +362,7 @@ def actualPrefixGaussianCostB
         alpha Cv M j
 
 theorem actualPrefixGaussianCostB_ne_top
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma : ℝ) (gammaPositive : 0 < gamma)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv M : ℝ) (n : ℕ) :
@@ -373,7 +374,7 @@ theorem actualPrefixGaussianCostB_ne_top
     alpha Cv M j
 
 private theorem actualPrefixGaussianCostB_succ
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
     (Cv M : ℝ) (n : ℕ) :
@@ -384,7 +385,7 @@ private theorem actualPrefixGaussianCostB_succ
   ac_rfl
 
 private theorem actualPrefixGaussianStepCostB_alpha_eq
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (gamma : ℝ) (alpha alpha' : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
     (Cv M : ℝ) (n : ℕ) :
@@ -396,7 +397,7 @@ private theorem actualPrefixGaussianStepCostB_alpha_eq
   · rfl
 
 private theorem actualPrefixGaussianCostB_alpha_eq
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma : ℝ) (alpha alpha' : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
     (Cv M : ℝ) (n : ℕ) :
@@ -416,12 +417,12 @@ node of the actual prefix, a measurable set carrying the support of the SAME
 prefix lift of the Gaussian test, on which the node's step kernel, with its
 fixed output's epsilon factor, has mass at most `M`. -/
 def ThirtyThreeBNodeMass
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta Bq : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -455,12 +456,12 @@ def ThirtyThreeBNodeMass
 /-- **The extended fold**: the SAME actual weighted prefix current of every
 guarded index carries the Gaussian inventory with the literal prefix cost. -/
 theorem gaussian_inventory_actual_prefix_costB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
     (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
@@ -640,7 +641,7 @@ theorem gaussian_inventory_actual_prefix_costB
 /-- The constructed coefficient of one extended word sector: the literal
 prefix cost of the terminal index and the terminal bottom box mass. -/
 def actualWordSectorGaussianCostB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma Cv M : ℝ) : ℝ≥0∞ :=
   let n := (refinePlanB select (outputMolecule output.word leaf)).length - 1
@@ -657,7 +658,7 @@ def actualWordSectorGaussianCostB
           gaussianMass gamma d)
 
 theorem actualWordSectorGaussianCostB_ne_top
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (Bq gamma Cv M : ℝ) (gammaPositive : 0 < gamma) :
     actualWordSectorGaussianCostB p output leaf select noTwo Bq gamma Cv M ≠ ⊤ := by
@@ -672,7 +673,7 @@ theorem actualWordSectorGaussianCostB_ne_top
       (gaussianMass_ne_top gammaPositive d)
 
 private theorem actual_word_sector_le_constructed_costB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
@@ -684,10 +685,10 @@ private theorem actual_word_sector_le_constructed_costB
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv M : ℝ) :
-    ∀ (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-        (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    ∀ (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+        (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
         (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-        (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d),
+        (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
         ThirtyThreeBNodeMass p hd two f0 finite output leaf select noTwo choices orientations
           schedule theta beta Bq q ell before highest alpha Cv M →
         wordPairingB output leaf select noTwo choices schedule input.presentations theta
@@ -759,10 +760,10 @@ private theorem actual_word_sector_le_constructed_costB
   have terminal := covered_speed_gaussian_actual_terminal_integralB p hd two f0 finite
     output leaf select noTwo choices orientations schedule theta beta Bq q ell before highest
       alpha Cv (fun _ _ => 1)
-  change unweightedB (outputCoSpineB output leaf select noTwo).2 choices (targetFull output leaf)
+  change unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices (targetFullCore output leaf)
     d p.epsilon theta (fun obs => G obs.2) ≤ C
-  have final : unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-      (targetFull output leaf) d p.epsilon theta (fun obs => G obs.2 * 1) ≤ C := by
+  have final : unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+      (targetFullCore output leaf) d p.epsilon theta (fun obs => G obs.2 * 1) ≤ C := by
     rw [terminal]
     simpa only [mul_one, U, C, mass] using normalized
   simpa only [mul_one] using final
@@ -771,7 +772,7 @@ private theorem actual_word_sector_le_constructed_costB
 choices, orientations, schedules and angles** for the extended word sector,
 given the `{33B}` node masses for all of them. -/
 theorem covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
@@ -784,18 +785,18 @@ theorem covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (Cv M : ℝ)
     (nodeMass : ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
-      (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-      (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+      (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+      (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
       (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-      (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d),
+      (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
       ThirtyThreeBNodeMass p hd two f0 finite output leaf select noTwo choices orientations
         schedule theta beta Bq q ell before highest alpha Cv M) :
     ∃ C : ℝ≥0∞, C ≠ ⊤ ∧
       ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
-        (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-        (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+        (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+        (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
         (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-        (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d),
+        (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
         wordPairingB output leaf select noTwo choices schedule input.presentations theta
           (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
             p hd two f0 finite output leaf select noTwo choices orientations theta beta Bq alpha

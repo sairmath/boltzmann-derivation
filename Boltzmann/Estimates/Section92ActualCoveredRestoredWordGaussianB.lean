@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeGraphB
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual restored extended word's weighted Covered Gaussian
@@ -57,23 +58,23 @@ theorem restored_coveredWeightedPlusPayload_le_gaussianB
     (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
-    {constants : Constants} (output : Output constants input) (leaf : Leaf output.word)
+    {constants : Constants} (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (state : Definition73AllEdgeRealAssociatedVariables d
       (output.word.target leaf.1).incidence) :
     let trace := output.word.trace leaf.1
-    let tree := (outputCoSpineB output leaf select noTwo).1
+    let tree := (outputCoSpineBCore output leaf select noTwo).1
     let target := output.word.target leaf.1
     let original := prefixContactExpansion trace input.presentations p.epsilon state
     let fixed := definition73RestrictFixedPhase d target.incidence state.1
     let star := (definition73RestrictStarPhase d target.incidence state.1, state.2)
     restoredObservable trace schedule input.presentations p.epsilon
-      ((allEdgeCell output leaf).indicator (fun raw =>
-        if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+      ((allEdgeCellCore output leaf).indicator (fun raw =>
+        if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
             wordReadbackGraphB output leaf select noTwo choices orientations
               input.presentations then
           coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0)) state ≤
@@ -88,13 +89,13 @@ theorem restored_coveredWeightedPlusPayload_le_gaussianB
               ∑ edge ∈ (terminalData tree terminal).incidence.fixedEndEdges,
                 ‖((terminalState tree d fixed star terminal).1 edge).2‖ ^ 2))) := by
   intro trace tree target original fixed star
-  let test := (allEdgeCell output leaf).indicator (fun raw =>
-    if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+  let test := (allEdgeCellCore output leaf).indicator (fun raw =>
+    if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0)
   have graphMeasurable : MeasurableSet
       {raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
-        (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+        (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations
             input.presentations} :=
     (measurableSet_wordReadbackGraphB output leaf select noTwo choices orientations
@@ -102,7 +103,7 @@ theorem restored_coveredWeightedPlusPayload_le_gaussianB
   have testMeasurable : Measurable test :=
     (Measurable.ite graphMeasurable
       (measurable_coveredWeightedPlusPayload p hd two f0 finite input beta q ell before highest)
-      measurable_const).indicator (measurableSet_allEdgeCell output leaf)
+      measurable_const).indicator (measurableSet_allEdgeCellCore output leaf)
   change restoredObservable trace schedule input.presentations p.epsilon test state ≤ _
   rw [restoredObservable_eq_indicator trace schedule input.presentations p.epsilon
     test testMeasurable]
@@ -110,7 +111,7 @@ theorem restored_coveredWeightedPlusPayload_le_gaussianB
   · rw [Set.indicator_of_mem supported]
     change test original ≤ _
     dsimp only [test]
-    by_cases inCell : original ∈ allEdgeCell output leaf
+    by_cases inCell : original ∈ allEdgeCellCore output leaf
     · rw [Set.indicator_of_mem inCell]
       have transport : trace.stateTransport original = state :=
         stateTransport_prefixContactExpansion trace input.presentations p.epsilon state
@@ -119,7 +120,7 @@ theorem restored_coveredWeightedPlusPayload_le_gaussianB
           T horizon Bq BqNonnegative solutionBound output leaf select noTwo choices orientations
             theta original
       let left : ℝ≥0∞ :=
-        if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+        if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
             wordReadbackGraphB output leaf select noTwo choices orientations
               input.presentations then
           coveredWeightedPlusPayload p hd two f0 finite input beta original else 0
@@ -162,11 +163,11 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readbackB
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
-    {constants : Constants} (output : Output constants input) (leaf : Leaf output.word)
+    {constants : Constants} (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (state : Definition73AllEdgeRealAssociatedVariables d
       (output.word.target leaf.1).incidence) :
@@ -174,23 +175,23 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readbackB
     let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full
     let original := prefixContactExpansion trace input.presentations p.epsilon state
     restoredObservable trace schedule input.presentations p.epsilon
-      ((allEdgeCell output leaf).indicator (fun raw =>
-        if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+      ((allEdgeCellCore output leaf).indicator (fun raw =>
+        if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
             wordReadbackGraphB output leaf select noTwo choices orientations
               input.presentations then
           coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0)) state ≠ 0 →
     (chart.symm original ∈ input.support ∩ originalCell input output.word leaf) ∧
-    ((parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+    ((parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations) ∧
     trace.stateTransport original = state := by
   intro trace chart original nonzero
-  let test := (allEdgeCell output leaf).indicator (fun raw =>
-    if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+  let test := (allEdgeCellCore output leaf).indicator (fun raw =>
+    if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0)
   have graphMeasurable : MeasurableSet
       {raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
-        (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+        (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations
             input.presentations} :=
     (measurableSet_wordReadbackGraphB output leaf select noTwo choices orientations
@@ -198,7 +199,7 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readbackB
   have testMeasurable : Measurable test :=
     (Measurable.ite graphMeasurable
       (measurable_coveredWeightedPlusPayload p hd two f0 finite input beta q ell before highest)
-      measurable_const).indicator (measurableSet_allEdgeCell output leaf)
+      measurable_const).indicator (measurableSet_allEdgeCellCore output leaf)
   change restoredObservable trace schedule input.presentations p.epsilon test state ≠ 0 at nonzero
   rw [restoredObservable_eq_indicator trace schedule input.presentations p.epsilon
     test testMeasurable] at nonzero
@@ -206,15 +207,15 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readbackB
     by_contra outside
     exact nonzero (Set.indicator_of_notMem outside _)
   rw [Set.indicator_of_mem inPrefix] at nonzero
-  change (allEdgeCell output leaf).indicator (fun raw =>
-    if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+  change (allEdgeCellCore output leaf).indicator (fun raw =>
+    if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0) original ≠ 0 at nonzero
-  have inCell : original ∈ allEdgeCell output leaf := by
+  have inCell : original ∈ allEdgeCellCore output leaf := by
     by_contra outside
     exact nonzero (Set.indicator_of_notMem outside _)
   rw [Set.indicator_of_mem inCell] at nonzero
-  have inGraph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta,
+  have inGraph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta,
       original) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations := by
     by_contra outside

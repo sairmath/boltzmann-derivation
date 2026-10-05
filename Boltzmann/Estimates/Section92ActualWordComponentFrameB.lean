@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual component frame on the extended co-spine
@@ -40,7 +41,7 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 /-- The actual free remainder reached after the later refined blocks of
 the same legal-word output have been peeled from its extended build. The
 caller supplies no frame. -/
-def actualComponentFreeRemainderB (output : Output constants input) (leaf : Leaf output.word)
+def actualComponentFreeRemainderB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (i : ℕ) :
     FreeRemainder (output.word.target leaf.1) :=
   actualBuildPrefixFreeRemainderB output leaf select noTwo
@@ -49,7 +50,7 @@ def actualComponentFreeRemainderB (output : Output constants input) (leaf : Leaf
 /-- Read the complete original state through exactly the free outputs that
 the same reversed extended build has already peeled. Fixed copies retain
 their actual correlated values; signed clocks are never shifted. -/
-def actualComponentStateB (output : Output constants input) (leaf : Leaf output.word)
+def actualComponentStateB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (i dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension
@@ -64,7 +65,7 @@ def actualComponentStateB (output : Output constants input) (leaf : Leaf output.
 for the computed actual extended frame. No ambient AE assertion is
 restricted to a fixed fiber, and no phase alignment is assumed at a caller's
 remainder. -/
-theorem actual_component_frame_source_readbackB (output : Output constants input)
+theorem actual_component_frame_source_readbackB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (i dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension

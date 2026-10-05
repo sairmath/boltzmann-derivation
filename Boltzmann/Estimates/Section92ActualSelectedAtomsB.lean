@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualCoveredWordTestB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The selected-atom machinery on the extended co-spine
@@ -396,17 +397,17 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 
 /-- The selected atoms read as atoms of the ORIGINAL source, on the
 extended co-spine. -/
-def sourceSelectedAtomsB (output : Output constants input) (leaf : Leaf output.word)
+def sourceSelectedAtomsB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     Finset source.molecule.data.incidence.Atom :=
-  (selectedAtomsB (outputCoSpineB output leaf select noTwo).2).map
+  (selectedAtomsB (outputCoSpineBCore output leaf select noTwo).2).map
     (output.word.trace leaf.1).retainedAtomEmbedding
 
 /-- Selected target atoms and their retained source atoms, on the extended
 co-spine. -/
-def sourceSelectedEquivB (output : Output constants input) (leaf : Leaf output.word)
+def sourceSelectedEquivB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    ↥(selectedAtomsB (outputCoSpineB output leaf select noTwo).2) ≃
+    ↥(selectedAtomsB (outputCoSpineBCore output leaf select noTwo).2) ≃
       ↥(sourceSelectedAtomsB output leaf select noTwo) :=
   Equiv.ofBijective
     (fun atom => ⟨(output.word.trace leaf.1).retainedAtomEmbedding atom.val,
@@ -426,12 +427,12 @@ private theorem mem_of_mem_sdiff_sdiff {α : Type*} [Fintype α] [DecidableEq α
 /-- The selected SOURCE clocks of terminal-named times, indexed as the
 retained coordinates of the source's projected clock domain, on the
 extended co-spine. -/
-def wordSelectedClocksB (output : Output constants input) (leaf : Leaf output.word)
+def wordSelectedClocksB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (time : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → ℝ) :
+    (time : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → ℝ) :
     ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
       (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) → ℝ :=
-  fun atom => time (selectedAtomTerminalEquivB (outputCoSpineB output leaf select noTwo).2
+  fun atom => time (selectedAtomTerminalEquivB (outputCoSpineBCore output leaf select noTwo).2
     ((sourceSelectedEquivB output leaf select noTwo).symm
       ⟨atom.val, mem_of_mem_sdiff_sdiff atom.property⟩))
 

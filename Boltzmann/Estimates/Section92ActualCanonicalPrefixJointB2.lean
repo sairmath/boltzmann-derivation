@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussianB
 import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
 import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupportB
 import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The same original weighted Covered source through the actual extended prefix
@@ -12,7 +13,7 @@ The weighted-source and Gaussian-payment part of
 (cc), whose continuation package `CPSAtB` and SAME recursively chosen
 current `actualPrefixB` are used unchanged. Every object reading the
 co-spine is read on the extended refined co-spine
-`outputCoSpineB output leaf select noTwo`; the original weighted Covered
+`outputCoSpineBCore output leaf select noTwo`; the original weighted Covered
 payload, the original cell, the restoration and the original strict clock
 domain are the original ones (none of them reads the co-spine).
 
@@ -115,37 +116,37 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
 /-- The literal Native weighted-Q on its SAME original support, word cell
 and fixed-theta extended graph. The single original gain is unchanged. -/
 def coveredWeightedGraphOriginalTestB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta : ℝ) :
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta : ℝ) :
     Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞ :=
-  (allEdgeCell output leaf).indicator fun original =>
-    if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+  (allEdgeCellCore output leaf).indicator fun original =>
+    if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
         p hd two f0 finite input beta original else 0
 
 /-- The actual word restoration of that same weighted source. -/
 def coveredWeightedGraphRestoredTestB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta : ℝ) :
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta : ℝ) :
     Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
   restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
     (coveredWeightedGraphOriginalTestB p hd two f0 finite output leaf select noTwo choices
       orientations theta beta)
 
 private theorem measurable_weighted_original_graph_testB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
@@ -153,28 +154,28 @@ private theorem measurable_weighted_original_graph_testB
       choices orientations theta beta) := by
   have graph : MeasurableSet
       {original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
-        (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+        (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations input.presentations} :=
     (measurableSet_wordReadbackGraphB output leaf select noTwo choices orientations
       input.presentations).preimage (measurable_const.prodMk measurable_id)
   exact ((Section92ActualCoveredWordGaussianAmplitude.measurable_coveredWeightedPlusPayload
     p hd two f0 finite input beta q ell before highest).ite graph measurable_const).indicator
-      (measurableSet_allEdgeCell output leaf)
+      (measurableSet_allEdgeCellCore output leaf)
 
 /-- The literal weighted original extended graph test keeps its original
 qualified support mask. -/
 theorem weighted_original_graph_test_eq_maskedB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta : ℝ) :
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta : ℝ) :
     coveredWeightedGraphOriginalTestB p hd two f0 finite output leaf select noTwo choices
         orientations theta beta =
-      (allEdgeCell output leaf).indicator
+      (allEdgeCellCore output leaf).indicator
         (((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm ⁻¹'
           input.support).indicator fun original =>
-          if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta,
+          if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta,
               original) ∈
               wordReadbackGraphB output leaf select noTwo choices orientations
                 input.presentations then
@@ -193,12 +194,12 @@ theorem weighted_original_graph_test_eq_maskedB
 same restored target; this is not a qualification supplied at a fixed
 angular fiber. -/
 theorem covered_weighted_graph_restored_nonzero_regularB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -217,7 +218,7 @@ theorem covered_weighted_graph_restored_nonzero_regularB
   rw [mask] at nonzero
   exact (restored_masked_payload_actual_clock_supportB output leaf select noTwo 0 schedule
     (fun original =>
-      if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+      if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
         ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) *
           ENNReal.ofReal (Real.exp ((beta / 5) *
@@ -226,12 +227,12 @@ theorem covered_weighted_graph_restored_nonzero_regularB
     state measurableTest nonzero).1
 
 theorem covered_weighted_graph_restored_nonzero_clockB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -254,7 +255,7 @@ theorem covered_weighted_graph_restored_nonzero_clockB
   rw [mask] at nonzero
   exact (restored_masked_payload_actual_clock_supportB output leaf select noTwo 0 schedule
     (fun original =>
-      if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+      if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
         ENNReal.ofReal (coveredPlusQ p hd two f0 finite input original) *
           ENNReal.ofReal (Real.exp ((beta / 5) *
@@ -267,12 +268,12 @@ Covered weighted source. Its original regular support is supplied by that
 source; the caller does not choose a new continuation or a support
 certificate. -/
 def coveredWeightedActualPrefixB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -281,8 +282,8 @@ def coveredWeightedActualPrefixB
     {current : CPSAtB d (actualBuildPrefixFreeRemainderB output leaf select noTwo n)
       (actualBuildPrefixSpineB output leaf select noTwo n) //
       current.Good p.epsilon
-        (fun F => unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-          (targetFull output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2))
+        (fun F => unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+          (targetFullCore output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2))
         (coveredWeightedGraphRestoredTestB p hd two f0 finite output leaf select noTwo choices
           orientations schedule theta beta)
         (actualBuildPrefixStateB output leaf select noTwo n d)} :=
@@ -297,26 +298,26 @@ def coveredWeightedActualPrefixB
 extended parameter graph, sector, velocity cap and original payload nonzero
 mask. The selected flux is not divided out or paid again. -/
 def coveredSpeedGaussianGraphOriginalTestB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
     Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞ :=
-  (allEdgeCell output leaf).indicator fun original =>
+  (allEdgeCellCore output leaf).indicator fun original =>
     Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB p hd two f0 finite
       output leaf select noTwo choices orientations theta beta Bq alpha Cv (0, original)
 
 /-- This Gaussian payment uses exactly the original deletion restoration,
 not a separately chosen source reader or native kernel. -/
 def coveredSpeedGaussianGraphRestoredTestB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
     Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
   restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
@@ -324,11 +325,11 @@ def coveredSpeedGaussianGraphRestoredTestB
       orientations theta beta Bq alpha Cv)
 
 private theorem measurable_speed_gaussian_original_testB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -339,7 +340,7 @@ private theorem measurable_speed_gaussian_original_testB
     p hd two f0 finite output leaf select noTwo choices orientations theta beta Bq alpha Cv
       q ell before highest).2
   exact (paid.comp (measurable_const.prodMk measurable_id)).indicator
-    (measurableSet_allEdgeCell output leaf)
+    (measurableSet_allEdgeCellCore output leaf)
 
 /-- At the ZERO prefix, the literal restored extended source keeps the
 entire unpaid inventory of the actual co-spine. Its trace/selected
@@ -348,12 +349,12 @@ leaf cell are unchanged. Stated only at the zero prefix: the bottom energy
 is not monotone along a prefix through a `{33B}` node, and at the zero
 prefix the actual reader is the identity (`actual_build_prefix_zeroB`). -/
 theorem covered_speed_gaussian_actual_prefix_unpaid_boundB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (nonnegative : 0 ≤ beta)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (q : TimeDependentDensity d) (ell : ℕ)
@@ -385,8 +386,8 @@ theorem covered_speed_gaussian_actual_prefix_unpaid_boundB
       input.presentations p.epsilon
   · rw [Set.indicator_of_mem support]
     unfold coveredSpeedGaussianGraphOriginalTestB
-    by_cases cell : original ∈ allEdgeCell output leaf
-    · change (allEdgeCell output leaf).indicator _ original ≤ _
+    by_cases cell : original ∈ allEdgeCellCore output leaf
+    · change (allEdgeCellCore output leaf).indicator _ original ≤ _
       rw [Set.indicator_of_mem cell]
       have bound :=
         Section92ActualCoveredWordSpeedGaussianB.actual_sector_gaussian_prefix_unpaid_boundB
@@ -397,25 +398,25 @@ theorem covered_speed_gaussian_actual_prefix_unpaid_boundB
       dsimp only [original] at bound
       rw [recover] at bound
       exact bound
-    · change (allEdgeCell output leaf).indicator _ original ≤ _
+    · change (allEdgeCellCore output leaf).indicator _ original ≤ _
       rw [Set.indicator_of_notMem cell]
       exact bot_le
   · rw [Set.indicator_of_notMem support]
     exact bot_le
 
 private theorem speed_gaussian_original_zero_of_weighted_zeroB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
     (zeroQ : coveredWeightedGraphOriginalTestB p hd two f0 finite output leaf select noTwo
       choices orientations theta beta original = 0) :
     coveredSpeedGaussianGraphOriginalTestB p hd two f0 finite output leaf select noTwo
       choices orientations theta beta Bq alpha Cv original = 0 := by
-  by_cases cell : original ∈ allEdgeCell output leaf
+  by_cases cell : original ∈ allEdgeCellCore output leaf
   · unfold coveredSpeedGaussianGraphOriginalTestB
     rw [Set.indicator_of_mem cell]
     unfold Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
@@ -429,12 +430,12 @@ private theorem speed_gaussian_original_zero_of_weighted_zeroB
   · exact Set.indicator_of_notMem cell _
 
 private theorem weighted_restored_test_ne_topB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -457,12 +458,12 @@ private theorem weighted_restored_test_ne_topB
       (ENNReal.prod_ne_top fun _ _ => ENNReal.ofReal_ne_top)) amplitude
 
 theorem speed_gaussian_restored_zero_of_weighted_zeroB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (beta Bq : ℝ)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -494,12 +495,12 @@ strict-earlier Covered bound; the payment's zero support is produced from
 its literal masks. There is no new factory and no assumption of finite CPS
 or integral rate. -/
 theorem covered_speed_gaussian_same_lift_jointB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -557,12 +558,12 @@ on the extended co-spine. The quotient is of the finite original density Q,
 never incoming flux; its support and sector are produced by the literal
 Gaussian payment mask. -/
 theorem covered_speed_gaussian_reweight_dataB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -603,7 +604,7 @@ theorem covered_speed_gaussian_reweight_dataB
     · rw [Set.indicator_of_mem support] at nonzero
       unfold coveredSpeedGaussianGraphOriginalTestB at nonzero
       by_cases cell : ActualODeletionContactReconstruction.prefixContactExpansion
-          (output.word.trace leaf.1) input.presentations p.epsilon state ∈ allEdgeCell output leaf
+          (output.word.trace leaf.1) input.presentations p.epsilon state ∈ allEdgeCellCore output leaf
       · rw [Set.indicator_of_mem cell] at nonzero
         unfold Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB at nonzero
         split_ifs at nonzero with paid
@@ -639,22 +640,22 @@ original projected clocks. Its original-payload nonzero mask supplies this
 support; no selected flux is cancelled, and the empty-selected/full-omitted
 case retains the literal original domain before the common clock payment. -/
 theorem covered_speed_gaussian_J_zero_outside_projected_clocksB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (omega : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (omega : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       HardSphere.CollisionNormal d)
-    (time : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → ℝ)
-    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (time : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → ℝ)
+    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       Velocity d)
     (beta Bq : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
     (outside : wordSelectedClocksB output leaf select noTwo time ∉
       ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
         (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) :
-    let theta := (terminalCoordinatesB (outputCoSpineB output leaf select noTwo).2 d).symm
+    let theta := (terminalCoordinatesB (outputCoSpineBCore output leaf select noTwo).2 d).symm
       (fun terminal => (time terminal, (omega terminal, velocity terminal)))
     wordPairingB output leaf select noTwo choices schedule input.presentations theta
       (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB p hd two f0 finite
@@ -681,11 +682,11 @@ theorem covered_speed_gaussian_J_zero_outside_projected_clocksB
   simpa only [zero_mul] using zeroPair
 
 private def selected_word_clock_index_equivB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
       (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) ≃
-      ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) :=
+      ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) :=
   let doubleComplement :
       ↥((Finset.univ : Finset source.molecule.data.incidence.Atom) \
         (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) ≃
@@ -700,13 +701,13 @@ private def selected_word_clock_index_equivB
       left_inv := fun _ => Subtype.ext rfl
       right_inv := fun _ => Subtype.ext rfl }
   (doubleComplement.trans (sourceSelectedEquivB output leaf select noTwo).symm).trans
-    (selectedAtomTerminalEquivB (outputCoSpineB output leaf select noTwo).2)
+    (selectedAtomTerminalEquivB (outputCoSpineBCore output leaf select noTwo).2)
 
 /-- The literal extended selected clocks preserve product Lebesgue measure.
 This is just the actual retained-atom/terminal bijection, including an
 empty selected set; no independent clock domains are introduced. -/
 theorem measurePreserving_wordSelectedClocksB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     MeasurePreserving (wordSelectedClocksB output leaf select noTwo) volume volume := by
   let e := selected_word_clock_index_equivB p output leaf select noTwo
@@ -727,7 +728,7 @@ actual terminal-named extended clocks used by (9.75). All omitted
 coordinates, including the full-omitted zero-dimensional case, remain in
 this domain. -/
 theorem volume_wordSelectedClocks_projected_domainB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     volume {time | wordSelectedClocksB output leaf select noTwo time ∈
       ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
@@ -743,7 +744,7 @@ theorem volume_wordSelectedClocks_projected_domainB
 trace and literal extended prefix STAR reader. No injectivity or phase law
 is inferred merely from this choice. -/
 def actualPrefixSourceEdgeB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ)
     (edge : (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.Edge) :
     source.molecule.data.incidence.Edge :=
@@ -751,12 +752,12 @@ def actualPrefixSourceEdgeB
     (actualBuildPrefixOriginalEdgeB output leaf select noTwo n edge))
 
 private theorem actual_prefix_original_gaussian_velocity_capB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -809,12 +810,12 @@ ALLedge velocity cap, through its own joint and zero laws. No ambient null
 set is restricted to a copied-root fiber and no cap indicator changes the
 test. -/
 theorem covered_speed_gaussian_actual_prefix_velocity_capB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -848,12 +849,12 @@ theorem covered_speed_gaussian_actual_prefix_velocity_capB
     H scalar state nonzero
 
 private theorem actual_prefix_original_gaussian_position_boxB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -939,12 +940,12 @@ spatial box on THIS literal weighted-prefix current. The support is derived
 through its original-Q joint/zero laws; it is not an added primitive
 premise. -/
 theorem covered_speed_gaussian_actual_prefix_position_boxB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -990,12 +991,12 @@ and the ORIGINAL strict physical clock windows. Both properties follow from
 the original masked source, this current's joint/zero laws and its actual
 frame reader; neither is a new numerical induction premise. -/
 theorem covered_speed_gaussian_actual_prefix_source_supportB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -1067,12 +1068,12 @@ inside this prefix lift. This is the exact final integral identity consumed
 by the numerical fold, including an empty plan; it assumes no target rate
 or finite-CPS estimate and selects no other continuation. -/
 theorem covered_speed_gaussian_actual_terminal_integralB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta Bq : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -1087,7 +1088,7 @@ theorem covered_speed_gaussian_actual_terminal_integralB
       choices orientations schedule theta beta Bq alpha Cv
     ∀ H : ℝ≥0∞ → Definition73AllEdgeRealAssociatedVariables d
         (output.word.target leaf.1).incidence → ℝ≥0∞,
-      unweightedB (outputCoSpineB output leaf select noTwo).2 choices (targetFull output leaf) d
+      unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices (targetFullCore output leaf) d
           p.epsilon theta (fun obs => G obs.2 * H obs.1 obs.2) =
         ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
           ∫⁻ state, packet.1.lift (fun b original => G original * H b original) 1 state
@@ -1096,13 +1097,13 @@ theorem covered_speed_gaussian_actual_terminal_integralB
   have terminal := actual_build_prefix_terminal_spineB output leaf select noTwo
   let current := packet.1.reindexSpine terminal
   have good := CPSAtB.good_reindex terminal packet.1 p.epsilon
-    (fun F => unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-      (targetFull output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2))
+    (fun F => unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+      (targetFullCore output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2))
     (coveredWeightedGraphRestoredTestB p hd two f0 finite output leaf select noTwo choices
       orientations schedule theta beta) (actualBuildPrefixStateB output leaf select noTwo n d)
     packet.2
   have factor := good.factor (fun b original => G original * H b original)
-  change unweightedB (outputCoSpineB output leaf select noTwo).2 choices (targetFull output leaf)
+  change unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices (targetFullCore output leaf)
       d p.epsilon theta (fun obs => G obs.2 * H obs.1 obs.2) =
     ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
       ∫⁻ state, current.lift (fun b original => G original * H b original) 1 state

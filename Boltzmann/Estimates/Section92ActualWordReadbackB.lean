@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The parameter readback graph on the extended co-spine
@@ -192,26 +193,26 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 
 /-- Original regular contact of every SOURCE atom and the literal parameter
 readback through the actual deletion transport, on the extended co-spine. -/
-def wordReadbackGraphB (output : Output constants input) (leaf : Leaf output.word)
+def wordReadbackGraphB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily) :
-    Set (ParametersB (outputCoSpineB output leaf select noTwo).2 d ×
+    Set (ParametersB (outputCoSpineBCore output leaf select noTwo).2 d ×
       Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :=
   {point | (∀ atom : source.molecule.data.incidence.Atom, point.2 ∈
       (sourcePresentations atom).definition73RegularContactStateSet epsilon) ∧
-    point.1 = parameterReaderB (outputCoSpineB output leaf select noTwo).2 choices orientations
-      (targetFull output leaf) d epsilon ((output.word.trace leaf.1).stateTransport point.2)}
+    point.1 = parameterReaderB (outputCoSpineBCore output leaf select noTwo).2 choices orientations
+      (targetFullCore output leaf) d epsilon ((output.word.trace leaf.1).stateTransport point.2)}
 
 /-- The source parameter graph of a word leaf is measurable on the extended
 co-spine. -/
-theorem measurableSet_wordReadbackGraphB (output : Output constants input)
+theorem measurableSet_wordReadbackGraphB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily) :
     MeasurableSet (wordReadbackGraphB output leaf select noTwo choices orientations
@@ -225,8 +226,8 @@ theorem measurableSet_wordReadbackGraphB (output : Output constants input)
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter
     (measurableSet_eq_fun measurable_fst
-      ((measurable_parameterReaderB (outputCoSpineB output leaf select noTwo).2 d choices
-        orientations (targetFull output leaf) epsilon).comp
+      ((measurable_parameterReaderB (outputCoSpineBCore output leaf select noTwo).2 d choices
+        orientations (targetFullCore output leaf) epsilon).comp
         ((ODeletionPrefix.measurable_stateTransport (output.word.trace leaf.1)).comp
           measurable_snd)))
 

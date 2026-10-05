@@ -1,6 +1,7 @@
 import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
 import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
 import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBWord
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Actual free-build frames on the extended co-spine
@@ -12,7 +13,7 @@ the actual reversed build `buildB` of the leaf's own refined plan
 A `{33B}` block is ONE node, `CoSpineB.thirtyThreeB`, whose fixed leaf is the
 actual two-sided `{33B}` leaf; it has no selected variable.
 
-At index zero the prefix spine is the extended word spine `outputCoSpineB`
+At index zero the prefix spine is the extended word spine `outputCoSpineBCore`
 itself, with the identity reader; a nonterminal prefix exposes its literal
 peel node, which is kept, `{33B}`, selected O or selected C
 (`ActualPrefixNodeCasesB`), together with its continuation and the complete
@@ -470,18 +471,18 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
   {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
 
 /-- The regularity of the leaf's target. -/
-private theorem targetRegular (output : Output constants input) (leaf : Leaf output.word) :
+private theorem targetRegular (output : PerLeafCore constants input) (leaf : Leaf output.word) :
     (output.word.target leaf.1).incidence.IsRegular :=
-  (output.word.target leaf.1).incidence.isRegular_of_isFull (targetFull output leaf)
+  (output.word.target leaf.1).incidence.isRegular_of_isFull (targetFullCore output leaf)
 
-private def initialFrameB (output : Output constants input) (leaf : Leaf output.word)
+private def initialFrameB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) : BuildFrameB (output.word.target leaf.1) :=
   let target := output.word.target leaf.1
   let wf := (output.word.trace leaf.1).target_wellFormed
-  let full := targetFull output leaf
+  let full := targetFullCore output leaf
   let chronology := chronoValidB_refinePlan_run wf.linePathWellFormed wf.parentAcyclic
     (target.incidence.isRegular_of_isFull full) select leaf.2 Set.univ (output.legal leaf)
-    (output_shapesB output leaf)
+    (output_shapesBCore output leaf)
   ⟨FreeRemainder.root target wf full,
     (refinePlanB select (outputMolecule output.word leaf)).reverse,
     revValidB_reverse_of_chronoValidB ∅ _ chronology.1,
@@ -489,25 +490,25 @@ private def initialFrameB (output : Output constants input) (leaf : Leaf output.
 
 /-- The remainder after exactly `n` steps of this actual extended reversed
 build. No remainder or build is chosen by the caller. -/
-def actualBuildPrefixFreeRemainderB (output : Output constants input) (leaf : Leaf output.word)
+def actualBuildPrefixFreeRemainderB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ) :
     FreeRemainder (output.word.target leaf.1) :=
   ((initialFrameB output leaf select).walk (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) n).remainder
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) n).remainder
 
 /-- The literal continuation of the same extended build at this prefix. -/
-def actualBuildPrefixSpineB (output : Output constants input) (leaf : Leaf output.word)
+def actualBuildPrefixSpineB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ) :
     CoSpineBOn (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data
       (actualBuildPrefixFreeRemainderB output leaf select noTwo n).wf :=
   ((initialFrameB output leaf select).walk (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) n).spine
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) n).spine
       (output.word.trace leaf.1).target_wellFormed (targetRegular output leaf)
-      (output_target_noTwo output leaf noTwo)
+      (output_target_noTwoCore output leaf noTwo)
 
 /-- Read through these same literal prefix cuts, keeping the complete
 correlated state and the original signed clocks. -/
-def actualBuildPrefixStateB (output : Output constants input) (leaf : Leaf output.word)
+def actualBuildPrefixStateB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (n dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension
@@ -515,20 +516,20 @@ def actualBuildPrefixStateB (output : Output constants input) (leaf : Leaf outpu
     Definition73AllEdgeRealAssociatedVariables dimension
       (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence :=
   (initialFrameB output leaf select).walkState (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) dimension n state
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) dimension n state
 
 /-- Every edge of this literal prefix has its full-free original STAR reader
 in the same target molecule, empty edges included. -/
-def actualBuildPrefixOriginalEdgeB (output : Output constants input) (leaf : Leaf output.word)
+def actualBuildPrefixOriginalEdgeB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ) :
     (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.Edge →
       (output.word.target leaf.1).incidence.Edge :=
   (initialFrameB output leaf select).walkEdge (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) n
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) n
 
 /-- Every literal prefix edge keeps its original full phase. -/
 theorem actual_build_prefix_all_edge_phase_readbackB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (n dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension
@@ -537,12 +538,12 @@ theorem actual_build_prefix_all_edge_phase_readbackB
     (actualBuildPrefixStateB output leaf select noTwo n dimension state).1 edge =
       state.1 (actualBuildPrefixOriginalEdgeB output leaf select noTwo n edge) :=
   BuildFrameB.walkState_all_edge_phase (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) dimension n
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) dimension n
     (initialFrameB output leaf select) state edge
 
 /-- The original all-edge position box descends through this actual walk. -/
 theorem actual_build_prefix_position_boxB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (n dimension : ℕ)
     (center : (output.word.target leaf.1).incidence.Edge → Position dimension)
@@ -557,13 +558,13 @@ theorem actual_build_prefix_position_boxB
         (center ∘ actualBuildPrefixOriginalEdgeB output leaf select noTwo n)
         (radius ∘ actualBuildPrefixOriginalEdgeB output leaf select noTwo n) :=
   BuildFrameB.walkState_position_box (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) dimension
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) dimension
     n (initialFrameB output leaf select) center radius state inside
 
 /-- The SAME literal prefix walk keeps regular contact, original port phases
 and signed clocks; the caller supplies only original contact. -/
 theorem actual_build_prefix_frame_source_readbackB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (n dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension
@@ -580,13 +581,13 @@ theorem actual_build_prefix_frame_source_readbackB
         state.1 ((output.word.target leaf.1).incidence.portEdge (R.port port))) ∧
       ∀ atom, read.2 atom = state.2 (R.atom atom) := by
   exact BuildFrameB.walkState_facts (output.word.trace leaf.1).target_wellFormed
-    (targetRegular output leaf) (output_target_noTwo output leaf noTwo) dimension
+    (targetRegular output leaf) (output_target_noTwoCore output leaf noTwo) dimension
     state epsilon n (initialFrameB output leaf select) state regular
       (fun _ => rfl) (fun _ => rfl)
 
 /-- The actual final prefix is its literal base leaf, including an empty plan. -/
 theorem actual_build_prefix_terminal_spineB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     let n := (refinePlanB select (outputMolecule output.word leaf)).length - 1
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -599,9 +600,9 @@ theorem actual_build_prefix_terminal_spineB
   omega
 
 /-- The zero prefix is exactly the extended word spine with the identity reader. -/
-theorem actual_build_prefix_zeroB (output : Output constants input) (leaf : Leaf output.word)
+theorem actual_build_prefix_zeroB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    actualBuildPrefixSpineB output leaf select noTwo 0 = outputCoSpineB output leaf select noTwo ∧
+    actualBuildPrefixSpineB output leaf select noTwo 0 = outputCoSpineBCore output leaf select noTwo ∧
       ∀ dimension (state : Definition73AllEdgeRealAssociatedVariables dimension
         (output.word.target leaf.1).incidence),
         actualBuildPrefixStateB output leaf select noTwo 0 dimension state = state :=
@@ -609,7 +610,7 @@ theorem actual_build_prefix_zeroB (output : Output constants input) (leaf : Leaf
 
 /-- **A real nonterminal prefix exposes its literal peel node**, kept, `{33B}`,
 selected O or selected C, its continuation and the complete free reader. -/
-theorem actual_build_prefix_headB (output : Output constants input) (leaf : Leaf output.word)
+theorem actual_build_prefix_headB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ)
     (more : n + 1 < (refinePlanB select (outputMolecule output.word leaf)).length) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -632,7 +633,7 @@ theorem actual_build_prefix_headB (output : Output constants input) (leaf : Leaf
   let root := initialFrameB output leaf select
   let wf := (output.word.trace leaf.1).target_wellFormed
   let treg := targetRegular output leaf
-  let noTwoT := output_target_noTwo output leaf noTwo
+  let noTwoT := output_target_noTwoCore output leaf noTwo
   let frame := root.walk wf treg noTwoT n
   have rootLength : root.reversed.length =
       (refinePlanB select (outputMolecule output.word leaf)).length :=

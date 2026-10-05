@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
 import Boltzmann.Estimates.Section92ActualSelectedAtomsB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Selected atoms along the actual extended build prefix
@@ -83,18 +84,18 @@ variable {d : ℕ} {epsilon : ℝ} {source : InitialGainMolecule}
   {input : QualifiedSourceInput source family d epsilon}
 
 private theorem actual_prefix_selected_readbackB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ)
     (guard : n = 0 ∨ n <
       (refinePlanB select (outputMolecule output.word leaf)).length) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
     ∀ atom : R.data.incidence.Atom,
-      R.atom atom ∈ selectedAtomsB (outputCoSpineB output leaf select noTwo).2 ↔
+      R.atom atom ∈ selectedAtomsB (outputCoSpineBCore output leaf select noTwo).2 ↔
         atom ∈ selectedAtomsB (actualBuildPrefixSpineB output leaf select noTwo n).2 := by
   let target := output.word.target leaf.1
   let property : (R : FreeRemainder target) → CoSpineBOn R.data R.wf → Prop :=
     fun R spine => ∀ atom,
-      R.atom atom ∈ selectedAtomsB (outputCoSpineB output leaf select noTwo).2 ↔
+      R.atom atom ∈ selectedAtomsB (outputCoSpineBCore output leaf select noTwo).2 ↔
         atom ∈ selectedAtomsB spine.2
   have prefixes : ∀ index, index = 0 ∨ index <
       (refinePlanB select (outputMolecule output.word leaf)).length →
@@ -135,13 +136,13 @@ literal remainder embedding; a `{33B}` node, like a kept node, selects no
 atom. This exposes the existing proof for the remaining-speed invariant in
 HUB's Gaussian recursion. -/
 theorem actual_build_prefix_selected_readbackB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ)
     (guard : n = 0 ∨ n <
       (refinePlanB select (outputMolecule output.word leaf)).length) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
     ∀ atom : R.data.incidence.Atom,
-      R.atom atom ∈ selectedAtomsB (outputCoSpineB output leaf select noTwo).2 ↔
+      R.atom atom ∈ selectedAtomsB (outputCoSpineBCore output leaf select noTwo).2 ↔
         atom ∈ selectedAtomsB (actualBuildPrefixSpineB output leaf select noTwo n).2 := by
   exact actual_prefix_selected_readbackB output leaf select noTwo n guard
 

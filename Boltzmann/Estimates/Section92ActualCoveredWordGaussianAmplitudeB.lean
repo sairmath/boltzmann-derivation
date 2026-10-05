@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualWordGaussianAllocationB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The bottom-to-terminal Gaussian allocation on the extended co-spine
@@ -52,14 +53,14 @@ regular contact. -/
 theorem bottomGaussian_le_wordTerminalGaussian_coSpineB
     (input : QualifiedSourceInput source family d epsilon)
     (beta : ℝ) (betaNonnegative : 0 ≤ beta)
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
     (regular : ∀ atom, raw ∈
       (input.presentations atom).definition73RegularContactStateSet epsilon) :
     let trace := output.word.trace leaf.1
-    let tree := (outputCoSpineB output leaf select noTwo).1
+    let tree := (outputCoSpineBCore output leaf select noTwo).1
     let target := output.word.target leaf.1
     let transported := trace.stateTransport raw
     let fixed := definition73RestrictFixedPhase d target.incidence transported.1

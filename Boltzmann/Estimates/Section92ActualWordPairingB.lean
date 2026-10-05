@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualWordReadbackB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The remaining operator and the leaf pairing on the extended co-spine
@@ -11,7 +12,7 @@ CURRENT free state with their own epsilon factors; a `thirtyThreeB` leaf
 integrates by its Case-3 step kernel at the CURRENT free state with its
 own epsilon factor, exactly as a kept leaf (the (9.23) restriction factor
 stays at the identity level, already discharged there by GAIN's
-LowerNoWeakExport). A selected leaf restores the SAME state from its
+LowerNoWeakExportCore). A selected leaf restores the SAME state from its
 angle and records its cross section in the scalar slot; a `thirtyThreeB`
 node records nothing, exactly as the angular spine skips it. No
 `NoThirtyThreeB` is assumed; no integral identity or rate is asserted.
@@ -106,18 +107,18 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 The extended refined co-spine on the target; its output target state is
 read back as an ORIGINAL source state by the actual deletion clock
 restoration, inside the leaf's original cell. -/
-def wordPairingB (output : Output constants input) (leaf : Leaf output.word)
+def wordPairingB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (W : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence →
       ℝ≥0∞) : ℝ≥0∞ :=
-  unweightedB (outputCoSpineB output leaf select noTwo).2 choices (targetFull output leaf)
+  unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices (targetFullCore output leaf)
     d epsilon theta
     (fun obs => restoredObservable (output.word.trace leaf.1) sourceSchedule sourcePresentations
-      epsilon ((allEdgeCell output leaf).indicator (fun state => W (obs.1, state))) obs.2)
+      epsilon ((allEdgeCellCore output leaf).indicator (fun state => W (obs.1, state))) obs.2)
 
 end
 

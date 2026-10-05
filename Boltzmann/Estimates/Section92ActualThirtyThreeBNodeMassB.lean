@@ -4,6 +4,7 @@ import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeSeparationB
 import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafSupport
 import Boltzmann.Estimates.Section92ThirtyThreeBLeafKernelMass
 import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The `{33B}` node mass of the extended fold
@@ -27,8 +28,8 @@ with `M = ε ^ υ · |log ε| ^ K`, `K = leafKernelMassLogExponent d Cv`.
   is capped (`leafReader_capped`), in the leaf's time domain
   (`covered_speed_gaussian_actual_prefix_leaf_time_domainB`) and carries the
   gaps (`covered_speed_gaussian_actual_prefix_leaf_gapsB`). The (9.23) input is
-  `ThirtyThreeBSeparatedOnRestriction output`, which Proposition 9.7's export
-  supplies (`thirtyThreeBSeparatedOnRestriction_of_lowerNoWeak`).
+  `ThirtyThreeBSeparatedOnRestrictionCore output`, which Proposition 9.7's export
+  supplies (`thirtyThreeBSeparatedOnRestriction_of_lowerNoWeakCore`).
 * The mass is FRONT's pointwise Proposition 9.3(2) bound of the leaf kernel
   (`Section92ThirtyThreeBLeafKernelMass.twoSidedLeaf_kernel_mass_le`) for the
   indicator of the support set, read through the step kernel
@@ -128,12 +129,12 @@ actual prefix has, on a measurable set carrying the support of the SAME prefix
 lift, the step-kernel mass `ε ^ υ · |log ε| ^ leafKernelMassLogExponent d Cv`
 with the leaf's epsilon factor. -/
 theorem thirtyThreeBNodeMass_of_restriction
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -142,7 +143,7 @@ theorem thirtyThreeBNodeMass_of_restriction
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
-    (separated : ThirtyThreeBSeparatedOnRestriction output)
+    (separated : ThirtyThreeBSeparatedOnRestrictionCore output)
     (hsmall : p.epsilon ≤ leafKernelMassEpsilonThreshold d hd input.tau)
     (hnonserial : p.epsilon ≤ nonserialThreshold d) :
     ThirtyThreeBNodeMass p hd two f0 finite output leaf select noTwo choices orientations

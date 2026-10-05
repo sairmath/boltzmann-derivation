@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualSelectedAtomsB
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The (9.66) word readers on the extended co-spine
@@ -9,13 +10,13 @@ Proposition 9.9 (printed pp. 87–90), Definitions 8.11 and 9.4, Proposition
 9.3(2) and Proposition 10.4(2).
 
 The `{33B}`-carrying analog, for the extended refined co-spine
-`outputCoSpineB output leaf select noTwo` of a word leaf, of the word-level
+`outputCoSpineBCore output leaf select noTwo` of a word leaf, of the word-level
 readers of `MixedFixedRootCompositionReorderWord{Select,Shapes,Algebra,
 Transport}` consumed by the (9.75) outer integral, together with the
 co-spine readers they rest on, from
 `MixedFixedRootCompositionReorder{Statement,Selected,Terminal,Trace}`.
 Every statement is the original one with `wordSpine output leaf no33B`
-replaced by `outputCoSpineB output leaf select noTwo` and every co-spine
+replaced by `outputCoSpineBCore output leaf select noTwo` and every co-spine
 object by its extended analog. A `thirtyThreeB` node is read exactly as a
 kept node: it adds no selected coordinate, and every reader descends through
 the actual free-output readers of its cut.
@@ -48,7 +49,7 @@ original one.
 ## Nonclaims
 
 No `NoThirtyThreeB` is assumed and no premise is added: `select` and `noTwo`
-are the parameters of `outputCoSpineB`, and the extra arguments of
+are the parameters of `outputCoSpineBCore`, and the extra arguments of
 `build_allLeafShapesB` are those of `buildB`. No integral identity, estimate,
 almost-everywhere statement or rate is asserted.
 -/
@@ -1801,20 +1802,20 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 
 /-- **Every complete terminal component of a word leaf's extended refined
 co-spine is elementary or atom-free.** -/
-theorem wordTerminalShapesB (output : Output constants input) (leaf : Leaf output.word)
+theorem wordTerminalShapesB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    ∀ terminal : TerminalComponent (outputCoSpineB output leaf select noTwo).1,
-      (terminalData (outputCoSpineB output leaf select noTwo).1
+    ∀ terminal : TerminalComponent (outputCoSpineBCore output leaf select noTwo).1,
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1
           terminal).incidence.PieceIsElementary Finset.univ Finset.univ ∨
-        (terminalData (outputCoSpineB output leaf select noTwo).1 terminal).incidence.atomCount =
+        (terminalData (outputCoSpineBCore output leaf select noTwo).1 terminal).incidence.atomCount =
           0 := by
   let twf := (output.word.trace leaf.1).target_wellFormed
-  let full := targetFull output leaf
+  let full := targetFullCore output leaf
   have regular := (output.word.target leaf.1).incidence.isRegular_of_isFull full
   have chrono := chronoValidB_refinePlan_run twf.linePathWellFormed twf.parentAcyclic regular
-    select leaf.2 Set.univ (output.legal leaf) (output_shapesB output leaf)
+    select leaf.2 Set.univ (output.legal leaf) (output_shapesBCore output leaf)
   apply terminal_shapes_of_allLeafShapesB _ regular
-  exact build_allLeafShapesB twf regular (output_target_noTwo output leaf noTwo) full
+  exact build_allLeafShapesB twf regular (output_target_noTwoCore output leaf noTwo) full
     (FreeRemainder.root _ twf full)
     (refinePlanB select (outputMolecule output.word leaf)).reverse
     (revValidB_reverse_of_chronoValidB ∅ _ chrono.1) (image_rootB twf full chrono.2)
@@ -1825,13 +1826,13 @@ theorem wordTerminalShapesB (output : Output constants input) (leaf : Leaf outpu
 /-- **The shape hypothesis of the velocity-image consumer** on a word leaf's
 extended refined co-spine: every unselected terminal is elementary or
 atom-free. -/
-theorem wordShapesB (output : Output constants input) (leaf : Leaf output.word)
+theorem wordShapesB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    ∀ terminal : TerminalComponent (outputCoSpineB output leaf select noTwo).1,
-      terminal ∉ selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2 →
-      (terminalData (outputCoSpineB output leaf select noTwo).1
+    ∀ terminal : TerminalComponent (outputCoSpineBCore output leaf select noTwo).1,
+      terminal ∉ selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2 →
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1
           terminal).incidence.PieceIsElementary Finset.univ Finset.univ ∨
-        (terminalData (outputCoSpineB output leaf select noTwo).1 terminal).incidence.atomCount =
+        (terminalData (outputCoSpineBCore output leaf select noTwo).1 terminal).incidence.atomCount =
           0 :=
   fun terminal _ => wordTerminalShapesB output leaf select noTwo terminal
 
@@ -1850,56 +1851,56 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
   {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
 
 -- copy of the private measurable_cellTest in MixedFixedRootCompositionReorderWordAlgebra
-private theorem measurable_cellTest (output : Output constants input) (leaf : Leaf output.word)
+private theorem measurable_cellTest (output : PerLeafCore constants input) (leaf : Leaf output.word)
     {Theta : Type*} [MeasurableSpace Theta]
     {H : Theta × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence →
       ℝ≥0∞}
     (hH : Measurable H) :
     Measurable (fun point : Theta × Definition73AllEdgeRealAssociatedVariables d
         source.molecule.data.incidence =>
-      (allEdgeCell output leaf).indicator (fun state => H (point.1, state)) point.2) := by
+      (allEdgeCellCore output leaf).indicator (fun state => H (point.1, state)) point.2) := by
   simp only [Set.indicator_apply]
-  exact Measurable.ite ((measurableSet_allEdgeCell output leaf).preimage measurable_snd) hH
+  exact Measurable.ite ((measurableSet_allEdgeCellCore output leaf).preimage measurable_snd) hH
     measurable_const
 
 /-- **The extended leaf pairing is jointly measurable in the selected angles**
 when the test depends measurably on them. -/
-theorem measurable_wordPairingB (output : Output constants input) (leaf : Leaf output.word)
+theorem measurable_wordPairingB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    {H : AnglesB (outputCoSpineB output leaf select noTwo).2 d ×
+    {H : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d ×
       (ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) →
         ℝ≥0∞}
     (hH : Measurable H) :
     Measurable (fun theta => wordPairingB output leaf select noTwo choices sourceSchedule
       sourcePresentations theta (fun obs => H (theta, obs))) := by
   have cell := measurable_cellTest output leaf
-    (Theta := AnglesB (outputCoSpineB output leaf select noTwo).2 d × ℝ≥0∞)
+    (Theta := AnglesB (outputCoSpineBCore output leaf select noTwo).2 d × ℝ≥0∞)
     (H := fun point => H (point.1.1, (point.1.2, point.2)))
     (hH.comp (measurable_fst.fst.prodMk (measurable_fst.snd.prodMk measurable_snd)))
   have restored := measurable_restoredObservable_parameter (output.word.trace leaf.1)
     sourceSchedule sourcePresentations epsilon cell
-  have outer : Measurable (fun point : AnglesB (outputCoSpineB output leaf select noTwo).2 d ×
+  have outer : Measurable (fun point : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d ×
       (ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
         (output.word.target leaf.1).incidence) =>
       restoredObservable (output.word.trace leaf.1) sourceSchedule sourcePresentations epsilon
-        ((allEdgeCell output leaf).indicator (fun state => H (point.1, (point.2.1, state))))
+        ((allEdgeCellCore output leaf).indicator (fun state => H (point.1, (point.2.1, state))))
         point.2.2) :=
     restored.comp ((measurable_fst.prodMk measurable_snd.fst).prodMk measurable_snd.snd)
-  exact measurable_unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-    (targetFull output leaf) d epsilon outer
+  exact measurable_unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+    (targetFullCore output leaf) d epsilon outer
 
 /-- **The extended leaf pairing is monotone** in a measurable test. -/
-theorem wordPairing_monoB (output : Output constants input) (leaf : Leaf output.word)
+theorem wordPairing_monoB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     {W V : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence →
       ℝ≥0∞}
     (hW : Measurable W) (hV : Measurable V) (hle : ∀ obs, W obs ≤ V obs) :
@@ -1909,27 +1910,27 @@ theorem wordPairing_monoB (output : Output constants input) (leaf : Leaf output.
   unfold wordPairingB
   apply unweighted_monoB _ d epsilon _ choices theta
   intro obs
-  have hWcell : Measurable ((allEdgeCell output leaf).indicator (fun state => W (obs.1, state))) :=
+  have hWcell : Measurable ((allEdgeCellCore output leaf).indicator (fun state => W (obs.1, state))) :=
     (hW.comp (measurable_const.prodMk measurable_id)).indicator
-      (measurableSet_allEdgeCell output leaf)
-  have hVcell : Measurable ((allEdgeCell output leaf).indicator (fun state => V (obs.1, state))) :=
+      (measurableSet_allEdgeCellCore output leaf)
+  have hVcell : Measurable ((allEdgeCellCore output leaf).indicator (fun state => V (obs.1, state))) :=
     (hV.comp (measurable_const.prodMk measurable_id)).indicator
-      (measurableSet_allEdgeCell output leaf)
+      (measurableSet_allEdgeCellCore output leaf)
   refine restoredObservable_mono (output.word.trace leaf.1) sourceSchedule sourcePresentations
     epsilon hWcell hVcell (fun state => ?_) obs.2
-  by_cases member : state ∈ allEdgeCell output leaf
+  by_cases member : state ∈ allEdgeCellCore output leaf
   · rw [Set.indicator_of_mem member, Set.indicator_of_mem member]
     exact hle _
   · rw [Set.indicator_of_notMem member, Set.indicator_of_notMem member]
 
 /-- **A finite constant factor leaves the extended leaf pairing.** -/
-theorem wordPairing_const_mulB (output : Output constants input) (leaf : Leaf output.word)
+theorem wordPairing_const_mulB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) (c : ℝ≥0∞)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) (c : ℝ≥0∞)
     (finite : c ≠ ⊤)
     {W : ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence →
       ℝ≥0∞}
@@ -1942,10 +1943,10 @@ theorem wordPairing_const_mulB (output : Output constants input) (leaf : Leaf ou
   rw [← unweighted_const_mulB _ d epsilon c finite]
   congr 1
   funext obs
-  have hcell : Measurable ((allEdgeCell output leaf).indicator (fun state => W (obs.1, state))) :=
+  have hcell : Measurable ((allEdgeCellCore output leaf).indicator (fun state => W (obs.1, state))) :=
     (hW.comp (measurable_const.prodMk measurable_id)).indicator
-      (measurableSet_allEdgeCell output leaf)
-  rw [allEdgeCell_indicator_const_mul output leaf c (fun state => W (obs.1, state))]
+      (measurableSet_allEdgeCellCore output leaf)
+  rw [allEdgeCell_indicator_const_mulCore output leaf c (fun state => W (obs.1, state))]
   exact congrFun (restoredObservable_const_mul (output.word.trace leaf.1) sourceSchedule
     sourcePresentations epsilon c _ hcell) obs.2
 
@@ -1965,41 +1966,41 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 
 /-- **The extended word graph gives the extended target readback graph** at
 the transported state, for every target presentation family. -/
-theorem readbackGraph_of_wordReadbackGraphB (output : Output constants input)
+theorem readbackGraph_of_wordReadbackGraphB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
     (targetPresentations :
       (output.word.target leaf.1).incidence.Definition73AtomBranchPresentationFamily)
-    {parameters : ParametersB (outputCoSpineB output leaf select noTwo).2 d}
+    {parameters : ParametersB (outputCoSpineBCore output leaf select noTwo).2 d}
     {state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence}
     (graph : (parameters, state) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations sourcePresentations) :
     (parameters, (output.word.trace leaf.1).stateTransport state) ∈
-      readbackGraphB (outputCoSpineB output leaf select noTwo).2 choices orientations
-        (targetFull output leaf) d epsilon targetPresentations :=
+      readbackGraphB (outputCoSpineBCore output leaf select noTwo).2 choices orientations
+        (targetFullCore output leaf) d epsilon targetPresentations :=
   ⟨regular_stateTransport (output.word.trace leaf.1) sourcePresentations targetPresentations
     epsilon state graph.1, graph.2⟩
 
 /-- **W3 on the extended co-spine: the selected source clocks are the
 original clocks** of their retained source atoms, on the extended word
 graph. -/
-theorem wordSelectedClocks_eq_of_graphB (output : Output constants input)
+theorem wordSelectedClocks_eq_of_graphB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    (omega : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (omega : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       HardSphere.CollisionNormal d)
-    (time : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → ℝ)
-    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (time : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → ℝ)
+    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       Velocity d)
     (state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
-    (graph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d
-        ((terminalCoordinatesB (outputCoSpineB output leaf select noTwo).2 d).symm
+    (graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d
+        ((terminalCoordinatesB (outputCoSpineBCore output leaf select noTwo).2 d).symm
           (fun terminal => (time terminal, (omega terminal, velocity terminal)))), state) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations sourcePresentations) :
     wordSelectedClocksB output leaf select noTwo time = fun atom => state.2 atom.val := by
@@ -2013,8 +2014,8 @@ theorem wordSelectedClocks_eq_of_graphB (output : Output constants input)
         atom.val :=
     congrArg Subtype.val ((sourceSelectedEquivB output leaf select noTwo).apply_symm_apply
       ⟨atom.val, member⟩)
-  have clock := timeReadbackB (outputCoSpineB output leaf select noTwo).2 choices orientations
-    (targetFull output leaf) d epsilon _ ((output.word.trace leaf.1).stateTransport state) graph.2
+  have clock := timeReadbackB (outputCoSpineBCore output leaf select noTwo).2 choices orientations
+    (targetFullCore output leaf) d epsilon _ ((output.word.trace leaf.1).stateTransport state) graph.2
     ((sourceSelectedEquivB output leaf select noTwo).symm ⟨atom.val, member⟩)
   rw [MeasurableEquiv.apply_symm_apply, stateTransport_clock, decoded] at clock
   exact clock
@@ -2023,20 +2024,20 @@ theorem wordSelectedClocks_eq_of_graphB (output : Output constants input)
 word graph, an original state in the original strict time domain puts the
 selected clocks in the original projected domain, the unselected source atoms
 omitted. -/
-theorem wordSelectedClocks_mem_projectedDomain_of_graphB (output : Output constants input)
+theorem wordSelectedClocks_mem_projectedDomain_of_graphB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
-    (omega : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (omega : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       HardSphere.CollisionNormal d)
-    (time : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → ℝ)
-    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (time : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → ℝ)
+    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       Velocity d)
     (state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
-    (graph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d
-        ((terminalCoordinatesB (outputCoSpineB output leaf select noTwo).2 d).symm
+    (graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d
+        ((terminalCoordinatesB (outputCoSpineBCore output leaf select noTwo).2 d).symm
           (fun terminal => (time terminal, (omega terminal, velocity terminal)))), state) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations sourcePresentations)
     (tau : PositiveLayerWidth)
@@ -2055,36 +2056,36 @@ transported from the original state: the O copies of every target O atom at
 the glued restricted state, the literal slot velocities of a selected C
 terminal scattered by its selected normal, the copied slot velocities of a
 selected O terminal, and the selected velocity at every `F` slot. -/
-theorem wordOverlapVelocityImage_inputsB (output : Output constants input)
+theorem wordOverlapVelocityImage_inputsB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (witness : IncomingWitnessB (outputCoSpineB output leaf select noTwo).2 choices orientations)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (witness : IncomingWitnessB (outputCoSpineBCore output leaf select noTwo).2 choices orientations)
     (sourcePresentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
     (targetPresentations :
       (output.word.target leaf.1).incidence.Definition73AtomBranchPresentationFamily)
-    (omega : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (omega : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       HardSphere.CollisionNormal d)
-    (time : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → ℝ)
-    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) →
+    (time : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → ℝ)
+    (velocity : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) →
       Velocity d)
     (state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
-    (graph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d
-        ((terminalCoordinatesB (outputCoSpineB output leaf select noTwo).2 d).symm
+    (graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d
+        ((terminalCoordinatesB (outputCoSpineBCore output leaf select noTwo).2 d).symm
           (fun terminal => (time terminal, (omega terminal, velocity terminal)))), state) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations sourcePresentations)
-    (atom : (t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2)) →
-      (terminalData (outputCoSpineB output leaf select noTwo).1 t.1).incidence.Atom)
-    (p : (t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2)) →
-      (terminalData (outputCoSpineB output leaf select noTwo).1
+    (atom : (t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2)) →
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.1).incidence.Atom)
+    (p : (t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2)) →
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1
         t.1).incidence.Definition73AtomBranchPresentation (atom t))
-    (side : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2) → Side)
-    (H : (t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2)) →
-      Definition73FixedEdge (terminalData (outputCoSpineB output leaf select noTwo).1 t.1).incidence)
-    (F : (t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2)) →
-      Definition73StarEdge (terminalData (outputCoSpineB output leaf select noTwo).1 t.1).incidence)
-    (slots : ∀ t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2),
+    (side : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2) → Side)
+    (H : (t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2)) →
+      Definition73FixedEdge (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.1).incidence)
+    (F : (t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2)) →
+      Definition73StarEdge (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.1).incidence)
+    (slots : ∀ t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2),
       (H t).1 = (if side t = .bottom then (p t).bottomEdgeAtSlot 0 else (p t).topEdgeAtSlot 0) ∧
       (F t).1 = (if side t = .bottom then (p t).bottomEdgeAtSlot 1 else (p t).topEdgeAtSlot 1)) :
     let targetState := (output.word.trace leaf.1).stateTransport state
@@ -2093,9 +2094,9 @@ theorem wordOverlapVelocityImage_inputsB (output : Output constants input)
     let starInput : Definition73RealAssociatedVariables d (output.word.target leaf.1).incidence :=
       (definition73RestrictStarPhase d (output.word.target leaf.1).incidence targetState.1,
         targetState.2)
-    let read := fun (t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2))
-        (edge : (terminalData (outputCoSpineB output leaf select noTwo).1 t.val).incidence.Edge) =>
-      ((terminalState (outputCoSpineB output leaf select noTwo).1 d originalFixed starInput
+    let read := fun (t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2))
+        (edge : (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.val).incidence.Edge) =>
+      ((terminalState (outputCoSpineBCore output leaf select noTwo).1 d originalFixed starInput
         t.val).1 edge).2
     (∀ targetAtom : (output.word.target leaf.1).incidence.Atom,
       (output.word.target leaf.1).incidence.atomKind targetAtom = .O →
@@ -2105,8 +2106,8 @@ theorem wordOverlapVelocityImage_inputsB (output : Output constants input)
           (targetPresentations targetAtom).incomingPhasePair
             (definition73GlueFixedPhase d (output.word.target leaf.1).incidence originalFixed
               starInput.1)) ∧
-    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2),
-      (terminalData (outputCoSpineB output leaf select noTwo).1 t.val).incidence.atomKind
+    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2),
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.val).incidence.atomKind
           (atom t) = .C →
         read t ((p t).topEdgeAtSlot 0) =
           HardSphere.postVelocity (read t ((p t).bottomEdgeAtSlot 0))
@@ -2114,15 +2115,15 @@ theorem wordOverlapVelocityImage_inputsB (output : Output constants input)
         read t ((p t).topEdgeAtSlot 1) =
           HardSphere.postPartnerVelocity (read t ((p t).bottomEdgeAtSlot 0))
             (read t ((p t).bottomEdgeAtSlot 1)) (omega t : Velocity d)) ∧
-    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2),
-      (terminalData (outputCoSpineB output leaf select noTwo).1 t.val).incidence.atomKind
+    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2),
+      (terminalData (outputCoSpineBCore output leaf select noTwo).1 t.val).incidence.atomKind
           (atom t) = .O →
         read t ((p t).topEdgeAtSlot 0) = read t ((p t).bottomEdgeAtSlot 0) ∧
         read t ((p t).topEdgeAtSlot 1) = read t ((p t).bottomEdgeAtSlot 1)) ∧
-    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineB output leaf select noTwo).2),
+    (∀ t : ↥(selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2),
       read t (F t).val = velocity t) :=
-  overlapVelocityImage_inputsB (outputCoSpineB output leaf select noTwo).2 choices orientations
-    witness (targetFull output leaf) d epsilon targetPresentations omega time velocity
+  overlapVelocityImage_inputsB (outputCoSpineBCore output leaf select noTwo).2 choices orientations
+    witness (targetFullCore output leaf) d epsilon targetPresentations omega time velocity
     ((output.word.trace leaf.1).stateTransport state)
     (readbackGraph_of_wordReadbackGraphB output leaf select noTwo choices orientations
       sourcePresentations targetPresentations graph)

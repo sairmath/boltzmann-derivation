@@ -1,4 +1,5 @@
 import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Typed readback of the extended prefix transition
@@ -601,10 +602,10 @@ theorem actual_prefix_step_readbackB
     {d : ℕ} (p : Proposition325Parameters)
     {source : InitialGainMolecule} {family : Family} {constants : Constants}
     {input : QualifiedSourceInput source family d p.epsilon}
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (Q : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞)
     (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
       (canonicalFamily (output.word.trace leaf.1).target_wellFormed atom).definition73RegularContactStateSet

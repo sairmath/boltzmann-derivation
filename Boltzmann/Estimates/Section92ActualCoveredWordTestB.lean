@@ -1,6 +1,7 @@
 import Boltzmann.Estimates.Section92ActualWordPairingB
 import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The Covered graph-masked test on the extended co-spine
@@ -39,25 +40,25 @@ variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
 /-- The literal Covered source under its SAME original word cell and the
 extended fixed-theta parameter graph. Its original support and single
 gain stay. -/
-def coveredGraphOriginalTestB (output : Output constants input) (leaf : Leaf output.word)
+def coveredGraphOriginalTestB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) :
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) :
     Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞ :=
-  (allEdgeCell output leaf).indicator fun original =>
-    if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+  (allEdgeCellCore output leaf).indicator fun original =>
+    if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       coveredPlusPayload p hd two f0 finite input original else 0
 
 /-- The actual deletion restoration of this same graph-masked source on
 the extended co-spine. -/
-def coveredGraphRestoredTestB (output : Output constants input) (leaf : Leaf output.word)
+def coveredGraphRestoredTestB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d) :
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) :
     Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞ :=
   restoredObservable (output.word.trace leaf.1) schedule input.presentations p.epsilon
     (coveredGraphOriginalTestB p hd two f0 finite output leaf select noTwo choices orientations
@@ -65,11 +66,11 @@ def coveredGraphRestoredTestB (output : Output constants input) (leaf : Leaf out
 
 /-- The extended graph-masked source is measurable. -/
 theorem measurable_original_graph_testB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
@@ -77,12 +78,12 @@ theorem measurable_original_graph_testB
       orientations theta) := by
   have graph : MeasurableSet
       {original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
-        (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, original) ∈
+        (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, original) ∈
           wordReadbackGraphB output leaf select noTwo choices orientations input.presentations} :=
     (measurableSet_wordReadbackGraphB output leaf select noTwo choices orientations
       input.presentations).preimage (measurable_const.prodMk measurable_id)
   exact ((measurable_coveredPlusPayload p hd two f0 finite input beta q ell before highest).ite
-    graph measurable_const).indicator (measurableSet_allEdgeCell output leaf)
+    graph measurable_const).indicator (measurableSet_allEdgeCellCore output leaf)
 
 end
 

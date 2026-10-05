@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
 import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
 import Boltzmann.Estimates.Section92ActualWordPairingB
 import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The same original masked Q through the actual extended build prefix
@@ -841,7 +842,7 @@ variable {d : ℕ} (p : Proposition325Parameters)
   {input : QualifiedSourceInput source family d p.epsilon}
 
 private theorem actual_prefix_regularB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
     (originalRegular : ∀ atom, state ∈
@@ -873,10 +874,10 @@ private theorem actual_prefix_regularB
 measurable certificate, chosen recursively through the actual extended
 build. Numerical consumers use this value directly. -/
 def actualPrefixB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (Q : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞)
     (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
       (canonicalFamily (output.word.trace leaf.1).target_wellFormed
@@ -885,8 +886,8 @@ def actualPrefixB
       {current : CPSAtB d (actualBuildPrefixFreeRemainderB output leaf select noTwo n)
           (actualBuildPrefixSpineB output leaf select noTwo n)
         // current.Good p.epsilon
-          (fun F => unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-            (targetFull output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2)) Q
+          (fun F => unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+            (targetFullCore output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2)) Q
           (actualBuildPrefixStateB output leaf select noTwo n d)}
   | 0, _ => by
       let current : CPSAtB d (actualBuildPrefixFreeRemainderB output leaf select noTwo 0)
@@ -929,7 +930,7 @@ def actualPrefixB
       let originalIntegral := fun F : ℝ≥0∞ →
           Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence →
             ℝ≥0∞ =>
-        unweightedB (outputCoSpineB output leaf select noTwo).2 choices (targetFull output leaf)
+        unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices (targetFullCore output leaf)
           d p.epsilon theta (fun obs => F obs.1 obs.2)
       have headGood : head.Good p.epsilon originalIntegral Q
           (actualBuildPrefixStateB output leaf select noTwo n d) :=
@@ -951,10 +952,10 @@ def actualPrefixB
 
 /-- The existence form of the actual extended prefix current. -/
 theorem exists_actual_prefix_liftB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (Q : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence → ℝ≥0∞)
     (originalSupport : ∀ original, Q original ≠ 0 → ∀ atom, original ∈
       (canonicalFamily (output.word.trace leaf.1).target_wellFormed
@@ -963,8 +964,8 @@ theorem exists_actual_prefix_liftB
       ∃ current : CPSAtB d (actualBuildPrefixFreeRemainderB output leaf select noTwo n)
           (actualBuildPrefixSpineB output leaf select noTwo n),
         current.Good p.epsilon
-          (fun F => unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-            (targetFull output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2)) Q
+          (fun F => unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+            (targetFullCore output leaf) d p.epsilon theta (fun obs => F obs.1 obs.2)) Q
           (actualBuildPrefixStateB output leaf select noTwo n d) := by
   intro n bound
   let packet := actualPrefixB p output leaf select noTwo choices theta Q originalSupport n bound

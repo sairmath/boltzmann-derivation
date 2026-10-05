@@ -1,6 +1,7 @@
 import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservationB
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
 import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The (9.75) graph form of (9.66) for words whose leaves may carry `{33B}` components
@@ -14,7 +15,7 @@ gaps (9.23) (pp. 78–82).
 graph form consumed by the (9.75) assembly, proved without `{33B}` components
 by `MixedFixedRootCompositionReorderWordGraph.wordReorder`) for EVERY produced
 `Proposition97Qualified.Output`, on the extended refined co-spines
-`outputCoSpineB output leaf (select leaf) noTwo` (every `{33B}` component of
+`outputCoSpineBCore output leaf (select leaf) noTwo` (every `{33B}` component of
 a leaf's run output is one `thirtyThreeB` node), with ONE choice of geometry
 per leaf, that of the extended observation law `exists_observationB`: the
 normalized original integral of a measurable nonnegative `Q` is at most the
@@ -26,7 +27,7 @@ parameter graph `wordReadbackGraphB`.
 
 The proof is the proof of `wordReorder`. The original integral splits over
 the leaves through each leaf's own deletion clock restoration and original
-cell (`sourceIntegral_eq_sum_restored`, which does not read the co-spine). On
+cell (`sourceIntegral_eq_sum_restoredCore`, which does not read the co-spine). On
 each leaf, the observation law is applied on the leaf's target with the test
 read back at the transported original states: there the target readers are
 the source graph's readers and the extended cross-section product is the
@@ -39,13 +40,13 @@ holds at every Case 3 leaf.
 
 ## Hypotheses added relative to `wordReorder`
 
-`NoThirtyThreeB` is replaced by the two parameters of `outputCoSpineB`: a
+`NoThirtyThreeB` is replaced by the two parameters of `outputCoSpineBCore`: a
 per-leaf selection `select` and `noTwo` (the qualified sources'
 `SourceQualification.noTwoOvSegments`). The analytic conditions are those of
 the printed Case 3 and bind only at Case 3 `{33B}` leaves: the dimension-only
 threshold `ε ≤ nonserialThreshold d`, and (9.23) on each leaf cell for the
 restored cell test of `Q`, in the exact hypothesis form of
-`output_eq_sum_coSpineB_of_thirtyThreeB` (`ThirtyThreeBSeparatedOnCell` for
+`output_eq_sum_coSpineB_of_thirtyThreeBCore` (`ThirtyThreeBSeparatedOnCellCore` for
 `Q` read through the full real chart, with the whole event). The original
 `Q`, the physical `ε`, the original schedule and presentations and the
 original epsilon normalization are kept; no extra gain factor.
@@ -54,7 +55,7 @@ original epsilon normalization are kept; no extra gain factor.
 
 The (9.66) identity (the first conjunct of `WordReorderStatement`) is not
 restated here. No producer of (9.23) on the leaf cell is given (its intended
-producer is GAIN's LowerNoWeakExport through HUB's (9.23) dispatch), and no
+producer is GAIN's LowerNoWeakExportCore through HUB's (9.23) dispatch), and no
 estimate is asserted.
 -/
 
@@ -144,21 +145,21 @@ state in regular contact (for any source presentation family), the recursive
 product `selectedFluxB` of the leaf's extended co-spine, read at the state
 transported by the leaf's deletion prefix, is the product over
 `sourceSelectedAtomsB` of the original incoming cross sections. -/
-theorem selectedFluxB_stateTransport (output : Output constants input) (leaf : Leaf output.word)
+theorem selectedFluxB_stateTransport (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (sourcePresentations :
       source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
     (original : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence)
     (regular : ∀ atom,
       original ∈ (sourcePresentations atom).definition73RegularContactStateSet epsilon) :
-    selectedFluxB (outputCoSpineB output leaf select noTwo).2 d epsilon
+    selectedFluxB (outputCoSpineBCore output leaf select noTwo).2 d epsilon
         ((output.word.trace leaf.1).stateTransport original) =
       ∏ atom ∈ sourceSelectedAtomsB output leaf select noTwo,
         definition73IncomingFlux epsilon
           (original.2 atom, (sourcePresentations atom).incomingPhasePair original.1) := by
   let trace := output.word.trace leaf.1
   let twf := trace.target_wellFormed
-  rw [fluxProductB (outputCoSpineB output leaf select noTwo).2 d epsilon (canonicalFamily twf)
+  rw [fluxProductB (outputCoSpineBCore output leaf select noTwo).2 d epsilon (canonicalFamily twf)
     (trace.stateTransport original)
     (regular_stateTransport trace sourcePresentations (canonicalFamily twf) epsilon
       original regular)]
@@ -172,37 +173,37 @@ theorem selectedFluxB_stateTransport (output : Output constants input) (leaf : L
 /-- The extended observation law of a leaf's refined co-spine at the leaf's
 actual target source, with the (9.23) restriction factor (the form
 `exists_observationB` supplies). -/
-private def LeafLawB (output : Output constants input) (leaf : Leaf output.word)
+private def LeafLawB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2) : Prop :=
-  ∀ (W : ParametersB (outputCoSpineB output leaf select noTwo).2 d ×
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2) : Prop :=
+  ∀ (W : ParametersB (outputCoSpineBCore output leaf select noTwo).2 d ×
       (ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
         (output.word.target leaf.1).incidence) → ℝ≥0∞),
     Measurable W →
     ENNReal.ofReal (definition73AssociatedEpsilonFactor d (output.word.target leaf.1).incidence
         epsilon) *
-        (∫⁻ state, W (parameterReaderB (outputCoSpineB output leaf select noTwo).2 choices
-            orientations (targetFull output leaf) d epsilon state,
-            (selectedFluxB (outputCoSpineB output leaf select noTwo).2 d epsilon state, state)) *
-            restrictionB (outputCoSpineB output leaf select noTwo).2 d epsilon state
+        (∫⁻ state, W (parameterReaderB (outputCoSpineBCore output leaf select noTwo).2 choices
+            orientations (targetFullCore output leaf) d epsilon state,
+            (selectedFluxB (outputCoSpineBCore output leaf select noTwo).2 d epsilon state, state)) *
+            restrictionB (outputCoSpineBCore output leaf select noTwo).2 d epsilon state
           ∂actualSource (output.word.target leaf.1) (output.word.trace leaf.1).target_wellFormed
             d epsilon) =
-      ∫⁻ theta, unweightedB (outputCoSpineB output leaf select noTwo).2 choices
-          (targetFull output leaf) d epsilon theta
+      ∫⁻ theta, unweightedB (outputCoSpineBCore output leaf select noTwo).2 choices
+          (targetFullCore output leaf) d epsilon theta
           (fun obs => obs.1 *
-            W (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, obs))
-        ∂selectedAngleMeasureB (outputCoSpineB output leaf select noTwo).2 d
+            W (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, obs))
+        ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d
 
 /-- The (9.75) graph form on one leaf of the extended word: the leaf's
 restored target integral of the regular part of `Q` is at most the
 selected-angle integral of the extended leaf pairing of the original physical
 product times `Q` on the extended source graph, under (9.23) at the leaf's
 Case 3 pairs wherever the restored cell test of `Q` does not vanish. -/
-private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf output.word)
+private theorem leaf_graph_leB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (law : LeafLawB output leaf select noTwo choices orientations)
     (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (sourcePresentations :
@@ -213,13 +214,13 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
       (∀ atom, state ∈ (canonicalFamily (output.word.trace leaf.1).target_wellFormed
         atom).definition73RegularContactStateSet epsilon) →
       restoredObservable (output.word.trace leaf.1) sourceSchedule sourcePresentations epsilon
-          ((allEdgeCell output leaf).indicator Q) state ≠ 0 →
-      ∀ pair ∈ case3Pairs (outputCoSpineB output leaf select noTwo).2,
+          ((allEdgeCellCore output leaf).indicator Q) state ≠ 0 →
+      ∀ pair ∈ case3Pairs (outputCoSpineBCore output leaf select noTwo).2,
         SeparatedAt (output.word.target leaf.1).incidence d epsilon pair.1 pair.2 state) :
     ENNReal.ofReal (definition73AssociatedEpsilonFactor d (output.word.target leaf.1).incidence
         epsilon) *
         ∫⁻ state, restoredObservable (output.word.trace leaf.1) sourceSchedule
-            sourcePresentations epsilon ((allEdgeCell output leaf).indicator
+            sourcePresentations epsilon ((allEdgeCellCore output leaf).indicator
               ({original : Definition73AllEdgeRealAssociatedVariables d
                   source.molecule.data.incidence | ∀ atom, original ∈
                 (sourcePresentations atom).definition73RegularContactStateSet epsilon}.indicator Q))
@@ -231,13 +232,13 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
           (fun obs => (∏ atom ∈ sourceSelectedAtomsB output leaf select noTwo,
               definition73IncomingFlux epsilon
                 (obs.2.2 atom, (sourcePresentations atom).incomingPhasePair obs.2.1)) *
-            if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, obs.2) ∈
+            if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, obs.2) ∈
                 wordReadbackGraphB output leaf select noTwo choices orientations
                   sourcePresentations
               then Q obs.2 else 0)
-        ∂selectedAngleMeasureB (outputCoSpineB output leaf select noTwo).2 d := by
+        ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d := by
   let trace := output.word.trace leaf.1
-  let spine := (outputCoSpineB output leaf select noTwo).2
+  let spine := (outputCoSpineBCore output leaf select noTwo).2
   let Reg : Set (Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :=
     {original | ∀ atom, original ∈
       (sourcePresentations atom).definition73RegularContactStateSet epsilon}
@@ -272,15 +273,15 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
         measurable_const)
   have hcellG : Measurable (fun point : (ParametersB spine d × ℝ≥0∞) ×
       Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence =>
-      (allEdgeCell output leaf).indicator (G point.1) point.2) := by
+      (allEdgeCellCore output leaf).indicator (G point.1) point.2) := by
     simp only [Set.indicator_apply]
-    exact Measurable.ite ((measurableSet_allEdgeCell output leaf).preimage measurable_snd)
+    exact Measurable.ite ((measurableSet_allEdgeCellCore output leaf).preimage measurable_snd)
       hGjoint measurable_const
   -- The target test.
   let W : ParametersB spine d × (ℝ≥0∞ × Definition73AllEdgeRealAssociatedVariables d
       (output.word.target leaf.1).incidence) → ℝ≥0∞ :=
     fun x => restoredObservable trace sourceSchedule sourcePresentations epsilon
-      ((allEdgeCell output leaf).indicator (G (x.1, x.2.1))) x.2.2
+      ((allEdgeCellCore output leaf).indicator (G (x.1, x.2.1))) x.2.2
   have hW : Measurable W := by
     have base := measurable_restoredObservable_parameter trace sourceSchedule
       sourcePresentations epsilon hcellG
@@ -292,7 +293,7 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
       (g := fun input : (ParametersB spine d × ℝ≥0∞) ×
           Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence =>
         restoredObservable trace sourceSchedule sourcePresentations epsilon
-          (fun original => (allEdgeCell output leaf).indicator (G input.1) original) input.2)
+          (fun original => (allEdgeCellCore output leaf).indicator (G input.1) original) input.2)
       (f := fun x : ParametersB spine d × (ℝ≥0∞ ×
           Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) =>
         ((x.1, x.2.1), x.2.2))
@@ -305,19 +306,19 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
   -- regular part of `Q`.
   have fiber (state : Definition73AllEdgeRealAssociatedVariables d
       (output.word.target leaf.1).incidence) :
-      W (parameterReaderB spine choices orientations (targetFull output leaf) d epsilon state,
+      W (parameterReaderB spine choices orientations (targetFullCore output leaf) d epsilon state,
           (selectedFluxB spine d epsilon state, state)) =
         restoredObservable trace sourceSchedule sourcePresentations epsilon
-          ((allEdgeCell output leaf).indicator (Reg.indicator Q)) state := by
+          ((allEdgeCellCore output leaf).indicator (Reg.indicator Q)) state := by
     refine restoredObservable_congr_fiber trace sourceSchedule sourcePresentations epsilon
-      ((hG _).indicator (measurableSet_allEdgeCell output leaf))
-      ((hQ.indicator hReg).indicator (measurableSet_allEdgeCell output leaf)) state ?_
+      ((hG _).indicator (measurableSet_allEdgeCellCore output leaf))
+      ((hQ.indicator hReg).indicator (measurableSet_allEdgeCellCore output leaf)) state ?_
     intro original transported
-    by_cases cell : original ∈ allEdgeCell output leaf
+    by_cases cell : original ∈ allEdgeCellCore output leaf
     · rw [Set.indicator_of_mem cell, Set.indicator_of_mem cell]
       by_cases regular : original ∈ Reg
       · rw [Set.indicator_of_mem regular]
-        have inGraph : (parameterReaderB spine choices orientations (targetFull output leaf) d
+        have inGraph : (parameterReaderB spine choices orientations (targetFullCore output leaf) d
             epsilon state, original) ∈ graph := ⟨regular, by rw [← transported]⟩
         have flux : selectedFluxB spine d epsilon state = product original := by
           rw [← transported]
@@ -325,7 +326,7 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
             original regular
         simp only [G, if_pos inGraph, flux, le_refl, if_true, mul_one]
       · rw [Set.indicator_of_notMem regular]
-        have notGraph : (parameterReaderB spine choices orientations (targetFull output leaf) d
+        have notGraph : (parameterReaderB spine choices orientations (targetFullCore output leaf) d
             epsilon state, original) ∉ graph := fun member => regular member.1
         simp only [G, if_neg notGraph, zero_mul]
     · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell]
@@ -335,27 +336,27 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
         (output.word.target leaf.1).incidence) :
       obs.1 * W (parameterProjectionB spine d theta, obs) ≤
         restoredObservable trace sourceSchedule sourcePresentations epsilon
-          ((allEdgeCell output leaf).indicator (fun original => product original *
+          ((allEdgeCellCore output leaf).indicator (fun original => product original *
             if (parameterProjectionB spine d theta, original) ∈ graph then Q original else 0))
           obs.2 := by
-    have hcell : Measurable ((allEdgeCell output leaf).indicator
+    have hcell : Measurable ((allEdgeCellCore output leaf).indicator
         (G (parameterProjectionB spine d theta, obs.1))) :=
-      (hG _).indicator (measurableSet_allEdgeCell output leaf)
-    have hright : Measurable ((allEdgeCell output leaf).indicator (fun original =>
+      (hG _).indicator (measurableSet_allEdgeCellCore output leaf)
+    have hright : Measurable ((allEdgeCellCore output leaf).indicator (fun original =>
         product original *
           if (parameterProjectionB spine d theta, original) ∈ graph then Q original else 0)) :=
       (hproduct.mul (Measurable.ite (hgraph.preimage (measurable_const.prodMk measurable_id))
-        hQ measurable_const)).indicator (measurableSet_allEdgeCell output leaf)
+        hQ measurable_const)).indicator (measurableSet_allEdgeCellCore output leaf)
     have scaled := congrFun (restoredObservable_const_mul trace sourceSchedule
       sourcePresentations epsilon obs.1 _ hcell) obs.2
-    have hscaled : Measurable (fun original => obs.1 * (allEdgeCell output leaf).indicator
+    have hscaled : Measurable (fun original => obs.1 * (allEdgeCellCore output leaf).indicator
         (G (parameterProjectionB spine d theta, obs.1)) original) :=
       measurable_const.mul hcell
     refine scaled.symm.le.trans ?_
     refine restoredObservable_mono trace sourceSchedule sourcePresentations epsilon
       hscaled hright (fun original => ?_) obs.2
     dsimp only
-    by_cases cell : original ∈ allEdgeCell output leaf
+    by_cases cell : original ∈ allEdgeCellCore output leaf
     · rw [Set.indicator_of_mem cell, Set.indicator_of_mem cell]
       simp only [G]
       by_cases le : obs.1 ≤ product original
@@ -366,33 +367,33 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
     · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell, mul_zero]
   -- (iii) The (9.23) restriction factor is invisible on the regular part of
   -- the restored cell test.
-  have hRegCell : Measurable ((allEdgeCell output leaf).indicator (Reg.indicator Q)) :=
-    (hQ.indicator hReg).indicator (measurableSet_allEdgeCell output leaf)
-  have hCell : Measurable ((allEdgeCell output leaf).indicator Q) :=
-    hQ.indicator (measurableSet_allEdgeCell output leaf)
-  have dominated : (allEdgeCell output leaf).indicator (Reg.indicator Q) ≤
-      (allEdgeCell output leaf).indicator Q := by
+  have hRegCell : Measurable ((allEdgeCellCore output leaf).indicator (Reg.indicator Q)) :=
+    (hQ.indicator hReg).indicator (measurableSet_allEdgeCellCore output leaf)
+  have hCell : Measurable ((allEdgeCellCore output leaf).indicator Q) :=
+    hQ.indicator (measurableSet_allEdgeCellCore output leaf)
+  have dominated : (allEdgeCellCore output leaf).indicator (Reg.indicator Q) ≤
+      (allEdgeCellCore output leaf).indicator Q := by
     intro original
-    by_cases cell : original ∈ allEdgeCell output leaf
+    by_cases cell : original ∈ allEdgeCellCore output leaf
     · rw [Set.indicator_of_mem cell, Set.indicator_of_mem cell]
       exact Set.indicator_le_self Reg Q original
     · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell]
-  have invisible := lintegral_mul_restrictionB_of_separated spine (targetFull output leaf) d
+  have invisible := lintegral_mul_restrictionB_of_separated spine (targetFullCore output leaf) d
     epsilon (restoredObservable trace sourceSchedule sourcePresentations epsilon
-      ((allEdgeCell output leaf).indicator (Reg.indicator Q)))
+      ((allEdgeCellCore output leaf).indicator (Reg.indicator Q)))
     (fun state regular nonzero => separated state regular fun zero => nonzero
       (le_antisymm ((restoredObservable_mono trace sourceSchedule sourcePresentations epsilon
         hRegCell hCell dominated state).trans_eq zero) zero_le))
   calc ENNReal.ofReal (definition73AssociatedEpsilonFactor d
           (output.word.target leaf.1).incidence epsilon) *
         ∫⁻ state, restoredObservable trace sourceSchedule sourcePresentations epsilon
-            ((allEdgeCell output leaf).indicator (Reg.indicator Q)) state
+            ((allEdgeCellCore output leaf).indicator (Reg.indicator Q)) state
           ∂actualSource (output.word.target leaf.1) (output.word.trace leaf.1).target_wellFormed
             d epsilon =
         ENNReal.ofReal (definition73AssociatedEpsilonFactor d
           (output.word.target leaf.1).incidence epsilon) *
         ∫⁻ state, restoredObservable trace sourceSchedule sourcePresentations epsilon
-            ((allEdgeCell output leaf).indicator (Reg.indicator Q)) state *
+            ((allEdgeCellCore output leaf).indicator (Reg.indicator Q)) state *
             restrictionB spine d epsilon state
           ∂actualSource (output.word.target leaf.1) (output.word.trace leaf.1).target_wellFormed
             d epsilon := by
@@ -400,23 +401,23 @@ private theorem leaf_graph_leB (output : Output constants input) (leaf : Leaf ou
         exact invisible.symm
     _ = ENNReal.ofReal (definition73AssociatedEpsilonFactor d
           (output.word.target leaf.1).incidence epsilon) *
-        ∫⁻ state, W (parameterReaderB spine choices orientations (targetFull output leaf) d
+        ∫⁻ state, W (parameterReaderB spine choices orientations (targetFullCore output leaf) d
             epsilon state, (selectedFluxB spine d epsilon state, state)) *
             restrictionB spine d epsilon state
           ∂actualSource (output.word.target leaf.1) (output.word.trace leaf.1).target_wellFormed
             d epsilon := by
         congr 1
         exact lintegral_congr fun state => by rw [fiber state]
-    _ = ∫⁻ theta, unweightedB spine choices (targetFull output leaf) d epsilon theta
+    _ = ∫⁻ theta, unweightedB spine choices (targetFullCore output leaf) d epsilon theta
           (fun obs => obs.1 * W (parameterProjectionB spine d theta, obs))
         ∂selectedAngleMeasureB spine d := law W hW
-    _ ≤ ∫⁻ theta, unweightedB spine choices (targetFull output leaf) d epsilon theta
+    _ ≤ ∫⁻ theta, unweightedB spine choices (targetFullCore output leaf) d epsilon theta
           (fun obs => restoredObservable trace sourceSchedule sourcePresentations epsilon
-            ((allEdgeCell output leaf).indicator (fun original => product original *
+            ((allEdgeCellCore output leaf).indicator (fun original => product original *
               if (parameterProjectionB spine d theta, original) ∈ graph then Q original else 0))
             obs.2)
         ∂selectedAngleMeasureB spine d :=
-        lintegral_mono fun theta => unweighted_monoB spine d epsilon (targetFull output leaf)
+        lintegral_mono fun theta => unweighted_monoB spine d epsilon (targetFullCore output leaf)
           choices theta _ _ (bound theta)
     _ = _ := rfl
 
@@ -428,28 +429,28 @@ every produced output, per-leaf selection and `noTwo`, at every positive
 epsilon below the dimension-only Case 3 threshold, geometric choices exist for
 every leaf before the schedule, presentations and test such that, for EVERY
 measurable nonnegative `Q` with (9.23) on the leaf cells
-(`ThirtyThreeBSeparatedOnCell`, the hypothesis of
-`output_eq_sum_coSpineB_of_thirtyThreeB`), the normalized original integral of
+(`ThirtyThreeBSeparatedOnCellCore`, the hypothesis of
+`output_eq_sum_coSpineB_of_thirtyThreeBCore`), the normalized original integral of
 `Q` is at most the sum over the leaves of the extended leaf pairings of the
 original physical product at the selected source atoms times `Q` on the
 extended source parameter graph, the selected normals outermost, then the
 selected clocks, then the partners. -/
-theorem wordReorderGraphB (output : Output constants input)
+theorem wordReorderGraphB (output : PerLeafCore constants input)
     (select : Leaf output.word → ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (hepsilon : 0 < epsilon) (small : epsilon ≤ nonserialThreshold d) :
     ∃ (choices : ∀ leaf : Leaf output.word,
-        ChoicesB (outputCoSpineB output leaf (select leaf) noTwo).2)
+        ChoicesB (outputCoSpineBCore output leaf (select leaf) noTwo).2)
       (orientations : ∀ leaf : Leaf output.word,
-        OrientationsB (outputCoSpineB output leaf (select leaf) noTwo).2),
-      (∀ leaf, IncomingWitnessB (outputCoSpineB output leaf (select leaf) noTwo).2
+        OrientationsB (outputCoSpineBCore output leaf (select leaf) noTwo).2),
+      (∀ leaf, IncomingWitnessB (outputCoSpineBCore output leaf (select leaf) noTwo).2
         (choices leaf) (orientations leaf)) ∧
       ∀ (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
         (sourcePresentations :
           source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
         (Q : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence → ℝ≥0∞),
         Measurable Q →
-        ThirtyThreeBSeparatedOnCell output sourceSchedule sourcePresentations
+        ThirtyThreeBSeparatedOnCellCore output sourceSchedule sourcePresentations
           (fun real => Q (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
             input.full real)) Set.univ →
         ENNReal.ofReal (definition73AssociatedEpsilonFactor d source.molecule.data.incidence
@@ -461,13 +462,13 @@ theorem wordReorderGraphB (output : Output constants input)
             ∫⁻ omega, ∫⁻ time, ∫⁻ velocity,
               wordPairingB output leaf (select leaf) noTwo (choices leaf) sourceSchedule
                 sourcePresentations
-                ((terminalCoordinatesB (outputCoSpineB output leaf (select leaf) noTwo).2 d).symm
+                ((terminalCoordinatesB (outputCoSpineBCore output leaf (select leaf) noTwo).2 d).symm
                   (fun terminal => (time terminal, (omega terminal, velocity terminal))))
                 (fun obs => (∏ atom ∈ sourceSelectedAtomsB output leaf (select leaf) noTwo,
                     definition73IncomingFlux epsilon
                       (obs.2.2 atom, (sourcePresentations atom).incomingPhasePair obs.2.1)) *
-                  if (parameterProjectionB (outputCoSpineB output leaf (select leaf) noTwo).2 d
-                      ((terminalCoordinatesB (outputCoSpineB output leaf (select leaf) noTwo).2
+                  if (parameterProjectionB (outputCoSpineBCore output leaf (select leaf) noTwo).2 d
+                      ((terminalCoordinatesB (outputCoSpineBCore output leaf (select leaf) noTwo).2
                         d).symm
                         (fun terminal => (time terminal, (omega terminal, velocity terminal)))),
                       obs.2) ∈
@@ -475,18 +476,18 @@ theorem wordReorderGraphB (output : Output constants input)
                       (orientations leaf) sourcePresentations
                   then Q obs.2 else 0)
               ∂Measure.pi (fun _ : ↥(selectedTerminalComponentsB
-                (outputCoSpineB output leaf (select leaf) noTwo).2) =>
+                (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
                 (volume : Measure (Velocity d)))
               ∂Measure.pi (fun _ : ↥(selectedTerminalComponentsB
-                (outputCoSpineB output leaf (select leaf) noTwo).2) =>
+                (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
                 (volume : Measure ℝ))
               ∂Measure.pi (fun _ : ↥(selectedTerminalComponentsB
-                (outputCoSpineB output leaf (select leaf) noTwo).2) =>
+                (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
                 HardSphere.collisionSphereMeasure d) := by
   have hd : 2 ≤ d := input.dimension
   have each := fun leaf : Leaf output.word =>
-    exists_observationB (outputCoSpineB output leaf (select leaf) noTwo).2
-      (targetFull output leaf)
+    exists_observationB (outputCoSpineBCore output leaf (select leaf) noTwo).2
+      (targetFullCore output leaf)
   choose choices orientations witness law using each
   refine ⟨choices, orientations, witness, ?_⟩
   intro sourceSchedule sourcePresentations Q hQ separatedOnCell
@@ -512,7 +513,7 @@ theorem wordReorderGraphB (output : Output constants input)
       source.molecule.wellFormed.linePathWellFormed sourcePresentations epsilon]
       with state member
     exact (Set.indicator_of_mem (s := Reg) member Q).symm
-  rw [regular, sourceIntegral_eq_sum_restored output hepsilon sourceSchedule
+  rw [regular, sourceIntegral_eq_sum_restoredCore output hepsilon sourceSchedule
     sourcePresentations _ (hQ.indicator hReg)]
   refine Finset.sum_le_sum fun leaf _ => ?_
   -- (9.23) on the leaf cell, read on the restored cell test.
@@ -520,19 +521,19 @@ theorem wordReorderGraphB (output : Output constants input)
       (∀ atom, state ∈ (canonicalFamily (output.word.trace leaf.1).target_wellFormed
         atom).definition73RegularContactStateSet epsilon) →
       restoredObservable (output.word.trace leaf.1) sourceSchedule sourcePresentations epsilon
-          ((allEdgeCell output leaf).indicator Q) state ≠ 0 →
-      ∀ pair ∈ case3Pairs (outputCoSpineB output leaf (select leaf) noTwo).2,
+          ((allEdgeCellCore output leaf).indicator Q) state ≠ 0 →
+      ∀ pair ∈ case3Pairs (outputCoSpineBCore output leaf (select leaf) noTwo).2,
         SeparatedAt (output.word.target leaf.1).incidence d epsilon pair.1 pair.2 state := by
     intro state hregular nonzero pair member
-    have test := leafTest_eq output leaf sourceSchedule sourcePresentations Q hQ 1 state
+    have test := leafTest_eqCore output leaf sourceSchedule sourcePresentations Q hQ 1 state
     simp only [one_mul] at test
     obtain ⟨X, hX, hB, atoms⟩ :=
-      case3Pairs_outputCoSpineB output leaf (select leaf) noTwo pair member
+      case3Pairs_outputCoSpineBCore output leaf (select leaf) noTwo pair member
     exact separatedOnCell leaf.1 leaf.2 state hregular
       (fun zero => nonzero (test.symm.trans zero)) X hX hB pair.1 pair.2 atoms
   refine (leaf_graph_leB output leaf (select leaf) noTwo (choices leaf) (orientations leaf)
     (leafLaw leaf) sourceSchedule sourcePresentations Q hQ separated).trans (le_of_eq ?_)
-  let spine := (outputCoSpineB output leaf (select leaf) noTwo).2
+  let spine := (outputCoSpineBCore output leaf (select leaf) noTwo).2
   let graph := wordReadbackGraphB output leaf (select leaf) noTwo (choices leaf)
     (orientations leaf) sourcePresentations
   have hH : Measurable (fun point : AnglesB spine d ×

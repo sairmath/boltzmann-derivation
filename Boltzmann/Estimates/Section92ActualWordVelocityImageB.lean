@@ -1,12 +1,13 @@
 import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
 import Boltzmann.Estimates.ActualOverlapVelocityImage
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual word's velocity image with ORIGINAL end radii, on the extended co-spine
 
 The `{33B}`-carrying analog of `Section92ActualWordVelocityImage`: the
 existing P9.9 source contraction applied to the SAME extended refined word
-tree `outputCoSpineB output leaf select noTwo`, in which every `{33B}`
+tree `outputCoSpineBCore output leaf select noTwo`, in which every `{33B}`
 component is one `thirtyThreeB` node. The extended W4
 (`wordOverlapVelocityImage_inputsB`) reads the genuine selected slots as the
 external velocities; the extended W6 (`wordShapesB`) supplies every
@@ -26,7 +27,7 @@ count remains literal, including empty components and the components of
 ## Nonclaims
 
 No `NoThirtyThreeB` is assumed and no premise is added (`select` and `noTwo`
-are the parameters of `outputCoSpineB`). No gain/count estimate or whole
+are the parameters of `outputCoSpineBCore`). No gain/count estimate or whole
 (9.75)/(9.81) rate is asserted; original time/Q are unchanged and there is no
 alternate kernel.
 -/
@@ -122,9 +123,9 @@ fixed before that state. -/
 theorem exists_actual_word_velocity_imageB
     {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
     {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
-    let spine := outputCoSpineB output leaf select noTwo
+    let spine := outputCoSpineBCore output leaf select noTwo
     let selected := selectedTerminalComponentsB spine.2
     ∀ (choices : ChoicesB spine.2) (orientations : OrientationsB spine.2),
       IncomingWitnessB spine.2 choices orientations →

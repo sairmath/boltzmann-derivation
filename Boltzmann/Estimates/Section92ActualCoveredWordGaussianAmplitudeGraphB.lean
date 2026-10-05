@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
 import Boltzmann.Estimates.Section92ActualWordReadbackB
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The weighted Covered source on the same actual extended word graph
@@ -129,19 +130,19 @@ theorem coveredWeightedPlusPayload_graph_le_gaussianB
     (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
-    {constants : Constants} (output : Output constants input) (leaf : Leaf output.word)
+    {constants : Constants} (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
     let trace := output.word.trace leaf.1
-    let tree := (outputCoSpineB output leaf select noTwo).1
+    let tree := (outputCoSpineBCore output leaf select noTwo).1
     let target := output.word.target leaf.1
     let transported := trace.stateTransport raw
     let fixed := definition73RestrictFixedPhase d target.incidence transported.1
     let star := (definition73RestrictStarPhase d target.incidence transported.1, transported.2)
-    (if (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+    (if (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
         wordReadbackGraphB output leaf select noTwo choices orientations input.presentations then
       coveredWeightedPlusPayload p hd two f0 finite input beta raw else 0) ≤
       ENNReal.ofReal (source.gain.factor d p.epsilon *
@@ -155,7 +156,7 @@ theorem coveredWeightedPlusPayload_graph_le_gaussianB
               ∑ edge ∈ (terminalData tree terminal).incidence.fixedEndEdges,
                 ‖((terminalState tree d fixed star terminal).1 edge).2‖ ^ 2))) := by
   intro trace tree target transported fixed star
-  by_cases graph : (parameterProjectionB (outputCoSpineB output leaf select noTwo).2 d theta, raw) ∈
+  by_cases graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations
   · rw [if_pos graph]
     let M := source.molecule.data.incidence

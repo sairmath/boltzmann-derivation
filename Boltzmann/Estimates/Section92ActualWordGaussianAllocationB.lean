@@ -3,13 +3,14 @@ import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
 import Boltzmann.Estimates.Section14TerminalGaussianAllocation
 import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 import Boltzmann.Molecule.ActualRegularLocalEnergy
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The original Gaussian budget on the actual word's extended co-spine
 
 The `{33B}`-carrying analog of
 `Section92ActualWordGaussianAllocation`: the SAME original readback graph
-argument, but on the extended refined co-spine `outputCoSpineB`, which
+argument, but on the extended refined co-spine `outputCoSpineBCore`, which
 keeps every `{33B}` component as one `thirtyThreeB` node. The terminal
 machinery (`TerminalComponent`, `terminalData`, `terminalState`,
 `terminal_endGaussian_product`, `terminal_regularContact_of_original`) is
@@ -107,7 +108,7 @@ prefix. Every `{33B}` component is one terminal of the extended tree. -/
 theorem word_terminal_signed_gaussian_product_coSpineB
     {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
     {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (presentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
@@ -116,7 +117,7 @@ theorem word_terminal_signed_gaussian_product_coSpineB
       (presentations atom).definition73RegularContactStateSet epsilon)
     (gamma : ℝ) :
     let trace := output.word.trace leaf.1
-    let tree := (outputCoSpineB output leaf select noTwo).1
+    let tree := (outputCoSpineBCore output leaf select noTwo).1
     let target := output.word.target leaf.1
     let raw := trace.stateTransport state
     let fixed := definition73RestrictFixedPhase d target.incidence raw.1
@@ -142,7 +143,7 @@ theorem word_terminal_signed_gaussian_product_coSpineB
   have terminalRegular := terminal_regularContact_of_original tree d p epsilon fixed star
     targetRegular
   have budget := terminal_endGaussian_product tree d p epsilon gamma fixed star terminalRegular
-  have full : target.incidence.fixedEndEdges = ∅ := targetFull output leaf
+  have full : target.incidence.fixedEndEdges = ∅ := targetFullCore output leaf
   rw [read, full, Finset.sum_empty, sub_zero] at budget
   rw [prefix_bottom_energy trace presentations epsilon state regular] at budget
   exact budget
@@ -154,7 +155,7 @@ is assumed. -/
 theorem word_terminal_gaussian_with_original_end_reserve_coSpineB
     {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
     {constants : Constants} {input : QualifiedSourceInput source family d epsilon}
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (presentations : source.molecule.data.incidence.Definition73AtomBranchPresentationFamily)
@@ -163,7 +164,7 @@ theorem word_terminal_gaussian_with_original_end_reserve_coSpineB
       (presentations atom).definition73RegularContactStateSet epsilon)
     (gamma : ℝ) (nonnegative : 0 ≤ gamma) :
     let trace := output.word.trace leaf.1
-    let tree := (outputCoSpineB output leaf select noTwo).1
+    let tree := (outputCoSpineBCore output leaf select noTwo).1
     let target := output.word.target leaf.1
     let raw := trace.stateTransport state
     let fixed := definition73RestrictFixedPhase d target.incidence raw.1

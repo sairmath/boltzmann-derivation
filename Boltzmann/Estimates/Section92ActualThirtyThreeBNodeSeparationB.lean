@@ -1,6 +1,7 @@
 import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
 import Boltzmann.Estimates.Section92ActualThirtyThreeBPrefixSeparation
 import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # (9.23) at the leaf state of every `{33B}` node, on the support of the actual prefix lift
@@ -16,7 +17,7 @@ word leaf, to the leaf state of every `{33B}` node of the actual extended
 build prefix. Here that target hypothesis is supplied on the support of the
 SAME weighted prefix lift `coveredWeightedActualPrefixB` of the Gaussian test
 `coveredSpeedGaussianGraphRestoredTestB`, from (9.23) on GAIN's goodness
-restriction (`ThirtyThreeBSeparatedOnRestriction`).
+restriction (`ThirtyThreeBSeparatedOnRestrictionCore`).
 
 * `covered_weighted_graph_restored_mem_restrictionB`: a target state at which
   the literal restored weighted Covered test does not vanish lies in GAIN's
@@ -55,9 +56,9 @@ restriction (`ThirtyThreeBSeparatedOnRestriction`).
 
 ## Nonclaims
 
-`ThirtyThreeBSeparatedOnRestriction output` is a hypothesis; it is not derived
-here. Its intended producer is GAIN's export `LowerNoWeakExport output`,
-through `thirtyThreeBSeparatedOnRestriction_of_lowerNoWeak`
+`ThirtyThreeBSeparatedOnRestrictionCore output` is a hypothesis; it is not derived
+here. Its intended producer is GAIN's export `LowerNoWeakExportCore output`,
+through `thirtyThreeBSeparatedOnRestriction_of_lowerNoWeakCore`
 (`MixedFixedRootCompositionThirtyThreeBLowerNoWeak`, not imported here); no
 producer of that export exists in this worktree. Nothing is claimed off the
 support of the lift, and off `{33B}` nodes nothing new is claimed. No measure,
@@ -111,7 +112,7 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 chosen by `actual_build_prefix_headB` at `n` is the `{33B}` node with selection
 `σ` and leaf `ℓ` (the form of `ThirtyThreeBNodeMass`), the prefix spine at `n`
 is the `{33B}` co-spine node with selection `σ` and leaf `ℓ`. -/
-theorem actual_build_prefix_spine_of_thirtyThreeB_nodeB (output : Output constants input)
+theorem actual_build_prefix_spine_of_thirtyThreeB_nodeB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (n : ℕ)
     (more : n + 1 < (refinePlanB select (outputMolecule output.word leaf)).length)
@@ -152,12 +153,12 @@ restriction.** A target state at which the literal restored weighted test
 does not vanish is the actual transport of an original state of the PLUS
 support in the leaf's original cell. -/
 theorem covered_weighted_graph_restored_mem_restrictionB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -188,12 +189,12 @@ separated at every `{33B}` pair of the prefix spine, given (9.23) on GAIN's
 goodness restriction. The support is derived through the lift's own zero and
 joint laws; it is not an added premise. -/
 theorem covered_speed_gaussian_actual_prefix_separatedB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -202,7 +203,7 @@ theorem covered_speed_gaussian_actual_prefix_separatedB
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
-    (separated : ThirtyThreeBSeparatedOnRestriction output)
+    (separated : ThirtyThreeBSeparatedOnRestrictionCore output)
     (n : ℕ)
     (bound : n < (refinePlanB select (outputMolecule output.word leaf)).length ∨ n = 0) :
     let R := actualBuildPrefixFreeRemainderB output leaf select noTwo n
@@ -254,12 +255,12 @@ prefix lift.** At a head node of the `{33B}` form (that of
 Gaussian test (times any `H`) does not vanish reads, through the node's own
 leaf reader, a leaf state separated at the leaf's two atoms. -/
 theorem covered_speed_gaussian_actual_prefix_leaf_separatedB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -268,7 +269,7 @@ theorem covered_speed_gaussian_actual_prefix_leaf_separatedB
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
-    (separated : ThirtyThreeBSeparatedOnRestriction output)
+    (separated : ThirtyThreeBSeparatedOnRestrictionCore output)
     (n : ℕ) (more : n + 1 < (refinePlanB select (outputMolecule output.word leaf)).length)
     (selection : Finset
       (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.Atom)
@@ -307,12 +308,12 @@ node, on the support of the SAME prefix lift**: the clock gap of the leaf's two
 atoms and, at every atom of the leaf, the velocity gap of any two distinct
 incident edges. -/
 theorem covered_speed_gaussian_actual_prefix_leaf_gapsB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -321,7 +322,7 @@ theorem covered_speed_gaussian_actual_prefix_leaf_gapsB
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
-    (separated : ThirtyThreeBSeparatedOnRestriction output)
+    (separated : ThirtyThreeBSeparatedOnRestrictionCore output)
     (n : ℕ) (more : n + 1 < (refinePlanB select (outputMolecule output.word leaf)).length)
     (selection : Finset
       (actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.Atom)

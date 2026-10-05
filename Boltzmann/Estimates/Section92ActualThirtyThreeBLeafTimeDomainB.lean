@@ -2,6 +2,7 @@ import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
 import Boltzmann.Molecule.ActualPartialDeletionJointDomination
 import Boltzmann.Molecule.ComponentRestrictionTimeDomain
 import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The strict time domain (7.5) at the leaf of every `{33B}` node of the actual prefix
@@ -149,7 +150,7 @@ variable {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : �
 leaf in the strict time domain of the target layers gives, at every guarded
 prefix index, a prefix state in the strict time domain of the layers of the
 prefix remainder. -/
-theorem actual_build_prefix_time_domainB (output : Output constants input)
+theorem actual_build_prefix_time_domainB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (tau : PositiveLayerWidth)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence)
@@ -202,12 +203,12 @@ guarded prefix index, a prefix state in (7.5). The original clocks are in (7.5)
 because the original PLUS density does not vanish, and the actual deletion
 trace keeps (7.5). -/
 private theorem actual_prefix_original_time_domainB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (beta Bq : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
     (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
@@ -256,12 +257,12 @@ has its clocks in the strict time domain of the prefix remainder's layers, with
 the original width. The support is derived through this current's own zero and
 joint laws; it is not an added premise. -/
 theorem covered_speed_gaussian_actual_prefix_time_domainB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
@@ -301,12 +302,12 @@ vanish reads, through the fixed-output reader of the cut by any selection of
 the prefix remainder (in particular the selection of a `{33B}` node), a leaf
 state with its clocks in the strict time domain of the fixed output's layers. -/
 theorem covered_speed_gaussian_actual_prefix_leaf_time_domainB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
-    (choices : ChoicesB (outputCoSpineB output leaf select noTwo).2)
-    (orientations : OrientationsB (outputCoSpineB output leaf select noTwo).2)
+    (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+    (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-    (theta : AnglesB (outputCoSpineB output leaf select noTwo).2 d)
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d)
     (tau_same : input.tau = p.tau)
     (beta : ℝ) (betaPositive : 0 < beta) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)

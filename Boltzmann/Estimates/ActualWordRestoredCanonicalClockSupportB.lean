@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Section92ActualWordComponentFrameB
 import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original physical clock support in the actual restored extended word frame
@@ -41,7 +42,7 @@ has the original strict clock windows and genuine regular contact on the
 same restored target and actual extended frame. No support or window is
 assumed. -/
 theorem restored_masked_payload_actual_clock_supportB
-    (output : Output constants input) (leaf : Leaf output.word)
+    (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) (i : ℕ)
     (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
     (payload : Definition73AllEdgeRealAssociatedVariables d
@@ -50,7 +51,7 @@ theorem restored_masked_payload_actual_clock_supportB
       (output.word.target leaf.1).incidence) :
     let trace := output.word.trace leaf.1
     let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full
-    let test := (allEdgeCell output leaf).indicator
+    let test := (allEdgeCellCore output leaf).indicator
       ((chart.symm ⁻¹' input.support).indicator payload)
     Measurable test →
     restoredObservable trace schedule input.presentations epsilon test state ≠ 0 →
@@ -83,9 +84,9 @@ theorem restored_masked_payload_actual_clock_supportB
   rw [Set.indicator_of_mem inPrefix] at nonzero
   let original := prefixContactExpansion trace input.presentations epsilon state
   let z := chart.symm original
-  change (allEdgeCell output leaf).indicator
+  change (allEdgeCellCore output leaf).indicator
     ((chart.symm ⁻¹' input.support).indicator payload) original ≠ 0 at nonzero
-  have inCell : original ∈ allEdgeCell output leaf := by
+  have inCell : original ∈ allEdgeCellCore output leaf := by
     by_contra outside
     exact nonzero (Set.indicator_of_notMem outside _)
   rw [Set.indicator_of_mem inCell] at nonzero
