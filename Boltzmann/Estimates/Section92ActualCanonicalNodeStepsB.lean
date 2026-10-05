@@ -576,6 +576,24 @@ private theorem cut_reader_port_phase (target : MoleculeData) (wf : target.WellF
     state.1 (originalAffectedBondDiagonal_of_regularContact wf.linePathWellFormed selection
       dimension (ActualNativeFreeSpine.canonicalFamily wf) threshold state regular) _
 
+/-- Every nonempty edge of an actual cut output carries a parent velocity,
+so it is capped with the parent. -/
+theorem output_edge_capped (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (side : Bool) (dimension : ℕ) (epsilon cap : ℝ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence)
+    (regular : ∀ atom, state ∈ (canonicalFamily wf atom).definition73RegularContactStateSet epsilon)
+    (capped : ∀ edge, ‖(state.1 edge).2‖ ≤ cap)
+    (edge : (generalCutOutputData data wf selection side).incidence.Edge)
+    (notEmpty : (generalCutOutputData data wf selection side).incidence.edgeForm edge ≠
+      .emptyEnd) :
+    ‖((generalCutOutputState data wf selection side
+      (generalCutOriginalState wf.linePathWellFormed wf.parentAcyclic selection state)).1
+        edge).2‖ ≤ cap := by
+  obtain ⟨port, portEdge⟩ := ((generalCutOutputData data wf selection side).incidence.edge_ne_emptyEnd_iff_exists_port
+    (generalCutOutputData_wellFormed data wf selection side).linePathWellFormed edge).mp notEmpty
+  rw [← portEdge, cut_reader_port_phase data wf selection side dimension state epsilon regular port]
+  exact capped _
+
 /-- Every fixed end of an actual fixed output carries a parent velocity, so
 it is capped with the parent. -/
 theorem fixed_output_fixed_end_capped (data : MoleculeData) (wf : data.WellFormed)
@@ -592,10 +610,8 @@ theorem fixed_output_fixed_end_capped (data : MoleculeData) (wf : data.WellForme
       .emptyEnd := by
     rw [(RawIncidence.mem_fixedEndEdges _ edge).mp fixed]
     exact fun same => by cases same
-  obtain ⟨port, portEdge⟩ := ((generalCutOutputData data wf selection false).incidence.edge_ne_emptyEnd_iff_exists_port
-    (generalCutOutputData_wellFormed data wf selection false).linePathWellFormed edge).mp notEmpty
-  rw [← portEdge, cut_reader_port_phase data wf selection false dimension state epsilon regular port]
-  exact capped _
+  exact output_edge_capped data wf selection false dimension epsilon cap state regular capped
+    edge notEmpty
 
 /-- **The bottom energy through an actual cut, on the capped sector**: the
 free output's bottom energy exceeds the parent's by at most the energy of the
