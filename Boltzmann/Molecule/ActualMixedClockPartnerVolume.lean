@@ -49,6 +49,13 @@ private theorem volume_preserving_uncurry (A I : Type*) [Fintype A] [Fintype I] 
   simp_rw [Measure.pi_pi]
   exact (Fintype.prod_prod_type (fun i : A × I => volume (s i))).symm
 
+/-- The already proved finite Lebesgue coordinate uncurry map, exposed for
+the actual co-spine partner-volume consumer. -/
+theorem volume_preserving_finite_uncurry (A I : Type*) [Fintype A] [Fintype I] :
+    MeasurePreserving (fun f : A → I → ℝ => fun i : A × I => f i.1 i.2)
+      volume volume :=
+  volume_preserving_uncurry A I
+
 variable {data : MoleculeData} {wf : data.WellFormed} {tree : CutTree data wf}
 
 private theorem measurePreserving_clocks (selection : Selection tree) :
