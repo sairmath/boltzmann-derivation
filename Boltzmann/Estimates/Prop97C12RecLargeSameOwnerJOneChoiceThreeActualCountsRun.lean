@@ -5,6 +5,7 @@ import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
 import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
 import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
 import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
 import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 import Boltzmann.Molecule.ActualODeletionNoTwo
 
@@ -283,13 +284,19 @@ Open: Classical, Boltzmann.Molecule, Boltzmann.Molecule.RawIncidence,
 Consume the SAME supplied ledger selected/fiber, never call its selector again.
 The NATIVE localized-rank node is a registered dependency, not a claimed PASS.
 -/
-theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run
+/-- The same counts and run from the source facts they read, with no family membership. -/
+theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run_of_facts
     {parameters : MoleculeData.Definition320Parameters}
     {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
-    (member : QualifiedMember parameters family source)
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    (forests : ∀ layer, source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed layer)
     (input : QualifiedSourceInput source family d epsilon)
     (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
     (Y : Finset N.data.incidence.Atom)
     (originalD : source.molecule.data.incidence.SplittingData d)
     (epsilonRead : originalD.eps = epsilon) :
@@ -400,7 +407,7 @@ theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run
     originalCell physicalCell originalCtx J evidence apart J1 targetOne Component carrier
     selected fiber cardinal fiberFacts
   obtain ⟨owner, ownerInjective, ownerLines, _rankSum, ownerCap⟩ :=
-    c12_recLarge_same_owner_jOne_selected_positive_cluster_rank source N trace member one selected
+    c12_recLarge_same_owner_jOne_selected_positive_cluster_rank_of_facts source N trace one caps (forests one) selected
   refine ⟨owner, ownerInjective, ownerLines, ?_⟩
   intro positive native decode partSupport partCtx
   let Selected := {c : Component // c ∈ selected}
@@ -409,13 +416,13 @@ theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run
   have full : N.data.IsFull := trace.target_isFull input.full
   have regular : N.data.incidence.IsRegular := N.data.incidence.isRegular_of_isFull full
   have noTwo : N.data.incidence.NoTwoOvSegments :=
-    trace.noTwoOvSegments member.2.noTwoOvSegments
+    trace.noTwoOvSegments sourceNoTwo
   have currentEpsilon : currentD.eps = epsilon := epsilonRead
   have phase (c : Component) : (native c).incidence.SegmentConstant (partSupport c) := by
     have whole : (native c).incidence.SegmentConstant
         ((q1217ActualOutputState N.data N.wellFormed (carrier c) true d ∘
           trace.stateTransport) '' originalBase) :=
-      (actual_leaf_free_refinement_inputs parameters member input frame old (carrier c)).2.2.2.1
+      (actual_leaf_free_refinement_inputs_of_source_forests forests input frame old (carrier c)).2.2.2.1
     apply whole.mono
     rintro z ⟨parent, parentMember, rfl⟩
     obtain ⟨original, originalMember, rfl⟩ := parentMember.1
@@ -615,6 +622,130 @@ theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run
     rw [sameRegion] at runCuts
     exact runCuts
   · simpa only [runStart] using operation
+
+
+theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run
+    {parameters : MoleculeData.Definition320Parameters}
+    {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
+    (member : QualifiedMember parameters family source)
+    (input : QualifiedSourceInput source family d epsilon)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (Y : Finset N.data.incidence.Atom)
+    (originalD : source.molecule.data.incidence.SplittingData d)
+    (epsilonRead : originalD.eps = epsilon) :
+    let F := generalCutOutputData N.data N.wellFormed Y true
+    let frame := c12RecLargeFrameWord source d N trace
+    let old : Leaf frame := ⟨OperationTree.Branch.leaf, OperationTree.Branch.leaf⟩
+    let originalBase := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
+      input.full '' (input.support ∩ originalCell input frame old)
+    let nativeSupport : Set (Definition94Variables d F.incidence) :=
+      (q1217ActualOutputState N.data N.wellFormed Y true d ∘ trace.stateTransport) ''
+        originalBase
+    let currentD := q1218_actual_prefix_splittingData trace originalD
+    ∀ (actualT : F.incidence.proposition1217Tally)
+      (tree : OperationTree F.incidence (Definition94Variables d F.incidence))
+      (refined : tree.Branch),
+    let output := refined.run ⟨q1217TallyComponents actualT, nativeSupport⟩
+    let originalCell := (q1217ActualOutputState N.data N.wellFormed Y true d) ⁻¹'
+      output.restriction
+    let physicalCell := (trace.stateTransport '' originalBase) ∩ originalCell
+    let originalCtx : GoodnessContext d N.data.incidence :=
+      ⟨epsilon, physicalCell, N.data.links, N.data.layers⟩
+    ∀ J : Finset (N.data.incidence.Atom × N.data.incidence.Atom),
+      (∀ pr ∈ J, pr.1 ∈ Y ∧ pr.2 ∈ Y ∧
+        N.data.layers.atomLayer pr.1 = N.data.layers.atomLayer pr.2 ∧
+        N.data.incidence.PrimitivePair N.data.layers pr.1 pr.2 ∧
+        N.data.incidence.ActualUniformStrongPairPorts currentD originalCell pr.1 pr.2) →
+      (∀ pr ∈ J, ∀ pr' ∈ J, pr ≠ pr' → Disjoint (pairAtoms pr) (pairAtoms pr')) →
+    let J1 := J.filter (fun pr => (N.data.layers.atomLayer pr.1).val = one.val)
+    let targetOne := AtomLayer.cast trace.bounds_eq one
+    let Component := N.data.incidence.BondComponent (N.data.layers.atomsAt targetOne)
+    let carrier := fun c : Component =>
+      N.data.incidence.componentOfClass (N.data.layers.atomsAt targetOne) c
+    ∀ (selected : Finset Component)
+      (fiber : Component → Finset (N.data.incidence.Atom × N.data.incidence.Atom)),
+      J1.card = ∑ c ∈ selected, (fiber c).card →
+      (∀ c ∈ selected, (fiber c).Nonempty ∧ fiber c ⊆ J1 ∧
+        ∀ pr ∈ fiber c, pr.1 ∈ carrier c ∧ pr.2 ∈ carrier c) →
+    ∃ owner : Component → N.data.ExactLayerComponent targetOne,
+      Set.InjOn owner selected ∧
+      (∀ c ∈ selected, ∀ a ∈ carrier c,
+        ∀ line : N.data.ExactLayerLine targetOne,
+          N.data.incidence.AtomOnLine a line.val →
+          N.data.exactLayerComponentOfLine targetOne line = owner c) ∧
+      let positive := fun c : Component =>
+        (C12ChoiceTwo.positiveClusters source.molecule one).filter
+          (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster = owner c)
+      let native := fun c : Component => generalCutOutputData N.data N.wellFormed (carrier c) true
+      let decode := fun (c : Component) (a : (native c).incidence.Atom) =>
+        (generalCutOutputAtomEquiv N.data N.wellFormed (carrier c) true a).val
+      let partSupport := fun c : Component =>
+        (q1217ActualOutputState N.data N.wellFormed (carrier c) true d) '' physicalCell
+      let partCtx := fun c : Component =>
+        (⟨epsilon, partSupport c, (native c).links, (native c).layers⟩ :
+          GoodnessContext d (native c).incidence)
+      ∃ (T : (c : {c : Component // c ∈ selected}) →
+          (native c.val).incidence.proposition1217Tally)
+        (part : {c : Component // c ∈ selected} → N.data.incidence.proposition1217Run)
+        (run : N.data.incidence.proposition1217Run),
+        (∀ c : {c : Component // c ∈ selected},
+          (T c).start = Finset.univ ∧ (T c).thirtyThreeBCount = 0 ∧
+          (T c).fortyFourCount = 0 ∧ (T c).fourCount ≤ 1 ∧
+          (part c).start = Finset.univ ∧
+          (part c).remaining = Finset.univ \ carrier c.val ∧
+          (part c).steps = (T c).steps.map
+            (fun sa => (Finset.univ \ (carrier c.val \ sa.1.image (decode c.val)),
+              sa.2.image (decode c.val))) ∧
+          (part c).fourCount = (T c).fourCount ∧
+          (partCtx c.val).goodCount (q1217TallyComponents (T c)) ≤
+            originalCtx.goodCount ((part c).steps.map
+              (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) ∧
+          (fiber c.val).card ≤ (partCtx c.val).goodCount (q1217TallyComponents (T c)) +
+            2 * (1 + parameters.recollisionCap * (positive c.val).card)) ∧
+        run.start = Finset.univ ∧
+        run.remaining = Finset.univ \ selected.biUnion carrier ∧
+        run.fourCount = ∑ c : {c : Component // c ∈ selected}, (part c).fourCount ∧
+        run.fourCount ≤ selected.card ∧
+        (∀ sa ∈ run.steps, sa.2 ⊆ selected.biUnion carrier) ∧
+        (∀ sa ∈ run.steps,
+          ((CutComponent.remainderOf N.data.incidence sa.1).piece sa.2).IsTwo ∨
+          ((CutComponent.remainderOf N.data.incidence sa.1).piece sa.2).IsThree ∨
+          ((CutComponent.remainderOf N.data.incidence sa.1).piece sa.2).IsFour ∨
+          ((CutComponent.remainderOf N.data.incidence sa.1).piece sa.2).IsThirtyThreeA) ∧
+        (let program := OperationTree.ofCuts N.data.incidence
+           (Definition94Variables d N.data.incidence) (run.steps.map Prod.snd) 0
+         let branch := OperationTree.branchOfCuts N.data.incidence
+           (Definition94Variables d N.data.incidence) (run.steps.map Prod.snd) 0
+         let state : OperationTree.State N.data.incidence
+             (Definition94Variables d N.data.incidence) :=
+           ⟨CutMolecule.optional (CutComponent.remainderOf N.data.incidence Finset.univ),
+             physicalCell⟩
+         program.IsCuttingSequence ∧ program.subCases = 1 ∧ branch.Legal state ∧
+           branch.run state = ⟨run.steps.map
+             (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2) ++
+               CutMolecule.optional (CutComponent.remainderOf N.data.incidence run.remaining),
+             physicalCell⟩) ∧
+        (∑ c : {c : Component // c ∈ selected},
+          originalCtx.goodCount ((part c).steps.map
+            (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2))) ≤
+          originalCtx.goodCount (run.steps.map
+            (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) ∧
+        J1.card ≤ originalCtx.goodCount (run.steps.map
+          (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) +
+          2 * (selected.card + parameters.recollisionCap *
+            ∑ c ∈ selected, (positive c).card)
+ := by
+  have originalForests : ∀ layer, source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed layer := by
+    have bounded := member.1
+    cases family with
+    | regular => exact bounded.2.2.2.2.2.1.1
+    | error => exact bounded.1.2.2.2.2.2.2.1.1
+  exact c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run_of_facts
+    member.2.noTwoOvSegments originalForests input N trace one
+    (fun cluster => ((Boltzmann.HardSphere.Proposition97Blueprint.q97_bounded_member_layer_carrier
+      parameters family source member.1 one).2.2 cluster).2) Y originalD epsilonRead
 
 end Boltzmann.HardSphere.Proposition97Qualified
 

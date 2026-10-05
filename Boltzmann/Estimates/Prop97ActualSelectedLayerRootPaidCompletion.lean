@@ -771,5 +771,132 @@ theorem q97_actual_uniform_choice13_root_paid_completion
   exact ⟨suffix, T, chosenEnd, sameStart, chosenStart, sameSteps, four, upperCost, suffixCost,
     suffixShapes, classified, bad, good, paid, actual⟩
 
+
+/-- **The complement of any selected components of one layer**: one UP/DOWN
+tally from the complement, whose Four count is bounded by the components of
+the strict upper region and the full degree-4 components of the complement. -/
+theorem q97_actual_selected_layer_complement_tally
+    (N : LabeledMolecule) (full : N.data.IsFull) (noTwo : N.data.incidence.NoTwoOvSegments)
+    (layer : AtomLayer N.data.layers.bounds)
+    (selected : Finset (N.data.incidence.BondComponent (N.data.layers.atomsAt layer))) :
+    let C := (selected.image (N.data.incidence.componentOfClass (N.data.layers.atomsAt layer))).biUnion id
+    let S := Finset.univ \ C
+    let upper := Finset.univ.filter (fun a => layer.1 < (N.data.layers.atomLayer a).1)
+    ∃ suffix : N.data.incidence.proposition1217Tally,
+      suffix.start = S ∧
+      suffix.fourCount ≤ N.data.incidence.bondComponentNumber upper +
+        (Finset.univ.filter (fun c : N.data.incidence.BondComponent Finset.univ =>
+          (∀ a ∈ N.data.incidence.toyBondComponentAtoms Finset.univ c,
+            N.data.incidence.degreeIn Finset.univ a = 4) ∧
+          N.data.incidence.toyBondComponentAtoms Finset.univ c ⊆ S)).card ∧
+      (∀ sa ∈ suffix.steps, N.data.incidence.PieceIsTwo sa.1 sa.2 ∨
+        N.data.incidence.PieceIsThree sa.1 sa.2 ∨ N.data.incidence.PieceIsFour sa.1 sa.2 ∨
+          N.data.incidence.PieceIsThirtyThreeA sa.1 sa.2) := by
+  intro C S upper
+  have regular : N.data.incidence.IsRegular := N.data.incidence.isRegular_of_isFull full
+  obtain ⟨upperInside, noTop⟩ := rootPaid_upper_noTop N.data N.wellFormed full layer selected
+  have noBottom := rootPaid_lower_noBottom N.data N.wellFormed full layer selected
+  obtain ⟨_upSteps, _upFin, _upT, _downFin, _t, _f, _p, _downT, _P, _Q, _nativeT, suffix,
+    _upRun, _upEmpty, _upStart, _upRecorded, _downRun, _downEmpty, _downStart, _downFour,
+    _pStart, _pEnd, _pSteps, _qStart, _qSteps, _tStart, _tSteps, _tFour, _tNoB, _tNo44,
+    suffixStart, _suffixSteps, _suffixFour, _suffixNoB, _suffixNo44, suffixBudget, suffixShapes⟩ :=
+    q1215_actual_current_up_down_source_tally N.data N.wellFormed regular noTwo S upper upperInside
+      noTop noBottom
+  exact ⟨suffix, suffixStart, suffixBudget, suffixShapes⟩
+
+/-- **The same completion with the strict-upper component count kept.**  The
+suffix Four count is bounded by the components of the strict upper region and
+the full degree-4 components of the complement; no recollision total and no
+source budget is read, so the upper region can be paid by any ascent. -/
+theorem q97_actual_uniform_choice13_completion
+    (N : LabeledMolecule) (full : N.data.IsFull) (noTwo : N.data.incidence.NoTwoOvSegments)
+    (gamma : ℕ) (layer : AtomLayer N.data.layers.bounds) {d : ℕ}
+    (D : N.data.incidence.SplittingData d) (support : Set (Definition94Variables d N.data.incidence))
+    (family : Finset (N.data.incidence.Atom × N.data.incidence.Atom))
+    (result : ActualUniformOriginalChoice13Runs N.data (N.data.layers.atomsAt layer) D support family gamma)
+    (gain : InitialGainSet N.data) :
+    let chosen := actualNativePrimitivePortChoice13Run result
+    let C := (result.selected.image (N.data.incidence.componentOfClass (N.data.layers.atomsAt layer))).biUnion id
+    let S := Finset.univ \ C
+    let upper := Finset.univ.filter (fun a => layer.1 < (N.data.layers.atomLayer a).1)
+    let ctx : GoodnessContext d N.data.incidence := ⟨D.eps, support, N.data.links, N.data.layers⟩
+    ∃ (suffix T : N.data.incidence.proposition1217Tally),
+      chosen.remaining = S ∧ suffix.start = chosen.remaining ∧
+      T.start = Finset.univ ∧ T.steps = chosen.steps ++ suffix.steps ∧
+      T.fourCount = chosen.fourCount + suffix.fourCount ∧
+      suffix.fourCount ≤ N.data.incidence.bondComponentNumber upper +
+        (Finset.univ.filter (fun c : N.data.incidence.BondComponent Finset.univ =>
+          (∀ a ∈ N.data.incidence.toyBondComponentAtoms Finset.univ c,
+            N.data.incidence.degreeIn Finset.univ a = 4) ∧
+          N.data.incidence.toyBondComponentAtoms Finset.univ c ⊆ S)).card ∧
+      (∀ sa ∈ suffix.steps, N.data.incidence.PieceIsTwo sa.1 sa.2 ∨
+        N.data.incidence.PieceIsThree sa.1 sa.2 ∨ N.data.incidence.PieceIsFour sa.1 sa.2 ∨
+          N.data.incidence.PieceIsThirtyThreeA sa.1 sa.2) ∧
+      (∀ i X, (q1217TallyComponents T)[i]? = some X →
+        InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
+          InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
+            GoodnessContext.IsBad X) ∧
+      ctx.goodCount (chosen.steps.map (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) ≤
+        ctx.goodCount (q1217TallyComponents T) := by
+  intro chosen C S upper ctx
+  let data := N.data
+  have regular : data.incidence.IsRegular := data.incidence.isRegular_of_isFull full
+  have chosenRead := actual_native_primitive_port_choice13_run_program result
+  have chosenStart : chosen.start = Finset.univ := chosenRead.2.1
+  have chosenEnd : chosen.remaining = S := chosenRead.2.2.1.trans result.oneEnd
+  obtain ⟨upperInside, noTop⟩ := rootPaid_upper_noTop data N.wellFormed full layer result.selected
+  have noBottom := rootPaid_lower_noBottom data N.wellFormed full layer result.selected
+  obtain ⟨_upSteps, _upFin, _upT, _downFin, _t, _f, _p, _downT, _P, _Q, _nativeT, suffix,
+    _upRun, _upEmpty, _upStart, _upRecorded, _downRun, _downEmpty, _downStart, _downFour,
+    _pStart, _pEnd, _pSteps, _qStart, _qSteps, _tStart, _tSteps, _tFour, _tNoB, _tNo44,
+    suffixStart, _suffixSteps, _suffixFour, _suffixNoB, _suffixNo44, suffixBudget, suffixShapes⟩ :=
+    q1215_actual_current_up_down_source_tally data N.wellFormed regular noTwo S upper upperInside noTop noBottom
+  have sameStart : suffix.start = chosen.remaining := suffixStart.trans chosenEnd.symm
+  let completed := chosen.appendRun suffix.toproposition1217Run sameStart
+  let T : data.incidence.proposition1217Tally :=
+    { toproposition1217Run := completed
+      complete := (chosen.appendRun_remaining suffix.toproposition1217Run sameStart).trans suffix.complete }
+  have sameSteps : T.steps = chosen.steps ++ suffix.steps := rfl
+  have four : T.fourCount = chosen.fourCount + suffix.fourCount :=
+    chosen.appendRun_fourCount suffix.toproposition1217Run sameStart
+  have components : q1217TallyComponents T =
+      chosen.steps.map (fun sa => (CutComponent.remainderOf data.incidence sa.1).piece sa.2) ++
+        suffix.steps.map (fun sa => (CutComponent.remainderOf data.incidence sa.1).piece sa.2) := by
+    rw [q1217TallyComponents, sameSteps, List.map_append]
+  have prefixClassified : ∀ X ∈ chosen.steps.map
+      (fun sa => (CutComponent.remainderOf data.incidence sa.1).piece sa.2),
+      ∀ earlier : data.incidence.CutMolecule,
+        InitialGainGoodness.Component.IsGood gain ctx earlier X ∨
+          InitialGainGoodness.Component.IsNormal gain ctx earlier X ∨ GoodnessContext.IsBad X := by
+    intro X member earlier
+    obtain ⟨sa, recorded, rfl⟩ := List.mem_map.mp member
+    rcases chosenRead.1 with same | same
+    · have recordedOne : sa ∈ result.one.steps := same ▸ recorded
+      rcases actual_one_components_normal_or_good44 data N.wellFormed regular (data.layers.atomsAt layer)
+          D support family gamma result sa recordedOne with normal | good44
+      · exact classified_normal_shape gain ctx earlier _ normal
+      · exact Or.inl (InitialGainGoodness.Component.good_of_old gain ctx
+          (Or.inr (Or.inr (Or.inr (Or.inl good44)))))
+    · have recordedThree : sa ∈ result.three.steps := same ▸ recorded
+      exact classified_normal_shape gain ctx earlier _ (result.threeNormal sa recordedThree)
+  have classified : ∀ i X, (q1217TallyComponents T)[i]? = some X →
+      InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
+        InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
+          GoodnessContext.IsBad X := by
+    intro i X position
+    have member := List.mem_of_getElem? position
+    rw [components] at member
+    rcases List.mem_append.mp member with before | after
+    · exact prefixClassified X before _
+    · obtain ⟨sa, recorded, rfl⟩ := List.mem_map.mp after
+      exact classified_normal_shape gain ctx _ _
+        (normal_component_readback data N.wellFormed regular sa (suffixShapes sa recorded))
+  have good : ctx.goodCount (chosen.steps.map
+      (fun sa => (CutComponent.remainderOf data.incidence sa.1).piece sa.2)) ≤
+      ctx.goodCount (q1217TallyComponents T) := by
+    rw [components]
+    exact (Nat.le_add_right _ _).trans (section14_goodCount_append ctx _ _)
+  exact ⟨suffix, T, chosenEnd, sameStart, chosenStart, sameSteps, four, suffixBudget,
+    suffixShapes, classified, good⟩
 end
 end Boltzmann.HardSphere.Proposition97Qualified

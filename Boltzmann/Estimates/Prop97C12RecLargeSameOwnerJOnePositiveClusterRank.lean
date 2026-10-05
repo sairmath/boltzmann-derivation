@@ -162,11 +162,13 @@ private theorem jOne_current_owner_sum_eq_original_positive
 /-- Genuine bounded-family caps bound the same finite positive owner fiber.
 No positive cardinality or Gamma positivity is used. -/
 private theorem jOne_current_owner_sum_gamma_bound
-    {parameters : MoleculeData.Definition320Parameters} {family : Family}
+    {parameters : MoleculeData.Definition320Parameters}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
     (owner : N.data.ExactLayerComponent (AtomLayer.cast trace.bounds_eq one)) :
     let positive := (C12ChoiceTwo.positiveClusters source.molecule one).filter
       (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster = owner)
@@ -180,43 +182,38 @@ private theorem jOne_current_owner_sum_gamma_bound
   change (∑ cluster ∈ positive,
     source.molecule.data.exactLayerClusterRecollisionNumber
       source.molecule.wellFormed one cluster) ≤ _
-  have caps :=
-    (Boltzmann.HardSphere.Proposition97Blueprint.q97_bounded_member_layer_carrier
-      parameters family source member.1 one).2.2
   calc
     _ ≤ ∑ _cluster ∈ positive, (parameters.recollisionCap : ℤ) := by
       apply Finset.sum_le_sum
       intro cluster _
-      exact (caps cluster).2
+      exact caps cluster
     _ = (parameters.recollisionCap : ℤ) * (positive.card : ℤ) := by
       simp only [Finset.sum_const, nsmul_eq_mul, mul_comm]
 
 /-- Both actual source families supply ClauseC, and the arbitrary SAME
 prefix produces the target auxiliary forest without a new premise. -/
 private theorem jOne_same_trace_target_forest
-    {parameters : MoleculeData.Definition320Parameters} {family : Family}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
-    (one : AtomLayer source.molecule.data.layers.bounds) :
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (original : source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed one) :
     N.data.ExactLayerClusterGraphIsForest N.wellFormed
-      (AtomLayer.cast trace.bounds_eq one) := by
-  have original : source.molecule.data.ExactLayerClusterGraphIsForest
-      source.molecule.wellFormed one := by
-    have bounded := member.1
-    cases family with
-    | regular => exact bounded.2.2.2.2.2.1.1 one
-    | error => exact bounded.1.2.2.2.2.2.2.1.1 one
-  exact trace.exactLayerClusterGraphIsForest_target one original
+      (AtomLayer.cast trace.bounds_eq one) :=
+  trace.exactLayerClusterGraphIsForest_target one original
 
 /-- Ready to compose with the separate literal raw-carrier=cut-owner
 rank bridge. The stock local singleton-component decomposition is used. -/
 private theorem jOne_same_trace_cut_owner_positive_credit
-    {parameters : MoleculeData.Definition320Parameters} {family : Family}
+    {parameters : MoleculeData.Definition320Parameters}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
+    (originalForest : source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed one)
     (owner : N.data.ExactLayerComponent (AtomLayer.cast trace.bounds_eq one)) :
     let t := AtomLayer.cast trace.bounds_eq one
     let positive := (C12ChoiceTwo.positiveClusters source.molecule one).filter
@@ -232,12 +229,12 @@ private theorem jOne_same_trace_cut_owner_positive_credit
         (layerCutDefinition57ComponentEquiv N t owner) ≤
           (parameters.recollisionCap : ℤ) * (positive.card : ℤ) := by
   intro t positive
-  have forest := jOne_same_trace_target_forest source N trace member one
+  have forest := jOne_same_trace_target_forest source N trace one originalForest
   have localized := layerCut_componentRecollisionNumber_eq_originalClusterSum_of_forest
     N t forest owner
   have originalSum :=
     jOne_current_owner_sum_eq_original_positive source.molecule N trace one owner
-  have cap := jOne_current_owner_sum_gamma_bound source N trace member one owner
+  have cap := jOne_current_owner_sum_gamma_bound source N trace one caps owner
   refine ⟨localized.trans originalSum, ?_⟩
   calc
     _ = ∑ cluster ∈ N.data.exactLayerClustersInComponent t owner,
@@ -245,12 +242,17 @@ private theorem jOne_same_trace_cut_owner_positive_credit
     _ ≤ (parameters.recollisionCap : ℤ) * (positive.card : ℤ) := cap
 
 
-theorem c12_recLarge_same_owner_jOne_selected_positive_cluster_rank
-    {parameters : MoleculeData.Definition320Parameters} {family : Family}
+/-- The same rank from the source facts it reads: the cluster caps and forest of `one`. -/
+theorem c12_recLarge_same_owner_jOne_selected_positive_cluster_rank_of_facts
+    {parameters : MoleculeData.Definition320Parameters}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
-    (one : AtomLayer source.molecule.data.layers.bounds) :
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
+    (originalForest : source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed one) :
     let targetOne := AtomLayer.cast trace.bounds_eq one
     let Component := N.data.incidence.BondComponent (N.data.layers.atomsAt targetOne)
     let carrier := fun c : Component =>
@@ -286,13 +288,53 @@ theorem c12_recLarge_same_owner_jOne_selected_positive_cluster_rank
   · intro component _
     have rawRank := jOne_raw_component_recollision_eq_cut_owner N targetOne component
     have credit := jOne_same_trace_cut_owner_positive_credit
-      source N trace member one (owner component)
+      source N trace one caps originalForest (owner component)
     exact le_of_eq (rawRank.trans credit.1)
   · intro component _
     have rawRank := jOne_raw_component_recollision_eq_cut_owner N targetOne component
     have credit := jOne_same_trace_cut_owner_positive_credit
-      source N trace member one (owner component)
+      source N trace one caps originalForest (owner component)
     exact rawRank.le.trans credit.2
+
+
+theorem c12_recLarge_same_owner_jOne_selected_positive_cluster_rank
+    {parameters : MoleculeData.Definition320Parameters} {family : Family}
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (member : QualifiedMember parameters family source)
+    (one : AtomLayer source.molecule.data.layers.bounds) :
+    let targetOne := AtomLayer.cast trace.bounds_eq one
+    let Component := N.data.incidence.BondComponent (N.data.layers.atomsAt targetOne)
+    let carrier := fun c : Component =>
+      N.data.incidence.componentOfClass (N.data.layers.atomsAt targetOne) c
+    ∀ selected : Finset Component,
+    ∃ owner : Component → N.data.ExactLayerComponent targetOne,
+      Set.InjOn owner selected ∧
+      (∀ c ∈ selected, ∀ a ∈ carrier c,
+        ∀ line : N.data.ExactLayerLine targetOne,
+          N.data.incidence.AtomOnLine a line.val →
+          N.data.exactLayerComponentOfLine targetOne line = owner c) ∧
+      (∀ c ∈ selected,
+        let positive := (C12ChoiceTwo.positiveClusters source.molecule one).filter
+          (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster = owner c)
+        N.data.incidence.recollisionNumber N.wellFormed.bondOrientation (carrier c) ≤
+          ∑ cluster ∈ positive,
+            source.molecule.data.exactLayerClusterRecollisionNumber
+              source.molecule.wellFormed one cluster) ∧
+      (∀ c ∈ selected,
+        let positive := (C12ChoiceTwo.positiveClusters source.molecule one).filter
+          (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster = owner c)
+        N.data.incidence.recollisionNumber N.wellFormed.bondOrientation (carrier c) ≤
+          (parameters.recollisionCap : ℤ) * (positive.card : ℤ)) := by
+  have originalForest : source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed one := by
+    have bounded := member.1
+    cases family with
+    | regular => exact bounded.2.2.2.2.2.1.1 one
+    | error => exact bounded.1.2.2.2.2.2.2.1.1 one
+  exact c12_recLarge_same_owner_jOne_selected_positive_cluster_rank_of_facts source N trace one
+    (fun cluster => ((Boltzmann.HardSphere.Proposition97Blueprint.q97_bounded_member_layer_carrier
+      parameters family source member.1 one).2.2 cluster).2) originalForest
 
 end
 
