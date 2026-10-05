@@ -1289,17 +1289,17 @@ theorem actual_node_gaussian_inventory_at_costB
     (cap : ℝ)
     (capped : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
       ∀ edge, ‖(parent.1 edge).2‖ ≤ cap)
-    (S : Set (Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence))
-    (measurableS : MeasurableSet S)
-    (inS : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
-      parent ∈ S)
-    (M : ℝ) (mass : ∀ (selection : Finset R.data.incidence.Atom)
+    (M : ℝ) (thirtyThreeBMass : ∀ (selection : Finset R.data.incidence.Atom)
       (leaf : TwoSidedLeaf (generalCutOutputData R.data R.wf selection false)
         (generalCutOutputData_wellFormed R.data R.wf selection false)),
       node = ⟨selection, fun free next => .thirtyThreeB selection leaf free next⟩ →
-      ∀ free, ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
-          (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
-        leaf.stepKernel R.full dimension epsilon free S ≤ ENNReal.ofReal M)
+      ∃ S : Set (Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence),
+        MeasurableSet S ∧
+        (∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+          parent ∈ S) ∧
+        ∀ free, ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+            (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+          leaf.stepKernel R.full dimension epsilon free S ≤ ENNReal.ofReal M)
     (C : ℝ≥0∞) (previous : GaussianInventoryAtB current gamma G C)
     (readback : AfterActualNodeReadbackB R node next epsilon current after) :
     GaussianInventoryAtB after gamma G
@@ -1347,10 +1347,11 @@ theorem actual_node_gaussian_inventory_at_costB
     have remainderEq : R.peel _ = afterR :=
       (congrArg (fun n : PeelNodeB R.data R.wf => R.peel n.selection) nodeEq).symm.trans
         sameR.symm
+    obtain ⟨S, measurableS, inS, mass⟩ := thirtyThreeBMass selection leaf nodeEq
     have bound := thirtyThreeB_gaussian_inventory_at_costB R selection leaf next' head'
       epsilon gamma cap gammaPositive.le G (by simpa only [liftEq] using supported)
         (by simpa only [liftEq] using capped) S measurableS (by simpa only [liftEq] using inS)
-          (ENNReal.ofReal M) ENNReal.ofReal_ne_top (mass selection leaf nodeEq) C headInventory
+          (ENNReal.ofReal M) ENNReal.ofReal_ne_top mass C headInventory
     have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G _ bound
     simpa only [nodeGaussianCostB, dif_neg notKept, if_pos certificate] using transported
