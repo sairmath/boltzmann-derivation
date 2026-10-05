@@ -1,3 +1,6 @@
+import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadback
 import Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent
 import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
 import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
@@ -1586,6 +1589,288 @@ theorem canonical_kept_gaussian_inventory_step {d : ℕ}
     (ENNReal.mul_ne_top
       (ENNReal.mul_ne_top windowFinite (collisionLocalizationMass_ne_top gammaPositive))
       (ENNReal.mul_ne_top finiteD ENNReal.ofReal_ne_top)) bound
+
+-- The primitive test is the original current test on its OWN copied law.
+-- Its bound keeps the fixed free tuple's Gaussian and unpaid speed tail.
+private theorem canonical_copied_inventory_majorant {d : ℕ}
+    (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (freeTree : ActualProfileCutTree.CutTree (Free)
+      (generalCutOutputData_wellFormed data wf S true)) (next : CoSpine freeTree)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (support : ∀ parent, U parent ≠ 0 → ∀ atom, parent ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ parent, U parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) /
+      ENNReal.ofReal (nativeUnpaidSpeed
+        (.kept S (KeptStep.normalC (wf := wf) site kind shape geometry) freeTree next) d parent)) :
+    let test := (copiedChildSet data wf site full free).indicator
+      (fun child => U (recoverOriginalCutPair data wf S d (free, child)))
+    let B := (C / ENNReal.ofReal (nativeUnpaidSpeed next d free)) *
+      ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ (Free).incidence.bottomEndEdges,
+        ‖(free.1 edge).2‖ ^ 2))
+    B ≠ ⊤ ∧ ∀ child, test child ≤ B := by
+  intro test B
+  have tailPositive : 0 < nativeUnpaidSpeed next d free :=
+    zero_lt_one.trans_le (native_unpaid_speed_one next d free)
+  have finiteB : B ≠ ⊤ := ENNReal.mul_ne_top
+    (ENNReal.div_ne_top finiteC (ne_of_gt (ENNReal.ofReal_pos.mpr tailPositive)))
+      ENNReal.ofReal_ne_top
+  refine ⟨finiteB, ?_⟩
+  intro child
+  by_cases nonzero : test child ≠ 0
+  · have copied : child ∈ copiedChildSet data wf site full free := by
+      by_contra outside
+      exact nonzero (Set.indicator_of_notMem outside _)
+    have parentNonzero : U (recoverOriginalCutPair data wf S d (free, child)) ≠ 0 := by
+      intro parentZero
+      exact nonzero ((Set.indicator_of_mem copied _).trans parentZero)
+    let parent := recoverOriginalCutPair data wf S d (free, child)
+    have contacts := support parent parentNonzero
+    have freeRead := ActualNativeKeptFreeReadback.freeReader_recover_of_full
+      data wf S d full (free, child)
+    have factor := native_unpaid_speed_factor_kept_singleton data wf site
+      (KeptStep.normalC (wf := wf) site kind shape geometry) freeTree next d epsilon parent contacts
+    rw [freeRead] at factor
+    have tailLe : ENNReal.ofReal (nativeUnpaidSpeed next d free) ≤
+        ENNReal.ofReal (nativeUnpaidSpeed
+          (.kept S (KeptStep.normalC (wf := wf) site kind shape geometry) freeTree next) d parent) := by
+      rw [factor]
+      exact ENNReal.ofReal_le_ofReal (by
+        have normNonnegative := norm_nonneg
+          (((canonicalFamily wf site).incomingPhasePair parent.1).1.2 -
+            ((canonicalFamily wf site).incomingPhasePair parent.1).2.2)
+        nlinarith [tailPositive])
+    let atom := (ActualNormalCNativeSource.nativeSchedule data wf site).atomAt
+      (Fin.cast (fixed_one data wf site shape).symm (0 : Fin 1))
+    have split := copied_c_parent_gaussian_split data wf site full kind shape geometry
+      epsilon gamma atom free child copied contacts
+    dsimp only at split
+    have gaussianLe : ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ data.incidence.bottomEndEdges, ‖(parent.1 edge).2‖ ^ 2)) ≤
+        ENNReal.ofReal (Real.exp (-gamma *
+          ∑ edge ∈ (Free).incidence.bottomEndEdges, ‖(free.1 edge).2‖ ^ 2)) := by
+      rw [split]
+      exact ENNReal.ofReal_le_ofReal
+        ((mul_le_mul_of_nonneg_left (Real.exp_le_one_iff.mpr
+          (mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr gammaNonnegative) (sq_nonneg _)))
+            (Real.exp_nonneg _)).trans_eq (mul_one _))
+    have bound := (previous parent).trans
+      (ENNReal.div_le_div (mul_le_mul_right gaussianLe C) tailLe)
+    dsimp only [test]
+    rw [Set.indicator_of_mem copied]
+    exact bound.trans_eq (by
+      dsimp only [B]
+      rw [div_eq_mul_inv, div_eq_mul_inv]
+      ac_rfl)
+  · rw [not_ne_iff.mp nonzero]
+    exact bot_le
+
+private theorem scaled_nonnegative_event_integral {α : Type*} [MeasurableSpace α]
+    (mu : Measure α) (event : Set α) (test : α → ℝ≥0∞)
+    (finiteTest : ∀ state, test state ≠ ⊤) (c : ℝ) (cNonnegative : 0 ≤ c)
+    (integrable : Integrable (event.indicator (fun state => (test state).toReal)) mu) :
+    ENNReal.ofReal c * (∫⁻ state, event.indicator test state ∂mu) =
+      ENNReal.ofReal (c * ∫ state, event.indicator (fun state => (test state).toReal) state ∂mu) := by
+  have nonnegative : ∀ state,
+      0 ≤ event.indicator (fun state => (test state).toReal) state := by
+    intro state
+    by_cases member : state ∈ event
+    · simpa only [Set.indicator_of_mem member] using ENNReal.toReal_nonneg
+    · simp only [Set.indicator_of_notMem member, le_refl]
+  rw [ENNReal.ofReal_mul cNonnegative,
+    ofReal_integral_eq_lintegral_ofReal integrable (Filter.Eventually.of_forall nonnegative)]
+  congr 1
+  apply lintegral_congr
+  intro state
+  by_cases member : state ∈ event
+  · rw [Set.indicator_of_mem member, Set.indicator_of_mem member,
+      ENNReal.ofReal_toReal (finiteTest state)]
+  · rw [Set.indicator_of_notMem member, Set.indicator_of_notMem member, ENNReal.ofReal_zero]
+
+-- Original composite event on the actual normal-C OWN primitive. The
+-- Gaussian inventory is an actual-prefix IH; the full fold supplies it.
+private theorem canonical_kept_composite_inventory_step {d : ℕ}
+    (dimension : 2 ≤ d) (full : data.IsFull) (kind : data.incidence.atomKind site = .C)
+    (shape : (Fixed).incidence.PieceIsThree Finset.univ Finset.univ)
+    (geometry : ActualMixedNormalAngularPrefix.CGeometry data site)
+    (freeTree : ActualProfileCutTree.CutTree (Free)
+      (generalCutOutputData_wellFormed data wf S true)) (next : CoSpine freeTree)
+    (port : (Fixed).incidence.Port)
+    (form : (Fixed).incidence.edgeForm ((Fixed).incidence.portEdge port) = .nonemptyEnd .fixed)
+    (external : Option ((Free).incidence.Atom × (Free).incidence.Port))
+    (epsilon gamma : ℝ) (positive : 0 < epsilon) (gammaNonnegative : 0 ≤ gamma)
+    (tau : PositiveLayerWidth)
+    (small : epsilon ≤ Real.exp (-ActualCompositeWeakEventGain.thresholdCoefficient d tau))
+    (upsilon : ℝ) (upsilonRange : 0 < upsilon ∧ upsilon < 1 / 2)
+    (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (free : Definition73AllEdgeRealAssociatedVariables d (Free).incidence)
+    (Cx Cv : ℝ) (centers : (Fixed).incidence.Edge → Position d)
+    (U : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞)
+    (measurableU : Measurable U)
+    (measurableW : Measurable ((framePortEvent data wf site port external
+      (epsilon ^ upsilon) (epsilon ^ (1 - upsilon))).indicator U))
+    (support : ∀ parent, U parent ≠ 0 → ∀ atom, parent ∈
+      (canonicalFamily wf atom).definition73RegularContactStateSet epsilon)
+    (previous : ∀ parent, U parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) /
+      ENNReal.ofReal (nativeUnpaidSpeed
+        (.kept S (KeptStep.normalC (wf := wf) site kind shape geometry) freeTree next) d parent))
+    (clocks : ∀ free child, U (recoverOriginalCutPair data wf S d (free, child)) ≠ 0 →
+      child.2 ∈ definition73RealAssociatedTimeDomain (Fixed).layers tau)
+    (boxes : ∀ parent, U parent ≠ 0 →
+      let child := ActualNormalCFixedReadback.actualFixedReader data wf site parent
+      ∀ edge, ‖(child.1 edge).1 - centers edge‖ ≤ |Real.log epsilon| ^ Cx ∧
+        ‖(child.1 edge).2‖ ≤ |Real.log epsilon| ^ Cv) :
+    let P := max (((d : ℝ) + 1) * Cv + 1)
+      (max (max 1 (max ((d : ℝ) * Cv + 1) (2 * Cv + 1)) + 1)
+        (((d : ℝ) + 1) * max 0 Cv + Sum.elim (fun _ => 3) (fun _ => 2) geometry))
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) *
+      (∫⁻ parent, (framePortEvent data wf site port external
+        (epsilon ^ upsilon) (epsilon ^ (1 - upsilon))).indicator U parent
+        ∂(KeptStep.normalC (wf := wf) site kind shape geometry).kernel full d epsilon free) ≤
+      ENNReal.ofReal (epsilon ^ upsilon * |Real.log epsilon| ^ (P + 1)) *
+        ((C / ENNReal.ofReal (nativeUnpaidSpeed next d free)) *
+          ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ (Free).incidence.bottomEndEdges,
+            ‖(free.1 edge).2‖ ^ 2))) := by
+  intro P
+  let test := (copiedChildSet data wf site full free).indicator
+    (fun child => U (recoverOriginalCutPair data wf S d (free, child)))
+  let B := (C / ENNReal.ofReal (nativeUnpaidSpeed next d free)) *
+    ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ (Free).incidence.bottomEndEdges,
+      ‖(free.1 edge).2‖ ^ 2))
+  have amplitude := canonical_copied_inventory_majorant data wf site full kind shape
+    geometry freeTree next epsilon gamma gammaNonnegative C finiteC free U support previous
+  change B ≠ ⊤ ∧ ∀ child, test child ≤ B at amplitude
+  have phase := canonical_copied_phase_source data wf site (by omega : 0 < d) full kind shape
+    geometry epsilon positive tau centers (fun _ => |Real.log epsilon| ^ Cx)
+      (|Real.log epsilon| ^ Cv) U measurableU support clocks boxes free
+  let realTest := fun child => (test child).toReal
+  have measurableReal : Measurable realTest := phase.1.ennreal_toReal
+  have realBound : ∀ child, |realTest child| ≤ B.toReal := by
+    intro child
+    rw [abs_of_nonneg ENNReal.toReal_nonneg]
+    exact ENNReal.toReal_mono amplitude.1 (amplitude.2 child)
+  have finiteTest : ∀ child, test child ≠ ⊤ :=
+    fun child => ne_top_of_le_ne_top amplitude.1 (amplitude.2 child)
+  have realSupport : ∀ child, realTest child ≠ 0 →
+      child.2 ∈ definition73RealAssociatedTimeDomain (Fixed).layers tau ∧
+        ∀ edge, ‖(child.1 edge).1 - centers edge‖ ≤ |Real.log epsilon| ^ Cx ∧
+          ‖(child.1 edge).2‖ ≤ |Real.log epsilon| ^ Cv := by
+    intro child nonzero
+    have testNonzero : test child ≠ 0 := by
+      intro zeroTest
+      exact nonzero (by dsimp only [realTest]; rw [zeroTest, ENNReal.toReal_zero])
+    exact phase.2.1 child testNonzero
+  have factorNonnegative : 0 ≤ definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon :=
+    (zpow_pos positive _).le
+  have coefficientNonnegative : 0 ≤ epsilon ^ upsilon * |Real.log epsilon| ^ (P + 1) :=
+    mul_nonneg (Real.rpow_nonneg positive.le _) (Real.rpow_nonneg (abs_nonneg _) _)
+  cases geometry with
+  | inl first =>
+      let one := fixed_one data wf site shape
+      let atom := (ActualTopCFixedState.nativeSchedule data wf site).atomAt
+        (Fin.cast one.symm (0 : Fin 1))
+      let p := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+      let event : Set (Definition73AllEdgeRealAssociatedVariables d (Fixed).incidence) :=
+        {child | |child.2 atom - (external.map fun pair => free.2 pair.1).getD 0| ≤ epsilon ^ upsilon ∨
+          child ∈ OriginalWeakVelocityEvent.event atom (epsilon ^ upsilon) ∨
+          (∃ edge, edge ∈ (Fixed).incidence.edgesAtAtom atom ∧ edge ≠ p.topEdgeAtSlot 0 ∧
+            ‖(child.1 edge).1 - (external.map fun pair =>
+              (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0‖ ≤ epsilon ^ (1 - upsilon)) ∨
+          ∃ edge edge', edge ∈ (Fixed).incidence.edgesAtAtom atom ∧
+            edge' ∈ (Fixed).incidence.edgesAtAtom atom ∧ edge ≠ edge' ∧
+            ‖(child.1 edge).1 - (child.1 edge').1‖ ≤ epsilon ^ (1 - upsilon)}
+      let law := retainedFixedTopKernel (ActualTopCFixedState.nativeSchedule data wf site)
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedTop data wf site full free)
+      have facts := ActualFixedTopCCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_C_composite_event_log
+        dimension (ActualTopCFixedState.nativeSchedule data wf site)
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) one
+        (ActualTopCNativeGeometry.topShape data wf site full kind shape (canonicalFamily wf) atom)
+        (ActualTopCNativeGeometry.fixedShape data wf site full kind shape first.1 first.2
+          (canonicalFamily wf) atom) (fixed_kind data wf site kind atom) (Fixed).layers tau
+        positive small upsilon upsilonRange (copiedTop data wf site full free)
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0)
+        Cx Cv centers realTest measurableReal B.toReal ENNReal.toReal_nonneg realBound realSupport
+      change Integrable (event.indicator realTest) law ∧
+        |definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon *
+          ∫ child, event.indicator realTest child ∂law| ≤
+            epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1) at facts
+      have conversion := scaled_nonnegative_event_integral law event test finiteTest
+        (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) factorNonnegative facts.1
+      have primitive := top_head_primitive_lintegral_le data wf site full kind shape first.1 first.2
+        port form external epsilon (epsilon ^ upsilon) (epsilon ^ (1 - upsilon)) U measurableW free
+      change _ ≤ ∫⁻ child, event.indicator
+        (fun child => U (recoverOriginalCutPair data wf S d (free, child))) child ∂law at primitive
+      have masked := phase.2.2.1 event
+      calc
+        _ ≤ ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) *
+            (∫⁻ child, event.indicator test child ∂law) :=
+          (mul_le_mul_right primitive _).trans_eq (congrArg (fun z =>
+            ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) * z) masked)
+        _ = _ := conversion
+        _ ≤ ENNReal.ofReal (epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1)) :=
+          ENNReal.ofReal_le_ofReal ((le_abs_self _).trans facts.2)
+        _ = _ := by
+          have rearrange : epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1) =
+              (epsilon ^ upsilon * |Real.log epsilon| ^ (P + 1)) * B.toReal := by ring
+          rw [rearrange, ENNReal.ofReal_mul coefficientNonnegative,
+            ENNReal.ofReal_toReal amplitude.1]
+  | inr last =>
+      let one := fixed_one data wf site shape
+      let atom := (ActualNormalCNativeSource.nativeSchedule data wf site).atomAt
+        (Fin.cast one.symm (0 : Fin 1))
+      let p := nativePresentations data wf site full kind shape (canonicalFamily wf) atom
+      let event := ActualCompositeWeakEvent.event p (epsilon ^ upsilon) (epsilon ^ (1 - upsilon))
+        ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0)
+      let law := retainedFixedBottomKernel (ActualNormalCNativeSource.nativeSchedule data wf site)
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) epsilon
+        (copiedBottom data wf site full free)
+      have facts := ActualCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_composite_event_log
+        dimension (ActualNormalCNativeSource.nativeSchedule data wf site)
+        (generalCutOutputData_wellFormed data wf S false).linePathWellFormed
+        (nativePresentations data wf site full kind shape (canonicalFamily wf)) one
+        (bottomShape data wf site full kind shape (canonicalFamily wf) atom)
+        (fixedShape data wf site full kind shape last.1 last.2 (canonicalFamily wf) atom)
+        (fixed_kind data wf site kind atom) (Fixed).layers tau positive small upsilon upsilonRange
+        (copiedBottom data wf site full free) ((external.map fun pair => free.2 pair.1).getD 0)
+        ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0)
+        Cx Cv centers realTest measurableReal B.toReal ENNReal.toReal_nonneg realBound realSupport
+      change Integrable (event.indicator realTest) law ∧
+        |definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon *
+          ∫ child, event.indicator realTest child ∂law| ≤
+            epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1) at facts
+      have conversion := scaled_nonnegative_event_integral law event test finiteTest
+        (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) factorNonnegative facts.1
+      have primitive := bottom_head_primitive_lintegral_le data wf site full kind shape last.1 last.2
+        port form external epsilon (epsilon ^ upsilon) (epsilon ^ (1 - upsilon)) U measurableW free
+      change _ ≤ ∫⁻ child, event.indicator
+        (fun child => U (recoverOriginalCutPair data wf S d (free, child))) child ∂law at primitive
+      have masked := phase.2.2.1 event
+      calc
+        _ ≤ ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) *
+            (∫⁻ child, event.indicator test child ∂law) :=
+          (mul_le_mul_right primitive _).trans_eq (congrArg (fun z =>
+            ENNReal.ofReal (definition73AssociatedEpsilonFactor d (Fixed).incidence epsilon) * z) masked)
+        _ = _ := conversion
+        _ ≤ ENNReal.ofReal (epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1)) :=
+          ENNReal.ofReal_le_ofReal ((le_abs_self _).trans facts.2)
+        _ = _ := by
+          have rearrange : epsilon ^ upsilon * B.toReal * |Real.log epsilon| ^ (P + 1) =
+              (epsilon ^ upsilon * |Real.log epsilon| ^ (P + 1)) * B.toReal := by ring
+          rw [rearrange, ENNReal.ofReal_mul coefficientNonnegative,
+            ENNReal.ofReal_toReal amplitude.1]
 
 variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
   (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
@@ -3746,6 +4031,1606 @@ theorem normal_o_three_kept_gaussian_inventory_step
       exact ENNReal.ofReal_ne_top
     exact ENNReal.mul_ne_top
       (ENNReal.mul_ne_top windowFinite (collisionLocalizationMass_ne_top gammaPositive)) finiteC
+
+
+-- Actual unaffected kept component: the fixed source carries its exact
+-- missing bottom energy, including every empty bottom coordinate.
+theorem isolated_kept_gaussian_inventory_step
+    {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (unaffected : IsEmpty (RawIncidence.OvSegment.AffectedSegmentPorts.AffectedOriginalClass
+      R.wf.linePathWellFormed selection))
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection (.isolated selection unaffected) next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaPositive : 0 < gamma)
+    (C : ℝ≥0∞) (finiteC : C ≠ ⊤)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (previous : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma * ∑ edge ∈ R.data.incidence.bottomEndEdges,
+        ‖(parent.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (nativeUnpaidSpeed
+          (.kept selection (.isolated selection unaffected) next.1 next.2) dimension parent))
+    (scalar : ℝ≥0∞)
+    (free : Definition73AllEdgeRealAssociatedVariables dimension (R.peel selection).data.incidence) :
+    let B := generalCutOutputData R.data R.wf selection false
+    let edgeOf := fun edge : B.incidence.Edge =>
+      (MixedFixedRootComposition.unaffectedEdgeEquiv R.data R.wf selection unaffected).symm
+        (generalCutOutputEdgeEquiv R.data R.wf selection false edge).val
+    let mass := ∏ edge : B.incidence.BottomEnd,
+      (volume : Measure (Position dimension))
+        (Metric.closedBall (center (edgeOf edge.1)) (radius (edgeOf edge.1))) *
+          gaussianMass gamma dimension
+    let Cnext := ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      B.incidence epsilon) * (C * mass)
+    let value := (current.afterKept R selection (.isolated selection unaffected) next epsilon).lift
+      (fun _ original => G original) scalar free
+    value ≤ (Cnext * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ (R.peel selection).data.incidence.bottomEndEdges, ‖(free.1 edge).2‖ ^ 2))) /
+        ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free) ∧ Cnext ≠ ⊤ ∧ value ≠ ⊤ := by
+  intro B edgeOf mass Cnext value
+  let U := fun parent => current.lift (fun _ original => G original) scalar parent
+  let recover := fun child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence =>
+    recoverOriginalCutPair R.data R.wf selection dimension (free, child)
+  let tail := ENNReal.ofReal (nativeUnpaidSpeed next.2 dimension free)
+  let freeGaussian := ENNReal.ofReal (Real.exp (-gamma *
+    ∑ edge ∈ (R.peel selection).data.incidence.bottomEndEdges, ‖(free.1 edge).2‖ ^ 2))
+  let D := (C * freeGaussian) / tail
+  have measurableU : Measurable U :=
+    (measurableCurrent (fun _ original => G original)
+      (measurableG.comp measurable_snd)).comp (measurable_const.prodMk measurable_id)
+  have tailPositive : 0 < nativeUnpaidSpeed next.2 dimension free :=
+    zero_lt_one.trans_le (native_unpaid_speed_one next.2 dimension free)
+  have finiteD : D ≠ ⊤ := ENNReal.div_ne_top
+    (ENNReal.mul_ne_top finiteC ENNReal.ofReal_ne_top)
+      (ENNReal.ofReal_ne_zero_iff.mpr tailPositive)
+  have reads (child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence) :=
+    isolated_output_readback R.data R.wf selection unaffected dimension (free, child)
+  have fixedRead (child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence) :
+      generalCutOutputState R.data R.wf selection false
+        (generalCutOriginalState R.wf.linePathWellFormed R.wf.parentAcyclic selection
+          (recover child)) = child := congrArg Prod.snd (reads child)
+  have freeRead (child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence) :
+      ActualNativeKeptFreeReadback.freeReader R.data R.wf selection dimension (recover child) = free :=
+    ActualNativeKeptFreeReadback.freeReader_recover_of_full R.data R.wf selection dimension
+      R.full (free, child)
+  have childBox (child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence)
+      (nonzero : U (recover child) ≠ 0) :
+      child ∈ ActualFreeSpatialBoxDescent.edgePositionBox B.incidence
+        (center ∘ edgeOf) (radius ∘ edgeOf) := by
+    have bound := isolated_fixed_position_box R.data R.wf selection unaffected dimension
+      center radius (recover child) (boxed scalar _ nonzero)
+    rw [fixedRead child] at bound
+    exact bound
+  have density (child : Definition73AllEdgeRealAssociatedVariables dimension B.incidence) :
+      U (recover child) ≤ D * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ B.incidence.bottomEndEdges, ‖(child.1 edge).2‖ ^ 2)) := by
+    by_cases nonzero : U (recover child) = 0
+    · rw [nonzero]
+      exact bot_le
+    · have contact := supported scalar (recover child) nonzero
+      have inventory := Section92ActualCanonicalPrefixJoint.native_unpaid_speed_after_kept_le
+        R.data R.wf selection (.isolated selection unaffected) next.1 next.2
+          dimension epsilon (recover child) contact
+      rw [freeRead child] at inventory
+      have energy := Section92ActualOriginalPrefixBottomEnergy.actual_isolated_bottom_energy_add
+        R.data R.wf selection unaffected dimension (recover child)
+      rw [freeRead child, fixedRead child] at energy
+      have gaussianSplit : ENNReal.ofReal (Real.exp (-gamma *
+          ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖((recover child).1 edge).2‖ ^ 2)) =
+          freeGaussian * ENNReal.ofReal (Real.exp (-gamma *
+            ∑ edge ∈ B.incidence.bottomEndEdges, ‖(child.1 edge).2‖ ^ 2)) := by
+        rw [energy, mul_add, Real.exp_add, ENNReal.ofReal_mul (Real.exp_nonneg _)]
+        rfl
+      calc
+        _ ≤ (C * ENNReal.ofReal (Real.exp (-gamma *
+            ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖((recover child).1 edge).2‖ ^ 2))) /
+              ENNReal.ofReal (nativeUnpaidSpeed
+                (.kept selection (.isolated selection unaffected) next.1 next.2)
+                  dimension (recover child)) := previous scalar (recover child)
+        _ ≤ (C * ENNReal.ofReal (Real.exp (-gamma *
+            ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖((recover child).1 edge).2‖ ^ 2))) / tail :=
+          ENNReal.div_le_div_left (ENNReal.ofReal_le_ofReal inventory) _
+        _ = _ := by
+          rw [gaussianSplit]
+          simp only [D, div_eq_mul_inv]
+          ac_rfl
+  have normalized := original_source_box_gaussian_bound B
+    (generalCutOutputData_wellFormed R.data R.wf selection false) epsilon gamma gammaPositive
+      D finiteD (center ∘ edgeOf) (radius ∘ edgeOf) (fun child => U (recover child))
+        childBox density
+  have pullback : value = ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+      B.incidence epsilon) * (∫⁻ child, U (recover child) ∂actualSource B
+        (generalCutOutputData_wellFormed R.data R.wf selection false) dimension epsilon) := by
+    change ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension B.incidence epsilon) *
+      (∫⁻ parent, U parent ∂(.isolated selection unaffected : KeptStep R.data R.wf selection).kernel
+        R.full dimension epsilon free) = _
+    rw [KeptStep.kernel, lintegral_recoveredStepKernel R.data R.wf selection R.full dimension
+      (isolatedKernel B (generalCutOutputData_wellFormed R.data R.wf selection false)
+        dimension epsilon) free measurableU]
+    rfl
+  have finiteMass : mass ≠ ⊤ := by
+    apply ENNReal.prod_ne_top
+    intro edge _
+    exact ENNReal.mul_ne_top (isCompact_closedBall _ _).measure_lt_top.ne
+      (gaussianMass_ne_top gammaPositive dimension)
+  refine ⟨?_, ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+    (ENNReal.mul_ne_top finiteC finiteMass), ?_⟩
+  · rw [pullback]
+    refine normalized.1.trans_eq ?_
+    simp only [D, Cnext, mass, freeGaussian, tail, div_eq_mul_inv]
+    ac_rfl
+  · rw [pullback]
+    exact normalized.2
+
+-- Private helpers for the actualPrefix fold; no standalone rate interface.
+private def GaussianInventory {target : MoleculeData} {dimension : ℕ}
+    {R : FreeRemainder target} {spine : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R spine) (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞) : Prop :=
+  ∃ C : ℝ≥0∞, C ≠ ⊤ ∧ ∀ scalar state,
+    current.lift (fun _ original => G original) scalar state ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2))) /
+          ENNReal.ofReal (nativeUnpaidSpeed spine.2 dimension state)
+
+private theorem gaussian_inventory_reindex {target : MoleculeData} {dimension : ℕ}
+    {R : FreeRemainder target} {spine spine' : CoSpineOn R.data R.wf}
+    (same : spine = spine') (current : CPSAt dimension R spine) (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (inventory : GaussianInventory current gamma G) :
+    GaussianInventory (current.reindexSpine same) gamma G := by
+  cases same
+  exact inventory
+
+private theorem gaussian_inventory_undo_cast {target : MoleculeData} {dimension : ℕ}
+    {R' R : FreeRemainder target} (same : R' = R) (spine' : CoSpineOn R'.data R'.wf)
+    (current : CPSAt dimension R (Eq.mp (congrArg
+      (fun R : FreeRemainder target => CoSpineOn R.data R.wf) same) spine')) (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (inventory : GaussianInventory current gamma G) :
+    GaussianInventory (current.undoRemainderCast same spine') gamma G := by
+  cases same
+  exact inventory
+
+private theorem kept_gaussian_inventory_finite {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (positiveDimension : 0 < dimension) (epsilon gamma : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (a b : R.data.incidence.Atom → ℝ)
+    (clock : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent.2 atom ∈ Set.Ioo (a atom) (b atom))
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (previous : GaussianInventory current gamma G) :
+    GaussianInventory (current.afterKept R selection step next epsilon) gamma G := by
+  rcases previous with ⟨C, finiteC, previous⟩
+  cases step with
+  | normalThree deletion shape =>
+      let coefficient := volume (Set.Ioo (a deletion.site.atom) (b deletion.site.atom)) *
+        collisionLocalizationMass gamma dimension * C
+      have estimate := normal_o_three_kept_gaussian_inventory_step R deletion shape next current
+        positiveDimension epsilon gamma (a deletion.site.atom) (b deletion.site.atom)
+          positive gammaPositive C finiteC G measurableG measurableCurrent supported previous
+            (fun scalar parent nonzero => clock scalar parent nonzero deletion.site.atom)
+      refine ⟨coefficient, (estimate 0 (0, 0)).2.1, ?_⟩
+      intro scalar state
+      exact (estimate scalar state).1
+  | normalC site kind shape geometry =>
+      let coefficient := volume (Set.Ioo (a site) (b site)) *
+        collisionLocalizationMass gamma dimension * C
+      have estimate := normal_c_kept_gaussian_inventory_step R site kind shape geometry next current
+        positiveDimension epsilon gamma (a site) (b site) positive gammaPositive C finiteC G
+          measurableG measurableCurrent supported previous
+            (fun scalar parent nonzero => clock scalar parent nonzero site)
+      refine ⟨coefficient, (estimate 0 (0, 0)).2.1, ?_⟩
+      intro scalar state
+      exact (estimate scalar state).1
+  | sameSideTwo deletion shape sameSide =>
+      refine ⟨C, finiteC, ?_⟩
+      intro scalar state
+      exact (two_kept_gaussian_inventory_step R _ (.sameSideTwo deletion shape sameSide)
+        (by trivial) next current epsilon gamma gammaPositive.le C finiteC G supported previous
+          scalar state).1
+  | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed =>
+      refine ⟨C, finiteC, ?_⟩
+      intro scalar state
+      exact (two_kept_gaussian_inventory_step R _
+        (.mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed)
+          (by trivial) next current epsilon gamma gammaPositive.le C finiteC G supported previous
+            scalar state).1
+  | twoC site kind shape side sideShape =>
+      refine ⟨C, finiteC, ?_⟩
+      intro scalar state
+      exact (two_kept_gaussian_inventory_step R _ (.twoC site kind shape side sideShape)
+        (by trivial) next current epsilon gamma gammaPositive.le C finiteC G supported previous
+          scalar state).1
+  | isolated selection unaffected =>
+      let B := generalCutOutputData R.data R.wf selection false
+      let edgeOf := fun edge : B.incidence.Edge =>
+        (MixedFixedRootComposition.unaffectedEdgeEquiv R.data R.wf selection unaffected).symm
+          (generalCutOutputEdgeEquiv R.data R.wf selection false edge).val
+      let mass := ∏ edge : B.incidence.BottomEnd,
+        (volume : Measure (Position dimension))
+          (Metric.closedBall (center (edgeOf edge.1)) (radius (edgeOf edge.1))) *
+            gaussianMass gamma dimension
+      let coefficient := ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        B.incidence epsilon) * (C * mass)
+      have estimate := isolated_kept_gaussian_inventory_step R selection unaffected next current
+        epsilon gamma gammaPositive C finiteC G measurableG measurableCurrent center radius
+          supported boxed previous
+      refine ⟨coefficient, (estimate 0 (0, 0)).2.1, ?_⟩
+      intro scalar state
+      exact (estimate scalar state).1
+
+private theorem selected_o_gaussian_inventory_finite {target child : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (deletion : ODeletion R.data child)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase deletion.site.atom)).data
+      (R.peel (Finset.univ.erase deletion.site.atom)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase deletion.site.atom) next.1 (.leaf _ _),
+        .normalSelect deletion shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ site, parent ∈ (canonicalFamily R.wf site).definition73RegularContactStateSet epsilon)
+    (previous : GaussianInventory current gamma G) :
+    GaussianInventory (current.afterSelectedO R deletion shape next epsilon) gamma G := by
+  rcases previous with ⟨C, finiteC, previous⟩
+  exact ⟨C, finiteC, selected_o_gaussian_inventory_step R deletion shape next current
+    epsilon gamma gammaNonnegative C G supported previous⟩
+
+private theorem selected_c_gaussian_inventory_finite {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (site : R.data.incidence.Atom)
+    (kind : R.data.incidence.atomKind site = .C)
+    (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+      false).incidence.PieceIsThree Finset.univ Finset.univ)
+    (next : CoSpineOn (R.peel (Finset.univ.erase site)).data
+      (R.peel (Finset.univ.erase site)).wf)
+    (current : CPSAt dimension R
+      ⟨.cut (Finset.univ.erase site) next.1 (.leaf _ _),
+        .collisionSelect R.wf site kind shape next.1 next.2⟩)
+    (epsilon gamma : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (previous : GaussianInventory current gamma G) :
+    GaussianInventory (current.afterSelectedC R site kind shape next epsilon) gamma G := by
+  rcases previous with ⟨C, finiteC, previous⟩
+  exact ⟨C, finiteC, selected_c_gaussian_inventory_step R site kind shape next current
+    epsilon gamma gammaNonnegative C G supported previous⟩
+
+private theorem actual_prefix_zero_gaussian_inventory
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d) (beta Bq gamma : ℝ)
+    (nonnegative : 0 ≤ beta) (gammaUpper : gamma ≤ beta / 10)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) :
+    let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest 0 (Or.inr rfl)
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    GaussianInventory packet.1 gamma G := by
+  intro packet G
+  refine ⟨ENNReal.ofReal (source.gain.factor d p.epsilon *
+    (Bq + 1) ^ source.molecule.data.incidence.lineCount), ENNReal.ofReal_ne_top, ?_⟩
+  intro scalar state
+  change G state ≤ _
+  exact (actual_restored_initial_gaussian_inventory p hd two f0 finite output leaf no33B
+    choices orientations schedule theta beta Bq gamma nonnegative gammaUpper alpha Cv
+      q ell before highest state).1
+
+-- Numeric consumption of the original chosen-operation readback.
+-- This stays private to the actualPrefix fold; no new factory is defined.
+private theorem gaussian_inventory_transport {target : MoleculeData} {dimension : ℕ}
+    {R R' : FreeRemainder target} {spine : CoSpineOn R.data R.wf}
+    {spine' : CoSpineOn R'.data R'.wf}
+    {current : CPSAt dimension R spine} {current' : CPSAt dimension R' spine'}
+    (sameR : R = R') (sameSpine : HEq spine spine') (sameCurrent : HEq current current')
+    (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (inventory : GaussianInventory current gamma G) :
+    GaussianInventory current' gamma G := by
+  cases sameR
+  have sameSpine' : spine = spine' := eq_of_heq sameSpine
+  cases sameSpine'
+  have sameCurrent' : current = current' := eq_of_heq sameCurrent
+  cases sameCurrent'
+  exact inventory
+
+private theorem node_spine_readback
+    {target : MoleculeData} (R : FreeRemainder target)
+    (node' node : PeelNode R.data R.wf) (sameNode : node' = node)
+    (next' : CoSpineOn (R.peel node'.selection).data (R.peel node'.selection).wf)
+    (next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (sameNext : HEq next' next) :
+    HEq (⟨.cut node'.selection next'.1 (.leaf _ _), node'.node next'.1 next'.2⟩ :
+      CoSpineOn R.data R.wf)
+      (⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩ :
+        CoSpineOn R.data R.wf) := by
+  cases sameNode
+  have nextEq : next' = next := eq_of_heq sameNext
+  cases nextEq
+  exact HEq.rfl
+
+private theorem same_head_lift
+    {target : MoleculeData} {dimension : ℕ} {R : FreeRemainder target}
+    {spine' spine : CoSpineOn R.data R.wf}
+    (head' : CPSAt dimension R spine') (head : CPSAt dimension R spine)
+    (sameSpine : HEq spine' spine) (sameHead : HEq head' head) :
+    head'.lift = head.lift := by
+  have spineEq : spine' = spine := eq_of_heq sameSpine
+  cases spineEq
+  have headEq : head' = head := eq_of_heq sameHead
+  cases headEq
+  rfl
+
+private theorem actual_node_gaussian_inventory_finite
+    {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (node : PeelNode R.data R.wf)
+    (next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩)
+    {afterR : FreeRemainder target} {afterSpine : CoSpineOn afterR.data afterR.wf}
+    (after : CPSAt dimension afterR afterSpine)
+    (sameR : afterR = R.peel node.selection) (sameNext : HEq next afterSpine)
+    (positiveDimension : 0 < dimension) (epsilon gamma : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (a b : R.data.incidence.Atom → ℝ)
+    (clock : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent.2 atom ∈ Set.Ioo (a atom) (b atom))
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (previous : GaussianInventory current gamma G)
+    (readback : Section92ActualOriginalPrefixTransitionReadback.AfterActualNodeReadback
+      R node next epsilon current after) : GaussianInventory after gamma G := by
+  classical
+  unfold Section92ActualOriginalPrefixTransitionReadback.AfterActualNodeReadback at readback
+  rcases readback with kept | selectedO | selectedC
+  · rcases kept with ⟨certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let selection := Classical.choose certificate
+    let step : KeptStep R.data R.wf selection :=
+      Classical.choose (Classical.choose_spec certificate)
+    change node = PeelNode.ofKept selection step at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headMeasurable : head'.JointMeasurable := by
+      intro F measurableF
+      change Measurable (fun state : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+        head'.lift F state.1 state.2)
+      rw [liftEq]
+      exact measurableCurrent F measurableF
+    have headSupported : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon := by
+      simpa only [liftEq] using supported
+    have headClock : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state.2 atom ∈ Set.Ioo (a atom) (b atom) := by
+      simpa only [liftEq] using clock
+    have headBox : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+      simpa only [liftEq] using boxed
+    have headInventory : GaussianInventory head' gamma G :=
+      gaussian_inventory_transport rfl spineRead.symm headRead.symm gamma G previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have inventory := kept_gaussian_inventory_finite R selection step next' head'
+      positiveDimension epsilon gamma positive gammaPositive G measurableG headMeasurable
+        headSupported a b headClock center radius headBox headInventory
+    exact gaussian_inventory_transport remainderEq (nextRead.trans sameNext) afterRead.symm gamma G inventory
+  · rcases selectedO with
+      ⟨notKept, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let child := Classical.choose certificate
+    let deletion : ODeletion R.data child :=
+      Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase deletion.site.atom,
+      fun free tail => .normalSelect deletion shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headMeasurable : head'.JointMeasurable := by
+      intro F measurableF
+      change Measurable (fun state : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+        head'.lift F state.1 state.2)
+      rw [liftEq]
+      exact measurableCurrent F measurableF
+    have headSupported : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon := by
+      simpa only [liftEq] using supported
+    have headClock : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state.2 atom ∈ Set.Ioo (a atom) (b atom) := by
+      simpa only [liftEq] using clock
+    have headBox : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+      simpa only [liftEq] using boxed
+    have headInventory : GaussianInventory head' gamma G :=
+      gaussian_inventory_transport rfl spineRead.symm headRead.symm gamma G previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have inventory := selected_o_gaussian_inventory_finite R deletion shape next' head'
+      epsilon gamma gammaPositive.le G headSupported headInventory
+    exact gaussian_inventory_transport remainderEq (nextRead.trans sameNext) afterRead.symm gamma G inventory
+  · rcases selectedC with
+      ⟨notKept, notSelectedO, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let site := Classical.choose certificate
+    let kind : R.data.incidence.atomKind site = .C :=
+      Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase site,
+      fun free tail => .collisionSelect R.wf site kind shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headMeasurable : head'.JointMeasurable := by
+      intro F measurableF
+      change Measurable (fun state : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+        head'.lift F state.1 state.2)
+      rw [liftEq]
+      exact measurableCurrent F measurableF
+    have headSupported : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon := by
+      simpa only [liftEq] using supported
+    have headClock : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        ∀ atom, state.2 atom ∈ Set.Ioo (a atom) (b atom) := by
+      simpa only [liftEq] using clock
+    have headBox : ∀ scalar state,
+        head'.lift (fun _ original => G original) scalar state ≠ 0 →
+        state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+      simpa only [liftEq] using boxed
+    have headInventory : GaussianInventory head' gamma G :=
+      gaussian_inventory_transport rfl spineRead.symm headRead.symm gamma G previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have inventory := selected_c_gaussian_inventory_finite R site kind shape next' head'
+      epsilon gamma gammaPositive.le G headSupported headInventory
+    exact gaussian_inventory_transport remainderEq (nextRead.trans sameNext) afterRead.symm gamma G inventory
+
+
+
+-- This source fragment consumes the unique same-choice NATIVE readback.
+-- It is not compiled or installed until its fixed INPUT arrives.
+
+-- A numerical inventory of THIS current, with a specified scalar cost.
+-- The full actual-prefix consumer below produces the cost from the
+-- original chosen operations before choices, theta and state are read.
+private def GaussianInventoryAt {target : MoleculeData} {dimension : ℕ}
+    {R : FreeRemainder target} {spine : CoSpineOn R.data R.wf}
+    (current : CPSAt dimension R spine) (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (C : ℝ≥0∞) : Prop :=
+  C ≠ ⊤ ∧ ∀ scalar state,
+    current.lift (fun _ original => G original) scalar state ≤
+      (C * ENNReal.ofReal (Real.exp (-gamma *
+        ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2))) /
+          ENNReal.ofReal (nativeUnpaidSpeed spine.2 dimension state)
+
+private theorem gaussian_inventory_at_reindex {target : MoleculeData} {dimension : ℕ}
+    {R : FreeRemainder target} {spine spine' : CoSpineOn R.data R.wf}
+    (same : spine = spine') (current : CPSAt dimension R spine) (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (C : ℝ≥0∞) (inventory : GaussianInventoryAt current gamma G C) :
+    GaussianInventoryAt (current.reindexSpine same) gamma G C := by
+  cases same
+  exact inventory
+
+private def keptGaussianCost {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection) (epsilon gamma : ℝ)
+    (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) : ℝ≥0∞ :=
+  match step with
+  | .normalThree deletion _ =>
+      volume (Set.Ioo (a deletion.site.atom) (b deletion.site.atom)) *
+        collisionLocalizationMass gamma dimension
+  | .normalC site _ _ _ =>
+      volume (Set.Ioo (a site) (b site)) * collisionLocalizationMass gamma dimension
+  | .sameSideTwo _ _ _ => 1
+  | .mixedTwo _ _ _ _ _ _ _ _ => 1
+  | .twoC _ _ _ _ _ => 1
+  | .isolated selected unaffected =>
+      let B := generalCutOutputData R.data R.wf selected false
+      let edgeOf := fun edge : B.incidence.Edge =>
+        (MixedFixedRootComposition.unaffectedEdgeEquiv R.data R.wf selected unaffected).symm
+          (generalCutOutputEdgeEquiv R.data R.wf selected false edge).val
+      ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension B.incidence epsilon) *
+        ∏ edge : B.incidence.BottomEnd,
+          (volume : Measure (Position dimension))
+            (Metric.closedBall (center (edgeOf edge.1)) (radius (edgeOf edge.1))) *
+              gaussianMass gamma dimension
+
+private theorem keptGaussianCost_ne_top {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection) (epsilon gamma : ℝ)
+    (gammaPositive : 0 < gamma) (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) :
+    keptGaussianCost R selection step epsilon gamma a b center radius ≠ ⊤ := by
+  cases step with
+  | normalThree deletion shape =>
+      exact ENNReal.mul_ne_top (by rw [Real.volume_Ioo]; exact ENNReal.ofReal_ne_top)
+        (collisionLocalizationMass_ne_top gammaPositive)
+  | normalC site kind shape geometry =>
+      exact ENNReal.mul_ne_top (by rw [Real.volume_Ioo]; exact ENNReal.ofReal_ne_top)
+        (collisionLocalizationMass_ne_top gammaPositive)
+  | sameSideTwo deletion shape sameSide => exact ENNReal.one_ne_top
+  | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed =>
+      exact ENNReal.one_ne_top
+  | twoC site kind shape side sideShape => exact ENNReal.one_ne_top
+  | isolated selected unaffected =>
+      apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+      apply ENNReal.prod_ne_top
+      intro edge _
+      exact ENNReal.mul_ne_top (isCompact_closedBall _ _).measure_lt_top.ne
+        (gaussianMass_ne_top gammaPositive dimension)
+
+private theorem kept_gaussian_inventory_at_cost {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection)
+    (next : CoSpineOn (R.peel selection).data (R.peel selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .kept selection step next.1 next.2⟩)
+    (positiveDimension : 0 < dimension) (epsilon gamma : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (a b : R.data.incidence.Atom → ℝ)
+    (clock : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent.2 atom ∈ Set.Ioo (a atom) (b atom))
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAt current gamma G C) :
+    GaussianInventoryAt (current.afterKept R selection step next epsilon) gamma G
+      (keptGaussianCost R selection step epsilon gamma a b center radius * C) := by
+  have finiteCost := keptGaussianCost_ne_top R selection step epsilon gamma gammaPositive
+    a b center radius
+  refine ⟨ENNReal.mul_ne_top finiteCost previous.1, ?_⟩
+  intro scalar state
+  cases step with
+  | normalThree deletion shape =>
+      exact (normal_o_three_kept_gaussian_inventory_step R deletion shape next current
+        positiveDimension epsilon gamma (a deletion.site.atom) (b deletion.site.atom)
+          positive gammaPositive C previous.1 G measurableG measurableCurrent supported previous.2
+            (fun scalar parent nonzero => clock scalar parent nonzero deletion.site.atom)
+              scalar state).1
+  | normalC site kind shape geometry =>
+      exact (normal_c_kept_gaussian_inventory_step R site kind shape geometry next current
+        positiveDimension epsilon gamma (a site) (b site) positive gammaPositive C previous.1 G
+          measurableG measurableCurrent supported previous.2
+            (fun scalar parent nonzero => clock scalar parent nonzero site) scalar state).1
+  | sameSideTwo deletion shape sameSide =>
+      simpa only [keptGaussianCost, one_mul] using
+        (two_kept_gaussian_inventory_step R _ (.sameSideTwo deletion shape sameSide)
+          (by trivial) next current epsilon gamma gammaPositive.le C previous.1 G supported
+            previous.2 scalar state).1
+  | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed =>
+      simpa only [keptGaussianCost, one_mul] using
+        (two_kept_gaussian_inventory_step R _
+          (.mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed)
+            (by trivial) next current epsilon gamma gammaPositive.le C previous.1 G supported
+              previous.2 scalar state).1
+  | twoC site kind shape side sideShape =>
+      simpa only [keptGaussianCost, one_mul] using
+        (two_kept_gaussian_inventory_step R _ (.twoC site kind shape side sideShape)
+          (by trivial) next current epsilon gamma gammaPositive.le C previous.1 G supported
+            previous.2 scalar state).1
+  | isolated selected unaffected =>
+      refine (isolated_kept_gaussian_inventory_step R selection unaffected next current
+        epsilon gamma gammaPositive C previous.1 G measurableG measurableCurrent center radius
+          supported boxed previous.2 scalar state).1.trans_eq ?_
+      dsimp only [keptGaussianCost]
+      simp only [div_eq_mul_inv]
+      ac_rfl
+
+
+private def nodeGaussianCost {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (node : PeelNode R.data R.wf) (epsilon gamma : ℝ)
+    (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) : ℝ≥0∞ :=
+  if kept : ∃ (selection : Finset R.data.incidence.Atom)
+      (step : KeptStep R.data R.wf selection), node = PeelNode.ofKept selection step then
+    keptGaussianCost R (Classical.choose kept) (Classical.choose (Classical.choose_spec kept))
+      epsilon gamma a b center radius
+  else 1
+
+private theorem nodeGaussianCost_ne_top {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (node : PeelNode R.data R.wf) (epsilon gamma : ℝ)
+    (gammaPositive : 0 < gamma) (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) :
+    nodeGaussianCost R node epsilon gamma a b center radius ≠ ⊤ := by
+  unfold nodeGaussianCost
+  split_ifs with kept
+  · exact keptGaussianCost_ne_top R _ _ epsilon gamma gammaPositive a b center radius
+  · exact ENNReal.one_ne_top
+
+private theorem keptGaussianCost_center_eq {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (selection : Finset R.data.incidence.Atom)
+    (step : KeptStep R.data R.wf selection) (epsilon gamma : ℝ)
+    (a b : R.data.incidence.Atom → ℝ)
+    (center center' : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) :
+    keptGaussianCost R selection step epsilon gamma a b center radius =
+      keptGaussianCost R selection step epsilon gamma a b center' radius := by
+  cases step with
+  | normalThree deletion shape => rfl
+  | normalC site kind shape geometry => rfl
+  | sameSideTwo deletion shape sameSide => rfl
+  | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed => rfl
+  | twoC site kind shape side sideShape => rfl
+  | isolated selected unaffected =>
+      simp only [keptGaussianCost]
+      simp_rw [Measure.addHaar_closedBall_center]
+
+private theorem nodeGaussianCost_center_eq {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (node : PeelNode R.data R.wf) (epsilon gamma : ℝ)
+    (a b : R.data.incidence.Atom → ℝ)
+    (center center' : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) :
+    nodeGaussianCost R node epsilon gamma a b center radius =
+      nodeGaussianCost R node epsilon gamma a b center' radius := by
+  unfold nodeGaussianCost
+  split_ifs with kept
+  · exact keptGaussianCost_center_eq R _ _ epsilon gamma a b center center' radius
+  · rfl
+
+private theorem gaussian_inventory_at_transport {target : MoleculeData} {dimension : ℕ}
+    {R R' : FreeRemainder target} {spine : CoSpineOn R.data R.wf}
+    {spine' : CoSpineOn R'.data R'.wf}
+    {current : CPSAt dimension R spine} {current' : CPSAt dimension R' spine'}
+    (sameR : R = R') (sameSpine : HEq spine spine') (same : HEq current current')
+    (gamma : ℝ)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (C : ℝ≥0∞) (inventory : GaussianInventoryAt current gamma G C) :
+    GaussianInventoryAt current' gamma G C := by
+  cases sameR
+  cases (eq_of_heq sameSpine)
+  cases (eq_of_heq same)
+  exact inventory
+
+private theorem actual_node_gaussian_inventory_at_cost
+    {target : MoleculeData} {dimension : ℕ}
+    (R : FreeRemainder target) (node : PeelNode R.data R.wf)
+    (next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (current : CPSAt dimension R
+      ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩)
+    {afterR : FreeRemainder target} {afterSpine : CoSpineOn afterR.data afterR.wf}
+    (after : CPSAt dimension afterR afterSpine)
+    (sameR : afterR = R.peel node.selection) (sameNext : HEq next afterSpine)
+    (positiveDimension : 0 < dimension) (epsilon gamma : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (a b : R.data.incidence.Atom → ℝ)
+    (clock : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent.2 atom ∈ Set.Ioo (a atom) (b atom))
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAt current gamma G C)
+    (readback : Section92ActualOriginalPrefixTransitionReadback.AfterActualNodeReadback
+      R node next epsilon current after) :
+    GaussianInventoryAt after gamma G
+      (nodeGaussianCost R node epsilon gamma a b center radius * C) := by
+  classical
+  unfold Section92ActualOriginalPrefixTransitionReadback.AfterActualNodeReadback at readback
+  rcases readback with kept | selectedO | selectedC
+  · rcases kept with ⟨certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let selection := Classical.choose certificate
+    let step : KeptStep R.data R.wf selection :=
+      Classical.choose (Classical.choose_spec certificate)
+    change node = PeelNode.ofKept selection step at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headMeasurable : head'.JointMeasurable := by
+      intro F measurableF
+      change Measurable (fun state : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+        head'.lift F state.1 state.2)
+      rw [liftEq]
+      exact measurableCurrent F measurableF
+    have headInventory : GaussianInventoryAt head' gamma G C :=
+      gaussian_inventory_at_transport rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have bound := kept_gaussian_inventory_at_cost R selection step next' head'
+      positiveDimension epsilon gamma positive gammaPositive G measurableG headMeasurable
+        (by simpa only [liftEq] using supported) a b (by simpa only [liftEq] using clock)
+          center radius (by simpa only [liftEq] using boxed) C headInventory
+    have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G _ bound
+    simpa only [nodeGaussianCost, dif_pos certificate, selection, step] using transported
+  · rcases selectedO with
+      ⟨notKept, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let child := Classical.choose certificate
+    let deletion : ODeletion R.data child := Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase deletion.site.atom,
+      fun free tail => .normalSelect deletion shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headInventory : GaussianInventoryAt head' gamma G C :=
+      gaussian_inventory_at_transport rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have bound : GaussianInventoryAt (head'.afterSelectedO R deletion shape next' epsilon)
+        gamma G C := by
+      refine ⟨previous.1, ?_⟩
+      exact selected_o_gaussian_inventory_step R deletion shape next' head' epsilon gamma
+        gammaPositive.le C G (by simpa only [liftEq] using supported) headInventory.2
+    have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G C bound
+    simpa only [nodeGaussianCost, dif_neg notKept, one_mul] using transported
+  · rcases selectedC with
+      ⟨notKept, notSelectedO, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let site := Classical.choose certificate
+    let kind : R.data.incidence.atomKind site = .C := Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase site,
+      fun free tail => .collisionSelect R.wf site kind shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readback R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_lift head' current spineRead headRead
+    have headInventory : GaussianInventoryAt head' gamma G C :=
+      gaussian_inventory_at_transport rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNode R.data R.wf => R.peel n.selection) nodeEq).symm.trans sameR.symm
+    have bound : GaussianInventoryAt (head'.afterSelectedC R site kind shape next' epsilon)
+        gamma G C := by
+      refine ⟨previous.1, ?_⟩
+      exact selected_c_gaussian_inventory_step R site kind shape next' head' epsilon gamma
+        gammaPositive.le C G (by simpa only [liftEq] using supported) headInventory.2
+    have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G C bound
+    simpa only [nodeGaussianCost, dif_neg notKept, one_mul] using transported
+
+
+private def actualPrefixGaussianStepCost
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) : ℝ≥0∞ :=
+  if more : n + 1 < (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length then
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    let node := Classical.choose (actual_build_prefix_head output leaf no33B n more)
+    let a := fun atom : R.data.incidence.Atom =>
+      (((source.molecule.data.layers.atomLayer
+        ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) - 1) *
+          (input.tau.1 : ℝ)
+    let b := fun atom : R.data.incidence.Atom =>
+      ((source.molecule.data.layers.atomLayer
+        ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) *
+          (input.tau.1 : ℝ)
+    let center := fun edge : R.data.incidence.Edge => latticePosition (alpha
+      (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+        (source.molecule.data.incidence.lineOfEdge
+          (actualPrefixSourceEdge p output leaf no33B n edge))))
+    let radius := fun edge : R.data.incidence.Edge =>
+      ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+        source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+          (source.molecule.data.incidence.lineOfEdge
+            (actualPrefixSourceEdge p output leaf no33B n edge))
+    nodeGaussianCost R node p.epsilon gamma a b center radius
+  else 1
+
+private theorem actualPrefixGaussianStepCost_ne_top
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (gamma : ℝ) (gammaPositive : 0 < gamma)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) (n : ℕ) :
+    actualPrefixGaussianStepCost p output leaf no33B gamma alpha Cv n ≠ ⊤ := by
+  unfold actualPrefixGaussianStepCost
+  split_ifs with more
+  · exact nodeGaussianCost_ne_top _ _ _ _ gammaPositive _ _ _ _
+  · exact ENNReal.one_ne_top
+
+private def actualPrefixGaussianCost
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) : ℝ≥0∞ :=
+  ENNReal.ofReal (source.gain.factor d p.epsilon *
+    (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
+      ∏ j ∈ Finset.range n, actualPrefixGaussianStepCost p output leaf no33B gamma alpha Cv j
+
+private theorem actualPrefixGaussianCost_ne_top
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma : ℝ) (gammaPositive : 0 < gamma)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) (n : ℕ) :
+    actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n ≠ ⊤ := by
+  apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+  apply ENNReal.prod_ne_top
+  intro j _
+  exact actualPrefixGaussianStepCost_ne_top p output leaf no33B gamma gammaPositive alpha Cv j
+
+private theorem actualPrefixGaussianCost_succ
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma : ℝ) (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) :
+    actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv (n + 1) =
+      actualPrefixGaussianStepCost p output leaf no33B gamma alpha Cv n *
+        actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n := by
+  simp only [actualPrefixGaussianCost, Finset.prod_range_succ]
+  ac_rfl
+
+
+private theorem actualPrefixGaussianStepCost_alpha_eq
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (gamma : ℝ)
+    (alpha alpha' : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) :
+    actualPrefixGaussianStepCost p output leaf no33B gamma alpha Cv n =
+      actualPrefixGaussianStepCost p output leaf no33B gamma alpha' Cv n := by
+  unfold actualPrefixGaussianStepCost
+  split_ifs with more
+  · exact nodeGaussianCost_center_eq _ _ _ _ _ _ _ _ _
+  · rfl
+
+private theorem actualPrefixGaussianCost_alpha_eq
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma : ℝ)
+    (alpha alpha' : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ) :
+    actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n =
+      actualPrefixGaussianCost p output leaf no33B Bq gamma alpha' Cv n := by
+  unfold actualPrefixGaussianCost
+  apply congrArg (fun value : ℝ≥0∞ =>
+    ENNReal.ofReal (source.gain.factor d p.epsilon *
+      (Bq + 1) ^ source.molecule.data.incidence.lineCount) * value)
+  apply Finset.prod_congr rfl
+  intro j _
+  exact actualPrefixGaussianStepCost_alpha_eq p output leaf no33B gamma alpha alpha' Cv j
+
+private theorem gaussian_inventory_actual_prefix_cost
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ)
+    (guard : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n guard
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    GaussianInventoryAt packet.1 gamma G
+      (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n) := by
+  intro packet G
+  let Q := coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices
+    orientations schedule theta beta
+  let originalSupport := fun original nonzero =>
+    covered_weighted_graph_restored_nonzero_regular p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta q ell before highest original nonzero
+  let actualRun := actualPrefix p output leaf no33B choices theta Q originalSupport
+  change GaussianInventoryAt (actualRun n guard).1 gamma G
+    (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n)
+  have allPrefixes : ∀ n bound, GaussianInventoryAt (actualRun n bound).1 gamma G
+      (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n) := by
+    intro index
+    induction index with
+    | zero =>
+        intro bound
+        refine ⟨actualPrefixGaussianCost_ne_top p output leaf no33B Bq gamma
+          gammaPositive alpha Cv 0, ?_⟩
+        intro scalar state
+        change G state ≤ _
+        have initial := (actual_restored_initial_gaussian_inventory p hd two f0 finite output
+          leaf no33B choices orientations schedule theta beta Bq gamma betaPositive.le
+            gammaUpper alpha Cv q ell before highest state).1
+        rw [(actual_build_prefix_zero output leaf no33B).2 d state] at initial
+        simpa only [actualPrefixGaussianCost, Finset.range_zero, Finset.prod_empty, mul_one,
+          G] using initial
+    | succ index previousInventory =>
+        intro bound
+        have more : index + 1 <
+            (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+              (outputMolecule output.word leaf)).length := bound.resolve_right (by omega)
+        let previous := actualRun index (Or.inl (by omega))
+        let R := actualBuildPrefixFreeRemainder output leaf no33B index
+        let exposed := actual_build_prefix_head output leaf no33B index more
+        let node := Classical.choose exposed
+        let remainder := Classical.choose_spec exposed
+        let sameR := Classical.choose remainder
+        let facts := Classical.choose_spec remainder
+        let next : CoSpineOn (R.peel node.selection).data (R.peel node.selection).wf :=
+          Eq.mp (congrArg (fun R : FreeRemainder (output.word.target leaf.1) =>
+            CoSpineOn R.data R.wf) sameR)
+              (actualBuildPrefixSpine output leaf no33B (index + 1))
+        let head := previous.1.reindexSpine facts.2.1
+        have nodeRead := Section92ActualOriginalPrefixTransitionReadback.actual_prefix_step_readback
+          p output leaf no33B choices theta Q originalSupport index more
+        change ActualPrefixNodeCases R.data R.wf node ∧
+          HEq next (actualBuildPrefixSpine output leaf no33B (index + 1)) ∧
+          HEq head previous.1 ∧ _ ∧
+          Section92ActualOriginalPrefixTransitionReadback.AfterActualNodeReadback
+            R node next p.epsilon head (actualRun (index + 1) (Or.inl more)).1 at nodeRead
+        have liftEq : head.lift = previous.1.lift := by
+          funext F scalar state
+          exact CPSAt.reindexSpine_lift facts.2.1 previous.1 F scalar state
+        have measurableG : Measurable G :=
+          (covered_speed_gaussian_same_lift_joint p hd two f0 finite output leaf no33B
+            choices orientations schedule theta tau_same beta betaPositive q ell before highest
+              T horizon Bq BqNonnegative solutionBound alpha Cv index previous.1.lift
+                previous.2.joint).1
+        have measurableHead : head.JointMeasurable := by
+          intro F measurableF
+          change Measurable (fun state : ℝ≥0∞ ×
+              Definition73AllEdgeRealAssociatedVariables d R.data.incidence =>
+            head.lift F state.1 state.2)
+          rw [liftEq]
+          exact previous.2.joint_measurable F measurableF
+        have sourceSupport : ∀ scalar state,
+            head.lift (fun _ original => G original) scalar state ≠ 0 →
+            (∀ atom, state ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet
+              p.epsilon) ∧
+            ∀ atom, state.2 atom ∈ Set.Ioo
+              ((((source.molecule.data.layers.atomLayer
+                ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) - 1) *
+                  (input.tau.1 : ℝ))
+              (((source.molecule.data.layers.atomLayer
+                ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) *
+                  (input.tau.1 : ℝ)) := by
+          intro scalar state nonzero
+          rw [liftEq] at nonzero
+          exact covered_speed_gaussian_actual_prefix_source_support p hd two f0 finite output
+            leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell
+              before highest T horizon Bq BqNonnegative solutionBound alpha Cv index
+                (Or.inl (by omega)) (fun _ _ => 1) scalar state
+                  (by simpa only [mul_one, previous, actualRun, Q, originalSupport, G,
+                    coveredWeightedActualPrefix] using nonzero)
+        let a := fun atom : R.data.incidence.Atom =>
+          (((source.molecule.data.layers.atomLayer
+            ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) - 1) *
+              (input.tau.1 : ℝ)
+        let b := fun atom : R.data.incidence.Atom =>
+          ((source.molecule.data.layers.atomLayer
+            ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) *
+              (input.tau.1 : ℝ)
+        let center := fun edge : R.data.incidence.Edge => latticePosition (alpha
+          (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+            (source.molecule.data.incidence.lineOfEdge
+              (actualPrefixSourceEdge p output leaf no33B index edge))))
+        let radius := fun edge : R.data.incidence.Edge =>
+          ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+            source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+              (source.molecule.data.incidence.lineOfEdge
+                (actualPrefixSourceEdge p output leaf no33B index edge))
+        have boxed : ∀ scalar state,
+            head.lift (fun _ original => G original) scalar state ≠ 0 →
+            state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+          intro scalar state nonzero
+          rw [liftEq] at nonzero
+          exact covered_speed_gaussian_actual_prefix_position_box p hd two f0 finite output
+            leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell
+              before highest T horizon Bq BqNonnegative solutionBound alpha Cv index
+                (Or.inl (by omega)) (fun _ _ => 1) scalar state
+                  (by simpa only [mul_one, previous, actualRun, Q, originalSupport, G,
+                    coveredWeightedActualPrefix] using nonzero)
+        have headInventory : GaussianInventoryAt head gamma G
+            (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv index) :=
+          gaussian_inventory_at_reindex facts.2.1 previous.1 gamma G
+            (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv index)
+              (previousInventory (Or.inl (by omega)))
+        have folded := actual_node_gaussian_inventory_at_cost R node next head
+          (actualRun (index + 1) (Or.inl more)).1 sameR nodeRead.2.1
+            (by omega) p.epsilon gamma p.epsilon_positive gammaPositive G measurableG measurableHead
+              (fun scalar state nonzero => (sourceSupport scalar state nonzero).1)
+              a b (fun scalar state nonzero => (sourceSupport scalar state nonzero).2)
+              center radius boxed
+              (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv index)
+                headInventory nodeRead.2.2.2.2
+        rw [actualPrefixGaussianCost_succ]
+        simpa only [actualPrefixGaussianStepCost, dif_pos more, R, exposed, node,
+          a, b, center, radius] using folded
+  exact allPrefixes n guard
+
+private theorem gaussian_inventory_actual_prefix_finite
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (n : ℕ)
+    (guard : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0) :
+    let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n guard
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    GaussianInventory packet.1 gamma G := by
+  intro packet G
+  let cost := actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n
+  have produced := gaussian_inventory_actual_prefix_cost p hd two f0 finite output leaf no33B
+    choices orientations schedule theta tau_same beta betaPositive gamma gammaPositive
+      gammaUpper q ell before highest T horizon Bq BqNonnegative solutionBound alpha Cv n guard
+  exact ⟨cost, produced.1, produced.2⟩
+
+
+-- This consumes the same actualPrefix finite inventory, once its unique
+-- chosen-operation INPUT is fixed. It is a sector integral, not a uniform
+-- whole-Q estimate: original high tails and lattice summation remain.
+theorem covered_speed_gaussian_actual_word_sector_finite
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B
+      choices orientations schedule theta beta Bq alpha Cv
+    unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf) d p.epsilon
+      theta (fun obs => G obs.2) ≠ ⊤ := by
+  intro G
+  let n := (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+    (outputMolecule output.word leaf)).length - 1
+  have guard : n < (MixedFixedRootComposition.Blocks.refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0 := by dsimp only [n]; omega
+  let R := actualBuildPrefixFreeRemainder output leaf no33B n
+  let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+    orientations schedule theta beta q ell before highest n guard
+  obtain ⟨C, finiteC, inventory⟩ := gaussian_inventory_actual_prefix_finite p hd two f0 finite
+    output leaf no33B choices orientations schedule theta tau_same beta betaPositive gamma
+      gammaPositive gammaUpper q ell before highest T horizon Bq BqNonnegative
+        solutionBound alpha Cv n guard
+  let U := fun state => packet.1.lift (fun _ original => G original) 1 state
+  let center := fun edge : R.data.incidence.Edge => latticePosition (alpha
+    (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+      (source.molecule.data.incidence.lineOfEdge
+        (actualPrefixSourceEdge p output leaf no33B n edge))))
+  let radius := fun edge : R.data.incidence.Edge =>
+    ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+      source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+        (source.molecule.data.incidence.lineOfEdge
+          (actualPrefixSourceEdge p output leaf no33B n edge))
+  have boxed : ∀ state, U state ≠ 0 →
+      state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+    intro state nonzero
+    exact covered_speed_gaussian_actual_prefix_position_box p hd two f0 finite output
+      leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell before
+        highest T horizon Bq BqNonnegative solutionBound alpha Cv n guard (fun _ _ => 1)
+          1 state (by simpa only [mul_one] using nonzero)
+  have density : ∀ state, U state ≤ C * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2)) := by
+    intro state
+    have inverse : (ENNReal.ofReal
+        (nativeUnpaidSpeed (actualBuildPrefixSpine output leaf no33B n).2 d state))⁻¹ ≤ 1 :=
+      ENNReal.inv_le_one.mpr (by
+        simpa only [ENNReal.ofReal_one] using ENNReal.ofReal_le_ofReal
+          (native_unpaid_speed_one (actualBuildPrefixSpine output leaf no33B n).2 d state))
+    refine (inventory 1 state).trans ?_
+    rw [div_eq_mul_inv]
+    exact (mul_le_mul_right inverse _).trans_eq (mul_one _)
+  have integralFinite := (original_source_box_gaussian_bound R.data R.wf p.epsilon gamma
+    gammaPositive C finiteC center radius U boxed density).2
+  have terminal := covered_speed_gaussian_actual_terminal_integral p hd two f0 finite
+    output leaf no33B choices orientations schedule theta beta Bq q ell before highest
+      alpha Cv (fun _ _ => 1)
+  have final : unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf)
+      d p.epsilon theta (fun obs => G obs.2 * 1) ≠ ⊤ := by
+    rw [terminal]
+    simpa only [mul_one, U] using integralFinite
+  simpa only [mul_one] using final
+
+/-- The real same-current C-three event consumes the finite inventory
+produced by the actualPrefix fold. Its original gain/links alternatives
+remain, and the Gaussian and unpaid tail remain at the original free
+value. The two original source families supply the logarithmic box. -/
+theorem covered_speed_gaussian_actual_c_three_primitive_event_gain
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (i : ℕ)
+    (X : (output.word.target leaf.1).incidence.CutComponent)
+    (site : (output.word.target leaf.1).incidence.Atom)
+    (lookup : (outputMolecule output.word leaf)[i]? = some X)
+    (atoms : X.atoms = {site}) (three : X.IsThree)
+    (kind : (output.word.target leaf.1).incidence.atomKind site = .C)
+    (unselected : normalThreeSelect output leaf i = false)
+    (choices : Choices (wordSpine output leaf no33B).2)
+    (orientations : Orientations (wordSpine output leaf no33B).2)
+    (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+    (theta : Angles (wordSpine output leaf no33B).2 d)
+    (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (fixedWidth : PositiveLayerWidth)
+    (widthHorizon : (p.L : ℝ) * (fixedWidth.1 : ℝ) = T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
+    (sourceIndex : PositiveCumulantLayerIndex p.L)
+    (sourceMember : source.ExactIsFRepresentative (p.fParameters sourceIndex) ∨
+      source.ExactIsFErrorRepresentativeBounded (p.fParameters sourceIndex))
+    (dimensionSame : p.scaleDimension = d) (finalTime : (p.finalTime : ℝ) ≤ T)
+    (radiusSmall : p.epsilon ≤ Classical.choose
+      (Section92ActualOriginalPlusLogTubeRadius.exists_uniform_original_plus_log_tube_radius
+        d p.L p.Gamma T Cv (by omega : 1 ≤ d)))
+    (small : p.epsilon ≤ Real.exp (-ActualCompositeWeakEventGain.thresholdCoefficient d fixedWidth)) :
+    InitialGainGoodness.HasGainAt (inheritedGain output.word leaf) X.atoms ∨
+      ((∃ (old : (output.word.target leaf.1).incidence.Atom)
+          (q p e1 : (output.word.target leaf.1).incidence.Port),
+          GoodnessContext.EarlierLivePort ((outputMolecule output.word leaf).take i) old q ∧
+          X.IsFixedPort e1 ∧ X.IsFreePort p ∧
+          (output.word.target leaf.1).incidence.portAtom p = site ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+        ∃ p q : (output.word.target leaf.1).incidence.Port,
+          X.EndPairAt site p q ∧
+          LinksEdges (goodnessContext input output.word leaf).links
+            ((output.word.target leaf.1).incidence.portEdge p)
+            ((output.word.target leaf.1).incidence.portEdge q)) ∨
+      let R := actualComponentFreeRemainder output leaf no33B i
+      ∃ s : R.data.incidence.Atom, R.atom s = site ∧
+        ∃ (kindR : R.data.incidence.atomKind s = .C)
+          (shape : (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence.PieceIsThree
+            Finset.univ Finset.univ)
+          (geometry : ActualMixedNormalAngularPrefix.CGeometry R.data s)
+          (freeTree : ActualProfileCutTree.CutTree
+            (generalCutOutputData R.data R.wf (Finset.univ.erase s) true)
+            (generalCutOutputData_wellFormed R.data R.wf (Finset.univ.erase s) true))
+          (next : CoSpine freeTree),
+          actualComponentSpine output leaf no33B i =
+            ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) freeTree (.leaf _ _),
+              .kept (Finset.univ.erase s) (.normalC s kindR shape geometry) freeTree next⟩ ∧
+          let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+            ((outputMolecule output.word leaf).drop (i + 1))).length
+          let guard : n < (refinePlan (normalThreeSelect output leaf)
+            (outputMolecule output.word leaf)).length ∨ n = 0 :=
+            Or.inl (by simpa only [n, Nat.zero_add, refinePlan] using
+              (refined_three_suffix_shorter (normalThreeSelect output leaf)
+                (outputMolecule output.word leaf) 0 i X lookup three))
+          let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+            orientations schedule theta beta q ell before highest n guard
+          let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+            orientations schedule theta beta Bq alpha Cv
+          let P := max (((d : ℝ) + 1) * Cv + 1)
+            (max (max 1 (max ((d : ℝ) * Cv + 1) (2 * Cv + 1)) + 1)
+              (((d : ℝ) + 1) * max 0 Cv + Sum.elim (fun _ => 3) (fun _ => 2) geometry))
+          ∃ C : ℝ≥0∞, C ≠ ⊤ ∧
+            ∀ (scalar : ℝ≥0∞)
+              (free : Definition73AllEdgeRealAssociatedVariables d
+                (generalCutOutputData R.data R.wf (Finset.univ.erase s) true).incidence),
+              ENNReal.ofReal (definition73AssociatedEpsilonFactor d
+                  (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).incidence p.epsilon) *
+                (∫⁻ current, packet.1.lift (fun _ original => G original) scalar current
+                  ∂(KeptStep.normalC (wf := R.wf) s kindR shape geometry).kernel R.full d p.epsilon free) ≤
+                ENNReal.ofReal (p.epsilon ^ initialLinkUpsilon d * |Real.log p.epsilon| ^ (P + 1)) *
+                  ((C / ENNReal.ofReal (nativeUnpaidSpeed next d free)) *
+                    ENNReal.ofReal (Real.exp (-gamma *
+                      ∑ edge ∈ (generalCutOutputData R.data R.wf (Finset.univ.erase s) true).incidence.bottomEndEdges,
+                        ‖(free.1 edge).2‖ ^ 2))) := by
+  have positiveL : (0 : ℝ) < (p.L : ℝ) := Nat.cast_pos.mpr (by have := p.L_positive; omega)
+  have tauBound : (input.tau.1 : ℝ) ≤ (fixedWidth.1 : ℝ) := by
+    rw [tau_same]
+    exact _root_.le_of_mul_le_mul_left (horizon.trans_eq widthHorizon.symm) positiveL
+  have actualSmall : p.epsilon ≤ Real.exp
+      (-ActualCompositeWeakEventGain.thresholdCoefficient d input.tau) :=
+    small.trans (Real.exp_le_exp.mpr (neg_le_neg
+      (ActualCompositeWeakEventGain.thresholdCoefficient_mono d input.tau fixedWidth tauBound)))
+  rcases restored_weighted_covered_c_three_fixed_event_or_original_payment p hd two f0 finite
+    output leaf no33B i X site lookup atoms three kind unselected choices orientations schedule
+      theta beta q ell before highest with marked | linked | native
+  · exact Or.inl marked
+  · exact Or.inr (Or.inl linked)
+  · rcases native with ⟨s, read, kindR, shape, port, fixedPort, nativeSlot, external,
+      ownsExternal, originalEvent, _otherLift⟩
+    let R := actualComponentFreeRemainder output leaf no33B i
+    let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
+      ((outputMolecule output.word leaf).drop (i + 1))).length
+    have shorter : n < (refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length := by
+      simpa only [n, Nat.zero_add, refinePlan] using
+        refined_three_suffix_shorter (normalThreeSelect output leaf)
+          (outputMolecule output.word leaf) 0 i X lookup three
+    let guard : n < (refinePlan (normalThreeSelect output leaf)
+        (outputMolecule output.word leaf)).length ∨ n = 0 := Or.inl shorter
+    let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta q ell before highest n guard
+    let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+      orientations schedule theta beta Bq alpha Cv
+    obtain ⟨s', read', _kind', _shape', freeTree, next, head⟩ :=
+      actual_unselected_c_three_frame_head output leaf no33B i X site lookup atoms three kind unselected
+    have sameSite : s' = s := R.atom.injective (read'.trans read.symm)
+    subst s'
+    let geometry := Classical.choice (exists_collisionGeometry R.data R.wf s R.full kindR shape)
+    have actualHead : actualBuildPrefixSpine output leaf no33B n =
+        ⟨ActualProfileCutTree.CutTree.cut (Finset.univ.erase s) freeTree (.leaf _ _),
+          CoSpine.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) freeTree next⟩ := head
+    refine Or.inr (Or.inr ⟨s, read, kindR, shape, geometry, freeTree, next, actualHead, ?_⟩)
+    have remainderSame : actualBuildPrefixFreeRemainder output leaf no33B n = R :=
+      (actual_component_remainder_eq_build_prefix output leaf no33B i).symm
+    obtain ⟨C, finiteC, inventory⟩ := gaussian_inventory_reindex actualHead packet.1 gamma G
+      (gaussian_inventory_actual_prefix_finite p hd two f0 finite output leaf no33B choices
+        orientations schedule theta tau_same beta betaPositive gamma gammaPositive gammaUpper q ell
+          before highest T horizon Bq BqNonnegative solutionBound alpha Cv n guard)
+    refine ⟨C, finiteC, ?_⟩
+    intro scalar free
+    let U := fun current => packet.1.lift (fun _ original => G original) scalar current
+    have previous : ∀ current, U current ≤
+        (C * ENNReal.ofReal (Real.exp (-gamma *
+          ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(current.1 edge).2‖ ^ 2))) /
+          ENNReal.ofReal (nativeUnpaidSpeed
+            (.kept (Finset.univ.erase s) (.normalC s kindR shape geometry) freeTree next) d current) := by
+      intro current
+      have bound := inventory scalar current
+      rw [CPSAt.reindexSpine_lift] at bound
+      convert bound using 1; rfl
+    obtain ⟨qMeas, gMeas, ratio, sector⟩ := covered_speed_gaussian_reweight_data p hd two f0 finite
+      output leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell before
+        highest T horizon Bq BqNonnegative solutionBound alpha Cv
+    have gQNonzero : ∀ original, G original ≠ 0 →
+        coveredWeightedGraphRestoredTest p hd two f0 finite output leaf no33B choices orientations
+          schedule theta beta original ≠ 0 := by
+      intro original nonzero zeroQ
+      have cancel := ratio original
+      rw [zeroQ, zero_mul] at cancel
+      exact nonzero cancel.symm
+    have joint := (covered_speed_gaussian_same_lift_joint p hd two f0 finite output leaf no33B
+      choices orientations schedule theta tau_same beta betaPositive q ell before highest T horizon
+        Bq BqNonnegative solutionBound alpha Cv n packet.1.lift packet.2.joint).2
+    have eventSupport : ∀ current, U current ≠ 0 →
+        current ∈ framePortEvent R.data R.wf s port external
+          (farThreshold d p.epsilon) (nearThreshold d p.epsilon) := by
+      intro current nonzero
+      exact packet.1.support packet.2.zero G (actualBuildPrefixState output leaf no33B n d) joint
+        (fun current => current ∈ framePortEvent R.data R.wf s port external
+          (farThreshold d p.epsilon) (nearThreshold d p.epsilon))
+        (fun original nonzero => originalEvent original (gQNonzero original nonzero))
+        (fun _ _ => 1) scalar current (by simpa only [mul_one, U] using nonzero)
+    have eventSame : (framePortEvent R.data R.wf s port external
+        (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U = U := by
+      funext current
+      by_cases nonzero : U current ≠ 0
+      · exact Set.indicator_of_mem (eventSupport current nonzero) _
+      · rw [not_ne_iff.mp nonzero]
+        exact Set.indicator_apply_eq_zero.mpr (fun _ => not_ne_iff.mp nonzero)
+    have measurableU : Measurable U :=
+      (packet.2.joint_measurable (fun _ original => G original)
+        (gMeas.comp measurable_snd)).comp (measurable_const.prodMk measurable_id)
+    have measurableW : Measurable ((framePortEvent R.data R.wf s port external
+        (p.epsilon ^ initialLinkUpsilon d) (p.epsilon ^ (1 - initialLinkUpsilon d))).indicator U) := by
+      have base : Measurable ((framePortEvent R.data R.wf s port external
+          (farThreshold d p.epsilon) (nearThreshold d p.epsilon)).indicator U) := by
+        rw [eventSame]
+        exact measurableU
+      simpa only [farThreshold, initialLinkFarFactor, nearThreshold, Real.rpow_eq_pow] using base
+    have sourceSupport : ∀ current, U current ≠ 0 →
+        (∀ atom, current ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet p.epsilon) ∧
+        ∀ atom, current.2 atom ∈ Set.Ioo
+          ((((source.molecule.data.layers.atomLayer
+            ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) - 1) *
+              (input.tau.1 : ℝ))
+          (((source.molecule.data.layers.atomLayer
+            ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom atom))).val : ℝ) *
+              (input.tau.1 : ℝ)) := by
+      intro current nonzero
+      exact covered_speed_gaussian_actual_prefix_source_support p hd two f0 finite output leaf no33B
+        choices orientations schedule theta tau_same beta betaPositive q ell before highest T horizon
+          Bq BqNonnegative solutionBound alpha Cv n guard (fun _ _ => 1) scalar current
+            (by simpa only [mul_one, U] using nonzero)
+    have clocks : ∀ free child, U (recoverOriginalCutPair R.data R.wf (Finset.univ.erase s) d
+        (free, child)) ≠ 0 → child.2 ∈ definition73RealAssociatedTimeDomain
+          (generalCutOutputData R.data R.wf (Finset.univ.erase s) false).layers input.tau := by
+      intro free child nonzero
+      have window := (sourceSupport _ nonzero).2 s
+      have layer : (R.data.layers.atomLayer s).val =
+          (source.molecule.data.layers.atomLayer
+            ((output.word.trace leaf.1).retainedAtomEmbedding (R.atom s))).val := by
+        convert ActualWordCanonicalPrefixPhysicalLayers.actual_build_prefix_atomLayer_original
+          output leaf no33B n (Or.inr shorter) s using 1 <;> rfl
+      rw [← layer] at window
+      exact recovered_child_timeDomain_of_site_window R.data R.wf s shape input.tau free child window
+    obtain ⟨originalEdge, originalBox⟩ := actual_weighted_component_sector_box p hd two f0 finite
+      output leaf no33B i X site lookup atoms three kind unselected choices orientations schedule
+        theta beta q ell before highest s read
+    let Cx := Section92ActualOriginalPlusLogTubeRadius.originalPlusLogTubeExponent d p.L Cv
+    let centers := fun edge => latticePosition (alpha
+      (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+        (source.molecule.data.incidence.lineOfEdge (originalEdge edge))))
+    have radiusBound := (Classical.choose_spec
+      (Section92ActualOriginalPlusLogTubeRadius.exists_uniform_original_plus_log_tube_radius
+        d p.L p.Gamma T Cv (by omega : 1 ≤ d))).2.2 p dimensionSame rfl rfl radiusSmall
+          finalTime sourceIndex source sourceMember source.molecule.wellFormed.linePathWellFormed
+    have boxes : ∀ current, U current ≠ 0 →
+        let child := ActualNormalCFixedReadback.actualFixedReader R.data R.wf s current
+        ∀ edge, ‖(child.1 edge).1 - centers edge‖ ≤ |Real.log p.epsilon| ^ Cx ∧
+          ‖(child.1 edge).2‖ ≤ |Real.log p.epsilon| ^ Cv := by
+      intro current nonzero
+      apply packet.1.support packet.2.zero G (actualBuildPrefixState output leaf no33B n d) joint
+        (fun current => let child := ActualNormalCFixedReadback.actualFixedReader R.data R.wf s current
+          ∀ edge, ‖(child.1 edge).1 - centers edge‖ ≤ |Real.log p.epsilon| ^ Cx ∧
+            ‖(child.1 edge).2‖ ≤ |Real.log p.epsilon| ^ Cv) _
+        (fun _ _ => 1) scalar current (by simpa only [mul_one, U] using nonzero)
+      intro original gNonzero child edge
+      have box := originalBox alpha (|Real.log p.epsilon| ^ Cv)
+        (Real.rpow_nonneg (abs_nonneg _) _) original (gQNonzero original gNonzero)
+          (sector original gNonzero).1 (sector original gNonzero).2 edge
+      refine ⟨box.1.trans ?_, box.2⟩
+      simpa only [← tau_same, Cx] using radiusBound
+        (source.molecule.data.incidence.lineOfEdge (originalEdge edge))
+    have upsilonUpper : initialLinkUpsilon d ≤ (1 / 3 : ℝ) := by
+      calc
+        _ = (3 : ℝ) ^ (-(d : ℤ) - 1) := rfl
+        _ ≤ (3 : ℝ) ^ (-1 : ℤ) := zpow_le_zpow_right₀ (by norm_num) (by omega)
+        _ = (1 / 3 : ℝ) := by norm_num
+    have gain := canonical_kept_composite_inventory_step R.data R.wf s hd R.full kindR shape
+      geometry freeTree next port fixedPort external p.epsilon gamma p.epsilon_positive
+        gammaPositive.le input.tau actualSmall (initialLinkUpsilon d)
+          ⟨initialLinkUpsilon_pos d, by linarith⟩ C finiteC free Cx Cv centers U measurableU
+            measurableW (fun current nonzero => (sourceSupport current nonzero).1) previous clocks boxes
+    rw [show (framePortEvent R.data R.wf s port external
+        (p.epsilon ^ initialLinkUpsilon d) (p.epsilon ^ (1 - initialLinkUpsilon d))).indicator U = U by
+      simpa only [farThreshold, initialLinkFarFactor, nearThreshold, Real.rpow_eq_pow] using eventSame] at gain
+    simpa only [U, packet, G, n, guard, R] using gain
+
+
+
+private def actualWordSectorGaussianCost
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma Cv : ℝ) : ℝ≥0∞ :=
+  let n := (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length - 1
+  let R := actualBuildPrefixFreeRemainder output leaf no33B n
+  let radius := fun edge : R.data.incidence.Edge =>
+    ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+      source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+        (source.molecule.data.incidence.lineOfEdge
+          (actualPrefixSourceEdge p output leaf no33B n edge))
+  ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
+    (actualPrefixGaussianCost p output leaf no33B Bq gamma (fun _ => 0) Cv n *
+      ∏ edge : R.data.incidence.BottomEnd,
+        (volume : Measure (Position d)) (Metric.closedBall 0 (radius edge.1)) * gaussianMass gamma d)
+
+private theorem actualWordSectorGaussianCost_ne_top
+    (output : Output constants input) (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
+    (Bq gamma Cv : ℝ) (gammaPositive : 0 < gamma) :
+    actualWordSectorGaussianCost p output leaf no33B Bq gamma Cv ≠ ⊤ := by
+  unfold actualWordSectorGaussianCost
+  apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+  apply ENNReal.mul_ne_top
+  · exact actualPrefixGaussianCost_ne_top p output leaf no33B Bq gamma gammaPositive
+      (fun _ => 0) Cv _
+  · apply ENNReal.prod_ne_top
+    intro edge _
+    exact ENNReal.mul_ne_top (isCompact_closedBall _ _).measure_lt_top.ne
+      (gaussianMass_ne_top gammaPositive d)
+
+private theorem actual_word_sector_le_constructed_cost
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
+    ∀ (choices : Choices (wordSpine output leaf no33B).2)
+        (orientations : Orientations (wordSpine output leaf no33B).2)
+        (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+        (theta : Angles (wordSpine output leaf no33B).2 d),
+        wordPairing output leaf no33B choices schedule input.presentations theta
+          (Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianTest
+            p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv) ≤ actualWordSectorGaussianCost p output leaf no33B Bq gamma Cv := by
+  let n := (refinePlan (normalThreeSelect output leaf) (outputMolecule output.word leaf)).length - 1
+  have guard : n < (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length ∨ n = 0 := by dsimp only [n]; omega
+  let R := actualBuildPrefixFreeRemainder output leaf no33B n
+  let cost := actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv n
+  let center := fun edge : R.data.incidence.Edge => latticePosition (alpha
+    (source.molecule.wellFormed.linePathWellFormed.lineEnds.bottomEndOf
+      (source.molecule.data.incidence.lineOfEdge
+        (actualPrefixSourceEdge p output leaf no33B n edge))))
+  let radius := fun edge : R.data.incidence.Edge =>
+    ActualOriginalClockHorizon.originalLineTubeRadius d source.molecule.data
+      source.molecule.wellFormed.linePathWellFormed input.tau (|Real.log p.epsilon| ^ Cv)
+        (source.molecule.data.incidence.lineOfEdge
+          (actualPrefixSourceEdge p output leaf no33B n edge))
+  let mass := ∏ edge : R.data.incidence.BottomEnd,
+    (volume : Measure (Position d)) (Metric.closedBall (center edge.1) (radius edge.1)) *
+      gaussianMass gamma d
+  let C := ENNReal.ofReal (definition73AssociatedEpsilonFactor d R.data.incidence p.epsilon) *
+    (cost * mass)
+  have finiteCost : cost ≠ ⊤ :=
+    actualPrefixGaussianCost_ne_top p output leaf no33B Bq gamma gammaPositive alpha Cv n
+  have coefficientSame : C = actualWordSectorGaussianCost p output leaf no33B Bq gamma Cv := by
+    dsimp only [C, cost, mass, actualWordSectorGaussianCost]
+    rw [actualPrefixGaussianCost_alpha_eq p output leaf no33B Bq gamma alpha (fun _ => 0) Cv n]
+    simp_rw [Measure.addHaar_closedBall_center]
+    rfl
+  intro choices orientations schedule theta
+  rw [← coefficientSame]
+  let packet := coveredWeightedActualPrefix p hd two f0 finite output leaf no33B choices
+    orientations schedule theta beta q ell before highest n guard
+  let G := coveredSpeedGaussianGraphRestoredTest p hd two f0 finite output leaf no33B choices
+    orientations schedule theta beta Bq alpha Cv
+  have inventory := gaussian_inventory_actual_prefix_cost p hd two f0 finite output leaf no33B
+    choices orientations schedule theta tau_same beta betaPositive gamma gammaPositive
+      gammaUpper q ell before highest T horizon Bq BqNonnegative solutionBound alpha Cv n guard
+  let U := fun state => packet.1.lift (fun _ original => G original) 1 state
+  have boxed : ∀ state, U state ≠ 0 →
+      state ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius := by
+    intro state nonzero
+    exact covered_speed_gaussian_actual_prefix_position_box p hd two f0 finite output
+      leaf no33B choices orientations schedule theta tau_same beta betaPositive q ell before
+        highest T horizon Bq BqNonnegative solutionBound alpha Cv n guard (fun _ _ => 1)
+          1 state (by simpa only [mul_one] using nonzero)
+  have density : ∀ state, U state ≤ cost * ENNReal.ofReal (Real.exp (-gamma *
+      ∑ edge ∈ R.data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2)) := by
+    intro state
+    have inverse : (ENNReal.ofReal
+        (nativeUnpaidSpeed (actualBuildPrefixSpine output leaf no33B n).2 d state))⁻¹ ≤ 1 :=
+      ENNReal.inv_le_one.mpr (by
+        simpa only [ENNReal.ofReal_one] using ENNReal.ofReal_le_ofReal
+          (native_unpaid_speed_one (actualBuildPrefixSpine output leaf no33B n).2 d state))
+    refine (inventory.2 1 state).trans ?_
+    rw [div_eq_mul_inv]
+    exact (mul_le_mul_right inverse _).trans_eq (mul_one _)
+  have normalized := (original_source_box_gaussian_bound R.data R.wf p.epsilon gamma
+    gammaPositive cost finiteCost center radius U boxed density).1
+  have terminal := covered_speed_gaussian_actual_terminal_integral p hd two f0 finite
+    output leaf no33B choices orientations schedule theta beta Bq q ell before highest
+      alpha Cv (fun _ _ => 1)
+  change unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf)
+    d p.epsilon theta (fun obs => G obs.2) ≤ C
+  have final : unweighted (wordSpine output leaf no33B).2 choices (targetFull output leaf)
+      d p.epsilon theta (fun obs => G obs.2 * 1) ≤ C := by
+    rw [terminal]
+    simpa only [mul_one, U, C, mass] using normalized
+  simpa only [mul_one] using final
+
+
+/-- One actual full sector pairing has a finite numerical bound BEFORE
+all selected choices, orientations, schedules and angles. Its coefficient
+is constructed from the literal actualPrefix cost product and terminal
+bottom mass, including empty coordinates and every original epsilon factor.
+No sharp whole-word rate or absorption of logarithmic costs is asserted. -/
+theorem covered_speed_gaussian_actual_word_sector_uniform_bound
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ) :
+    ∃ C : ℝ≥0∞, C ≠ ⊤ ∧
+      ∀ (choices : Choices (wordSpine output leaf no33B).2)
+        (orientations : Orientations (wordSpine output leaf no33B).2)
+        (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+        (theta : Angles (wordSpine output leaf no33B).2 d),
+        wordPairing output leaf no33B choices schedule input.presentations theta
+          (Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianTest
+            p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv) ≤ C := by
+  refine ⟨actualWordSectorGaussianCost p output leaf no33B Bq gamma Cv,
+    actualWordSectorGaussianCost_ne_top p output leaf no33B Bq gamma Cv gammaPositive, ?_⟩
+  exact actual_word_sector_le_constructed_cost p hd two f0 finite output leaf no33B tau_same
+    beta betaPositive gamma gammaPositive gammaUpper q ell before highest T horizon Bq
+      BqNonnegative solutionBound alpha Cv
+
+
+/-- One constructed coefficient precedes ALL original lattice labels,
+choices, orientations, schedules and angles. Translation invariance removes
+only the closed-ball centres of the already proved actual cost and terminal
+mass. Physical radii, epsilon factors and empty coordinates stay literal;
+no C^m or sharp/uniform-time rate is asserted. -/
+theorem covered_speed_gaussian_actual_word_sector_uniform_lattice_bound
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (tau_same : input.tau = p.tau)
+    (beta : ℝ) (betaPositive : 0 < beta) (gamma : ℝ)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ beta / 10)
+    (q : TimeDependentDensity d) (ell : ℕ)
+    (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
+    (T : ℝ) (horizon : (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T)
+    (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
+    (solutionBound : ∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq)
+    (Cv : ℝ) :
+    ∃ C : ℝ≥0∞, C ≠ ⊤ ∧
+      ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+        (choices : Choices (wordSpine output leaf no33B).2)
+        (orientations : Orientations (wordSpine output leaf no33B).2)
+        (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+        (theta : Angles (wordSpine output leaf no33B).2 d),
+        wordPairing output leaf no33B choices schedule input.presentations theta
+          (Section92ActualCoveredWordSpeedGaussian.sectorSpeedGaussianTest
+            p hd two f0 finite output leaf no33B choices orientations theta beta Bq alpha Cv) ≤ C := by
+  refine ⟨actualWordSectorGaussianCost p output leaf no33B Bq gamma Cv,
+    actualWordSectorGaussianCost_ne_top p output leaf no33B Bq gamma Cv gammaPositive, ?_⟩
+  intro alpha
+  exact actual_word_sector_le_constructed_cost p hd two f0 finite output leaf no33B tau_same
+    beta betaPositive gamma gammaPositive gammaUpper q ell before highest T horizon Bq
+      BqNonnegative solutionBound alpha Cv
+
 
 end SelectedNumericalStep
 
