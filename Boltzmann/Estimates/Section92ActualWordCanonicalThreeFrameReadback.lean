@@ -28,7 +28,8 @@ open MixedFixedRootComposition.Reorder.Word
 open MoleculeData.GeneralCutComponents ActualProfileCutTree
 open MoleculeData.GeneralCutOutputCarriers GeneralCutOutputRegular ActualNormalCNativeState
 open MoleculeData.GeneralCutData ActualProfileCutTree.P818
-open MoleculeData.GeneralCutOutputFactors
+open MoleculeData.GeneralCutOutputFactors MoleculeData.GeneralCutOutputVolume
+open ActualGeneralFreeFullness
 open RawIncidence.OvSegment.GeneralCutPhaseReader
 open RawIncidence.OvSegment.GeneralCutOriginalFactors
 open RawIncidence.OvSegment.GeneralCutRegularContactSupport
@@ -71,6 +72,31 @@ private theorem BuildFrame.walk_drop {target : MoleculeData} (wf : target.WellFo
         change n < (B' :: rest).length
         simp only [List.length_cons] at bound ⊢
         omega)
+
+private theorem BuildFrame.walk_faithful {target : MoleculeData} (wf : target.WellFormed) :
+    ∀ (n : ℕ) (frame : BuildFrame target), SeesFaithful frame.remainder →
+      SeesFaithful (frame.walk wf n).remainder
+  | 0, _, faithful => faithful
+  | n + 1, ⟨R, [], valid, image, complete⟩, faithful =>
+      BuildFrame.walk_faithful wf n ⟨R, [], valid, image, complete⟩ faithful
+  | n + 1, ⟨R, [B], valid, image, complete⟩, faithful =>
+      BuildFrame.walk_faithful wf n ⟨R, [B], valid, image, complete⟩ faithful
+  | n + 1, ⟨R, B :: B' :: rest, valid, image, complete⟩, faithful => by
+      let frame : BuildFrame target := ⟨R, B :: B' :: rest, valid, image, complete⟩
+      exact BuildFrame.walk_faithful wf n (frame.advance wf) (faithful.peel _)
+
+private theorem BuildFrame.walk_member {target : MoleculeData} (wf : target.WellFormed) :
+    ∀ (n : ℕ) (frame : BuildFrame target) (B : Block target.incidence),
+      B ∈ (frame.walk wf n).reversed → B ∈ frame.reversed
+  | 0, _, _, member => member
+  | n + 1, ⟨R, [], valid, image, complete⟩, B, member =>
+      BuildFrame.walk_member wf n ⟨R, [], valid, image, complete⟩ B member
+  | n + 1, ⟨R, [first], valid, image, complete⟩, B, member =>
+      BuildFrame.walk_member wf n ⟨R, [first], valid, image, complete⟩ B member
+  | n + 1, ⟨R, first :: second :: rest, valid, image, complete⟩, B, member => by
+      let frame : BuildFrame target := ⟨R, first :: second :: rest, valid, image, complete⟩
+      exact List.mem_cons_of_mem first
+        (BuildFrame.walk_member wf n (frame.advance wf) B member)
 
 private def initialFrame {source : InitialGainMolecule} {family : Family} {d : ℕ}
     {epsilon : ℝ} {constants : Constants}
@@ -169,6 +195,48 @@ private def BuildFrame.walkEdge {target : MoleculeData} (wf : target.WellFormed)
       (frame.walk wf n).remainder.data.incidence.Edge → frame.remainder.data.incidence.Edge
   | 0, _ => id
   | n + 1, frame => frame.advanceEdge wf ∘ (frame.advance wf).walkEdge wf n
+
+-- Intended narrow actualFrame consumer of the existing ALLedge STAR law.
+private theorem BuildFrame.advanceState_all_edge_phase {target : MoleculeData}
+    (wf : target.WellFormed) (dimension : ℕ) (frame : BuildFrame target)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence)
+    (edge : (frame.advance wf).remainder.data.incidence.Edge) :
+    (frame.advanceState wf dimension state).1 edge = state.1 (frame.advanceEdge wf edge) := by
+  rcases frame with ⟨R, reversed, valid, image, complete⟩
+  cases reversed with
+  | nil => rfl
+  | cons B rest =>
+      cases rest with
+      | nil => rfl
+      | cons B' rest =>
+          let cut := (peelNode wf R B (∅ ∪ atomsOf (B' :: rest))
+            valid.1 valid.2.1 (image_head image)).selection
+          let star : Definition73StarEdge (generalCutOutputData R.data R.wf cut true).incidence :=
+            (definition73FullStarEdgeEquiv
+              (generalCutOutput_free_isFull R.data R.wf cut R.full)).symm edge
+          have star_val : star.val = edge := rfl
+          have read := generalCutPhaseReader_star R.wf.linePathWellFormed
+            R.wf.parentAcyclic cut dimension state.1
+            (generalCutOutputStarSumEquiv R.data R.wf cut (Sum.inl star))
+          change (generalCutPhaseReader R.wf.linePathWellFormed R.wf.parentAcyclic
+              cut dimension state.1) (generalCutOutputEdgeEquiv R.data R.wf cut true edge).val =
+            state.1 (generalCutOutputOriginalStarSumEquiv R.data R.wf cut (Sum.inl star)).val
+          rw [generalCutOutputStarSumEquiv_inl_val, star_val] at read
+          exact read
+
+private theorem BuildFrame.walkState_all_edge_phase {target : MoleculeData}
+    (wf : target.WellFormed) (dimension : ℕ) :
+    ∀ (n : ℕ) (frame : BuildFrame target)
+      (state : Definition73AllEdgeRealAssociatedVariables dimension frame.remainder.data.incidence)
+      (edge : (frame.walk wf n).remainder.data.incidence.Edge),
+      (frame.walkState wf dimension n state).1 edge = state.1 (frame.walkEdge wf n edge)
+  | 0, _, _, _ => rfl
+  | n + 1, frame, state, edge => by
+      have recursive := BuildFrame.walkState_all_edge_phase wf dimension n (frame.advance wf)
+        (frame.advanceState wf dimension state) edge
+      exact recursive.trans (BuildFrame.advanceState_all_edge_phase wf dimension frame state
+        ((frame.advance wf).walkEdge wf n edge))
+
 
 private theorem BuildFrame.advanceState_position_box {target : MoleculeData}
     (wf : target.WellFormed) (dimension : ℕ) (frame : BuildFrame target)
@@ -510,6 +578,26 @@ def actualBuildPrefixSpine (output : Output constants input) (leaf : Leaf output
     (output.word.trace leaf.1).target_wellFormed n).spine
       (output.word.trace leaf.1).target_wellFormed
 
+/-- Every literal leaf of THIS actual build prefix has its original whole
+shape. The retained blocks, faithful port visibility and completeness all
+come from the same initialFrame.walk; the caller supplies no leaf shape. -/
+theorem actual_build_prefix_all_leaf_shapes (output : Output constants input)
+    (leaf : Leaf output.word) (no33B : NoThirtyThreeB output) (n : ℕ) :
+    AllLeafShapes (actualBuildPrefixSpine output leaf no33B n).1 := by
+  let wf := (output.word.trace leaf.1).target_wellFormed
+  let root := initialFrame output leaf no33B
+  let frame := root.walk wf n
+  have faithful : SeesFaithful frame.remainder :=
+    BuildFrame.walk_faithful wf n root (seesFaithful_root wf (targetFull output leaf))
+  have witnesses : ∀ B ∈ frame.reversed, B.tag = .isolated → IsolatedWitness B := by
+    intro B member isolated
+    have rootMember := BuildFrame.walk_member wf n root B member
+    change B ∈ (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).reverse at rootMember
+    exact isolatedWitness_of_mem_refinePlan _ _ B (List.mem_reverse.mp rootMember) isolated
+  exact build_allLeafShapes wf (targetFull output leaf) frame.remainder frame.reversed
+    frame.valid frame.image faithful frame.complete witnesses
+
 /-- Read through these same literal prefix cuts, keeping the complete
 correlated state and original signed clocks. -/
 def actualBuildPrefixState (output : Output constants input) (leaf : Leaf output.word)
@@ -528,6 +616,19 @@ def actualBuildPrefixOriginalEdge (output : Output constants input) (leaf : Leaf
     (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence.Edge →
       (output.word.target leaf.1).incidence.Edge :=
   (initialFrame output leaf no33B).walkEdge (output.word.trace leaf.1).target_wellFormed n
+
+/-- Every literal prefix edge retains its original full phase, including
+empty edges, by this same free-build STAR reader. -/
+theorem actual_build_prefix_all_edge_phase_readback
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) (n dimension : ℕ)
+    (state : Definition73AllEdgeRealAssociatedVariables dimension
+      (output.word.target leaf.1).incidence)
+    (edge : (actualBuildPrefixFreeRemainder output leaf no33B n).data.incidence.Edge) :
+    (actualBuildPrefixState output leaf no33B n dimension state).1 edge =
+      state.1 (actualBuildPrefixOriginalEdge output leaf no33B n edge) :=
+  BuildFrame.walkState_all_edge_phase (output.word.trace leaf.1).target_wellFormed
+    dimension n (initialFrame output leaf no33B) state edge
 
 /-- The original all-edge position box descends through this actual walk.
 This is a pointwise free-reader law, before any source support or OWN-law
@@ -588,6 +689,50 @@ theorem actual_build_prefix_terminal_spine
   rw [List.length_reverse]
   dsimp only [n]
   omega
+
+private theorem full_leaf_shape_zero_four_or_fortyFour
+    (data : MoleculeData) (wf : data.WellFormed) (full : data.IsFull)
+    (shape : LeafShape data) :
+    data.incidence.atomCount = 0 ∨ data.incidence.PieceIsFour Finset.univ Finset.univ ∨
+      data.incidence.PieceIsFortyFour Finset.univ Finset.univ := by
+  have degree (atom : data.incidence.Atom) :
+      data.incidence.pieceDegree Finset.univ Finset.univ atom = 4 := by
+    rw [data.incidence.pieceDegree_eq_degreeIn wf.linePathWellFormed
+      (data.incidence.isRegular_of_isFull full) (Finset.mem_univ atom)]
+    exact degreeIn_univ_of_isFull wf.atomsHaveTwoTopPorts wf.atomsHaveTwoBottomPorts full atom
+  rcases shape with empty | two | three | four | pairA | pair44
+  · left
+    have cardinal : Fintype.card data.incidence.Atom = 0 := by
+      rw [← Finset.card_univ, empty, Finset.card_empty]
+    simpa only [Identity.card] using cardinal
+  · obtain ⟨atom, _one, twoAt⟩ := two
+    have four := degree atom
+    have twoDegree := twoAt.1
+    omega
+  · obtain ⟨atom, _one, threeDegree⟩ := three
+    have four := degree atom
+    omega
+  · exact Or.inr (Or.inl four)
+  · obtain ⟨⟨first, _last, _different, _pair, _bond, threeDegree, _otherDegree⟩, _⟩ := pairA
+    have four := degree first
+    omega
+  · exact Or.inr (Or.inr pair44)
+
+/-- The actual terminal source is atom-free, a whole Four, or a whole
+FortyFour. This reads the same computed base leaf and its inherited Full
+property, including an empty plan; it does not remove any empty edge. -/
+theorem actual_build_prefix_terminal_whole_shape
+    (output : Output constants input) (leaf : Leaf output.word)
+    (no33B : NoThirtyThreeB output) :
+    let n := (refinePlan (normalThreeSelect output leaf)
+      (outputMolecule output.word leaf)).length - 1
+    let R := actualBuildPrefixFreeRemainder output leaf no33B n
+    R.data.incidence.atomCount = 0 ∨ R.data.incidence.PieceIsFour Finset.univ Finset.univ ∨
+      R.data.incidence.PieceIsFortyFour Finset.univ Finset.univ := by
+  intro n R
+  have shape := actual_build_prefix_all_leaf_shapes output leaf no33B n
+  rw [actual_build_prefix_terminal_spine output leaf no33B] at shape
+  exact full_leaf_shape_zero_four_or_fortyFour R.data R.wf R.full shape
 
 /-- The zero prefix is exactly the existing word spine and identity reader. -/
 theorem actual_build_prefix_zero (output : Output constants input) (leaf : Leaf output.word)
