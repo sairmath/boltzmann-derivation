@@ -21,6 +21,7 @@ import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
 import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudgetSourceClauses
 import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+import Boltzmann.Estimates.Prop97ActualSomeSelectedHalfOutput
 
 /-!
 # The actual all-layer half/profile gain alternative
@@ -2267,6 +2268,417 @@ theorem actual_half_none_full_profile_replacement_word_of_source_clauses
   intro leaf
   obtain ⟨legal, classified, paid, nine, originalCell, context, _noThirtyThreeB⟩ := leaves leaf
   exact ⟨legal, classified, paid, nine, originalCell, context⟩
+
+
+/-- The existing NONE Terminal/profile execution packet on a supplied actual half.
+This type does not run a source selector or a refinement. -/
+def q97ActualSelectedNonePhasePacket
+    (d : ℕ) (constants : CombinationConstants) (K : LayerSelectionConstants)
+    (parameters : Proposition325Parameters) (source : InitialGainMolecule)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (R : N.data.layers.Refinement)
+    (upper : q1213OriginalHalfUpper N R parameters.Gamma K)
+    (lower : q1213OriginalHalfLower upper)
+    {family : Family} (input : QualifiedSourceInput source family d parameters.epsilon)
+    (originalD : source.molecule.data.incidence.SplittingData d) : Prop :=
+    ∀ _absent : lower.zetaD = none,
+      let baseWord := half_prefix_word source d N trace
+      let E := primitivePortWord input originalD constants baseWord
+      let A := R.atomsThinIcc (layerSelectionLowestThin N.data.layers.bounds) upper.zetaU
+      let F := generalCutOutputData N.data N.wellFormed A true
+      let kS := ⌊(lower.rhoThird : ℝ) / 160⌋₊ + 1
+      let D := fun old : Leaf E => p1218_actual_output_splittingData (E.target old.1)
+        (E.trace old.1).target_wellFormed A true
+        (q1218_actual_prefix_splittingData (E.trace old.1)
+          (q97ActualFreeSparseSourceData source.molecule.data originalD))
+      let initialR := fun old : Leaf E =>
+        (q1217ActualOutputState (E.target old.1) (E.trace old.1).target_wellFormed A true d ∘
+          (E.trace old.1).stateTransport) ''
+            (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full ''
+              (input.support ∩ originalCell input E old))
+      let gain := q1217ActualOutputGain N.data N.wellFormed A
+        (q1218ActualInitialGain trace source.gain) true
+      ∃ T : F.incidence.proposition1217Tally,
+        T.start = Finset.univ ∧
+        (T.fourCount : ℝ) ≤ 2 * K.cFive⁻¹ * (lower.rhoThird : ℝ) ∧
+        (∀ sa ∈ T.steps, F.incidence.PieceIsTwo sa.1 sa.2 ∨
+          F.incidence.PieceIsThree sa.1 sa.2 ∨ F.incidence.PieceIsFour sa.1 sa.2 ∨
+          F.incidence.PieceIsThirtyThreeA sa.1 sa.2) ∧
+      ∃ fixedT : ∀ old : Leaf E, (E.target old.1).incidence.proposition1217Tally,
+    ∃ phases : ∀ old : Leaf E,
+      CutStaged d (.leaf (E.target old.1) (E.trace old.1).target_wellFormed),
+      (∀ old, (q1217ActualSparseWitnessSplitting (D old) T (kS)).numCases ≤
+        (T.start.card * (30 * F.incidence.atomCount ^ 3 * F.incidence.portCount ^ 3) + 1) ^ kS ∧
+        (CutStaged.normalize (phases old)).subCases ≤
+          (q1217ActualSparseWitnessSplitting (D old) T (kS)).numCases *
+            8 ^ Fintype.card source.molecule.data.incidence.Atom ∧
+        ∃ fixedSteps : List (UpState (E.target old.1).incidence ×
+            Finset (E.target old.1).incidence.Atom),
+        ∃ fixedFin : UpState (E.target old.1).incidence,
+          (E.target old.1).incidence.ToyUpRun
+            (⟨Aᶜ, ∅, ∅⟩ : UpState (E.target old.1).incidence) fixedSteps fixedFin ∧
+          fixedFin.remaining = ∅ ∧ (fixedT old).start = Aᶜ ∧
+          (fixedT old).steps = (E.target old.1).incidence.proposition1218UpCutSteps fixedSteps) ∧
+      let word := leafPhaseWord input E phases
+      Fintype.card (Leaf word) = ∑ old : Leaf E, (CutStaged.normalize (phases old)).subCases ∧
+      ∀ leaf : Leaf word,
+        let old := leafPhaseWordBranchEquiv input E phases leaf.1
+        let N := E.target old.1
+        let wf := (E.trace old.1).target_wellFormed
+        let ctx : GoodnessContext d F.incidence :=
+          ⟨parameters.epsilon, initialR old, F.links, F.layers⟩
+        let nativePiece := fun sa : Finset F.incidence.Atom × Finset F.incidence.Atom =>
+          (CutComponent.remainderOf F.incidence sa.1).piece sa.2
+        let parentPiece := fun sa : Finset F.incidence.Atom × Finset F.incidence.Atom =>
+          (CutComponent.remainderOf N.incidence
+            (Finset.univ \ (A \ sa.1.map (outputAtomEmbedding N wf A true)))).piece
+              (sa.2.map (outputAtomEmbedding N wf A true))
+        leaf.2.Legal (initialState (word.target leaf.1)) ∧
+        Classified input word leaf ∧ GainPaidOnce (epsilon := parameters.epsilon) word leaf ∧
+        ∃ nativeOutput : OperationTree.State F.incidence (Definition94Variables d F.incidence),
+        ∃ nativeCells : Set (Definition94Variables d F.incidence),
+        ∃ nativeCuts : List (ℕ × Finset F.incidence.Atom),
+        ∃ history : List (Finset F.incidence.Atom × Finset F.incidence.Atom),
+        ∃ index : Fin (q1217ActualSparseWitnessSplitting (D old) T (kS)).numCases,
+          (∀ sa ∈ history, sa.2 ⊆ sa.1 ∧ sa.2 ≠ ∅) ∧
+          nativeOutput.molecule = history.map nativePiece ∧
+          @Eq N.incidence.CutMolecule (outputMolecule word leaf)
+            (history.map parentPiece ++ q1217TallyComponents (fixedT old)) ∧
+          Branch.cells leaf.2 = (q1217ActualOutputState N wf A true d ∘
+            definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
+              ((E.trace old.1).target_isFull input.full)) ⁻¹' nativeCells ∧
+          nativeOutput.restriction = initialR old ∩ nativeCells ∧
+          nativeOutput.molecule = nativeCuts.foldl
+            (fun mol cut => CutMolecule.cutAt mol cut.1 cut.2)
+            (CutMolecule.optional (CutComponent.remainderOf F.incidence Finset.univ)) ∧
+          @Eq (List (ℕ × Finset N.incidence.Atom))
+            (q97ActualHalfPhaseBranchCutList input E phases leaf)
+            (((@ite (List (ℕ × Finset N.incidence.Atom))
+              ((Finset.univ : Finset N.incidence.Atom) ≠ ∅)
+              (Classical.propDecidable ((Finset.univ : Finset N.incidence.Atom) ≠ ∅))
+              [(0, A)] []) ++ nativeCuts.map
+                (fun cut : ℕ × Finset F.incidence.Atom =>
+                  (cut.1, cut.2.map (outputAtomEmbedding N wf A true)))) ++
+            Branch.cutList (OperationTree.branchOfCuts N.incidence
+              (Definition73RealAssociatedVariables d N.incidence)
+              ((fixedT old).steps.map Prod.snd) (history.map parentPiece).length)) ∧
+          q1217ActualOutputState N wf A true d ''
+            (q97ActualHalfPhaseLeafRestriction input E phases leaf) = nativeOutput.restriction ∧
+          (∀ i X, terminalComponentAt F.incidence nativeOutput.molecule i = some X →
+            InitialGainGoodness.Component.IsGood gain
+              ({ ctx with restriction := nativeOutput.restriction } : GoodnessContext d F.incidence)
+              (nativeOutput.molecule.take i) X →
+            ∃ originalX, (outputMolecule word leaf)[i]? = some originalX ∧
+              InitialGainGoodness.Component.IsGood (inheritedGain word leaf)
+                (goodnessContext input word leaf) ((outputMolecule word leaf).take i) originalX) ∧
+          (q1217ActualRefinementGoodPositions gain ctx nativeOutput).card ≤
+            goodComponentCount input word leaf ∧
+          GoodnessContext.fourCount (outputMolecule word leaf) =
+            T.fourCount + (fixedT old).fourCount ∧
+          (fixedT old).fourCount + GoodnessContext.emptyEndCount N.incidence ≤
+            rootCard source + (E.trace old.1).stepCount ∧
+          badCount word leaf ≤ T.fourCount + rootCard source + (E.trace old.1).stepCount ∧
+          nativeOutput.restriction ⊆ initialR old ∩
+            {state | (q1217ActualSparseWitnessSplitting (D old) T (kS)).Part index state} ∧
+          (q1217ActualRefinementChargedPositions gain ctx
+            ⟨q1217TallyComponents T, initialR old ∩
+              {state | (q1217ActualSparseWitnessSplitting (D old) T (kS)).Part index state}⟩).card ≤
+            goodComponentCount input word leaf +
+              (q1217FinalBadIndices F gain
+                ({ ctx with restriction := nativeOutput.restriction } : GoodnessContext d F.incidence)
+                nativeOutput.molecule).card ∧
+          (nativeOutput.restriction.Nonempty →
+            q1217SparseWitnessCount ((Fintype.equivFin (q1217ActualSparseWitnessCode T (kS))).symm index) = kS →
+            (lower.rhoThird : ℝ) / 160 < goodComponentCount input word leaf) ∧
+          (primitivePortWordCode input originalD constants baseWord old =
+            Fin.last (Fintype.card (q97PrimitivePortWitness source.molecule.data
+                  (q97PrimitivePortWitnessRhoThreshold source constants))) →
+            nativeOutput.restriction.Nonempty →
+              ((q1217FinalBadIndices F gain
+                ({ ctx with restriction := nativeOutput.restriction } : GoodnessContext d F.incidence)
+                nativeOutput.molecule).card : ℝ) ≤
+                  constants.cTwelve⁻¹ * (source.definition71Rho : ℝ)) ∧
+          (nativeOutput.restriction = ∅ →
+            (q1217FinalBadIndices F gain
+              ({ ctx with restriction := nativeOutput.restriction } : GoodnessContext d F.incidence)
+              nativeOutput.molecule).card = 0) ∧
+          q97ActualProfileOwnerFamily N wf A
+            (q1218_actual_prefix_splittingData (E.trace old.1)
+              (q97ActualFreeSparseSourceData source.molecule.data originalD))
+            parameters.epsilon gain nativeOutput ∧
+          ((lower.rhoThird : ℝ) / 160 ≤ (goodComponentCount input word leaf : ℝ) ∨
+            (lower.rhoThird : ℝ) / 160 <
+              ((q1217FinalBadIndices F gain
+                ({ ctx with restriction := nativeOutput.restriction } : GoodnessContext d F.incidence)
+                nativeOutput.molecule).card : ℝ)) ∧
+          (∀ X ∈ outputMolecule word leaf, ¬ X.IsThirtyThreeB)
+
+/-- Consume the retained raw NONE tail of the SAME selected half once.
+The existing Terminal is the only profile/refiner execution in this body. -/
+theorem actual_selected_half_none_phase_packet_of_source_clauses
+    (d : ℕ) (constants : CombinationConstants) (K : LayerSelectionConstants) (cEight : ℝ)
+    (six : 32 ≤ K.cSix) (fiveThin : 2 * K.cFive⁻¹ ≤ 1)
+    (parameters : Proposition325Parameters) (source : InitialGainMolecule)
+    (lowestSource : source.molecule.data.layers.bounds.ellLo = 1)
+    (clauseB : ∀ layer,
+      source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+    (sourceForests : ∀ layer,
+      source.molecule.data.ExactLayerClusterGraphIsForest source.molecule.wellFormed layer)
+    (lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    {family : Family} (input : QualifiedSourceInput source family d parameters.epsilon)
+    (originalD : source.molecule.data.incidence.SplittingData d)
+    (originalEpsilon : originalD.eps = parameters.epsilon)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (R : N.data.layers.Refinement) (empty : R.deleted = ∅)
+    (ordered : ∀ first second, N.data.incidence.Parent first second →
+      (R.thinLayer second).Le (R.thinLayer first))
+    (upper : q1213OriginalHalfUpper N R parameters.Gamma K)
+    (lower : q1213OriginalHalfLower upper)
+    (rawNone : q97ActualSelectedHalfNoneSource parameters source K cEight lowestSource
+      N trace R empty ordered upper lower) :
+    q97ActualSelectedNonePhasePacket d constants K parameters source N trace R upper lower
+      input originalD := by
+  intro absent baseWord E A F kS D initialR gain
+  obtain ⟨T, whole, _four, fourPaid, shapes, _near, _charges, density⟩ := rawNone absent
+  have threshold : (lower.rhoThird : ℝ) / 160 < (kS : ℝ) := by
+    simpa only [kS, Nat.cast_add, Nat.cast_one] using
+      (Nat.lt_floor_add_one ((lower.rhoThird : ℝ) / 160))
+  have terminal := actual_half_terminal_word_with_profile_owner_family_and_no_thirtyThreeB_of_source_clauses
+    sourceForests sourceNoTwo clauseB lifespans input originalD originalEpsilon constants
+    baseWord (fun _ => kS) (fun _ => (lower.rhoThird : ℝ) / 160) (fun _ => threshold)
+    (fun _ => R) (fun _ => empty)
+    (fun _ _ _ edge => ordered _ _ edge) (fun _ => upper.zetaU)
+    (fun _ => T) (fun _ => whole) (fun _ _ member => shapes _ member)
+  dsimp only at terminal
+  obtain ⟨fixedT, phases, phaseBounds, leafCard, leaves⟩ := terminal
+  refine ⟨T, whole, fourPaid, shapes, fixedT, phases, phaseBounds, leafCard, ?_⟩
+  intro leaf old target wf ctx nativeMap parentMap
+  obtain ⟨legal, classified, paid, nativeOutput, nativeCells, nativeCuts, history, index,
+    valid, nativeSame, originalOutput, cells, restriction, nativeRun, cuts, imageEq,
+    positions, goodRead, fourRead, fixedBudget, badBudget, subset, initialCharged,
+    filledBudget, noneBudget, emptyBudget, ownerFamily, noThirtyThreeB⟩ := leaves leaf
+  have alternative := same_terminal_good_or_large_bad input E old originalD originalEpsilon A
+    lower.rhoThird kS threshold T shapes (leafPhaseWord input E phases) leaf nativeOutput index
+    (fun datum => (density fiveThin six d datum).1) subset initialCharged filledBudget emptyBudget
+  exact ⟨legal, classified, paid, nativeOutput, nativeCells, nativeCuts, history, index,
+    valid, nativeSame, originalOutput, cells, restriction, nativeRun, cuts, imageEq,
+    positions, goodRead, fourRead, fixedBudget, badBudget, subset, initialCharged,
+    filledBudget, noneBudget, emptyBudget, ownerFamily, alternative, noThirtyThreeB⟩
+
+
+
+
+/-- The original replacement packet, now indexed by the supplied actual half. -/
+def q97ActualSelectedNoneReplacementPacket
+    (d : ℕ) (constants : CombinationConstants) (K : LayerSelectionConstants)
+    (parameters : Proposition325Parameters) (source : InitialGainMolecule)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (R : N.data.layers.Refinement)
+    (upper : q1213OriginalHalfUpper N R parameters.Gamma K)
+    (lower : q1213OriginalHalfLower upper)
+    {family : Family} (input : QualifiedSourceInput source family d parameters.epsilon)
+    (originalD : source.molecule.data.incidence.SplittingData d) : Prop :=
+    ∀ _absent : lower.zetaD = none,
+      let baseWord := half_prefix_word source d N trace
+      let E := primitivePortWord input originalD constants baseWord
+      let A := R.atomsThinIcc (layerSelectionLowestThin N.data.layers.bounds) upper.zetaU
+      let F := generalCutOutputData N.data N.wellFormed A true
+      let kS := ⌊(lower.rhoThird : ℝ) / 160⌋₊ + 1
+      let D := fun old : Leaf E => p1218_actual_output_splittingData (E.target old.1)
+        (E.trace old.1).target_wellFormed A true
+        (q1218_actual_prefix_splittingData (E.trace old.1)
+          (q97ActualFreeSparseSourceData source.molecule.data originalD))
+      let _initialR := fun old : Leaf E =>
+        (q1217ActualOutputState (E.target old.1) (E.trace old.1).target_wellFormed A true d ∘
+          (E.trace old.1).stateTransport) ''
+            (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full ''
+              (input.support ∩ originalCell input E old))
+      let _gain := q1217ActualOutputGain N.data N.wellFormed A
+        (q1218ActualInitialGain trace source.gain) true
+      ∃ T : F.incidence.proposition1217Tally,
+        T.start = Finset.univ ∧
+        (T.fourCount : ℝ) ≤ 2 * K.cFive⁻¹ * (lower.rhoThird : ℝ) ∧
+        (∀ sa ∈ T.steps, F.incidence.PieceIsTwo sa.1 sa.2 ∨
+          F.incidence.PieceIsThree sa.1 sa.2 ∨ F.incidence.PieceIsFour sa.1 sa.2 ∨
+          F.incidence.PieceIsThirtyThreeA sa.1 sa.2) ∧
+      ∃ fixedT : ∀ old : Leaf E, (E.target old.1).incidence.proposition1217Tally,
+    ∃ phases : ∀ old : Leaf E,
+      CutStaged d (.leaf (E.target old.1) (E.trace old.1).target_wellFormed),
+      (∀ old, (q1217ActualSparseWitnessSplitting (D old) T (kS)).numCases ≤
+        (T.start.card * (30 * F.incidence.atomCount ^ 3 * F.incidence.portCount ^ 3) + 1) ^ kS ∧
+        (CutStaged.normalize (phases old)).subCases ≤
+          (q1217ActualSparseWitnessSplitting (D old) T (kS)).numCases *
+            8 ^ Fintype.card source.molecule.data.incidence.Atom ∧
+        ∃ fixedSteps : List (UpState (E.target old.1).incidence ×
+            Finset (E.target old.1).incidence.Atom),
+        ∃ fixedFin : UpState (E.target old.1).incidence,
+          (E.target old.1).incidence.ToyUpRun
+            (⟨Aᶜ, ∅, ∅⟩ : UpState (E.target old.1).incidence) fixedSteps fixedFin ∧
+          fixedFin.remaining = ∅ ∧ (fixedT old).start = Aᶜ ∧
+          (fixedT old).steps = (E.target old.1).incidence.proposition1218UpCutSteps fixedSteps) ∧
+      let word := leafPhaseWord input E phases
+      ∃ replacements : ∀ old : Leaf word,
+        Option (word.target old.1).incidence.proposition1217Tally,
+        (∀ old tally, replacements old = some tally → tally.start = Finset.univ) ∧
+        let next := actualLeafReplacementWord input word replacements
+        Fintype.card (Leaf next) =
+          ∑ old : Leaf E, (CutStaged.normalize (phases old)).subCases ∧
+        ∀ leaf : Leaf next,
+          leaf.2.Legal (initialState (next.target leaf.1)) ∧
+          Classified input next leaf ∧ GainPaidOnce (epsilon := parameters.epsilon) next leaf ∧
+          NineFiftyOne constants.toConstants input next leaf ∧
+          originalCell input next leaf = originalCell input word
+            (actualLeafReplacementWordOldLeaf input word replacements leaf) ∧
+          @Eq (GoodnessContext d (next.target leaf.1).incidence)
+            (@goodnessContext source family d parameters.epsilon input next leaf)
+            (@goodnessContext source family d parameters.epsilon input word
+              (actualLeafReplacementWordOldLeaf input word replacements leaf)) ∧
+          (∀ X ∈ outputMolecule next leaf, ¬ X.IsThirtyThreeB)
+
+theorem actual_selected_half_none_replacement_packet_of_source_clauses
+    (d : ℕ) (constants : CombinationConstants) (K : LayerSelectionConstants) (cEight : ℝ)
+    (parameters : Proposition325Parameters) (source : InitialGainMolecule)
+    (lowestSource : source.molecule.data.layers.bounds.ellLo = 1)
+    (layerCap : source.molecule.data.layers.bounds.ellHi ≤ parameters.L)
+    (clauseB : ∀ layer,
+      source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+    (sourceForests : ∀ layer,
+      source.molecule.data.ExactLayerClusterGraphIsForest source.molecule.wellFormed layer)
+    (clusterCaps : ∀ layer, ∀ cluster : source.molecule.data.ExactLayerCluster layer,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed layer cluster ≤
+        (parameters.Gamma : ℤ))
+    (lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    {family : Family} (input : QualifiedSourceInput source family d parameters.epsilon)
+    (originalD : source.molecule.data.incidence.SplittingData d)
+    (originalEpsilon : originalD.eps = parameters.epsilon)
+    (rootSmall : (rootCard source : ℝ) < constants.cTwelve⁻¹ * (source.definition71Rho : ℝ))
+    (recSmall : (layerSelectionTotalRecollisions source.molecule.data.layers
+      source.molecule.wellFormed.bondOrientation : ℝ) ≤
+        K.cTen⁻¹ * (source.molecule.definition71Rho : ℝ))
+    (fivePayment : 2560 * ((d : ℝ) - 1) ≤ upsilon d * K.cFive)
+    (tenPayment : 1280 * ((d : ℝ) - 1) * cEight ≤ upsilon d * K.cTen)
+    (thirteenPayment : 5760 * cEight ≤ upsilon d * constants.cThirteen)
+    (gammaPayment : 4 * ((d : ℝ) + upsilon d / 2) * cEight *
+      (2 * (parameters.Gamma : ℝ) + 5) ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * K.cTen)
+    (rootPayment : 72 * ((d : ℝ) + upsilon d / 2) * cEight ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * constants.cTwelve)
+    (gainPayment : 18 * cEight ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * constants.cThirteen)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (completed : trace.IsCompletedOriginalLayerRefinement rfl
+      (Finset.univ : Finset (AtomLayer source.molecule.data.layers.bounds)).toList)
+    (full : N.data.IsFull) (regular : N.data.incidence.IsRegular)
+    (noTwo : N.data.incidence.NoTwoOvSegments)
+    (R : N.data.layers.Refinement) (empty : R.deleted = ∅)
+    (ordered : ∀ first second, N.data.incidence.Parent first second →
+      (R.thinLayer second).Le (R.thinLayer first))
+    (cap : ∀ atom, R.index atom ≤ parameters.Gamma + 1)
+    (closed : ∀ layer, N.data.incidence.tr129ZeroThinLayerClosed R layer)
+    (positive : ∀ layer : AtomLayer N.data.layers.bounds, ∀ k : ℕ, 1 ≤ k →
+      N.data.incidence.bondComponentNumber (R.atomsAtThin ⟨layer, k⟩) ≤
+        layerSelectionLayerRecollisions N.data.layers N.wellFormed.bondOrientation layer)
+    (upper : q1213OriginalHalfUpper N R parameters.Gamma K)
+    (lower : q1213OriginalHalfLower upper)
+    (rhoNine : (source.definition71Rho : ℝ) ≤ 9 * (source.molecule.definition71Rho : ℝ))
+    (bareUpper : (source.molecule.definition71Rho : ℝ) ≤ cEight * (lower.rhoThird : ℝ))
+    (sigmaSmall : (trace.stepCount : ℝ) ≤
+      K.cTen⁻¹ * (source.molecule.definition71Rho : ℝ))
+    (packet : q97ActualSelectedNonePhasePacket d constants K parameters source
+      N trace R upper lower input originalD) :
+    q97ActualSelectedNoneReplacementPacket d constants K parameters source
+      N trace R upper lower input originalD := by
+  intro absent baseWord E A F kS D initialR gain
+  obtain ⟨T, whole, fourPaid, shapes, fixedT, phases, phaseBounds, leafCard, leaves⟩ := packet absent
+  have payload : replacement_supplied_phase_payload input N trace originalD
+      E.preSplit E.preSplit_noCut E.preSplit_certified A lower.rhoThird T.fourCount phases := by
+    intro leaf
+    obtain ⟨legal, classified, _paid, nativeOutput, _nativeCells, _nativeCuts, _history, _index,
+      _valid, _nativeSame, _originalOutput, _cells, _restriction, _nativeRun, _cuts, imageEq,
+      _positions, _goodRead, _fourRead, _fixedBudget, badBudget, _subset, _initialCharged,
+      _filledBudget, _noneBudget, emptyBudget, ownerFamily, alternative, noThirtyThreeB⟩ := leaves leaf
+    exact ⟨legal, classified, noThirtyThreeB, nativeOutput, imageEq, emptyBudget,
+      ownerFamily, alternative, badBudget⟩
+  have scalarPayment := selected_half_root_scalar_payment d constants K cEight source
+    parameters.Gamma parameters.L lower.rhoThird trace.stepCount
+    rhoNine bareUpper rootSmall sigmaSmall recSmall gammaPayment rootPayment gainPayment
+  obtain ⟨replacements, replacementWhole, replacementCard, finalRead⟩ :=
+    replacement_table_of_supplied_half_phase_payload d constants K cEight parameters source
+      lowestSource layerCap clauseB sourceForests clusterCaps lifespans sourceNoTwo
+      input originalD originalEpsilon N trace completed full regular noTwo R empty ordered
+      cap closed positive A lower.rhoThird T.fourCount rhoNine bareUpper fourPaid sigmaSmall
+      fivePayment tenPayment thirteenPayment E.preSplit E.preSplit_noCut E.preSplit_certified
+      phases payload scalarPayment.1 scalarPayment.2
+  exact ⟨T, whole, fourPaid, shapes, fixedT, phases, phaseBounds, replacements,
+    replacementWhole, replacementCard.trans leafCard, finalRead⟩
+
+
+
+/-- The NONE consumer of the retained ALL packet. All source geometry and the
+raw tally/count certificate are read from this SAME packet; no source selector runs. -/
+theorem actual_selected_all_layer_half_none_replacement_of_source_clauses
+    (d : ℕ) (constants : CombinationConstants) (K : LayerSelectionConstants) (cEight : ℝ)
+    (six : 32 ≤ K.cSix) (fiveThin : 2 * K.cFive⁻¹ ≤ 1) (eightPositive : 0 < cEight)
+    (parameters : Proposition325Parameters) (source : InitialGainMolecule)
+    (ell : PositiveCumulantLayerIndex parameters.L)
+    (clauses : Boltzmann.HardSphere.Proposition97ErrorFinale.SmallRootClauses
+      (parameters.fParameters ell) source)
+    {family : Family} (input : QualifiedSourceInput source family d parameters.epsilon)
+    (originalD : source.molecule.data.incidence.SplittingData d)
+    (originalEpsilon : originalD.eps = parameters.epsilon)
+    (rootSmall : (rootCard source : ℝ) < constants.cTwelve⁻¹ * (source.definition71Rho : ℝ))
+    (recSmall : (layerSelectionTotalRecollisions source.molecule.data.layers
+      source.molecule.wellFormed.bondOrientation : ℝ) ≤
+        K.cTen⁻¹ * (source.molecule.definition71Rho : ℝ))
+    (fivePayment : 2560 * ((d : ℝ) - 1) ≤ upsilon d * K.cFive)
+    (tenPayment : 1280 * ((d : ℝ) - 1) * cEight ≤ upsilon d * K.cTen)
+    (thirteenPayment : 5760 * cEight ≤ upsilon d * constants.cThirteen)
+    (gammaPayment : 4 * ((d : ℝ) + upsilon d / 2) * cEight *
+      (2 * (parameters.Gamma : ℝ) + 5) ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * K.cTen)
+    (rootPayment : 72 * ((d : ℝ) + upsilon d / 2) * cEight ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * constants.cTwelve)
+    (gainPayment : 18 * cEight ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((parameters.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (parameters.L : ℝ))) * constants.cThirteen)
+    (packet : q97ActualSelectedAllLayerHalfPacket parameters source K cEight) :
+    q97ActualSelectedNoneReplacementPacket d constants K parameters source packet.N packet.trace
+      packet.R packet.upper packet.lower input originalD := by
+  have layerCap : source.molecule.data.layers.bounds.ellHi ≤ parameters.L := by
+    rw [clauses.highest]
+    exact (parameters.fParameters ell).ell_le_L
+  have clusterCaps : ∀ layer, ∀ cluster : source.molecule.data.ExactLayerCluster layer,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed layer cluster ≤
+        (parameters.Gamma : ℤ) := fun layer cluster => ((clauses.carrier layer).2.2 cluster).2
+  have realSteps : (packet.trace.stepCount : ℝ) ≤
+      (layerSelectionTotalRecollisions source.molecule.data.layers
+        source.molecule.wellFormed.bondOrientation : ℝ) := by
+    exact_mod_cast selected_steps_le_original_total source.molecule Finset.univ
+      packet.trace.stepCount packet.budget
+  have sigmaSmall := realSteps.trans recSmall
+  have bareUpper : (source.molecule.definition71Rho : ℝ) ≤ cEight * (packet.lower.rhoThird : ℝ) := by
+    have scaled := mul_le_mul_of_nonneg_left packet.density eightPositive.le
+    simpa only [← mul_assoc, mul_inv_cancel₀ eightPositive.ne', one_mul] using scaled
+  have rhoNine : (source.definition71Rho : ℝ) ≤ 9 * (source.molecule.definition71Rho : ℝ) := by
+    exact_mod_cast packet.correctedBound.le
+  have phases := actual_selected_half_none_phase_packet_of_source_clauses d constants K cEight
+    six fiveThin parameters source packet.lowestSource clauses.clauseB clauses.forests clauses.lifespans
+    clauses.noTwo input originalD originalEpsilon packet.N packet.trace packet.R packet.empty
+    packet.ordered packet.upper packet.lower packet.noneSource
+  exact actual_selected_half_none_replacement_packet_of_source_clauses d constants K cEight
+    parameters source packet.lowestSource layerCap clauses.clauseB clauses.forests clusterCaps
+    clauses.lifespans clauses.noTwo input originalD originalEpsilon rootSmall recSmall
+    fivePayment tenPayment thirteenPayment gammaPayment rootPayment gainPayment
+    packet.N packet.trace packet.completed packet.full packet.regular packet.noTwo packet.R
+    packet.empty packet.ordered packet.cap packet.closed packet.positive packet.upper packet.lower
+    rhoNine bareUpper sigmaSmall phases
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified
