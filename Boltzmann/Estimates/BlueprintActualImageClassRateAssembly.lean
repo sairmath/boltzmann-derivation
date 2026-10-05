@@ -754,18 +754,20 @@ def UniformActualImageCandidateRateProducer (d L : ℕ) (hd : 2 ≤ d)
         LaterErrorImageCandidateRate hd two f0 finite constants ell convention paymentWidth ∧
         FirstErrorImageCandidateRate hd two f0 finite constants ell paymentWidth
 
-/-- The assembled uniform I1 statement: at the fixed candidate-counted
-constants there is one epsilon threshold, fixed by the dimension and layer
-count alone, under which the uniform per-candidate producer yields the
-three actual image class rates. The normalization support thresholds come
-from the published actual regular and bounded-error threshold theorems. -/
-theorem exists_candidateCounted_actualImageClassIntegralRates_of_uniformProducer
+/-- The explicit-witness form of the uniform packaging: at the fixed
+candidate-counted constants there is one epsilon threshold, fixed by the
+dimension and layer count alone, under which the uniform per-candidate
+producer yields the three actual image class rates. The normalization
+support thresholds come from the published actual regular and bounded-error
+threshold theorems. This form keeps the constants concrete for the
+downstream conditional consumers. -/
+theorem exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_uniformProducer
     (d L : ℕ) (hd : 2 ≤ d) (constants : ClassIntegralRateConstants)
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
     (rateEpsilon0 : ℝ) (ratePositive : 0 < rateEpsilon0)
     (producer : UniformActualImageCandidateRateProducer d L hd constants paymentWidth
       rateEpsilon0) :
-    ∃ (countedConstants : ClassIntegralRateConstants) (epsilon0 : ℝ), 0 < epsilon0 ∧
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
       ∀ (parameters : Proposition325Parameters),
         parameters.DimensionCompatible d → parameters.L = L →
         parameters.epsilon ≤ epsilon0 →
@@ -774,14 +776,13 @@ theorem exists_candidateCounted_actualImageClassIntegralRates_of_uniformProducer
           (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
           (convention : InitialLinkBoundaryConvention)
           (ell : PositiveCumulantLayerIndex parameters.L),
-          ActualImageClassIntegralRates hd two f0 finite countedConstants ell convention
-            paymentWidth := by
+          ActualImageClassIntegralRates hd two f0 finite
+            (fixedCandidateCountedConstants d L constants) ell convention paymentWidth := by
   obtain ⟨regularThreshold, regularThresholdPositive, regularSupport⟩ :=
     Section92NormalizedRegularReadback.exists_actual_regular_support_threshold d L
   obtain ⟨errorThreshold, errorThresholdPositive, errorSupport⟩ :=
     exists_actual_boundedError_support_threshold d L
-  refine ⟨fixedCandidateCountedConstants d L constants,
-    min rateEpsilon0 (min 1 (min regularThreshold errorThreshold)),
+  refine ⟨min rateEpsilon0 (min 1 (min regularThreshold errorThreshold)),
     lt_min ratePositive
       (lt_min (by norm_num) (lt_min regularThresholdPositive errorThresholdPositive)), ?_⟩
   intro parameters compatible sameL small logSmall two f0 finite convention ell
@@ -834,6 +835,30 @@ theorem exists_candidateCounted_actualImageClassIntegralRates_of_uniformProducer
     paymentWidth widthNonnegative dimension logSmall smallOne
     regularSupportSmall laterErrorSupportSmall firstErrorSupportSmall
     regularRate laterErrorRate firstErrorRate
+
+/-- The assembled uniform I1 statement: the same production with the
+constants existentially packaged. -/
+theorem exists_candidateCounted_actualImageClassIntegralRates_of_uniformProducer
+    (d L : ℕ) (hd : 2 ≤ d) (constants : ClassIntegralRateConstants)
+    (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
+    (rateEpsilon0 : ℝ) (ratePositive : 0 < rateEpsilon0)
+    (producer : UniformActualImageCandidateRateProducer d L hd constants paymentWidth
+      rateEpsilon0) :
+    ∃ (countedConstants : ClassIntegralRateConstants) (epsilon0 : ℝ), 0 < epsilon0 ∧
+      ∀ (parameters : Proposition325Parameters),
+        parameters.DimensionCompatible d → parameters.L = L →
+        parameters.epsilon ≤ epsilon0 →
+        (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon| →
+        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
+          (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
+          (convention : InitialLinkBoundaryConvention)
+          (ell : PositiveCumulantLayerIndex parameters.L),
+          ActualImageClassIntegralRates hd two f0 finite countedConstants ell convention
+            paymentWidth := by
+  obtain ⟨epsilon0, positive, rates⟩ :=
+    exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_uniformProducer
+      d L hd constants paymentWidth widthNonnegative rateEpsilon0 ratePositive producer
+  exact ⟨fixedCandidateCountedConstants d L constants, epsilon0, positive, rates⟩
 
 end UniformPackaging
 
