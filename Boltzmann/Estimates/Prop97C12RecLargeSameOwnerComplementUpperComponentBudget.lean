@@ -139,12 +139,15 @@ private theorem same_owner_original_upper_rank
       · simp only [if_neg above]
     _ = _ := by simp only [Finset.sum_filter]
 
-theorem c12_recLarge_same_owner_complement_upper_component_budget
+/-- The same budget from the source facts it reads: Clause B and the cluster
+forests of every layer. -/
+theorem c12_recLarge_same_owner_complement_upper_component_budget_of_facts
     {parameters : MoleculeData.Definition320Parameters}
-    {family : Family}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
+    (clauseB : ∀ layer, source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+    (forests : ∀ layer, source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed layer)
     (one : AtomLayer source.molecule.data.layers.bounds)
     (L : ℕ) (K : LayerSelectionConstants)
     (indices : ∀ layer : AtomLayer N.data.layers.bounds,
@@ -172,8 +175,8 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget
   intro M R bot X A Y D U
   let t : AtomLayer N.data.layers.bounds := AtomLayer.cast trace.bounds_eq one
   let B : Finset M.Atom := A \ Y
-  have geometry := c12_recLarge_same_owner_complement_geometry
-    source N trace member one L K indices actual
+  have geometry := c12_recLarge_same_owner_complement_geometry_of_clauseB
+    source N trace one (clauseB one) L K indices actual
   obtain ⟨_physical, _zeroAt, _lower, upper, _markedSubset, _markedClosed,
     _complementClosed, roots, _convex, uniqueness⟩ := geometry
   change U = N.data.layers.atomsIoi t.val ∪ B at upper
@@ -324,7 +327,6 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget
           simpa only [if_neg bottom] using
             Cstd.clauseSeven k (aboveStandard above) high line occurs notExceptional }
 
-  obtain ⟨clauseB, forests⟩ := same_owner_source_ascent_clauses source member
   have charged := same_owner_complement_upper_inventory_le (parameters := parameters)
     source.molecule N clauseB forests trace one L K indices actual C
       rfl rfl (fun _ => rfl) (fun _ => rfl)
@@ -340,6 +342,39 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget
   rw [top, q1213_actual_prefix_root_count trace,
     same_owner_original_upper_rank source.molecule N trace forests one] at bound
   simpa only [LayerData.rootLineNumber, Nat.add_assoc] using bound
+
+theorem c12_recLarge_same_owner_complement_upper_component_budget
+    {parameters : MoleculeData.Definition320Parameters}
+    {family : Family}
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (member : QualifiedMember parameters family source)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (L : ℕ) (K : LayerSelectionConstants)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource source.molecule N trace one
+      L parameters.recollisionCap K indices) :
+    let M := N.data.incidence
+    let R := actualGlobalThinRefinement N.data N.wellFormed indices
+    let bot : ThinLayer N.data.layers.bounds :=
+      ⟨AtomLayer.cast trace.bounds_eq one, 0⟩
+    let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+    let A := R.atomsThinIcc bot bot
+    let Y := M.p1211MarkedUnion A X
+    let D := R.atomsThinIio bot
+    let U := (Finset.univ \ Y) \ D
+    M.bondComponentNumber U ≤
+      source.molecule.data.layers.rootLineNumber + 2 * trace.stepCount +
+        2 * ((parameters.recollisionCap + 1) *
+          ∑ layer ∈ (Finset.univ : Finset
+            (AtomLayer source.molecule.data.layers.bounds)).filter
+              (fun layer => one.val < layer.val),
+            layerSelectionLayerRecollisions source.molecule.data.layers
+              source.molecule.wellFormed.bondOrientation layer) := by
+  obtain ⟨clauseB, forests⟩ := same_owner_source_ascent_clauses source member
+  exact c12_recLarge_same_owner_complement_upper_component_budget_of_facts
+    source N trace clauseB forests one L K indices actual
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

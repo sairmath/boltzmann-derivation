@@ -407,16 +407,17 @@ private theorem roots_exist (M N : LabeledMolecule) (trace : ODeletionPrefix M.d
   rw [Finset.card_image_of_injective _ rootInjective, Finset.card_attach]
 
 private theorem original_rank_credit
-    {parameters : MoleculeData.Definition320Parameters} {family : Family}
-    (source : InitialGainMolecule) (member : QualifiedMember parameters family source)
+    {parameters : MoleculeData.Definition320Parameters}
+    (source : InitialGainMolecule)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
     (forest : source.molecule.data.ExactLayerClusterGraphIsForest source.molecule.wellFormed one) :
     layerSelectionLayerRecollisions source.molecule.data.layers
         source.molecule.wellFormed.bondOrientation one ≤
       parameters.recollisionCap * (positiveClusters source.molecule one).card := by
   let M := source.molecule
-  have caps := (Boltzmann.HardSphere.Proposition97Blueprint.q97_bounded_member_layer_carrier
-    parameters family source member.1 one).2.2
   have castRank :
       (layerSelectionLayerRecollisions M.data.layers M.wellFormed.bondOrientation one : ℤ) =
         ∑ cluster : M.data.ExactLayerCluster one,
@@ -435,20 +436,25 @@ private theorem original_rank_credit
     apply Finset.sum_le_sum
     intro cluster _
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed one cluster
-    · simpa only [if_pos live, mul_one] using (caps cluster).2
+    · simpa only [if_pos live, mul_one] using caps cluster
     · rw [if_neg live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed one cluster
       omega
   exact_mod_cast bound
 
-theorem c12_recLarge_same_owner_small_bottom_choice_two_root_ledger
+/-- The same ledger from the source facts it reads: NoTwo and the recollision
+caps of the clusters of `one`. -/
+theorem c12_recLarge_same_owner_small_bottom_choice_two_root_ledger_of_facts
     {parameters : MoleculeData.Definition320Parameters} {family : Family}
     {d : ℕ} {epsilon : ℝ}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (input : QualifiedSourceInput source family d epsilon)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
     (forest : source.molecule.data.ExactLayerClusterGraphIsForest
       source.molecule.wellFormed one)
     (L : ℕ) (K : LayerSelectionConstants)
@@ -515,12 +521,12 @@ theorem c12_recLarge_same_owner_small_bottom_choice_two_root_ledger
   have union := unionAtoms_rootSetups source.molecule N trace one forest roots subset image
   have unionY : unionAtoms (rootSetups source.molecule N trace one forest roots subset) = Y :=
     union.trans region
-  obtain ⟨C, four, Qcard⟩ := caseA_chain input N trace one member.2.noTwoOvSegments forest
+  obtain ⟨C, four, Qcard⟩ := caseA_chain input N trace one sourceNoTwo forest
     roots subset injective image
   let C' := C.castTarget (congrArg (fun Z : Finset M.Atom => Finset.univ \ Z) region)
   have four' : C'.fourTotal ≤ roots.card := four
   have Qcard' : Fintype.card C'.Q = (positive \ roots).card := Qcard
-  have rank := original_rank_credit source member one forest
+  have rank := original_rank_credit source one caps forest
   have split : (positive \ roots).card + roots.card = positive.card :=
     Finset.card_sdiff_add_card_eq_card subset
   have credit : r ≤ (parameters.recollisionCap : ℝ) *
@@ -535,6 +541,60 @@ theorem c12_recLarge_same_owner_small_bottom_choice_two_root_ledger
     exact smallBottom
   exact ⟨count, region, roots, subset, injective, image, rootsCount, unionY,
     C', four', Qcard', credit, small⟩
+
+theorem c12_recLarge_same_owner_small_bottom_choice_two_root_ledger
+    {parameters : MoleculeData.Definition320Parameters} {family : Family}
+    {d : ℕ} {epsilon : ℝ}
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (member : QualifiedMember parameters family source)
+    (input : QualifiedSourceInput source family d epsilon)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (forest : source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed one)
+    (L : ℕ) (K : LayerSelectionConstants)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource source.molecule N trace one
+      L parameters.recollisionCap K indices)
+    (smallBottom :
+      let R := actualGlobalThinRefinement N.data N.wellFormed indices
+      let bot : ThinLayer N.data.layers.bounds := ⟨AtomLayer.cast trace.bounds_eq one, 0⟩
+      let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+      (N.data.incidence.p1211ComponentNumber (R.atomsThinIcc bot bot) X : ℝ) <
+        K.cFive⁻¹ * (layerSelectionLayerRecollisions source.molecule.data.layers
+          source.molecule.wellFormed.bondOrientation one : ℝ)) :
+    let M := N.data.incidence
+    let R := actualGlobalThinRefinement N.data N.wellFormed indices
+    let bot : ThinLayer N.data.layers.bounds := ⟨AtomLayer.cast trace.bounds_eq one, 0⟩
+    let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+    let A := R.atomsThinIcc bot bot
+    let Y := M.p1211MarkedUnion A X
+    let Nzbot := M.p1211ComponentNumber A X
+    let positive := C12ChoiceTwo.positiveClusters source.molecule one
+    let owner := C12ChoiceTwo.clusterOwner source.molecule N trace one
+    let r : ℝ := layerSelectionLayerRecollisions source.molecule.data.layers
+      source.molecule.wellFormed.bondOrientation one
+    (positive.image owner).card = Nzbot ∧
+      C12ChoiceTwo.caseARegion source.molecule N trace one = Y ∧
+      ∃ roots : Finset (source.molecule.data.ExactLayerCluster one),
+        ∃ subset : roots ⊆ positive,
+          Set.InjOn owner roots ∧ roots.image owner = positive.image owner ∧
+          roots.card = Nzbot ∧
+          C12ChoiceTwo.unionAtoms
+            (C12ChoiceTwo.rootSetups source.molecule N trace one forest roots subset) = Y ∧
+          ∃ C : C12ChoiceTwo.Chain N.data epsilon
+              (C12ChoiceTwo.physicalSupport input trace) Finset.univ (Finset.univ \ Y),
+            C.fourTotal ≤ roots.card ∧
+            Fintype.card C.Q = (positive \ roots).card ∧
+            r ≤ (parameters.recollisionCap : ℝ) *
+              ((Fintype.card C.Q : ℝ) + (roots.card : ℝ)) ∧
+            (roots.card : ℝ) < K.cFive⁻¹ * r := by
+  exact c12_recLarge_same_owner_small_bottom_choice_two_root_ledger_of_facts source N trace
+    member.2.noTwoOvSegments input one
+    (fun cluster => ((Boltzmann.HardSphere.Proposition97Blueprint.q97_bounded_member_layer_carrier
+      parameters family source member.1 one).2.2 cluster).2)
+    forest L K indices actual smallBottom
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

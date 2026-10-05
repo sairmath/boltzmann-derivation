@@ -288,15 +288,13 @@ private theorem q97_original_bottom_remaining_component_roots
           (Relation.EqvGen.symm _ _ joinedB)
       _ = component := Quotient.out_eq component
 
-/-- The original selected band and its literal complement produce their own
-component roots and line geometry on the same actual prefix. -/
-theorem c12_recLarge_same_owner_complement_geometry
+/-- The same geometry from the only source fact it reads: Clause B at `one`. -/
+theorem c12_recLarge_same_owner_complement_geometry_of_clauseB
     {parameters : MoleculeData.Definition320Parameters}
-    {family : Family}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
-    (member : QualifiedMember parameters family source)
     (one : AtomLayer source.molecule.data.layers.bounds)
+    (clauseB : source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed one)
     (L : ℕ) (K : LayerSelectionConstants)
     (indices : ∀ layer : AtomLayer N.data.layers.bounds,
       (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
@@ -346,18 +344,61 @@ theorem c12_recLarge_same_owner_complement_geometry
   have partition : U = N.data.layers.atomsIoi t.val ∪ B :=
     complement_physical_partition N.data t A Y D band down marked
   have convexA : M.r105LineConvex A := band_line_convex N R actual.empty actual.ordered bot
-  have clauseB : source.molecule.data.Definition320ClauseBAt
-      source.molecule.wellFormed one := by
-    have bounded := member.1
-    cases family with
-    | regular => exact bounded.2.2.2.2.1 one
-    | error => exact bounded.1.2.2.2.2.2.1 one
   have roots := q97_original_bottom_remaining_component_roots source.molecule N trace
     one clauseB L K indices actual A B band Finset.sdiff_subset convexA remainingClosed
   have convexU : M.r105LineConvex U :=
     complement_line_convex N R actual.empty actual.ordered bot Y marked markedClosed
   exact ⟨band, thinBand, down, partition, marked, markedClosed, remainingClosed,
     roots, convexU, M.r105Remark105i_b1213 N.wellFormed.linePathWellFormed convexU⟩
+
+
+/-- The original selected band and its literal complement produce their own
+component roots and line geometry on the same actual prefix. -/
+theorem c12_recLarge_same_owner_complement_geometry
+    {parameters : MoleculeData.Definition320Parameters}
+    {family : Family}
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (member : QualifiedMember parameters family source)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (L : ℕ) (K : LayerSelectionConstants)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource source.molecule N trace one
+      L parameters.recollisionCap K indices) :
+    let M := N.data.incidence
+    let R := actualGlobalThinRefinement N.data N.wellFormed indices
+    let t := AtomLayer.cast trace.bounds_eq one
+    let bot : ThinLayer N.data.layers.bounds := ⟨t, 0⟩
+    let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+    let A := R.atomsThinIcc bot bot
+    let Y := M.p1211MarkedUnion A X
+    let D := R.atomsThinIio bot
+    let U := (Finset.univ \ Y) \ D
+    let B := A \ Y
+    A = N.data.layers.atomsAt t ∧
+      R.atomsAtThin bot = A ∧
+      D = N.data.layers.atomsIio t.val ∧
+      U = N.data.layers.atomsIoi t.val ∪ B ∧
+      Y ⊆ A ∧
+      p1211ClosedIn M Y A ∧
+      p1211ClosedIn M B A ∧
+      (∀ component : M.BondComponent B,
+        ∃ root : source.molecule.data.ExactLayerLine one,
+          root.val ∈ source.molecule.data.layers.linesCrossingAt one ∧
+          trace.lineEquiv root.val ∈ N.data.layers.linesCrossingAt t ∧
+          ∃ atom : M.AtomIn B,
+            M.atomBondComponent B atom = component ∧
+            M.AtomOnLine atom.val (trace.lineEquiv root.val)) ∧
+      M.r105LineConvex U ∧ M.b1213Remark105 U := by
+  have clauseB : source.molecule.data.Definition320ClauseBAt
+      source.molecule.wellFormed one := by
+    have bounded := member.1
+    cases family with
+    | regular => exact bounded.2.2.2.2.1 one
+    | error => exact bounded.1.2.2.2.2.2.1 one
+  exact c12_recLarge_same_owner_complement_geometry_of_clauseB source N trace one clauseB
+    L K indices actual
 
 end
 
