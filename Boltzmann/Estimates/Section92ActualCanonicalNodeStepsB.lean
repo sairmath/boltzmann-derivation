@@ -1141,6 +1141,269 @@ theorem selected_c_gaussian_inventory_at_costB (R : FreeRemainder target)
 
 end SelectedSteps
 
+/-! ## The `{33B}` node at a fixed cost, and the node dispatch -/
+
+section Dispatch
+
+open ActualNormalThreeAngularChart Section92ActualCanonicalCThreeNativeEvent
+open Section92ActualOriginalPrefixTransitionReadbackB
+
+variable {target : MoleculeData} {dimension : ℕ}
+
+/-- A `{33B}` leaf has at most two fixed ends: its fixed top and its fixed
+bottom. -/
+theorem twoSidedLeaf_fixedEnd_card_le {L : MoleculeData} {lwf : L.WellFormed}
+    (leaf : TwoSidedLeaf L lwf) : L.incidence.fixedEndEdges.card ≤ 2 := by
+  have sub : L.incidence.fixedEndEdges ⊆ {leaf.topEdge, leaf.bottomEdge.1} := by
+    intro edge member
+    rcases leaf.fixed_cases edge member with same | same <;> simp [same]
+  exact (Finset.card_le_card sub).trans (Finset.card_le_two)
+
+/-- **The `{33B}` node as one inventory step at the fixed cost**
+`M · exp(2γ · cap²)`. -/
+theorem thirtyThreeB_gaussian_inventory_at_costB (R : FreeRemainder target)
+    (selection : Finset R.data.incidence.Atom)
+    (leaf : TwoSidedLeaf (generalCutOutputData R.data R.wf selection false)
+      (generalCutOutputData_wellFormed R.data R.wf selection false))
+    (next : CoSpineBOn (R.peel selection).data (R.peel selection).wf)
+    (current : CPSAtB dimension R
+      ⟨.cut selection next.1 (.leaf _ _), .thirtyThreeB selection leaf next.1 next.2⟩)
+    (epsilon gamma cap : ℝ) (gammaNonnegative : 0 ≤ gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (capped : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ edge, ‖(parent.1 edge).2‖ ≤ cap)
+    (S : Set (Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence))
+    (measurableS : MeasurableSet S)
+    (inS : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ S)
+    (M : ℝ≥0∞) (finiteM : M ≠ ⊤)
+    (mass : ∀ free, ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+        (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+      leaf.stepKernel R.full dimension epsilon free S ≤ M)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAtB current gamma G C) :
+    GaussianInventoryAtB (current.afterThirtyThreeB R selection leaf next epsilon) gamma G
+      (M * ENNReal.ofReal (Real.exp (gamma * (2 * cap ^ 2))) * C) := by
+  refine ⟨ENNReal.mul_ne_top (ENNReal.mul_ne_top finiteM ENNReal.ofReal_ne_top) previous.1, ?_⟩
+  intro scalar free
+  refine (thirtyThreeB_inventory_stepB R selection leaf next current epsilon gamma cap
+    gammaNonnegative C G supported capped S measurableS inS M mass previous.2 scalar free).trans ?_
+  apply ENNReal.div_le_div_right
+  have card := twoSidedLeaf_fixedEnd_card_le leaf
+  have exponent : gamma *
+      (((generalCutOutputData R.data R.wf selection false).incidence.fixedEndEdges.card : ℝ) *
+        cap ^ 2) ≤ gamma * (2 * cap ^ 2) := by
+    apply mul_le_mul_of_nonneg_left _ gammaNonnegative
+    exact mul_le_mul_of_nonneg_right (by exact_mod_cast card) (sq_nonneg cap)
+  calc
+    _ ≤ M * ENNReal.ofReal (Real.exp (gamma * (2 * cap ^ 2))) *
+        (C * ENNReal.ofReal (Real.exp (-gamma *
+          ∑ edge ∈ (R.peel selection).data.incidence.bottomEndEdges, ‖(free.1 edge).2‖ ^ 2))) :=
+      mul_le_mul_left (mul_le_mul_right
+        (ENNReal.ofReal_le_ofReal (Real.exp_le_exp.mpr exponent)) M) _
+    _ = _ := by ac_rfl
+
+/-- The continuation readback of an actual node (copy of the private
+`node_spine_readback` in `Section92ActualCanonicalCThreeNativeEvent`, on the
+extended co-spine). -/
+private theorem node_spine_readbackB (R : FreeRemainder target)
+    (node' node : PeelNodeB R.data R.wf) (sameNode : node' = node)
+    (next' : CoSpineBOn (R.peel node'.selection).data (R.peel node'.selection).wf)
+    (next : CoSpineBOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (sameNext : HEq next' next) :
+    HEq (⟨.cut node'.selection next'.1 (.leaf _ _), node'.node next'.1 next'.2⟩ :
+      CoSpineBOn R.data R.wf)
+      (⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩ :
+        CoSpineBOn R.data R.wf) := by
+  cases sameNode
+  have nextEq : next' = next := eq_of_heq sameNext
+  cases nextEq
+  exact HEq.rfl
+
+-- copy of the private same_head_lift in Section92ActualCanonicalCThreeNativeEvent (extended)
+private theorem same_head_liftB {R : FreeRemainder target}
+    {spine' spine : CoSpineBOn R.data R.wf}
+    (head' : CPSAtB dimension R spine') (head : CPSAtB dimension R spine)
+    (sameSpine : HEq spine' spine) (sameHead : HEq head' head) :
+    head'.lift = head.lift := by
+  have spineEq : spine' = spine := eq_of_heq sameSpine
+  cases spineEq
+  have headEq : head' = head := eq_of_heq sameHead
+  cases headEq
+  rfl
+
+/-- The per-node cost of the extended fold: the published kept cost, the
+`{33B}` cost `M · exp(2γ · cap²)`, and one for a selected node. -/
+def nodeGaussianCostB (R : FreeRemainder target) (node : PeelNodeB R.data R.wf)
+    (epsilon gamma : ℝ) (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) (M cap : ℝ) : ℝ≥0∞ :=
+  if kept : ∃ (selection : Finset R.data.incidence.Atom)
+      (step : KeptStep R.data R.wf selection), node = PeelNodeB.ofKept selection step then
+    keptGaussianCostB R (Classical.choose kept) (Classical.choose (Classical.choose_spec kept))
+      epsilon gamma a b center radius
+  else if ∃ (selection : Finset R.data.incidence.Atom)
+      (leaf : TwoSidedLeaf (generalCutOutputData R.data R.wf selection false)
+        (generalCutOutputData_wellFormed R.data R.wf selection false)),
+      node = ⟨selection, fun free next => .thirtyThreeB selection leaf free next⟩ then
+    ENNReal.ofReal M * ENNReal.ofReal (Real.exp (gamma * (2 * cap ^ 2)))
+  else 1
+
+theorem nodeGaussianCostB_ne_top (R : FreeRemainder target) (node : PeelNodeB R.data R.wf)
+    (epsilon gamma : ℝ) (gammaPositive : 0 < gamma) (a b : R.data.incidence.Atom → ℝ)
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ) (M cap : ℝ) :
+    nodeGaussianCostB R node epsilon gamma a b center radius M cap ≠ ⊤ := by
+  unfold nodeGaussianCostB
+  split_ifs with kept thirtyThreeB
+  · exact keptGaussianCostB_ne_top R _ _ epsilon gamma gammaPositive a b center radius
+  · exact ENNReal.mul_ne_top ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top
+  · exact ENNReal.one_ne_top
+
+/-- **One actual node of the extended fold**, read from the original chosen
+operation: kept and selected nodes through the published steps on the
+stand-in head, a `{33B}` node through its own step with the node's
+Proposition 9.3(2) mass `M` on the support set `S`. -/
+theorem actual_node_gaussian_inventory_at_costB
+    (R : FreeRemainder target) (node : PeelNodeB R.data R.wf)
+    (next : CoSpineBOn (R.peel node.selection).data (R.peel node.selection).wf)
+    (current : CPSAtB dimension R
+      ⟨.cut node.selection next.1 (.leaf _ _), node.node next.1 next.2⟩)
+    {afterR : FreeRemainder target} {afterSpine : CoSpineBOn afterR.data afterR.wf}
+    (after : CPSAtB dimension afterR afterSpine)
+    (sameR : afterR = R.peel node.selection) (sameNext : HEq next afterSpine)
+    (positiveDimension : 0 < dimension) (epsilon gamma : ℝ)
+    (positive : 0 < epsilon) (gammaPositive : 0 < gamma)
+    (G : Definition73AllEdgeRealAssociatedVariables dimension target.incidence → ℝ≥0∞)
+    (measurableG : Measurable G) (measurableCurrent : current.JointMeasurable)
+    (supported : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent ∈ (canonicalFamily R.wf atom).definition73RegularContactStateSet epsilon)
+    (a b : R.data.incidence.Atom → ℝ)
+    (clock : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ atom, parent.2 atom ∈ Set.Ioo (a atom) (b atom))
+    (center : R.data.incidence.Edge → Position dimension)
+    (radius : R.data.incidence.Edge → ℝ)
+    (boxed : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ ActualFreeSpatialBoxDescent.edgePositionBox R.data.incidence center radius)
+    (cap : ℝ)
+    (capped : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      ∀ edge, ‖(parent.1 edge).2‖ ≤ cap)
+    (S : Set (Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence))
+    (measurableS : MeasurableSet S)
+    (inS : ∀ scalar parent, current.lift (fun _ original => G original) scalar parent ≠ 0 →
+      parent ∈ S)
+    (M : ℝ) (mass : ∀ (selection : Finset R.data.incidence.Atom)
+      (leaf : TwoSidedLeaf (generalCutOutputData R.data R.wf selection false)
+        (generalCutOutputData_wellFormed R.data R.wf selection false)),
+      node = ⟨selection, fun free next => .thirtyThreeB selection leaf free next⟩ →
+      ∀ free, ENNReal.ofReal (definition73AssociatedEpsilonFactor dimension
+          (generalCutOutputData R.data R.wf selection false).incidence epsilon) *
+        leaf.stepKernel R.full dimension epsilon free S ≤ ENNReal.ofReal M)
+    (C : ℝ≥0∞) (previous : GaussianInventoryAtB current gamma G C)
+    (readback : AfterActualNodeReadbackB R node next epsilon current after) :
+    GaussianInventoryAtB after gamma G
+      (nodeGaussianCostB R node epsilon gamma a b center radius M cap * C) := by
+  classical
+  unfold AfterActualNodeReadbackB at readback
+  rcases readback with kept | thirtyThreeB | selectedO | selectedC
+  · rcases kept with ⟨certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let selection := Classical.choose certificate
+    let step : KeptStep R.data R.wf selection :=
+      Classical.choose (Classical.choose_spec certificate)
+    change node = PeelNodeB.ofKept selection step at nodeEq
+    have spineRead := node_spine_readbackB R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_liftB head' current spineRead headRead
+    have headMeasurable : head'.JointMeasurable := by
+      intro F measurableF
+      change Measurable (fun state : ℝ≥0∞ ×
+          Definition73AllEdgeRealAssociatedVariables dimension R.data.incidence =>
+        head'.lift F state.1 state.2)
+      rw [liftEq]
+      exact measurableCurrent F measurableF
+    have headInventory : GaussianInventoryAtB head' gamma G C :=
+      gaussian_inventory_at_transportB rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNodeB R.data R.wf => R.peel n.selection) nodeEq).symm.trans
+        sameR.symm
+    have bound := kept_gaussian_inventory_at_costB R selection step next' head'
+      positiveDimension epsilon gamma positive gammaPositive G measurableG headMeasurable
+        (by simpa only [liftEq] using supported) a b (by simpa only [liftEq] using clock)
+          center radius (by simpa only [liftEq] using boxed) C headInventory
+    have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G _ bound
+    simpa only [nodeGaussianCostB, dif_pos certificate, selection, step] using transported
+  · rcases thirtyThreeB with
+      ⟨notKept, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
+    let selection := Classical.choose certificate
+    let leaf : TwoSidedLeaf (generalCutOutputData R.data R.wf selection false)
+        (generalCutOutputData_wellFormed R.data R.wf selection false) :=
+      Classical.choose (Classical.choose_spec certificate)
+    change node = ⟨selection, fun free next => .thirtyThreeB selection leaf free next⟩ at nodeEq
+    have spineRead := node_spine_readbackB R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_liftB head' current spineRead headRead
+    have headInventory : GaussianInventoryAtB head' gamma G C :=
+      gaussian_inventory_at_transportB rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNodeB R.data R.wf => R.peel n.selection) nodeEq).symm.trans
+        sameR.symm
+    have bound := thirtyThreeB_gaussian_inventory_at_costB R selection leaf next' head'
+      epsilon gamma cap gammaPositive.le G (by simpa only [liftEq] using supported)
+        (by simpa only [liftEq] using capped) S measurableS (by simpa only [liftEq] using inS)
+          (ENNReal.ofReal M) ENNReal.ofReal_ne_top (mass selection leaf nodeEq) C headInventory
+    have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G _ bound
+    simpa only [nodeGaussianCostB, dif_neg notKept, if_pos certificate] using transported
+  · rcases selectedO with
+      ⟨notKept, notThirtyThreeB, certificate, nodeEq, next', head', nextRead, headRead,
+        afterRead⟩
+    let child := Classical.choose certificate
+    let deletion : ODeletion R.data child := Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase deletion.site.atom)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase deletion.site.atom,
+      fun free tail => .normalSelect deletion shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readbackB R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_liftB head' current spineRead headRead
+    have headInventory : GaussianInventoryAtB head' gamma G C :=
+      gaussian_inventory_at_transportB rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNodeB R.data R.wf => R.peel n.selection) nodeEq).symm.trans
+        sameR.symm
+    have bound := selected_o_gaussian_inventory_at_costB R deletion shape next' head' epsilon
+      gamma gammaPositive.le G (by simpa only [liftEq] using supported) C headInventory
+    have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G C bound
+    simpa only [nodeGaussianCostB, dif_neg notKept, if_neg notThirtyThreeB, one_mul]
+      using transported
+  · rcases selectedC with
+      ⟨notKept, notThirtyThreeB, notSelectedO, certificate, nodeEq, next', head', nextRead,
+        headRead, afterRead⟩
+    let site := Classical.choose certificate
+    let kind : R.data.incidence.atomKind site = .C :=
+      Classical.choose (Classical.choose_spec certificate)
+    let shape : (generalCutOutputData R.data R.wf (Finset.univ.erase site)
+        false).incidence.PieceIsThree Finset.univ Finset.univ :=
+      Classical.choose (Classical.choose_spec (Classical.choose_spec certificate))
+    change node = ⟨Finset.univ.erase site,
+      fun free tail => .collisionSelect R.wf site kind shape free tail⟩ at nodeEq
+    have spineRead := node_spine_readbackB R _ node nodeEq.symm next' next nextRead
+    have liftEq := same_head_liftB head' current spineRead headRead
+    have headInventory : GaussianInventoryAtB head' gamma G C :=
+      gaussian_inventory_at_transportB rfl spineRead.symm headRead.symm gamma G C previous
+    have remainderEq : R.peel _ = afterR :=
+      (congrArg (fun n : PeelNodeB R.data R.wf => R.peel n.selection) nodeEq).symm.trans
+        sameR.symm
+    have bound := selected_c_gaussian_inventory_at_costB R site kind shape next' head' epsilon
+      gamma gammaPositive.le G (by simpa only [liftEq] using supported) C headInventory
+    have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
+      afterRead.symm gamma G C bound
+    simpa only [nodeGaussianCostB, dif_neg notKept, if_neg notThirtyThreeB, one_mul]
+      using transported
+
+end Dispatch
+
 end
 
 end Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
