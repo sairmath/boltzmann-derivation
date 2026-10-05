@@ -62,6 +62,8 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredLatticeSourceEnvelope": 8,
+    "Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegral": 8,
     "Boltzmann.Estimates.ActualWordCanonicalPrefixPhysicalLayers": 8,
     "Boltzmann.Estimates.Section14ActualFNativePaperStep": 8,
     "Boltzmann.Estimates.Section6ActualCumulantIntegralSum": 8,
