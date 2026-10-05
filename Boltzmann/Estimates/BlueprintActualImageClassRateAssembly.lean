@@ -338,25 +338,89 @@ def FirstErrorImageCandidateRate (paymentWidth : ℝ) : Prop :=
 
 end CandidateRatePremises
 
+section SupportThresholds
+
+/-- The fixed actual regular normalization support threshold at dimension
+d and layer count L, chosen by the published threshold theorem: every
+exact-F representative's initial-link label set is bounded through its
+line count by the class line bound, which the natural caps pay
+logarithmically, so one threshold fixed before epsilon suffices. -/
+def actualRegularSupportThreshold (d L : ℕ) : ℝ :=
+  Classical.choose
+    (Section92NormalizedRegularReadback.exists_actual_regular_support_threshold d L)
+
+theorem actualRegularSupportThreshold_pos (d L : ℕ) :
+    0 < actualRegularSupportThreshold d L :=
+  (Classical.choose_spec
+    (Section92NormalizedRegularReadback.exists_actual_regular_support_threshold d L)).1
+
+/-- The support smallness of an actual regular representative, discharged
+inside the glue from its published caps. -/
+theorem initialLinkSupportSmall_of_actualRegularRepresentative
+    {parameters : Proposition325Parameters} {d L : ℕ}
+    (sameScales : parameters.scaleDimension = d) (sameL : parameters.L = L) (hd : 2 ≤ d)
+    (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
+    (small : parameters.epsilon ≤ actualRegularSupportThreshold d L)
+    (ell : PositiveCumulantLayerIndex parameters.L) (original : InitialGainMolecule)
+    (member : original.ExactIsFRepresentative (parameters.fParameters ell)) :
+    InitialLinkSupportSmall d parameters.epsilon (initialLinkLabelSet original.molecule).card :=
+  (Classical.choose_spec
+    (Section92NormalizedRegularReadback.exists_actual_regular_support_threshold d L)).2
+    parameters sameScales sameL (by omega) logSmall parameters.epsilon_positive small ell
+    original member
+
+/-- The fixed bounded-error normalization support threshold at dimension d
+and layer count L, from the published bounded-error threshold theorem. -/
+def actualBoundedErrorSupportThreshold (d L : ℕ) : ℝ :=
+  Classical.choose (exists_actual_boundedError_support_threshold d L)
+
+theorem actualBoundedErrorSupportThreshold_pos (d L : ℕ) :
+    0 < actualBoundedErrorSupportThreshold d L :=
+  (Classical.choose_spec (exists_actual_boundedError_support_threshold d L)).1
+
+/-- The support smallness of an actual bounded-error representative,
+discharged inside the glue from its published caps. -/
+theorem initialLinkSupportSmall_of_actualBoundedErrorRepresentative
+    {parameters : Proposition325Parameters} {d L : ℕ}
+    (sameScales : parameters.scaleDimension = d) (sameL : parameters.L = L) (hd : 2 ≤ d)
+    (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
+    (small : parameters.epsilon ≤ actualBoundedErrorSupportThreshold d L)
+    (ell : PositiveCumulantLayerIndex parameters.L) (original : InitialGainMolecule)
+    (member : original.ExactIsFErrorRepresentativeBounded (parameters.fParameters ell)) :
+    InitialLinkSupportSmall d parameters.epsilon (initialLinkLabelSet original.molecule).card :=
+  (Classical.choose_spec (exists_actual_boundedError_support_threshold d L)).2
+    parameters sameScales sameL (by omega) logSmall parameters.epsilon_positive small ell
+    original member
+
+end SupportThresholds
+
 section FamilyAssemblies
 
 /-- The regular I1 assembly: ingress, normalization, per-candidate rate and
 candidate count give the actual regular image class rate at the
-candidate-counted constants. -/
+candidate-counted constants. The only named premise is the per-candidate
+rate; the normalization support smallness is discharged inside. -/
 theorem regularImageClassIntegralRates_of_candidateRate
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
-    (dimension : 1 ≤ parameters.scaleDimension)
+    (sameScales : parameters.scaleDimension = d)
     (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
     (small : parameters.epsilon ≤ 1)
-    (supportSmall : ∀ (H : Finset ℕ) (cap : H.card ≤ parameters.A ell.1)
-      (target : ↥(fullSourceTargetImage cap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet (fullSourceImageRepresentative cap target).1.molecule).card)
+    (smallThreshold : parameters.epsilon ≤ actualRegularSupportThreshold d parameters.L)
     (candidateRate : RegularImageCandidateRate hd two f0 finite constants ell convention
       paymentWidth) :
     RegularImageClassIntegralRates hd two f0 finite
       (candidateCountedConstants parameters constants) ell convention paymentWidth := by
   intro H _nonempty _positiveH cap target
+  have dimension : 1 ≤ parameters.scaleDimension := by
+    rw [sameScales]
+    omega
+  have supportSmall : ∀ (H : Finset ℕ) (cap : H.card ≤ parameters.A ell.1)
+      (target : ↥(fullSourceTargetImage cap)),
+      InitialLinkSupportSmall d parameters.epsilon
+        (initialLinkLabelSet (fullSourceImageRepresentative cap target).1.molecule).card :=
+    fun H cap target =>
+      initialLinkSupportSmall_of_actualRegularRepresentative sameScales rfl hd logSmall
+        smallThreshold ell _ (fullSourceImageRepresentative cap target).2.1
   have logPositive : 0 < |Real.log parameters.epsilon| := by
     have gammaNonnegative := Nat.cast_nonneg (α := ℝ) parameters.Gamma
     linarith
@@ -439,20 +503,28 @@ theorem regularImageClassIntegralRates_of_candidateRate
 original `s` root loss and the attained physical profile. -/
 theorem laterErrorImageClassIntegralRates_of_candidateRate
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
-    (dimension : 1 ≤ parameters.scaleDimension)
+    (sameScales : parameters.scaleDimension = d)
     (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
     (small : parameters.epsilon ≤ 1)
-    (supportSmall : ∀ (later : 2 ≤ ell.1) (compatible : parameters.DimensionCompatible d)
-      (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(identitySourceTargetImage later hd compatible rootCap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet
-            (errorSourceImageRepresentative later hd compatible rootCap target).1.molecule).card)
+    (smallThreshold : parameters.epsilon ≤ actualBoundedErrorSupportThreshold d parameters.L)
     (candidateRate : LaterErrorImageCandidateRate hd two f0 finite constants ell convention
       paymentWidth) :
     LaterErrorImageClassIntegralRates hd two f0 finite
       (candidateCountedConstants parameters constants) ell convention paymentWidth := by
   intro later compatible s _positiveS rootCap target
+  have dimension : 1 ≤ parameters.scaleDimension := by
+    rw [sameScales]
+    omega
+  have supportSmall : ∀ (later : 2 ≤ ell.1) (compatible : parameters.DimensionCompatible d)
+      (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
+      (target : ↥(identitySourceTargetImage later hd compatible rootCap)),
+      InitialLinkSupportSmall d parameters.epsilon
+        (initialLinkLabelSet
+          (errorSourceImageRepresentative later hd compatible rootCap target).1.molecule).card :=
+    fun later _compatible s rootCap target =>
+      initialLinkSupportSmall_of_actualBoundedErrorRepresentative sameScales rfl hd logSmall
+        smallThreshold ell (errorSourceImageRepresentative later hd _compatible rootCap target).1
+        (errorSourceImageRepresentative later hd _compatible rootCap target).2.1
   have logPositive : 0 < |Real.log parameters.epsilon| := by
     have gammaNonnegative := Nat.cast_nonneg (α := ℝ) parameters.Gamma
     linarith
@@ -562,18 +634,26 @@ theorem laterErrorImageClassIntegralRates_of_candidateRate
 with the original empty gain and the original `s` root loss. -/
 theorem firstErrorImageClassIntegralRates_of_candidateRate
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
-    (dimension : 1 ≤ parameters.scaleDimension)
+    (sameScales : parameters.scaleDimension = d)
     (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
     (small : parameters.epsilon ≤ 1)
-    (supportSmall : ∀ (first : ell.1 = 1) (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(firstErrorAttainedTargetImage first rootCap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet
-            (actualFirstErrorAttainedRepresentative first rootCap target).1.molecule).card)
+    (smallThreshold : parameters.epsilon ≤ actualBoundedErrorSupportThreshold d parameters.L)
     (candidateRate : FirstErrorImageCandidateRate hd two f0 finite constants ell paymentWidth) :
     FirstErrorImageClassIntegralRates hd two f0 finite
       (candidateCountedConstants parameters constants) ell paymentWidth := by
   intro first s _positiveS rootCap target
+  have dimension : 1 ≤ parameters.scaleDimension := by
+    rw [sameScales]
+    omega
+  have supportSmall : ∀ (first : ell.1 = 1) (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
+      (target : ↥(firstErrorAttainedTargetImage first rootCap)),
+      InitialLinkSupportSmall d parameters.epsilon
+        (initialLinkLabelSet
+          (actualFirstErrorAttainedRepresentative first rootCap target).1.molecule).card :=
+    fun first s rootCap target =>
+      initialLinkSupportSmall_of_actualBoundedErrorRepresentative sameScales rfl hd logSmall
+        smallThreshold ell (actualFirstErrorAttainedRepresentative first rootCap target).1
+        (actualFirstErrorAttainedRepresentative first rootCap target).2.1
   have logPositive : 0 < |Real.log parameters.epsilon| := by
     have gammaNonnegative := Nat.cast_nonneg (α := ℝ) parameters.Gamma
     linarith
@@ -677,24 +757,11 @@ theorem firstErrorImageClassIntegralRates_of_candidateRate
 candidate-counted constants, from the three named per-candidate rates. -/
 theorem actualImageClassIntegralRates_of_candidateRates
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
-    (dimension : 1 ≤ parameters.scaleDimension)
+    (sameScales : parameters.scaleDimension = d)
     (logSmall : (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon|)
     (small : parameters.epsilon ≤ 1)
-    (regularSupportSmall : ∀ (H : Finset ℕ) (cap : H.card ≤ parameters.A ell.1)
-      (target : ↥(fullSourceTargetImage cap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet (fullSourceImageRepresentative cap target).1.molecule).card)
-    (laterErrorSupportSmall : ∀ (later : 2 ≤ ell.1) (compatible : parameters.DimensionCompatible d)
-      (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(identitySourceTargetImage later hd compatible rootCap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet
-            (errorSourceImageRepresentative later hd compatible rootCap target).1.molecule).card)
-    (firstErrorSupportSmall : ∀ (first : ell.1 = 1) (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(firstErrorAttainedTargetImage first rootCap)),
-        InitialLinkSupportSmall d parameters.epsilon
-          (initialLinkLabelSet
-            (actualFirstErrorAttainedRepresentative first rootCap target).1.molecule).card)
+    (regularSmallThreshold : parameters.epsilon ≤ actualRegularSupportThreshold d parameters.L)
+    (errorSmallThreshold : parameters.epsilon ≤ actualBoundedErrorSupportThreshold d parameters.L)
     (regularRate : RegularImageCandidateRate hd two f0 finite constants ell convention
       paymentWidth)
     (laterErrorRate : LaterErrorImageCandidateRate hd two f0 finite constants ell convention
@@ -703,13 +770,13 @@ theorem actualImageClassIntegralRates_of_candidateRates
     ActualImageClassIntegralRates hd two f0 finite
       (candidateCountedConstants parameters constants) ell convention paymentWidth where
   regular := regularImageClassIntegralRates_of_candidateRate hd two f0 finite constants ell
-    convention paymentWidth widthNonnegative dimension logSmall small regularSupportSmall
+    convention paymentWidth widthNonnegative sameScales logSmall small regularSmallThreshold
     regularRate
   laterError := laterErrorImageClassIntegralRates_of_candidateRate hd two f0 finite constants ell
-    convention paymentWidth widthNonnegative dimension logSmall small laterErrorSupportSmall
+    convention paymentWidth widthNonnegative sameScales logSmall small errorSmallThreshold
     laterErrorRate
   firstError := firstErrorImageClassIntegralRates_of_candidateRate hd two f0 finite constants ell
-    paymentWidth widthNonnegative dimension logSmall small firstErrorSupportSmall firstErrorRate
+    paymentWidth widthNonnegative sameScales logSmall small errorSmallThreshold firstErrorRate
 
 end FamilyAssemblies
 
@@ -778,62 +845,27 @@ theorem exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_u
           (ell : PositiveCumulantLayerIndex parameters.L),
           ActualImageClassIntegralRates hd two f0 finite
             (fixedCandidateCountedConstants d L constants) ell convention paymentWidth := by
-  obtain ⟨regularThreshold, regularThresholdPositive, regularSupport⟩ :=
-    Section92NormalizedRegularReadback.exists_actual_regular_support_threshold d L
-  obtain ⟨errorThreshold, errorThresholdPositive, errorSupport⟩ :=
-    exists_actual_boundedError_support_threshold d L
-  refine ⟨min rateEpsilon0 (min 1 (min regularThreshold errorThreshold)),
+  refine ⟨min rateEpsilon0 (min 1 (min (actualRegularSupportThreshold d L)
+      (actualBoundedErrorSupportThreshold d L))),
     lt_min ratePositive
-      (lt_min (by norm_num) (lt_min regularThresholdPositive errorThresholdPositive)), ?_⟩
+      (lt_min (by norm_num) (lt_min (actualRegularSupportThreshold_pos d L)
+        (actualBoundedErrorSupportThreshold_pos d L))), ?_⟩
   intro parameters compatible sameL small logSmall two f0 finite convention ell
   have sameDimension : parameters.scaleDimension = d := compatible
-  have dimension : 1 ≤ parameters.scaleDimension := by
-    rw [sameDimension]
-    omega
   have smallOne : parameters.epsilon ≤ 1 :=
     (small.trans (min_le_right _ _)).trans (min_le_left _ _)
-  have smallRegular : parameters.epsilon ≤ regularThreshold :=
+  have smallRegular : parameters.epsilon ≤ actualRegularSupportThreshold d L :=
     (small.trans (min_le_right _ _)).trans ((min_le_right _ _).trans (min_le_left _ _))
-  have smallError : parameters.epsilon ≤ errorThreshold :=
+  have smallError : parameters.epsilon ≤ actualBoundedErrorSupportThreshold d L :=
     (small.trans (min_le_right _ _)).trans ((min_le_right _ _).trans (min_le_right _ _))
   have smallRate : parameters.epsilon ≤ rateEpsilon0 := small.trans (min_le_left _ _)
   obtain ⟨regularRate, laterErrorRate, firstErrorRate⟩ :=
     producer parameters compatible sameL smallRate logSmall two f0 finite convention ell
-  have regularSupportSmall : ∀ (H : Finset ℕ) (cap : H.card ≤ parameters.A ell.1)
-      (target : ↥(fullSourceTargetImage cap)),
-      InitialLinkSupportSmall d parameters.epsilon
-        (initialLinkLabelSet (fullSourceImageRepresentative cap target).1.molecule).card :=
-    fun H cap target =>
-      regularSupport parameters sameDimension sameL (by omega) logSmall
-        parameters.epsilon_positive smallRegular ell (fullSourceImageRepresentative cap target).1
-        (fullSourceImageRepresentative cap target).2.1
-  have laterErrorSupportSmall : ∀ (later : 2 ≤ ell.1)
-      (compatible : parameters.DimensionCompatible d)
-      (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(identitySourceTargetImage later hd compatible rootCap)),
-      InitialLinkSupportSmall d parameters.epsilon
-        (initialLinkLabelSet
-          (errorSourceImageRepresentative later hd compatible rootCap target).1.molecule).card :=
-    fun later _compatible s rootCap target =>
-      errorSupport parameters sameDimension sameL (by omega) logSmall
-        parameters.epsilon_positive smallError ell
-        (errorSourceImageRepresentative later hd _compatible rootCap target).1
-        (errorSourceImageRepresentative later hd _compatible rootCap target).2.1
-  have firstErrorSupportSmall : ∀ (first : ell.1 = 1) (s : ℕ) (rootCap : s ≤ parameters.A ell.1)
-      (target : ↥(firstErrorAttainedTargetImage first rootCap)),
-      InitialLinkSupportSmall d parameters.epsilon
-        (initialLinkLabelSet
-          (actualFirstErrorAttainedRepresentative first rootCap target).1.molecule).card :=
-    fun first s rootCap target =>
-      errorSupport parameters sameDimension sameL (by omega) logSmall
-        parameters.epsilon_positive smallError ell
-        (actualFirstErrorAttainedRepresentative first rootCap target).1
-        (actualFirstErrorAttainedRepresentative first rootCap target).2.1
   unfold fixedCandidateCountedConstants
   simp only [← proposition104SizeExponent_fixed parameters compatible sameL]
   exact actualImageClassIntegralRates_of_candidateRates hd two f0 finite constants ell convention
-    paymentWidth widthNonnegative dimension logSmall smallOne
-    regularSupportSmall laterErrorSupportSmall firstErrorSupportSmall
+    paymentWidth widthNonnegative sameDimension logSmall smallOne
+    (sameL.symm ▸ smallRegular) (sameL.symm ▸ smallError)
     regularRate laterErrorRate firstErrorRate
 
 /-- The assembled uniform I1 statement: the same production with the
