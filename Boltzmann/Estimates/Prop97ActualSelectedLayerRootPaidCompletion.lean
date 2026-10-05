@@ -18,6 +18,7 @@ import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
 import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
 import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # Root-paid completion of the same selected physical-layer Run
@@ -804,11 +805,11 @@ theorem q97_actual_selected_layer_complement_tally
       noTop noBottom
   exact ⟨suffix, suffixStart, suffixBudget, suffixShapes⟩
 
-/-- **The same completion with the strict-upper component count kept.**  The
-suffix Four count is bounded by the components of the strict upper region and
-the full degree-4 components of the complement; no recollision total and no
-source budget is read, so the upper region can be paid by any ascent. -/
-theorem q97_actual_uniform_choice13_completion
+/-- **The same completion with the strict-upper component count kept, and no
+`{33B}` piece.**  The suffix Four count is bounded by the components of the
+strict upper region and the full degree-4 components of the complement; every
+piece is a `{2}`, `{3}`, `{4}`, `{33A}` or good `{44}`. -/
+theorem q97_actual_uniform_choice13_completion_noB
     (N : LabeledMolecule) (full : N.data.IsFull) (noTwo : N.data.incidence.NoTwoOvSegments)
     (gamma : ℕ) (layer : AtomLayer N.data.layers.bounds) {d : ℕ}
     (D : N.data.incidence.SplittingData d) (support : Set (Definition94Variables d N.data.incidence))
@@ -837,7 +838,8 @@ theorem q97_actual_uniform_choice13_completion
           InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
             GoodnessContext.IsBad X) ∧
       ctx.goodCount (chosen.steps.map (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) ≤
-        ctx.goodCount (q1217TallyComponents T) := by
+        ctx.goodCount (q1217TallyComponents T) ∧
+      (∀ X ∈ q1217TallyComponents T, ¬ X.IsThirtyThreeB) := by
   intro chosen C S upper ctx
   let data := N.data
   have regular : data.incidence.IsRegular := data.incidence.isRegular_of_isFull full
@@ -896,7 +898,65 @@ theorem q97_actual_uniform_choice13_completion
       ctx.goodCount (q1217TallyComponents T) := by
     rw [components]
     exact (Nat.le_add_right _ _).trans (section14_goodCount_append ctx _ _)
+  have noB : ∀ X ∈ q1217TallyComponents T, ¬ X.IsThirtyThreeB := by
+    intro X member
+    rw [components] at member
+    rcases List.mem_append.mp member with before | after
+    · obtain ⟨sa, recorded, rfl⟩ := List.mem_map.mp before
+      rcases chosenRead.1 with same | same
+      · have recordedOne : sa ∈ result.one.steps := same ▸ recorded
+        rcases actual_one_components_normal_or_good44 data N.wellFormed regular
+            (data.layers.atomsAt layer) D support family gamma result sa recordedOne with
+          normal | good44
+        · exact c12_not_thirtyThreeB_of_shape normal
+        · exact c12_not_thirtyThreeB_of_fortyFour good44.1
+      · have recordedThree : sa ∈ result.three.steps := same ▸ recorded
+        exact c12_not_thirtyThreeB_of_shape (result.threeNormal sa recordedThree)
+    · obtain ⟨sa, recorded, rfl⟩ := List.mem_map.mp after
+      exact c12_not_thirtyThreeB_of_shape
+        (normal_component_readback data N.wellFormed regular sa (suffixShapes sa recorded))
+  exact ⟨suffix, T, chosenEnd, sameStart, chosenStart, sameSteps, four, suffixBudget,
+    suffixShapes, classified, good, noB⟩
+/-- **The same completion with the strict-upper component count kept.**  The
+suffix Four count is bounded by the components of the strict upper region and
+the full degree-4 components of the complement; no recollision total and no
+source budget is read, so the upper region can be paid by any ascent. -/
+theorem q97_actual_uniform_choice13_completion
+    (N : LabeledMolecule) (full : N.data.IsFull) (noTwo : N.data.incidence.NoTwoOvSegments)
+    (gamma : ℕ) (layer : AtomLayer N.data.layers.bounds) {d : ℕ}
+    (D : N.data.incidence.SplittingData d) (support : Set (Definition94Variables d N.data.incidence))
+    (family : Finset (N.data.incidence.Atom × N.data.incidence.Atom))
+    (result : ActualUniformOriginalChoice13Runs N.data (N.data.layers.atomsAt layer) D support family gamma)
+    (gain : InitialGainSet N.data) :
+    let chosen := actualNativePrimitivePortChoice13Run result
+    let C := (result.selected.image (N.data.incidence.componentOfClass (N.data.layers.atomsAt layer))).biUnion id
+    let S := Finset.univ \ C
+    let upper := Finset.univ.filter (fun a => layer.1 < (N.data.layers.atomLayer a).1)
+    let ctx : GoodnessContext d N.data.incidence := ⟨D.eps, support, N.data.links, N.data.layers⟩
+    ∃ (suffix T : N.data.incidence.proposition1217Tally),
+      chosen.remaining = S ∧ suffix.start = chosen.remaining ∧
+      T.start = Finset.univ ∧ T.steps = chosen.steps ++ suffix.steps ∧
+      T.fourCount = chosen.fourCount + suffix.fourCount ∧
+      suffix.fourCount ≤ N.data.incidence.bondComponentNumber upper +
+        (Finset.univ.filter (fun c : N.data.incidence.BondComponent Finset.univ =>
+          (∀ a ∈ N.data.incidence.toyBondComponentAtoms Finset.univ c,
+            N.data.incidence.degreeIn Finset.univ a = 4) ∧
+          N.data.incidence.toyBondComponentAtoms Finset.univ c ⊆ S)).card ∧
+      (∀ sa ∈ suffix.steps, N.data.incidence.PieceIsTwo sa.1 sa.2 ∨
+        N.data.incidence.PieceIsThree sa.1 sa.2 ∨ N.data.incidence.PieceIsFour sa.1 sa.2 ∨
+          N.data.incidence.PieceIsThirtyThreeA sa.1 sa.2) ∧
+      (∀ i X, (q1217TallyComponents T)[i]? = some X →
+        InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
+          InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
+            GoodnessContext.IsBad X) ∧
+      ctx.goodCount (chosen.steps.map (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) ≤
+        ctx.goodCount (q1217TallyComponents T) := by
+  intro chosen C S upper ctx
+  obtain ⟨suffix, T, chosenEnd, sameStart, chosenStart, sameSteps, four, suffixBudget,
+    suffixShapes, classified, good, _noB⟩ :=
+    q97_actual_uniform_choice13_completion_noB N full noTwo gamma layer D support family result gain
   exact ⟨suffix, T, chosenEnd, sameStart, chosenStart, sameSteps, four, suffixBudget,
     suffixShapes, classified, good⟩
+
 end
 end Boltzmann.HardSphere.Proposition97Qualified

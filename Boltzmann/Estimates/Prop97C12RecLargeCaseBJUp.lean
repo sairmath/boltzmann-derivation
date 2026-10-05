@@ -37,8 +37,8 @@ open scoped BigOperators
 
 noncomputable section
 
-/-- **The `J_up` completion.** -/
-theorem c12_recLarge_jUp_completion
+/-- **The `J_up` completion, with no `{33B}` piece.** -/
+theorem c12_recLarge_jUp_completion_noB
     {parameters : MoleculeData.Definition320Parameters}
     (source : InitialGainMolecule) (N : LabeledMolecule)
     (trace : ODeletionPrefix source.molecule.data N.data)
@@ -80,6 +80,7 @@ theorem c12_recLarge_jUp_completion
         InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
           InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
             GoodnessContext.IsBad X) ∧
+      (∀ X ∈ q1217TallyComponents T, ¬ X.IsThirtyThreeB) ∧
       upsilon d ^ 2 / (8 * (upsilon d * ((Gamma : ℝ) + 1) + (d : ℝ)) * (L : ℝ)) *
           (family.card : ℝ) -
         (d : ℝ) * (2 * (source.molecule.data.layers.rootLineNumber : ℝ) +
@@ -114,8 +115,8 @@ theorem c12_recLarge_jUp_completion
   · exact Or.inl blank
   refine Or.inr ?_
   obtain ⟨suffix, T, _chosenRemaining, _suffixStart, start, _steps, four, suffixBudget,
-      _suffixShapes, classified, good⟩ :=
-    q97_actual_uniform_choice13_completion N actual.full noTwo parameters.recollisionCap layer
+      _suffixShapes, classified, good, noB⟩ :=
+    q97_actual_uniform_choice13_completion_noB N actual.full noTwo parameters.recollisionCap layer
       D support (family.filter (fun pr => N.data.layers.atomLayer pr.1 = layer)) result gain
   -- The strict upper region of `layer` is the thin region above its top thin layer.
   have upperThin : (Finset.univ.filter
@@ -174,7 +175,7 @@ theorem c12_recLarge_jUp_completion
     have combined := suffixBudget.trans (Nat.add_le_add upperBudget fullComponents)
     dsimp only [upperR]
     omega
-  refine ⟨T, start, classified, ?_⟩
+  refine ⟨T, start, classified, noB, ?_⟩
   let chosenRun := actualNativePrimitivePortChoice13Run result
   have goodReal : (ctx.goodCount (chosenRun.steps.map
       (fun sa => (CutComponent.remainderOf N.data.incidence sa.1).piece sa.2)) : ℝ) ≤
@@ -197,6 +198,63 @@ theorem c12_recLarge_jUp_completion
   simp only [proposition1217Gain] at familyPaid
   rw [fourReal]
   nlinarith only [familyPaid, weightedGood, weightedCost]
+
+/-- **The `J_up` completion.** -/
+theorem c12_recLarge_jUp_completion
+    {parameters : MoleculeData.Definition320Parameters}
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (clauseB : ∀ layer, source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+    (forests : ∀ layer, source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed layer)
+    (lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+    (caps : ∀ layer, ∀ cluster : source.molecule.data.ExactLayerCluster layer,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed
+        layer cluster ≤ (parameters.recollisionCap : ℤ))
+    (one : AtomLayer source.molecule.data.layers.bounds) (L : ℕ) (K : LayerSelectionConstants)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource source.molecule N trace one L
+      parameters.recollisionCap K indices)
+    (lowest : source.molecule.data.layers.bounds.ellLo = 1)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ L)
+    (noTwo : N.data.incidence.NoTwoOvSegments)
+    {d : ℕ} (D : N.data.incidence.SplittingData d)
+    (support : Set (Definition94Variables d N.data.incidence))
+    (constant : N.data.incidence.SegmentConstant support)
+    (family : Finset (N.data.incidence.Atom × N.data.incidence.Atom))
+    (nonempty : family.Nonempty)
+    (above : ∀ pr ∈ family, one.val < (N.data.layers.atomLayer pr.1).val)
+    (evidence : ∀ pr ∈ family,
+      N.data.incidence.ActualUniformStrongPairPorts D support pr.1 pr.2 ∧
+        N.data.incidence.PrimitivePair N.data.layers pr.1 pr.2)
+    (apart : ∀ pr ∈ family, ∀ other ∈ family, pr ≠ other →
+      Disjoint (pairAtoms pr) (pairAtoms other))
+    (gain : InitialGainSet N.data) :
+    let ctx : GoodnessContext d N.data.incidence := ⟨D.eps, support, N.data.links, N.data.layers⟩
+    let Gamma := parameters.recollisionCap
+    let upperR : ℕ := ∑ layer : AtomLayer N.data.layers.bounds,
+      if one.val < layer.val then
+        layerSelectionLayerRecollisions N.data.layers N.wellFormed.bondOrientation layer else 0
+    support = ∅ ∨ ∃ T : N.data.incidence.proposition1217Tally,
+      T.start = Finset.univ ∧
+      (∀ i X, (q1217TallyComponents T)[i]? = some X →
+        InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
+          InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
+            GoodnessContext.IsBad X) ∧
+      upsilon d ^ 2 / (8 * (upsilon d * ((Gamma : ℝ) + 1) + (d : ℝ)) * (L : ℝ)) *
+          (family.card : ℝ) -
+        (d : ℝ) * (2 * (source.molecule.data.layers.rootLineNumber : ℝ) +
+          3 * (trace.stepCount : ℝ) + 2 * ((Gamma : ℝ) + 1) * (upperR : ℝ)) ≤
+        upsilon d / 2 * (ctx.goodCount (q1217TallyComponents T) : ℝ) -
+          (d : ℝ) * ((T.fourCount : ℝ) +
+            (GoodnessContext.emptyEndCount N.data.incidence : ℝ)) := by
+  intro ctx Gamma upperR
+  rcases c12_recLarge_jUp_completion_noB (parameters := parameters) source N trace clauseB forests
+      lifespans caps one L K indices actual lowest highest noTwo D support constant family nonempty
+      above evidence apart gain with blank | ⟨T, start, classified, _noB, bound⟩
+  · exact Or.inl blank
+  · exact Or.inr ⟨T, start, classified, bound⟩
 
 end
 

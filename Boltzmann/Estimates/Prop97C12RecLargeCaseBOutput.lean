@@ -9,6 +9,7 @@ import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerOptionalComplementBadBound
 import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
 import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
 import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
+import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # Case B of Proposition 12.11 (cc, Reduction 1)
@@ -46,7 +47,7 @@ set_option warningAsError true
 namespace Boltzmann.HardSphere.Proposition97Qualified
 
 open Classical Boltzmann.Molecule Boltzmann.Molecule.RawIncidence
-open MoleculeData.GeneralCutComponents
+open MoleculeData.GeneralCutComponents GeneralCutOutputRegular
 open Boltzmann.Molecule.ActualProfileCutTree.P818 Boltzmann.Molecule.RawIncidence.OperationTree.P818
 open Boltzmann.HardSphere.Proposition97ErrorFinale
 open scoped BigOperators
@@ -277,6 +278,105 @@ private theorem caseB_leaf_count {caseBase cStar : ℝ} (base : 16 ≤ caseBase)
   linarith
 
 
+/-- The parent piece of a native elementary piece that is neither a `{33B}`
+nor a `{44}` is a `{2}`, `{3}`, `{4}` or `{33A}` (copied from the private
+`sameOwner_parent_shape` of the history good readback). -/
+private theorem caseB_parent_shape
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (A : Finset data.incidence.Atom) :
+    let F := generalCutOutputData data wf A true
+    ∀ (V B : Finset F.incidence.Atom) (_inside : B ⊆ V),
+      ((CutComponent.remainderOf F.incidence V).piece B).IsElementary →
+      ¬ ((CutComponent.remainderOf F.incidence V).piece B).IsThirtyThreeB →
+      ¬ ((CutComponent.remainderOf F.incidence V).piece B).IsFortyFour →
+    let decode := fun a : F.incidence.Atom => (generalCutOutputAtomEquiv data wf A true a).val
+    let parent := (CutComponent.remainderOf data.incidence
+      (Finset.univ \ (A \ V.image decode))).piece (B.image decode)
+    parent.IsTwo ∨ parent.IsThree ∨ parent.IsFour ∨ parent.IsThirtyThreeA := by
+  intro F V B inside elementary noB no44 decode parent
+  let atoms := generalCutOutputAtomEquiv data wf A true
+  let wfF : F.WellFormed := generalCutOutputData_wellFormed data wf A true
+  have regularF : F.incidence.IsRegular :=
+    generalCutOutputData_isRegular data wf A regular true
+  have injective : Function.Injective decode := fun _ _ same =>
+    atoms.injective (Subtype.ext same)
+  let D := A \ V.image decode
+  have state : (Finset.univ.filter fun a : F.incidence.Atom => decode a ∉ D) = V := by
+    ext a
+    have selected : decode a ∈ A := of_decide_eq_true (atoms a).property
+    simp only [D, Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_sdiff,
+      selected, true_and, not_not, Finset.mem_image, injective.eq_iff, exists_eq_right]
+  have comparison := p1218_lower_actual_free_piece_shapes data wf regular A D
+    Finset.sdiff_subset B (by rw [state]; exact inside)
+  rw [state] at comparison
+  have singleRead
+      (shape : ((CutComponent.remainderOf F.incidence V).piece B).IsThree ∨
+        ((CutComponent.remainderOf F.incidence V).piece B).IsFour) :
+      parent.IsThree ∨ parent.IsFour := by
+    have raw : F.incidence.PieceIsThree V B ∨ F.incidence.PieceIsFour V B := by
+      rcases shape with three | four
+      · exact Or.inl ((CutComponent.piece_remainderOf_isThree_iff F.incidence
+          wfF.linePathWellFormed wfF.parentAcyclic regularF V B).mp three)
+      · exact Or.inr ((CutComponent.piece_remainderOf_isFour_iff F.incidence
+          wfF.linePathWellFormed wfF.parentAcyclic regularF V B).mp four)
+    have one : B.card = 1 := by
+      rcases shape with ⟨a, single, _degree⟩ | ⟨a, single, _degree⟩
+      · rw [CutComponent.piece_atoms] at single
+        rw [single, Finset.card_singleton]
+      · rw [CutComponent.piece_atoms] at single
+        rw [single, Finset.card_singleton]
+    have original := comparison.2 (raw.elim Or.inl (fun h => Or.inr (Or.inl h)))
+    rcases original with three | four | pair
+    · exact Or.inl ((CutComponent.piece_remainderOf_isThree_iff data.incidence
+        wf.linePathWellFormed wf.parentAcyclic regular (Finset.univ \ D)
+        (B.image decode)).mpr three)
+    · exact Or.inr ((CutComponent.piece_remainderOf_isFour_iff data.incidence
+        wf.linePathWellFormed wf.parentAcyclic regular (Finset.univ \ D)
+        (B.image decode)).mpr four)
+    · obtain ⟨m, n, different, pairAtoms, _bond, _firstDegree, _secondDegree⟩ := pair
+      have two : (B.image decode).card = 2 := by
+        rw [pairAtoms, Finset.card_pair different]
+      have card := Finset.card_image_of_injective B injective
+      omega
+  rcases elementary with two | three | four | pair | fortyFour
+  · have raw := (CutComponent.piece_remainderOf_isTwo_iff F.incidence
+      wfF.linePathWellFormed wfF.parentAcyclic regularF V B).mp two
+    obtain ⟨a, single, atTwo⟩ := raw
+    have nativeTwo : F.incidence.PieceIsTwoAt V {a} a := by
+      rwa [single] at atTwo
+    have member : a ∈ V := inside (by rw [single]; exact Finset.mem_singleton_self a)
+    have survives : decode a ∉ D := by
+      intro deleted
+      exact (Finset.mem_sdiff.mp deleted).2 (Finset.mem_image.mpr ⟨a, member, rfl⟩)
+    have originalTwo := p1218_actual_free_twoAt data wf regular A D Finset.sdiff_subset
+      a survives (by rwa [state])
+    have original : data.incidence.PieceIsTwo (Finset.univ \ D) (B.image decode) := by
+      refine ⟨decode a, ?_, ?_⟩
+      · rw [single, Finset.image_singleton]
+      · simpa only [single, Finset.image_singleton] using originalTwo
+    exact Or.inl ((CutComponent.piece_remainderOf_isTwo_iff data.incidence
+      wf.linePathWellFormed wf.parentAcyclic regular (Finset.univ \ D)
+      (B.image decode)).mpr original)
+  · rcases singleRead (Or.inl three) with parentThree | parentFour
+    · exact Or.inr (Or.inl parentThree)
+    · exact Or.inr (Or.inr (Or.inl parentFour))
+  · exact Or.inr (Or.inr (Or.inl ((CutComponent.piece_remainderOf_isFour_iff
+      data.incidence wf.linePathWellFormed wf.parentAcyclic regular
+      (Finset.univ \ D) (B.image decode)).mpr (comparison.1.mp
+        ((CutComponent.piece_remainderOf_isFour_iff F.incidence wfF.linePathWellFormed
+          wfF.parentAcyclic regularF V B).mp four)))))
+  · have nativeA : ((CutComponent.remainderOf F.incidence V).piece B).IsThirtyThreeA := by
+      by_contra notA
+      exact noB ⟨pair, notA⟩
+    have rawA := (CutComponent.piece_remainderOf_isThirtyThreeA_iff F.incidence
+      wfF.linePathWellFormed wfF.parentAcyclic regularF V B).mp nativeA
+    have originalA := p1218_actual_free_thirtyThreeA data wf regular A D Finset.sdiff_subset
+      B (by rw [state]; exact inside) (by rwa [state])
+    exact Or.inr (Or.inr (Or.inr ((CutComponent.piece_remainderOf_isThirtyThreeA_iff
+      data.incidence wf.linePathWellFormed wf.parentAcyclic regular
+      (Finset.univ \ D) (B.image decode)).mpr originalA)))
+  · exact False.elim (no44 fortyFour)
+
 /-- **The better of Choices 1/3 and Choice 2 on `J_1` pays the target.** -/
 private theorem caseB_jOne_choose (u D c n target g emptyR cost : ℝ)
     (B X Y r good13 four13 Q four2 S13 upperC univC : ℕ)
@@ -325,9 +425,42 @@ private theorem caseB_jOne_choose (u D c n target g emptyR cost : ℝ)
       cost nPos kappaNonneg DNonneg _ BLower cLe XLe costPaid targetPaid
     linarith only [second]
 
+/-- The Case B target of Proposition 12.11 with the lower no-weak export of
+its Output. -/
+def C12RecLargeCaseBProducerExport (d L Gamma : ℕ) (K : LayerSelectionConstants)
+    (constants : CombinationConstants) (epsilonZero : ℝ) : Prop :=
+  ∀ physical : Proposition325Parameters,
+    physical.DimensionCompatible d → physical.L = L → physical.Gamma = Gamma →
+    physical.epsilon < epsilonZero →
+    ∀ (ell : PositiveCumulantLayerIndex physical.L) (source : InitialGainMolecule),
+      SmallRootClauses (physical.fParameters ell) source →
+      (rootCard source : ℝ) < constants.cTwelve⁻¹ * (source.definition71Rho : ℝ) →
+      source.gain.ends.card < 8 * source.molecule.definition71Rho →
+      ∀ (one : AtomLayer source.molecule.data.layers.bounds) (N : LabeledMolecule)
+        (trace : ODeletionPrefix source.molecule.data N.data)
+        (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+          (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ),
+        q97ActualRecLargeUpperThinSource source.molecule N trace one physical.L physical.Gamma
+          K indices →
+        K.cSix⁻¹ ^ one.val * (K.cTen⁻¹ * (source.molecule.definition71Rho : ℝ)) <
+          C12ChoiceTwo.layerR source one →
+        (∀ later : AtomLayer source.molecule.data.layers.bounds, one.val < later.val →
+          (layerSelectionLayerRecollisions source.molecule.data.layers
+            source.molecule.wellFormed.bondOrientation later : ℝ) ≤
+            K.cSix⁻¹ * C12ChoiceTwo.layerR source one) →
+        (let R := actualGlobalThinRefinement N.data N.wellFormed indices
+         let bot : ThinLayer N.data.layers.bounds := ⟨AtomLayer.cast trace.bounds_eq one, 0⟩
+         let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+         K.cFive⁻¹ * C12ChoiceTwo.layerR source one ≤
+           (N.data.incidence.p1211ComponentNumber (R.atomsThinIcc bot bot) X : ℝ)) →
+        ∀ (family : Family) (input : QualifiedSourceInput source family d physical.epsilon),
+          ∃ output : Output constants.toConstants input,
+            Boltzmann.Molecule.MixedFixedRootComposition.Blocks.LowerNoWeakExport output
+
 set_option maxHeartbeats 4000000 in
-/-- **Case B of Proposition 12.11**, for every threshold. -/
-theorem c12_recLarge_caseB_producer
+/-- **Case B of Proposition 12.11 with the lower no-weak export**, for every
+threshold: no new leaf has a `{33B}` component. -/
+theorem c12_recLarge_caseB_producer_export
     {d L Gamma : ℕ} {K : LayerSelectionConstants} {cTwo cThree cFour cEight : ℝ}
     (constants : CombinationConstants)
     (numeric : q97ActualSomeSelectedHalfNumeric d L Gamma K cTwo cThree cFour cEight constants)
@@ -336,7 +469,7 @@ theorem c12_recLarge_caseB_producer
       (upsilon d ^ 2 / (8 * (upsilon d * ((Gamma : ℝ) + 1) + (d : ℝ))) /
         (160 * (L : ℝ))) * K.cFive)
     (epsilonB : ℝ) :
-    C12RecLargeCaseBProducer d L Gamma K constants epsilonB := by
+    C12RecLargeCaseBProducerExport d L Gamma K constants epsilonB := by
   intro physical _compatible sameL sameGamma _small ell source clauses rootSmall gainSmall one N
     trace indices actual oneLower tail largeBottom family input
   subst sameL sameGamma
@@ -485,7 +618,7 @@ theorem c12_recLarge_caseB_producer
     trace one physical.L K indices actual bot
   dsimp only at upperBudget
   rw [← upperLayers] at upperBudget
-  refine c12_caseB_output_of_plans constants input word
+  refine c12_caseB_output_export_of_plans constants input word
     (2 ^ (Finset.univ : Finset N.data.incidence.Atom).card) ?_ ?_
   · intro prior
     obtain ⟨_targetEq, _traceEq, priorLegal, _cellEq, native, _nativeLegal, _cellsEq,
@@ -597,9 +730,36 @@ theorem c12_recLarge_caseB_producer
         (source.molecule.data.layers.rootLineNumber : ℝ) (trace.stepCount : ℝ) (upperN : ℝ)
         (physical.Gamma : ℝ) uPos dNonneg nPos goodLower fourYLe fourCLe UcLe emptyReal fiveRate
         cG costPaid targetPaid
-      exact ⟨_, c12_caseB_continued_plan_good constants input word prior dimension priorLegal
+      have regularN : N.data.incidence.IsRegular := N.data.incidence.isRegular_of_isFull full
+      have inventory := c12_recLarge_same_owner_exceptional_inventory N.data N.wellFormed regularN
+        R actual.empty actual.ordered bot plus X T noB no44 output.molecule origins
+      have nativeMol' : output.molecule = steps.map
+          (fun sa : Finset F.incidence.Atom × Finset F.incidence.Atom =>
+            (CutComponent.remainderOf F.incidence sa.1).piece sa.2) := nativeMol
+      have prefixNoB : ∀ Z ∈ steps.map parentPiece, ¬ Z.IsThirtyThreeB := by
+        intro Z member
+        obtain ⟨sa, saIn, rfl⟩ := List.mem_map.mp member
+        have nativeIn : (CutComponent.remainderOf F.incidence sa.1).piece sa.2 ∈ output.molecule := by
+          rw [nativeMol']
+          exact List.mem_map.mpr ⟨sa, saIn, rfl⟩
+        obtain ⟨notB, not44⟩ := inventory _ nativeIn
+        have shape := caseB_parent_shape N.data N.wellFormed regularN Y sa.1 sa.2 (valid sa saIn).1
+          (elementary _ nativeIn) notB not44
+        have one : sa.1.map e = sa.1.image
+            (fun a : F.incidence.Atom => (generalCutOutputAtomEquiv N.data N.wellFormed Y true a).val) := by
+          rw [Finset.map_eq_image]
+          rfl
+        have two : sa.2.map e = sa.2.image
+            (fun a : F.incidence.Atom => (generalCutOutputAtomEquiv N.data N.wellFormed Y true a).val) := by
+          rw [Finset.map_eq_image]
+          rfl
+        change ¬ ((CutComponent.remainderOf N.data.incidence (Finset.univ \ (Y \ sa.1.map e))).piece
+          (sa.2.map e)).IsThirtyThreeB
+        rw [one, two]
+        exact c12_not_thirtyThreeB_of_shape shape
+      exact ⟨_, c12_caseB_continued_plan_good_noB constants input word prior dimension priorLegal
         (steps.map parentPiece) (Finset.univ \ Y) parentMol Tc TcShapes TcLegal TcRunEq positions
-        goodPos prefixClassified pay _ boundOne⟩
+        goodPos prefixClassified prefixNoB pay _ boundOne⟩
     · have smallGood : 2 * positions.card < T.toproposition1217Run.thirtyThreeACount :=
         not_le.mp caseG
       have supportNonempty : (goodnessContext input word prior).restriction.Nonempty := by
@@ -660,7 +820,7 @@ theorem c12_recLarge_caseB_producer
           simp only [stageMap, MeasurableEquiv.apply_symm_apply]
           rfl
         obtain ⟨selected, ownerMap, T13, injOn, ownerLines, pairs, T13start, T13classified,
-          choiceOne, choiceThree⟩ := c12_recLarge_jOne_choice13_completion
+          T13noB, choiceOne, choiceThree⟩ := c12_recLarge_jOne_choice13_completion_noB
             (parameters := physical.fParameters ell) clauses.noTwo clauses.forests input N trace one
             (capsAll one) Y originalD rfl actualT tree refined J evidence apart
             (goodnessContext input word prior).restriction inside
@@ -681,10 +841,10 @@ theorem c12_recLarge_caseB_producer
             (GoodnessContext.emptyEndCount N.data.incidence : ℝ) _ _ _ _ _ _ _ _ _ _ _ _
             uPos dNonneg gNonneg nPos choiceOne choiceThree S13le Qcard r2Le
             (by omega) BLower cJOne upperCost costPaid targetPaid with pay13 | pay2
-        · exact ⟨_, c12_caseB_tally_plan_good constants input word prior dimension T13 T13start
-            T13classified pay13 _ boundOne⟩
+        · exact ⟨_, c12_caseB_tally_plan_good_noB constants input word prior dimension T13 T13start
+            T13classified T13noB pay13 _ boundOne⟩
         · obtain ⟨pr, prMember⟩ := J1Nonempty
-          exact ⟨_, c12_caseB_chain_plan_good constants input word prior dimension C2
+          exact ⟨_, c12_caseB_chain_plan_good_noB constants input word prior dimension C2
             ⟨pr.1, Finset.mem_univ _⟩ pay2 _ le_rfl⟩
       · -- `J_up` carries half of `J`: its Choice13 completion.
         have JupNonempty : (J.filter (fun pr =>
@@ -714,24 +874,43 @@ theorem c12_recLarge_caseB_producer
               pr ≠ other → Disjoint (pairAtoms pr) (pairAtoms other) :=
           fun pr member other otherMember ne =>
             apart pr (Finset.mem_filter.mp member).1 other (Finset.mem_filter.mp otherMember).1 ne
-        rcases c12_recLarge_jUp_completion (parameters := physical.fParameters ell) source N trace
+        rcases c12_recLarge_jUp_completion_noB (parameters := physical.fParameters ell) source N trace
             clauses.clauseB clauses.forests clauses.lifespans capsAll one physical.L K indices actual
             clauses.lowest layerCap noTwoN currentD (goodnessContext input word prior).restriction
             (q97_actual_leaf_segment_constant input word prior) _ JupNonempty aboveUp evidenceUp
-            apartUp (inheritedGain word prior) with blank | ⟨Tup, TupStart, TupClassified, TupBound⟩
+            apartUp (inheritedGain word prior) with
+            blank | ⟨Tup, TupStart, TupClassified, TupNoB, TupBound⟩
         · exact absurd blank supportNonempty.ne_empty
         · have kappaNonneg : 0 ≤ upsilon d ^ 2 /
               (8 * (upsilon d * ((physical.Gamma : ℝ) + 1) + (d : ℝ)) * (physical.L : ℝ)) := by
             positivity
           have pay := C12ChoiceTwo.caseB_J_pay (d : ℝ) _ _ _ _ _ _ _ _ nPos kappaNonneg dNonneg
             TupBound BLower cJUp le_rfl costPaid targetPaid
-          exact ⟨_, c12_caseB_tally_plan_good constants input word prior dimension Tup TupStart
-            TupClassified pay _ boundOne⟩
+          exact ⟨_, c12_caseB_tally_plan_good_noB constants input word prior dimension Tup TupStart
+            TupClassified TupNoB pay _ boundOne⟩
   · have univCard : (Finset.univ : Finset N.data.incidence.Atom).card = N.data.incidence.atomCount := by
       simp only [Finset.card_univ, Identity.card]
     rw [univCard]
     exact caseB_leaf_count caseBaseSixteen (zero_le_one.trans constants.cStar_one) logOne
       assembledBound atomBound source.definition71Rho
+
+/-- **Case B of Proposition 12.11**, for every threshold. -/
+theorem c12_recLarge_caseB_producer
+    {d L Gamma : ℕ} {K : LayerSelectionConstants} {cTwo cThree cFour cEight : ℝ}
+    (constants : CombinationConstants)
+    (numeric : q97ActualSomeSelectedHalfNumeric d L Gamma K cTwo cThree cFour cEight constants)
+    (caseBaseSixteen : 16 ≤ constants.caseBase)
+    (fiveDebt : 8 * ((d : ℝ) + upsilon d / 2) ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (L : ℝ))) * K.cFive)
+    (epsilonB : ℝ) :
+    C12RecLargeCaseBProducer d L Gamma K constants epsilonB := by
+  intro physical compatible sameL sameGamma small ell source clauses rootSmall gainSmall one N
+    trace indices actual oneLower tail largeBottom family input
+  obtain ⟨output, _export⟩ := c12_recLarge_caseB_producer_export constants numeric caseBaseSixteen
+    fiveDebt epsilonB physical compatible sameL sameGamma small ell source clauses rootSmall
+    gainSmall one N trace indices actual oneLower tail largeBottom family input
+  exact ⟨output⟩
 
 end
 

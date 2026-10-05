@@ -3,6 +3,7 @@ import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerComplementUpperComponentBud
 import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPaymentUpper
 import Boltzmann.Estimates.Prop97LargeRootProducer
 import Boltzmann.Estimates.Prop97QualifiedGainLedger
+import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -310,9 +311,9 @@ theorem c12_recLarge_same_owner_small_bottom_choice_two_output
     estimate := nineFiftyOne }⟩
 
 
-/-- Case A of Proposition 12.11 from the source facts it reads (the fields of
-the shared small-root package), with no family membership. -/
-theorem c12_recLarge_same_owner_small_bottom_choice_two_output_of_facts
+/-- Case A of Proposition 12.11 from the source facts it reads, with the lower
+no-weak export: the Choice 2 word has no `{33B}` component. -/
+theorem c12_recLarge_same_owner_small_bottom_choice_two_output_export_of_facts
     {physical : Proposition325Parameters} {family : Family} {d : ℕ}
     (ell : PositiveCumulantLayerIndex physical.L)
     (source : InitialGainMolecule) (N : LabeledMolecule)
@@ -365,7 +366,8 @@ theorem c12_recLarge_same_owner_small_bottom_choice_two_output_of_facts
       let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
       (N.data.incidence.p1211ComponentNumber (R.atomsThinIcc bot bot) X : ℝ) <
         K.cFive⁻¹ * C12ChoiceTwo.layerR source one) :
-    Nonempty (Output constants.toConstants input) := by
+    ∃ output : Output constants.toConstants input,
+      Boltzmann.Molecule.MixedFixedRootComposition.Blocks.LowerNoWeakExport output := by
   classical
   have layerRange : 1 ≤ ell.val ∧ ell.val ≤ physical.L :=
     Finset.mem_Icc.mp ell.property
@@ -547,13 +549,80 @@ theorem c12_recLarge_same_owner_small_bottom_choice_two_output_of_facts
       GainPaidOnce (epsilon := physical.epsilon) word leaf :=
     gainPaidOnce_of_legal input word leaf (samewordLegal leaf)
 
-  exact ⟨{
-    word := word
-    legal := samewordLegal
-    leafCount := samewordLeafCount
-    classified := fun leaf => C12ChoiceTwo.chainWord_classified input trace actual.full C nonempty leaf
-    paidOnce := samewordGainPaidOnce
-    estimate := nineFiftyOne }⟩
+  let output : Output constants.toConstants input :=
+    { word := word
+      legal := samewordLegal
+      leafCount := samewordLeafCount
+      classified := fun leaf =>
+        C12ChoiceTwo.chainWord_classified input trace actual.full C nonempty leaf
+      paidOnce := samewordGainPaidOnce
+      estimate := nineFiftyOne }
+  refine ⟨output, c12_lowerNoWeakExport_of_noThirtyThreeB output ?_⟩
+  intro leaf X member
+  obtain ⟨i, position⟩ := List.getElem?_of_mem member
+  exact C12ChoiceTwo.chainWord_noThirtyThreeB trace actual.full C nonempty leaf i X position
+
+/-- Case A of Proposition 12.11 from the source facts it reads (the fields of
+the shared small-root package), with no family membership. -/
+theorem c12_recLarge_same_owner_small_bottom_choice_two_output_of_facts
+    {physical : Proposition325Parameters} {family : Family} {d : ℕ}
+    (ell : PositiveCumulantLayerIndex physical.L)
+    (source : InitialGainMolecule) (N : LabeledMolecule)
+    (trace : ODeletionPrefix source.molecule.data N.data)
+    (lowest : source.molecule.data.layers.bounds.ellLo = 1)
+    (highestEll : source.molecule.data.layers.bounds.ellHi = (physical.fParameters ell).ell)
+    (lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+    (carrier : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+      ExactLayerCarrierBounded source.molecule.data source.molecule.wellFormed layer
+        ((physical.fParameters ell).particleCap layer.1)
+        ((physical.fParameters ell).clusterCap layer.1) (physical.fParameters ell).recollisionCap)
+    (clauseB : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+      source.molecule.data.Definition320ClauseBAt source.molecule.wellFormed layer)
+    (forests : ∀ layer : AtomLayer source.molecule.data.layers.bounds,
+      source.molecule.data.ExactLayerClusterGraphIsForest source.molecule.wellFormed layer)
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    (input : QualifiedSourceInput source family d physical.epsilon)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (K : LayerSelectionConstants) (cEight : ℝ) (constants : CombinationConstants)
+    (caseBaseTwo : 2 ≤ constants.caseBase)
+    (eightTwo : 2 ≤ cEight)
+    (sixGrowth : 10 * K.cFive ^ (physical.L * (physical.Gamma + 2) + 1) + 1 ≤ K.cSix)
+    (sevenGrowth : 2 * K.cSix ^ (physical.Gamma + 1) *
+      K.cFive ^ (physical.L * (physical.Gamma + 2) + 1) ≤ K.cSeven)
+    (scale : 4 * K.cSeven ^ physical.L * K.cSix ^ (physical.Gamma + 1) *
+      K.cFive ^ (physical.L * (physical.Gamma + 2)) ≤ cEight)
+    (tenPower : K.cTen = (cEight ^ 100) ^ 100)
+    (twelvePower : K.cTwelve = (((cEight ^ 100) ^ 100) ^ 100) ^ 100)
+    (fiveDebt : 8 * ((d : ℝ) + upsilon d / 2) ≤
+      (upsilon d ^ 2 / (8 * (upsilon d * ((physical.Gamma : ℝ) + 1) + (d : ℝ))) /
+        (160 * (physical.L : ℝ))) * K.cFive)
+    (rootPayment : 9 * K.cTwelve ≤ constants.cTwelve)
+    (largeRootGain : 34 * (3 : ℝ) ^ (d + 1) * constants.cTwelve ≤ constants.cThirteen)
+    (gainSmall : source.gain.ends.card < 8 * source.molecule.definition71Rho)
+    (rootSmall : (source.molecule.data.layers.rootLineNumber : ℝ) <
+      constants.cTwelve⁻¹ * (source.definition71Rho : ℝ))
+    (oneLower : K.cSix⁻¹ ^ one.val * (K.cTen⁻¹ *
+      (source.molecule.definition71Rho : ℝ)) < C12ChoiceTwo.layerR source one)
+    (tail : ∀ later : AtomLayer source.molecule.data.layers.bounds, one.val < later.val →
+      (layerSelectionLayerRecollisions source.molecule.data.layers
+        source.molecule.wellFormed.bondOrientation later : ℝ) ≤
+        K.cSix⁻¹ * C12ChoiceTwo.layerR source one)
+    (indices : ∀ layer : AtomLayer N.data.layers.bounds,
+      (N.data.layerCutMoleculeData N.wellFormed layer).incidence.Atom → ℕ)
+    (actual : q97ActualRecLargeUpperThinSource source.molecule N trace one
+      physical.L physical.Gamma K indices)
+    (smallBottom :
+      let R := actualGlobalThinRefinement N.data N.wellFormed indices
+      let bot : ThinLayer N.data.layers.bounds := ⟨AtomLayer.cast trace.bounds_eq one, 0⟩
+      let X := q97ActualRecLargeCyclicSeedFamily source.molecule N trace one
+      (N.data.incidence.p1211ComponentNumber (R.atomsThinIcc bot bot) X : ℝ) <
+        K.cFive⁻¹ * C12ChoiceTwo.layerR source one) :
+    Nonempty (Output constants.toConstants input) := by
+  obtain ⟨output, _export⟩ := c12_recLarge_same_owner_small_bottom_choice_two_output_export_of_facts
+    ell source N trace lowest highestEll lifespans carrier clauseB forests sourceNoTwo input one K
+    cEight constants caseBaseTwo eightTwo sixGrowth sevenGrowth scale tenPower twelvePower fiveDebt
+    rootPayment largeRootGain gainSmall rootSmall oneLower tail indices actual smallBottom
+  exact ⟨output⟩
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

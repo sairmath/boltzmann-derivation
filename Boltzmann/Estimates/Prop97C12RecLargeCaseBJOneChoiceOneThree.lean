@@ -52,8 +52,8 @@ theorem c12_actualUniformStrongPairPorts_mono {M : RawIncidence} {d : ℕ}
   exact ⟨different, e, e', owner, owner', shape, free, free', regular, regular',
     after, fun z member => nearX z (inside member), fun z member => nearV z (inside member)⟩
 
-/-- **Choices 1 and 3 on the `J_1` components, completed.** -/
-theorem c12_recLarge_jOne_choice13_completion
+/-- **Choices 1 and 3 on the `J_1` components, completed, with no `{33B}` piece.** -/
+theorem c12_recLarge_jOne_choice13_completion_noB
     {parameters : MoleculeData.Definition320Parameters}
     {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
     (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
@@ -116,6 +116,7 @@ theorem c12_recLarge_jOne_choice13_completion
         InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
           InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
             GoodnessContext.IsBad X) ∧
+      (∀ X ∈ q1217TallyComponents T, ¬ X.IsThirtyThreeB) ∧
       let X := selected.card
       let Ypos := ∑ c ∈ selected, ((C12ChoiceTwo.positiveClusters source.molecule one).filter
         (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster =
@@ -287,8 +288,8 @@ theorem c12_recLarge_jOne_choice13_completion
   have choiceOne := q97_actual_uniform_choice_one_goodCount N.data N.wellFormed regular L
     currentD support J1 J1.card result
   obtain ⟨suffix, T, _chosenRemaining, _suffixStart, start, _steps, four, suffixBudget,
-      _suffixShapes, classified, good⟩ :=
-    q97_actual_uniform_choice13_completion N full noTwo J1.card targetOne currentD support J1
+      _suffixShapes, classified, good, noB⟩ :=
+    q97_actual_uniform_choice13_completion_noB N full noTwo J1.card targetOne currentD support J1
       result gain
   have chosenFacts := actual_native_primitive_port_choice13_run_program result
   let chosen := actualNativePrimitivePortChoice13Run result
@@ -300,7 +301,7 @@ theorem c12_recLarge_jOne_choice13_completion
   have threeRestrict := section14_goodCount_restrict epsilon (small := support) (large := physicalCell)
     inside N.data.links N.data.layers (threeRun.steps.map piece)
   rw [imageUnion] at suffixBudget
-  refine ⟨selected, owner, T, ownerInjective, ownerLines, ?_, start, classified, ?_⟩
+  refine ⟨selected, owner, T, ownerInjective, ownerLines, ?_, start, classified, noB, ?_⟩
   · intro c hc
     obtain ⟨pr, prMember⟩ := (owners c hc).1
     exact ⟨pr, (owners c hc).2.1 prMember, (owners c hc).2.2 pr prMember⟩
@@ -355,6 +356,96 @@ theorem c12_recLarge_jOne_choice13_completion
   · rw [oneFourReal, mul_zero, sub_zero] at firstLe
     nlinarith only [firstLe, weightedGood, weightedSuffix, weightedOne]
   · nlinarith only [secondLe, weightedGood, weightedSuffix, weightedThreeCount, weightedThreeFour]
+
+/-- **Choices 1 and 3 on the `J_1` components, completed.** -/
+theorem c12_recLarge_jOne_choice13_completion
+    {parameters : MoleculeData.Definition320Parameters}
+    {source : InitialGainMolecule} {family : Family} {d : ℕ} {epsilon : ℝ}
+    (sourceNoTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    (forests : ∀ layer, source.molecule.data.ExactLayerClusterGraphIsForest
+      source.molecule.wellFormed layer)
+    (input : QualifiedSourceInput source family d epsilon)
+    (N : LabeledMolecule) (trace : ODeletionPrefix source.molecule.data N.data)
+    (one : AtomLayer source.molecule.data.layers.bounds)
+    (caps : ∀ cluster : source.molecule.data.ExactLayerCluster one,
+      source.molecule.data.exactLayerClusterRecollisionNumber source.molecule.wellFormed one cluster ≤
+        (parameters.recollisionCap : ℤ))
+    (Y : Finset N.data.incidence.Atom)
+    (originalD : source.molecule.data.incidence.SplittingData d)
+    (epsilonRead : originalD.eps = epsilon) :
+    let F := generalCutOutputData N.data N.wellFormed Y true
+    let frame := c12RecLargeFrameWord source d N trace
+    let old : Leaf frame := ⟨OperationTree.Branch.leaf, OperationTree.Branch.leaf⟩
+    let originalBase := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
+      input.full '' (input.support ∩ originalCell input frame old)
+    let nativeSupport : Set (Definition94Variables d F.incidence) :=
+      (q1217ActualOutputState N.data N.wellFormed Y true d ∘ trace.stateTransport) ''
+        originalBase
+    let currentD := q1218_actual_prefix_splittingData trace originalD
+    ∀ (actualT : F.incidence.proposition1217Tally)
+      (tree : OperationTree F.incidence (Definition94Variables d F.incidence))
+      (refined : tree.Branch),
+    let output := refined.run ⟨q1217TallyComponents actualT, nativeSupport⟩
+    let originalCell := (q1217ActualOutputState N.data N.wellFormed Y true d) ⁻¹'
+      output.restriction
+    let physicalCell := (trace.stateTransport '' originalBase) ∩ originalCell
+    ∀ J : Finset (N.data.incidence.Atom × N.data.incidence.Atom),
+      (∀ pr ∈ J, pr.1 ∈ Y ∧ pr.2 ∈ Y ∧
+        N.data.layers.atomLayer pr.1 = N.data.layers.atomLayer pr.2 ∧
+        N.data.incidence.PrimitivePair N.data.layers pr.1 pr.2 ∧
+        N.data.incidence.ActualUniformStrongPairPorts currentD originalCell pr.1 pr.2) →
+      (∀ pr ∈ J, ∀ pr' ∈ J, pr ≠ pr' → Disjoint (pairAtoms pr) (pairAtoms pr')) →
+    let J1 := J.filter (fun pr => (N.data.layers.atomLayer pr.1).val = one.val)
+    let targetOne := AtomLayer.cast trace.bounds_eq one
+    let Component := N.data.incidence.BondComponent (N.data.layers.atomsAt targetOne)
+    let carrier := fun c : Component =>
+      N.data.incidence.componentOfClass (N.data.layers.atomsAt targetOne) c
+    ∀ (support : Set (Definition94Variables d N.data.incidence)),
+      support ⊆ physicalCell → N.data.incidence.SegmentConstant support →
+      support.Nonempty → J1.Nonempty →
+    ∀ gain : InitialGainSet N.data,
+    let ctx : GoodnessContext d N.data.incidence :=
+      ⟨epsilon, support, N.data.links, N.data.layers⟩
+    let upper := Finset.univ.filter
+      (fun a : N.data.incidence.Atom => targetOne.1 < (N.data.layers.atomLayer a).1)
+    ∃ (selected : Finset Component) (owner : Component → N.data.ExactLayerComponent targetOne)
+      (T : N.data.incidence.proposition1217Tally),
+      Set.InjOn owner selected ∧
+      (∀ c ∈ selected, ∀ a ∈ carrier c,
+        ∀ line : N.data.ExactLayerLine targetOne,
+          N.data.incidence.AtomOnLine a line.val →
+          N.data.exactLayerComponentOfLine targetOne line = owner c) ∧
+      (∀ c ∈ selected, ∃ pr ∈ J1, pr.1 ∈ carrier c ∧ pr.2 ∈ carrier c) ∧
+      T.start = Finset.univ ∧
+      (∀ i X, (q1217TallyComponents T)[i]? = some X →
+        InitialGainGoodness.Component.IsGood gain ctx ((q1217TallyComponents T).take i) X ∨
+          InitialGainGoodness.Component.IsNormal gain ctx ((q1217TallyComponents T).take i) X ∨
+            GoodnessContext.IsBad X) ∧
+      let X := selected.card
+      let Ypos := ∑ c ∈ selected, ((C12ChoiceTwo.positiveClusters source.molecule one).filter
+        (fun cluster => C12ChoiceTwo.clusterOwner source.molecule N trace one cluster =
+          owner c)).card
+      let S := N.data.incidence.bondComponentNumber upper +
+        (Finset.univ.filter (fun c : N.data.incidence.BondComponent Finset.univ =>
+          (∀ a ∈ N.data.incidence.toyBondComponentAtoms Finset.univ c,
+            N.data.incidence.degreeIn Finset.univ a = 4) ∧
+          N.data.incidence.toyBondComponentAtoms Finset.univ c ⊆
+            Finset.univ \ selected.biUnion carrier)).card
+      let good := ctx.goodCount (q1217TallyComponents T)
+      upsilon d / 2 * (X : ℝ) - (d : ℝ) * (S : ℝ) ≤
+          upsilon d / 2 * (good : ℝ) - (d : ℝ) * (T.fourCount : ℝ) ∧
+        upsilon d / 2 * ((J1.card : ℝ) - 2 * ((X : ℝ) +
+            (parameters.recollisionCap : ℝ) * (Ypos : ℝ))) -
+          (d : ℝ) * (X : ℝ) - (d : ℝ) * (S : ℝ) ≤
+          upsilon d / 2 * (good : ℝ) - (d : ℝ) * (T.fourCount : ℝ) := by
+  intro F frame old originalBase nativeSupport currentD actualT tree refined output originalCell
+    physicalCell J evidence apart J1 targetOne Component carrier support inside constant
+    supportNonempty J1Nonempty gain ctx upper
+  obtain ⟨selected, owner, T, injective, lines, pairs, start, classified, _noB, scores⟩ :=
+    c12_recLarge_jOne_choice13_completion_noB sourceNoTwo forests input N trace one caps Y
+      originalD epsilonRead actualT tree refined J evidence apart support inside constant
+      supportNonempty J1Nonempty gain
+  exact ⟨selected, owner, T, injective, lines, pairs, start, classified, scores⟩
 
 end
 

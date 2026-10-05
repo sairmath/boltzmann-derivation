@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Prop97QualifiedInterface
 import Boltzmann.Estimates.Prop97QualifiedGainLedger
+import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
 import Boltzmann.Estimates.Prop1217ActualWholeTallyGainCapacity
 import Boltzmann.Estimates.Prop1217ActualTallyOperation
@@ -182,7 +183,8 @@ private theorem direct_gain_execution
         Classified input word leaf ∧ GainPaidOnce (epsilon := epsilon) word leaf ∧
         source.gain.ends.card ≤ 2 * goodComponentCount input word leaf +
           4 * source.molecule.definition71Rho + goodEmptyCount input word leaf ∧
-        badCount word leaf ≤ rootCard source := by
+        badCount word leaf ≤ rootCard source ∧
+        ∀ X ∈ outputMolecule word leaf, ¬ X.IsThirtyThreeB := by
   let N := source.molecule.data
   let wf := source.molecule.wellFormed
   have regular : N.incidence.IsRegular := N.incidence.isRegular_of_isFull input.full
@@ -263,7 +265,23 @@ private theorem direct_gain_execution
       GoodnessContext.emptyEndCount N.incidence ≤ _
     rw [originalFour]
     exact (Nat.add_le_add_right fourBound _).trans rootBudget
-  refine ⟨legal, ?_, gainPaidOnce_of_legal input word leaf legal, density, bad⟩
+  have noB : ∀ X ∈ outputMolecule word leaf, ¬ X.IsThirtyThreeB := by
+    intro X member
+    rw [outputSame] at member
+    obtain ⟨sa, inSteps, rfl⟩ := List.mem_map.mp member
+    rcases shapes sa inSteps with two | three | isFour | pairA
+    · exact c12_not_thirtyThreeB_of_shape (Or.inl ((CutComponent.piece_remainderOf_isTwo_iff
+        N.incidence wf.linePathWellFormed wf.parentAcyclic regular sa.1 sa.2).mpr two))
+    · exact c12_not_thirtyThreeB_of_shape (Or.inr (Or.inl
+        ((CutComponent.piece_remainderOf_isThree_iff N.incidence wf.linePathWellFormed
+          wf.parentAcyclic regular sa.1 sa.2).mpr three)))
+    · exact c12_not_thirtyThreeB_of_shape (Or.inr (Or.inr (Or.inl
+        ((CutComponent.piece_remainderOf_isFour_iff N.incidence wf.linePathWellFormed
+          wf.parentAcyclic regular sa.1 sa.2).mpr isFour))))
+    · exact c12_not_thirtyThreeB_of_shape (Or.inr (Or.inr (Or.inr
+        ((CutComponent.piece_remainderOf_isThirtyThreeA_iff N.incidence wf.linePathWellFormed
+          wf.parentAcyclic regular sa.1 sa.2).mpr pairA))))
+  refine ⟨legal, ?_, gainPaidOnce_of_legal input word leaf legal, density, bad, noB⟩
   intro i X atX
   have belongs := List.mem_of_getElem? atX
   rw [outputSame] at belongs
@@ -397,7 +415,44 @@ private theorem direct_gain_output
     estimate := ?_ }⟩
   intro leaf
   exact nineFiftyOne_of_gain_dominance constants thirteenBound input word leaf dominant
-    (perLeaf leaf).2.2.2.1 (perLeaf leaf).2.2.2.2
+    (perLeaf leaf).2.2.2.1 (perLeaf leaf).2.2.2.2.1
+
+/-- The same Output, with the lower no-weak export: no leaf has a `{33B}`
+component. -/
+private theorem direct_gain_output_export
+    (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
+    (clauseB : ∀ layer, source.molecule.data.Definition320ClauseBAt
+      source.molecule.wellFormed layer)
+    (lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+    (input : QualifiedSourceInput source factorFamily d epsilon)
+    (constants : CombinationConstants) (thirteenBound : 9 / upsilon d ≤ constants.cThirteen)
+    (logOne : 1 ≤ |Real.log epsilon|)
+    (dominant : 8 * source.molecule.definition71Rho ≤ source.gain.ends.card) :
+    ∃ output : Output constants.toConstants input,
+      Boltzmann.Molecule.MixedFixedRootComposition.Blocks.LowerNoWeakExport output := by
+  obtain ⟨word, oneCase, perLeaf⟩ := direct_gain_execution noTwo clauseB lifespans input
+  have baseOne : (1 : ℝ) ≤ constants.caseBase ^ source.molecule.data.incidence.atomCount :=
+    one_le_pow₀ constants.caseBase_one
+  have logPowerOne : (1 : ℝ) ≤ Real.rpow |Real.log epsilon|
+      (constants.cStar * (source.definition71Rho : ℝ)) :=
+    Real.one_le_rpow logOne
+      (mul_nonneg (zero_le_one.trans constants.cStar_one) (Nat.cast_nonneg _))
+  have leafPaid : (Fintype.card (Leaf word) : ℝ) ≤
+      constants.caseBase ^ source.molecule.data.incidence.atomCount *
+        Real.rpow |Real.log epsilon| (constants.cStar * (source.definition71Rho : ℝ)) := by
+    rw [oneCase, Nat.cast_one]
+    simpa only [one_mul] using
+      mul_le_mul baseOne logPowerOne zero_le_one (zero_le_one.trans baseOne)
+  let output : Output constants.toConstants input :=
+    { word := word
+      legal := fun leaf => (perLeaf leaf).1
+      leafCount := leafPaid
+      classified := fun leaf => (perLeaf leaf).2.1
+      paidOnce := fun leaf => (perLeaf leaf).2.2.1
+      estimate := fun leaf => nineFiftyOne_of_gain_dominance constants thirteenBound input word
+        leaf dominant (perLeaf leaf).2.2.2.1 (perLeaf leaf).2.2.2.2.1 }
+  exact ⟨output, c12_lowerNoWeakExport_of_noThirtyThreeB output
+    (fun leaf => (perLeaf leaf).2.2.2.2.2)⟩
 
 namespace Proposition97Qualified
 
@@ -428,6 +483,34 @@ theorem actual_clause_gain_dominant_small_root_producer
   intro parameters _compatible _sameL _sameGamma _small _ell family source noTwo clauseB
     lifespans _smallRoot dominant input _aligned
   exact direct_gain_output noTwo clauseB lifespans input constants
+    thirteenBound (canonical_log_one parameters) dominant
+
+/-- The same gain-dominant producer, with the lower no-weak export. -/
+theorem actual_clause_gain_dominant_small_root_producer_export
+    (d L Gamma : ℕ) (_dimension : 2 ≤ d) (constants : CombinationConstants)
+    (thirteenBound : 9 / upsilon d ≤ constants.cThirteen) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧ epsilon0 ≤ 1 ∧
+      ∀ (parameters : Proposition325Parameters)
+        (_compatible : parameters.DimensionCompatible d)
+        (_sameL : parameters.L = L) (_sameGamma : parameters.Gamma = Gamma)
+        (_small : parameters.epsilon < epsilon0)
+        (_ell : PositiveCumulantLayerIndex parameters.L) (family : Family)
+        (source : InitialGainMolecule)
+        (_noTwo : source.molecule.data.incidence.NoTwoOvSegments)
+        (_clauseB : ∀ layer, source.molecule.data.Definition320ClauseBAt
+          source.molecule.wellFormed layer)
+        (_lifespans : source.molecule.data.layers.AllParticleLinesHaveNonemptyLifespan)
+        (_smallRoot : (rootCard source : ℝ) <
+          constants.cTwelve⁻¹ * (source.definition71Rho : ℝ))
+        (_dominant : 8 * source.molecule.definition71Rho ≤ source.gain.ends.card)
+        (input : QualifiedSourceInput source family d parameters.epsilon)
+        (_aligned : ActualInputAligned parameters input),
+        ∃ output : Output constants.toConstants input,
+          Boltzmann.Molecule.MixedFixedRootComposition.Blocks.LowerNoWeakExport output := by
+  refine ⟨1, by norm_num, le_rfl, ?_⟩
+  intro parameters _compatible _sameL _sameGamma _small _ell family source noTwo clauseB
+    lifespans _smallRoot dominant input _aligned
+  exact direct_gain_output_export noTwo clauseB lifespans input constants
     thirteenBound (canonical_log_one parameters) dominant
 
 end Proposition97Qualified
