@@ -5269,6 +5269,7 @@ import Boltzmann.Main.Section14ActualSingleCReadback
 import Boltzmann.Main.Section14ActualSingleCRegularExtension
 import Boltzmann.Main.Section14ActualSingleOPaperRow
 import Boltzmann.Main.Section14ActualSingleOReadback
+import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
 import Boltzmann.Main.Section14OriginalSourceFiniteApproximation
 import Boltzmann.Main.Section14OriginalSourceLeadingComparison
 import Boltzmann.Main.Section14SameRepresentativeSeries
