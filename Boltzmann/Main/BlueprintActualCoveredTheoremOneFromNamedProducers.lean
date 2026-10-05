@@ -2,11 +2,8 @@ import Boltzmann.Main.BlueprintActualCoveredTerminalProducerConstruction
 import Boltzmann.Main.BlueprintActualCoveredProposition62FromCandidateRates
 import Boltzmann.Main.BlueprintActualTerminalContext
 import Boltzmann.Main.BlueprintActualZeroTimeRate
-import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
 import Boltzmann.Main.MaxwellianAEInvariance
-import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Statistical.ComparisonDensityAEInvariance
-import Boltzmann.Statistical.SpatialAEPhaseEquality
 
 /-!
 # Covered Theorem 1 assembly from the three named producers (D3)
@@ -55,23 +52,45 @@ open scoped ENNReal NNReal BigOperators
 
 noncomputable section
 
-/-- The named covered P6.1 producer: the complete actual covered native
-recursion at the terminal layer, at any layer count, with its epsilon
-threshold before the datum and the representative. The representative
-enters with its own solution and the standing bound, exactly the
-hypotheses the covered recursion consumes. -/
+/-- The named covered P6.1 producer, in the shape of the same
+same-representative package (main `13f77d88c`): one layer bound `L0`,
+one epsilon threshold per admissible layer count, and for every initial
+law with its classical initial regularity, solution and Maxwellian bound,
+ONE covered representative solution — slice-wise measurable and a.e.
+equal to the given solution, carrying the standing bound — with the
+complete actual covered native recursion at every admissible layer count
+and parameter block. The representative is selected per datum and
+solution, before the layer count and the parameters. -/
 def NamedActualCoveredThroughProducer (d : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Prop :=
+  ∃ L0 : ℕ, 1 ≤ L0 ∧ ∃ epsilon0 : {L : ℕ // L0 ≤ L} → ℝ,
+    (∀ L, 0 < epsilon0 L) ∧
+    ∀ (f0 : OneParticleProbabilityDensity d) (f : TimeDependentDensity d),
+      Boltzmann.Statistical.TheoremOneClassicalInitialRegularity beta B0 f0 →
+      FiniteIntervalClassicalBoltzmannSolution T f0 f →
+      Boltzmann.Main.maxwellianEssSupBound beta A f T →
+      ∃ q : TimeDependentDensity d,
+        FiniteIntervalClassicalBoltzmannSolution T f0 q ∧
+        (∀ t ∈ paperSolutionTimeInterval T, Measurable (q t)) ∧
+        (∀ t ∈ paperSolutionTimeInterval T, q t =ᵐ[volume] f t) ∧
+        (∀ t ∈ paperSolutionTimeInterval T,
+          BolNormBounded beta (q t)
+            (Boltzmann.Main.theoremOneSpatialEssentialDensityCoefficient beta T A B0 d).toReal) ∧
+        ∀ (L : {L : ℕ // L0 ≤ L}) (parameters : Proposition325Parameters),
+          parameters.L = L.1 → parameters.epsilon ≤ epsilon0 L →
+          ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
+            (finite : ∀ phase, f0 phase ≠ ⊤),
+            ActualCoveredProposition61Through parameters hd two f0 finite beta q parameters.L
+
+/-- The named P6.3 producer: the actual (6.5) at any layer count, with
+its own epsilon threshold, quantifying only over initial laws carrying
+the classical initial regularity that (6.5) consumes. -/
+def NamedProposition63Producer (d : ℕ) (hd : 2 ≤ d) (beta B0 : ℝ) : Prop :=
   ∀ (L : ℕ), 1 ≤ L → ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
-    ∀ (f0 : OneParticleProbabilityDensity d) (q : TimeDependentDensity d),
-      FiniteIntervalClassicalBoltzmannSolution T f0 q →
-      (∀ t ∈ paperSolutionTimeInterval T,
-        BolNormBounded beta (q t)
-          (Boltzmann.Main.theoremOneSpatialEssentialDensityCoefficient beta T A B0 d).toReal) →
-      ∀ (parameters : Proposition325Parameters),
-        parameters.L = L → parameters.epsilon ≤ epsilon0 →
-        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
-          (finite : ∀ phase, f0 phase ≠ ⊤),
-          ActualCoveredProposition61Through parameters hd two f0 finite beta q parameters.L
+    ∀ (parameters : Proposition325Parameters), parameters.L = L →
+      parameters.epsilon ≤ epsilon0 →
+      ∀ (f0 : OneParticleProbabilityDensity d),
+        Boltzmann.Statistical.TheoremOneClassicalInitialRegularity beta B0 f0 →
+        BlueprintActualProposition63 parameters hd f0
 
 /-- The covered top-level I4 contract (D3): the exact uniform final
 contract on the actual covered factor family, with the covered terminal
@@ -158,16 +177,15 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
         ∃ rateEpsilon0 : ℝ, 0 < rateEpsilon0 ∧
           UniformActualImageCandidateRateProducer d L Gamma hd T beta A B0
             classRates paymentWidth rateEpsilon0)
-    (proposition63 : ∀ (L : ℕ), 1 ≤ L → ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
-      ∀ (parameters : Proposition325Parameters), parameters.L = L →
-        parameters.epsilon ≤ epsilon0 →
-        ∀ (f0 : OneParticleProbabilityDensity d),
-          BlueprintActualProposition63 parameters hd f0) :
+    (proposition63 : ∀ (T beta A B0 : ℝ), 0 ≤ T → 0 < beta → 0 ≤ A → 0 ≤ B0 →
+      NamedProposition63Producer d hd beta B0) :
     TheoremOneClassicalExplicitRateStatement d := by
   apply blueprintActualCoveredTheoremOneClassicalExplicitRate_of_contract
   intro _hd T beta A B0 nonnegativeT positiveBeta nonnegativeA _nonnegativeB0
-  set L : ℕ := ⌈T⌉₊ + 2 with _hL
-  have positiveLayers : 1 ≤ L := by omega
+  obtain ⟨L0, hL0, epsilon0fn, hposfn, throughProducer⟩ :=
+    coveredThrough T beta A B0 nonnegativeT positiveBeta nonnegativeA _nonnegativeB0
+  set L : ℕ := max (⌈T⌉₊ + 2) L0 with _hL
+  have positiveLayers : 1 ≤ L := le_trans hL0 (le_max_right _ _)
   set widthReal : ℝ := ((⌈T⌉₊ : ℝ) + 1) / ((⌈T⌉₊ : ℝ) + 2) with _hwidth
   have widthPositive : 0 < widthReal := by
     apply div_pos <;> [exact_mod_cast (by omega : (0:ℕ) < ⌈T⌉₊ + 1);
@@ -183,9 +201,6 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
       C14 := C14, C14_positive := positiveC14
       tauMax := tauMax, tauMax_lt_one := tauMaxSmall
       classRates := classRates }
-  obtain ⟨L₀, _hL₀, _epsilon₀rep, _hposRep, repProducer⟩ :=
-    theoremOneClassical_exists_sameRepresentative_standingBolBound_leadingComparison
-      d hd (latticeBallsCover_all_dimensions d) T beta A B0 nonnegativeT positiveBeta
   obtain ⟨epsilonZero, positiveZero, zeroRate⟩ :=
     exists_pos_initialSeriesZeroTimeCorrelationBound_of_finiteIntervalClassicalSolution_maxwellianEssSupBound
       d beta A hd positiveBeta
@@ -194,8 +209,6 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
       d L Gamma tauMax beta A C14 hd positiveLayers tauMaxSmall positiveBeta nonnegativeA positiveC14
   obtain ⟨epsilonCtx, positiveCtx, ctxOf⟩ :=
     BlueprintActualTerminalContext.exists_pos_ofFixedScales d scales hd
-  obtain ⟨epsilon61, positive61, through61⟩ :=
-    coveredThrough T beta A B0 nonnegativeT positiveBeta nonnegativeA _nonnegativeB0 L positiveLayers
   obtain ⟨rateEpsilon0, ratePositive, d2⟩ :=
     d2Producer T beta A B0 nonnegativeT positiveBeta nonnegativeA _nonnegativeB0 L positiveLayers
       widthReal widthPositive widthSmall
@@ -204,19 +217,20 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
       d L Gamma hd T beta A B0 classRates widthReal C14 widthPositive widthSmall positiveC14
       (atomSmall63 T nonnegativeT) (atomSmall64 T nonnegativeT) hierarchy
       widthReal widthPositive le_rfl rateEpsilon0 ratePositive nonnegativeT positiveBeta d2
-  obtain ⟨epsilon63, positive63, p63⟩ := proposition63 L positiveLayers
+  obtain ⟨epsilon63, positive63, p63⟩ :=
+    proposition63 T beta A B0 nonnegativeT positiveBeta nonnegativeA _nonnegativeB0 L positiveLayers
   refine ⟨scales,
     min epsilonZero (min epsilonProducers (min epsilonCtx
-      (min epsilon61 (min eps62 (min epsilon63 (Real.exp (-(Gamma + 2)))))))),
+      (min (epsilon0fn ⟨L, le_max_right _ _⟩) (min eps62 (min epsilon63 (Real.exp (-(Gamma + 2)))))))),
     lt_min positiveZero (lt_min positiveProducers (lt_min positiveCtx
-      (lt_min positive61 (lt_min pos62 (lt_min positive63 (Real.exp_pos _)))))), ?_⟩
+      (lt_min (hposfn _) (lt_min pos62 (lt_min positive63 (Real.exp_pos _)))))), ?_⟩
   intro f0 f initial solution maxwellian epsilon positive small
   have smallZero : epsilon ≤ epsilonZero := small.trans (min_le_left _ _)
   have smallProducers : epsilon ≤ epsilonProducers :=
     (small.trans (min_le_right _ _)).trans (min_le_left _ _)
   have smallCtx : epsilon ≤ epsilonCtx :=
     ((small.trans (min_le_right _ _)).trans (min_le_right _ _)).trans (min_le_left _ _)
-  have small61 : epsilon ≤ epsilon61 :=
+  have small61 : epsilon ≤ epsilon0fn ⟨L, le_max_right _ _⟩ :=
     (((small.trans (min_le_right _ _)).trans (min_le_right _ _)).trans (min_le_right _ _)).trans
       (min_le_left _ _)
   have small62 : epsilon ≤ eps62 :=
@@ -236,46 +250,38 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
       Real.log_neg positive (smallExpGamma.trans_lt (Real.exp_lt_one_iff.mpr (by linarith)))
     rw [abs_of_neg logNeg]
     linarith
-  obtain ⟨q, hsolution, hjoint, hprops, _hdiff, _hgrad, _hleading, hstanding⟩ :=
-    repProducer f0 f solution maxwellian initial
-  have qMaxwellian : Boltzmann.Main.maxwellianEssSupBound beta A q T := by
-    apply (Boltzmann.Main.maxwellianEssSupBound_congr_ae (d := d) (beta := beta) (A := A) (T := T)
-      (f := f) (g := q) ?_).mp maxwellian
-    intro t ht
-    have qMt : Measurable (q t) :=
-      hjoint.comp (measurable_prodMk_left (x := (⟨t, ht⟩ : {s : ℝ // s ∈ paperSolutionTimeInterval T})))
-    exact (Statistical.ae_eq_of_forall_velocity_ae_position qMt
-      (solution.measurable_on_interval t ht)
-      (fun v => (hprops t ht).2.1 v)).symm
+  obtain ⟨q, hsolution, hmeasurable, hAE, hstanding, through⟩ :=
+    throughProducer f0 f initial solution maxwellian
+  have qMaxwellian : Boltzmann.Main.maxwellianEssSupBound beta A q T :=
+    (Boltzmann.Main.maxwellianEssSupBound_congr_ae (d := d) (beta := beta) (A := A) (T := T)
+      (f := f) (g := q) (fun t ht => (hAE t ht).symm)).mp maxwellian
   refine ⟨zeroRate T nonnegativeT f0 initial.finite f solution maxwellian epsilon positive
     smallZero, ?_⟩
   intro time positiveTime timeLeT
   have timeInInterval : time ∈ paperSolutionTimeInterval T := ⟨positiveTime.le, timeLeT⟩
   have coverage : (T.toNNReal : ℝ≥0) ≤ (scales.L : ℝ≥0) * scales.tauMax.1 := by
-    have product : (scales.L : ℝ≥0) * scales.tauMax.1 = ((⌈T⌉₊ + 1 : ℕ) : ℝ≥0) := by
+    have coeW : ((scales.tauMax.1 : ℝ≥0) : ℝ) = widthReal := rfl
+    have base : ((⌈T⌉₊ + 2 : ℕ) : ℝ≥0) * scales.tauMax.1 = ((⌈T⌉₊ + 1 : ℕ) : ℝ≥0) := by
       apply NNReal.coe_injective
-      simp only [NNReal.coe_mul, NNReal.coe_natCast, Nat.cast_add, Nat.cast_one,
-        NNReal.coe_add, NNReal.coe_one]
-      have coeL : ((scales.L : ℕ) : ℝ) = ↑⌈T⌉₊ + 2 := by
-        show ((L : ℕ) : ℝ) = ↑⌈T⌉₊ + 2
-        rw [_hL, Nat.cast_add, Nat.cast_two]
-      have coeW : ((scales.tauMax.1 : ℝ≥0) : ℝ) = widthReal := rfl
-      rw [coeL, coeW, _hwidth, div_eq_mul_inv, mul_comm, mul_assoc,
-        inv_mul_cancel₀ (by positivity : (↑⌈T⌉₊ + 2 : ℝ) ≠ 0), mul_one]
-    rw [product]
-    have hreal : (T : ℝ) ≤ ((⌈T⌉₊ + 1 : ℕ) : ℝ) :=
-      (Nat.le_ceil T).trans (by exact_mod_cast Nat.le_succ ⌈T⌉₊)
-    have hnn := Real.toNNReal_le_toNNReal hreal
-    rwa [Real.toNNReal_of_nonneg (by positivity : (0 : ℝ) ≤ ((⌈T⌉₊ + 1 : ℕ) : ℝ))] at hnn
+      rw [NNReal.coe_mul, coeW, _hwidth]
+      show ((⌈T⌉₊ + 2 : ℕ) : ℝ) * (((⌈T⌉₊ : ℝ) + 1) / ((⌈T⌉₊ : ℝ) + 2)) =
+        ((⌈T⌉₊ + 1 : ℕ) : ℝ)
+      rw [Nat.cast_add, Nat.cast_two, div_eq_mul_inv, mul_comm, mul_assoc,
+        inv_mul_cancel₀ (by positivity : ((⌈T⌉₊ : ℝ) + 2) ≠ 0), mul_one,
+        Nat.cast_add, Nat.cast_one]
+    have lge : ((⌈T⌉₊ + 2 : ℕ) : ℝ≥0) ≤ (scales.L : ℝ≥0) := by
+      apply Nat.cast_le.mpr
+      exact le_max_left _ _
+    calc (T.toNNReal : ℝ≥0) ≤ ((⌈T⌉₊ + 1 : ℕ) : ℝ≥0) := by
+          have hreal : (T : ℝ) ≤ ((⌈T⌉₊ + 1 : ℕ) : ℝ) :=
+            (Nat.le_ceil T).trans (by exact_mod_cast Nat.le_succ ⌈T⌉₊)
+          have hnn := Real.toNNReal_le_toNNReal hreal
+          rwa [Real.toNNReal_of_nonneg (by positivity : (0 : ℝ) ≤ ((⌈T⌉₊ + 1 : ℕ) : ℝ))] at hnn
+      _ = ((⌈T⌉₊ + 2 : ℕ) : ℝ≥0) * scales.tauMax.1 := base.symm
+      _ ≤ (scales.L : ℝ≥0) * scales.tauMax.1 :=
+          mul_le_mul_left lge scales.tauMax.1
   obtain ⟨ctx, tau_eq, _geom, _conv⟩ := ctxOf epsilon positive smallCtx time positiveTime
     (Real.toNNReal_mono timeLeT |>.trans coverage)
-  have qMeasurableTime : Measurable (q time) :=
-    hjoint.comp (measurable_prodMk_left (x := (⟨time, timeInInterval⟩ :
-      {s : ℝ // s ∈ paperSolutionTimeInterval T})))
-  have qAETime : q time =ᵐ[volume] f time :=
-    Statistical.ae_eq_of_forall_velocity_ae_position qMeasurableTime
-      (solution.measurable_on_interval time timeInInterval)
-      (fun v => (hprops time timeInInterval).2.1 v)
   have terminalIn : (ctx.parameters.finalTime : ℝ) ∈ Set.Icc 0 T := by
     rw [ctx.finalTime_eq, Real.coe_toNNReal time positiveTime.le]
     exact ⟨positiveTime.le, timeLeT⟩
@@ -287,7 +293,7 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
       rw [div_eq_mul_inv, mul_comm, mul_assoc,
         inv_mul_cancel₀ (by
           have hne : (scales.L : ℝ≥0) ≠ 0 := by
-            exact_mod_cast (by omega : ⌈T⌉₊ + 2 ≠ 0)
+            exact_mod_cast (by omega : max (⌈T⌉₊ + 2) L0 ≠ 0)
           exact hne), mul_one]
       exact Real.coe_toNNReal time positiveTime.le
     rw [compute]
@@ -295,18 +301,19 @@ theorem theoremOneClassicalExplicitRateStatement_of_coveredNamedProducers
   have logSmallCtx : (ctx.parameters.Gamma : ℝ) + 2 ≤ |Real.log ctx.parameters.epsilon| := by
     rw [ctx.Gamma_eq, ctx.epsilon_eq]
     exact logSmall
-  have through := through61 f0 q hsolution hstanding ctx.parameters ctx.layerCount_eq
+  have throughL := through ⟨L, le_max_right _ _⟩ ctx.parameters ctx.layerCount_eq
     (ctx.epsilon_eq.symm ▸ small61) ctx.two initial.finite
   have coveredP62 : BlueprintActualCoveredProposition62 ctx.parameters hd ctx.two f0 initial.finite
       beta C14 q tauMax :=
     p62 ctx.parameters ctx.compatible ctx.layerCount_eq ctx.Gamma_eq
       (ctx.epsilon_eq.symm ▸ small62) logSmallCtx ctx.width_le gridBound
       ctx.two f0 initial.finite q initial hsolution qMaxwellian hstanding
-  refine ⟨ctx, q, hsolution, qMeasurableTime, qAETime, ?_⟩
+  refine ⟨ctx, q, hsolution, hmeasurable time timeInInterval, hAE time timeInInterval, ?_⟩
   exact producers ctx.parameters ctx.compatible ctx.layerCount_eq ctx.Gamma_eq
     (ctx.epsilon_eq.symm ▸ smallProducers)
     ctx.two f0 initial.finite T q hsolution qMaxwellian terminalIn ctx.convention
-    through coveredP62 (p63 ctx.parameters ctx.layerCount_eq (ctx.epsilon_eq.symm ▸ small63) f0)
+    throughL coveredP62 (p63 ctx.parameters ctx.layerCount_eq (ctx.epsilon_eq.symm ▸ small63) f0
+      initial)
 
 end
 end Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
