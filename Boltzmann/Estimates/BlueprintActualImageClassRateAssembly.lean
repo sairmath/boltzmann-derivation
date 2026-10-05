@@ -2,6 +2,7 @@ import Boltzmann.Estimates.BlueprintClassIntegralRateContract
 import Boltzmann.Estimates.Prop97ActualRegularImagePlusIngress
 import Boltzmann.Estimates.Prop97ActualFirstErrorImagePlusIngress
 import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
+import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateStandingBoundContract
 
 /-!
 # H1/H2 glue: from the per-candidate Section 9.2 rate to the three actual image class rates
@@ -62,6 +63,8 @@ open Section6InitialGainImageIntegralGrouping Section6FirstErrorAttainedIntegral
 open Section92InitialLinkCandidateData Section92NormalizedRegularQualification
 open Boltzmann.Molecule.Section10
 open Prop97ActualSourceFamilyQualification BlueprintClassIntegralRateContract
+open Boltzmann.Kinetic BlueprintNativeLayerRecursion BlueprintActualCoveredNativeLayerRecursion
+open Boltzmann.Estimates.BlueprintEarlierLayerClassRateStandingBoundContract
 open scoped ENNReal BigOperators
 
 noncomputable section
@@ -802,55 +805,55 @@ def fixedCandidateCountedConstants (d L : ℕ)
   candidateCountAbsorbedConstants constants (2 * (fixedProposition104SizeExponent d L : ℝ))
     (mul_nonneg (by norm_num) (Nat.cast_nonneg _))
 
-/-- The uniform per-candidate rate producer obligation consumed by the
-assembly: one epsilon threshold at fixed dimension and layer count, then
-all three actual per-candidate rates at every admissible parameter block,
-datum, convention and layer. This is the Section 9.2 two-family RATE
-producer's output shape; nothing here proves it. -/
-def UniformActualImageCandidateRateProducer (d L : ℕ) (hd : 2 ≤ d)
+/-- The uniform per-candidate rate producer obligation (D2 of cc's review
+decision `tmp/CC_FRONT_C8B109150_REVIEW_DECISION.json`): under exactly the
+D1 hypotheses (the actual parameters, initial regularity, solution q,
+Maxwellian bound, standing bound and the covered Before at ell), all
+three actual per-candidate rates. The candidate PLUS integral is built
+from f^A of the actual datum and the rate constants are fixed before it,
+so the hypotheses are exactly what the Section 9.2 two-family RATE
+producer consumes; nothing here proves it. -/
+def UniformActualImageCandidateRateProducer (d L Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ)
     (constants : ClassIntegralRateConstants) (paymentWidth epsilon0 : ℝ) : Prop :=
   ∀ (parameters : Proposition325Parameters),
-    parameters.DimensionCompatible d → parameters.L = L →
+    parameters.DimensionCompatible d → parameters.L = L → parameters.Gamma = Gamma →
     parameters.epsilon ≤ epsilon0 →
     (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon| →
+    (parameters.tau.1 : ℝ) ≤ paymentWidth → nativeGridTime parameters parameters.L ≤ T →
     ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
       (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
-      (convention : InitialLinkBoundaryConvention)
-      (ell : PositiveCumulantLayerIndex parameters.L),
-      RegularImageCandidateRate hd two f0 finite constants ell convention paymentWidth ∧
-        LaterErrorImageCandidateRate hd two f0 finite constants ell convention paymentWidth ∧
-        FirstErrorImageCandidateRate hd two f0 finite constants ell paymentWidth
+      (q : TimeDependentDensity d),
+      Boltzmann.Statistical.TheoremOneClassicalInitialRegularity beta B0 f0 →
+      FiniteIntervalClassicalBoltzmannSolution T f0 q →
+      Boltzmann.Main.maxwellianEssSupBound beta A q T →
+      (∀ t ∈ paperSolutionTimeInterval T,
+        BolNormBounded beta (q t)
+          (Boltzmann.Main.theoremOneSpatialEssentialDensityCoefficient beta T A B0 d).toReal) →
+      ∀ (convention : InitialLinkBoundaryConvention)
+        (ell : PositiveCumulantLayerIndex parameters.L),
+        ActualCoveredProposition61Before parameters hd two f0 finite beta q ell.1 →
+        RegularImageCandidateRate hd two f0 finite constants ell convention paymentWidth ∧
+          LaterErrorImageCandidateRate hd two f0 finite constants ell convention paymentWidth ∧
+          FirstErrorImageCandidateRate hd two f0 finite constants ell paymentWidth
 
-/-- The explicit-witness form of the uniform packaging: at the fixed
-candidate-counted constants there is one epsilon threshold, fixed by the
-dimension and layer count alone, under which the uniform per-candidate
-producer yields the three actual image class rates. The normalization
-support thresholds come from the published actual regular and bounded-error
-threshold theorems. This form keeps the constants concrete for the
-downstream conditional consumers. -/
-theorem exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_uniformProducer
-    (d L : ℕ) (hd : 2 ≤ d) (constants : ClassIntegralRateConstants)
+/-- The uniform packaging to the D1 producer: the per-candidate producer
+under the D1 hypotheses yields the covered I1 producer with the standing
+bound, at the fixed candidate-counted constants. The normalization
+support thresholds come from the published actual regular and
+bounded-error threshold theorems. -/
+theorem earlierLayerActualCoveredClassRateStandingBoundProducer_of_uniformProducer
+    (d L Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ)
+    (constants : ClassIntegralRateConstants)
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
-    (rateEpsilon0 : ℝ) (ratePositive : 0 < rateEpsilon0)
-    (producer : UniformActualImageCandidateRateProducer d L hd constants paymentWidth
-      rateEpsilon0) :
-    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
-      ∀ (parameters : Proposition325Parameters),
-        parameters.DimensionCompatible d → parameters.L = L →
-        parameters.epsilon ≤ epsilon0 →
-        (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon| →
-        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
-          (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
-          (convention : InitialLinkBoundaryConvention)
-          (ell : PositiveCumulantLayerIndex parameters.L),
-          ActualImageClassIntegralRates hd two f0 finite
-            (fixedCandidateCountedConstants d L constants) ell convention paymentWidth := by
-  refine ⟨min rateEpsilon0 (min 1 (min (actualRegularSupportThreshold d L)
-      (actualBoundedErrorSupportThreshold d L))),
-    lt_min ratePositive
-      (lt_min (by norm_num) (lt_min (actualRegularSupportThreshold_pos d L)
-        (actualBoundedErrorSupportThreshold_pos d L))), ?_⟩
-  intro parameters compatible sameL small logSmall two f0 finite convention ell
+    (rateEpsilon0 : ℝ)
+    (producer : UniformActualImageCandidateRateProducer d L Gamma hd T beta A B0
+      constants paymentWidth rateEpsilon0) :
+    EarlierLayerActualCoveredClassRateStandingBoundProducer d L Gamma hd T beta A B0
+      (fixedCandidateCountedConstants d L constants) paymentWidth
+      (min rateEpsilon0 (min 1 (min (actualRegularSupportThreshold d L)
+        (actualBoundedErrorSupportThreshold d L)))) := by
+  intro parameters compatible sameL sameGamma small logSmall widthBound gridBound two f0 finite q
+    regularity solution maxwellian standing convention ell coveredBefore
   have sameDimension : parameters.scaleDimension = d := compatible
   have smallOne : parameters.epsilon ≤ 1 :=
     (small.trans (min_le_right _ _)).trans (min_le_left _ _)
@@ -860,7 +863,8 @@ theorem exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_u
     (small.trans (min_le_right _ _)).trans ((min_le_right _ _).trans (min_le_right _ _))
   have smallRate : parameters.epsilon ≤ rateEpsilon0 := small.trans (min_le_left _ _)
   obtain ⟨regularRate, laterErrorRate, firstErrorRate⟩ :=
-    producer parameters compatible sameL smallRate logSmall two f0 finite convention ell
+    producer parameters compatible sameL sameGamma smallRate logSmall widthBound gridBound
+      two f0 finite q regularity solution maxwellian standing convention ell coveredBefore
   unfold fixedCandidateCountedConstants
   simp only [← proposition104SizeExponent_fixed parameters compatible sameL]
   exact actualImageClassIntegralRates_of_candidateRates hd two f0 finite constants ell convention
@@ -868,29 +872,26 @@ theorem exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_u
     (sameL.symm ▸ smallRegular) (sameL.symm ▸ smallError)
     regularRate laterErrorRate firstErrorRate
 
-/-- The assembled uniform I1 statement: the same production with the
-constants existentially packaged. -/
-theorem exists_candidateCounted_actualImageClassIntegralRates_of_uniformProducer
-    (d L : ℕ) (hd : 2 ≤ d) (constants : ClassIntegralRateConstants)
+/-- The same production with the constants and the epsilon threshold
+existentially packaged. -/
+theorem exists_candidateCounted_earlierLayerActualCoveredClassRateStandingBoundProducer_of_uniformProducer
+    (d L Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ)
+    (constants : ClassIntegralRateConstants)
     (paymentWidth : ℝ) (widthNonnegative : 0 ≤ paymentWidth)
     (rateEpsilon0 : ℝ) (ratePositive : 0 < rateEpsilon0)
-    (producer : UniformActualImageCandidateRateProducer d L hd constants paymentWidth
-      rateEpsilon0) :
+    (producer : UniformActualImageCandidateRateProducer d L Gamma hd T beta A B0
+      constants paymentWidth rateEpsilon0) :
     ∃ (countedConstants : ClassIntegralRateConstants) (epsilon0 : ℝ), 0 < epsilon0 ∧
-      ∀ (parameters : Proposition325Parameters),
-        parameters.DimensionCompatible d → parameters.L = L →
-        parameters.epsilon ≤ epsilon0 →
-        (parameters.Gamma : ℝ) + 2 ≤ |Real.log parameters.epsilon| →
-        ∀ (two : ∀ n, 1 ≤ n → n ≤ parameters.L → 2 ≤ parameters.Lambda n)
-          (f0 : OneParticleProbabilityDensity d) (finite : ∀ point, f0 point ≠ ⊤)
-          (convention : InitialLinkBoundaryConvention)
-          (ell : PositiveCumulantLayerIndex parameters.L),
-          ActualImageClassIntegralRates hd two f0 finite countedConstants ell convention
-            paymentWidth := by
-  obtain ⟨epsilon0, positive, rates⟩ :=
-    exists_epsilon0_actualImageClassIntegralRates_fixedCandidateCounted_of_uniformProducer
-      d L hd constants paymentWidth widthNonnegative rateEpsilon0 ratePositive producer
-  exact ⟨fixedCandidateCountedConstants d L constants, epsilon0, positive, rates⟩
+      EarlierLayerActualCoveredClassRateStandingBoundProducer d L Gamma hd T beta A B0
+        countedConstants paymentWidth epsilon0 := by
+  refine ⟨fixedCandidateCountedConstants d L constants,
+    min rateEpsilon0 (min 1 (min (actualRegularSupportThreshold d L)
+      (actualBoundedErrorSupportThreshold d L))), ?_, ?_⟩
+  · exact lt_min ratePositive
+      (lt_min (by norm_num) (lt_min (actualRegularSupportThreshold_pos d L)
+        (actualBoundedErrorSupportThreshold_pos d L)))
+  · exact earlierLayerActualCoveredClassRateStandingBoundProducer_of_uniformProducer
+      d L Gamma hd T beta A B0 constants paymentWidth widthNonnegative rateEpsilon0 producer
 
 end UniformPackaging
 

@@ -60,7 +60,6 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Prop97ActualRegularImagePlusIngress": 8,
     "Boltzmann.Estimates.Prop97ActualFirstErrorImagePlusIngress": 8,
     "Boltzmann.Estimates.BlueprintActualImageClassRateAssembly": 8,
-    "Boltzmann.Estimates.BlueprintProposition62FromCandidateRates": 8,
     "Boltzmann.Estimates.Section6ActualEquation320AllSource": 8,
     "Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory": 8,
     "Boltzmann.Estimates.Section92ActualCoveredOriginalPlusVelocityTail": 8,
