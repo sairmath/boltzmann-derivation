@@ -52,16 +52,16 @@ theorems use, or proves their correct form.
   `BlueprintActualImageClassRateAssembly` are in that premise
   (`member_of_regularQualifiedMember`, `member_of_normalizedErrorMember`).
 
-## What is false as stated
+## Lines and atoms
 
-`lineCount ≤ 2 · atomCount` (the last counting hypothesis of `sector_constant_le_nineEightyOneB`
-and `exists_actual_word_981_capped_per_leafB`) does not follow from the membership: Definition
-3.1(1b), (2) counts every empty end as a particle line, nothing in the regular or bounded error
-`F` predicate excludes atom-free lines, and an atom-free line raises `#lines` but not `#atoms`
-(an atom-free source with one line already violates it). The proved form is
-`source_lineCount_le_leaf`; the per-leaf bound should pay the extra
+`lineCount ≤ 2 · atomCount` does not follow from the membership: Definition 3.1(1b), (2) counts
+every empty end as a particle line, nothing in the regular or bounded error `F` predicate
+excludes atom-free lines, and an atom-free line raises `#lines` but not `#atoms` (an atom-free
+source with one line already violates it). The proved form is `source_lineCount_le_leaf`, which
+is exactly the per-leaf hypothesis `linesBound` of `sector_constant_le_nineEightyOneB` and
+`exists_actual_word_981_capped_per_leafB`; those theorems pay the extra
 `(Bq + 1) ^ #ee(target) ≤ |log ε| ^ (C954 (#good + ρ))` by (9.54) under `Bq + 1 ≤ |log ε|`
-(`sourceLineFactor_le_leaf`), which raises its logarithmic exponent by `C954`.
+(the same step as `sourceLineFactor_le_leaf`).
 
 ## Nonclaims
 
@@ -777,7 +777,7 @@ theorem source_lineCount_le_leaf (output : PerLeafCore constants input) (leaf : 
 /-- **The restored source factor on a word leaf.** With the (9.54) empty-end count and
 `Bq + 1 ≤ |log ε|`, the source line factor `(Bq + 1) ^ #lines` of the sector constant is at most
 `((Bq + 1) ^ 2) ^ #atoms · |log ε| ^ (C954 (#good + ρ))`: the form in which the per-leaf bound can
-use `source_lineCount_le_leaf` in place of `lineCount ≤ 2 · atomCount`. -/
+use `source_lineCount_le_leaf` (lines may be atom-free). -/
 theorem sourceLineFactor_le_leaf (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (C954 : ℕ) (count954 : Eq954LeafCountBoundCore C954 output leaf)
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq) (large : Bq + 1 ≤ |Real.log epsilon|) :

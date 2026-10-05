@@ -29,11 +29,12 @@ with (9.84)–(9.85) (p. 90), Definition 9.4 (pp. 76, 83) and the count (9.54)
   component's weight sits on its one non-`{2}` block).
 * Step 3, `sector_constant_le_nineEightyOneB`: with the Definition 9.4
   selection, node costs and a terminal cost of the (9.78) form (weighted by
-  the gain weights), the (9.54) counts (`Eq954LeafCountBoundCore`), `1 ≤ ρ` and
-  `lineCount ≤ 2 · atomCount`, the sector constant
+  the gain weights), the (9.54) counts (`Eq954LeafCountBoundCore`), `1 ≤ ρ`,
+  `lineCount ≤ 2 · atomCount + #ee` and `Bq + 1 ≤ |log ε|`, the sector constant
   `ofReal (gain · (Bq + 1) ^ lineCount) · ∏ cost · t` is at most
-  `((Bq + 1) ^ 2) ^ m · |log ε| ^ ((K₁ + 1)(2 C954 + 1)(g + ρ)) ·
-  ε ^ (υ g - (d - 1) b)` (by `nineSeventyEight_epsilon_factorB`);
+  `((Bq + 1) ^ 2) ^ m · |log ε| ^ (((K₁ + 1)(2 C954 + 1) + C954)(g + ρ)) ·
+  ε ^ (υ g - (d - 1) b)` (by `nineSeventyEight_epsilon_factorB`; the `#ee`
+  atom-free lines are paid by the (9.54) empty-end count);
   `sector_constant_le_nineEightyOneB_of_unweighted` is the same from the
   unweighted bounds.
 * Step 4, `exists_actual_word_981_capped_per_leafB`: the sector constants
@@ -60,7 +61,9 @@ No node or terminal event transfer is produced here. The (9.54) counts are
 hypotheses (`Eq954LeafCountBoundCore`, the per-leaf-core shape of the frozen
 R4 head), and so are the extended (`{33B}`) versions of the two proved
 `wordSpine` counts `card_sourceUnselectedAtoms_le` and
-`card_unselectedTerminals_le`, `1 ≤ ρ` and `lineCount ≤ 2 · atomCount`.
+`card_unselectedTerminals_le`, `1 ≤ ρ` and the leaf line count
+`lineCount ≤ 2 · atomCount + #ee` (all proved in `Section92ActualLeafCountsB`, which
+imports this module).
 -/
 
 set_option autoImplicit false
@@ -629,12 +632,16 @@ of the first block and of the empty ends, cost at most
 `(c₁ · |log ε| ^ K₁) ^ (1 + #ee)` (one loss for the first block and one per
 empty end it carries) times the factor of the first block and the empty-end
 factors of the leaf target. Under the (9.54) counts, `1 ≤ ρ` (p. 90: "since
-`ρ > 0`") and `lineCount ≤ 2 · atomCount`, for `0 < ε ≤ 1`, `1 ≤ |log ε|` and
-`c₁ ≤ |log ε|`, the restored source constant times the node costs times the
+`ρ > 0`") and the line count `lineCount ≤ 2 · atomCount + #ee` of the leaf
+(`source_lineCount_le_leaf` in `Section92ActualLeafCountsB`: an empty end is an
+atom-free line), for `0 < ε ≤ 1`, `1 ≤ |log ε|`, `c₁ ≤ |log ε|` and
+`Bq + 1 ≤ |log ε|`, the restored source constant times the node costs times the
 terminal cost is at most
-`((Bq + 1) ^ 2) ^ m · |log ε| ^ ((K₁ + 1)(2 C954 + 1)(#good + ρ)) ·
-ε ^ (υ · #good - (d - 1) · #bad)`. The initial gain factor of the restored
-source is spent on the weights by `GainPaidOnce` (`gain_factor_le_blockGainWeights`),
+`((Bq + 1) ^ 2) ^ m · |log ε| ^ (((K₁ + 1)(2 C954 + 1) + C954)(#good + ρ)) ·
+ε ^ (υ · #good - (d - 1) · #bad)`: the `#ee` extra lines cost
+`(Bq + 1) ^ #ee ≤ |log ε| ^ (C954 (#good + ρ))` by (9.54). The initial gain
+factor of the restored source is spent on the weights by `GainPaidOnce`
+(`gain_factor_le_blockGainWeights`),
 so a good factor `ε ^ υ` paid by an initial gain need not be produced by the
 node integral. -/
 theorem sector_constant_le_nineEightyOneB
@@ -642,7 +649,7 @@ theorem sector_constant_le_nineEightyOneB
     (positive : 0 < epsilon) (small : epsilon ≤ 1) (logOne : 1 ≤ |Real.log epsilon|)
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (c₁ K₁ : ℝ) (one_le_c₁ : 1 ≤ c₁) (K₁Nonnegative : 0 ≤ K₁)
-    (logLarge : c₁ ≤ |Real.log epsilon|) (C954 : ℕ)
+    (logLarge : c₁ ≤ |Real.log epsilon|) (BqLog : Bq + 1 ≤ |Real.log epsilon|) (C954 : ℕ)
     (cost : ℕ → ℝ≥0∞) (t : ℝ≥0∞)
     (unitNodes : ∀ n < (refinePlanB (normalThreeSelectCore output leaf)
         (outputMolecule output.word leaf)).length - 1,
@@ -665,14 +672,15 @@ theorem sector_constant_le_nineEightyOneB
         ∏ e ∈ (output.word.target leaf.1).incidence.edgeFinset, emptyEndFactorCore output leaf e))
     (count954 : Eq954LeafCountBoundCore C954 output leaf)
     (rhoPositive : 1 ≤ source.definition71Rho)
-    (linesPerAtom : source.molecule.data.incidence.lineCount ≤
-      2 * source.molecule.data.incidence.atomCount) :
+    (linesBound : source.molecule.data.incidence.lineCount ≤
+      2 * source.molecule.data.incidence.atomCount +
+        GoodnessContext.emptyEndCount (output.word.target leaf.1).incidence) :
     ENNReal.ofReal (source.gain.factor d epsilon *
         (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
       (∏ j ∈ Finset.range ((refinePlanB (normalThreeSelectCore output leaf)
         (outputMolecule output.word leaf)).length - 1), cost j) * t ≤
     ENNReal.ofReal (((Bq + 1) ^ 2) ^ source.molecule.data.incidence.atomCount *
-      |Real.log epsilon| ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) *
+      |Real.log epsilon| ^ (((K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ)) *
         ((goodCount input output.word leaf : ℝ) + (source.definition71Rho : ℝ))) *
       epsilon ^ (upsilon d * (goodCount input output.word leaf : ℝ) -
         ((d : ℝ) - 1) * (badCount output.word leaf : ℝ))) := by
@@ -720,19 +728,35 @@ theorem sector_constant_le_nineEightyOneB
   have BqOne : 1 ≤ Bq + 1 := by linarith
   have pwProductNonnegative : 0 ≤ ∏ j ∈ Finset.range N, pw j :=
     Finset.prod_nonneg fun j _ => pwNonnegative j
-  have sourceNonnegative : 0 ≤ ((Bq + 1) ^ 2) ^ m := pow_nonneg (pow_nonneg (by linarith) 2) m
+  have powerSourceNonnegative : 0 ≤ ((Bq + 1) ^ 2) ^ m :=
+    pow_nonneg (pow_nonneg (by linarith) 2) m
+  -- The source lines: `#lines ≤ 2 · #atoms + #ee`, the empty ends paid by (9.54).
+  have lines : (Bq + 1) ^ source.molecule.data.incidence.lineCount ≤
+      ((Bq + 1) ^ 2) ^ m * L ^ ((C954 : ℝ) * ((g : ℝ) + (ρ : ℝ))) := by
+    have emptyReal : ((ee : ℕ) : ℝ) ≤ (C954 : ℝ) * ((g : ℝ) + (ρ : ℝ)) := by
+      exact_mod_cast count954.emptyEnd_le
+    calc
+      (Bq + 1) ^ source.molecule.data.incidence.lineCount ≤ (Bq + 1) ^ (2 * m + ee) :=
+        pow_le_pow_right₀ BqOne linesBound
+      _ = ((Bq + 1) ^ 2) ^ m * (Bq + 1) ^ ee := by rw [pow_add, pow_mul]
+      _ ≤ ((Bq + 1) ^ 2) ^ m * L ^ ee :=
+        mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (by linarith) BqLog _) powerSourceNonnegative
+      _ = ((Bq + 1) ^ 2) ^ m * L ^ ((ee : ℕ) : ℝ) := by rw [Real.rpow_natCast]
+      _ ≤ ((Bq + 1) ^ 2) ^ m * L ^ ((C954 : ℝ) * ((g : ℝ) + (ρ : ℝ))) :=
+        mul_le_mul_of_nonneg_left (Real.rpow_le_rpow_of_exponent_le logOne emptyReal)
+          powerSourceNonnegative
+  set A := ((Bq + 1) ^ 2) ^ m * L ^ ((C954 : ℝ) * ((g : ℝ) + (ρ : ℝ))) with ADef
+  have sourceNonnegative : 0 ≤ A :=
+    mul_nonneg powerSourceNonnegative (Real.rpow_nonneg LPositive.le _)
   have sourceConstant : source.gain.factor d epsilon *
       (Bq + 1) ^ source.molecule.data.incidence.lineCount ≤
-      ((Bq + 1) ^ 2) ^ m * ((∏ j ∈ Finset.range N, pw j) * (pw N * We)) := by
-    have lines : (Bq + 1) ^ source.molecule.data.incidence.lineCount ≤ ((Bq + 1) ^ 2) ^ m := by
-      rw [← pow_mul]
-      exact pow_le_pow_right₀ BqOne linesPerAtom
+      A * ((∏ j ∈ Finset.range N, pw j) * (pw N * We)) := by
     calc
       source.gain.factor d epsilon * (Bq + 1) ^ source.molecule.data.incidence.lineCount ≤
-          (We * ((∏ j ∈ Finset.range N, pw j) * pw N)) * ((Bq + 1) ^ 2) ^ m :=
+          (We * ((∏ j ∈ Finset.range N, pw j) * pw N)) * A :=
         mul_le_mul ledger lines (pow_nonneg (by linarith) _)
           (mul_nonneg WeNonnegative (mul_nonneg pwProductNonnegative (pwNonnegative N)))
-      _ = ((Bq + 1) ^ 2) ^ m * ((∏ j ∈ Finset.range N, pw j) * (pw N * We)) := by ring
+      _ = A * ((∏ j ∈ Finset.range N, pw j) * (pw N * We)) := by ring
   -- The (9.79) epsilon factor.
   have epsilonFactor : (∏ j ∈ Finset.range N, f j) * (f N * E) = epsilon ^ e := by
     rw [← mul_assoc, prefixBlockFactorB_prod output leaf select]
@@ -778,9 +802,9 @@ theorem sector_constant_le_nineEightyOneB
     mul_nonneg (pow_nonneg (zero_le_one.trans one_le_c₁) k) (Real.rpow_nonneg LPositive.le _)
   have lossNonnegative : 0 ≤ (c₁ * L ^ K₁) ^ (1 + ee) :=
     pow_nonneg (mul_nonneg (zero_le_one.trans one_le_c₁) (Real.rpow_nonneg LPositive.le K₁)) _
-  have regroup : ENNReal.ofReal (((Bq + 1) ^ 2) ^ m *
+  have regroup : ENNReal.ofReal (A *
         ((∏ j ∈ Finset.range N, pw j) * (pw N * We))) * (∏ j ∈ Finset.range N, cost j) * t =
-      ENNReal.ofReal (((Bq + 1) ^ 2) ^ m) *
+      ENNReal.ofReal A *
         (∏ j ∈ Finset.range N, ENNReal.ofReal (pw j) * cost j) *
         (ENNReal.ofReal (pw N * We) * t) := by
     rw [Finset.prod_mul_distrib, ← ENNReal.ofReal_prod_of_nonneg (fun j _ => pwNonnegative j),
@@ -790,18 +814,18 @@ theorem sector_constant_le_nineEightyOneB
     ENNReal.ofReal (source.gain.factor d epsilon *
           (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
         (∏ j ∈ Finset.range N, cost j) * t ≤
-        ENNReal.ofReal (((Bq + 1) ^ 2) ^ m *
+        ENNReal.ofReal (A *
           ((∏ j ∈ Finset.range N, pw j) * (pw N * We))) * (∏ j ∈ Finset.range N, cost j) * t :=
       mul_le_mul' (mul_le_mul' (ENNReal.ofReal_le_ofReal sourceConstant) le_rfl) le_rfl
-    _ = ENNReal.ofReal (((Bq + 1) ^ 2) ^ m) *
+    _ = ENNReal.ofReal A *
           (∏ j ∈ Finset.range N, ENNReal.ofReal (pw j) * cost j) *
           (ENNReal.ofReal (pw N * We) * t) := regroup
-    _ ≤ ENNReal.ofReal (((Bq + 1) ^ 2) ^ m) *
+    _ ≤ ENNReal.ofReal A *
           (ENNReal.ofReal (c₁ ^ k * L ^ (K₁ * k)) *
             ENNReal.ofReal (∏ j ∈ Finset.range N, f j)) *
           (ENNReal.ofReal ((c₁ * L ^ K₁) ^ (1 + ee)) * ENNReal.ofReal (f N * E)) :=
       mul_le_mul' (mul_le_mul' le_rfl nodes) terminalBound
-    _ = ENNReal.ofReal (((Bq + 1) ^ 2) ^ m *
+    _ = ENNReal.ofReal (A *
           (c₁ ^ k * L ^ (K₁ * k) * (c₁ * L ^ K₁) ^ (1 + ee)) *
           ((∏ j ∈ Finset.range N, f j) * (f N * E))) := by
       rw [ENNReal.ofReal_mul (mul_nonneg sourceNonnegative
@@ -810,11 +834,24 @@ theorem sector_constant_le_nineEightyOneB
         ENNReal.ofReal_mul powerNonnegative, ENNReal.ofReal_mul prodNonnegative]
       ring
     _ ≤ ENNReal.ofReal (((Bq + 1) ^ 2) ^ m *
-          L ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) * ((g : ℝ) + (ρ : ℝ))) * epsilon ^ e) := by
+          L ^ (((K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ)) * ((g : ℝ) + (ρ : ℝ))) *
+          epsilon ^ e) := by
       rw [epsilonFactor]
       apply ENNReal.ofReal_le_ofReal
-      exact mul_le_mul_of_nonneg_right
-        (mul_le_mul_of_nonneg_left lossPower sourceNonnegative) epsilonNonnegative
+      have split : L ^ (((K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ)) * ((g : ℝ) + (ρ : ℝ))) =
+          L ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) * ((g : ℝ) + (ρ : ℝ))) *
+            L ^ ((C954 : ℝ) * ((g : ℝ) + (ρ : ℝ))) := by
+        rw [add_mul, Real.rpow_add LPositive]
+      rw [split]
+      calc
+        A * (c₁ ^ k * L ^ (K₁ * k) * (c₁ * L ^ K₁) ^ (1 + ee)) * epsilon ^ e ≤
+            A * L ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) * ((g : ℝ) + (ρ : ℝ))) * epsilon ^ e :=
+          mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left lossPower sourceNonnegative)
+            epsilonNonnegative
+        _ = ((Bq + 1) ^ 2) ^ m * (L ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) * ((g : ℝ) + (ρ : ℝ))) *
+              L ^ ((C954 : ℝ) * ((g : ℝ) + (ρ : ℝ)))) * epsilon ^ e := by
+          rw [ADef]
+          ring
 
 /-- **The sector constant without the gain ledger**: the unweighted node and
 terminal bounds (the costs alone at most `c₁ · |log ε| ^ K₁`, resp.
@@ -827,7 +864,7 @@ theorem sector_constant_le_nineEightyOneB_of_unweighted
     (positive : 0 < epsilon) (small : epsilon ≤ 1) (logOne : 1 ≤ |Real.log epsilon|)
     (Bq : ℝ) (BqNonnegative : 0 ≤ Bq)
     (c₁ K₁ : ℝ) (one_le_c₁ : 1 ≤ c₁) (K₁Nonnegative : 0 ≤ K₁)
-    (logLarge : c₁ ≤ |Real.log epsilon|) (C954 : ℕ)
+    (logLarge : c₁ ≤ |Real.log epsilon|) (BqLog : Bq + 1 ≤ |Real.log epsilon|) (C954 : ℕ)
     (cost : ℕ → ℝ≥0∞) (t : ℝ≥0∞)
     (unitNodes : ∀ n < (refinePlanB (normalThreeSelectCore output leaf)
         (outputMolecule output.word leaf)).length - 1,
@@ -845,20 +882,21 @@ theorem sector_constant_le_nineEightyOneB_of_unweighted
         ∏ e ∈ (output.word.target leaf.1).incidence.edgeFinset, emptyEndFactorCore output leaf e))
     (count954 : Eq954LeafCountBoundCore C954 output leaf)
     (rhoPositive : 1 ≤ source.definition71Rho)
-    (linesPerAtom : source.molecule.data.incidence.lineCount ≤
-      2 * source.molecule.data.incidence.atomCount) :
+    (linesBound : source.molecule.data.incidence.lineCount ≤
+      2 * source.molecule.data.incidence.atomCount +
+        GoodnessContext.emptyEndCount (output.word.target leaf.1).incidence) :
     ENNReal.ofReal (source.gain.factor d epsilon *
         (Bq + 1) ^ source.molecule.data.incidence.lineCount) *
       (∏ j ∈ Finset.range ((refinePlanB (normalThreeSelectCore output leaf)
         (outputMolecule output.word leaf)).length - 1), cost j) * t ≤
     ENNReal.ofReal (((Bq + 1) ^ 2) ^ source.molecule.data.incidence.atomCount *
-      |Real.log epsilon| ^ ((K₁ + 1) * (2 * (C954 : ℝ) + 1) *
+      |Real.log epsilon| ^ (((K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ)) *
         ((goodCount input output.word leaf : ℝ) + (source.definition71Rho : ℝ))) *
       epsilon ^ (upsilon d * (goodCount input output.word leaf : ℝ) -
         ((d : ℝ) - 1) * (badCount output.word leaf : ℝ))) := by
   refine sector_constant_le_nineEightyOneB output leaf positive small logOne Bq BqNonnegative c₁
-    K₁ one_le_c₁ K₁Nonnegative logLarge C954 cost t unitNodes ?_ ?_ count954 rhoPositive
-    linesPerAtom
+    K₁ one_le_c₁ K₁Nonnegative logLarge BqLog C954 cost t unitNodes ?_ ?_ count954 rhoPositive
+    linesBound
   · intro n below loss
     refine le_trans ?_ (lossNodes n below loss)
     calc
@@ -918,10 +956,12 @@ def nineEightyOneConstant (d Gamma : ℕ) (gamma Bq : ℝ) : ℝ :=
     max 1 (HardSphere.collisionSphereMeasure d Set.univ).toReal
 
 /-- **The logarithmic exponent `K` of (9.81)**, chosen after the layer count:
-the clock exponent on `ρ + |A|`, the sector exponent `(K₁ + 1)(2 C954 + 1)`
-and the end-radius exponent on the unselected terminals. -/
+the clock exponent on `ρ + |A|`, the sector exponent `(K₁ + 1)(2 C954 + 1) + C954`
+(the last `C954` pays the empty-end lines of the restored source factor) and the
+end-radius exponent on the unselected terminals. -/
 def nineEightyOneLogExponent (d layers C954 : ℕ) (Cv K₁ : ℝ) : ℝ :=
-  clockLogExponent d layers Cv * (1 + 3 * (C954 : ℝ)) + (K₁ + 1) * (2 * (C954 : ℝ) + 1) +
+  clockLogExponent d layers Cv * (1 + 3 * (C954 : ℝ)) +
+    ((K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ)) +
     3 * (1 + 8 * (d : ℝ) * max 0 Cv) * (C954 : ℝ)
 
 variable {d : ℕ} (p : Proposition325Parameters) (hd : 2 ≤ d)
@@ -987,8 +1027,9 @@ weighted by its block's initial-gain weight, at most `c₁ · |log ε| ^ K₁` t
 its factor; the terminal, weighted by the gain weights of the first block and
 the empty ends, at most `(c₁ · |log ε| ^ K₁) ^ (1 + #ee)` times the factor of
 the first block and the empty-end factors), the (9.54) counts, the two extended counts
-`UnselectedSourceAtomsCountB` and `UnselectedTerminalsCountB`, `1 ≤ ρ` and
-`lineCount ≤ 2 · atomCount`, the normalized original integral of the
+`UnselectedSourceAtomsCountB` and `UnselectedTerminalsCountB`, `1 ≤ ρ`, the line
+count `lineCount ≤ 2 · atomCount + #ee` of every leaf and `Bq + 1 ≤ |log ε|`,
+the normalized original integral of the
 radius-and-cap restricted covered payload is at most the sum over the word
 leaves of
 `|log ε| ^ (K (ρ + #good)) · ε ^ (υ · #good - (d - 1) · #bad) · (C Δ) ^ m ·
@@ -1022,6 +1063,7 @@ theorem exists_actual_word_981_capped_per_leafB
           (∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq) →
         ∀ (gammaFold : ℝ), gammaFold ≤ beta / 10 →
         ∀ (c₁ K₁ : ℝ), 1 ≤ c₁ → 0 ≤ K₁ → c₁ ≤ |Real.log p.epsilon| →
+          Bq + 1 ≤ |Real.log p.epsilon| →
         ∀ (cost : Leaf output.word → ℕ → ℝ≥0∞) (t : Leaf output.word → ℝ≥0∞),
           (∀ (leaf : Leaf output.word)
             (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
@@ -1081,8 +1123,9 @@ theorem exists_actual_word_981_capped_per_leafB
           (∀ (leaf : Leaf output.word), UnselectedTerminalsCountB output leaf
             (normalThreeSelectCore output leaf) noTwo) →
           1 ≤ source.definition71Rho →
-          source.molecule.data.incidence.lineCount ≤
-            2 * source.molecule.data.incidence.atomCount →
+          (∀ (leaf : Leaf output.word), source.molecule.data.incidence.lineCount ≤
+            2 * source.molecule.data.incidence.atomCount +
+              GoodnessContext.emptyEndCount (output.word.target leaf.1).incidence) →
           ∀ (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
             (X : ↥source.molecule.data.incidence.endEdges → ℝ), (∀ edge, 1 ≤ X edge) →
             ENNReal.ofReal (definition73AssociatedEpsilonFactor
@@ -1118,9 +1161,9 @@ theorem exists_actual_word_981_capped_per_leafB
     two f0 finite source family constants input capLayer member
   refine ⟨B, oneB, ?_⟩
   intro output noTwo separated tau_same tauRange q ell before highest T horizon Bq BqNonnegative
-    solutionBound gammaFold gammaFoldUpper c₁ K₁ one_le_c₁ K₁Nonnegative logLarge cost t transfer
-    terminal unitNodes lossNodes terminalBound count954 sourceCount terminalCount rhoPositive
-    linesPerAtom sourceSchedule X one
+    solutionBound gammaFold gammaFoldUpper c₁ K₁ one_le_c₁ K₁Nonnegative logLarge BqLog cost t
+    transfer terminal unitNodes lossNodes terminalBound count954 sourceCount terminalCount
+    rhoPositive linesBound sourceSchedule X one
   -- The sector constant of every leaf.
   let Csec := fun leaf : Leaf output.word =>
     ENNReal.ofReal (source.gain.factor d p.epsilon *
@@ -1129,9 +1172,9 @@ theorem exists_actual_word_981_capped_per_leafB
         (outputMolecule output.word leaf)).length - 1), cost leaf j) * t leaf
   have sectorConstant := fun leaf : Leaf output.word =>
     sector_constant_le_nineEightyOneB output leaf epsilonPositive epsilonOne logOne Bq
-      BqNonnegative c₁ K₁ one_le_c₁ K₁Nonnegative logLarge C954 (cost leaf) (t leaf)
+      BqNonnegative c₁ K₁ one_le_c₁ K₁Nonnegative logLarge BqLog C954 (cost leaf) (t leaf)
       (unitNodes leaf) (lossNodes leaf) (terminalBound leaf) (count954 leaf) rhoPositive
-      linesPerAtom
+      (linesBound leaf)
   have finiteSec : ∀ leaf, Csec leaf ≠ ⊤ := fun leaf =>
     ne_top_of_le_ne_top ENNReal.ofReal_ne_top (sectorConstant leaf)
   have sectors := fun leaf : Leaf output.word =>
@@ -1162,7 +1205,7 @@ theorem exists_actual_word_981_capped_per_leafB
   set σ' := max 1 (HardSphere.collisionSphereMeasure d Set.univ).toReal with σDef
   set KB := clockLogExponent d layers Cv with KBDef
   set a := 1 + 8 * (d : ℝ) * max 0 Cv with aDef
-  set Ks := (K₁ + 1) * (2 * (C954 : ℝ) + 1) with KsDef
+  set Ks := (K₁ + 1) * (2 * (C954 : ℝ) + 1) + (C954 : ℝ) with KsDef
   set cc := clockConstant Gamma gamma with ccDef
   set c₃ := (6 * Real.exp (2 * Real.pi)) ^ (5 * d) with c₃Def
   set Δ := (Delta.1 : ℝ) with ΔDef
@@ -1184,7 +1227,8 @@ theorem exists_actual_word_981_capped_per_leafB
   have tauLe : input.tau.1 ≤ Delta.1 := by rw [tau_same]; exact tauRange
   have clock := clocks input.tau tauLe omitted
   -- The collision sphere mass of the selected terminals.
-  have selectedCard : (Section92ActualSelectedAtomsB.selectedTerminalComponentsB spine).card ≤ m := by
+  have selectedCard :
+      (Section92ActualSelectedAtomsB.selectedTerminalComponentsB spine).card ≤ m := by
     rw [Section92ActualSelectedAtomsB.card_selectedTerminalComponentsB,
       ← Section92ActualSelectedAtomsB.card_selectedAtomsB]
     have mapped : (Section92ActualSelectedAtomsB.sourceSelectedAtomsB output leaf
@@ -1204,7 +1248,8 @@ theorem exists_actual_word_981_capped_per_leafB
     calc
       HardSphere.collisionSphereMeasure d Set.univ ^
           (Section92ActualSelectedAtomsB.selectedTerminalComponentsB spine).card ≤
-          ENNReal.ofReal σ' ^ (Section92ActualSelectedAtomsB.selectedTerminalComponentsB spine).card :=
+          ENNReal.ofReal σ' ^
+            (Section92ActualSelectedAtomsB.selectedTerminalComponentsB spine).card :=
         pow_le_pow_left₀ zero_le sphereLe _
       _ ≤ ENNReal.ofReal σ' ^ m := pow_le_pow_right₀ oneLe selectedCard
       _ = ENNReal.ofReal (σ' ^ m) := (ENNReal.ofReal_pow (zero_le_one.trans σOne) m).symm
