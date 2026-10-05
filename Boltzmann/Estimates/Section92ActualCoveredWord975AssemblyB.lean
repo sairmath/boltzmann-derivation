@@ -47,6 +47,17 @@ parameters: the dimension-only Case 3 threshold `nonserialThreshold d`, and the
 leaf-kernel threshold at the width `Delta`, which lies below the threshold at
 every layer width `tau ≤ Delta` (`leafKernelMassEpsilonThreshold_antitone`).
 
+`exists_actual_word_975_capped_assembly_of_sectorB` is the same assembly from
+GIVEN word-sector bounds: a per-leaf finite constant `Csec` with its bound at
+every lattice label, choice, orientation, schedule and angle is a hypothesis
+after the solution bound (so `epsilon0` and `B` precede it), and the leaf
+constant is `Csec leaf` literally. It needs neither the node-mass producer nor
+the leaf-kernel threshold nor `p.tau.1 ≤ Delta.1`. Its `gamma` is only the
+clock-payment parameter of Proposition 9.8 (p. 90); the extended fold's
+Gaussian parameter enters only through `Csec`.
+`exists_actual_word_975_capped_assemblyB` is that assembly applied to the
+literal fold's constants at the same `gamma`.
+
 ## Hypotheses relative to HUB's statement
 
 `NoThirtyThreeB output` is replaced by the per-leaf selection `select`, `noTwo`
@@ -911,17 +922,27 @@ private theorem graphTest_le_tsum_task1TestB
 
 /-! ### The assembly -/
 
-/-- **The (9.75) word-rate assembly on the capped sector, for every output.**
-One epsilon threshold is chosen before all parameters, sources and physical
-times; it contains the Case 3 threshold and the leaf-kernel threshold at the
-width `Delta`. The SAME full-speed `B` pays every omitted clock domain once,
-and each actual word leaf carries its own finite Gaussian cost. For every
-output, every per-leaf selection and `noTwo`, under (9.23) on GAIN's goodness
-restriction and for a physical layer width at most `Delta`, the normalized
-original integral of the radius-and-cap restricted covered payload is bounded
-by the literal leaf sum of the same-radius lattice outer bounds of the extended
-refined co-spines. -/
-theorem exists_actual_word_975_capped_assemblyB
+/-- **The (9.75) word-rate assembly on the capped sector from given word-sector
+bounds, for every output.** One epsilon threshold is chosen before all
+parameters, sources and physical times; it contains the Case 3 threshold. The
+SAME full-speed `B` pays every omitted clock domain once. For every output,
+every per-leaf selection and `noTwo`, under (9.23) on GAIN's goodness
+restriction, and for every per-leaf finite constant `Csec` with its
+word-sector bound at every lattice label, choice, orientation, schedule and
+angle (hypotheses introduced after the solution bound, so `epsilon0` and `B`
+precede them), the normalized original integral of the radius-and-cap
+restricted covered payload is bounded by the literal leaf sum of the
+same-radius lattice outer bounds of the extended refined co-spines, with the
+leaf constant `Csec leaf` literally.
+
+The Gaussian parameter: `gamma` (with `gammaPositive`, `gammaUpper`,
+`gammaReserve`) is the clock-payment parameter of Proposition 9.8 (locked
+p. 90), read through `exists_actual_word_lattice_radius_source_outer_bound_of_sectorB`.
+The extended fold's Gaussian parameter enters only through `Csec`. Neither the
+leaf-kernel threshold nor the layer-width range `p.tau.1 ≤ Delta.1` is needed
+here: both serve only the producer of the `{33B}` node masses, which lies
+inside the producer of `Csec`. -/
+theorem exists_actual_word_975_capped_assembly_of_sectorB
     (layers Gamma : ℕ) (Delta : PositiveLayerWidth) (Cv beta gamma : ℝ)
     (dimension : 2 ≤ d) (betaPositive : 0 < beta)
     (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ 1)
@@ -952,14 +973,24 @@ theorem exists_actual_word_975_capped_assemblyB
         ∀ (output : PerLeafCore constants input) (select : Leaf output.word → ℕ → Bool)
           (noTwo : source.molecule.data.incidence.NoTwoOvSegments),
           ThirtyThreeBSeparatedOnRestrictionCore output →
-          input.tau = p.tau → p.tau.1 ≤ Delta.1 →
+          input.tau = p.tau →
         ∀ (q : TimeDependentDensity d) (ell : ℕ),
           ActualCoveredProposition61Before p dimension two f0 finite beta q ell →
           source.molecule.data.layers.bounds.ellHi ≤ ell →
         ∀ (T : ℝ), (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T →
         ∀ (Bq : ℝ), 0 ≤ Bq →
           (∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq) →
-        ∃ Cf : Leaf output.word → ℝ≥0∞, (∀ leaf, Cf leaf ≠ ⊤) ∧
+        ∀ (Csec : Leaf output.word → ℝ≥0∞), (∀ leaf, Csec leaf ≠ ⊤) →
+          (∀ (leaf : Leaf output.word)
+            (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+            (choices : ChoicesB (outputCoSpineBCore output leaf (select leaf) noTwo).2)
+            (orientations : OrientationsB (outputCoSpineBCore output leaf (select leaf) noTwo).2)
+            (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+            (theta : AnglesB (outputCoSpineBCore output leaf (select leaf) noTwo).2 d),
+            wordPairingB output leaf (select leaf) noTwo choices schedule input.presentations theta
+              (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB p dimension two
+                f0 finite output leaf (select leaf) noTwo choices orientations theta beta Bq alpha
+                  Cv) ≤ Csec leaf) →
           ∀ (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
             (X : ↥source.molecule.data.incidence.endEdges → ℝ), (∀ edge, 1 ≤ X edge) →
             (ENNReal.ofReal (definition73AssociatedEpsilonFactor
@@ -968,7 +999,7 @@ theorem exists_actual_word_975_capped_assemblyB
                   (finite := finite) (input := input) X Cv beta state
                 ∂sourceSchedule.definition73ScheduledRegularJointMeasure input.presentations
                   p.epsilon) ≤
-            ∑ leaf : Leaf output.word, ENNReal.ofReal B * Cf leaf *
+            ∑ leaf : Leaf output.word, ENNReal.ofReal B * Csec leaf *
               ENNReal.ofReal
                 (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^
                     source.molecule.data.incidence.atomCount *
@@ -982,40 +1013,22 @@ theorem exists_actual_word_975_capped_assemblyB
                 (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
                 collisionSphereMeasure d)) Set.univ := by
   obtain ⟨epsilon0, positive, payments⟩ :=
-    exists_actual_word_lattice_radius_source_outer_boundB
+    exists_actual_word_lattice_radius_source_outer_bound_of_sectorB
       layers Gamma Delta Cv beta gamma dimension betaPositive gammaPositive gammaUpper gammaReserve
-  refine ⟨min epsilon0 (min (nonserialThreshold d)
-      (leafKernelMassEpsilonThreshold d dimension Delta)),
-    lt_min positive (lt_min (nonserialThreshold_pos d)
-      (leafKernelMassEpsilonThreshold_pos d dimension Delta)), ?_⟩
+  refine ⟨min epsilon0 (nonserialThreshold d), lt_min positive (nonserialThreshold_pos d), ?_⟩
   intro p dimensionEq layersEq GammaEq small two f0 finite source family constants input capLayer
     member
   have smallOuter : p.epsilon ≤ epsilon0 := small.trans (min_le_left _ _)
-  have smallNonserial : p.epsilon ≤ nonserialThreshold d :=
-    small.trans ((min_le_right _ _).trans (min_le_left _ _))
-  have smallLeafDelta : p.epsilon ≤ leafKernelMassEpsilonThreshold d dimension Delta :=
-    small.trans ((min_le_right _ _).trans (min_le_right _ _))
+  have smallNonserial : p.epsilon ≤ nonserialThreshold d := small.trans (min_le_right _ _)
   obtain ⟨B, bOne, clocks, perLeaf⟩ := payments p dimensionEq layersEq GammaEq smallOuter
     two f0 finite source family constants input capLayer member
   refine ⟨B, bOne, clocks, ?_⟩
-  intro output select noTwo separated tau_same tauRange q ell before highest T horizon Bq
-    BqNonnegative solutionBound
-  have smallLeaf : p.epsilon ≤ leafKernelMassEpsilonThreshold d dimension input.tau := by
-    rw [tau_same]
-    exact smallLeafDelta.trans (leafKernelMassEpsilonThreshold_antitone d dimension tauRange)
-  -- The `{33B}` node masses of the outer bound, at every lattice label, choice, orientation,
-  -- schedule and angle, from (9.23) on the goodness restriction.
+  intro output select noTwo separated tau_same q ell before highest T horizon Bq
+    BqNonnegative solutionBound Csec finiteSec sector
+  -- The same-radius lattice outer bound of every leaf with the leaf constant `Csec leaf`.
   have outer := fun leaf : Leaf output.word =>
     perLeaf output leaf (select leaf) noTwo tau_same q ell before highest T horizon Bq
-      BqNonnegative solutionBound _
-      (fun alpha choices orientations schedule theta =>
-        thirtyThreeBNodeMass_of_restriction p dimension two f0 finite output leaf (select leaf)
-          noTwo choices orientations schedule theta tau_same beta betaPositive q ell before
-          highest T horizon Bq BqNonnegative solutionBound alpha Cv separated smallLeaf
-          smallNonserial)
-  let Cf := fun leaf : Leaf output.word => Classical.choose (outer leaf)
-  have leafBound := fun leaf : Leaf output.word => Classical.choose_spec (outer leaf)
-  refine ⟨Cf, fun leaf => (leafBound leaf).1, ?_⟩
+      BqNonnegative solutionBound (Csec leaf) (finiteSec leaf) (sector leaf)
   intro sourceSchedule X one
   obtain ⟨geometry, orientations, incoming, law⟩ :=
     wordReorderGraphB output select noTwo p.epsilon_positive smallNonserial
@@ -1138,7 +1151,7 @@ theorem exists_actual_word_975_capped_assemblyB
               output leaf (select leaf) noTwo (geometry leaf) (orientations leaf) theta beta alpha
               Cv obs else 0)
           (fun alpha => perAlphaTest alpha theta))
-    _ ≤ ENNReal.ofReal B * Cf leaf *
+    _ ≤ ENNReal.ofReal B * Csec leaf *
         ENNReal.ofReal
           (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^ source.molecule.data.incidence.atomCount *
             |Real.log p.epsilon| ^ ((1 + 8 * (d : ℝ) * max 0 Cv) *
@@ -1150,7 +1163,120 @@ theorem exists_actual_word_975_capped_assemblyB
         (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
           (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
           collisionSphereMeasure d)) Set.univ :=
-      (leafBound leaf).2 (geometry leaf) (orientations leaf) (incoming leaf) sourceSchedule X one
+      outer leaf (geometry leaf) (orientations leaf) (incoming leaf) sourceSchedule X one
+
+/-- **The (9.75) word-rate assembly on the capped sector, for every output.**
+One epsilon threshold is chosen before all parameters, sources and physical
+times; it contains the Case 3 threshold and the leaf-kernel threshold at the
+width `Delta`. The SAME full-speed `B` pays every omitted clock domain once,
+and each actual word leaf carries its own finite Gaussian cost. For every
+output, every per-leaf selection and `noTwo`, under (9.23) on GAIN's goodness
+restriction and for a physical layer width at most `Delta`, the normalized
+original integral of the radius-and-cap restricted covered payload is bounded
+by the literal leaf sum of the same-radius lattice outer bounds of the extended
+refined co-spines. -/
+theorem exists_actual_word_975_capped_assemblyB
+    (layers Gamma : ℕ) (Delta : PositiveLayerWidth) (Cv beta gamma : ℝ)
+    (dimension : 2 ≤ d) (betaPositive : 0 < beta)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ 1)
+    (gammaReserve : gamma ≤ beta / 40) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (p : Proposition325Parameters) (_dimensionEq : p.scaleDimension = d)
+        (_layersEq : p.L = layers) (_GammaEq : p.Gamma = Gamma), p.epsilon ≤ epsilon0 →
+      ∀ (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
+        (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
+        (source : InitialGainMolecule) (family : Family) (constants : Constants)
+        (input : QualifiedSourceInput source family d p.epsilon)
+        (capLayer : PositiveCumulantLayerIndex p.L),
+      (source.ExactIsFRepresentative (p.fParameters capLayer) ∨
+        source.ExactIsFErrorRepresentativeBounded (p.fParameters capLayer)) →
+      ∃ B : ℝ, 1 ≤ B ∧
+        (∀ (tau : PositiveLayerWidth), tau.1 ≤ Delta.1 →
+          ∀ omitted : Finset source.molecule.data.incidence.Atom,
+            ENNReal.ofReal B * volume (ActualProjectedClockDomain.projectedDomain
+              source.molecule.data.layers tau omitted) ≤
+              ENNReal.ofReal (((Real.sqrt gamma)⁻¹ *
+                (let c := 4 + ActualAncestorWeightSummability.ancestorWeightConstant
+                 let A := c * (1 + 8 * (Gamma : ℝ))
+                 Real.exp (64 * A ^ 3) * c) * (Delta.1 : ℝ)) ^
+                source.molecule.data.incidence.atomCount * |Real.log p.epsilon| ^
+                  ((max (max 0 Cv + 2)
+                    (((2 * (((10 * d) ^ 2) ^ layers * (10 * d)) + 3 : ℕ) : ℝ) + 1)) *
+                    ((source.definition71Rho : ℝ) + (omitted.card : ℝ))))) ∧
+        ∀ (output : PerLeafCore constants input) (select : Leaf output.word → ℕ → Bool)
+          (noTwo : source.molecule.data.incidence.NoTwoOvSegments),
+          ThirtyThreeBSeparatedOnRestrictionCore output →
+          input.tau = p.tau → p.tau.1 ≤ Delta.1 →
+        ∀ (q : TimeDependentDensity d) (ell : ℕ),
+          ActualCoveredProposition61Before p dimension two f0 finite beta q ell →
+          source.molecule.data.layers.bounds.ellHi ≤ ell →
+        ∀ (T : ℝ), (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T →
+        ∀ (Bq : ℝ), 0 ≤ Bq →
+          (∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq) →
+        ∃ Cf : Leaf output.word → ℝ≥0∞, (∀ leaf, Cf leaf ≠ ⊤) ∧
+          ∀ (sourceSchedule : source.molecule.data.incidence.Definition73AtomLinearization)
+            (X : ↥source.molecule.data.incidence.endEdges → ℝ), (∀ edge, 1 ≤ X edge) →
+            (ENNReal.ofReal (definition73AssociatedEpsilonFactor
+                d source.molecule.data.incidence p.epsilon) *
+              ∫⁻ state, cappedRadiusPayload (p := p) (hd := dimension) (two := two) (f0 := f0)
+                  (finite := finite) (input := input) X Cv beta state
+                ∂sourceSchedule.definition73ScheduledRegularJointMeasure input.presentations
+                  p.epsilon) ≤
+            ∑ leaf : Leaf output.word, ENNReal.ofReal B * Cf leaf *
+              ENNReal.ofReal
+                (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^
+                    source.molecule.data.incidence.atomCount *
+                  |Real.log p.epsilon| ^ ((1 + 8 * (d : ℝ) * max 0 Cv) *
+                    ((Finset.univ \ selectedTerminalComponentsB
+                      (outputCoSpineBCore output leaf (select leaf) noTwo).2).card : ℝ)) *
+                  ∏ edge : ↥source.molecule.data.incidence.endEdges, X edge ^ d) *
+              volume (ActualProjectedClockDomain.projectedDomain source.molecule.data.layers
+                input.tau (Finset.univ \ sourceSelectedAtomsB output leaf (select leaf) noTwo)) *
+              (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
+                (outputCoSpineBCore output leaf (select leaf) noTwo).2) =>
+                collisionSphereMeasure d)) Set.univ := by
+  obtain ⟨epsilon0, positive, assembly⟩ :=
+    exists_actual_word_975_capped_assembly_of_sectorB
+      layers Gamma Delta Cv beta gamma dimension betaPositive gammaPositive gammaUpper gammaReserve
+  refine ⟨min epsilon0 (min (nonserialThreshold d)
+      (leafKernelMassEpsilonThreshold d dimension Delta)),
+    lt_min positive (lt_min (nonserialThreshold_pos d)
+      (leafKernelMassEpsilonThreshold_pos d dimension Delta)), ?_⟩
+  intro p dimensionEq layersEq GammaEq small two f0 finite source family constants input capLayer
+    member
+  have smallAssembly : p.epsilon ≤ epsilon0 := small.trans (min_le_left _ _)
+  have smallNonserial : p.epsilon ≤ nonserialThreshold d :=
+    small.trans ((min_le_right _ _).trans (min_le_left _ _))
+  have smallLeafDelta : p.epsilon ≤ leafKernelMassEpsilonThreshold d dimension Delta :=
+    small.trans ((min_le_right _ _).trans (min_le_right _ _))
+  obtain ⟨B, bOne, clocks, perOutput⟩ := assembly p dimensionEq layersEq GammaEq smallAssembly
+    two f0 finite source family constants input capLayer member
+  refine ⟨B, bOne, clocks, ?_⟩
+  intro output select noTwo separated tau_same tauRange q ell before highest T horizon Bq
+    BqNonnegative solutionBound
+  have smallLeaf : p.epsilon ≤ leafKernelMassEpsilonThreshold d dimension input.tau := by
+    rw [tau_same]
+    exact smallLeafDelta.trans (leafKernelMassEpsilonThreshold_antitone d dimension tauRange)
+  -- The word-sector bound of every leaf from the literal extended fold at the SAME `gamma`, with
+  -- the `{33B}` node masses at every lattice label, choice, orientation, schedule and angle from
+  -- (9.23) on the goodness restriction.
+  have gammaTerminal : gamma ≤ beta / 10 := gammaReserve.trans (by linarith)
+  have sectors := fun leaf : Leaf output.word =>
+    Section92ActualCanonicalCThreeNativeEventB.covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB
+      p dimension two f0 finite output leaf (select leaf) noTwo tau_same beta betaPositive gamma
+      gammaPositive gammaTerminal q ell before highest T horizon Bq BqNonnegative solutionBound
+      Cv _
+      (fun alpha choices orientations schedule theta =>
+        thirtyThreeBNodeMass_of_restriction p dimension two f0 finite output leaf (select leaf)
+          noTwo choices orientations schedule theta tau_same beta betaPositive q ell before
+          highest T horizon Bq BqNonnegative solutionBound alpha Cv separated smallLeaf
+          smallNonserial)
+  refine ⟨fun leaf => Classical.choose (sectors leaf),
+    fun leaf => (Classical.choose_spec (sectors leaf)).1, ?_⟩
+  exact perOutput output select noTwo separated tau_same q ell before highest T horizon Bq
+    BqNonnegative solutionBound (fun leaf => Classical.choose (sectors leaf))
+    (fun leaf => (Classical.choose_spec (sectors leaf)).1)
+    (fun leaf => (Classical.choose_spec (sectors leaf)).2)
 
 end Assembly
 

@@ -33,7 +33,14 @@ carried, not discharged.
 * the outer integrals: `exists_actual_word_end_radius_outer_boundB` (one
   original lattice label), `exists_actual_word_end_radius_outer_uniform_lattice_boundB`
   (all labels) and `exists_actual_word_lattice_radius_source_outer_boundB`
-  (the labels summed with their produced lattice coefficients).
+  (the labels summed with their produced lattice coefficients);
+* the same outer integrals from a GIVEN word-sector bound,
+  `actual_word_end_radius_outer_uniform_lattice_bound_of_sectorB` and
+  `exists_actual_word_lattice_radius_source_outer_bound_of_sectorB`: the
+  premises `(M, nodeMass)` are replaced by a finite constant `Csec` with its
+  word-sector bound at every lattice label, choice, orientation, schedule and
+  angle, and the outer coefficient is `Csec` literally. The two all-label
+  theorems above are these, applied to the literal fold's constant.
 
 The fixed-label outer bound consumes the fixed-label word-sector bound, the
 extended analog of `covered_speed_gaussian_actual_word_sector_uniform_bound`,
@@ -41,6 +48,14 @@ which the extended fold module does not publish (only its all-label form
 `covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB`). It is read
 here from the published extended fold `gaussian_inventory_actual_prefix_costB`
 and the terminal identity, with the node hypothesis at that label only.
+
+Two Gaussian parameters are separable. The clock payment of Proposition 9.8
+(locked p. 90; `|log ε|⁻¹ ≤ γ ≤ 1`, `γ ≤ β / 40`) pays the full speed product
+pointwise and leaves the second (9.75) test `sectorSpeedGaussianTestB`, which
+reads no Gaussian parameter; the extended fold integrates that test with its
+own inventory parameter (`0 < γ ≤ β / 10`). In the `…_of_sectorB` theorems
+the fold's parameter enters only through `Csec`. The theorems with
+`(M, nodeMass)` use one `gamma` for both.
 
 Nonclaims: no sharp cost absorption, no velocity tail, no complete
 two-family rate, no producer of `ThirtyThreeBNodeMass`, and no
@@ -838,7 +853,8 @@ theorem exists_actual_word_end_radius_outer_boundB
 The outer coefficient is literally the given finite constant `Csec` of a
 word-sector bound that holds at EVERY original lattice label, choice,
 orientation, schedule and angle; the identical original end-radius product and
-projected-clock domain are retained.
+projected-clock domain are retained. The finiteness premise records that the
+coefficient is a genuine constant; the bound itself does not use it.
 
 No Gaussian parameter enters this statement: the extended fold's Gaussian
 parameter is read only through `Csec` (one producer is
@@ -849,19 +865,19 @@ theorem actual_word_end_radius_outer_uniform_lattice_bound_of_sectorB
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (beta Bq : ℝ) (q : TimeDependentDensity d) (ell : ℕ)
     (before : ActualCoveredProposition61Before p hd two f0 finite beta q ell)
-    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell)
-    (Cv : ℝ) (Csec : ℝ≥0∞) (finiteSec : Csec ≠ ⊤)
-    (sector : ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
-      (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
-      (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
-      (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
-      (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
-      wordPairingB output leaf select noTwo choices schedule input.presentations theta
-        (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
-          p hd two f0 finite output leaf select noTwo choices orientations theta beta Bq alpha
-            Cv) ≤ Csec)
+    (highest : source.molecule.data.layers.bounds.ellHi ≤ ell) (Cv : ℝ)
     (large : 3 ≤ |Real.log p.epsilon|)
     (threshold : (6 * Real.exp (2 * Real.pi)) ^ (9 * d) ≤ |Real.log p.epsilon|) :
+    ∀ (Csec : ℝ≥0∞), Csec ≠ ⊤ →
+      (∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+        (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+        (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+        (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+        (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
+        wordPairingB output leaf select noTwo choices schedule input.presentations theta
+          (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
+            p hd two f0 finite output leaf select noTwo choices orientations theta beta Bq alpha
+              Cv) ≤ Csec) →
     ∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
       (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
       (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2),
@@ -888,7 +904,7 @@ theorem actual_word_end_radius_outer_uniform_lattice_bound_of_sectorB
           (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
             (outputCoSpineBCore output leaf select noTwo).2) =>
               collisionSphereMeasure d)) Set.univ := by
-  intro alpha
+  intro Csec _finiteSec sector alpha
   exact actual_word_end_radius_outer_of_sector_boundB p hd two f0 finite output leaf select noTwo
     beta Bq q ell before highest alpha Cv large threshold Csec (sector alpha)
 
@@ -948,10 +964,193 @@ theorem exists_actual_word_end_radius_outer_uniform_lattice_boundB
   obtain ⟨C, finiteC, bound⟩ := covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB
     p hd two f0 finite output leaf select noTwo tau_same beta betaPositive gamma gammaPositive
       gammaUpper q ell before highest T horizon Bq BqNonnegative solutionBound Cv M nodeMass
-  refine ⟨C, finiteC, ?_⟩
-  intro alpha
-  exact actual_word_end_radius_outer_of_sector_boundB p hd two f0 finite output leaf select noTwo
-    beta Bq q ell before highest alpha Cv large threshold C (bound alpha)
+  exact ⟨C, finiteC, actual_word_end_radius_outer_uniform_lattice_bound_of_sectorB p hd two f0
+    finite output leaf select noTwo beta Bq q ell before highest Cv large threshold C finiteC
+      bound⟩
+
+/-- **The same-radius original source pieces of the extended word, from a
+given word-sector bound.** One `epsilon0` and one SAME
+full-speed/projected-clock `B` precede every source, word leaf and physical
+time, and precede the word-sector constant: `Csec`, with its bound at every
+lattice label, choice, orientation, schedule and angle, is a hypothesis
+introduced after the solution bound, and the outer coefficient is `Csec`
+literally. The original radius product, clocks and unselected terminal count
+are literal; this is not the final sharp word rate or an estimate for an
+uncut velocity tail.
+
+The Gaussian parameter: `gamma` (with `gammaPositive`, `gammaUpper`,
+`gammaReserve`) is the clock-payment parameter of Proposition 9.8 (locked
+p. 90): `epsilon0 ≤ exp (-γ⁻¹)` gives `|log ε|⁻¹ ≤ γ ≤ 1`, the full speed
+product is at most `B · exp (γ · bottom energy)`, which `γ ≤ β / 40` absorbs
+into the original end Gaussian pointwise, and `B` times every omitted clock
+domain is at most the `(Real.sqrt γ)⁻¹` bound. This is
+`Section92ActualCoveredWordSpeedGaussianB.exists_sector_word_lattice_radius_speed_gaussian_paymentB`;
+it leaves the second (9.75) test `sectorSpeedGaussianTestB`, which reads no
+Gaussian parameter. The extended fold's Gaussian parameter enters only
+through `Csec` and is independent of `gamma`. -/
+theorem exists_actual_word_lattice_radius_source_outer_bound_of_sectorB
+    (layers Gamma : ℕ) (Delta : PositiveLayerWidth) (Cv beta gamma : ℝ)
+    (dimension : 2 ≤ d) (betaPositive : 0 < beta)
+    (gammaPositive : 0 < gamma) (gammaUpper : gamma ≤ 1)
+    (gammaReserve : gamma ≤ beta / 40) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (p : Proposition325Parameters) (_dimensionEq : p.scaleDimension = d)
+        (_layersEq : p.L = layers) (_GammaEq : p.Gamma = Gamma), p.epsilon ≤ epsilon0 →
+      ∀ (two : ∀ k, 1 ≤ k → k ≤ p.L → 2 ≤ p.Lambda k)
+        (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
+        (source : InitialGainMolecule) (family : Family) (constants : Constants)
+        (input : QualifiedSourceInput source family d p.epsilon)
+        (capLayer : PositiveCumulantLayerIndex p.L),
+      (source.ExactIsFRepresentative (p.fParameters capLayer) ∨
+        source.ExactIsFErrorRepresentativeBounded (p.fParameters capLayer)) →
+      ∃ B : ℝ, 1 ≤ B ∧
+        (∀ (tau : PositiveLayerWidth), tau.1 ≤ Delta.1 →
+          ∀ omitted : Finset source.molecule.data.incidence.Atom,
+            ENNReal.ofReal B * volume (ActualProjectedClockDomain.projectedDomain
+              source.molecule.data.layers tau omitted) ≤
+              ENNReal.ofReal (((Real.sqrt gamma)⁻¹ *
+                (let c := 4 + ActualAncestorWeightSummability.ancestorWeightConstant
+                 let A := c * (1 + 8 * (Gamma : ℝ))
+                 Real.exp (64 * A ^ 3) * c) * (Delta.1 : ℝ)) ^
+                source.molecule.data.incidence.atomCount * |Real.log p.epsilon| ^
+                  ((max (max 0 Cv + 2)
+                    (((2 * (((10 * d) ^ 2) ^ layers * (10 * d)) + 3 : ℕ) : ℝ) + 1)) *
+                    ((source.definition71Rho : ℝ) + (omitted.card : ℝ))))) ∧
+        ∀ (output : PerLeafCore constants input) (leaf : Leaf output.word)
+          (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments),
+          input.tau = p.tau →
+        ∀ (q : TimeDependentDensity d) (ell : ℕ),
+          ActualCoveredProposition61Before p dimension two f0 finite beta q ell →
+          source.molecule.data.layers.bounds.ellHi ≤ ell →
+        ∀ (T : ℝ), (p.L : ℝ) * (p.tau.1 : ℝ) ≤ T →
+        ∀ (Bq : ℝ), 0 ≤ Bq →
+          (∀ time ∈ Set.Icc 0 T, BolNormBounded beta (q time) Bq) →
+        ∀ (Csec : ℝ≥0∞), Csec ≠ ⊤ →
+          (∀ (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+            (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+            (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2)
+            (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+            (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d),
+            wordPairingB output leaf select noTwo choices schedule input.presentations theta
+              (Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
+                p dimension two f0 finite output leaf select noTwo choices orientations theta
+                  beta Bq alpha Cv) ≤ Csec) →
+          ∀ (choices : ChoicesB (outputCoSpineBCore output leaf select noTwo).2)
+            (orientations : OrientationsB (outputCoSpineBCore output leaf select noTwo).2),
+            IncomingWitnessB (outputCoSpineBCore output leaf select noTwo).2 choices orientations →
+          ∀ (schedule : source.molecule.data.incidence.Definition73AtomLinearization)
+            (X : ↥source.molecule.data.incidence.endEdges → ℝ), (∀ edge, 1 ≤ X edge) →
+            (∑' alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ),
+              ∫⁻ theta, wordPairingB output leaf select noTwo choices schedule
+                input.presentations theta
+                (fun obs => if ∀ edge : ↥source.molecule.data.incidence.endEdges,
+                    ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+                  Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB
+                    p dimension two f0 finite output leaf select noTwo choices orientations
+                      theta beta alpha Cv obs else 0)
+                ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
+            ENNReal.ofReal B * Csec * ENNReal.ofReal
+              (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^
+                  source.molecule.data.incidence.atomCount *
+                |Real.log p.epsilon| ^ ((1 + 8 * (d : ℝ) * max 0 Cv) *
+                  ((Finset.univ \
+                    selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2).card :
+                      ℝ)) *
+                ∏ edge : ↥source.molecule.data.incidence.endEdges, X edge ^ d) *
+              volume (ActualProjectedClockDomain.projectedDomain source.molecule.data.layers
+                input.tau (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) *
+              (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
+                (outputCoSpineBCore output leaf select noTwo).2) =>
+                  collisionSphereMeasure d)) Set.univ := by
+  obtain ⟨epsilon0, positive, payments⟩ :=
+    Section92ActualCoveredWordSpeedGaussianB.exists_sector_word_lattice_radius_speed_gaussian_paymentB
+      layers Gamma Delta Cv beta gamma dimension betaPositive gammaPositive gammaUpper gammaReserve
+  let geometricThreshold := max (3 : ℝ) ((6 * Real.exp (2 * Real.pi)) ^ (9 * d))
+  let epsilon1 := min epsilon0 (Real.exp (-geometricThreshold))
+  refine ⟨epsilon1, lt_min positive (Real.exp_pos _), ?_⟩
+  intro p dimensionEq layersEq GammaEq small two f0 finite source family constants input capLayer
+    member
+  have logSmall := Real.log_le_log p.epsilon_positive (small.trans (min_le_right _ _))
+  rw [Real.log_exp] at logSmall
+  have largeLog : geometricThreshold ≤ |Real.log p.epsilon| := by
+    calc
+      _ ≤ -Real.log p.epsilon := by linarith
+      _ ≤ _ := neg_le_abs _
+  have large : 3 ≤ |Real.log p.epsilon| := (le_max_left _ _).trans largeLog
+  have threshold : (6 * Real.exp (2 * Real.pi)) ^ (9 * d) ≤ |Real.log p.epsilon| :=
+    (le_max_right _ _).trans largeLog
+  obtain ⟨B, bOne, clocks, payment⟩ := payments p dimensionEq layersEq GammaEq
+    (small.trans (min_le_left _ _))
+    two f0 finite source family constants input capLayer member
+  refine ⟨B, bOne, clocks, ?_⟩
+  intro output leaf select noTwo tau_same q ell before highest T horizon Bq BqNonnegative
+    solutionBound Csec finiteSec sector
+  have bound := actual_word_end_radius_outer_uniform_lattice_bound_of_sectorB
+    p dimension two f0 finite output leaf select noTwo beta Bq q ell before highest Cv large
+      threshold Csec finiteSec sector
+  intro choices orientations incoming schedule X one
+  let F := fun (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) =>
+    wordPairingB output leaf select noTwo choices schedule input.presentations theta
+      (fun obs => if ∀ edge : ↥source.molecule.data.incidence.endEdges,
+          ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+        Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB
+          p dimension two f0 finite output leaf select noTwo choices orientations
+            theta beta alpha Cv obs else 0)
+  let G := fun (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
+    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) =>
+    wordPairingB output leaf select noTwo choices schedule input.presentations theta
+      (fun obs => if ∀ edge : ↥source.molecule.data.incidence.endEdges,
+          ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+        Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
+          p dimension two f0 finite output leaf select noTwo choices orientations
+            theta beta Bq alpha Cv obs else 0)
+  let weight := Section92ActualCoveredWordSpeedGaussian.latticeModulation
+    (source := source) p dimension two f0 finite beta Bq q
+  let rest := ENNReal.ofReal
+    (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^ source.molecule.data.incidence.atomCount *
+      |Real.log p.epsilon| ^ ((1 + 8 * (d : ℝ) * max 0 Cv) *
+        ((Finset.univ \
+          selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2).card : ℝ)) *
+      ∏ edge : ↥source.molecule.data.incidence.endEdges, X edge ^ d) *
+    volume (ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
+      (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) *
+    (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
+      (outputCoSpineBCore output leaf select noTwo).2) => collisionSphereMeasure d)) Set.univ
+  have weightSpec := Section92ActualCoveredWordSpeedGaussian.lattice_modulation_spec
+    p dimension two f0 finite input beta betaPositive q ell before highest T horizon
+      Bq BqNonnegative solutionBound
+  have outer (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) :
+      (∫⁻ theta, F alpha theta
+        ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
+        (ENNReal.ofReal B * weight alpha) * (Csec * rest) := by
+    calc
+      _ ≤ ∫⁻ theta, (ENNReal.ofReal B * weight alpha) * G alpha theta
+          ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d := by
+        apply lintegral_mono
+        intro theta
+        exact payment output leaf select noTwo choices orientations theta schedule tau_same
+          q ell before highest T horizon Bq BqNonnegative solutionBound alpha X
+      _ = (ENNReal.ofReal B * weight alpha) *
+          (∫⁻ theta, G alpha theta
+            ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) :=
+        lintegral_const_mul' _ _ (ENNReal.mul_ne_top ENNReal.ofReal_ne_top (weightSpec.2 alpha))
+      _ ≤ (ENNReal.ofReal B * weight alpha) * (Csec * rest) := by
+        apply mul_le_mul' le_rfl
+        exact (bound alpha choices orientations incoming schedule X one).trans_eq (by
+          dsimp only [rest]
+          ac_rfl)
+  change (∑' alpha, ∫⁻ theta, F alpha theta
+      ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤ _
+  calc
+    _ ≤ ∑' alpha, (ENNReal.ofReal B * weight alpha) * (Csec * rest) :=
+      ENNReal.tsum_le_tsum outer
+    _ = ∑' alpha, weight alpha * (ENNReal.ofReal B * (Csec * rest)) :=
+      tsum_congr fun _ => by ac_rfl
+    _ = (∑' alpha, weight alpha) * (ENNReal.ofReal B * (Csec * rest)) :=
+      ENNReal.tsum_mul_right
+    _ ≤ 1 * (ENNReal.ofReal B * (Csec * rest)) := mul_le_mul' weightSpec.1 le_rfl
+    _ = _ := by dsimp only [rest]; ac_rfl
 
 /-- The actual same-radius original source pieces of the extended word are
 summed with their produced lattice coefficients. One SAME
@@ -1032,98 +1231,25 @@ theorem exists_actual_word_lattice_radius_source_outer_boundB
               (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
                 (outputCoSpineBCore output leaf select noTwo).2) =>
                   collisionSphereMeasure d)) Set.univ := by
-  obtain ⟨epsilon0, positive, payments⟩ :=
-    Section92ActualCoveredWordSpeedGaussianB.exists_sector_word_lattice_radius_speed_gaussian_paymentB
+  obtain ⟨epsilon0, positive, outer⟩ :=
+    exists_actual_word_lattice_radius_source_outer_bound_of_sectorB
       layers Gamma Delta Cv beta gamma dimension betaPositive gammaPositive gammaUpper gammaReserve
-  let geometricThreshold := max (3 : ℝ) ((6 * Real.exp (2 * Real.pi)) ^ (9 * d))
-  let epsilon1 := min epsilon0 (Real.exp (-geometricThreshold))
-  refine ⟨epsilon1, lt_min positive (Real.exp_pos _), ?_⟩
+  refine ⟨epsilon0, positive, ?_⟩
   intro p dimensionEq layersEq GammaEq small two f0 finite source family constants input capLayer
     member
-  have logSmall := Real.log_le_log p.epsilon_positive (small.trans (min_le_right _ _))
-  rw [Real.log_exp] at logSmall
-  have largeLog : geometricThreshold ≤ |Real.log p.epsilon| := by
-    calc
-      _ ≤ -Real.log p.epsilon := by linarith
-      _ ≤ _ := neg_le_abs _
-  have large : 3 ≤ |Real.log p.epsilon| := (le_max_left _ _).trans largeLog
-  have threshold : (6 * Real.exp (2 * Real.pi)) ^ (9 * d) ≤ |Real.log p.epsilon| :=
-    (le_max_right _ _).trans largeLog
-  obtain ⟨B, bOne, clocks, payment⟩ := payments p dimensionEq layersEq GammaEq
-    (small.trans (min_le_left _ _))
-    two f0 finite source family constants input capLayer member
+  obtain ⟨B, bOne, clocks, perLeaf⟩ := outer p dimensionEq layersEq GammaEq small two f0 finite
+    source family constants input capLayer member
   refine ⟨B, bOne, clocks, ?_⟩
   intro output leaf select noTwo tau_same q ell before highest T horizon Bq BqNonnegative
     solutionBound M nodeMass
+  -- The literal extended fold at the SAME `gamma` gives the word-sector bound.
   have gammaTerminal : gamma ≤ beta / 10 := gammaReserve.trans (by linarith)
-  obtain ⟨C, finiteC, bound⟩ := exists_actual_word_end_radius_outer_uniform_lattice_boundB
+  obtain ⟨C, finiteC, bound⟩ := covered_speed_gaussian_actual_word_sector_uniform_lattice_boundB
     p dimension two f0 finite output leaf select noTwo tau_same beta betaPositive gamma
       gammaPositive gammaTerminal q ell before highest T horizon Bq BqNonnegative solutionBound
-        Cv M nodeMass large threshold
-  refine ⟨C, finiteC, ?_⟩
-  intro choices orientations incoming schedule X one
-  let F := fun (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
-    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) =>
-    wordPairingB output leaf select noTwo choices schedule input.presentations theta
-      (fun obs => if ∀ edge : ↥source.molecule.data.incidence.endEdges,
-          ‖(obs.2.1 edge.1).2‖ ≤ X edge then
-        Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB
-          p dimension two f0 finite output leaf select noTwo choices orientations
-            theta beta alpha Cv obs else 0)
-  let G := fun (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
-    (theta : AnglesB (outputCoSpineBCore output leaf select noTwo).2 d) =>
-    wordPairingB output leaf select noTwo choices schedule input.presentations theta
-      (fun obs => if ∀ edge : ↥source.molecule.data.incidence.endEdges,
-          ‖(obs.2.1 edge.1).2‖ ≤ X edge then
-        Section92ActualCoveredWordSpeedGaussianB.sectorSpeedGaussianTestB
-          p dimension two f0 finite output leaf select noTwo choices orientations
-            theta beta Bq alpha Cv obs else 0)
-  let weight := Section92ActualCoveredWordSpeedGaussian.latticeModulation
-    (source := source) p dimension two f0 finite beta Bq q
-  let rest := ENNReal.ofReal
-    (((6 * Real.exp (2 * Real.pi)) ^ (5 * d)) ^ source.molecule.data.incidence.atomCount *
-      |Real.log p.epsilon| ^ ((1 + 8 * (d : ℝ) * max 0 Cv) *
-        ((Finset.univ \
-          selectedTerminalComponentsB (outputCoSpineBCore output leaf select noTwo).2).card : ℝ)) *
-      ∏ edge : ↥source.molecule.data.incidence.endEdges, X edge ^ d) *
-    volume (ActualProjectedClockDomain.projectedDomain source.molecule.data.layers input.tau
-      (Finset.univ \ sourceSelectedAtomsB output leaf select noTwo)) *
-    (Measure.pi (fun _ : ↥(selectedTerminalComponentsB
-      (outputCoSpineBCore output leaf select noTwo).2) => collisionSphereMeasure d)) Set.univ
-  have weightSpec := Section92ActualCoveredWordSpeedGaussian.lattice_modulation_spec
-    p dimension two f0 finite input beta betaPositive q ell before highest T horizon
-      Bq BqNonnegative solutionBound
-  have outer (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) :
-      (∫⁻ theta, F alpha theta
-        ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
-        (ENNReal.ofReal B * weight alpha) * (C * rest) := by
-    calc
-      _ ≤ ∫⁻ theta, (ENNReal.ofReal B * weight alpha) * G alpha theta
-          ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d := by
-        apply lintegral_mono
-        intro theta
-        exact payment output leaf select noTwo choices orientations theta schedule tau_same
-          q ell before highest T horizon Bq BqNonnegative solutionBound alpha X
-      _ = (ENNReal.ofReal B * weight alpha) *
-          (∫⁻ theta, G alpha theta
-            ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) :=
-        lintegral_const_mul' _ _ (ENNReal.mul_ne_top ENNReal.ofReal_ne_top (weightSpec.2 alpha))
-      _ ≤ (ENNReal.ofReal B * weight alpha) * (C * rest) := by
-        apply mul_le_mul' le_rfl
-        exact (bound alpha choices orientations incoming schedule X one).trans_eq (by
-          dsimp only [rest]
-          ac_rfl)
-  change (∑' alpha, ∫⁻ theta, F alpha theta
-      ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤ _
-  calc
-    _ ≤ ∑' alpha, (ENNReal.ofReal B * weight alpha) * (C * rest) :=
-      ENNReal.tsum_le_tsum outer
-    _ = ∑' alpha, weight alpha * (ENNReal.ofReal B * (C * rest)) :=
-      tsum_congr fun _ => by ac_rfl
-    _ = (∑' alpha, weight alpha) * (ENNReal.ofReal B * (C * rest)) :=
-      ENNReal.tsum_mul_right
-    _ ≤ 1 * (ENNReal.ofReal B * (C * rest)) := mul_le_mul' weightSpec.1 le_rfl
-    _ = _ := by dsimp only [rest]; ac_rfl
+        Cv M nodeMass
+  exact ⟨C, finiteC, perLeaf output leaf select noTwo tau_same q ell before highest T horizon Bq
+    BqNonnegative solutionBound C finiteC bound⟩
 
 end OuterIntegral
 
