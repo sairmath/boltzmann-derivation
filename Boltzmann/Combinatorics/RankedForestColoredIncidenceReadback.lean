@@ -70,9 +70,9 @@ theorem coloredIsoOfCodeEq_numericAddress (vertex : Vertex) :
         ((first.coloredIsoOfCodeEq firstSlots second secondSlots Color firstDecoration secondDecoration same).1.vertexEquiv vertex) =
       first.numericAddress firstSlots vertex := by
   rw [← second.shapeNodeEquiv_numericAddress secondSlots Color secondDecoration,
-    first.coloredIsoOfCodeEq_node second firstSlots secondSlots Color firstDecoration secondDecoration same,
-    SlotForestShape.SizedColored.nodeEquivOfEq_address,
-    first.shapeNodeEquiv_numericAddress firstSlots Color firstDecoration]
+    first.coloredIsoOfCodeEq_node second firstSlots secondSlots Color firstDecoration secondDecoration same]
+  erw [SlotForestShape.SizedColored.nodeEquivOfEq_address]
+  rw [first.shapeNodeEquiv_numericAddress firstSlots Color firstDecoration]
 
 /-- The colored-code decoder preserves the original directed parent. -/
 theorem coloredIsoOfCodeEq_parent (edge : Edge) :

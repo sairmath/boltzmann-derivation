@@ -53,21 +53,21 @@ theorem exists_pair_infDist_eq_max {N d : ℕ} (G : SimpleGraph (Fin N))
   classical
   have hN : Nonempty (Fin N × Fin N) := by
     by_contra h
-    haveI : IsEmpty (Fin N × Fin N) := not_nonempty_iff.mp h
+    have : IsEmpty (Fin N × Fin N) := not_nonempty_iff.mp h
     have : maxCylinderDistance G z = 0 := by simp [maxCylinderDistance]
     rw [this] at hpositive
     exact (lt_irrefl _ hpositive)
-  letI := hN
+  let := hN
   obtain ⟨⟨i, j⟩, _, heq⟩ := Finset.exists_mem_eq_sup
     (Finset.univ : Finset (Fin N × Fin N)) Finset.univ_nonempty
     (fun ij => if G.Adj ij.1 ij.2 then infNndist z (cylinder ij.1 ij.2) else 0)
   change maxCylinderDistance G z =
     (if G.Adj i j then infNndist z (cylinder i j) else 0) at heq
   by_cases hij : G.Adj i j
-  · rw [if_pos hij] at heq
+  · rw [ite_eq_left hij] at heq
     refine ⟨i, j, hij, ?_⟩
     exact congrArg (fun r : ℝ≥0 => (r : ℝ)) heq.symm
-  · rw [if_neg hij] at heq
+  · rw [ite_eq_right hij] at heq
     exact ((ne_of_gt hpositive) heq).elim
 
 /-- The comparison-point construction for the last step of the BFK proof.

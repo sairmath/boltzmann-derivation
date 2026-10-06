@@ -50,7 +50,7 @@ theorem measurableSet_nonoverlapSet (d N : ℕ) (ε : ℝ) :
 theorem isClosed_nonoverlapSet (d N : ℕ) (ε : ℝ) :
     IsClosed (nonoverlapSet d N ε) := by
   unfold nonoverlapSet Nonoverlap
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine isClosed_iInter fun i => isClosed_iInter fun j =>
     isClosed_iInter fun _hij => ?_
   unfold position

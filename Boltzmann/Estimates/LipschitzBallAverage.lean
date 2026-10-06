@@ -43,7 +43,7 @@ theorem abs_setAverage_closedBall_sub_le_of_ae_eq
   have hfinite : volume (closedBall x r) < ⊤ := (isCompact_closedBall x r).measure_lt_top
   have hpositive : volume (closedBall x r) ≠ 0 :=
     (measure_closedBall_pos volume x hr).ne'
-  letI : IsFiniteMeasure (volume.restrict (closedBall x r)) :=
+  let : IsFiniteMeasure (volume.restrict (closedBall x r)) :=
     ⟨by simpa only [Measure.restrict_apply_univ] using hfinite⟩
   have hGi : IntegrableOn G (closedBall x r) volume :=
     hG.continuous.continuousOn.integrableOn_compact (isCompact_closedBall x r)

@@ -69,7 +69,7 @@ theorem simpleGraph_dist_eq (iso : FiniteUndirectedMultigraphIso source target)
       let back := (walk.map graphIso.symm.toHom).copy
         (iso.vertexEquiv.symm_apply_apply first) (iso.vertexEquiv.symm_apply_apply second)
       refine ⟨back, ?_⟩
-      simp only [back, SimpleGraph.Walk.length_copy, SimpleGraph.Walk.length_map]
+      exact (SimpleGraph.Walk.length_copy _ _ _).trans (SimpleGraph.Walk.length_map _ _)
   rw [SimpleGraph.dist_eq_sInf, SimpleGraph.dist_eq_sInf]
   exact congrArg sInf ranges.symm
 

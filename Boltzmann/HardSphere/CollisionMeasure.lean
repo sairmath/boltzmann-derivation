@@ -127,7 +127,7 @@ theorem measurePreserving_collisionMeasurableEquiv {d : ℕ}
     (fun p : Boltzmann.Velocity d × Boltzmann.Velocity d => collisionMap p.1 p.2 ω)
   exact measurePreserving_collisionMap_fixedNormal ω hω
 
-private def phasePairTailReorder {d : ℕ} :
+def phasePairTailReorder {d : ℕ} :
     Boltzmann.Velocity d × (Boltzmann.Position d × Boltzmann.Velocity d) ≃ᵐ
       Boltzmann.Position d × (Boltzmann.Velocity d × Boltzmann.Velocity d) :=
   (MeasurableEquiv.prodAssoc.symm :

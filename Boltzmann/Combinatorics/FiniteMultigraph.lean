@@ -245,14 +245,14 @@ theorem rootedForestMap_of_representative
     (G : FiniteUndirectedMultigraph Vertex Edge) (vertex : Vertex)
     (hvertex : vertex = G.vertexComponentRepresentative vertex) :
     G.rootedForestMap vertex = Sum.inr (G.componentOf vertex) := by
-  simp only [rootedForestMap, dif_pos hvertex]
+  simp only [rootedForestMap, dite_eq_left hvertex]
 
 theorem rootedForestMap_of_nonrepresentative
     (G : FiniteUndirectedMultigraph Vertex Edge) (vertex : Vertex)
     (hvertex : vertex ≠ G.vertexComponentRepresentative vertex) :
     G.rootedForestMap vertex =
       Sum.inl (G.edgeDescent vertex hvertex).edge := by
-  simp only [rootedForestMap, dif_neg hvertex]
+  simp only [rootedForestMap, dite_eq_right hvertex]
 
 /-- The rooted-forest map is always injective.  If two non-root vertices
 selected the same edge from opposite endpoints, their two strict distance

@@ -239,7 +239,7 @@ theorem isClosed_setOf_hasTripleContact {d N : ℕ} (ε : ℝ) :
         {z : Boltzmann.Configuration d N |
           ActiveContact ε z i j ∧ ActiveContact ε z i k ∧ j ≠ k} by
     ext z
-    simp only [Set.mem_setOf_eq, Set.mem_iUnion, HasTripleContact]]
+    simp only [Set.mem_ofPred_eq, Set.mem_iUnion, HasTripleContact]]
   apply isClosed_iUnion_of_finite
   intro i
   apply isClosed_iUnion_of_finite
@@ -269,7 +269,7 @@ theorem isClosed_setOf_hasGrazingContact {d N : ℕ} (ε : ℝ) :
         {z : Boltzmann.Configuration d N |
           ActiveContact ε z i j ∧ contactNormalVelocityScalar z i j = 0} by
     ext z
-    simp only [Set.mem_setOf_eq, Set.mem_iUnion, HasGrazingContact]]
+    simp only [Set.mem_ofPred_eq, Set.mem_iUnion, HasGrazingContact]]
   apply isClosed_iUnion_of_finite
   intro i
   apply isClosed_iUnion_of_finite
@@ -281,7 +281,7 @@ configuration space.  No nullity or codimension claim is used here. -/
 theorem isClosed_setOf_alexanderBadCollisionState {d N : ℕ} (ε : ℝ) :
     IsClosed {z : Boltzmann.Configuration d N |
       AlexanderBadCollisionState ε z} := by
-  simpa only [AlexanderBadCollisionState, Set.setOf_or] using
+  simpa only [AlexanderBadCollisionState, Set.ofPred_or] using
     (isClosed_setOf_hasTripleContact (d := d) (N := N) ε).union
       (isClosed_setOf_hasGrazingContact (d := d) (N := N) ε)
 
@@ -565,7 +565,7 @@ theorem alexanderOrdinaryCollisionState_configurationCollisionUpdate
 /-- The labeled non-overlap domain used as the carrier of the raw collision
 reflection quotient. -/
 abbrev NonoverlapConfiguration (d N : ℕ) (ε : ℝ) :=
-  Subtype (Boltzmann.nonoverlapSet d N ε)
+  ↥(Boltzmann.nonoverlapSet d N ε)
 
 /-- Collision update as an endomap of the non-overlap subtype. -/
 def nonoverlapCollisionUpdate {d N : ℕ} {ε : ℝ}

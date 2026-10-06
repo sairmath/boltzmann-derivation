@@ -189,7 +189,7 @@ theorem infDist_cylinder_le_max {N d : ℕ} (G : SimpleGraph (Fin N))
   classical
   have h : Metric.infNndist y (cylinder i j) ≤ maxCylinderDistance G y := by
     unfold maxCylinderDistance
-    simpa only [if_pos hij] using
+    simpa only [ite_eq_left hij] using
       (Finset.le_sup (f := fun ij : Fin N × Fin N =>
         if G.Adj ij.1 ij.2 then Metric.infNndist y (cylinder ij.1 ij.2) else 0)
         (Finset.mem_univ (i, j)))

@@ -69,7 +69,7 @@ theorem card_componentVertex_of_isEmpty_edge (component : G.Component) :
 edge carrier is empty. -/
 theorem card_componentEdge_of_isEmpty_edge (component : G.Component) :
     Fintype.card (G.ComponentEdge component) = 0 := by
-  letI : IsEmpty (G.ComponentEdge component) :=
+  let : IsEmpty (G.ComponentEdge component) :=
     ⟨fun edge => isEmptyElim edge.1⟩
   exact Fintype.card_eq_zero
 

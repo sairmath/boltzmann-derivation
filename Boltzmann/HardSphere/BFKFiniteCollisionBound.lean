@@ -49,7 +49,8 @@ theorem collisionGraph_edgeFinset {N d : ℕ} (p : FiniteTrajectory N d) :
     p.collisionGraph.edgeFinset = p.collisionWord.toFinset := by
   classical
   ext e
-  simp only [SimpleGraph.mem_edgeFinset, collisionGraph, SimpleGraph.edgeSet_fromEdgeSet,
+  rw [SimpleGraph.mem_edgeFinset]
+  simp only [collisionGraph, SimpleGraph.edgeSet_fromEdgeSet,
     Set.mem_sdiff, Finset.mem_coe, Sym2.mem_diagSet]
   constructor
   · exact And.left

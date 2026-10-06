@@ -1,7 +1,7 @@
 module
 
 public import Boltzmann.Estimates.ProjectedClockLogLoss
-public import Mathlib.Data.ENNReal.BigOperators
+public import Mathlib.Basic.ENNReal.BigOperators
 
 /-!
 # Simultaneous forest clock-prefactor cancellation
@@ -86,7 +86,7 @@ theorem scaled_factorial_product_le_real_power_loss
           (tau ^ (N j - k j) / coefficient j * ((N j).factorial : ℝ) /
             ((N j - k j).factorial : ℝ)) := (Finset.prod_mul_distrib).symm
     _ ≤ ∏ j ∈ indices, (scale * tau) ^ N j * L ^ ((K + 1) * (k j : ℝ)) :=
-      Finset.prod_le_prod
+      Finset.prod_le_prod₀
         (fun j member => mul_nonneg (prefactorNonnegative j member) (clockNonnegative j member))
         factor
     _ = _ := by

@@ -80,7 +80,6 @@ private theorem ae_summable_norm_l1Term
     (boundary : Definition538IntegralTsumBoundary mu term) :
     ∀ᵐ x ∂mu, Summable fun i ↦ ‖boundary.l1Term i x‖ := by
   apply summable_norm_of_tsum_eLpNorm_ne_top (p := 1) (by simp)
-    (fun i ↦ Lp.aestronglyMeasurable (boundary.l1Term i))
   simpa only [← Lp.enorm_def] using
     boundary.tsum_enorm_l1Term_ne_top
 

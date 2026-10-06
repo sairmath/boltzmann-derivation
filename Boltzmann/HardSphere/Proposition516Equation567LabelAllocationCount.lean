@@ -59,7 +59,7 @@ theorem block_subset_labels {Label : Type u} [DecidableEq Label]
   | nil => simp [blocks] at hblock
   | cons size sizes ih =>
       rcases allocation with ⟨chosen, remaining⟩
-      rw [blocks, List.mem_cons] at hblock
+      simp only [blocks, List.mem_cons] at hblock
       rcases hblock with rfl | hblock
       · exact (Finset.mem_powersetCard.mp chosen.2).1
       · exact (ih remaining hblock).trans Finset.sdiff_subset
@@ -88,7 +88,7 @@ theorem blocks_union_eq {Label : Type u} [DecidableEq Label]
       exact allocation.down.down.symm
   | cons size sizes ih =>
       rcases allocation with ⟨chosen, remaining⟩
-      rw [blocks, List.foldr_cons, ih remaining]
+      simp only [blocks, List.foldr_cons, ih remaining]
       exact Finset.union_sdiff_of_subset
         (Finset.mem_powersetCard.mp chosen.2).1
 
@@ -101,7 +101,7 @@ theorem blocks_pairwise_disjoint {Label : Type u} [DecidableEq Label]
   | nil => simp [blocks]
   | cons size sizes ih =>
       rcases allocation with ⟨chosen, remaining⟩
-      rw [blocks, List.pairwise_cons]
+      simp only [blocks, List.pairwise_cons]
       constructor
       · intro block hblock
         apply Finset.disjoint_left.mpr

@@ -129,7 +129,7 @@ theorem proposition516Equation568_finiteComponent_tsum_product_of_summable_norm
   have hP : P Component := by
     apply Fintype.induction_empty_option (P := P)
     · intro source target _ equivalence sourceLaw
-      letI : Fintype source := Fintype.ofEquiv target equivalence.symm
+      let : Fintype source := Fintype.ofEquiv target equivalence.symm
       intro Size term hsummable
       let choiceEquiv := Equiv.piCongrLeft Size equivalence
       let sourceTerm : ∀ component : source, Size (equivalence component) → ℝ :=

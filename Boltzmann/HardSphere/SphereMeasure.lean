@@ -76,7 +76,7 @@ nonzero. -/
 theorem collisionSphereMeasure_ne_zero {d : ℕ} (hd : 0 < d) :
     collisionSphereMeasure d ≠ 0 := by
   let i : Fin d := ⟨0, hd⟩
-  letI : Nonempty (Fin d) := ⟨i⟩
+  let : Nonempty (Fin d) := ⟨i⟩
   unfold collisionSphereMeasure
   exact Measure.toSphere_ne_zero (volume : Measure (Boltzmann.Velocity d))
 

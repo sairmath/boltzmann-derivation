@@ -24,7 +24,7 @@ open Classical
 noncomputable section
 variable {k : ℕ}
 
-private theorem cons_injective (slot : Fin k) : Function.Injective (List.cons slot) :=
+theorem cons_injective (slot : Fin k) : Function.Injective (List.cons slot) :=
   fun _ _ same => (List.cons.inj same).2
 
 /-- All root-to-vertex paths, keeping each original slot position. -/

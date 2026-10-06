@@ -70,7 +70,8 @@ theorem map_affine_volume {d : ℕ} (eta : CollisionNormal d)
     _ = Measure.map (fun residual : K => b + residual)
         (Measure.map (fun sigma : K => gap • sigma) volume) :=
       (Measure.map_map translation.measurable (measurable_const_smul gap)).symm
-    _ = c • volume := by rw [scaleLaw, Measure.map_smul, translation.map_eq]
+    _ = c • volume := by
+      rw [scaleLaw, Measure.map_smul _ translation.measurable.aemeasurable, translation.map_eq]
 
 /-- Change of variables for the SAME measurable test of both the original
 perpendicular coordinate and its affine residual. The lower integrals may

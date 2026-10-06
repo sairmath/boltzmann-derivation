@@ -63,7 +63,7 @@ private theorem integrableOn_halfSingularKernel_exp {ρ : ℝ} (hρ : 0 < ρ) :
     IntegrableOn (fun u : ℝ ↦ u ^ (-1 / 2 : ℝ) * Real.exp (-(ρ * u))) (Ioi 0) := by
   simpa only [Real.rpow_one, neg_mul] using
     integrableOn_rpow_mul_exp_neg_mul_rpow
-      (p := (1 : ℝ)) (s := (-1 / 2 : ℝ)) (by norm_num) le_rfl hρ
+      (p := (1 : ℝ)) (s := (-1 / 2 : ℝ)) (by norm_num) zero_lt_one hρ
 
 private theorem integral_halfSingularKernel_exp {ρ : ℝ} (hρ : 0 < ρ) :
     (∫ u : ℝ in Ioi 0, u ^ (-1 / 2 : ℝ) * Real.exp (-(ρ * u))) =

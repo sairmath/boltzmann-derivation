@@ -180,7 +180,7 @@ theorem rightIncidenceMeasure_zeroVelocity
       {p : CollisionNormal d × Velocity d | p.2 = 0} =
       ({0} : Set (Velocity d)) ×ˢ Set.univ := by
     ext p
-    simp only [Set.mem_preimage, Set.mem_setOf_eq, rightIncidenceMap,
+    simp only [Set.mem_preimage, Set.mem_ofPred_eq, rightIncidenceMap,
       Set.mem_prod, Set.mem_singleton_iff, Set.mem_univ, and_true]
   rw [rightIncidenceMeasure,
     Measure.map_apply (measurable_rightIncidenceMap n0) measurableZero,

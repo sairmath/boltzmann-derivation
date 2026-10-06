@@ -45,7 +45,7 @@ private theorem primitive_hasDerivWithinAt
     {T : ℝ} {F : ℝ → ℝ} (hF : ContinuousOn F (Icc 0 T))
     {t : ℝ} (ht : t ∈ Icc 0 T) :
     HasDerivWithinAt (fun r => ∫ s in (0 : ℝ)..r, F s) (F t) (Icc 0 T) t := by
-  haveI : Fact (t ∈ Icc (0 : ℝ) T) := ⟨ht⟩
+  have : Fact (t ∈ Icc (0 : ℝ) T) := ⟨ht⟩
   exact integral_hasDerivWithinAt_right (primitive_intervalIntegrable hF ht)
     (hF.stronglyMeasurableAtFilter_nhdsWithin measurableSet_Icc t) (hF t ht)
 

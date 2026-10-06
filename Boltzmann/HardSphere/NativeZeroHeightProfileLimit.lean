@@ -77,7 +77,7 @@ theorem tendsto_lintegral_heightProfile_zero {d : ℕ} (n : CollisionNormal d)
   let K := (Submodule.span ℝ {(n : Velocity d)})ᗮ
   let S := Metric.sphere (0 : K) 1
   let sigma : Measure S := (volume : Measure K).toSphere
-  letI : IsFiniteMeasure sigma := by
+  let : IsFiniteMeasure sigma := by
     dsimp only [sigma]
     infer_instance
   have sectionContinuous : Continuous (fun omega : CollisionNormal d => F (omega, z)) :=

@@ -66,7 +66,7 @@ private theorem coneLift_positive_smul {d : ℕ}
   have member : r • (omega : Velocity d) ∈ ({0}ᶜ : Set (Velocity d)) := by
     simpa only [Set.mem_compl_iff, Set.mem_singleton_iff] using
       smul_ne_zero hr.ne' nonzero
-  rw [coneLift, dif_pos member]
+  rw [coneLift, dite_eq_left member]
   congr 1
   apply Subtype.ext
   simp only [homeomorphUnitSphereProd_apply_fst_coe, norm_smul,
@@ -102,7 +102,7 @@ private theorem sphere_integral_eq_dimension_mul_cone {d : ℕ}
     (∫⁻ omega, H omega ∂collisionSphereMeasure d) =
       (d : ℝ≥0∞) * ∫⁻ x : Velocity d,
         (Metric.ball 0 1).indicator (coneLift H) x := by
-  letI : Nonempty (Fin d) := ⟨⟨0, hd⟩⟩
+  let : Nonempty (Fin d) := ⟨⟨0, hd⟩⟩
   let G : Velocity d → ℝ≥0∞ := (Metric.ball 0 1).indicator (coneLift H)
   have hG : Measurable G := (measurable_coneLift hH).indicator measurableSet_ball
   have hp : MeasurePreserving
@@ -181,7 +181,7 @@ theorem lintegral_sphere_eq_normal_perpendicular_polar_cone
           ∂((volume : Measure (Submodule.span ℝ {(n : Velocity d)})ᗮ).toSphere) := by
   let P := (Submodule.span ℝ {(n : Velocity d)})ᗮ
   have rank : Module.finrank ℝ P = d - 1 := finrank_perpendicular n
-  letI : Nontrivial P := Module.nontrivial_of_finrank_pos (by rw [rank]; omega)
+  let : Nontrivial P := Module.nontrivial_of_finrank_pos (by rw [rank]; omega)
   let G : Velocity d → ℝ≥0∞ := (Metric.ball 0 1).indicator (coneLift H)
   have hG : Measurable G := (measurable_coneLift hH).indicator measurableSet_ball
   have normal : (∫⁻ x : Velocity d, G x) =

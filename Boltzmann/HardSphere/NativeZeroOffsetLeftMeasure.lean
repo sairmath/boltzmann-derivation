@@ -118,7 +118,7 @@ theorem incidenceMeasure_zero_velocity {d : ℕ} (hd : 2 ≤ d)
           {p : CollisionNormal d × Velocity d | p.2 = 0} =
         Set.univ ×ˢ ({0} : Set K) := by
     ext p
-    simp only [Set.mem_preimage, Set.mem_setOf_eq, Set.mem_prod, Set.mem_univ,
+    simp only [Set.mem_preimage, Set.mem_ofPred_eq, Set.mem_prod, Set.mem_univ,
       true_and, Set.mem_singleton_iff]
     have normRead : ‖(perpendicularReflection omega0 p.1 p.2 : Velocity d)‖ =
         ‖p.2‖ := (perpendicularReflection omega0 p.1).norm_map p.2

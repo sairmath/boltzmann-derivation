@@ -113,9 +113,9 @@ def coloredIsoOfCodeEq (second : G'.RankedForestCertificate)
     exact (second.shapeNodeEquiv secondSlots).apply_symm_apply _
   have addressMap (vertex : Vertex) :
       second.numericAddress secondSlots (vertices vertex) = certificate.numericAddress slots vertex := by
-    rw [← second.shapeNodeEquiv_numericAddress secondSlots Color secondDecoration,
-      nodeMap, SlotForestShape.SizedColored.nodeEquivOfEq_address,
-      certificate.shapeNodeEquiv_numericAddress slots Color firstDecoration]
+    rw [← second.shapeNodeEquiv_numericAddress secondSlots Color secondDecoration, nodeMap]
+    erw [SlotForestShape.SizedColored.nodeEquivOfEq_address]
+    rw [certificate.shapeNodeEquiv_numericAddress slots Color firstDecoration]
   let iso := certificate.isoOfParentEquiv second vertices (by
     intro parent child
     rw [certificate.edge_iff_numericAddress_child slots,

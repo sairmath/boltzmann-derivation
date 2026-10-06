@@ -67,7 +67,7 @@ theorem offsetMass_mul_incidence_eq_ambient_slab {d : ℕ}
       have slice := lintegral_homogeneous_offset_slice eta
         (F := fun z : Velocity d => F (eta, z))
         (hF.comp (measurable_const.prodMk measurable_id))
-      simpa only [G, Set.indicator_apply, Set.mem_setOf_eq] using slice.symm
+      simpa only [G, Set.indicator_apply, Set.mem_ofPred_eq] using slice.symm
     _ = _ := lintegral_lintegral_swap hG.aemeasurable
 
 end

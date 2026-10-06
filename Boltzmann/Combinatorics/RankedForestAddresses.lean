@@ -24,7 +24,7 @@ variable {Vertex Edge : Type*} [Fintype Vertex] [Fintype Edge]
 variable {G : FiniteUndirectedMultigraph Vertex Edge}
 noncomputable section
 
-private def edgeSlot (certificate : G.RankedForestCertificate) {k : ℕ}
+def edgeSlot (certificate : G.RankedForestCertificate) {k : ℕ}
     (slots : ∀ parent : Vertex, {edge : Edge // certificate.edgeParent edge = parent} ↪ Fin k)
     (edge : Edge) : Fin k := slots (certificate.edgeParent edge) ⟨edge, rfl⟩
 
@@ -59,7 +59,7 @@ theorem address_root (certificate : G.RankedForestCertificate) {k : ℕ}
     (slots : ∀ parent : Vertex, {edge : Edge // certificate.edgeParent edge = parent} ↪ Fin k)
     (vertex : Vertex) (root : ¬ ∃ edge : Edge, certificate.edgeChild edge = vertex) :
     certificate.address slots vertex = (vertex, []) := by
-  rw [address, dif_neg root]
+  rw [address, dite_eq_right root]
 
 /-- Each actual edge prepends exactly its parent's local child slot. -/
 theorem address_child (certificate : G.RankedForestCertificate) {k : ℕ}
@@ -73,7 +73,7 @@ theorem address_child (certificate : G.RankedForestCertificate) {k : ℕ}
     ⟨edge, rfl⟩
   have picked : Classical.choose incoming = edge :=
     certificate.edgeChild_injective (Classical.choose_spec incoming)
-  rw [address, dif_pos incoming]
+  rw [address, dite_eq_left incoming]
   dsimp only
   rw [picked]
   rfl

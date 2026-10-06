@@ -43,8 +43,8 @@ dependent carrier has exactly the product cardinality. -/
 theorem withExtraBonds_card (Color : Type*) [Fintype Color] (positive : 0 < k) (R : ℕ) :
     Nat.card (WithExtraBonds Color k n R) =
       Nat.card (Colored Color k n) * (k * n) ^ (2 * R) := by
-  letI : Finite (SlotForestShape k n) := finite positive
-  letI : Fintype (SlotForestShape k n) := Fintype.ofFinite _
+  let : Finite (SlotForestShape k n) := finite positive
+  let : Fintype (SlotForestShape k n) := Fintype.ofFinite _
   rw [Nat.card_sigma]
   simp only [extraBondWords_card, Finset.sum_const, Finset.card_univ, smul_eq_mul]
   rw [Nat.card_eq_fintype_card]

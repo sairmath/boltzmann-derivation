@@ -87,21 +87,21 @@ theorem volume_perpendicular_velocity_le
     have coordinates (j : Fin d) : lower j ≤ T v₂ j ∧ T v₂ j ≤ upper j := by
       by_cases hj : j = i
       · subst j
-        simpa only [lower, upper, if_pos rfl, T] using abs_le.mp longitudinal
+        simpa only [lower, upper, ite_eq_left rfl, T] using abs_le.mp longitudinal
       · have transverse : |(A.symm v₁) j - (A.symm v₂) j| ≤ delta := by
           simpa only [transverse_coordinate v₂ j hj, Real.norm_eq_abs] using
             (PiLp.norm_apply_le
               (A.symm ((v₁ - v₂) - (⟪v₁ - v₂, (omega : Velocity d)⟫_ℝ) •
                 (omega : Velocity d))) j).trans
               ((A.symm.norm_map _).le.trans hv₂.2)
-        simp only [lower, upper, if_neg hj, T]
+        simp only [lower, upper, ite_eq_right hj, T]
         change (A.symm v₁) j - delta ≤ (A.symm v₂) j ∧
           (A.symm v₂) j ≤ (A.symm v₁) j + delta
         obtain ⟨left, right⟩ := abs_le.mp transverse
         constructor <;> linarith
     exact ⟨fun j => (coordinates j).1, fun j => (coordinates j).2⟩
   have principal_length : upper i - lower i = 2 * R := by
-    simp only [upper, lower, if_pos rfl]
+    simp only [upper, lower, ite_eq_left rfl]
     ring
   have transverse_product :
       (∏ j ∈ Finset.univ.erase i, ENNReal.ofReal (upper j - lower j)) =
@@ -112,7 +112,7 @@ theorem volume_perpendicular_velocity_le
         intro j hj
         have different : j ≠ i := (Finset.mem_erase.mp hj).1
         congr 1
-        simp only [upper, lower, if_neg different]
+        simp only [upper, lower, ite_eq_right different]
         ring
       _ = _ := by
         rw [Finset.prod_const, Finset.card_erase_of_mem (Finset.mem_univ i)]

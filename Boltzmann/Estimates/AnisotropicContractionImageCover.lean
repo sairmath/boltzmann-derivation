@@ -125,7 +125,7 @@ theorem exists_anisotropic_unit_box_cover_of_l2_contraction (F G : ℕ)
       3 ^ G * ∏ i, width i := by
     calc
       (∏ i, ((Nat.ceil (width i) : ℝ) + 1)) ≤ ∏ i, 3 * width i := by
-        apply Finset.prod_le_prod
+        apply Finset.prod_le_prod₀
         · intro i _
           positivity
         · intro i _

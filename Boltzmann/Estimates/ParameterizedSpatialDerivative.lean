@@ -70,7 +70,7 @@ theorem measurable_parameterizedSpatialGradient
     {F : Position d × Ω → ℝ} (hF : Measurable F) :
     Measurable (parameterizedSpatialGradient F) := by
   apply (PiLp.continuous_toLp 2 (fun _ : Fin d ↦ ℝ)).measurable.comp
-  exact measurable_pi_lambda _ (fun i ↦
+  exact Measurable.of_eval (fun i ↦
     Measurable.limsup (fun n ↦ measurable_spatialCoordinateDifferenceQuotient hF i n))
 
 /-- A genuine spatial derivative controls the limit of every displayed

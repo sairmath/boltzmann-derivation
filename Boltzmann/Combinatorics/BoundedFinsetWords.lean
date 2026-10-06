@@ -26,7 +26,7 @@ noncomputable section
 /-- Every finite subset of the finite alphabet with at most K members. -/
 abbrev BoundedFinset (α : Type*) (K : ℕ) := {set : Finset α // set.card ≤ K}
 
-private def subsetEnumeration {α : Type*} (set : Finset α) : Fin set.card ≃ set :=
+def subsetEnumeration {α : Type*} (set : Finset α) : Fin set.card ≃ set :=
   (Fintype.equivFinOfCardEq (Fintype.card_coe set)).symm
 
 /-- An actual subset enumeration padded only by None after its last member. -/
@@ -43,7 +43,7 @@ theorem mem_boundedFinsetWord_iff {α : Type*} {K : ℕ} (set : BoundedFinset α
     let position := (subsetEnumeration set.1).symm input
     let index : Fin K := ⟨position.1, position.2.trans_le set.2⟩
     refine ⟨index, ?_⟩
-    rw [boundedFinsetWord, dif_pos position.2]
+    rw [boundedFinsetWord, dite_eq_left position.2]
     exact congrArg (fun item : set.1 => some item.1)
       ((subsetEnumeration set.1).apply_symm_apply input)
   · rintro ⟨index, occurrence⟩

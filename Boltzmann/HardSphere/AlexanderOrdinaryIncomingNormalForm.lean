@@ -79,7 +79,7 @@ theorem configurationCollisionUpdate_comm_of_disjoint {d N : ℕ}
             configurationCollisionUpdate_apply_other _ i j m ω hmi hmj,
             configurationCollisionUpdate_apply_other _ k l m η hmk hml]
 
-private def incomingNormal {d N : ℕ} (ε : ℝ)
+def incomingNormal {d N : ℕ} (ε : ℝ)
     (z : Boltzmann.Configuration d N) (i j : Fin N) : Boltzmann.Velocity d :=
   ε⁻¹ • (Boltzmann.position (z i) - Boltzmann.position (z j))
 
@@ -116,8 +116,8 @@ private theorem ordinaryIncomingContactPair_swap {d N : ℕ} (ε : ℝ)
   unfold ordinaryIncomingContactPair
   rw [contactNormalVelocityScalar_swap z i j]
   by_cases h : contactNormalVelocityScalar z i j < 0
-  · simp only [if_pos h]
-  · simp only [if_neg h, incomingNormal_swap ε z i j, phaseCollisionMap_swap_neg]
+  · simp only [ite_eq_left h]
+  · simp only [ite_eq_right h, incomingNormal_swap ε z i j, phaseCollisionMap_swap_neg]
 
 private theorem ordinaryIncomingContactPair_update_same
     {d N : ℕ} {ε : ℝ} (hε : 0 < ε)
@@ -144,7 +144,7 @@ private theorem ordinaryIncomingContactPair_update_same
         (configurationCollisionUpdate z i j ω) i j < 0 := by
       rw [hflip]
       exact not_lt.mpr (neg_nonneg.mpr hin.le)
-    simp only [ordinaryIncomingContactPair, if_pos hin, if_neg hout, hnormal',
+    simp only [ordinaryIncomingContactPair, ite_eq_left hin, ite_eq_right hout, hnormal',
       configurationCollisionUpdate_apply_first z i j ω hij,
       configurationCollisionUpdate_apply_second z i j ω]
     exact phaseCollisionMap_twice (z i) (z j) ω hcontact.2
@@ -154,7 +154,7 @@ private theorem ordinaryIncomingContactPair_update_same
         (configurationCollisionUpdate z i j ω) i j < 0 := by
       rw [hflip]
       exact neg_neg_of_pos hpos
-    simp only [ordinaryIncomingContactPair, if_pos hin', if_neg hin, hnormal,
+    simp only [ordinaryIncomingContactPair, ite_eq_left hin', ite_eq_right hin, hnormal,
       configurationCollisionUpdate_apply_first z i j ω hij,
       configurationCollisionUpdate_apply_second z i j ω]
 
@@ -167,6 +167,7 @@ private theorem ordinaryIncomingContactPair_update_disjoint {d N : ℕ} (ε : �
   simp only [ordinaryIncomingContactPair, contactNormalVelocityScalar, incomingNormal,
     configurationCollisionUpdate_apply_other z i j k ω hki hkj,
     configurationCollisionUpdate_apply_other z i j l ω hli hlj]
+  congr
 
 private theorem activeContact_iff_of_positions_eq {d N : ℕ} {ε : ℝ}
     {z z' : Boltzmann.Configuration d N}
@@ -299,8 +300,8 @@ theorem alexanderOrdinary_eq_of_eqvGen_of_strictIncoming
   · obtain ⟨j, hactive⟩ := hpartner
     have hactive' := (activeContact_iff_of_positions_eq hpositions i j).1 hactive
     have hpair := hpairs i j hactive
-    simpa only [ordinaryIncomingContactPair, if_pos (hin hactive),
-      if_pos (hin' hactive')] using congrArg Prod.fst hpair
+    simpa only [ordinaryIncomingContactPair, ite_eq_left (hin hactive),
+      ite_eq_left (hin' hactive')] using congrArg Prod.fst hpair
   · exact hinactive i (not_exists.mp hpartner)
 
 /-- The actual quotient projection is injective on the all-strict-incoming
