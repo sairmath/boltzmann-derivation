@@ -70,7 +70,7 @@ theorem volume_selected_prod_image_of_null
   · apply Or.inl
     change (realization.trajectory phases.1 query, phases.2) ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using inBad
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using inBad
   · apply Or.inr
     let certificate := realization.certificate phases.1 exceptional
     obtain ⟨word, _length, admitted, output⟩ :=
@@ -168,7 +168,7 @@ theorem volume_injectedFlow_image_of_null
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 private theorem volume_equiv_image_of_null
     {X Y : Type*} [MeasureSpace X] [MeasureSpace Y]

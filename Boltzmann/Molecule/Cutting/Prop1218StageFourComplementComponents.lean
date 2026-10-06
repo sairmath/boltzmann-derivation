@@ -39,21 +39,21 @@ theorem p1218_stageFour_complement_component_iff
   let outside := if hbond.parentAtom e ∈ A then hbond.childAtom e else hbond.parentAtom e
   have outsideMember : outside ∈ Aᶜ := by
     rcases crossing with forward | backward
-    · simpa only [outside, if_pos forward.1] using forward.2
-    · simpa only [outside, if_neg (Finset.mem_compl.mp backward.1)] using backward.1
+    · simpa only [outside, ite_eq_left forward.1] using forward.2
+    · simpa only [outside, ite_eq_right (Finset.mem_compl.mp backward.1)] using backward.1
   let root := M.atomBondComponent Aᶜ ⟨outside, outsideMember⟩
   let label (q : M.Atom) : M.BondComponent Aᶜ :=
     if member : q ∈ Aᶜ then M.atomBondComponent Aᶜ ⟨q, member⟩ else root
   have boundaryLabel : label (hbond.parentAtom e) = label (hbond.childAtom e) := by
     rcases crossing with forward | backward
     · have parentNot : hbond.parentAtom e ∉ Aᶜ := fun member => (Finset.mem_compl.mp member) forward.1
-      simp only [label, dif_neg parentNot, dif_pos forward.2]
+      simp only [label, dite_eq_right parentNot, dite_eq_left forward.2]
       apply congrArg (M.atomBondComponent Aᶜ)
-      exact Subtype.ext (if_pos forward.1)
+      exact Subtype.ext (ite_eq_left forward.1)
     · have childNot : hbond.childAtom e ∉ Aᶜ := fun member => (Finset.mem_compl.mp member) backward.2
-      simp only [label, dif_pos backward.1, dif_neg childNot]
+      simp only [label, dite_eq_left backward.1, dite_eq_right childNot]
       apply congrArg (M.atomBondComponent Aᶜ)
-      exact Subtype.ext (if_neg (Finset.mem_compl.mp backward.1)).symm
+      exact Subtype.ext (ite_eq_right (Finset.mem_compl.mp backward.1)).symm
   have boundaryOnly (c : M.BondEdge)
       (cross : (hbond.parentAtom c ∈ A ∧ hbond.childAtom c ∈ Aᶜ) ∨
         (hbond.parentAtom c ∈ Aᶜ ∧ hbond.childAtom c ∈ A)) : c = e := by
@@ -68,7 +68,7 @@ theorem p1218_stageFour_complement_component_iff
     obtain ⟨c, rfl, rfl⟩ := (hbond.parent_iff_exists_bondEdge p q).mp parent
     by_cases first : hbond.parentAtom c ∈ Aᶜ
     · by_cases last : hbond.childAtom c ∈ Aᶜ
-      · simp only [label, dif_pos first, dif_pos last]
+      · simp only [label, dite_eq_left first, dite_eq_left last]
         apply (M.bondComponentMk_eq_iff Aᶜ _ _).mpr
         exact Relation.EqvGen.rel _ _ (Or.inl ⟨c.val, hbond.parentVia_endpoints c⟩)
       · have childIn : hbond.childAtom c ∈ A := by simpa only [Finset.mem_compl, not_not] using last
@@ -78,7 +78,7 @@ theorem p1218_stageFour_complement_component_iff
       · have parentIn : hbond.parentAtom c ∈ A := by simpa only [Finset.mem_compl, not_not] using first
         rw [boundaryOnly c (Or.inl ⟨parentIn, last⟩)]
         exact boundaryLabel
-      · simp only [label, dif_neg first, dif_neg last]
+      · simp only [label, dite_eq_right first, dite_eq_right last]
   constructor
   · intro path
     induction path with
@@ -101,6 +101,6 @@ theorem p1218_stageFour_complement_component_iff
     apply (M.bondComponentMk_eq_iff Aᶜ a b).mp
     change M.atomBondComponent Aᶜ a = M.atomBondComponent Aᶜ b
     have same := invariant _ _ path
-    simpa only [label, dif_pos a.property, dif_pos b.property] using same
+    simpa only [label, dite_eq_left a.property, dite_eq_left b.property] using same
 
 end Boltzmann.Molecule.RawIncidence

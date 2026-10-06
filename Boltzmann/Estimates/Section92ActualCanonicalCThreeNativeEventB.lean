@@ -638,7 +638,7 @@ theorem gaussian_inventory_actual_prefix_costB
               (actualPrefixGaussianCostB p output leaf select noTwo Bq gamma alpha Cv M index)
                 headInventory nodeRead.2.2.2.2
         rw [actualPrefixGaussianCostB_succ]
-        simpa only [actualPrefixGaussianStepCostB, dif_pos more, R, exposed, node,
+        simpa only [actualPrefixGaussianStepCostB, dite_eq_left more, R, exposed, node,
           a, b, center, radius] using folded
   exact allPrefixes n guard
 

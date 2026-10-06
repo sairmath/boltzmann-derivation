@@ -443,9 +443,9 @@ theorem fcn_glue_fiber_low {M : RawIncidence} {low high : Finset M.Atom}
   constructor
   · rintro ⟨hmem, hval⟩
     by_cases hlow : c ∈ low
-    · rw [if_pos hlow] at hval
+    · rw [ite_eq_left hlow] at hval
       exact ⟨hlow, hval⟩
-    · rw [if_neg hlow] at hval
+    · rw [ite_eq_right hlow] at hval
       have hhigh : c ∈ high := by
         rcases hmem with hcase | hcase
         · exact absurd hcase hlow
@@ -453,7 +453,7 @@ theorem fcn_glue_fiber_low {M : RawIncidence} {low high : Finset M.Atom}
       have := hpos c hhigh
       omega
   · rintro ⟨hlow, hval⟩
-    exact ⟨Or.inl hlow, by rw [if_pos hlow]; exact hval⟩
+    exact ⟨Or.inl hlow, by rw [ite_eq_left hlow]; exact hval⟩
 
 /-- Above the cut, the recombined index of the printed proof of Lemma 12.7 has
 exactly the shifted fibers of the upper splitting. -/
@@ -468,10 +468,10 @@ theorem fcn_glue_fiber_high {M : RawIncidence} {low high : Finset M.Atom}
   constructor
   · rintro ⟨hmem, hval⟩
     by_cases hlow : c ∈ low
-    · rw [if_pos hlow] at hval
+    · rw [ite_eq_left hlow] at hval
       have := hle c hlow
       omega
-    · rw [if_neg hlow] at hval
+    · rw [ite_eq_right hlow] at hval
       have hhigh : c ∈ high := by
         rcases hmem with hcase | hcase
         · exact absurd hcase hlow
@@ -481,7 +481,7 @@ theorem fcn_glue_fiber_high {M : RawIncidence} {low high : Finset M.Atom}
     have hlow : c ∉ low := fun hmem =>
       (Finset.disjoint_left.mp hdisj hmem) hhigh
     refine ⟨Or.inr hhigh, ?_⟩
-    rw [if_neg hlow, hval]
+    rw [ite_eq_right hlow, hval]
     omega
 
 /-! ## Lemma 12.7: splitting a layer into thin layers -/
@@ -582,17 +582,17 @@ noncomputable def glue (M : RawIncidence)
   index_pos := by
     intro a ha
     by_cases hlow : a ∈ low
-    · rw [if_pos hlow]
+    · rw [ite_eq_left hlow]
       exact slow.index_pos a hlow
-    · rw [if_neg hlow]
+    · rw [ite_eq_right hlow]
       omega
   index_le := by
     intro a ha
     by_cases hlow : a ∈ low
-    · rw [if_pos hlow]
+    · rw [ite_eq_left hlow]
       have := slow.index_le a hlow
       omega
-    · rw [if_neg hlow]
+    · rw [ite_eq_right hlow]
       have hhigh : a ∈ high := by
         rcases Finset.mem_union.mp ha with hcase | hcase
         · exact absurd hcase hlow
@@ -617,7 +617,7 @@ noncomputable def glue (M : RawIncidence)
     intro a ha b hb hparent hlt
     by_cases hlowa : a ∈ low
     · by_cases hlowb : b ∈ low
-      · rw [if_pos hlowa, if_pos hlowb] at hlt
+      · rw [ite_eq_left hlowa, ite_eq_left hlowb] at hlt
         exact slow.no_parent_upward a hlowa b hlowb hparent hlt
       · have hhighb : b ∈ high := by
           rcases Finset.mem_union.mp hb with hcase | hcase
@@ -629,7 +629,7 @@ noncomputable def glue (M : RawIncidence)
         · exact absurd hcase hlowa
         · exact hcase
       by_cases hlowb : b ∈ low
-      · rw [if_pos hlowb, if_neg hlowa] at hlt
+      · rw [ite_eq_left hlowb, ite_eq_right hlowa] at hlt
         have := slow.index_le b hlowb
         have := shigh.index_pos a hhigha
         omega
@@ -637,7 +637,7 @@ noncomputable def glue (M : RawIncidence)
           rcases Finset.mem_union.mp hb with hcase | hcase
           · exact absurd hcase hlowb
           · exact hcase
-        rw [if_neg hlowa, if_neg hlowb] at hlt
+        rw [ite_eq_right hlowa, ite_eq_right hlowb] at hlt
         exact shigh.no_parent_upward a hhigha b hhighb hparent (by omega)
 
 /-- Lemma 12.7's subsets are pairwise disjoint. -/

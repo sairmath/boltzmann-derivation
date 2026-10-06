@@ -52,7 +52,7 @@ theorem q1215_option2_actual_step_decision_balance
         generalCutOutputData_isRegular data wfStep Aᶜ regular true,
         wWhole, wDirection, wFull, wForest, wNoTop, ?_⟩
       have balance := q1215_option2_fixed_remainder_decision_count data wfStep U whole noReverse full forest c
-      simpa only [if_neg (not_not_intro chosen), Nat.add_zero, Nat.zero_add] using balance
+      simpa only [ite_eq_right (not_not_intro chosen), Nat.add_zero, Nat.zero_add] using balance
   | free wfStep U wholeStep c chosen fin T run finish start recorded =>
       let A := data.incidence.componentOfClass U.lower c
       let after := U.afterFreeCut A
@@ -63,7 +63,7 @@ theorem q1215_option2_actual_step_decision_balance
         generalCutOutputData_isRegular data wfStep after.stateᶜ regular false,
         wWhole, wDirection, wFull, wForest, wNoTop, ?_⟩
       have balance := q1215_option2_free_remainder_decision_count data wfStep regular U noReverse full c
-      simpa only [if_pos chosen, Nat.add_comm] using balance
+      simpa only [ite_eq_left chosen, Nat.add_comm] using balance
 
 /-- The accumulated actual trace cost is precisely the decrease of the
 same current free-decision count, with no assumption about final tallies. -/

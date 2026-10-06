@@ -94,11 +94,11 @@ theorem child_source_on_original_parameters {d : ℕ}
   by_cases nativeMember : nativeClocks ∈ definition73RealAssociatedTimeDomain (CB).data.layers tau ∧
       ∀ atom, nativeClocks atom < time
   · have originalMember : clocks ∈ ActualRootClockDomain.rootClockDomain M.data.incidence child 0 time := domain.mp nativeMember
-    rw [if_pos nativeMember, if_pos originalMember]
+    rw [ite_eq_left nativeMember, ite_eq_left originalMember]
     exact congrArg (fun values => ∏ endpoint, input (values endpoint)) bottom
   · have originalMissing : clocks ∉ ActualRootClockDomain.rootClockDomain M.data.incidence child 0 time :=
       fun member => nativeMember (domain.mpr member)
-    rw [if_neg nativeMember, if_neg originalMissing]
+    rw [ite_eq_right nativeMember, ite_eq_right originalMissing]
 
 end
 end Boltzmann.Molecule.Section14DescendantNativeCoordinates

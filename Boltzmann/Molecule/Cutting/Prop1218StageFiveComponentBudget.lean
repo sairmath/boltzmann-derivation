@@ -108,7 +108,7 @@ theorem p1218_stageFive_cycle_component_budget
     have law := p1218_boundary_degree_law path acyclic regular noTwo hbond (U := U)
       forest noReverse bS bNonempty bConnected (qP q hq)
     change M.degreeIn P q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-    rw [if_pos hq] at law
+    rw [ite_eq_left hq] at law
     omega
   have boundarySurvival (q : M.Atom) (hq : q ∈ Q) : q ∈ T ↔ q ∈ F := by
     have survives := p1218_stageFive_singleTrace_survives_iff path dtrace

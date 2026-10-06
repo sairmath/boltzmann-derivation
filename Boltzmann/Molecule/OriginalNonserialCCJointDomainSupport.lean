@@ -187,7 +187,7 @@ theorem exists_positive_scale_raw_branch_mem_separatedDomain
         else inner ℝ (n0 : Velocity d) (shared - initial.2) ≤ 0) ∧
       (if choice.2 then 0 < inner ℝ (n0 : Velocity d) (terminalVelocity - shared)
         else inner ℝ (n0 : Velocity d) (terminalVelocity - shared) ≤ 0) := by
-    simpa only [branch, rawHemisphereBranch, Set.mem_setOf_eq, firstRaw, lastRaw]
+    simpa only [branch, rawHemisphereBranch, Set.mem_ofPred_eq, firstRaw, lastRaw]
       using member
   change timeG - timeF ≠ 0 ∧
     |epsilon / (timeG - timeF)| * (16 / gamma + 16 / gamma) ≤ delta ∧

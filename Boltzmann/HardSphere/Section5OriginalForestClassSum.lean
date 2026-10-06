@@ -83,7 +83,7 @@ theorem ae_originalForestCreatedClassWeight_unique :
   by_contra nonzero
   have member : originalForestCreatedClassHasTrace base.1 forest other := by
     by_contra absent
-    exact nonzero (if_neg absent)
+    exact nonzero (ite_eq_right absent)
   obtain ⟨otherTarget, rfl⟩ := member
   have sourceNonzero : physicalSourceWeight hd positive two tau.1
       ⟨base.1, forest, otherTarget⟩ initial ≠ 0 := by

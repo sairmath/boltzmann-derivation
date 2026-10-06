@@ -163,13 +163,13 @@ def definition814SelectedAnchorParents (r n : ℕ) : Fin (n + 1) :=
 theorem definition814SelectedAnchorParents_of_selected {r n : ℕ}
     (selected : n < r) :
     definition814SelectedAnchorParents r n = Fin.last n := by
-  simp only [definition814SelectedAnchorParents, if_pos selected]
+  simp only [definition814SelectedAnchorParents, ite_eq_left selected]
 
 /-- Each unselected coordinate reads the same highest-selected anchor. -/
 theorem definition814SelectedAnchorParents_of_unselected {r n : ℕ}
     (unselected : r ≤ n) :
     definition814SelectedAnchorParents r n = 0 := by
-  simp only [definition814SelectedAnchorParents, if_neg (Nat.not_lt.mpr unselected)]
+  simp only [definition814SelectedAnchorParents, ite_eq_right (Nat.not_lt.mpr unselected)]
 
 /-- The independent selected-chain plus anchor-star fibre, on the ordered
 selected-first carrier. There are `r + 1` selected and `u` unselected phases. -/

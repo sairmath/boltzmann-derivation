@@ -800,7 +800,7 @@ theorem ee_depth_of_mem (M : RawIncidence) {D : Finset M.Atom} {a : M.Atom}
     (h : a ∈ D) :
     M.eeDepth D a = (M.bondSimpleGraph D).dist ⟨a, h⟩
       (M.atomComponentRepresentative D ⟨a, h⟩) :=
-  dif_pos h
+  dite_eq_left h
 
 /-- The component count of Definition 3.13 as a cardinality of the component
 type, for any `Fintype` instance on it. -/

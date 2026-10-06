@@ -171,11 +171,11 @@ private theorem ae_geometricUnsignedOperator_le_physicalFiber
         exact avoids ⟨initial, ⟨fails, supported⟩, atOutput⟩
       obtain ⟨endpoint, inPhysical⟩ := agrees supported
       have secondOutput : second initial = output := endpoint.symm.trans atOutput
-      simp only [indicator_apply, mem_setOf_eq, if_pos atOutput, if_pos secondOutput,
-        if_pos supported, if_pos inPhysical]
+      simp only [indicator_apply, mem_ofPred_eq, ite_eq_left atOutput, ite_eq_left secondOutput,
+        ite_eq_left supported, ite_eq_left inPhysical]
       exact le_rfl
-    · simp only [indicator_apply, mem_setOf_eq, if_neg atOutput, zero_le]
-  · simp only [indicator_apply, if_neg supported, ite_self, zero_le]
+    · simp only [indicator_apply, mem_ofPred_eq, ite_eq_right atOutput, zero_le]
+  · simp only [indicator_apply, ite_eq_right supported, ite_self, zero_le]
 
 private def reindexedFiberEquiv {X Y : Type*} (chart : X ≃ Y)
     (flow : Y → Y) (output : X) :

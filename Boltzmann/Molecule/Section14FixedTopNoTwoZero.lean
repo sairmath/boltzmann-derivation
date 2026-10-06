@@ -198,7 +198,7 @@ theorem section14TopFixedKernel_inputQ_lintegral_eq_zero_of_not_noTwo {d : ℕ} 
           ((M.section14RootBoundary_timeDomain_iff uniqueRoot connected hasAtom tau state.2).mpr member)
       have value : M.data.section14InputQ tau g state = 0 := by
         unfold MoleculeData.section14InputQ
-        exact if_neg outside
+        exact ite_eq_right outside
       rw [value, abs_zero, ENNReal.ofReal_zero]
   rw [supported, lintegral_indicator measurableE, Measure.restrict_eq_zero.mpr zero,
     lintegral_zero_measure]

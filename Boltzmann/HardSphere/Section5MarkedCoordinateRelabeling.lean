@@ -85,8 +85,8 @@ theorem sourceInput_relabel {d : ℕ} (fA : PhasePoint d → ℝ)
     apply Fintype.prod_congr
     intro line
     by_cases selected : M.labels line ∈ oldPrevious
-    · exact (if_pos ((membership line).mpr selected)).trans (if_pos selected).symm
-    · exact (if_neg (fun chosen => selected ((membership line).mp chosen))).trans (if_neg selected).symm
+    · exact (ite_eq_left ((membership line).mpr selected)).trans (ite_eq_left selected).symm
+    · exact (ite_eq_right (fun chosen => selected ((membership line).mp chosen))).trans (ite_eq_right selected).symm
   have joint : previousConfiguration M names oldPrevious newPrevious oldIncluded newIncluded sameLines
       (fun label => phases (((names.linesLabeledByEquiv newPrevious newIncluded).symm label).1.val)) =
       fun label => phases (((M.labels.linesLabeledByEquiv oldPrevious oldIncluded).symm label).1.val) := by

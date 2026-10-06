@@ -49,10 +49,10 @@ theorem measurableSet_definition73HistoryWordOpenGap_joint {M : RawIncidence} {d
       definition73HistoryWordOpenGap enabled past epsilon state.1.1 state.1.2 state.2} := by
   let State := (ℝ × ℝ) × Definition73LinePhaseConfiguration d M
   unfold definition73HistoryWordOpenGap
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro first
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro second
   let pair : State → PhasePoint d × PhasePoint d := fun state => (state.2 first, state.2 second)

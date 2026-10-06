@@ -78,7 +78,7 @@ theorem section15Maintr_native_prefix_time_cover
       reader hReader atom z
     have impossible : (1 : ℝ) = 0 := by
       have equality := currentTime.symm.trans (times z)
-      simpa only [z, original, if_neg different, if_pos rfl, id_eq, ite_true] using equality
+      simpa only [z, original, ite_eq_right different, ite_eq_left rfl, id_eq, ite_true] using equality
     norm_num at impossible
 
 variable (data : MoleculeData) (wf : data.WellFormed) (allC : data.IsCMolecule)

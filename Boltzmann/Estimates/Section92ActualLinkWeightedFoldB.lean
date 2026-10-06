@@ -499,7 +499,7 @@ theorem assignedLinkWeightB_of_all_before (A : Finset ι) (node : ι → ℕ)
 theorem assignedLinkWeightB_le_one (A : Finset ι) (node : ι → ℕ) (factor : ι → X → ℝ≥0∞)
     (factorOne : ∀ l x, factor l x ≤ 1) (n : ℕ) (x : X) :
     assignedLinkWeightB A node factor n x ≤ 1 :=
-  Finset.prod_le_one' fun l _ => factorOne l x
+  Finset.prod_le_one fun l _ => factorOne l x
 
 theorem measurable_assignedLinkWeightB [MeasurableSpace X] (A : Finset ι) (node : ι → ℕ)
     (factor : ι → X → ℝ≥0∞) (measurableFactor : ∀ l, Measurable (factor l)) (n : ℕ) :
@@ -1017,7 +1017,7 @@ theorem actual_prefix_weighted_default_transferB
       (by omega) p.epsilon gamma p.epsilon_positive gammaPositive _ measurableW measurableHead
         regular a b clock center radius boxed (|Real.log p.epsilon| ^ Cv) capped M
           thirtyThreeBMass C headInventory readback
-  simpa only [actualPrefixGaussianStepCostB, dif_pos more, R, a, b, center, radius] using folded
+  simpa only [actualPrefixGaussianStepCostB, dite_eq_left more, R, a, b, center, radius] using folded
 
 /-! ## The initial-link split at a kept node -/
 

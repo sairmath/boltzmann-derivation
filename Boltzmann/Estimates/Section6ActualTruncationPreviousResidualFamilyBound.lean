@@ -88,7 +88,7 @@ theorem actualPreviousResidualLayerMass_le_orbitCoefficient_mul_familyMax
   · simp [actualFullTruncationPreviousResidualLayerMass,
       actualPreviousResidualOrbitCoefficient, initial]
   · simp only [actualFullTruncationPreviousResidualLayerMass,
-      actualPreviousResidualOrbitCoefficient, if_neg initial]
+      actualPreviousResidualOrbitCoefficient, ite_eq_right initial]
     have each (fiber : actualSourceTopClass d parameters.epsilon parameters.tau
         (parameters.fParameters (nextLayer parameters prior)) s) :
         (∫ current : Configuration d

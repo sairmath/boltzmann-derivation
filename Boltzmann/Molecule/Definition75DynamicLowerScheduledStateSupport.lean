@@ -222,10 +222,10 @@ theorem measurableSet_definition75DynamicLowerScheduledFixedStatePrefixSet
   apply MeasurableSet.iInter
   intro index
   by_cases hindex : index.1 < count.1
-  · rw [if_pos hindex]
+  · rw [ite_eq_left hindex]
     exact measurableSet_definition75DynamicLowerScheduledFixedStateIndexSet
       schedule layers tau tMin zFixed index
-  · rw [if_neg hindex]
+  · rw [ite_eq_right hindex]
     exact MeasurableSet.univ
 
 /-! ## Exact noninterference under the current mutation -/

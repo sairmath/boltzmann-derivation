@@ -155,12 +155,12 @@ theorem graph_unit_eq_free_box_mul {d : ℕ}
           (∀ edge : data.incidence.Edge, ‖(state.1 edge).2‖ ≤ L)
       · have box := freeReader_mem_originalPositionBox data wf cut full ctx lowest alpha
           presentations state onGraph.1 inRadius.2 inUnit.2.1 L hL inUnit.2.2
-        simp only [unitTest, if_pos onGraph, Set.indicator_of_mem inRadius,
-          if_pos inUnit, Set.indicator_of_mem box, mul_one]
-      · simp only [unitTest, if_pos onGraph, Set.indicator_of_mem inRadius,
-          if_neg inUnit, mul_zero]
-    · simp only [unitTest, if_pos onGraph, Set.indicator_of_notMem inRadius, mul_zero]
-  · simp only [unitTest, if_neg onGraph, mul_zero]
+        simp only [unitTest, ite_eq_left onGraph, Set.indicator_of_mem inRadius,
+          ite_eq_left inUnit, Set.indicator_of_mem box, mul_one]
+      · simp only [unitTest, ite_eq_left onGraph, Set.indicator_of_mem inRadius,
+          ite_eq_right inUnit, mul_zero]
+    · simp only [unitTest, ite_eq_left onGraph, Set.indicator_of_notMem inRadius, mul_zero]
+  · simp only [unitTest, ite_eq_right onGraph, mul_zero]
 
 end
 

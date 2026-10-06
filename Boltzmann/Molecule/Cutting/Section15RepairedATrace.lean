@@ -138,7 +138,7 @@ theorem section15CombinedCell_repair_original_trace (source : MoleculeData)
           fun _ output member => (good.elementary_noFour output member).1, ?_,
           fun _ => good.no_exceptional, nextCover⟩
         have sourceNoFour := (M.section15MaintrCore_shapes_noFour (Or.inr (Or.inr shape.1))).2
-        rw [if_neg sourceNoFour, section15RepairedFourCount]
+        rw [ite_eq_right sourceNoFour, section15RepairedFourCount]
         have empty : ((current.toyCutMacroExecutionReaders wf
             (M.toyCutStateSelection S stateMap A) (cuts.map (M.toyCutStateSelection S stateMap))
             M d reader.read).1.filter fun output => decide
@@ -170,10 +170,10 @@ theorem section15CombinedCell_repair_original_trace (source : MoleculeData)
           by_cases four : M.PieceIsFour S A
           · have actualFour := shapes.2.1.mpr four
             simp only [first, List.filter_cons, List.filter_nil, decide_eq_true actualFour,
-              if_true, List.length_cons, List.length_nil, if_pos four]
+              ite_true, List.length_cons, List.length_nil, ite_eq_left four]
           · have actualNoFour := mt shapes.2.1.mp four
             simp only [first, List.filter_cons, List.filter_nil, decide_eq_false actualNoFour,
-              Bool.false_eq_true, if_false, List.length_nil, if_neg four]
+              Bool.false_eq_true, ite_false, List.length_nil, ite_eq_right four]
         · intro excluded output member
           have equal := List.mem_singleton.mp member
           subst output

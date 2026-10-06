@@ -227,7 +227,7 @@ theorem unpaid_speed_after_unselected_le (selection : Finset data.incidence.Atom
       exact congrArg (fun r : ℝ => 1 + r)
         (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
           data wf selection dimension epsilon parent regular atom)
-    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le₀ subset
       (fun _ _ => zero_le_one.trans (atomSpeed_one wf dimension parent _))
       (fun _ _ _ => atomSpeed_one wf dimension parent _)
 
@@ -1352,7 +1352,7 @@ theorem actual_node_gaussian_inventory_at_costB
           center radius (by simpa only [liftEq] using boxed) C headInventory
     have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G _ bound
-    simpa only [nodeGaussianCostB, dif_pos certificate, selection, step] using transported
+    simpa only [nodeGaussianCostB, dite_eq_left certificate, selection, step] using transported
   · rcases thirtyThreeB with
       ⟨notKept, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
     let selection := Classical.choose certificate
@@ -1374,7 +1374,7 @@ theorem actual_node_gaussian_inventory_at_costB
           (ENNReal.ofReal M) ENNReal.ofReal_ne_top mass C headInventory
     have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G _ bound
-    simpa only [nodeGaussianCostB, dif_neg notKept, if_pos certificate] using transported
+    simpa only [nodeGaussianCostB, dite_eq_right notKept, ite_eq_left certificate] using transported
   · rcases selectedO with
       ⟨notKept, notThirtyThreeB, certificate, nodeEq, next', head', nextRead, headRead,
         afterRead⟩
@@ -1396,7 +1396,7 @@ theorem actual_node_gaussian_inventory_at_costB
       gamma gammaPositive.le G (by simpa only [liftEq] using supported) C headInventory
     have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G C bound
-    simpa only [nodeGaussianCostB, dif_neg notKept, if_neg notThirtyThreeB, one_mul]
+    simpa only [nodeGaussianCostB, dite_eq_right notKept, ite_eq_right notThirtyThreeB, one_mul]
       using transported
   · rcases selectedC with
       ⟨notKept, notThirtyThreeB, notSelectedO, certificate, nodeEq, next', head', nextRead,
@@ -1420,7 +1420,7 @@ theorem actual_node_gaussian_inventory_at_costB
       gamma gammaPositive.le G (by simpa only [liftEq] using supported) C headInventory
     have transported := gaussian_inventory_at_transportB remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G C bound
-    simpa only [nodeGaussianCostB, dif_neg notKept, if_neg notThirtyThreeB, one_mul]
+    simpa only [nodeGaussianCostB, dite_eq_right notKept, ite_eq_right notThirtyThreeB, one_mul]
       using transported
 
 end Dispatch

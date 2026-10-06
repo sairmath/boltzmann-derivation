@@ -41,7 +41,7 @@ theorem moleculeLineConfigurationOfRootNonroot_apply_root {d : ℕ}
     (nonroots : MoleculeNonrootConfiguration d data)
     (line : RootLine data.layers) :
     moleculeLineConfigurationOfRootNonroot data roots nonroots line.1 = roots line := by
-  simp only [moleculeLineConfigurationOfRootNonroot, dif_pos line.2]
+  simp only [moleculeLineConfigurationOfRootNonroot, dite_eq_left line.2]
 
 /-- The raw assembly reads the supplied nonroot phase at an actual nonroot. -/
 theorem moleculeLineConfigurationOfRootNonroot_apply_nonroot {d : ℕ}
@@ -50,7 +50,7 @@ theorem moleculeLineConfigurationOfRootNonroot_apply_nonroot {d : ℕ}
     (line : NonrootLine data.layers) :
     moleculeLineConfigurationOfRootNonroot data roots nonroots line.1 =
       nonroots line := by
-  simp only [moleculeLineConfigurationOfRootNonroot, dif_neg line.2]
+  simp only [moleculeLineConfigurationOfRootNonroot, dite_eq_right line.2]
 
 /-- The normalized assembly has exactly this raw representation through
 the supplied labeling's inverse, not through an assumed label identity. -/
@@ -115,7 +115,7 @@ theorem definition514_rootNonrootAssembly_commutes (d : ℕ)
         exact (definition514RootLineEquivResidualAndNormalizedSingleComponents_symm_val
           M Hprev (Sum.inl ⟨line, h⟩)).symm
       simp only [moleculeLineConfigurationOfRootNonroot,
-        dif_pos h, dif_pos hsource]
+        dite_eq_left h, dite_eq_left hsource]
       rw [hline, definition514RootConfigurationMeasurableEquiv_apply_inverseRootLine]
       rfl
     · have hsource := fun hx => h
@@ -129,7 +129,7 @@ theorem definition514_rootNonrootAssembly_commutes (d : ℕ)
         exact (definition514NonrootLineEquivResidualAndSingleComponents_symm_val
           M Hprev (Sum.inl ⟨line, h⟩)).symm
       simp only [moleculeLineConfigurationOfRootNonroot,
-        dif_neg h, dif_neg hsource]
+        dite_eq_right h, dite_eq_right hsource]
       rw [hline,
         definition514NormalizedComponentNonrootConfigurationMeasurableEquiv_apply_inverseNonrootLine]
       rfl
@@ -147,7 +147,7 @@ theorem definition514_rootNonrootAssembly_commutes (d : ℕ)
         exact (definition514RootLineEquivResidualAndNormalizedSingleComponents_symm_val
           M Hprev (Sum.inr ⟨root, ⟨line, h⟩⟩)).symm
       simp only [moleculeLineConfigurationOfRootNonroot,
-        dif_pos h, dif_pos hsource]
+        dite_eq_left h, dite_eq_left hsource]
       rw [hline, definition514RootConfigurationMeasurableEquiv_apply_inverseRootLine]
       rfl
     · have hsource := fun hx => h
@@ -161,7 +161,7 @@ theorem definition514_rootNonrootAssembly_commutes (d : ℕ)
         exact (definition514NonrootLineEquivResidualAndSingleComponents_symm_val
           M Hprev (Sum.inr ⟨root, ⟨line, h⟩⟩)).symm
       simp only [moleculeLineConfigurationOfRootNonroot,
-        dif_neg h, dif_neg hsource]
+        dite_eq_right h, dite_eq_right hsource]
       rw [hline,
         definition514NormalizedComponentNonrootConfigurationMeasurableEquiv_apply_inverseNonrootLine]
       rfl

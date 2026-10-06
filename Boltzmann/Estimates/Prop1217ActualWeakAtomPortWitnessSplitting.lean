@@ -136,7 +136,7 @@ private theorem splitting_measurable {M : RawIncidence} {d : ℕ} (D : M.Splitti
         q1217FiniteWitnessCode (weakAtomPortWitnessValid D atom) state =
           ((Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).symm code) atom} := by
     ext state
-    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_iInter, Set.mem_ofPred_eq]
     change Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M) (witnessProfile D state) = code ↔ _
     rw [(Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).apply_eq_iff_eq_symm_apply]
     exact funext_iff
@@ -180,7 +180,7 @@ private theorem splitting_numCases_le (M : RawIncidence)
   rw [Fintype.card_pi]
   calc
     _ ≤ ∏ _atom : M.Atom, (7 : ℕ) := by
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro atom _member
       rw [Fintype.card_fin, Fintype.card_option]
       exact Nat.add_le_add_right (q1217_actual_weak_atom_port_witness_card M path acyclic top bottom atom) 1

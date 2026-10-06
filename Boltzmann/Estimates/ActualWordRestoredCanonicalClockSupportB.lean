@@ -103,7 +103,7 @@ theorem restored_masked_payload_actual_clock_supportB
     by_contra outside
     apply supported.1
     unfold QualifiedSourceInput.originalPlusQ
-    rw [if_neg outside, mul_zero]
+    rw [ite_eq_right outside, mul_zero]
   have chartRead : chart z = original := chart.apply_symm_apply original
   have originalRegular : ∀ atom, original ∈
       (input.presentations atom).definition73RegularContactStateSet epsilon := by

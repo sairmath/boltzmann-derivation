@@ -263,7 +263,7 @@ theorem lintegral_retainedFixedTopKernel_normalized_angular
             owners.1 output.2.1) owners.2 output.2.2),
           ((fixed first, second), output.1)))
   have htop : Measurable top := (topSplit hpath).symm.measurable.comp
-    (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id))
+    (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id))
   have hlines : Measurable (fun pair : PhasePoint d × (ℝ × (PhasePoint d × PhasePoint d)) =>
       Function.update (Function.update (top pair.1)
         owners.1 pair.2.2.1) owners.2 pair.2.2.2) := by fun_prop

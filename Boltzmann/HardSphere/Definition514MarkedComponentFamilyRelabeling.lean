@@ -1031,8 +1031,8 @@ theorem canonicalSingleClassAtRootLabel_natural
         label ∈ definition514CanonicalSingleRootLabelSet target := by
       rw [← hsets]
       exact hsource
-    simp only [canonicalSingleClassAtRootLabel, dif_pos hsource,
-      dif_pos htarget, Option.some.injEq]
+    simp only [canonicalSingleClassAtRootLabel, dite_eq_left hsource,
+      dite_eq_left htarget, Option.some.injEq]
     have hlabelEq :
         iso.singleRootLabelEquiv
             (⟨label, hsource⟩ : {label : ℕ //

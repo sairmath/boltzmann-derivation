@@ -36,7 +36,7 @@ private theorem freePiece_goodness (M : RawIncidence) (hpath : M.LinePathWellFor
   have hform : ∀ e : R.Edge, F.edgeForm e = R.edgeForm e := by
     intro e
     change _ = if M.SegmentIntact Finset.univ _ then _ else _
-    rw [if_pos (M.segmentIntact_univ _)]
+    rw [ite_eq_left (M.segmentIntact_univ _)]
   have ht := RawIncidence.toyReline_goodThirtyThree
     (M := R) (N := F) (Equiv.refl _) (Equiv.refl _) (Function.Embedding.refl _)
     (M.toyRefinementPiece_isCMolecule hC Finset.univ A) (M.toyFreePiece_isCMolecule hC A)

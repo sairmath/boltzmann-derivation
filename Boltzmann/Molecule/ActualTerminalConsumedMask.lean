@@ -308,7 +308,7 @@ theorem ae_familyMeasure_diagonal :
   have measurableDiagonal : MeasurableSet
       {phases : ClassPhases tree d |
         ∀ edgeClass left right, phases edgeClass left = phases edgeClass right} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun left =>
       MeasurableSet.iInter fun right => measurableSet_eq_fun
         ((measurable_pi_apply left).comp (measurable_pi_apply edgeClass))

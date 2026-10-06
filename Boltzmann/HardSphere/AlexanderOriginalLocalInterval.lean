@@ -178,7 +178,7 @@ theorem isOpen_originalZeroCollisionRealWindowDomain
   have carrier : originalZeroCollisionRealWindowDomain d N ε a b =
       ⋂ i : Fin N, ⋂ j : Fin N, ⋂ (_distinct : i ≠ j), (bad i j)ᶜ := by
     ext Z
-    simp only [originalZeroCollisionRealWindowDomain, Set.mem_setOf_eq,
+    simp only [originalZeroCollisionRealWindowDomain, Set.mem_ofPred_eq,
       Set.mem_iInter, Set.mem_compl_iff, bad, not_exists, not_le]
     constructor
     · intro separated i j distinct t

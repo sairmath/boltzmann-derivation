@@ -219,9 +219,9 @@ private theorem bottom_envelope_le
           D * ENNReal.ofReal (Real.exp (-gamma * ‖v₂‖ ^ 2)) else 0 := by
     rw [envelope_read]
     by_cases member : time ∈ Set.Ioo a b
-    · simp only [if_pos member]
+    · simp only [ite_eq_left member]
       exact flux_div_bound z₁.2 v₂ omega D _
-    · simp only [if_neg member, mul_zero]
+    · simp only [ite_eq_right member, mul_zero]
       exact le_rfl
   rw [ActualOneFixedBottomAngular.lintegral_retainedFixedBottomKernel_normalized_angular
     hd schedule hpath presentations one bottom_shape fixed_shape he fixed
@@ -235,8 +235,8 @@ private theorem bottom_envelope_le
     lintegral_mono fun v₂ => by
       have bound := pointwise time omega v₂
       by_cases member : time ∈ Set.Ioo a b
-      · simpa only [if_pos member] using bound
-      · simpa only [if_neg member] using bound
+      · simpa only [ite_eq_left member] using bound
+      · simpa only [ite_eq_right member] using bound
 
 private theorem top_envelope_le
     {M : RawIncidence} {d : ℕ} (hd : 0 < d)
@@ -351,11 +351,11 @@ private theorem top_envelope_le
       rfl
     by_cases member : time ∈ window
     · have actualMember := timeMember.mpr member
-      simp only [sideEnvelope, if_pos actualMember, if_pos member, sideEdge]
+      simp only [sideEnvelope, ite_eq_left actualMember, ite_eq_left member, sideEdge]
       rw [pair_norm, second_read, phase_norm]
     · have actualOutside : (input time omega velocity).2 atom ∉ Set.Ioo a b :=
         fun actualMember => member (timeMember.mp actualMember)
-      simp only [sideEnvelope, if_neg actualOutside, if_neg member]
+      simp only [sideEnvelope, ite_eq_right actualOutside, ite_eq_right member]
   have pointwise (time : ℝ) (omega : HardSphere.CollisionNormal d) (velocity : Velocity d) :
       ENNReal.ofReal (-min (⟪anchor.2 - velocity, (omega : Velocity d)⟫_ℝ) 0) *
         sideEnvelope atom presentation .top gamma a b D (input time omega velocity) ≤
@@ -363,9 +363,9 @@ private theorem top_envelope_le
           D * ENNReal.ofReal (Real.exp (-gamma * ‖velocity‖ ^ 2)) else 0 := by
     rw [envelope_read]
     by_cases member : time ∈ window
-    · simp only [if_pos member]
+    · simp only [ite_eq_left member]
       exact flux_div_bound anchor.2 velocity omega D _
-    · simp only [if_neg member, mul_zero]
+    · simp only [ite_eq_right member, mul_zero]
       exact le_rfl
   rw [ActualOneFixedTopAngular.lintegral_retainedFixedTopKernel_normalized_angular
     hd schedule hpath presentations one top_shape fixed_shape he fixed
@@ -599,7 +599,7 @@ theorem normal_three_gaussian_inventory_step
         epsilon gamma positive C (U (R child)) free child reads.1 reads.2.1 reads.2.2
         contacts (previous (R child))
       have clock := clocks child zero atom
-      simp only [W, sideEnvelope, if_pos clock]
+      simp only [W, sideEnvelope, ite_eq_left clock]
       exact pointwise.1
   have tailPositive : 0 < nativeUnpaidSpeed next d free :=
     zero_lt_one.trans_le (native_unpaid_speed_one next d free)

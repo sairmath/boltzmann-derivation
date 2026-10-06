@@ -103,8 +103,8 @@ private theorem caseB_rank_credit
     apply Finset.sum_le_sum
     intro cluster _
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed one cluster
-    · simpa only [if_pos live, mul_one] using caps cluster
-    · rw [if_neg live, mul_zero]
+    · simpa only [ite_eq_left live, mul_one] using caps cluster
+    · rw [ite_eq_right live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed one cluster
       omega
   exact_mod_cast bound
@@ -137,9 +137,9 @@ private theorem caseB_upper_rank
       intro layer
       simp only [caseB_layer_equiv, Equiv.coe_fn_mk, AtomLayer.val_cast]
       by_cases above : one.val < layer.val
-      · simp only [if_pos above]
+      · simp only [ite_eq_left above]
         exact (q1213_actual_prefix_layer_recollisions_eq M N trace layer (forests layer)).symm
-      · simp only [if_neg above]
+      · simp only [ite_eq_right above]
     _ = _ := by simp only [Finset.sum_filter]
 
 /-- The original upper ranks are at most `L C6⁻¹ R_{ℓ1}`. -/

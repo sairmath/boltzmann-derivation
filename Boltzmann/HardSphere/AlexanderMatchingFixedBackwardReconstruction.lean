@@ -102,7 +102,7 @@ theorem matchingRealCandidate_mem_reversed_matchingRawBranchDomain
     ⟨ne_of_gt reversedDomain.1, ne_of_gt reversedDomain.2.1⟩
   change reverseConfigurationVelocities Y ∈
     oneCollisionRawDomain ε (M.left e) (M.right e)
-  simpa only [oneCollisionRawDomain, mem_setOf_eq,
+  simpa only [oneCollisionRawDomain, mem_ofPred_eq,
     oneCollisionRelativePosition, oneCollisionRelativeVelocity,
     reverseConfigurationVelocities, first, second] using reversedRaw
 
@@ -126,7 +126,7 @@ theorem matchingFixedBackwardBranch_matchingRealCandidate
     by_cases after : oneCollisionTime ε (M.left e) (M.right e) Z < t.1
     · have reflected : matchingRootSideMask ε M Z t.1 e = true :=
         decide_eq_true after
-      rw [if_pos reflected]
+      rw [ite_eq_left reflected]
       have originalDomain := member.2.2.1 e
       have shortDomain : Z ∈ oneCollisionDomain ε t.1 (M.left e) (M.right e) :=
         ⟨originalDomain.1, originalDomain.2.1, originalDomain.2.2.1, after⟩
@@ -145,7 +145,7 @@ theorem matchingFixedBackwardBranch_matchingRealCandidate
     · have notReflected : matchingRootSideMask ε M Z t.1 e ≠ true := by
         intro reflected
         exact after (of_decide_eq_true reflected)
-      rw [if_neg notReflected]
+      rw [ite_eq_right notReflected]
       have actual : Y k = freeTransport t.1 (Z k) := by
         change matchingRealCandidate ε M Z t.1 k = _
         rw [matchingRealCandidate_apply_of_contains ε M Z t.1 e k contains,

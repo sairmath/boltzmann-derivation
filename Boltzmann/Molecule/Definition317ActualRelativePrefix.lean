@@ -170,11 +170,11 @@ private theorem clipped_time {data : MoleculeData} (atom : data.incidence.Atom)
       Icc (((min ell k - 1 : ℕ) : ℝ≥0) * tau) (((min ell k : ℕ) : ℝ≥0) * tau)
     else Icc (((ell - 1 : ℕ) : ℝ≥0) * tau) query)
   by_cases early : min ell k < ell
-  · rw [if_pos early]
+  · rw [ite_eq_left early]
     have unclipped : min ell k = k := by omega
     rw [unclipped, prev]
     exact window
-  · rw [if_neg early]
+  · rw [ite_eq_right early]
     have lowerIndex : ell - 1 ≤ k - 1 := by omega
     have lower : (((ell - 1 : ℕ) : ℝ≥0) * tau) ≤ (((k - 1 : ℕ) : ℝ≥0) * tau) :=
       mul_le_mul_of_nonneg_right (by exact_mod_cast lowerIndex) (show 0 ≤ tau from bot_le)

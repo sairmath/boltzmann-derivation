@@ -101,13 +101,13 @@ theorem ae_actualRetainedOperators_eq_on_fibers :
       filter_upwards [ae_retainedActualPenroseOperator_physical iso hd positive tau firstRegular secondRegular,
         ae_retainedUnsignedOperator_physical iso hd positive tau] with output signed unsigned
       intro _ density
-      simpa only [actualRetainedRegularOperator, actualRetainedUnsignedOperator, dif_pos firstRegular,
-        dif_pos secondRegular] using And.intro (signed density) (unsigned density)
+      simpa only [actualRetainedRegularOperator, actualRetainedUnsignedOperator, dite_eq_left firstRegular,
+        dite_eq_left secondRegular] using And.intro (signed density) (unsigned density)
     · have secondRegular : ¬ actualRealizedPairIsRegular two second := mt regulars.mpr firstRegular
       filter_upwards [ae_retainedUnsignedOperator_physical iso hd positive tau] with output unsigned
       intro _ density
-      simpa only [actualRetainedRegularOperator, actualRetainedUnsignedOperator, dif_neg firstRegular,
-        dif_neg secondRegular, true_and] using unsigned density
+      simpa only [actualRetainedRegularOperator, actualRetainedUnsignedOperator, dite_eq_right firstRegular,
+        dite_eq_right secondRegular, true_and] using unsigned density
   · exact Filter.Eventually.of_forall (fun _ impossible => (same impossible).elim)
 
 end

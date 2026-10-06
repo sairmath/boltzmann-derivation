@@ -1015,9 +1015,9 @@ theorem proposition129_cyclicComponentNumber_le_recollisionNumber
       rw [M.recollisionNumber_eq_card_excess hbond _] at hpos
       unfold bondNumberWithin at hpos
       rw [hone c] at hpos
-      rw [if_pos hcyc]
+      rw [ite_eq_left hcyc]
       omega
-    · rw [if_neg hcyc]
+    · rw [ite_eq_right hcyc]
       omega
   have hsum := Finset.sum_le_sum (fun c (_ : c ∈ Finset.univ) => hpoint c)
   rw [Finset.sum_add_distrib, Finset.sum_add_distrib, ← hcardA, ← hcardB,

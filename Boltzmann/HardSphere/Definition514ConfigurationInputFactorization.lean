@@ -188,7 +188,7 @@ theorem definition514_configurationLabelProduct_outsidePrevious_eq_normalized
       intro root
       apply Fintype.prod_congr
       intro line
-      rw [if_neg (definition514SingleComponent_label_not_mem_previous
+      rw [ite_eq_right (definition514SingleComponent_label_not_mem_previous
         M Hprev root line)]
       exact congrArg (fun label => factor label (z.2 root line))
         ((Equiv.swap (M.1.labels root.1) 1).symm_apply_apply

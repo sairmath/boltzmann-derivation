@@ -35,7 +35,7 @@ theorem prescribedLayerTimeWindow_eq_associated_at_grid
   rw [associatedLayerTimeWindow_eq_layerTimeWindow_of_ellLo_eq_one firstLayer,
     associatedTransportTime_eq_reductionHorizon_of_ellLo_eq_one firstLayer]
   by_cases earlier : layer.1 < data.layers.bounds.ellHi
-  · simp only [prescribedLayerTimeWindow, earlier, if_pos]
+  · simp only [prescribedLayerTimeWindow, earlier, ite_eq_left]
   · have last : layer.1 = data.layers.bounds.ellHi :=
       le_antisymm layer.le_upper (le_of_not_gt earlier)
     simp only [prescribedLayerTimeWindow, layerTimeWindow, reductionHorizon,

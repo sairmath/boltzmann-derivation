@@ -50,7 +50,7 @@ noncomputable def q1213ActualAscentContext (data : MoleculeData) (R : data.layer
       (Nat.zero_le _) ?_
     intro lowest
     rw [value] at lowest
-    rw [pabFloorIndex, if_pos lowest] at floor
+    rw [pabFloorIndex, ite_eq_left lowest] at floor
     omega
   refine
     { ground := ground
@@ -77,9 +77,9 @@ noncomputable def q1213ActualAscentContext (data : MoleculeData) (R : data.layer
       clauseSeven := ?_ }
   · intro k above below
     by_cases floor : pabFloorIndex lo.val cut k = 0
-    · rw [if_pos floor]
+    · rw [ite_eq_left floor]
       exact (q1213_rooted_zero_atoms_subset data R _).trans (zeroSubset k above below floor)
-    · rw [if_neg floor]
+    · rw [ite_eq_right floor]
       exact Finset.empty_subset _
   · intro k above below
     apply Finset.union_subset
@@ -90,14 +90,14 @@ noncomputable def q1213ActualAscentContext (data : MoleculeData) (R : data.layer
       refine region.thin_subset _ index (by rw [value]; exact above) (by rw [value]; exact below) range.2 ?_
       intro lowest
       rw [value] at lowest
-      have floor : pabFloorIndex lo.val cut k = cut := by rw [pabFloorIndex, if_pos lowest]
+      have floor : pabFloorIndex lo.val cut k = cut := by rw [pabFloorIndex, ite_eq_left lowest]
       have bound := range.1
       rw [floor] at bound
       exact (le_max_left _ _).trans bound
     · by_cases floor : pabFloorIndex lo.val cut k = 0
-      · rw [if_pos floor]
+      · rw [ite_eq_left floor]
         exact (q1213_unrooted_zero_atoms_subset data R _).trans (zeroSubset k above below floor)
-      · rw [if_neg floor]
+      · rw [ite_eq_right floor]
         exact Finset.empty_subset _
   · intro atom member
     have bounds := region.layers atom member
@@ -118,8 +118,8 @@ noncomputable def q1213ActualAscentContext (data : MoleculeData) (R : data.layer
         exact ⟨retained, rfl, zero⟩
       rw [← q1213_zero_atoms_split data R, Finset.mem_union] at inZero
       rcases inZero with rooted | unrooted
-      · exact Or.inl (by rw [if_pos floor]; exact rooted)
-      · exact Or.inr (Finset.mem_union.mpr (Or.inr (by rw [if_pos floor]; exact unrooted)))
+      · exact Or.inl (by rw [ite_eq_left floor]; exact rooted)
+      · exact Or.inr (Finset.mem_union.mpr (Or.inr (by rw [ite_eq_left floor]; exact unrooted)))
     · refine Or.inr (Finset.mem_union.mpr (Or.inl (Finset.mem_biUnion.mpr ⟨R.index atom,
         Finset.mem_Icc.mpr ⟨max_le floorBound positive, cap atom⟩, ?_⟩)))
       rw [R.mem_atomsAtThin, ThinLayer.ext_iff']
@@ -129,36 +129,36 @@ noncomputable def q1213ActualAscentContext (data : MoleculeData) (R : data.layer
     have nextValue := ascLayerOf_val lo (ascMemIcc lo hi (show lo.val ≤ k + 1 by omega)
       (show k + 1 ≤ hi.val by omega))
     have floor : pabFloorIndex lo.val cut (k + 1) = 0 := pabFloorIndex_of_ne (by omega)
-    rw [if_pos floor, data.layers.mem_linesOccurringAt]
+    rw [ite_eq_left floor, data.layers.mem_linesOccurringAt]
     rw [data.layers.mem_linesCrossingAt] at crossing
     exact ascLineCrossesAt_occursAt_succ line (ascLayerOf data.layers lo k)
       (ascLayerOf data.layers lo (k + 1)) (by rw [value, nextValue]) crossing
   · intro k _ _
     by_cases floor : pabFloorIndex lo.val cut k = 0
-    · rw [if_pos floor]
+    · rw [ite_eq_left floor]
       exact q1213_rooted_zero_clause_six data R (ascLayerOf data.layers lo k)
-    · rw [if_neg floor]
+    · rw [ite_eq_right floor]
       intro component
       exact False.elim (Finset.notMem_empty _ (Quotient.out component).property)
   · intro k _ _ line occurs notExceptional
     by_cases floor : pabFloorIndex lo.val cut k = 0
-    · rw [if_pos floor] at occurs
+    · rw [ite_eq_left floor] at occurs
       rw [data.layers.mem_linesOccurringAt] at occurs
       rcases data.incidence.tr129clauseSevenHolds_of_notMem R gamma (ascLayerOf data.layers lo k)
           occurs notExceptional with inZero | inPositive | crossing
       · obtain ⟨atom, zero, onLine⟩ := inZero
         rw [← q1213_zero_atoms_split data R, Finset.mem_union] at zero
         rcases zero with rooted | unrooted
-        · exact Or.inl ⟨atom, by rw [if_pos floor]; exact rooted, onLine⟩
+        · exact Or.inl ⟨atom, by rw [ite_eq_left floor]; exact rooted, onLine⟩
         · exact Or.inr (Or.inl ⟨atom, Finset.mem_union.mpr
-            (Or.inr (by rw [if_pos floor]; exact unrooted)), onLine⟩)
+            (Or.inr (by rw [ite_eq_left floor]; exact unrooted)), onLine⟩)
       · obtain ⟨index, positive, below, atom, thin, onLine⟩ := inPositive
         refine Or.inr (Or.inl ⟨atom, Finset.mem_union.mpr (Or.inl (Finset.mem_biUnion.mpr
           ⟨index, ?_, thin⟩)), onLine⟩)
         rw [Finset.mem_Icc, floor]
         exact ⟨le_trans (le_of_eq (max_eq_right (Nat.zero_le 1))) positive, below⟩
       · exact Or.inr (Or.inr ((data.layers.mem_linesCrossingAt _ line).mpr crossing))
-    · rw [if_neg floor] at occurs
+    · rw [ite_eq_right floor] at occurs
       exact False.elim (Finset.notMem_empty _ occurs)
 
 end Boltzmann.HardSphere

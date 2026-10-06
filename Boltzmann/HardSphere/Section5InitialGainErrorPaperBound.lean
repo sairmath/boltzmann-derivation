@@ -413,15 +413,15 @@ theorem ae_actualErrorClassPaperMarkedRow_le_prefixSourceRow
       have collapsed := ae_actualErrorClassPaperMarkedRow_eq_identity cls present full hd positive tau
         (fA (((ell.1 - 1 : ℕ) : ℝ≥0) * tau.1)) cumulant
       filter_upwards [each, collapsed] with head bounded equal
-      rw [equal, actualErrorClassPrefixSourceRow, dif_pos present, dif_pos full]
+      rw [equal, actualErrorClassPrefixSourceRow, dite_eq_left present, dite_eq_left full]
       exact Finset.sum_le_sum (fun H _ => bounded H)
     · filter_upwards [] with head
       have notFull : ¬(Classical.choice present).representative.1.data.IsFull := full
-      rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_neg notFull,
-        actualErrorClassPrefixSourceRow, dif_pos present, dif_neg notFull]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassPrefixSourceRow, dite_eq_left present, dite_eq_right notFull]
   · filter_upwards [] with head
-    rw [actualErrorClassPaperMarkedRow, dif_neg present,
-      actualErrorClassPrefixSourceRow, dif_neg present]
+    rw [actualErrorClassPaperMarkedRow, dite_eq_right present,
+      actualErrorClassPrefixSourceRow, dite_eq_right present]
 
 end ActualClasses
 

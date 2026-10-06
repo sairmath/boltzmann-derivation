@@ -5,6 +5,7 @@ public import Boltzmann.Estimates.Prop97NoOBornExportGainDominant
 public import Boltzmann.Estimates.Prop97NoOBornExportRecSmall
 public import Boltzmann.Estimates.Prop97NoOBornExportCaseA
 public import Boltzmann.Estimates.Prop97NoOBornExportCaseB
+import all Boltzmann.Estimates.Prop97C12ReductionOneExport
 
 /-!
 # Proposition 9.7 with the lower no-weak export and no O-born empty end
@@ -44,7 +45,6 @@ namespace Boltzmann.HardSphere.Proposition97Qualified.NoOBorn
 open Classical Boltzmann.Molecule Boltzmann.Molecule.RawIncidence
 open Boltzmann.HardSphere.Proposition97ErrorFinale Boltzmann.HardSphere.Proposition97LargeRoot
 
-open private exportScaleData from Boltzmann.Estimates.Prop97C12ReductionOneExport
 
 noncomputable section
 

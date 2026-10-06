@@ -60,8 +60,8 @@ theorem toyCutFixed_four_original_port (data : MoleculeData) (hdata : data.WellF
   rw [hq] at hnot
   have hcross : ¬ data.incidence.ToyCutCrosses A (data.incidence.portEdge p) := by
     intro hc
-    exact hnot (if_pos hc)
-  exact ⟨hcross, by simpa only [if_neg hcross] using hnot⟩
+    exact hnot (ite_eq_left hc)
+  exact ⟨hcross, by simpa only [ite_eq_right hcross] using hnot⟩
 
 /-- Fullness at an actual fixed-output atom implies degree four at its
 literal original atom, rather than at a cardinality-matched replacement. -/

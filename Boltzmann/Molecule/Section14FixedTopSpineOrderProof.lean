@@ -322,11 +322,11 @@ theorem peel_order
         preimage
       rw [decoded] at owner
       rw [owner, terminalEquivFin_inr, Fin.val_natAdd,
-        leaf_index_zero _ _ fixedSmall fixedNoEmpty, List.idxOf_append, if_neg siteNotMem,
+        leaf_index_zero _ _ fixedSmall fixedNoEmpty, List.idxOf_append, ite_eq_right siteNotMem,
         List.idxOf_cons_self, List.length_map, count, Nat.add_zero, Nat.zero_add]
     · obtain ⟨preimage, rfl⟩ := exists_free_decode (wf := wf) site atom different
       rw [terminalOfOriginalAtom_cut_inl, terminalEquivFin_inl, Fin.val_castAdd, index preimage,
-        List.idxOf_append, if_pos (List.mem_map.mpr ⟨preimage, complete preimage, rfl⟩)]
+        List.idxOf_append, ite_eq_left (List.mem_map.mpr ⟨preimage, complete preimage, rfl⟩)]
       exact (idxOf_map_of_injective (free_decode_injective site) atoms preimage).symm
 
 end Peel

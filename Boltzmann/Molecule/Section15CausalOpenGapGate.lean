@@ -109,10 +109,10 @@ theorem measurableSet_section15CausalOpenGapGate_joint {M : RawIncidence} {d : �
         state.1.1 state.1.2 state.2} := by
   let State := (ℝ × ℝ) × Definition73LinePhaseConfiguration d M
   unfold section15CausalOpenGapGate
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro first
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro second
   let pair : State → PhasePoint d × PhasePoint d :=

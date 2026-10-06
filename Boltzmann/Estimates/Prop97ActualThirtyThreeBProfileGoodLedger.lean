@@ -121,7 +121,7 @@ private theorem source_output_domain {M N : LabeledMolecule}
   have originalDomain : point.2 ∈ definition73RealAssociatedTimeDomain M.data.layers input.tau := by
     by_contra outside
     have zero : input.originalPlusQ point = 0 := by
-      simp only [QualifiedSourceInput.originalPlusQ, if_neg outside, mul_zero]
+      simp only [QualifiedSourceInput.originalPlusQ, ite_eq_right outside, mul_zero]
     exact member.1 zero
   exact free_time_domain N A input.tau _
     (trace.stateTransport_mem_realTimeDomain input.tau

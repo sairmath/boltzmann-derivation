@@ -49,7 +49,7 @@ theorem mem_definition73BoundedCollisionWords_iff
     (word : List {pair : M.Line × M.Line // pair.1 ≠ pair.2}) :
     word ∈ definition73BoundedCollisionWords M bound ↔ word.length ≤ bound := by
   simp only [definition73BoundedCollisionWords, Finset.mem_toList,
-    Set.Finite.mem_toFinset, Set.mem_setOf_eq]
+    Set.Finite.mem_toFinset, Set.mem_ofPred_eq]
 
 /-- The totalized physical word map is jointly measurable in BOTH clocks
 and the full physical input. Its genuine gated source is unchanged. -/
@@ -63,7 +63,7 @@ theorem measurable_definition73PhysicalOpenGapCollisionWordBranch_joint
   let State := (ℝ × ℝ) × Configuration d M.lineCount
   have chart : Measurable (fun state : State =>
       definition73PhysicalLineClockMeasurableEquiv labels state.1.1 state.2) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro line
     have particle : Measurable (fun state : State => state.2 (labels line)) :=
       (measurable_pi_apply (labels line)).comp measurable_snd
@@ -78,7 +78,7 @@ theorem measurable_definition73PhysicalOpenGapCollisionWordBranch_joint
       (definition73PhysicalLineClockMeasurableEquiv labels state.1.1 state.2)
   have outputMeasurable : Measurable output :=
     (definition73ActualCollisionWordBranch_measurableData he word).1.comp chart
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro particle
   have phase : Measurable (fun state : State => output state (labels.symm particle)) :=
     (measurable_pi_apply (labels.symm particle)).comp outputMeasurable
@@ -149,7 +149,7 @@ theorem definition73PhysicalOpenGapWordChoice_eq_admitted
       by_cases member : initial ∈ (definition73PhysicalOpenGapCollisionWordBranch
           he labels initialClock queryClock word).source
       · refine ⟨word, List.mem_cons_self, member, ?_⟩
-        simp only [definition73PhysicalOpenGapWordChoice, if_pos member]
+        simp only [definition73PhysicalOpenGapWordChoice, ite_eq_left member]
       · have tailCovered : ∃ other ∈ words, initial ∈
             (definition73PhysicalOpenGapCollisionWordBranch
               he labels initialClock queryClock other).source := by
@@ -160,7 +160,7 @@ theorem definition73PhysicalOpenGapWordChoice_eq_admitted
           · exact ⟨other, inTail, source⟩
         obtain ⟨other, inTail, source, selected⟩ := ih tailCovered
         refine ⟨other, List.mem_cons_of_mem word inTail, source, ?_⟩
-        simpa only [definition73PhysicalOpenGapWordChoice, if_neg member] using selected
+        simpa only [definition73PhysicalOpenGapWordChoice, ite_eq_right member] using selected
 
 end
 

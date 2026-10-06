@@ -123,7 +123,7 @@ theorem toyCut_mem_regularContactStateSet_iff {atom : M.Atom} {d : ℕ}
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
   have phases := M.toyCutAtomBranchPresentation_phasePairs selection presentation state
   simp only [Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, phases.1, phases.2, M.toyCutAssociatedVariables_time]
+    Set.mem_ofPred_eq, phases.1, phases.2, M.toyCutAssociatedVariables_time]
 
 /-- Independent genuine cut presentations give the SAME original local
 contact condition. The target path certificate is constructed, not assumed. -/

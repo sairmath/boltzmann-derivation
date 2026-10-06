@@ -287,7 +287,7 @@ theorem mixedFXAssignment_nonempty (free : FF) (roots : RX) (edgeClass : CP)
     then copies data wf first child d free ⟨edgeClass.val, h⟩
     else emptyRoots data wf first child d roots ⟨edgeClass.val, h⟩) :
       FXBond data wf first child edgeClass.val → PhasePoint d) bond = _
-  rw [dif_pos edgeClass.property]
+  rw [dite_eq_left edgeClass.property]
   rfl
 
 theorem mixedFXAssignment_empty (free : FF) (roots : RX) (edgeClass : CZ)
@@ -298,7 +298,7 @@ theorem mixedFXAssignment_empty (free : FF) (roots : RX) (edgeClass : CZ)
     then copies data wf first child d free ⟨edgeClass.val, h⟩
     else emptyRoots data wf first child d roots ⟨edgeClass.val, h⟩) :
       FXBond data wf first child edgeClass.val → PhasePoint d) bond = _
-  rw [dif_neg edgeClass.property]
+  rw [dite_eq_right edgeClass.property]
   rfl
 
 /-- The full FX law has exactly the retained native roots, for every supplied
@@ -341,24 +341,24 @@ theorem measurable_fullParentJoin :
           (⟨bond.val, member⟩ : FFBond data wf first child edgeClass)) :=
       (measurable_pi_apply (⟨bond.val, member⟩ : FFBond data wf first child edgeClass)).comp
         ((measurable_pi_apply (⟨edgeClass, ⟨bond.val, member⟩⟩ : CP)).comp measurable_fst)
-    simpa only [fullParentJoin, dif_pos member] using component
+    simpa only [fullParentJoin, dite_eq_left member] using component
   · have component : Measurable (fun pair : FF × FX =>
         pair.2 edgeClass (⟨bond, member⟩ : FXBond data wf first child edgeClass)) :=
       (measurable_pi_apply (⟨bond, member⟩ : FXBond data wf first child edgeClass)).comp
         ((measurable_pi_apply edgeClass).comp measurable_snd)
-    simpa only [fullParentJoin, dif_neg member] using component
+    simpa only [fullParentJoin, dite_eq_right member] using component
 
 theorem fullParentJoin_free (free : FF) (fixed : FX) (edgeClass : CP)
     (bond : FFBond data wf first child edgeClass.val) :
     fullParentJoin data wf first child d free fixed edgeClass.val
       ⟨bond.val, secondFreeBonds_subset data wf first child edgeClass.val bond.property⟩ =
       free edgeClass bond := by
-  simp only [fullParentJoin, dif_pos bond.property]
+  simp only [fullParentJoin, dite_eq_left bond.property]
 
 theorem fullParentJoin_fixed (free : FF) (fixed : FX) (edgeClass : C)
     (bond : FXBond data wf first child edgeClass) :
     fullParentJoin data wf first child d free fixed edgeClass bond.val = fixed edgeClass bond := by
-  simp only [fullParentJoin, dif_neg bond.property]
+  simp only [fullParentJoin, dite_eq_right bond.property]
 
 /-- The independent full-bond parametrization gives exactly the existing
 actual parent-root reader, preserving the first-fixed fiber's whole input. -/
@@ -375,7 +375,7 @@ theorem fullParentJoin_roots (freeRoots : RF) (fixedRoots : RX) :
       constantFF data wf first child d freeRoots ⟨edgeClass, ⟨bond.val, h⟩⟩ ⟨bond.val, h⟩
       else mixedFXAssignment data wf first child d
         (constantFF data wf first child d freeRoots) fixedRoots edgeClass ⟨bond, h⟩) = _
-    rw [dif_pos member]
+    rw [dite_eq_left member]
     exact (rootJoin_nonempty data wf first child d (freeRoots, fixedRoots) nonempty).symm
   · rw [fullParentJoin_fixed data wf first child d _ _ edgeClass ⟨bond, member⟩]
     by_cases hasFree : (B edgeClass).Nonempty

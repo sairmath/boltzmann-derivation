@@ -111,7 +111,7 @@ theorem section14_originalTree_zero_input_bol_bound
     · exact zero_le
   have domain (state : State) (nonzero : Q state ≠ 0) : state.2 ∈ D := by
     by_contra outside
-    exact nonzero (if_neg outside)
+    exact nonzero (ite_eq_right outside)
   let epsilon := fun index : ℕ => (1 : ℝ) / (index + 1)
   have positive (index) : 0 < epsilon index := by dsimp only [epsilon]; positivity
   let density := fun index : ℕ => M.section14OriginalTreeRetainedDensity uniqueRoot connected hasAtom

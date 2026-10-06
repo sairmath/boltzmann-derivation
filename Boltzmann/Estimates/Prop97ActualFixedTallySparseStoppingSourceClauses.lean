@@ -510,8 +510,8 @@ theorem actual_leaf_fixed_tally_sparse_stopping_of_source_forests
       obtain ⟨legal, native, nativeLegal, cells, cuts⟩ := branches branch
       refine ⟨legal, native, nativeLegal, cells, ?_⟩
       by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-      · simpa only [N, if_pos nonempty] using cuts
-      · simpa only [N, if_neg nonempty] using cuts
+      · simpa only [N, ite_eq_left nonempty] using cuts
+      · simpa only [N, ite_eq_right nonempty] using cuts
 
 
 

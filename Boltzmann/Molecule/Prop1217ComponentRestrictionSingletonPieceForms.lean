@@ -167,7 +167,7 @@ theorem p1217_erase_singleton_piecePortForm
   have eraseLaw := intact_erase_iff r p.edge removed
   have singletonLaw := intact_singleton_iff r p.edge survivor
   unfold RawIncidence.piecePortForm RawIncidence.portForm
-  rw [if_neg noNativeNext, if_neg noOriginalNext]
+  rw [ite_eq_right noNativeNext, ite_eq_right noOriginalNext]
   simp only [r.portEdge_map, eraseLaw, singletonLaw, r.edgeForm_map,
     r.portAtom_map, r.atomKind_map, r.portSide_map]
   rfl

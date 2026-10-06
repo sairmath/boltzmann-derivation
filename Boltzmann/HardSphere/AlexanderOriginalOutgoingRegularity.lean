@@ -97,7 +97,7 @@ theorem OriginalHardSphereTrajectory.isClosed_originalParticleCollisionTimes
   have carrier : originalParticleCollisionTimes ε γ i =
       ⋃ j : Fin N, {t : ℝ≥0 | i ≠ j ∧ dist (γ t i).1 (γ t j).1 = ε} := by
     ext t
-    simp only [Set.mem_iUnion, Set.mem_setOf_eq]
+    simp only [Set.mem_iUnion, Set.mem_ofPred_eq]
     constructor
     · rintro ⟨j, ω, collision⟩
       exact ⟨j, collision.distinct, contactAtNormal_dist hε.le collision.contact⟩

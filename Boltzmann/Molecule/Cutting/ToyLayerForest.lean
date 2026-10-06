@@ -127,13 +127,13 @@ theorem toy_forest_union_of_unique_middle_attachment
     edgeVertex_ne_componentRoot := by
       intro edge component heq
       by_cases ht : hasTop component
-      · simp only [componentRoot, dif_pos ht] at heq
+      · simp only [componentRoot, dite_eq_left ht] at heq
         dsimp only [edgeVertex] at heq
         split_ifs at heq
         · exact certA.edgeVertex_ne_componentRoot _ _ (inA_inj heq)
         · exact inA_ne_inB _ _ heq.symm
         · exact inA_ne_inB _ _ heq.symm
-      · simp only [componentRoot, dif_neg ht] at heq
+      · simp only [componentRoot, dite_eq_right ht] at heq
         dsimp only [edgeVertex] at heq
         split_ifs at heq with ha hb
         · exact inA_ne_inB _ _ heq

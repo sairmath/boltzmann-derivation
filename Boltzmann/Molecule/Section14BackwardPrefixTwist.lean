@@ -38,7 +38,7 @@ theorem section14_backward_step_before_twist
         (fun atom => (presentations atom).section14Twist current) index epsilon := by
   unfold actualReverseLiveKernel
   simp only [RawIncidence.Definition73AtomLinearization.section14Twist,
-    RawIncidence.section14TwistAt, if_neg different]
+    RawIncidence.section14TwistAt, ite_eq_right different]
   rfl
 
 /-- The entire actual earlier-history kernel agrees before the changed

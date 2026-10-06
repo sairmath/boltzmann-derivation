@@ -387,9 +387,9 @@ theorem section6_ae_actualPreviousHistory_everySupportedFiber_originalEndpoint
     (fun label => congrFun literalRoots label), ?_⟩
   funext label
   by_cases member : label.1 ∈ H.1
-  · rw [dif_pos member, literalRoots]
+  · rw [dite_eq_left member, literalRoots]
     rfl
-  · rw [dif_neg member]
+  · rw [dite_eq_right member]
 
 
 /-- The actual fA supplied by the constructed layer specification yields
@@ -560,9 +560,9 @@ theorem section6_ae_actualPreviousHistory_originalEndpoint
     (fun label => congrFun literalRoots label), ?_⟩
   funext label
   by_cases member : label.1 ∈ H.1
-  · rw [dif_pos member, literalRoots]
+  · rw [dite_eq_left member, literalRoots]
     rfl
-  · rw [dif_neg member]
+  · rw [dite_eq_right member]
 
 end
 end Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint

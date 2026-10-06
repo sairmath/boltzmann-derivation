@@ -231,7 +231,7 @@ theorem fullRegularAssociated_bound_of_original_C_serial_velocity_support
         rw [← max_neg_neg, neg_zero]
         exact (max_le (neg_le_abs _) (abs_nonneg _)).trans close
       rw [show box x₁ v₁ time v₂ = C by
-        simp only [box, innerBox, if_pos hx, if_pos hv₁, if_pos ht, if_pos hv₂]]
+        simp only [box, innerBox, ite_eq_left hx, ite_eq_left hv₁, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

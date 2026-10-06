@@ -104,9 +104,9 @@ theorem section14ZeroTreeInputIntegral_signed_boltzmann_recurrence
       (if parameters.1 ∈ Set.Ioo 0 time then (firstSign * first) * (secondSign * second) else 0)
   rw [signs]
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
-  · simp only [if_pos member]
+  · simp only [ite_eq_left member]
     ring
-  · simp only [if_neg member, mul_zero]
+  · simp only [ite_eq_right member, mul_zero]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

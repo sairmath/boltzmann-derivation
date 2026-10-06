@@ -85,14 +85,14 @@ private theorem tree_piece_positive {parameters : Proposition325Parameters} :
       · have same : pieceAt (normalizedSections parameters) tree piece =
             pieceAt (normalizedSections parameters) tree.2
               ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩ := by
-          rw [pieceAt, dif_pos lower]
+          rw [pieceAt, dite_eq_left lower]
         apply (congrArg (fun M : LabeledMolecule =>
           ∀ line : M.data.incidence.Line, 1 ≤ M.labels line) same).mpr
         exact tree_piece_positive tree.2 previousPositive
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have same : pieceAt (normalizedSections parameters) tree piece =
             (selector.choose tree.1.1).1 := by
-          rw [pieceAt, dif_neg lower]
+          rw [pieceAt, dite_eq_right lower]
         apply (congrArg (fun M : LabeledMolecule =>
           ∀ line : M.data.incidence.Line, 1 ≤ M.labels line) same).mpr
         intro line

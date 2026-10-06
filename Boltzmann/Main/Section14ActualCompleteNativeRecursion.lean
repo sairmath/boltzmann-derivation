@@ -90,7 +90,7 @@ theorem actualCompleteNativeLayerFactors_recursion :
         completeNext parameters hd two f0 finite n active
           (actualCompleteNativeLayerFactors parameters hd two f0 finite n)
         else actualCompleteNativeLayerFactors parameters hd two f0 finite n).1 =ᵐ[volume] _
-    rw [dif_pos bounded]
+    rw [dite_eq_left bounded]
     exact completeNext_ae parameters hd two f0 finite n bounded
       (actualCompleteNativeLayerFactors parameters hd two f0 finite n)
 

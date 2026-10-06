@@ -103,7 +103,7 @@ theorem p132_four_anchor_full_component_drop
     M.proposition1217FullComponentNumber after + 1 ≤ M.proposition1217FullComponentNumber current := by
   have empty : ¬ (M.proposition132UpperCandidates current).Nonempty := by
     intro nonempty
-    rw [if_pos nonempty] at choice
+    rw [ite_eq_left nonempty] at choice
     have three := (Finset.mem_filter.mp choice.1).2
     omega
   have full : M.r106IsFullIn current.state (M.componentOfAtomIn current.upper ⟨n, upper⟩) := by

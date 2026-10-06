@@ -143,7 +143,7 @@ theorem mem_definition73RegularContactStateSet_transport_iff
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
   have phases := iso.definition73TransportAtomBranchPresentation_phasePairs presentation state
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, phases.1, phases.2,
+    Set.mem_ofPred_eq, phases.1, phases.2,
     iso.definition73RealStateMeasurableEquiv_time, iso.atomKind_map]
 
 /-- Any independently chosen genuine target presentation family defines

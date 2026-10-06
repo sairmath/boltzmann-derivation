@@ -43,7 +43,7 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ}
     (atom : M.Atom) (r : ℝ) : MeasurableSet (event (d := d) atom r) := by
   classical
   unfold event
-  simp only [Set.setOf_exists]
+  simp only [Set.ofPred_exists]
   apply MeasurableSet.iUnion
   intro edge
   apply MeasurableSet.iUnion
@@ -64,10 +64,10 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ}
           exact ⟨fun h => h.2, fun h => ⟨different, h⟩⟩
         rw [sameSet]
         exact level
-      · simp only [first, second, different, false_and, true_and, Set.setOf_false,
+      · simp only [first, second, different, false_and, true_and, Set.ofPred_false,
           MeasurableSet.empty]
-    · simp only [first, second, false_and, true_and, Set.setOf_false, MeasurableSet.empty]
-  · simp only [first, false_and, Set.setOf_false, MeasurableSet.empty]
+    · simp only [first, second, false_and, true_and, Set.ofPred_false, MeasurableSet.empty]
+  · simp only [first, false_and, Set.ofPred_false, MeasurableSet.empty]
 
 /-- Every original incident edge is one of the four literal presentation
 slots. No no-empty-edge or global fullness assumption is needed. -/

@@ -67,7 +67,7 @@ theorem original_plus_gain_lintegral_eq_zero_of_not_noTwo
       have outside : input.2 ∉ definition73RealAssociatedTimeDomain data.layers tau := inside
       dsimp only [Q]
       rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight,
-        if_neg outside, ENNReal.ofReal_zero, mul_zero]
+        ite_eq_right outside, ENNReal.ofReal_zero, mul_zero]
   have zero := wf.setLIntegral_definition73FullRegularAssociatedMeasure_eq_zero_of_not_noTwoOvSegments
     dimension lowest labels presentations tau positive domain (fun _ member => member)
     schedule measurableDomain full failure Q

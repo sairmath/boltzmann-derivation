@@ -578,7 +578,7 @@ theorem ae_originalRegular_BODY_oldO_naturalContact
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       linearization.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau
@@ -603,7 +603,7 @@ theorem ae_originalRegular_BODY_oldO_naturalContact
     intro index
     have nonzero := Finset.prod_ne_zero_iff.mp active index (Finset.mem_univ index)
     by_contra absent
-    exact nonzero (if_neg absent)
+    exact nonzero (ite_eq_right absent)
   let witnesses := fun index => Classical.choice (componentEvents index)
   refine ⟨witnesses, ?_⟩
   intro atom

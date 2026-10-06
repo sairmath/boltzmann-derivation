@@ -82,7 +82,7 @@ theorem definition57RerootLayerData_wellFormed
     refine ⟨(M.wellFormed.atomsWithinLifespans hatom).1, ?_⟩
     by_cases hroot : M.labels line ∈ rootLabels
     · simp [definition57RerootLayerData, hroot, FinishLayer.Contains]
-    · simp only [definition57RerootLayerData, hroot, if_false,
+    · simp only [definition57RerootLayerData, hroot, ite_false,
         FinishLayer.Contains]
       exact AtomLayer.le_upper (M.data.layers.atomLayer atom)
 

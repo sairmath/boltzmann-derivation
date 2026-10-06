@@ -72,7 +72,7 @@ theorem bolNorm_reserved_freeTransport_le
       (theoremOneDecreasingWeight_properties hbeta hT).1 hr ht.2 hdecay f
     apply hfree.trans
     apply mul_le_mul' _ le_rfl
-    simp only [theoremOneFreeTransportCoefficient, hTzero, if_false]
+    simp only [theoremOneFreeTransportCoefficient, hTzero, ite_false]
     exact le_add_left le_rfl
 
 /-- The true initial spatial increment has a uniformly O(shift) transported

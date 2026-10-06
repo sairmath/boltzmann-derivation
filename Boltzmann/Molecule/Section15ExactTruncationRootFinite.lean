@@ -91,7 +91,7 @@ theorem section15ExactTruncation_equivalent_of_code_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line root
   have atLine := congrFun labels line
-  simp only [dif_pos root, Option.some.injEq, Subtype.mk.injEq] at atLine
+  simp only [dite_eq_left root, Option.some.injEq, Subtype.mk.injEq] at atLine
   exact atLine.symm
 
 /-- Encode a representative selected from the SAME corrected root fiber. -/

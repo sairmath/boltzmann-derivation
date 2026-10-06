@@ -209,7 +209,7 @@ def upperRepresentativePhaseTransport {d : ℕ}
 theorem measurable_upperRepresentativePhaseTransport (d : ℕ) :
     Measurable (deletion.upperRepresentativePhaseTransport (d := d)) := by
   apply (deletion.upperRepresentativePhaseMeasurableEquiv d).measurable.comp
-  exact measurable_pi_lambda _ (fun edge ↦ measurable_pi_apply edge.1)
+  exact Measurable.of_eval (fun edge ↦ measurable_pi_apply edge.1)
 
 end ODeletion
 

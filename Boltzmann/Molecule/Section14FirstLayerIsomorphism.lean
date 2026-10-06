@@ -47,11 +47,11 @@ private theorem single_code (M : LabeledMolecule)
       rw [form]
       intro impossible
       cases impossible
-    rw [if_neg notRoot]
+    rw [ite_eq_right notRoot]
     exact congrArg some (single_layer_value single layer)
   | rootSentinel =>
     have root : M.data.layers.IsRootLine line := form
-    rw [if_pos root]
+    rw [ite_eq_left root]
     rfl
 
 /-- An original labeled isomorphism induces an isomorphism of the actual

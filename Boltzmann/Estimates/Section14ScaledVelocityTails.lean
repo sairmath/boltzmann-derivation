@@ -47,7 +47,7 @@ theorem section14_retained_velocity_scaled_dyadic_bound {M : RawIncidence} {d : 
   have hcutoff (index) : Measurable (cutoff index) := by
     have region : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
         ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index / Real.sqrt gamma} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
     have hr : Measurable raised :=
       (show Measurable (fun state => ENNReal.ofReal (Real.exp ((gamma / 2) * energy state))) by
@@ -89,7 +89,7 @@ theorem section14_retained_velocity_scaled_dyadic_bound {M : RawIncidence} {d : 
             exact pow_le_pow_left₀ (Real.sqrt_nonneg _) scaledMember 2
           have velocities := ActualOriginalEdgeEnergy.original_edge_velocity_le_of_regularContact
             M schedule path presentations epsilon state regular ((2 : ℝ) ^ index / Real.sqrt gamma) (by positivity) bottom
-          exact le_of_eq (congrArg (fun value => weight index * value) (if_pos velocities).symm)
+          exact le_of_eq (congrArg (fun value => weight index * value) (ite_eq_left velocities).symm)
         · rw [Set.indicator_of_notMem (show Real.sqrt gamma * Real.sqrt (energy state) ∉ {r : ℝ | r ≤ (2 : ℝ) ^ index} from member), zero_mul]
           exact zero_le
   calc

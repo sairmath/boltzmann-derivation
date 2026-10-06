@@ -59,7 +59,7 @@ theorem admissible_value_le_near_product
   obtain ⟨contribution, relation, value⟩ := links.satisfies z
   rw [value]
   unfold initialLinkFactor
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro link _
     exact ((relation link).pos positive).le
   · intro link _
@@ -240,7 +240,7 @@ theorem original_plus_gain_le_candidate_sum
           candidate input) := by
   rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight]
   by_cases inside : input.2 ∈ definition73RealAssociatedTimeDomain M.data.layers tau
-  · simp only [if_pos inside, relaxedCandidatePlusInput]
+  · simp only [ite_eq_left inside, relaxedCandidatePlusInput]
     let bottom := definition73BottomEndPhaseRestriction
       (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv full input).1
     let z := definition73BottomEndToNormalizedConfigurationMeasurableEquiv
@@ -263,7 +263,7 @@ theorem original_plus_gain_le_candidate_sum
         InitialGainNormalization.factor M gain lowest labels boundary epsilon z candidate.1 *
           bottomDensityProduct M (by omega) tau fA bottom) := ENNReal.ofReal_le_ofReal bound
       _ = _ := ENNReal.ofReal_sum_of_nonneg (fun candidate _ => sumNonnegative candidate)
-  · simp only [if_neg inside, ENNReal.ofReal_zero, mul_zero, relaxedCandidatePlusInput]
+  · simp only [ite_eq_right inside, ENNReal.ofReal_zero, mul_zero, relaxedCandidatePlusInput]
     exact bot_le
 
 /-- Finite normalization under the SAME original full associated collision

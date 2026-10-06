@@ -73,7 +73,7 @@ theorem rootClockDomain_iff (times : Definition73RealAtomTimes source.incidence)
       ActualRootClockDomain.rootClockDomain (molecule source hWF child).incidence
         (root source hWF child) a b ↔
       times ∈ ActualRootClockDomain.rootClockDomain source.incidence child a b := by
-  simp only [ActualRootClockDomain.rootClockDomain, Set.mem_setOf_eq,
+  simp only [ActualRootClockDomain.rootClockDomain, Set.mem_ofPred_eq,
     allDescendants, Finset.mem_univ, forall_const]
   constructor
   · intro member

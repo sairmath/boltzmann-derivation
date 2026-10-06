@@ -60,7 +60,7 @@ and real atom time, with no contact or fullness hypothesis. -/
 theorem measurable_definition73AllEdgeLiteralPrintedResidual
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
     Measurable (definition73AllEdgeLiteralPrintedResidual (d := d) presentations epsilon) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro atom
   have incoming : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d M =>
       (presentations atom).incomingPhasePair state.1) :=

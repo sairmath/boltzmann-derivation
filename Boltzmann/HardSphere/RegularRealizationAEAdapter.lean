@@ -43,11 +43,11 @@ theorem asAERealization_flowMap {d N : ℕ} {epsilon : ℝ}
     change (if outside : initial ∉ regular.exceptional then
       (regular.certificate initial outside).trajectory query else initial) =
       regular.extendTrajectory (fun state _ => state) initial query
-    simp only [dif_neg notOutside, extendTrajectory, dif_pos bad]
+    simp only [dite_eq_right notOutside, extendTrajectory, dite_eq_left bad]
   · change (if outside : initial ∉ regular.exceptional then
       (regular.certificate initial outside).trajectory query else initial) =
       regular.extendTrajectory (fun state _ => state) initial query
-    rw [dif_pos bad, regular.extendTrajectory_eq_certificate _ bad]
+    rw [dite_eq_left bad, regular.extendTrajectory_eq_certificate _ bad]
 
 end
 end Boltzmann.HardSphere.ModifiedDynamicsRegularRealization

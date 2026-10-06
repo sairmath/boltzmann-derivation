@@ -64,7 +64,7 @@ private theorem lintegral_position_flip {d : ℕ} (epsilon : ℝ) (center : Posi
           rw [lintegral_const_mul' _ _ factorFinite,
             lintegral_const_mul' _ _ (fluxFinite alpha)]
         _ = _ := by
-          simpa only [Set.indicator_apply, Set.mem_setOf_eq] using
+          simpa only [Set.indicator_apply, Set.mem_ofPred_eq] using
             (lintegral_indicator radialMeasurable
               (fun zeta => factor * (flux alpha * f alpha zeta))).symm
     _ = ∫⁻ alpha : ℝ, ∫⁻ position : Position d, boundary position alpha := by

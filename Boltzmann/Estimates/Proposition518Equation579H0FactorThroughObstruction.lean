@@ -99,9 +99,9 @@ theorem equation579AmbientSeriesSum_eq_tensorFactor_mul_residual
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     ring
-  · simp only [hH0, if_false, mul_zero]
+  · simp only [hH0, ite_false, mul_zero]
 
 /-- Supplied witnesses with equal `H0` restrictions and equal nonzero
 residuals but unequal tensor factors rule out factor-through for this fixed

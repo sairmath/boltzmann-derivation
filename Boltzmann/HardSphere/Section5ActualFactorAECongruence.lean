@@ -51,8 +51,8 @@ private theorem marked_input {parameters : Definition57Parameters} {ell d : ℕ}
   apply Finset.prod_congr rfl
   intro line _
   by_cases member : marked.molecule.1.labels line ∈ marked.previousLabels
-  · simp only [if_pos member]
-  · simp only [if_neg member]
+  · simp only [ite_eq_left member]
+  · simp only [ite_eq_right member]
     exact equal line.val
 
 section Native
@@ -190,12 +190,12 @@ private theorem representative_congr
           (definition514QNormalizedMarkedExactFAtRoot marked) permutation).previousLabels) same)
     filter_upwards [terms] with z equal
     unfold actualMarkedRepresentativeOrbitScalar
-    rw [dif_pos supported, dif_pos supported]
+    rw [dite_eq_left supported, dite_eq_left supported]
     apply congrArg (fun numerator : ℝ => numerator /
       (marked.molecule.1.data.layers.nonrootLineNumber.factorial : ℝ))
     exact Finset.sum_congr rfl (fun permutation _ => equal permutation)
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [actualMarkedRepresentativeOrbitScalar, dif_neg supported])
+      simp only [actualMarkedRepresentativeOrbitScalar, dite_eq_right supported])
 
 private theorem eligible_congr
     {parameters : Definition57Parameters} {ell : ℕ} {Q : Finset ℕ}

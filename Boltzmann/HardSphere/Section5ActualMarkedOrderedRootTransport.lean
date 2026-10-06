@@ -98,8 +98,8 @@ private theorem markedInput_read {d : ℕ} (fA : PhasePoint d → ℝ)
     intro line
     have membership := actualMarkedRelabel_previous_mem_map sigma rootImage source line
     by_cases chosen : source.molecule.1.labels line ∈ source.previousLabels
-    · exact (if_pos (membership.mpr chosen)).trans (if_pos chosen).symm
-    · exact (if_neg (fun h => chosen (membership.mp h))).trans (if_neg chosen).symm
+    · exact (ite_eq_left (membership.mpr chosen)).trans (ite_eq_left chosen).symm
+    · exact (ite_eq_right (fun h => chosen (membership.mp h))).trans (ite_eq_right chosen).symm
   · have natural := cumulant.natural (previousNames sigma rootImage source)
       (definition514MarkedLabelConfigurationOfFull d (target sigma rootImage source) initial)
     refine natural.trans ?_

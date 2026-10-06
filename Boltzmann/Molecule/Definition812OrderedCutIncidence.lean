@@ -162,13 +162,13 @@ theorem portEdge_selected_bottom (A : Finset (Fin (q + 1))) (nonempty : A.Nonemp
     portEdge A nonempty (bottomPort atom bounded) =
       Sum.inl (Sum.inl ⟨atom, selected, bounded⟩) := by
   classical
-  simp only [portEdge, bottomPort, dif_pos selected]
+  simp only [portEdge, bottomPort, dite_eq_left selected]
 
 theorem portEdge_unselected_bottom (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
     (atom : Fin (q + 1)) (unselected : atom ∉ A) (bounded : atom.val < q) :
     portEdge A nonempty (bottomPort atom bounded) = Sum.inr ⟨atom, unselected⟩ := by
   classical
-  simp only [portEdge, bottomPort, dif_neg unselected]
+  simp only [portEdge, bottomPort, dite_eq_right unselected]
 
 theorem portEdge_anchor_top (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
     (positive : 0 < (anchor A nonempty).val) :
@@ -186,7 +186,7 @@ theorem portEdge_selected_top (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
           have earlier := (selectedPredecessor_mem_lt A nonempty atom selected notAnchor).2
           omega⟩) := by
   classical
-  simp only [portEdge, topPort, dif_pos selected, dif_neg notAnchor]
+  simp only [portEdge, topPort, dite_eq_left selected, dite_eq_right notAnchor]
 
 theorem portEdge_unselected_internal_top (A : Finset (Fin (q + 1)))
     (nonempty : A.Nonempty) (atom : Fin (q + 1)) (unselected : atom ∉ A)
@@ -194,14 +194,14 @@ theorem portEdge_unselected_internal_top (A : Finset (Fin (q + 1)))
     portEdge A nonempty (topPort atom positive) =
       Sum.inl (Sum.inr (Sum.inr ⟨atom, positive, bounded, unselected⟩)) := by
   classical
-  simp only [portEdge, topPort, dif_neg unselected, dif_pos bounded]
+  simp only [portEdge, topPort, dite_eq_right unselected, dite_eq_left bounded]
 
 theorem portEdge_unselected_bottom_endpoint_top (A : Finset (Fin (q + 1)))
     (nonempty : A.Nonempty) (atom : Fin (q + 1)) (unselected : atom ∉ A)
     (positive : 0 < atom.val) (notBounded : ¬ atom.val < q) :
     portEdge A nonempty (topPort atom positive) = Sum.inr ⟨atom, unselected⟩ := by
   classical
-  simp only [portEdge, topPort, dif_neg unselected, dif_neg notBounded]
+  simp only [portEdge, topPort, dite_eq_right unselected, dite_eq_right notBounded]
 
 /-- Every unselected atom has an actual original adjacent port, even at the
 bottom endpoint; nonemptiness of the selection rules out the empty chain. -/
@@ -264,7 +264,7 @@ theorem portEdge_eq_fixed_iff (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
             exact congrArg Subtype.val (Sum.inr.inj
               ((portEdge_unselected_bottom A nonempty atom selected valid).symm.trans equal))
           subst atom
-          simp only [fixedCopyPort, dif_pos valid, bottomPort]
+          simp only [fixedCopyPort, dite_eq_left valid, bottomPort]
     | top =>
         by_cases selected : atom ∈ A
         · by_cases atAnchor : atom = anchor A nonempty
@@ -277,7 +277,7 @@ theorem portEdge_eq_fixed_iff (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
                 ((portEdge_unselected_bottom_endpoint_top
                   A nonempty atom selected valid bounded).symm.trans equal))
             subst atom
-            simp only [fixedCopyPort, dif_neg bounded, topPort]
+            simp only [fixedCopyPort, dite_eq_right bounded, topPort]
   · rintro rfl
     exact portEdge_fixedCopyPort A nonempty fixed
 

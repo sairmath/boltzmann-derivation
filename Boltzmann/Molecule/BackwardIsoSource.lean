@@ -93,7 +93,7 @@ private theorem measurable_terminalDecode
     (count : ℕ) (terminal : count = M.atomCount) :
     Measurable (terminalDecode (d := d) schedule path presentations count terminal) :=
   (definition73AtomOutputHistoryMeasurableEquiv path presentations).symm.measurable.comp
-    (measurable_fst.prodMk (measurable_pi_lambda _ fun atom =>
+    (measurable_fst.prodMk (Measurable.of_eval fun atom =>
       (measurable_pi_apply (Fin.cast terminal.symm (schedule.indexOf atom))).comp measurable_snd))
 
 private theorem prefix_map_terminalDecode

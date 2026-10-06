@@ -93,7 +93,7 @@ theorem exists_pos_ae_actualConstructedFirstErrorFamily_later_le_imageWholeSum_f
     f0 finite initialL1 prefixFactorL1 previous.2.1 prior.2 previous.2.2.1
     (actualLayerResidualFamily parameters hd two f0 (ell.1 - 1)) previous.2.2.2.1
     previous.2.2.2.2 actualPrior
-  simpa only [fA, actualConstructedFirstErrorFamily, dif_pos bounds,
+  simpa only [fA, actualConstructedFirstErrorFamily, dite_eq_left bounds,
     Proposition325Parameters.definition57ParametersAt] using estimated
 
 /-- The first layer of the same actual first-error family consumes the
@@ -117,7 +117,7 @@ theorem ae_actualConstructedFirstErrorFamily_first_le_originalErrorTargetSum
     (parameters := parameters) (ell := ell) (s := s) first hd parameters.epsilon_positive
     parameters.tau f0 finite fA rootCap (two ell.1 bounds.1 bounds.2) initialFA
     (actualLayerResidualFamily parameters hd two f0 (ell.1 - 1))
-  simpa only [fA, actualConstructedFirstErrorFamily, dif_pos bounds,
+  simpa only [fA, actualConstructedFirstErrorFamily, dite_eq_left bounds,
     Proposition325Parameters.definition57ParametersAt] using estimated
 
 end

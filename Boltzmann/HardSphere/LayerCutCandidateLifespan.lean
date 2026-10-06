@@ -200,7 +200,7 @@ theorem layerCutCandidate_finishLayer
         rw [finish] at bound
         change physical.1 + 1 ≤ last.1 at bound
         omega
-      rw [if_neg notCrossing]
+      rw [ite_eq_right notCrossing]
       exact congrArg some (sameIndex.trans lastIndex)
   | rootSentinel =>
       rw [finish] at lastIndex
@@ -210,7 +210,7 @@ theorem layerCutCandidate_finishLayer
         · rw [currentIndex]
           exact AtomLayer.le_upper (M.data.layers.startLayer originalLine)
         · simp [finish, FinishLayer.StrictlyAfter]
-      rw [if_pos crossing]
+      rw [ite_eq_left crossing]
       rfl
 
 end

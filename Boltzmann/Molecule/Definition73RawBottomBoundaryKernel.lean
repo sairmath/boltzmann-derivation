@@ -49,18 +49,18 @@ def definition73BottomSeed
 @[simp] theorem definition73BottomSeed_bottom
     (bottom : Definition73BottomEndPhaseConfiguration d M) (edge : M.BottomEnd) :
     (definition73BottomSeed bottom).1 edge.1 = bottom edge := by
-  simp only [definition73BottomSeed, dif_pos edge.2]
+  simp only [definition73BottomSeed, dite_eq_left edge.2]
 
 /-- The zero extension is jointly measurable in the full bottom boundary. -/
 theorem measurable_definition73BottomSeed :
     Measurable (definition73BottomSeed (d := d) (M := M)) := by
   refine Measurable.prodMk ?_ measurable_const
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   by_cases h : M.IsBottomEnd edge
-  · simpa only [definition73BottomSeed, dif_pos h] using
+  · simpa only [definition73BottomSeed, dite_eq_left h] using
       (measurable_pi_apply (⟨edge, h⟩ : M.BottomEnd))
-  · simpa only [definition73BottomSeed, dif_neg h] using
+  · simpa only [definition73BottomSeed, dite_eq_right h] using
       (measurable_const : Measurable
         (fun _ : Definition73BottomEndPhaseConfiguration d M ↦ (0 : PhasePoint d)))
 

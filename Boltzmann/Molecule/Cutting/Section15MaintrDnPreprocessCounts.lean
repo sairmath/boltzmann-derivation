@@ -60,7 +60,7 @@ theorem section15MaintrDnDegreeTwoRun_actual_shapes_count
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition S stateMap allC wf {n})
       dsimp only
-      rw [List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append]
       refine ⟨?_, ?_⟩
@@ -138,7 +138,7 @@ private theorem seed_then_cleanup
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition S stateMap allC wf {n})
       dsimp only
-      rw [List.cons_append, List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.cons_append, List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append]
       refine ⟨?_, ?_⟩

@@ -85,7 +85,7 @@ theorem all_mem_regularContactStateSet_upperRepresentativePhaseTransport
   change (deletion.upperRepresentativePhaseTransport state.1,
       fun current : target.incidence.Atom ↦ state.2 (deletion.atomEquiv.symm current).1) ∈
     presentation.definition73RegularContactStateSet epsilon
-  simpa only [definition73RegularContactStateSet, Set.mem_setOf_eq,
+  simpa only [definition73RegularContactStateSet, Set.mem_ofPred_eq,
     incoming, outgoing, kind] using sourceRegular
 
 end

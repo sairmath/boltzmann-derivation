@@ -87,7 +87,7 @@ private theorem measurableEq_prepend (next : Selection tree) (d : ℕ)
       ((ℝ × (Velocity d × Velocity d)) × Parameters next d) ×
         ((ℝ × (Velocity d × Velocity d)) × Parameters next d) => point.1.2))
     measurable_snd.snd
-  simpa only [Set.diagonal, Prod.ext_iff, Set.setOf_and] using head.inter tail
+  simpa only [Set.diagonal, Prod.ext_iff, Set.ofPred_and] using head.inter tail
 
 /-- Literal equality of complete parameter tuples is a measurable event. -/
 instance measurableEqParameters (selection : Selection tree) (d : ℕ) :

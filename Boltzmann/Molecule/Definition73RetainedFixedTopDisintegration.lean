@@ -160,7 +160,7 @@ def fixedTopReader (state : Definition73AllEdgeRealAssociatedVariables d M) :
 
 theorem measurable_fixedTopReader :
     Measurable (fixedTopReader (d := d) (M := M)) := by
-  exact measurable_pi_lambda _ fun edge =>
+  exact Measurable.of_eval fun edge =>
     (measurable_pi_apply edge.1.1).comp measurable_fst
 
 /-- The selected native line block is EXACTLY the literal fixed-top reader,

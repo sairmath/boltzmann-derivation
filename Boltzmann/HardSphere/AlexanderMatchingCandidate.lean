@@ -162,7 +162,7 @@ theorem matchingRealCandidate_apply_unused {d N m : ℕ}
     matchingRealCandidate ε M Z t k = configurationFreeTransport t Z k := by
   classical
   have noEdge : ¬ ∃ e, M.Contains e k := not_exists.mpr unused
-  simp only [matchingRealCandidate, dif_neg noEdge]
+  simp only [matchingRealCandidate, dite_eq_right noEdge]
 
 /-- Empty matching is literally free transport, not an arbitrary physical
 realization or an unrestricted admissible carrier. -/

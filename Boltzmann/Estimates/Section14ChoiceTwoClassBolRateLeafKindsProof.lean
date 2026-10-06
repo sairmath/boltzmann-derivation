@@ -95,7 +95,7 @@ theorem threeLeaf_of_terminal_degree (t : TerminalComponent tree)
           noTop, fun d epsilon => ?_⟩
         show terminalLeafKernel tree (sidedSpineTerminalKind spine t) d epsilon t = _
         rw [kind]
-        exact if_neg noTop
+        exact ite_eq_right noTop
 
 include noEmpty fixedTop small regular in
 /-- **A terminal of degree 2 is a `TwoLeaf`.** -/
@@ -150,12 +150,12 @@ theorem twoLeaf_of_terminal_degree (t : TerminalComponent tree)
             fun d epsilon => ?_⟩
           show terminalLeafKernel tree (sidedSpineTerminalKind spine t) d epsilon t = _
           rw [kind]
-          exact if_pos top
+          exact ite_eq_left top
         · refine Or.inl ⟨.bottom, fixedEndsAreBottom_of_noTop (terminalData tree t)
             (terminalWellFormed tree t) top, fun d epsilon => ?_⟩
           show terminalLeafKernel tree (sidedSpineTerminalKind spine t) d epsilon t = _
           rw [kind]
-          exact if_neg top
+          exact ite_eq_right top
 
 include noEmpty fixedTop small regular in
 /-- The terminal owning an atom of degree 3 (once the atoms before it are cut) is
@@ -193,7 +193,7 @@ theorem stepAtoms_pair (M : RawIncidence) {S A : Finset M.Atom}
   · have spec := Classical.choose_spec (Classical.choose_spec pair)
     refine ⟨_, _, spec.1, spec.2.1, ?_⟩
     unfold stepAtoms
-    rw [dif_pos pair]
+    rw [dite_eq_left pair]
 
 /-- **The leaf certificates of a tally spine** (`TallyLeafStatement`): in the
 sided spine of a certified complete cutting of a regular molecule without empty

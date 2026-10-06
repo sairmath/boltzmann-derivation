@@ -152,7 +152,7 @@ theorem volume_projectedBlockClockDomain_eq_named
         if inside : atom ∈ selected then times (e ⟨atom, inside⟩) else 0
       have originalApply (atom : RetainedSubmoleculeAtom data selected) :
           original atom.1 = times (e atom) := by
-        simp only [original, dif_pos atom.2]
+        simp only [original, dite_eq_left atom.2]
       refine ⟨original, ⟨?_, ?_⟩, ?_⟩
       · intro atom inside
         rw [originalApply ⟨atom, inside⟩]

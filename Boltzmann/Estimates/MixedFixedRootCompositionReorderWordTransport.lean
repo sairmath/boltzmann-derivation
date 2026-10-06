@@ -184,7 +184,7 @@ theorem timeDomain_of_plusTimeZeroExtension_ne_zero {d : ℕ} {data : MoleculeDa
   have inputOutside : ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
       hfull).symm state).2 ∉ definition73RealAssociatedTimeDomain data.layers tau := outside
   apply nonzero
-  rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight, if_neg inputOutside]
+  rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight, ite_eq_right inputOutside]
 
 /-! ## The word graph -/
 

@@ -148,7 +148,7 @@ theorem allowedNoninteractionMultiplier_mem_Icc {s : ℕ} (s_le_N : s ≤ N) (tw
     unfold possibleOverlapNoninteractionFactor definition57PropositionIndicator
     split_ifs <;> norm_num
   exact ⟨Finset.prod_nonneg (fun overlap _ => (factor overlap).1),
-    Finset.prod_le_one (fun overlap _ => (factor overlap).1) (fun overlap _ => (factor overlap).2)⟩
+    Finset.prod_le_one₀ (fun overlap _ => (factor overlap).1) (fun overlap _ => (factor overlap).2)⟩
 
 variable {base Lambda Gamma tau}
 

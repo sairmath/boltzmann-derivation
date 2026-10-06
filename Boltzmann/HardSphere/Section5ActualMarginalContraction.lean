@@ -61,10 +61,10 @@ theorem fullRegularPlacementTerm_L1_bound {cls : Definition511F parameters ell s
       ∫ initial, |density initial| := by
   change Integrable (fun output => fullRegularPlacementTerm (s_le_N := fits) two hd positive tau placement density output) volume ∧ _
   by_cases full : retainedClassIsFull placement.1.1.1
-  · simp only [fullRegularPlacementTerm, dif_pos full]
+  · simp only [fullRegularPlacementTerm, dite_eq_left full]
     exact ⟨integrable_fullRegularRetainedComplementTerm hd positive tau two _ density inputL1,
       integral_abs_fullRegularRetainedComplementTerm_le hd positive two tau _ density inputL1⟩
-  · simp only [fullRegularPlacementTerm, dif_neg full, abs_zero, integral_zero]
+  · simp only [fullRegularPlacementTerm, dite_eq_right full, abs_zero, integral_zero]
     exact ⟨integrable_zero _ _ _, integral_nonneg (fun _ => abs_nonneg _)⟩
 
 include two in
@@ -78,13 +78,13 @@ theorem fullErrorPlacementTerm_L1_bound {cls : Definition511FError parameters el
       ∫ initial, |density initial| := by
   change Integrable (fun output => fullErrorPlacementTerm hd positive tau placement density output) volume ∧ _
   by_cases full : retainedClassIsFull placement.1.1.1
-  · simp only [fullErrorPlacementTerm, dif_pos full]
+  · simp only [fullErrorPlacementTerm, dite_eq_left full]
     refine ⟨integrable_fullErrorRetainedComplementMajorant _ hd positive (by omega : 1 ≤ parameters.Lambda)
       tau density inputL1, ?_⟩
     have bound := integral_fullErrorRetainedComplementMajorant_le
       ⟨placement.1.1.1, placement.1.1.2, full⟩ hd positive (by omega : 1 ≤ parameters.Lambda) tau density inputL1
     simpa only [abs_of_nonneg (fullErrorRetainedComplementMajorant_nonneg _ hd positive tau density _)] using bound
-  · simp only [fullErrorPlacementTerm, dif_neg full, abs_zero, integral_zero]
+  · simp only [fullErrorPlacementTerm, dite_eq_right full, abs_zero, integral_zero]
     exact ⟨integrable_zero _ _ _, integral_nonneg (fun _ => abs_nonneg _)⟩
 
 private theorem finite_marginal_bound {I : Type*} [Finite I]

@@ -169,7 +169,7 @@ theorem p1218_currentCut_newlyFixedPortsAt_sdiff
           (form.trans (M.portForm_of_intact later).symm)
       · have actual : ¬ N0.SegmentIntact R (N0.portEdge p) :=
           fun current => later (agree.mp current)
-        simp only [portForm, actual, later, if_false]
+        simp only [portForm, actual, later, ite_false]
         rfl
     constructor
     · rintro ⟨before, after⟩

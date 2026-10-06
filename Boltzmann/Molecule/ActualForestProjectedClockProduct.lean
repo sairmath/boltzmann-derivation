@@ -113,7 +113,7 @@ theorem exists_partition_projected_clock_product_bound
           data wellFormed wellFormed.parentAcyclic forest surviving connected chosen chosenMember
           tau layer (fun atom _ => singleLayer atom) omitted
   exact (volume_projectedDomain_le_block_product data.layers tau pieces Prod.snd
-    cover disjoint omitted).trans (Finset.prod_le_prod' localBound)
+    cover disjoint omitted).trans (Finset.prod_le_prod localBound)
 
 end
 

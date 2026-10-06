@@ -71,7 +71,7 @@ theorem section14_positive_signed_inputProduct_bol_bound
         (Prod.snd : State → Definition73RealAtomTimes (B).data.incidence)))
       (measurable_const : Measurable (fun _ : State => time))) using 1
     ext state
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hQ : Measurable Q := by
     apply Measurable.ite (((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd).inter cutoff)
@@ -82,16 +82,16 @@ theorem section14_positive_signed_inputProduct_bol_bound
   have product (state : State) : absolute state ≤ ∏ edge, inputs edge (state.1 edge.1) := by
     by_cases member : state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧ ∀ atom, state.2 atom < time
     · dsimp only [absolute, Q, inputs]
-      rw [if_pos member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
+      rw [ite_eq_left member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
     · dsimp only [absolute, Q]
-      rw [if_neg member, abs_zero, ENNReal.ofReal_zero]
+      rw [ite_eq_right member, abs_zero, ENNReal.ofReal_zero]
       exact zero_le
   have domain (state : State) (nonzero : absolute state ≠ 0) :
       state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau := by
     by_contra outside
     apply nonzero
     dsimp only [absolute, Q]
-    rw [if_neg (fun h => outside h.1), abs_zero, ENNReal.ofReal_zero]
+    rw [ite_eq_right (fun h => outside h.1), abs_zero, ENNReal.ofReal_zero]
   have actual := M.section14_originalTree_firstLayer_bol_bound uniqueRoot connected hasAtom allDescendants rhoZero
     schedule presentations hd positiveLayers betaPositive largeLayers tau timeBudget singleLayer he previous inRange
     inputs finite absolute hQ.abs.ennreal_ofReal product domain

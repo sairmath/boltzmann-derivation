@@ -111,7 +111,7 @@ theorem theoremOneClassical_exists_timeJoint_allVelocity_bolRepresentative
   let q : TimeDependentDensity d := fun s =>
     if hs : s ∈ paperSolutionTimeInterval T then Q ⟨s, hs⟩ else fun _ => 0
   have hq_eq (s : ℝ) (hs : s ∈ paperSolutionTimeInterval T) : q s = Q ⟨s, hs⟩ := by
-    simp only [q, dif_pos hs]
+    simp only [q, dite_eq_left hs]
   let F : Boltzmann.Position d × (I × Boltzmann.Velocity d) → ℝ := fun p =>
     Real.exp (beta * ‖p.2.2‖ ^ 2) * (f p.2.1.1 (p.1, p.2.2)).toReal
   let G : Boltzmann.Position d × (I × Boltzmann.Velocity d) → ℝ := fun p =>

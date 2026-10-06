@@ -103,10 +103,10 @@ theorem restoredObservable_step_done_indicator {source target : MoleculeData}
   simp only [Set.indicator_apply, Set.mem_preimage, stateTransport_update_site,
     stateTransport_zeroExpansion]
   by_cases hs : state ∈ P
-  · simp only [hs, if_true]
+  · simp only [hs, ite_true]
     rw [clockBlockObservable_singleton_state schedule deletion.sourceWellFormed.linePathWellFormed
       presentations deletion.site.atom epsilon (zeroExpansion deletion state) Q hQ]
-  · simp only [hs, if_false, lintegral_zero]
+  · simp only [hs, ite_false, lintegral_zero]
 
 /-! ## 3. Along a whole deletion prefix -/
 

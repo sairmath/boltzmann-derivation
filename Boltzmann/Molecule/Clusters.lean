@@ -256,7 +256,7 @@ theorem cSkeletonEdgeForm_eq_bond_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     split <;> simp [htwo]
 
 @[simp]
@@ -267,7 +267,7 @@ theorem cSkeletonEdgeForm_eq_nonemptyEnd_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     by_cases hone : M.cSkeletonEndpointSlotNumber hpath edge = 1
     · simp [hone]
     · simp [hone]
@@ -281,7 +281,7 @@ theorem cSkeletonEdgeForm_eq_emptyEnd_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     by_cases hone : M.cSkeletonEndpointSlotNumber hpath edge = 1
     · simp [hone]
     · have hzero : M.cSkeletonEndpointSlotNumber hpath edge = 0 := by omega

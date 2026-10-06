@@ -90,7 +90,7 @@ theorem p1218_lower_single_normalize_exists
     · exact nShapes sa entry
   · change ((S, {n}) :: N.steps).countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0
     change N.steps.countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0 at nFour
-    simpa only [List.countP_cons, noFour, decide_false, Bool.false_eq_true, if_false, Nat.add_zero]
+    simpa only [List.countP_cons, noFour, decide_false, Bool.false_eq_true, ite_false, Nat.add_zero]
       using nFour
   · intro sa entry
     change sa ∈ (S, {n}) :: N.steps at entry

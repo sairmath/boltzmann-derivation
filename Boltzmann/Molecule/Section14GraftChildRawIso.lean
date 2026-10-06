@@ -40,9 +40,9 @@ theorem child_edgeForm (edge : (S).Edge) :
     rw [root_bottomEdge_read, incomingEdge_old]
     exact (oldEdge_injective branches kind slot).eq_iff
   by_cases incoming : edge = Section14GraftBranch.sourceEdgeEquiv (branches slot) (Section14GraftBranch.rootEdge (branches slot))
-  · exact (read.trans (if_pos (test.mpr incoming))).trans ((congrArg (S).edgeForm incoming).trans
+  · exact (read.trans (ite_eq_left (test.mpr incoming))).trans ((congrArg (S).edgeForm incoming).trans
       (Section14GraftBranch.source_root_fixed (branches slot) occupied)).symm
-  · exact (read.trans (if_neg (fun equal => incoming (test.mp equal)))).trans (old_edgeForm branches kind slot edge incoming)
+  · exact (read.trans (ite_eq_right (fun equal => incoming (test.mp equal)))).trans (old_edgeForm branches kind slot edge incoming)
 
 private theorem source_no_links (branch : Section14TreeBranchClass) :
     (Section14GraftBranch.source branch).linkCount = 0 := by

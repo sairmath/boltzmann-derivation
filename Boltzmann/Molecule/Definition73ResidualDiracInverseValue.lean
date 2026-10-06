@@ -103,7 +103,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
   by_cases zeroIn : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∈
       definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom ''
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom
-  · rw [if_pos zeroIn]
+  · rw [ite_eq_left zeroIn]
     have inTarget : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∈
         coordinates.target := by
       rw [readers.2.2]
@@ -118,7 +118,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
       schedule hpath presentations epsilon bottom (coordinates.symm 0) strict
       ((literalZero_iff_radiusTarget hpath presentations epsilon bottom
         (coordinates.symm 0)).mp literalZero)
-  · rw [if_neg zeroIn]
+  · rw [ite_eq_right zeroIn]
     apply definition73FixedBottomResidualDiracMeasure_eq_zero_of_no_residual
       schedule hpath presentations epsilon bottom
     rintro ⟨outputs, strict, radiusTarget⟩

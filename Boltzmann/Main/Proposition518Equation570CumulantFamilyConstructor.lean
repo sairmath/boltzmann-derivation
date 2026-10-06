@@ -113,7 +113,7 @@ theorem equation570CumulantFamilyOfCorrelation_eq
     (Finset.mem_erase.mp hH).1
   have hproper : H.1 ⊂ Q :=
     equation570ConstructorSubset_strict_of_ne_top H hne
-  rw [dif_pos hproper]
+  rw [dite_eq_left hproper]
 
 private theorem equation570ConstructorTopTensor
     {d : ℕ} (f : Boltzmann.PhasePoint d → ℝ)

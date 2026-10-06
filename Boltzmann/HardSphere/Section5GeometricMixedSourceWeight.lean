@@ -120,7 +120,7 @@ theorem iteratedSourceWeight_freeEndRetag
   induction n with
   | zero => rfl
   | succ n ih =>
-      simp only [iteratedSourceWeight, if_true, Bool.false_eq_true, if_false]
+      simp only [iteratedSourceWeight, ite_true, Bool.false_eq_true, ite_false]
       rw [ih (by omega)]
       exact sourceStep_freeMolecule _ _ _ _ _ _ _ _ _ _ _
 

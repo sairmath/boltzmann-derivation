@@ -117,12 +117,12 @@ phase and every clock is kept. -/
 theorem substEmptyB_fst_of_empty {d : ℕ} (M : RawIncidence)
     (s : Definition73AllEdgeRealAssociatedVariables d M) (ζ : M.Edge → PhasePoint d)
     {e : M.Edge} (empty : M.edgeForm e = .emptyEnd) :
-    (substEmptyB M s ζ).1 e = ζ e := if_pos empty
+    (substEmptyB M s ζ).1 e = ζ e := ite_eq_left empty
 
 theorem substEmptyB_fst_of_ne {d : ℕ} (M : RawIncidence)
     (s : Definition73AllEdgeRealAssociatedVariables d M) (ζ : M.Edge → PhasePoint d)
     {e : M.Edge} (nonempty : M.edgeForm e ≠ .emptyEnd) :
-    (substEmptyB M s ζ).1 e = s.1 e := if_neg nonempty
+    (substEmptyB M s ζ).1 e = s.1 e := ite_eq_right nonempty
 
 /-- Substituting the values of the state itself changes nothing. -/
 theorem substEmptyB_self {d : ℕ} (M : RawIncidence)
@@ -130,8 +130,8 @@ theorem substEmptyB_self {d : ℕ} (M : RawIncidence)
     substEmptyB M s s.1 = s := by
   refine Prod.ext (funext fun e => ?_) rfl
   by_cases empty : M.edgeForm e = .emptyEnd
-  · exact if_pos empty
-  · exact if_neg empty
+  · exact ite_eq_left empty
+  · exact ite_eq_right empty
 
 /-- Two substitutions: the second one wins. -/
 theorem substEmptyB_substEmptyB {d : ℕ} (M : RawIncidence)
@@ -139,25 +139,25 @@ theorem substEmptyB_substEmptyB {d : ℕ} (M : RawIncidence)
     substEmptyB M (substEmptyB M s ζ) ζ₂ = substEmptyB M s ζ₂ := by
   refine Prod.ext (funext fun e => ?_) rfl
   by_cases empty : M.edgeForm e = .emptyEnd
-  · exact (if_pos empty).trans (if_pos empty).symm
-  · exact (if_neg empty).trans ((if_neg empty).trans (if_neg empty).symm)
+  · exact (ite_eq_left empty).trans (ite_eq_left empty).symm
+  · exact (ite_eq_right empty).trans ((ite_eq_right empty).trans (ite_eq_right empty).symm)
 
 /-- Joint measurability in the state and the substituted values. -/
 theorem measurable_substEmptyB_prod {d : ℕ} (M : RawIncidence) :
     Measurable (fun p : Definition73AllEdgeRealAssociatedVariables d M × (M.Edge → PhasePoint d) =>
       substEmptyB M p.1 p.2) := by
-  refine Measurable.prodMk (measurable_pi_lambda _ fun e => ?_) measurable_fst.snd
+  refine Measurable.prodMk (Measurable.of_eval fun e => ?_) measurable_fst.snd
   by_cases empty : M.edgeForm e = .emptyEnd
   · have read : (fun p : Definition73AllEdgeRealAssociatedVariables d M × (M.Edge → PhasePoint d) =>
         if M.edgeForm e = .emptyEnd then p.2 e else p.1.1 e) = fun p => p.2 e :=
-      funext fun _ => if_pos empty
+      funext fun _ => ite_eq_left empty
     change Measurable (fun p : Definition73AllEdgeRealAssociatedVariables d M ×
       (M.Edge → PhasePoint d) => if M.edgeForm e = .emptyEnd then p.2 e else p.1.1 e)
     rw [read]
     exact (measurable_pi_apply e).comp measurable_snd
   · have read : (fun p : Definition73AllEdgeRealAssociatedVariables d M × (M.Edge → PhasePoint d) =>
         if M.edgeForm e = .emptyEnd then p.2 e else p.1.1 e) = fun p => p.1.1 e :=
-      funext fun _ => if_neg empty
+      funext fun _ => ite_eq_right empty
     change Measurable (fun p : Definition73AllEdgeRealAssociatedVariables d M ×
       (M.Edge → PhasePoint d) => if M.edgeForm e = .emptyEnd then p.2 e else p.1.1 e)
     rw [read]
@@ -179,7 +179,7 @@ def OnlyEmptyB {d : ℕ} (M : RawIncidence)
 
 theorem onlyEmptyB_substEmptyB {d : ℕ} (M : RawIncidence) (ζ : M.Edge → PhasePoint d) :
     OnlyEmptyB M (fun s => substEmptyB M s ζ) :=
-  fun _ => ⟨fun _ nonempty => if_neg nonempty, rfl⟩
+  fun _ => ⟨fun _ nonempty => ite_eq_right nonempty, rfl⟩
 
 /-- **Substitution on the edges satisfying `p`** (used with `p` a set of
 empty ends; `p := (· ∈ E)` for a set `E`). -/
@@ -191,7 +191,7 @@ empty ends; `p := (· ∈ E)` for a set `E`). -/
 theorem onlyEmptyB_substSetB {d : ℕ} (M : RawIncidence) (p : M.Edge → Prop) [DecidablePred p]
     (onEmpty : ∀ e, p e → M.edgeForm e = .emptyEnd) (ζ : M.Edge → PhasePoint d) :
     OnlyEmptyB M (fun s => substSetB M p s ζ) :=
-  fun _ => ⟨fun e nonempty => if_neg fun pe => nonempty (onEmpty e pe), rfl⟩
+  fun _ => ⟨fun e nonempty => ite_eq_right fun pe => nonempty (onEmpty e pe), rfl⟩
 
 /-- A substitution on a set of empty ends is a substitution of all empty
 ends, with the unsubstituted empty ends keeping their values. -/
@@ -201,23 +201,23 @@ theorem substSetB_eq_substEmptyB {d : ℕ} (M : RawIncidence) (p : M.Edge → Pr
     substSetB M p s ζ = substEmptyB M s (fun e => if p e then ζ e else s.1 e) := by
   refine Prod.ext (funext fun e => ?_) rfl
   by_cases empty : M.edgeForm e = .emptyEnd
-  · exact (if_pos empty).symm
+  · exact (ite_eq_left empty).symm
   · have notP : ¬ p e := fun pe => empty (onEmpty e pe)
-    exact (if_neg notP).trans (if_neg empty).symm
+    exact (ite_eq_right notP).trans (ite_eq_right empty).symm
 
 theorem measurable_substSetB {d : ℕ} (M : RawIncidence) (p : M.Edge → Prop) [DecidablePred p]
     (ζ : M.Edge → PhasePoint d) :
     Measurable (fun s : Definition73AllEdgeRealAssociatedVariables d M => substSetB M p s ζ) := by
-  refine Measurable.prodMk (measurable_pi_lambda _ fun e => ?_) measurable_snd
+  refine Measurable.prodMk (Measurable.of_eval fun e => ?_) measurable_snd
   by_cases pe : p e
   · have read : (fun s : Definition73AllEdgeRealAssociatedVariables d M =>
-        if p e then ζ e else s.1 e) = fun _ => ζ e := funext fun _ => if_pos pe
+        if p e then ζ e else s.1 e) = fun _ => ζ e := funext fun _ => ite_eq_left pe
     change Measurable (fun s : Definition73AllEdgeRealAssociatedVariables d M =>
       if p e then ζ e else s.1 e)
     rw [read]
     exact measurable_const
   · have read : (fun s : Definition73AllEdgeRealAssociatedVariables d M =>
-        if p e then ζ e else s.1 e) = fun s => s.1 e := funext fun _ => if_neg pe
+        if p e then ζ e else s.1 e) = fun s => s.1 e := funext fun _ => ite_eq_right pe
     change Measurable (fun s : Definition73AllEdgeRealAssociatedVariables d M =>
       if p e then ζ e else s.1 e)
     rw [read]
@@ -342,7 +342,7 @@ theorem generalCutFixedPhaseFromFree_substEmptyB {d : ℕ}
   unfold generalCutFixedPhaseFromFree
   cases generalCutFixedEdgeEquiv wf.linePathWellFormed wf.parentAcyclic S edge with
   | inl original => rfl
-  | inr block => exact if_neg (generalCutAnchorFreeStar_ne_emptyEnd data wf S block.1)
+  | inr block => exact ite_eq_right (generalCutAnchorFreeStar_ne_emptyEnd data wf S block.1)
 
 /-- **The copied boundary does not read the empty ends of the free state.** -/
 theorem copiedBoundary_substEmptyB (full : data.IsFull) {d : ℕ}
@@ -392,7 +392,7 @@ theorem recoverOriginalCutPair_substEmptyB_empty {d : ℕ}
       ζ (freeEmptyImageB data wf S e empty) := by
   rw [recoverOriginalCutPair_fst_apply, originalEdgeInCut_freeEmptyImageB data wf S e empty,
     ← generalCutOutputEdgeSumEquiv_inl, Equiv.symm_apply_apply, Sum.elim_inl]
-  exact if_pos (freeEmptyImageB_emptyEnd data wf S e empty)
+  exact ite_eq_left (freeEmptyImageB_emptyEnd data wf S e empty)
 
 /-- **Every other edge of `data` keeps its value.** -/
 theorem recoverOriginalCutPair_substEmptyB_of_ne {d : ℕ}
@@ -408,7 +408,7 @@ theorem recoverOriginalCutPair_substEmptyB_of_ne {d : ℕ}
       (originalEdgeInCut wf.linePathWellFormed wf.parentAcyclic S e) with
   | inl f =>
       simp only [Sum.elim_inl]
-      apply if_neg
+      apply ite_eq_right
       intro fEmpty
       apply cutNonempty
       have whole := congrArg (generalCutOutputEdgeSumEquiv data wf S) split
@@ -445,9 +445,9 @@ theorem recoverOriginalCutPair_substEmptyB {d : ℕ}
   refine Prod.ext (funext fun e => ?_) rfl
   by_cases empty : data.incidence.edgeForm e = .emptyEnd
   · rw [recoverOriginalCutPair_substEmptyB_empty data wf S s c ζ e empty, ← matched e empty]
-    exact (if_pos empty).symm
+    exact (ite_eq_left empty).symm
   · rw [recoverOriginalCutPair_substEmptyB_of_ne data wf S s c ζ e empty]
-    exact (if_neg empty).symm
+    exact (ite_eq_right empty).symm
 
 /-- The instance with the full-free STAR reader. -/
 theorem recoverOriginalCutPair_substEmptyB_originalFreeEdge (full : data.IsFull) {d : ℕ}
@@ -578,8 +578,8 @@ theorem emptyPairB_substSetB {d : ℕ} (p : data.incidence.Edge → Prop) [Decid
   right := onlyEmptyB_substSetB _ p pEmpty ζ'
   matched _ _ copy e empty := by
     by_cases pe : p e
-    · exact (if_pos pe).trans ((matched e empty pe).trans (if_pos ((mem e empty).mp pe)).symm)
-    · exact (if_neg pe).trans ((copy e empty).trans (if_neg (mt (mem e empty).mpr pe)).symm)
+    · exact (ite_eq_left pe).trans ((matched e empty pe).trans (ite_eq_left ((mem e empty).mp pe)).symm)
+    · exact (ite_eq_right pe).trans ((copy e empty).trans (ite_eq_right (mt (mem e empty).mpr pe)).symm)
 
 /-- The subset version through the full-free STAR reader: a set `p` of empty
 ends of `data` and its preimage in the free output. -/

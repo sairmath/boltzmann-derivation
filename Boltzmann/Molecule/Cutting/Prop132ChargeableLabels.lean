@@ -130,9 +130,9 @@ theorem p132_actual_phase_chargeable_loss_bound
         M.proposition132BrokenAtCut source sa.1 sa.2 ∩ M.proposition132ChargeableLabels source sa.1 ⊆
           M.proposition132BrokenAtCut source sa.1 sa.2)).trans (state ▸ bound)
     rcases good with four | pair
-    · rw [if_pos four]
+    · rw [ite_eq_left four]
       omega
-    · rw [if_pos pair]
+    · rw [ite_eq_left pair]
       omega
   · have empty : M.proposition132BrokenAtCut source sa.1 sa.2 ∩
         M.proposition132ChargeableLabels source sa.1 = ∅ := by

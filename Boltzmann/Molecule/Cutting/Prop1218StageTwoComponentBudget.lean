@@ -227,7 +227,7 @@ theorem p1218_cycleRemoteCharge_component_budget
       currentForest currentNoReverse bL bNonempty bConnected
       (p1218_stageTwoOvBoundary_subset S L B hq)
     change M.degreeIn P q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-    rw [if_pos hq] at law
+    rw [ite_eq_left hq] at law
     omega
   have boundarySurvival (q : M.Atom) (hq : q ∈ Q) : q ∈ T ↔ q ∈ F := by
     have survives := p1218_singleComponentsTrace_survives_iff hpath hno pU dtrace

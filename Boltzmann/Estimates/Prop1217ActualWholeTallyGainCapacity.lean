@@ -58,7 +58,7 @@ private theorem single_step_sigma {M : RawIncidence}
       omega
     have step := M.sigmaTwo_erase path acyclic regular noTwo member
     have isTwo : M.PieceIsTwo S A := ⟨n, atoms, degree⟩
-    simp only [if_pos isTwo, if_neg notPair, if_neg notFour]
+    simp only [ite_eq_left isTwo, ite_eq_right notPair, ite_eq_right notFour]
     rw [atoms, Finset.sdiff_singleton_eq_erase]
     omega
   · obtain ⟨n, atoms, degree⟩ := three
@@ -82,7 +82,7 @@ private theorem single_step_sigma {M : RawIncidence}
       subst m
       omega
     have step := M.sigmaTwo_erase path acyclic regular noTwo member
-    simp only [if_neg notTwo, if_neg notPair, if_neg notFour]
+    simp only [ite_eq_right notTwo, ite_eq_right notPair, ite_eq_right notFour]
     rw [atoms, Finset.sdiff_singleton_eq_erase]
     omega
   · obtain ⟨n, atoms, degree⟩ := four
@@ -102,7 +102,7 @@ private theorem single_step_sigma {M : RawIncidence}
       simp [atoms] at count
     have step := M.sigmaTwo_erase path acyclic regular noTwo member
     have isFour : M.PieceIsFour S A := ⟨n, atoms, degree⟩
-    simp only [if_neg notTwo, if_neg notPair, if_pos isFour]
+    simp only [ite_eq_right notTwo, ite_eq_right notPair, ite_eq_left isFour]
     rw [atoms, Finset.sdiff_singleton_eq_erase]
     omega
   · have count := M.card_eq_two_of_pieceIsThirtyThree pair.1
@@ -114,7 +114,7 @@ private theorem single_step_sigma {M : RawIncidence}
       rintro ⟨n, atoms, _⟩
       simp [atoms] at count
     have step := M.sigmaTwo_sdiff_thirtyThreeA path acyclic regular noTwo inside pair
-    simp only [if_neg notTwo, if_pos pair, if_neg notFour]
+    simp only [ite_eq_right notTwo, ite_eq_left pair, ite_eq_right notFour]
     omega
 
 private theorem recorded_sigma {M : RawIncidence}
@@ -306,7 +306,7 @@ private theorem step_gain_capacity {data : MoleculeData} {d : ℕ}
       exact InitialGainBottomCapacity.card_at_atom_le_two gain wf n
     by_cases paid : (InitialGainAllocation.onAtoms gain sa.2).Nonempty
     · have good := goodOfMarked (Or.inl isThree) paid
-      simp only [if_pos good]
+      simp only [ite_eq_left good]
       split_ifs <;> omega
     · have zero := Finset.not_nonempty_iff_eq_empty.mp paid
       rw [zero, Finset.card_empty]
@@ -318,7 +318,7 @@ private theorem step_gain_capacity {data : MoleculeData} {d : ℕ}
       exact InitialGainBottomCapacity.card_at_atom_le_two gain wf n
     by_cases paid : (InitialGainAllocation.onAtoms gain sa.2).Nonempty
     · have good := goodOfMarked (Or.inr isFour) paid
-      simp only [if_pos good]
+      simp only [ite_eq_left good]
       split_ifs <;> omega
     · have zero := Finset.not_nonempty_iff_eq_empty.mp paid
       rw [zero, Finset.card_empty]

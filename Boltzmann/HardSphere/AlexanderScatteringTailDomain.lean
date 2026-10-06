@@ -146,7 +146,7 @@ theorem isOpen_alexanderNondegenerateFreeTailDomain
             (inner ℝ ((Z i).1 - (Z j).1) ((Z i).2 - (Z j).2)) ^ 2 <
               ‖(Z i).2 - (Z j).2‖ ^ 2 * (‖(Z i).1 - (Z j).1‖ ^ 2 - ε ^ 2))} := by
     ext Z
-    simp only [mem_iInter, mem_setOf_eq,
+    simp only [mem_iInter, mem_ofPred_eq,
       mem_alexanderNondegenerateFreeTailDomain_iff nonnegative]
   rw [carrier]
   apply isOpen_iInter_of_finite
@@ -155,7 +155,7 @@ theorem isOpen_alexanderNondegenerateFreeTailDomain
   intro j
   apply isOpen_iInter_of_finite
   intro _different
-  simp only [setOf_and, setOf_or]
+  simp only [ofPred_and, ofPred_or]
   apply IsOpen.inter (isOpen_lt continuous_const (by fun_prop))
   apply IsOpen.inter (isOpen_lt continuous_const (by fun_prop))
   exact (isOpen_lt continuous_const (by fun_prop)).union (isOpen_lt (by fun_prop) (by fun_prop))

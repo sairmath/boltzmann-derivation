@@ -47,7 +47,7 @@ private theorem freePhase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -86,7 +86,7 @@ private theorem fourPhase_contact_null
       (volume : Measure (PhasePoint d))) bad = 0 := by
     rw [Measure.measure_prod_null badMeasurable]
     filter_upwards [] with phases
-    simpa [bad, Set.preimage_setOf_eq, dist_comm] using
+    simpa [bad, Set.preimage_ofPred_eq, dist_comm] using
       freePhase_contact_null he
         (definition73ActualCollisionContactTime epsilon (phases 0, phases 1))
         (Kinetic.freeTransport

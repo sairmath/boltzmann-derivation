@@ -97,7 +97,7 @@ theorem native_unpaid_speed_after_kept_le
       exact congrArg (fun r : ℝ => 1 + r)
         (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
           data wf selection dimension epsilon state regular atom)
-    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le₀ subset
       (fun _ _ => zero_le_one.trans (le_add_of_nonneg_right (norm_nonneg _)))
       (fun _ _ _ => le_add_of_nonneg_right (norm_nonneg _))
 
@@ -772,14 +772,14 @@ theorem CPSAt.support {target : MoleculeData} {dimension : ℕ}
     funext b original
     by_cases hQ : Q original = 0
     · simp only [hQ, zero_mul]
-    · rw [if_pos (originalSupport original hQ)]
+    · rw [ite_eq_left (originalSupport original hQ)]
   have same := joint (fun b state original => if regular state then H b original else 0)
     scalar state
   rw [← gate] at same
   have vanishes : current.lift
       (fun b original => Q original * (if regular state then H b original else 0))
       scalar state = 0 := by
-    simpa only [if_neg outside, mul_zero] using zero scalar state
+    simpa only [ite_eq_right outside, mul_zero] using zero scalar state
   exact nonzero (same.trans vanishes)
 
 private theorem CPSAt.afterKept_zero {target : MoleculeData} {dimension : ℕ}
@@ -1693,7 +1693,7 @@ private theorem speed_gaussian_original_zero_of_weighted_zero
     · have payloadZero : Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
           p hd two f0 finite input beta original = 0 := by
         simpa only [coveredWeightedGraphOriginalTest, Set.indicator_of_mem cell,
-          if_pos paid.1] using zeroQ
+          ite_eq_left paid.1] using zeroQ
       exact False.elim (paid.2.2 payloadZero)
     · rfl
   · exact Set.indicator_of_notMem cell _
@@ -1977,7 +1977,7 @@ private theorem covered_weighted_payload_zero_outside_time
       p hd two f0 finite input beta original = 0 := by
   have qZero : coveredPlusQ p hd two f0 finite input original = 0 := by
     unfold coveredPlusQ
-    rw [if_neg outside, mul_zero]
+    rw [ite_eq_right outside, mul_zero]
   have payloadZero : coveredPlusPayload p hd two f0 finite input original = 0 := by
     unfold coveredPlusPayload
     by_cases member : original ∈
@@ -2029,7 +2029,7 @@ theorem covered_weighted_original_flux_J_zero_outside_projected_clocks
     funext obs
     by_cases graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
         wordReadbackGraph output leaf no33B choices orientations input.presentations
-    · rw [if_pos graph]
+    · rw [ite_eq_left graph]
       have outsideTime : obs.2.2 ∉ definition73RealAssociatedTimeDomain
           source.molecule.data.layers input.tau := by
         intro intime
@@ -2038,7 +2038,7 @@ theorem covered_weighted_original_flux_J_zero_outside_projected_clocks
           input.tau intime)
       rw [covered_weighted_payload_zero_outside_time p hd two f0 finite beta obs.2 outsideTime,
         mul_zero]
-    · rw [if_neg graph, mul_zero]
+    · rw [ite_eq_right graph, mul_zero]
   rw [testZero]
   have zeroPair := wordPairing_const_mul output leaf no33B choices schedule
     input.presentations theta (0 : ℝ≥0∞) (by simp)
@@ -2357,7 +2357,7 @@ private theorem actual_prefix_original_gaussian_position_box
         ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
           original).2 ∉ definition73RealAssociatedTimeDomain
             source.molecule.data.layers input.tau := outside
-    rw [if_neg outsideInput, mul_zero]
+    rw [ite_eq_right outsideInput, mul_zero]
   have sector := (covered_speed_gaussian_reweight_data p hd two f0 finite output leaf no33B
     choices orientations schedule theta tau_same beta betaPositive q ell before highest
       T horizon Bq BqNonnegative solutionBound alpha Cv).2.2.2 state nonzero

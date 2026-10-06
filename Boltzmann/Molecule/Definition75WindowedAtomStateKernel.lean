@@ -539,7 +539,7 @@ theorem definition75WindowedCompatibleAtomPhaseTimeKernel_apply_eq_dirac_of_topE
     restrict_dirac'
       (presentation.measurableSet_definition75ClosedInductionCompatibleOutputSet
         zFixed layers tau tMin)]
-  exact if_pos houtputWindow
+  exact ite_eq_left houtputWindow
 
 /-- Nonnegative-test evaluation of the same supplied local contact.  The
 output order is `(compatible phase pair, time)` and no measurability premise

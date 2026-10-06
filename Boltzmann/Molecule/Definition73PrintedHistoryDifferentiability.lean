@@ -107,7 +107,7 @@ theorem isOpen_definition73PrintedHistoryStrictStratum
     (presentations : M.Definition73AtomBranchPresentationFamily) :
     IsOpen (definition73PrintedHistoryStrictStratum (d := d) hpath presentations) := by
   unfold definition73PrintedHistoryStrictStratum
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply isOpen_iInter_of_finite
   intro atom
   have hincoming := continuous_definition73HistoryIncoming (d := d) hpath presentations atom

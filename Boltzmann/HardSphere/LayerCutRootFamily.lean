@@ -115,7 +115,7 @@ theorem layerCutRootFamily_of_pos (k : CumulantLayerIndex ell.1)
       (M.data.layers.linesCrossingAt
         (layerCutSourcePhysicalLayer parameters ell M representative
           ⟨k.1, Finset.mem_Icc.mpr ⟨positive, (Finset.mem_Icc.mp k.2).2⟩⟩)).image M.labels := by
-  simp only [layerCutRootFamily, dif_pos positive]
+  simp only [layerCutRootFamily, dite_eq_left positive]
 
 /-- The root index attached to an actual piece has its original crossing labels. -/
 @[simp] theorem layerCutRootFamily_current

@@ -79,13 +79,13 @@ theorem actual_native_primitive_port_choice13_run_program
   intro ctx gain chosen
   by_cases preferOne : gain result.three ≤ gain result.one
   · have same : chosen = result.one := by
-      exact if_pos preferOne
+      exact ite_eq_left preferOne
     rw [same]
     exact ⟨Or.inl rfl, result.oneStart, rfl,
       q97_actual_primitive_port_run_program data d result.one result.oneStart,
       result.oneNormal, (max_eq_left preferOne).symm⟩
   · have same : chosen = result.three := by
-      exact if_neg preferOne
+      exact ite_eq_right preferOne
     rw [same]
     exact ⟨Or.inr rfl, result.threeStart, result.threeEnd.trans result.oneEnd.symm,
       q97_actual_primitive_port_run_program data d result.three result.threeStart,

@@ -224,10 +224,10 @@ variable {M : RawIncidence} {P : Set M.Edge}
     (graft M P donor z).2 = z.2 := rfl
 
 theorem graft_fst_of_mem (donor z : Definition73AllEdgeRealAssociatedVariables d M)
-    {e : M.Edge} (h : e ∈ P) : (graft M P donor z).1 e = donor.1 e := if_pos h
+    {e : M.Edge} (h : e ∈ P) : (graft M P donor z).1 e = donor.1 e := ite_eq_left h
 
 theorem graft_fst_of_not_mem (donor z : Definition73AllEdgeRealAssociatedVariables d M)
-    {e : M.Edge} (h : e ∉ P) : (graft M P donor z).1 e = z.1 e := if_neg h
+    {e : M.Edge} (h : e ∉ P) : (graft M P donor z).1 e = z.1 e := ite_eq_right h
 
 /-- Two grafts on the same edges: the outer donor wins. -/
 theorem graft_graft (a b z : Definition73AllEdgeRealAssociatedVariables d M) :
@@ -249,11 +249,11 @@ theorem graft_eq_of_agree (donor : Definition73AllEdgeRealAssociatedVariables d 
 
 theorem measurable_graft (donor : Definition73AllEdgeRealAssociatedVariables d M) :
     Measurable (graft M P donor) := by
-  refine Measurable.prodMk (measurable_pi_lambda _ fun e => ?_) measurable_snd
+  refine Measurable.prodMk (Measurable.of_eval fun e => ?_) measurable_snd
   by_cases h : e ∈ P
-  · simp only [h, if_true]
+  · simp only [h, ite_true]
     exact measurable_const
-  · simp only [h, if_false]
+  · simp only [h, ite_false]
     exact (measurable_pi_apply e).comp measurable_fst
 
 /-- **Two states with the same clocks and the same phase at every port edge**

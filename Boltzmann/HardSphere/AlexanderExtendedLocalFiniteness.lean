@@ -49,7 +49,7 @@ theorem isClosed_extendedEnabledContactLocus (d N : ℕ) (ε : ℝ) :
         {Z : Boltzmann.Configuration d N | ActiveContact ε Z i j ∧
           contactNormalVelocityScalar Z i j ≤ 0} := by
     ext Z
-    simp only [extendedEnabledContactLocus, Set.mem_setOf_eq, Set.mem_iUnion]
+    simp only [extendedEnabledContactLocus, Set.mem_ofPred_eq, Set.mem_iUnion]
   rw [he]
   apply isClosed_iUnion_of_finite
   intro i

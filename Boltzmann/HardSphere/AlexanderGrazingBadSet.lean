@@ -46,7 +46,7 @@ theorem volume_homogeneousQuadratic_level
       intro h
       have heval : p.eval 0 = 0 := by rw [h]; simp
       exact hc (by simpa [p] using heval)
-    apply (Polynomial.finite_setOf_isRoot hp).subset
+    apply (Polynomial.finite_setOfPred_isRoot hp).subset
     intro t ht
     change p.eval t = 0
     change Q (t • x) + c = 0 at ht
@@ -245,7 +245,7 @@ theorem volume_linearGrazingInitialSet
   have hpair (i j : Fin N) : volume {z : Boltzmann.Configuration d N |
       i ≠ j ∧ z i - z j ∈ affineGrazingEnvelope d epsilon} = 0 := by
     by_cases hij : i = j
-    · simp only [hij, ne_eq, not_true_eq_false, false_and, Set.setOf_false, measure_empty]
+    · simp only [hij, ne_eq, not_true_eq_false, false_and, Set.ofPred_false, measure_empty]
     · exact measure_mono_null (fun _ hz => hz.2)
         (volume_configuration_pairGrazingEnvelope hepsilon i j hij)
   have hunion : volume (⋃ i : Fin N, ⋃ j : Fin N,

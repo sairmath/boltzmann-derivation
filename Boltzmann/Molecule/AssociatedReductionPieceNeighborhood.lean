@@ -91,7 +91,7 @@ theorem AssociatedTopologicalReduction.segmentPiece_times_mem_nhds_of_isCMolecul
       exact lt_of_le_of_ne (NNReal.coe_le_coe.mp (queryCell.2 atom incidence)) (noAtom atom)
   have strictOpen : IsOpen strictCell := by
     dsimp only [strictCell]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_iInter_of_finite fun atom =>
       isOpen_iInter_of_finite fun _ => ?_).inter ?_
     · exact isOpen_lt continuous_const continuous_id

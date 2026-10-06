@@ -176,8 +176,8 @@ private theorem boundary_free_form (M : LabeledMolecule)
       | other => other) = M.data.incidence.edgeForm edge
   simp only [Finset.mem_singleton]
   by_cases same : edge = rootTop
-  · rw [if_pos same, same, rootFree]
-  · rw [if_neg same]
+  · rw [ite_eq_left same, same, rootFree]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl

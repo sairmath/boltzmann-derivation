@@ -94,7 +94,7 @@ theorem normalized_actualSource_phase_box_mass
       Metric.closedBall (0 : Velocity d) velocityRadius
   have seedMeasurable : Measurable seed :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   have sourceMap : actualSource data wf d epsilon =
       (volume : Measure (PhasePoint d)).map seed := by
     change (canonicalSchedule wf).definition73ScheduledRegularJointMeasure

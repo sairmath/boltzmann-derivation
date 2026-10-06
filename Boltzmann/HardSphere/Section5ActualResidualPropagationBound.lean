@@ -44,8 +44,8 @@ private def ownerIso : PhysicalLabeledMoleculeIso (retainedCanonicalOneLayer spl
 private def nativeChart : Configuration d (owner split small).1.data.incidence.lineCount ≃ᵐ
     Configuration d (retainedCanonicalOneLayer split).molecule.data.incidence.lineCount where
   toEquiv := (ownerIso split small roots).dataIso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-  measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
+  measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+  measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
 
 private theorem nativeChart_preserving : MeasurePreserving (nativeChart (d := d) split small roots) :=
   moleculeDataIso_configurationEquiv_measurePreserving (ownerIso split small roots).dataIso d
@@ -239,7 +239,7 @@ private theorem class_bound
             ∑ permutation, term permutation head := by
         funext head
         unfold actualRegularClassPropagatedResidual
-        rw [dif_pos present]
+        rw [dite_eq_left present]
         change (if active : anchor.representative.1.data.IsFull then
           definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) *
             ∑ permutation, rootIntegral (orbitSplit two cls anchor active permutation)
@@ -247,7 +247,7 @@ private theorem class_bound
               hd positive tau (residual (owner (orbitSplit two cls anchor active permutation)
                 (orbitSmall two cls anchor active permutation)).1.data.incidence.lineCount) head
           else 0) = _
-        rw [dif_pos full]
+        rw [dite_eq_left full]
       rw [read]
       refine ⟨sumL1.const_mul _, ?_⟩
       change (∫ head, |definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) *
@@ -263,7 +263,7 @@ private theorem class_bound
           fun _ => 0 := by
         funext head
         unfold actualRegularClassPropagatedResidual
-        rw [dif_pos present]
+        rw [dite_eq_left present]
         change (if active : anchor.representative.1.data.IsFull then
           definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) *
             ∑ permutation, rootIntegral (orbitSplit two cls anchor active permutation)
@@ -271,14 +271,14 @@ private theorem class_bound
               hd positive tau (residual (owner (orbitSplit two cls anchor active permutation)
                 (orbitSmall two cls anchor active permutation)).1.data.incidence.lineCount) head
           else 0) = 0
-        rw [dif_neg full]
+        rw [dite_eq_right full]
       rw [read]
       simp only [abs_zero, integral_zero]
       exact ⟨integrable_zero _ _ _, nonnegative⟩
   · have read : actualRegularClassPropagatedResidual two hd positive tau cls residual =
         fun _ => 0 := by
       funext head
-      exact dif_neg present
+      exact dite_eq_right present
     rw [read]
     simp only [abs_zero, integral_zero]
     exact ⟨integrable_zero _ _ _, nonnegative⟩

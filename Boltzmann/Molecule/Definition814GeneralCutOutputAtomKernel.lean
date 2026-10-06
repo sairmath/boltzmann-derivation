@@ -206,7 +206,7 @@ theorem generalCutOutputState_update_inactive {side other : Bool}
         (Function.update state.1 ((Whole).portEdge (original originalAtom).topFirst) output.1.1)
         ((Whole).portEdge (original originalAtom).topSecond) output.1.2
         (generalCutOutputEdgeEquiv data wellFormed selection other edge).val = _
-    simp only [Function.update_apply, first, second, if_false]
+    simp only [Function.update_apply, first, second, ite_false]
     rfl
   · funext otherAtom
     have differentAtom := atomDecoder_ne_other data wellFormed selection different atom otherAtom

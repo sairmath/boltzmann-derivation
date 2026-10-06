@@ -51,7 +51,7 @@ def velocityTailSet (Cv epsilon : ℝ) :
 
 private theorem measurableSet_velocityTailSet (Cv epsilon : ℝ) :
     MeasurableSet (velocityTailSet (source := source) (d := d) Cv epsilon) := by
-  simp only [velocityTailSet, Set.setOf_exists]
+  simp only [velocityTailSet, Set.ofPred_exists]
   apply MeasurableSet.iUnion
   intro edge
   exact measurableSet_lt measurable_const

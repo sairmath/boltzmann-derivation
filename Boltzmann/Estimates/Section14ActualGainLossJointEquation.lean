@@ -43,8 +43,8 @@ theorem section14ActualTreeSeries_eq_gainLossRootIntegral
   filter_upwards [integrable.prod_right_ae] with s slice
   rw [integral_prod_symm _ slice]
   by_cases inside : s ∈ Set.Ioo 0 time
-  · simp only [Set.indicator_of_mem inside, section14ActualGainLossIntegrand, if_pos inside]
-  · simp only [Set.indicator_of_notMem inside, section14ActualGainLossIntegrand, if_neg inside, integral_zero]
+  · simp only [Set.indicator_of_mem inside, section14ActualGainLossIntegrand, ite_eq_left inside]
+  · simp only [Set.indicator_of_notMem inside, section14ActualGainLossIntegrand, ite_eq_right inside, integral_zero]
 
 end
 end Boltzmann.Molecule

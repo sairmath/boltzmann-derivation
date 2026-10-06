@@ -339,7 +339,7 @@ theorem terminalReadback : TerminalReadbackStatement := by
     have originalKind : data.incidence.atomKind (selectedAtomAt spine index) = .C :=
       kindRead.symm.trans kind
     have collision := factory.2 originalKind
-    rw [if_pos originalKind] at collision
+    rw [ite_eq_left originalKind] at collision
     exact collision
   · intro kind
     have contact := terminal_regularContact_of_allEdge tree d presentations epsilon state regular

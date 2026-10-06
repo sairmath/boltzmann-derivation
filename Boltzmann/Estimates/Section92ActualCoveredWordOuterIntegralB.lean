@@ -433,7 +433,7 @@ private theorem measurableSet_originalEndRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (originalEndRadiusSector (d := d) X) := by
   unfold originalEndRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -693,8 +693,8 @@ private theorem actual_word_end_radius_outer_of_sector_boundB
     funext obs
     by_cases inside : ∀ edge : ↥source.molecule.data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ X edge
-    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside]
-    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside, if_false]
+    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside]
+    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside, ite_false]
   suffices normalized :
       (∫⁻ theta, F theta ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
         C * Ybound * volume (ActualProjectedClockDomain.projectedDomain

@@ -134,7 +134,7 @@ theorem measurable_scheduledReducedResidual (epsilon : ℝ) :
     Measurable (fun input : Definition73BottomEndPhaseConfiguration d M ×
       (∀ index : Fin M.atomCount, CompressedOutput d (mask index)) =>
         scheduledReducedResidual schedule hpath presentations first second epsilon input.1 input.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro index
   have incoming := measurable_scheduledIncoming schedule hpath presentations first second
     (d := d) index

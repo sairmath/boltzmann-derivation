@@ -174,7 +174,7 @@ private theorem weak_atom_marks_cell_measurable {M : RawIncidence} {d : ℕ}
       ⋂ atom : M.Atom, {state | atom ∈ selected ↔
         M.definition1216WeaklyDegenerateAtom (q1217PhysicalStateData D state) atom} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, weakAtomMarks,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, weakAtomMarks,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]
@@ -195,7 +195,7 @@ private theorem weak_port_marks_cell_measurable {M : RawIncidence} {d : ℕ}
       ⋂ port : M.Port, {state | port ∈ selected ↔
         weakPortEvent (q1217PhysicalStateData D state) port} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, weakPortMarks,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, weakPortMarks,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]

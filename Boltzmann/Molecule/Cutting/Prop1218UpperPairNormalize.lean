@@ -165,9 +165,9 @@ theorem p1218_upper_pair_normalize_exists
     have size := Finset.card_sdiff_add_card_eq_card (Finset.singleton_subset_iff.mpr hq)
     simp only [Finset.card_singleton] at size
     rcases pDegree with three | four
-    · rw [if_pos three, if_neg (by omega)]
+    · rw [ite_eq_left three, ite_eq_right (by omega)]
       omega
-    · rw [if_neg (by omega), if_pos four]
+    · rw [ite_eq_right (by omega), ite_eq_left four]
       omega
   · rw [remaining]
     exact outside

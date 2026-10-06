@@ -94,7 +94,7 @@ theorem section15MaintrOptionOneReadOutputs_central_prefix
   cases direction <;>
     unfold section15MaintrOptionOneReadOutputs section15MaintrOptionOneReadResult <;>
     dsimp only [section15MaintrOptionOneMacros] <;>
-    rw [section15MacroFinishReaders, if_neg nonempty'] <;>
+    rw [section15MacroFinishReaders, ite_eq_right nonempty'] <;>
     exact ⟨_, rfl⟩
 
 /-- The original bound on the SAME full actual UP Option 1 output list.

@@ -105,7 +105,7 @@ theorem actualComposedPartialFlow_eq_foldr :
     exact (definition512ExtendedConfigurationMap_apply_mem (subsets.subset index)
       (fun selected => partialTrajectory hd positive Lambda Gamma (subsets.subset index) selected query)
       initial label member).symm
-  · rw [ambientComposedPartialFlowMap, dif_neg active]
+  · rw [ambientComposedPartialFlowMap, dite_eq_right active]
     exact (fold_inactive hd positive Lambda Gamma subsets query _ initial label
       (fun index member => active ⟨index, member⟩)).symm
 

@@ -103,10 +103,10 @@ theorem nullMeasurableSet_actualEdgePrecollisionAt
   let firstClock := fun initial atom => (firstTimes initial atom : ℝ)
   let secondClock := fun initial atom => (secondTimes initial atom : ℝ)
   have firstClockMeasurable : Measurable firstClock := by
-    exact measurable_pi_lambda _ (fun atom =>
+    exact Measurable.of_eval (fun atom =>
       ((measurable_pi_apply atom).comp firstTimesMeasurable).coe_nnreal_real)
   have secondClockMeasurable : Measurable secondClock := by
-    exact measurable_pi_lambda _ (fun atom =>
+    exact Measurable.of_eval (fun atom =>
       ((measurable_pi_apply atom).comp secondTimesMeasurable).coe_nnreal_real)
   let contact : Definition51FullConfiguration d N → Prop := fun initial =>
     query initial ≤ tau.1 ∧

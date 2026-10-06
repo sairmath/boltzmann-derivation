@@ -67,14 +67,14 @@ theorem piecewiseAffineParticle_definition73OneCollisionTrajectory
       (definition73OneCollisionTrajectory epsilon incoming time) particle (Ioo a b)
       (if particle = 0 then incoming.1 else incoming.2)
     intro s hs
-    simp only [definition73OneCollisionTrajectory, if_pos (hs.2.le.trans hbefore)]
+    simp only [definition73OneCollisionTrajectory, ite_eq_left (hs.2.le.trans hbefore)]
   · let outgoing := definition73SerialOutput .C epsilon ((time : ℝ), incoming)
     apply particleFreeFlightOn_of_eq_freeTransport
       (definition73OneCollisionTrajectory epsilon incoming time) particle (Ioo a b)
       (if particle = 0 then outgoing.1 else outgoing.2)
     intro s hs
     simp only [definition73OneCollisionTrajectory,
-      if_neg (not_le_of_gt (hafter.trans_lt hs.1)), outgoing]
+      ite_eq_right (not_le_of_gt (hafter.trans_lt hs.1)), outgoing]
 
 /-- The incoming value at the splice gives literal left continuity at the
 event; everywhere else the already proved velocity continuity suffices. -/
@@ -94,9 +94,9 @@ theorem velocityLeftContinuousAt_definition73OneCollisionTrajectory
     · intro s hs
       change s ≤ time at hs
       simp only [trajectoryVelocity, definition73OneCollisionTrajectory,
-        if_pos hs, Boltzmann.velocity, Kinetic.freeTransport]
+        ite_eq_left hs, Boltzmann.velocity, Kinetic.freeTransport]
     · simp only [trajectoryVelocity, definition73OneCollisionTrajectory,
-        if_pos le_rfl, Boltzmann.velocity, Kinetic.freeTransport]
+        ite_eq_left le_rfl, Boltzmann.velocity, Kinetic.freeTransport]
   · exact (velocityContinuousAt_definition73OneCollisionTrajectory_of_ne
       epsilon incoming time particle hquery).continuousWithinAt
 

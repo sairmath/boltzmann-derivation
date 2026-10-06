@@ -265,9 +265,9 @@ theorem actual_last_unselected_c_three_canonical_reader (output : Output constan
   · intro atom
     dsimp only
     rcases geometry with top | bottom
-    · rw [if_neg (by rw [top.1]; decide)]
+    · rw [ite_eq_right (by rw [top.1]; decide)]
       exact top.2.2.1 atom
-    · rw [if_pos bottom.1]
+    · rw [ite_eq_left bottom.1]
       exact bottom.2.2.1 atom
   · intro dimension state presentations regular
     exact ⟨fun q => fixed_reader_port_phase target wf site state presentations epsilon regular q,

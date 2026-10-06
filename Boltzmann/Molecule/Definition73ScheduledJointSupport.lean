@@ -44,7 +44,7 @@ private theorem measurableSet_all_regularContactStateSets
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ atom : M.Atom, state ∈
         (presentations atom).definition73RegularContactStateSet epsilon} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun atom ↦
     (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
 

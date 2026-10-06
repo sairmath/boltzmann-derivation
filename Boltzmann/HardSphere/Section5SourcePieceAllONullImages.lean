@@ -66,7 +66,7 @@ private theorem volume_replay_prod_image_of_null
   · apply Or.inl
     change (realization.trajectory phases.1 query, phases.2) ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using inBad
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using inBad
   · apply Or.inr
     let certificate := realization.certificate phases.1 exceptional
     obtain ⟨word, _length, admitted, output⟩ :=
@@ -212,7 +212,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [pieceLayerMap, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line

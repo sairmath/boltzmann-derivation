@@ -108,18 +108,18 @@ theorem exists_integrable_compactBottomBound_definition73LiteralResidualCompactT
               hpath presentations epsilon bottom (coordinates.symm r)).toReal *
             Q (bottom, coordinates.symm r) else 0) = _
       by_cases member : r ∈ coordinates.target
-      · simp only [if_pos member]
+      · simp only [ite_eq_left member]
         rw [definition73FixedBottomFluxRatio_toReal_eq_prod_radius
           hpath presentations hepsilon bottom (coordinates.symm r)
           (coordinates.map_target member)]
-      · simp only [if_neg member]
+      · simp only [ite_eq_right member]
     rw [sameTest]
     by_cases bottomMember : bottom ∈ Prod.fst '' tsupport Q
     · rw [Set.indicator_of_mem bottomMember]
       by_cases member : residual ∈ coordinates.target
-      · simpa only [if_pos member] using
+      · simpa only [ite_eq_left member] using
           (bounded (bottom, coordinates.symm residual)).trans (le_max_left bound 0)
-      · simpa only [if_neg member, norm_zero] using le_max_right bound 0
+      · simpa only [ite_eq_right member, norm_zero] using le_max_right bound 0
     · rw [Set.indicator_of_notMem bottomMember]
       have sectionZero : ∀ outputs : M.Atom → Definition73LocalPhaseTimeOutput d,
           Q (bottom, outputs) = 0 := by
@@ -127,8 +127,8 @@ theorem exists_integrable_compactBottomBound_definition73LiteralResidualCompactT
         by_contra nonzero
         exact bottomMember ⟨(bottom, outputs), subset_tsupport Q nonzero, rfl⟩
       by_cases member : residual ∈ coordinates.target
-      · simp only [if_pos member, weighted, sectionZero, mul_zero, norm_zero, le_refl]
-      · simp only [if_neg member, norm_zero, le_refl]
+      · simp only [ite_eq_left member, weighted, sectionZero, mul_zero, norm_zero, le_refl]
+      · simp only [ite_eq_right member, norm_zero, le_refl]
   · apply (integrable_indicator_iff compactBottom.measurableSet).2
     exact integrableOn_const compactBottom.measure_lt_top.ne
 

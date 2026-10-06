@@ -127,8 +127,8 @@ theorem nullMeasurableSet_actualPairRawGate
       molecules.first.wellFormed.definition73AtomBranchPresentationFamily
       molecules.second.wellFormed.definition73AtomBranchPresentationFamily
       (fun initial atom => (firstTimes initial atom : ℝ)) (fun initial atom => (secondTimes initial atom : ℝ))
-      query (measurable_pi_lambda _ fun atom => ((measurable_pi_apply atom).comp firstMeasurable).coe_nnreal_real)
-      (measurable_pi_lambda _ fun atom => ((measurable_pi_apply atom).comp secondMeasurable).coe_nnreal_real)
+      query (Measurable.of_eval fun atom => ((measurable_pi_apply atom).comp firstMeasurable).coe_nnreal_real)
+      (Measurable.of_eval fun atom => ((measurable_pi_apply atom).comp secondMeasurable).coe_nnreal_real)
       queryMeasurable .particleLineCount Lambda Gamma _ _
   have firstBody := nullMeasurableSet_actualTopologicalMoleculeEvent hd positive Lambda Gamma capPositive tau molecules.first
   have secondBody := nullMeasurableSet_actualTopologicalMoleculeEvent hd positive Lambda Gamma capPositive tau molecules.second

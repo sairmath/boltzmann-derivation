@@ -138,9 +138,9 @@ theorem terminalPairDecoder_reflected_readbacks
     funext atom
     rcases exhaustive atom with atF | atG
     · subst atom
-      simpa only [reflectedTimes, if_pos rfl] using firstTime
+      simpa only [reflectedTimes, ite_eq_left rfl] using firstTime
     · subst atom
-      simpa only [reflectedTimes, if_neg different.symm] using secondTime
+      simpa only [reflectedTimes, ite_eq_right different.symm] using secondTime
   have chartRead : chart (definition73RestrictFixedPhase d data.incidence state.1) =
       boundary := by
     change (state.1 ((presentations F).topEdgeAtSlot 0),

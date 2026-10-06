@@ -94,7 +94,7 @@ theorem existsUnique_definition73AssembledTerminalPiece
     change hpath.definition73AssembledTrajectory labels state.1 state.2 query
       (labels line) = _
     rw [hpath.definition73AssembledTrajectory_line]
-    simp only [definition73LinePhasePath, dif_neg hnonempty]
+    simp only [definition73LinePhasePath, dite_eq_right hnonempty]
     apply chosen.2.1.definition73PhasePath_of_gt_all_atoms state.1 state.2 (query : ℝ)
     intro other member
     have ancestor := chosen.2.1.lastAtom_isAncestor_of_mem_atoms member

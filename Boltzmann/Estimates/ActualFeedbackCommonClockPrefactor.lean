@@ -220,7 +220,7 @@ theorem exists_feedback_common_prefactor
     have removedBound : (∏ atom ∈ removed, factor atom) ≤ (1 + 2 * V) ^ removed.card := by
       calc
         _ ≤ ∏ _atom ∈ removed, (1 + 2 * V) := by
-          apply Finset.prod_le_prod (fun atom _ => factorNonnegative atom)
+          apply Finset.prod_le_prod₀ (fun atom _ => factorNonnegative atom)
           intro atom _member
           have pair : ‖velocity ((presentations atom).bottomEdgeAtSlot 0) -
               velocity ((presentations atom).bottomEdgeAtSlot 1)‖ ≤ 2 * V := by

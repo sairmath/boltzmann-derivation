@@ -64,18 +64,18 @@ theorem section15OptionOneExceptionalAtoms_card_le
         (if M.PieceIsFour entry.1.remaining entry.2 then 1 else 0) := by
       by_cases three : M.PieceIsThree entry.1.remaining entry.2
       · simp [three]
-      rw [if_neg three]
+      rw [ite_eq_right three]
       by_cases nonempty : entry.2.Nonempty
       · rcases shapes entry (List.mem_cons_self ..) nonempty with two | impossible | four | pair
         · have card := M.card_eq_one_of_pieceIsTwo two
-          simp only [two, if_true, card]
+          simp only [two, ite_true, card]
           omega
         · exact (three impossible).elim
         · have card := M.card_eq_one_of_pieceIsFour four
-          simp only [four, if_true, card]
+          simp only [four, ite_true, card]
           omega
         · have card := M.card_eq_two_of_pieceIsThirtyThree pair.1
-          simp only [pair.1, if_true, card]
+          simp only [pair.1, ite_true, card]
           omega
       · simp [Finset.not_nonempty_iff_eq_empty.mp nonempty]
     rcases entry with ⟨st, cut⟩

@@ -50,10 +50,10 @@ private theorem jOne_up_components {M : RawIncidence} (T : M.proposition1217Tall
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 private theorem jOne_native_choice_three
     (N : LabeledMolecule) (regular : N.data.incidence.IsRegular)
@@ -523,7 +523,7 @@ theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run_of_facts
     have present : carrier c.val ∈ G := Finset.mem_image.mpr ⟨c.val, c.property, rfl⟩
     have same : Classical.choose (ownerOf (carrier c.val) present) = c :=
       selectedCarrierInjective (Classical.choose_spec (ownerOf (carrier c.val) present))
-    simp only [Q, dif_pos present, same]
+    simp only [Q, dite_eq_left present, same]
   let f := fun A : Finset N.data.incidence.Atom => (Q A).fourCount
   let g := fun A : Finset N.data.incidence.Atom => originalCtx.goodCount ((Q A).steps.map piece)
   have selectFamily := q1217_original_layer_selected_selectFamily N.data N.wellFormed targetOne selected

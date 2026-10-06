@@ -282,7 +282,7 @@ theorem sourcePieceAllOUpdate_rawFiber_lintegral
       (labels (equation588PieceLineToCandidateRaw sequence piece original)) = _
     unfold sourcePieceAllOUpdate
     simp only [Equiv.symm_apply_apply]
-    erw [dif_pos occurs]
+    erw [dite_eq_left occurs]
     have read : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
         ⟨equation588PieceLineToCandidateRaw sequence piece original, occurs⟩ = original :=
       (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply original

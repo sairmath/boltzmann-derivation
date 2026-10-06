@@ -109,7 +109,7 @@ theorem section15GrowthOriginalRecords_output_shapes
       simp only [inner, refinement, List.dropLast_singleton, List.map_nil,
         MoleculeData.toyCutMacroExecution_nil]
       exact List.Forall₂.cons localShape List.Forall₂.nil
-    rw [toyCutMainActions, dif_neg valid.2]
+    rw [toyCutMainActions, dite_eq_right valid.2]
     exact List.rel_append head later
 
 /-- Extract literal records from an unsplit actual main-action replay. -/

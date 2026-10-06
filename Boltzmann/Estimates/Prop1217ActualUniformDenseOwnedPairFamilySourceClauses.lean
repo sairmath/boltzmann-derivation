@@ -98,7 +98,7 @@ private theorem uniform_dense_layer
       rcases ha with rfl | rfl
       · rfl
       · exact same.symm
-    simpa only [tag, dif_pos nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
+    simpa only [tag, dite_eq_left nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
   have layers : Fintype.card (AtomLayer source.layers.bounds) ≤ L := by
     let encode (layer : AtomLayer source.layers.bounds) : Fin L := ⟨layer.val - 1, by
       have low := AtomLayer.lower_le layer

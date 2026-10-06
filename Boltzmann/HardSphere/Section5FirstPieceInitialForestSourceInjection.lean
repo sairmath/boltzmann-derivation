@@ -161,7 +161,7 @@ private def localSection (selector : RepresentativeSection caps 1 Q) (source : S
 private theorem localSection_chosen (selector : RepresentativeSection caps 1 Q) (source : Source selector) :
     (localSection selector source).choose (linkedClass selector source) = member selector source := by
   change (if linkedClass selector source = linkedClass selector source then _ else _) = _
-  exact if_pos rfl
+  exact ite_eq_left rfl
 
 private theorem literalChoice_exists (selector : RepresentativeSection caps 1 Q)
     (literal : LiteralChoice selector)

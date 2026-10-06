@@ -430,9 +430,9 @@ private theorem mark_head_atoms_iff
     by_cases marked : (show TerminalComponent free ⊕ TerminalComponent fixed from
       terminalOfOriginalAtom (CutTree.cut (data := source)
         (wellFormed := wellFormed) (Finset.univ.erase site) free fixed) site) ∈ selected
-    · rw [if_pos marked]
+    · rw [ite_eq_left marked]
       exact iff_of_true (Finset.mem_insert_self _ _) marked
-    · rw [if_neg marked]
+    · rw [ite_eq_right marked]
       exact iff_of_false (site_not_mem_freeMap source wellFormed site atoms) marked
   · let child := (generalCutOutputAtomEquiv source wellFormed
       (Finset.univ.erase site) true).symm ⟨atom, by simpa using equal⟩
@@ -467,8 +467,8 @@ private theorem mark_head_atoms_iff
     by_cases marked : (show TerminalComponent free ⊕ TerminalComponent fixed from
       terminalOfOriginalAtom (CutTree.cut (data := source)
         (wellFormed := wellFormed) (Finset.univ.erase site) free fixed) site) ∈ selected
-    · simpa only [if_pos marked, Finset.mem_insert, equal, false_or] using tailIff
-    · simpa only [if_neg marked] using tailIff
+    · simpa only [ite_eq_left marked, Finset.mem_insert, equal, false_or] using tailIff
+    · simpa only [ite_eq_right marked] using tailIff
 
 private theorem two_head_not_selected
     (source : MoleculeData) (wellFormed : source.WellFormed) (site : source.incidence.Atom)
@@ -526,11 +526,11 @@ theorem mem_selectedOriginalAtoms_markSelected
         selected (selectedOriginalAtoms (markSelected next (freeSelected selected))) tail atom
       split_ifs at step with marked
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∈ selected := marked
-        simp only [markSelected, if_pos marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
         rfl
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∉ selected := marked
-        simp only [markSelected, if_neg marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
         rfl
   | normalSelect deletion shape free next ih =>
@@ -544,11 +544,11 @@ theorem mem_selectedOriginalAtoms_markSelected
         selected (selectedOriginalAtoms (markSelected next (freeSelected selected))) tail atom
       split_ifs at step with marked
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∈ selected := marked
-        simp only [markSelected, if_pos marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
         rfl
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∉ selected := marked
-        simp only [markSelected, if_neg marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
         rfl
   | sameSideTwo deletion shape sameSide free next ih =>
@@ -593,11 +593,11 @@ theorem mem_selectedOriginalAtoms_markSelected
         (selectedOriginalAtoms (markSelected next (freeSelected selected))) tail atom
       split_ifs at step with marked
       · have marked' : terminalOfOriginalAtom _ site ∈ selected := marked
-        simp only [markSelected, if_pos marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
         rfl
       · have marked' : terminalOfOriginalAtom _ site ∉ selected := marked
-        simp only [markSelected, if_neg marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
         rfl
   | collisionSelect wellFormed site kind shape free next ih =>
@@ -610,11 +610,11 @@ theorem mem_selectedOriginalAtoms_markSelected
         (selectedOriginalAtoms (markSelected next (freeSelected selected))) tail atom
       split_ifs at step with marked
       · have marked' : terminalOfOriginalAtom _ site ∈ selected := marked
-        simp only [markSelected, if_pos marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
         rfl
       · have marked' : terminalOfOriginalAtom _ site ∉ selected := marked
-        simp only [markSelected, if_neg marked', selectedOriginalAtoms]
+        simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
         rfl
 

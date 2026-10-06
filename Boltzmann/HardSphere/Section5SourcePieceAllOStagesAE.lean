@@ -183,7 +183,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [pieceLayerMap, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line

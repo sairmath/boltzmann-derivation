@@ -33,13 +33,13 @@ def dependentPiProdMeasurableEquiv {ι : Type*} (A B : ι → Type*)
     ((∀ index, A index) × (∀ index, B index)) ≃ᵐ
       (∀ index, A index × B index) where
   toEquiv := (Equiv.arrowProdEquivProdArrow ι A B).symm
-  measurable_toFun := measurable_pi_lambda _ fun index =>
+  measurable_toFun := Measurable.of_eval fun index =>
     ((measurable_pi_apply index).comp measurable_fst).prodMk
       ((measurable_pi_apply index).comp measurable_snd)
   measurable_invFun :=
-    (measurable_pi_lambda _ fun index =>
+    (Measurable.of_eval fun index =>
       measurable_fst.comp (measurable_pi_apply index)).prodMk
-    (measurable_pi_lambda _ fun index =>
+    (Measurable.of_eval fun index =>
       measurable_snd.comp (measurable_pi_apply index))
 
 /-- Finite dependent regrouping preserves the product measures themselves.

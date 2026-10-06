@@ -125,7 +125,7 @@ private theorem sparse_source_output_domain {M N : LabeledMolecule}
   have originalDomain : point.2 ∈ definition73RealAssociatedTimeDomain M.data.layers input.tau := by
     by_contra outside
     have zero : input.originalPlusQ point = 0 := by
-      simp only [QualifiedSourceInput.originalPlusQ, if_neg outside, mul_zero]
+      simp only [QualifiedSourceInput.originalPlusQ, ite_eq_right outside, mul_zero]
     exact member.1 zero
   exact sparse_free_time_domain N A input.tau _
     (trace.stateTransport_mem_realTimeDomain input.tau
@@ -1118,7 +1118,7 @@ theorem q97_actual_some_nonweak_sparse_cells_of_source_clauses_with_budget_layer
       have contacts : MeasurableSet {state : Definition94Variables d band.incidence |
           ∀ atom, state ∈
             (bandWf.definition73AtomBranchPresentationFamily atom).definition73RegularContactStateSet D.eps} := by
-        simp only [Set.setOf_forall]
+        simp only [Set.ofPred_forall]
         exact MeasurableSet.iInter fun atom =>
           (bandWf.definition73AtomBranchPresentationFamily atom).measurableSet_definition73RegularContactStateSet D.eps
       have envelope := contacts.inter

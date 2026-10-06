@@ -136,7 +136,7 @@ theorem clockMask_volume (e : I ≃ A) (two : Finset I)
       congr 1
       funext atom
       change (Function.updateFinset base three times) (e.symm atom.val) = chart times atom
-      rw [Function.updateFinset, dif_pos (retained_member e two atom)]
+      rw [Function.updateFinset, dite_eq_left (retained_member e two atom)]
       obtain ⟨i, equality⟩ := (retainedEquiv e two).surjective atom
       subst atom
       rw [MeasurableEquiv.piCongrLeft_apply_apply]

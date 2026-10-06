@@ -193,12 +193,12 @@ theorem p1218_liveParents_mark_card_le_two_at (M : RawIncidence)
       exact hnotbond hqbond
     have hcap := Finset.card_le_card hsub
     rw [Finset.card_erase_of_mem hp, M.card_topPortsAt htop n] at hcap
-    simp only [if_pos hdeg]
+    simp only [ite_eq_left hdeg]
     omega
   · have hcap := Finset.card_le_card
       (Finset.filter_subset (fun p => M.portForm S p = .bond) (M.topPortsAt n))
     rw [M.card_topPortsAt htop n] at hcap
-    simp only [if_neg hdeg]
+    simp only [ite_eq_right hdeg]
     omega
 
 /-- The branching input on any lower carrier in the fixed state.  The

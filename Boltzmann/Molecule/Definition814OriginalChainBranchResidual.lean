@@ -198,7 +198,7 @@ theorem branchPrintedResidual_of_overlap
         state.1 (branchBottomEdge presentations coordinate) := by
   rcases coordinate with ⟨atom, branch⟩
   cases branch <;> simp only [branchPrintedResidual, branchTopEdge, branchBottomEdge,
-    Bool.false_eq_true, if_false, if_true, definition73AllEdgeLiteralPrintedResidual,
+    Bool.false_eq_true, ite_false, ite_true, definition73AllEdgeLiteralPrintedResidual,
     kind, definition73PrintedVectorResidual,
     RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair] <;> rfl

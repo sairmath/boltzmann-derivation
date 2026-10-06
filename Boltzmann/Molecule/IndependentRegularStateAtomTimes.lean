@@ -42,7 +42,7 @@ private theorem phase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -60,7 +60,7 @@ private theorem pair_contact_null
     unfold Kinetic.freeTransport
     fun_prop) measurable_const)]
   filter_upwards [] with first
-  simpa only [Set.preimage_setOf_eq, dist_comm, Pi.zero_apply] using
+  simpa only [Set.preimage_ofPred_eq, dist_comm, Pi.zero_apply] using
     phase_contact_null he time (Kinetic.freeTransport time first).1
 
 private theorem pair_reader_quasiMeasurePreserving

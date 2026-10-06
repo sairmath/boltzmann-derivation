@@ -135,7 +135,7 @@ theorem isolatedEdgeMap_of_not_isolated (σ : Equiv.Perm source.molecule.data.in
     (notIsolated : ¬ IsIsolatedTopRootLine source
       (source.molecule.data.incidence.lineOfEdge edge)) :
     isolatedEdgeMap source σ edge = edge :=
-  if_neg notIsolated
+  ite_eq_right notIsolated
 
 private theorem isolatedEdgeMap_cancel (σ τ : Equiv.Perm source.molecule.data.incidence.Line)
     (preserve : ∀ line, IsIsolatedTopRootLine source line →
@@ -146,12 +146,12 @@ private theorem isolatedEdgeMap_cancel (σ τ : Equiv.Perm source.molecule.data.
       (source.molecule.data.incidence.lineOfEdge edge)
   · have first : isolatedEdgeMap source σ edge =
         (source.molecule.wellFormed.lineEndWellFormed.bottomEndOf
-          (σ (source.molecule.data.incidence.lineOfEdge edge))).1 := if_pos isolated
+          (σ (source.molecule.data.incidence.lineOfEdge edge))).1 := ite_eq_left isolated
     rw [first]
     have owner := source.molecule.wellFormed.lineEndWellFormed.lineOfEdge_bottomEndOf
       (σ (source.molecule.data.incidence.lineOfEdge edge))
     unfold isolatedEdgeMap
-    rw [owner, if_pos (preserve _ isolated), cancel]
+    rw [owner, ite_eq_left (preserve _ isolated), cancel]
     exact (isolated.edge_eq edge rfl).symm
   · rw [isolatedEdgeMap_of_not_isolated source σ isolated]
     exact isolatedEdgeMap_of_not_isolated source τ isolated
@@ -210,7 +210,7 @@ theorem isolatedEdgeEquiv_lineOfEdge (edge : source.molecule.data.incidence.Edge
   by_cases isolated : IsIsolatedTopRootLine source
       (source.molecule.data.incidence.lineOfEdge edge)
   · unfold isolatedEdgeMap
-    rw [if_pos isolated]
+    rw [ite_eq_left isolated]
     exact source.molecule.wellFormed.lineEndWellFormed.lineOfEdge_bottomEndOf _
   · rw [isolatedEdgeMap_of_not_isolated source π isolated,
       perm_eq_of_not_isolated source π support isolated]
@@ -223,7 +223,7 @@ theorem isolatedEdgeEquiv_edgeForm (edge : source.molecule.data.incidence.Edge) 
   by_cases isolated : IsIsolatedTopRootLine source
       (source.molecule.data.incidence.lineOfEdge edge)
   · unfold isolatedEdgeMap
-    rw [if_pos isolated, (closed _ isolated).bottom_emptyEnd, isolated.edge_eq edge rfl,
+    rw [ite_eq_left isolated, (closed _ isolated).bottom_emptyEnd, isolated.edge_eq edge rfl,
       isolated.bottom_emptyEnd]
   · rw [isolatedEdgeMap_of_not_isolated source π isolated]
 

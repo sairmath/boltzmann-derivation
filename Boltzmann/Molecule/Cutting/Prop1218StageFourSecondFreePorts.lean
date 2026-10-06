@@ -272,7 +272,7 @@ theorem p1218_stageFour_second_free_port_correspondence
           CutComponent.brokenForm M (corr p).val := by
         rw [form p]
         change M.portForm S (corr p).val = CutComponent.brokenForm M (corr p).val
-        simp only [RawIncidence.portForm, broken, if_false, CutComponent.brokenForm]
+        simp only [RawIncidence.portForm, broken, ite_false, CutComponent.brokenForm]
       obtain ⟨status, endForm⟩ : ∃ status,
           F.incidence.edgeForm (F.incidence.portEdge p) = .nonemptyEnd status := by
         rw [inherited]

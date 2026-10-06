@@ -154,7 +154,7 @@ theorem measurableSet_plusRegularSet (input : QualifiedSourceInput source family
   have all : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       source.molecule.data.incidence | ∀ atom, state ∈
         (input.presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (input.presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact all.preimage (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv

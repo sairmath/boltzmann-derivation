@@ -41,9 +41,9 @@ theorem section14TreeTimeInput_at_layer_end_eq_inputQ (data : MoleculeData)
       intro atom
       have bound := (member.1 atom).2
       simpa only [atomLayer, Nat.cast_one, one_mul] using bound
-    rw [if_pos ⟨member, cutoff⟩, if_pos member]
+    rw [ite_eq_left ⟨member, cutoff⟩, ite_eq_left member]
     simp only [lower, Nat.cast_one, sub_self, zero_mul, zero_smul, add_zero]
-  · rw [if_neg (fun h => member h.1), if_neg member]
+  · rw [ite_eq_right (fun h => member h.1), ite_eq_right member]
 
 end
 end Boltzmann.Molecule.MoleculeData

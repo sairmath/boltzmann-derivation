@@ -190,13 +190,13 @@ theorem exists_injective_selected_input_route
       refine Or.inl ⟨target, ?_, location⟩
       change encodeOrigin tree selected (freeOriginDecode tree (reached input)) = _
       rw [decoded]
-      simp only [encodeOrigin, dif_pos member, target]
+      simp only [encodeOrigin, dite_eq_left member, target]
     · let target : Bad :=
         ⟨⟨(createdFixedLocation tree event).1, member⟩, (createdFixedLocation tree event).2.val⟩
       refine Or.inr ⟨target, ?_, rfl⟩
       change encodeOrigin tree selected (freeOriginDecode tree (reached input)) = _
       rw [decoded]
-      simp only [encodeOrigin, dif_neg member, target]
+      simp only [encodeOrigin, dite_eq_right member, target]
 
 end
 

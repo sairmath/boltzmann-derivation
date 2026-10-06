@@ -185,7 +185,7 @@ theorem exists_regularExtension_deletedFreeState_iff {source target : MoleculeDa
         (generalCutOutputData source deletion.sourceWellFormed selection true).incidence,
       definition73BottomEndPhaseRestriction state.1 = bottom ∧
         ∀ atom, state ∈ (pA atom).definition73RegularContactStateSet epsilon) := by
-  simpa only [definition73RegularExtensionBottomSet, mem_setOf_eq, mem_univ,
+  simpa only [definition73RegularExtensionBottomSet, mem_ofPred_eq, mem_univ,
     and_true] using regularExtensionBottomSet_deletedFreeState_iff deletion selection outside
       pA pB epsilon bottom extra Set.univ
 

@@ -63,7 +63,7 @@ theorem section14ThreeEndGaussianFactor_mul_original_speed
       Real.exp (-(beta / 8) * ((∑ edge ∈ data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2) -
         ∑ edge ∈ data.incidence.fixedEndEdges, ‖(state.1 edge).2‖ ^ 2)) := by
   unfold section14ThreeEndGaussianFactor
-  rw [if_pos ⟨clock, contact⟩]
+  rw [ite_eq_left ⟨clock, contact⟩]
   cases side <;> dsimp only [sideEdge]
   · exact div_mul_cancel₀ _ (by positivity)
   · rw [section14_relative_speed_eq_of_regularContact (p atom) positive state contact]

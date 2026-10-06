@@ -62,7 +62,7 @@ theorem section15MaintrDnCoreStep_selective_actual_elementary_noFour_noFortyFour
     exact step.atoms_nonempty.ne_empty
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅
     (M.section15UnreverseAction op) inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have original := section15MaintrDnCoreStep_original_refinement_shapes path acyclic allC noTwo
     top bottom orientation w step seedGone noTop
   have forgotten := congrArg Prod.fst (data.toyCutMacroExecutionReaders_forget wf
@@ -120,7 +120,7 @@ theorem section15MaintrDnCoreStep_selective_actual_thirtyThree_count :
     exact step.atoms_nonempty.ne_empty
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅
     (M.section15UnreverseAction op) inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have count := section15ActualOutputCount_eq_of_forall₂
     (fun R => R.PieceIsThirtyThree Finset.univ Finset.univ)
     (fun entry : UpState M × Finset M.Atom => M.PieceIsThirtyThree entry.1.remaining entry.2)

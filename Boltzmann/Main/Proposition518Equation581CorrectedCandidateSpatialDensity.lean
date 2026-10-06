@@ -111,7 +111,7 @@ theorem exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCard
               parameters.epsilon} := by
     apply Set.iUnion_congr
     intro retainedLabel
-    simp only [anchor, dif_pos retainedLabel.2]
+    simp only [anchor, dite_eq_left retainedLabel.2]
   have hlocal :
       (∫⁻ w : Boltzmann.PhasePoint d in
           ⋃ retainedLabel : Equation580RetainedLabel H1,

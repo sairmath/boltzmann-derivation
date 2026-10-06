@@ -165,7 +165,7 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
       _ = definition73ActualCollisionMap epsilon (incoming pair.1.1, incoming pair.1.2) := actualPair
       _ = _ := by rw [definition73ActualCollisionMap, selected]
   unfold RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet
-  simp only [Set.mem_setOf_eq]
+  simp only [Set.mem_ofPred_eq]
   rw [incomingPair, outgoingPair, certificate.strictPastCollisionWordAssociatedState_time_naming regular]
   exact ⟨contact.1, contact.2, serial⟩
 

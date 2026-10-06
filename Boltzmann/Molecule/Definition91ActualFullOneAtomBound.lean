@@ -194,7 +194,7 @@ theorem fullRegularAssociated_bound_of_original_support
       have norm₂ : ‖v₂‖ ≤ R₂ := by simpa only [Metric.mem_closedBall, dist_zero_right] using hv₂
       have flux : -min (⟪v₁ - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ R₁ + R₂ :=
         (negative_flux_le_speed_sum v₁ v₂ omega).trans (add_le_add norm₁ norm₂)
-      simpa only [box, if_pos ht, if_pos hx, if_pos hv₁, if_pos hv₂, C, mul_comm] using
+      simpa only [box, ite_eq_left ht, ite_eq_left hx, ite_eq_left hv₁, ite_eq_left hv₂, C, mul_comm] using
         mul_le_mul' (ENNReal.ofReal_le_ofReal flux)
           (ENNReal.ofReal_le_ofReal (bound (input time omega x₁ v₁ v₂)))
   let K : ℝ≥0∞ := C * volume (Set.Icc a b) *

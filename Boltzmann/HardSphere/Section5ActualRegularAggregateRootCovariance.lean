@@ -189,10 +189,10 @@ private theorem ae_graph_physicalIso
   intro cls
   by_cases firstTrace : ∃ forest, originalForestCreatedClassHasTrace first.1 forest cls
   · have secondTrace := (trace_image_iff first.1 second.1 iso cls).mp firstTrace
-    rw [if_pos firstTrace, if_pos secondTrace]
+    rw [ite_eq_left firstTrace, ite_eq_left secondTrace]
   · have secondTrace : ¬ ∃ forest, originalForestCreatedClassHasTrace second.1 forest cls :=
       fun member => firstTrace ((trace_image_iff first.1 second.1 iso cls).mpr member)
-    rw [if_neg firstTrace, if_neg secondTrace]
+    rw [ite_eq_right firstTrace, ite_eq_right secondTrace]
 
 include two in
 private theorem ae_graph_chosen_relabel {sigma : Equiv.Perm ℕ}

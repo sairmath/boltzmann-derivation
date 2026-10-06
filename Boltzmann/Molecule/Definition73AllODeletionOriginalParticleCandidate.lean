@@ -111,9 +111,9 @@ theorem definition73LocalClockHistoryFreeContinuation_eq :
     deletion labels presentations tau state hregular hD
   funext time particle
   by_cases before : time ≤ query
-  · simpa only [historyFreeContinuation, restrictTrajectory, dif_pos before] using
+  · simpa only [historyFreeContinuation, restrictTrajectory, dite_eq_left before] using
       congrFun (congrFun assembly time) particle
-  · simpa only [historyFreeContinuation, restrictTrajectory, dif_neg before] using
+  · simpa only [historyFreeContinuation, restrictTrajectory, dite_eq_right before] using
       congrArg (fun phase => Kinetic.freeTransport ((time : ℝ) - (query : ℝ)) phase)
         (congrFun (congrFun assembly query) particle)
 

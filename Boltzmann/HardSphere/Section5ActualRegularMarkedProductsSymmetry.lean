@@ -56,7 +56,7 @@ private theorem ae_markedSector_eq_tensorSector
   intro cls _
   by_cases counted : definition537Definition511FParticleCount cls = s + n
   · have nonroot : definition537Definition511FParticleCount cls - s = n := by omega
-    rw [if_pos counted, if_pos counted]
+    rw [ite_eq_left counted, ite_eq_left counted]
     let value : ℕ → ℝ := fun count =>
       epsilon ^ (-(((d - 1) * count : ℕ) : ℤ)) *
         normalizedFullRegularSectorTerm (fits := Nat.le_add_right s count) two hd positive tau cls
@@ -64,7 +64,7 @@ private theorem ae_markedSector_eq_tensorSector
     have original : actualRegularClassMarkedProducts two hd positive tau cls fA cumulant head =
         value (definition537Definition511FParticleCount cls - s) := read cls
     exact original.trans (congrArg value nonroot)
-  · rw [if_neg counted, if_neg counted, mul_zero]
+  · rw [ite_eq_right counted, ite_eq_right counted, mul_zero]
 
 private theorem ae_markedSector_symmetric
     (ellPositive : 1 ≤ ell)
@@ -106,9 +106,9 @@ private theorem original_sum_eq_sector_sum (head : Configuration d s) :
   have fits := definition537_rootIndex_le_definition511FParticleCount cls
   have counted : definition537Definition511FParticleCount cls = s + (definition537Definition511FParticleCount cls - s) := by omega
   rw [Finset.sum_eq_single (definition537Definition511FParticleCount cls - s)]
-  · exact if_pos counted
+  · exact ite_eq_left counted
   · intro n _ different
-    apply if_neg
+    apply ite_eq_right
     intro same
     exact different (by omega)
   · intro absent

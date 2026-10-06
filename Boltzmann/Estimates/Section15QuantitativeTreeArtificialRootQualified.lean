@@ -62,19 +62,19 @@ variable (parameters : Proposition325Parameters) (ell : PositiveCumulantLayerInd
 
 theorem artificialParameters_particleCap_top :
     (artificialParameters parameters ell).particleCap ell.1 = 3 * parameters.Lambda ell.1 + 2 :=
-  if_pos rfl
+  ite_eq_left rfl
 
 theorem artificialParameters_clusterCap_top :
     (artificialParameters parameters ell).clusterCap ell.1 = 3 * parameters.Lambda ell.1 + 1 :=
-  if_pos rfl
+  ite_eq_left rfl
 
 theorem artificialParameters_particleCap_of_ne {k : ℕ} (distinct : k ≠ ell.1) :
     (artificialParameters parameters ell).particleCap k = parameters.A k :=
-  if_neg distinct
+  ite_eq_right distinct
 
 theorem artificialParameters_clusterCap_of_ne {k : ℕ} (distinct : k ≠ ell.1) :
     (artificialParameters parameters ell).clusterCap k = parameters.Lambda k :=
-  if_neg distinct
+  ite_eq_right distinct
 
 theorem artificialParameters_recollisionCap :
     (artificialParameters parameters ell).recollisionCap = 2 * parameters.Gamma :=
@@ -309,15 +309,15 @@ theorem artificial_clauseD_of_ne_top (chosenTop : ChosenTopLines source chosen)
   by_cases bottom : layer = source.molecule.data.layers.bounds.bottom
   · have bottom' : layer = (artificialRoot source chosen).molecule.data.layers.bounds.bottom :=
       bottom
-    rw [if_pos bottom] at clause
+    rw [ite_eq_left bottom] at clause
     have notBottomTop := notTop
     rw [bottom] at notBottomTop
-    exact cast (if_pos bottom').symm (artificial_clauseDBottom chosenTop notBottomTop clause)
+    exact cast (ite_eq_left bottom').symm (artificial_clauseDBottom chosenTop notBottomTop clause)
   · have bottom' : ¬ layer = (artificialRoot source chosen).molecule.data.layers.bounds.bottom :=
       bottom
-    rw [if_neg bottom] at clause
+    rw [ite_eq_right bottom] at clause
     obtain ⟨previous, above⟩ := clause
-    exact cast (if_neg bottom').symm ⟨previous, artificial_clauseDAbove chosenTop notTop above⟩
+    exact cast (ite_eq_right bottom').symm ⟨previous, artificial_clauseDAbove chosenTop notTop above⟩
 
 end Lower
 
@@ -490,7 +490,7 @@ theorem artificial_topClauseD (noIsolated : isoLines source = ∅) :
   by_cases bottom : (artificialRoot source selection.lines).molecule.data.layers.bounds.top =
       (artificialRoot source selection.lines).molecule.data.layers.bounds.bottom
   · -- `ℓ = 1`: the corrected bottom clause.
-    rw [if_pos bottom]
+    rw [ite_eq_left bottom]
     intro line crossing
     have crossingTop : line ∈ (artificialRoot source selection.lines).molecule.data.layers.linesCrossingAt
         (artificialRoot source selection.lines).molecule.data.layers.bounds.top := by
@@ -516,7 +516,7 @@ theorem artificial_topClauseD (noIsolated : isoLines source = ∅) :
         omega
       · exact support
   · -- `ℓ ≥ 2`: the previous layer `ℓ − 1`.
-    rw [if_neg bottom]
+    rw [ite_eq_right bottom]
     have notBottom : source.molecule.data.layers.bounds.ellLo <
         source.molecule.data.layers.bounds.ellHi := by
       have lower := AtomLayer.lower_le source.molecule.data.layers.bounds.top

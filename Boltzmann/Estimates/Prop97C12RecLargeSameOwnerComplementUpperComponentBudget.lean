@@ -70,11 +70,11 @@ private theorem same_owner_complement_upper_inventory_le
       (standard.lineExc k).card + 2 * N.data.incidence.bondComponentNumber (standard.posThin k) := by
     intro k _
     by_cases bottom : k = (AtomLayer.cast trace.bounds_eq one).val
-    · simpa only [pos_read k, line_read k, if_pos bottom, Finset.card_empty,
+    · simpa only [pos_read k, line_read k, ite_eq_left bottom, Finset.card_empty,
         N.data.incidence.lemma127_bondComponentNumber_empty, Nat.mul_zero, Nat.zero_add] using
         (Nat.zero_le ((standard.lineExc k).card +
           2 * N.data.incidence.bondComponentNumber (standard.posThin k)))
-    · simpa only [pos_read k, line_read k, if_neg bottom] using
+    · simpa only [pos_read k, line_read k, ite_eq_right bottom] using
         (le_rfl : (standard.lineExc k).card +
           2 * N.data.incidence.bondComponentNumber (standard.posThin k) ≤
           (standard.lineExc k).card +
@@ -138,9 +138,9 @@ private theorem same_owner_original_upper_rank
       intro layer
       simp only [same_owner_layer_equiv, Equiv.coe_fn_mk, AtomLayer.val_cast]
       by_cases above : one.val < layer.val
-      · simp only [if_pos above]
+      · simp only [ite_eq_left above]
         exact (q1213_actual_prefix_layer_recollisions_eq M N trace layer (forests layer)).symm
-      · simp only [if_neg above]
+      · simp only [ite_eq_right above]
     _ = _ := by simp only [Finset.sum_filter]
 
 /-- The same budget from the source facts it reads: Clause B and the cluster
@@ -212,7 +212,7 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget_of_facts
     · change atom ∈ (if pabFloorIndex N.data.layers.bounds.bottom.val 0 k = 0 then
         q1213RootedZeroAtoms N.data R
           (ascLayerOf N.data.layers N.data.layers.bounds.bottom k) else ∅) at zero
-      rw [if_pos floor] at zero
+      rw [ite_eq_left floor] at zero
       exact fiberLayer 0 (q1213_rooted_zero_atoms_subset N.data R _ zero)
     · change atom ∈
         ((Finset.Icc (max (pabFloorIndex N.data.layers.bounds.bottom.val 0 k) 1)
@@ -224,7 +224,7 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget_of_facts
       rcases Finset.mem_union.mp positive with positive | unrooted
       · obtain ⟨index, _range, thin⟩ := Finset.mem_biUnion.mp positive
         exact fiberLayer index thin
-      · rw [if_pos floor] at unrooted
+      · rw [ite_eq_left floor] at unrooted
         exact fiberLayer 0 (q1213_unrooted_zero_atoms_subset N.data R _ unrooted)
 
   have aboveStandard {k : ℕ} (above : t.val ≤ k) : Cstd.lo ≤ k :=
@@ -276,18 +276,18 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget_of_facts
       zeroThin_subset := by
         intro k above high
         by_cases bottom : k = t.val
-        · rw [if_pos bottom]
+        · rw [ite_eq_left bottom]
           exact bottomSubset
-        · rw [if_neg bottom]
+        · rw [ite_eq_right bottom]
           intro atom occurs
           have strict : t.val < k := by omega
           exact upperSubset k strict high atom (Or.inl occurs)
       posThin_subset := by
         intro k above high
         by_cases bottom : k = t.val
-        · rw [if_pos bottom]
+        · rw [ite_eq_left bottom]
           exact Finset.empty_subset _
-        · rw [if_neg bottom]
+        · rw [ite_eq_right bottom]
           intro atom occurs
           have strict : t.val < k := by omega
           exact upperSubset k strict high atom (Or.inr occurs)
@@ -305,30 +305,30 @@ theorem c12_recLarge_same_owner_complement_upper_component_budget_of_facts
             rw [← value]
             exact (N.data.layers.mem_atomsIoi t.val atom).mp inUpper
           refine ⟨k, le_of_lt strict, high, ?_⟩
-          simpa only [if_neg (ne_of_gt strict)] using occurs
+          simpa only [ite_eq_right (ne_of_gt strict)] using occurs
         · refine ⟨t.val, le_rfl, AtomLayer.le_upper t, Or.inl ?_⟩
-          rw [if_pos (rfl : t.val = t.val)]
+          rw [ite_eq_left (rfl : t.val = t.val)]
           exact inBottom
       rline_subset_occurs := by
         intro k above high
         have next : k + 1 ≠ t.val := by omega
-        simpa only [if_neg next] using
+        simpa only [ite_eq_right next] using
           Cstd.rline_subset_occurs k (aboveStandard above) high
       clauseSix := by
         intro k above high
         by_cases bottom : k = t.val
         · subst k
-          rw [if_pos (rfl : t.val = t.val)]
+          rw [ite_eq_left (rfl : t.val = t.val)]
           exact bottomSix
-        · rw [if_neg bottom]
+        · rw [ite_eq_right bottom]
           exact Cstd.clauseSix k (aboveStandard above) high
       clauseSeven := by
         intro k above high line occurs notExceptional
         by_cases bottom : k = t.val
-        · rw [if_pos bottom] at occurs
+        · rw [ite_eq_left bottom] at occurs
           exact Or.inr (Or.inr occurs)
-        · rw [if_neg bottom] at occurs notExceptional
-          simpa only [if_neg bottom] using
+        · rw [ite_eq_right bottom] at occurs notExceptional
+          simpa only [ite_eq_right bottom] using
             Cstd.clauseSeven k (aboveStandard above) high line occurs notExceptional }
 
   have charged := same_owner_complement_upper_inventory_le (parameters := parameters)

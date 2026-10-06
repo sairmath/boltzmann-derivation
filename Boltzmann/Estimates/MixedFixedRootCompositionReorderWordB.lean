@@ -887,7 +887,7 @@ theorem terminalReadbackB (spine : CoSpineB tree) (choices : ChoicesB spine)
     have originalKind : data.incidence.atomKind (selectedAtomAtB spine index) = .C :=
       kindRead.symm.trans kind
     have collision := factory.2 originalKind
-    rw [if_pos originalKind] at collision
+    rw [ite_eq_left originalKind] at collision
     exact collision
   · intro kind
     have contact := terminal_regularContact_of_allEdge tree d presentations epsilon state regular
@@ -1760,37 +1760,37 @@ theorem isolatedWitness_of_mem_refineComponentB {M : RawIncidence} (select : Boo
     (isolated : B.tag = .isolated) : IsolatedWitnessB B := by
   unfold refineComponentB at member
   by_cases htwo : X.IsTwo
-  · rw [if_pos htwo, List.mem_singleton] at member
+  · rw [ite_eq_left htwo, List.mem_singleton] at member
     subst member
     exact TagB.noConfusion isolated
-  rw [if_neg htwo] at member
+  rw [ite_eq_right htwo] at member
   by_cases hthree : X.IsThree
-  · rw [if_pos hthree, List.mem_singleton] at member
+  · rw [ite_eq_left hthree, List.mem_singleton] at member
     subst member
     exact TagB.noConfusion isolated
-  rw [if_neg hthree] at member
+  rw [ite_eq_right hthree] at member
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · rw [if_pos hiso, List.mem_singleton] at member
+  · rw [ite_eq_left hiso, List.mem_singleton] at member
     subst member
     rcases hiso with ⟨n, hn, _⟩ | ⟨m, n, different, hatoms, bond, _, _⟩
     · exact Or.inl ⟨n, hn⟩
     · obtain ⟨p, q, pOwner, qOwner, _, _, pSees, qSees⟩ := bond
       exact Or.inr ⟨m, n, p, q, different, hatoms, pOwner, qOwner, pSees, qSees⟩
-  rw [if_neg hiso] at member
+  rw [ite_eq_right hiso] at member
   by_cases hA : X.IsThirtyThreeA
-  · rw [dif_pos hA] at member
+  · rw [dite_eq_left hA] at member
     simp only [List.mem_cons, List.not_mem_nil, or_false] at member
     rcases member with same | same
     · subst same
       exact TagB.noConfusion isolated
     · subst same
       exact TagB.noConfusion isolated
-  · rw [dif_neg hA] at member
+  · rw [dite_eq_right hA] at member
     by_cases hB : X.IsThirtyThreeB
-    · rw [if_pos hB, List.mem_singleton] at member
+    · rw [ite_eq_left hB, List.mem_singleton] at member
       subst member
       exact TagB.noConfusion isolated
-    · rw [if_neg hB] at member
+    · rw [ite_eq_right hB] at member
       exact absurd member List.not_mem_nil
 
 theorem isolatedWitness_of_mem_refinePlanB {M : RawIncidence} (select : ℕ → Bool)

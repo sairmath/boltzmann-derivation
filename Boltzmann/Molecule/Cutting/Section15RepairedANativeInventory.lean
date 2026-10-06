@@ -108,7 +108,7 @@ theorem section15CombinedCell_exists_repaired_native_inventory (source : Molecul
       exact terminalEmpty.false
         (terminal.1.incidence.moleculeComponentOfAtom terminalFacts.1.atomsHaveTwoBottomPorts atom)
     change ¬ final.incidence.PieceIsFour Finset.univ Finset.univ at terminalNoFour
-    simp only [List.filter_cons, terminalNoFour, decide_false, Bool.false_eq_true, if_false,
+    simp only [List.filter_cons, terminalNoFour, decide_false, Bool.false_eq_true, ite_false,
       List.filter_nil, List.length_nil, Nat.add_zero, List.filter_map, List.length_map]
     exact repaired.four_count
   · intro output member four

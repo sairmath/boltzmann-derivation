@@ -92,7 +92,7 @@ theorem ae_recoveredStepKernel_freeReader (data : MoleculeData) (wf : data.WellF
   have empty : (Prod.mk state) ⁻¹' ((recoverOriginalCutPair data wf selection d) ⁻¹'
       {output | ¬ freeReader data wf selection d output = state}) = ∅ := by
     ext fixed
-    simp only [Set.mem_preimage, Set.mem_setOf_eq, Set.mem_empty_iff_false,
+    simp only [Set.mem_preimage, Set.mem_ofPred_eq, Set.mem_empty_iff_false,
       freeReader_recover_of_full data wf selection d full, not_true_eq_false]
   rw [empty, measure_empty]
 

@@ -180,7 +180,7 @@ private def formAt (data : MoleculeData) (index : ℕ) : EdgeForm :=
 private theorem formAt_read (data : MoleculeData) (edge : data.incidence.Edge) :
     formAt data edge.val.val = data.incidence.edgeForm edge := by
   unfold formAt
-  rw [dif_pos edge.val.isLt]
+  rw [dite_eq_left edge.val.isLt]
   rfl
 
 private theorem noLink_false (raw : RawIncidence) (noLinks : raw.linkCount = 0)
@@ -251,9 +251,9 @@ private theorem boundary_free_form_core (M : LabeledMolecule)
   simp only [Finset.mem_singleton]
   by_cases same : edge = (M.wellFormed.lineEndWellFormed.topEndOf
       (M.section14RootLine root)).val
-  · rw [if_pos same]
+  · rw [ite_eq_left same]
     exact ((fixedRootEnd edge).mpr same).symm
-  · rw [if_neg same]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl

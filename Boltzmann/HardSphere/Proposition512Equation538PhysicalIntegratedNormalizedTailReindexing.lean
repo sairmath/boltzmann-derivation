@@ -113,7 +113,7 @@ theorem definition537PhysicalRegularNormalizedIntegratedClassTerm_shifted
   let q := definition537Definition511FParticleCount definition511Class - s
   have q_le : q ≤ q + k := by omega
   unfold definition537PhysicalRegularNormalizedIntegratedClassTerm
-  rw [dif_pos q_le]
+  rw [dite_eq_left q_le]
   unfold definition538PhysicalRegularShiftedNormalizedIntegratedClassTerm
   change
     (definition48InverseFactorialReal q *
@@ -146,7 +146,7 @@ theorem definition537PhysicalActualErrorNormalizedIntegratedClassTerm_shifted
     definition537Definition511FErrorParticleCount definition511Class - s
   have q_le : q ≤ q + k := by omega
   unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-  rw [dif_pos q_le]
+  rw [dite_eq_left q_le]
   unfold
     definition538PhysicalActualErrorShiftedNormalizedIntegratedClassTerm
   change
@@ -272,7 +272,7 @@ theorem regular_classSeries_eq_lowerBounded
     apply nonzero
     dsimp only [term]
     unfold definition537PhysicalRegularNormalizedIntegratedClassTerm
-    rw [dif_neg q_not_le]
+    rw [dite_eq_right q_not_le]
   exact (tsum_subtype_eq_of_support_subset support_subset).symm
 
 /-- The actual-error unsupported prefix is removed by the same support
@@ -302,7 +302,7 @@ theorem actualError_classSeries_eq_lowerBounded
     apply nonzero
     dsimp only [term]
     unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-    rw [dif_neg q_not_le]
+    rw [dite_eq_right q_not_le]
   exact (tsum_subtype_eq_of_support_subset support_subset).symm
 
 /-- One fixed regular class is reindexed by the zero-based number `k` of

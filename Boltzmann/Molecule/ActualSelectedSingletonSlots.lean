@@ -69,11 +69,11 @@ private theorem terminal_single_fixed_presentation
       rcases sides with ⟨_side, _anchor, fixed⟩ | ⟨_side, _anchor, fixed⟩
       · refine ⟨atom, presentations atom, .top, one, ?_, bottom, top⟩
         intro edge
-        simp only [reduceCtorEq, if_false]
+        simp only [reduceCtorEq, ite_false]
         exact fixed edge
       · refine ⟨atom, presentations atom, .bottom, one, ?_, bottom, top⟩
         intro edge
-        simp only [if_true]
+        simp only [ite_true]
         exact fixed edge
   | @cut data wellFormed selection free fixed ihFree ihFixed =>
       intro terminal
@@ -118,7 +118,7 @@ private theorem free_opposite_slots
     exact p.not_isBottomEnd_topEdgeAtSlot hpath j (same ▸ bottomEnd i)
   cases side with
   | bottom =>
-      simp only [if_true] at fixed ⊢
+      simp only [ite_true] at fixed ⊢
       refine ⟨?_, ?_, different 1, p.topEdgeAtSlot_injective hpath⟩
       · apply incident_end_free_of_not_fixed hpath (p.bottomEdgeAtSlot_incidence 1)
           ((M.isBottomEnd_iff _).mp (bottomEnd 1)).1
@@ -131,7 +131,7 @@ private theorem free_opposite_slots
         intro member
         exact different 0 j (((fixed _).mp member).symm)
   | top =>
-      simp only [reduceCtorEq, if_false] at fixed ⊢
+      simp only [reduceCtorEq, ite_false] at fixed ⊢
       refine ⟨?_, ?_, (fun j => (different j 1).symm), p.bottomEdgeAtSlot_injective hpath⟩
       · apply incident_end_free_of_not_fixed hpath (p.topEdgeAtSlot_incidence 1)
           ((M.isTopEnd_iff _).mp (topEnd 1)).1

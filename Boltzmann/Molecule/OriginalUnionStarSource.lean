@@ -100,7 +100,7 @@ private theorem blockEncode_decode (block : UnionStarBlocks hpath first second) 
     blockEncode hpath first second (blockDecode hpath first second block) = block := by
   rcases block with untouched | ⟨⟨edgeClass, classAffected⟩, ⟨⟨edge, isBond⟩, member⟩⟩
   · unfold blockDecode blockEncode
-    rw [dif_neg untouched.property]
+    rw [dite_eq_right untouched.property]
   · have classEq : M.maximalOvSegmentOf edge = edgeClass :=
       canonicalBond_class hpath edgeClass ⟨⟨edge, isBond⟩, member⟩
     have affected : IsUnionBond hpath first second edge := by
@@ -109,7 +109,7 @@ private theorem blockEncode_decode (block : UnionStarBlocks hpath first second) 
       exact classAffected
     change blockEncode hpath first second
       ⟨edge, (M.mem_starEdges _).mpr (Or.inl isBond)⟩ = _
-    rw [blockEncode, dif_pos affected]
+    rw [blockEncode, dite_eq_left affected]
     subst edgeClass
     rfl
 

@@ -128,7 +128,7 @@ theorem volume_flowMap_image_eq_zero_of_finiteCollisions
       (fun _ state => state) query initial outside
   · apply Or.inr
     have fallback : realization.flowMap query initial = initial := by
-      simp only [flowMap, flowMapWithFallback, dif_neg outside]
+      simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
     rw [fallback]
     exact initialIn
 

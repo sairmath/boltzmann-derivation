@@ -108,21 +108,21 @@ def definition73AtomOutputHistoryMeasurableEquiv
           · rfl }
   measurable_toFun :=
     (measurable_definition73BottomEndPhaseRestriction.comp measurable_fst).prodMk
-      (measurable_pi_lambda _ fun atom ↦
+      (Measurable.of_eval fun atom ↦
         (presentations atom).measurable_kernelOutputCoordinates)
   measurable_invFun := by
     unfold atomOutputHistoryDecode
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro edge
       cases (RawIncidence.definition73EdgeEquivBottomEndSumTopSlots
           hpath presentations).symm edge with
       | inl bottom => fun_prop
       | inr atomSlot =>
         by_cases hslot : atomSlot.2 = 0
-        · simp only [if_pos hslot]
+        · simp only [ite_eq_left hslot]
           fun_prop
-        · simp only [if_neg hslot]
+        · simp only [ite_eq_right hslot]
           fun_prop
     · fun_prop
 

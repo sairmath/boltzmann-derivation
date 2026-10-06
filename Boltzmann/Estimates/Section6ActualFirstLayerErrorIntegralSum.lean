@@ -128,13 +128,13 @@ private theorem tensor_class_aemeasurable
     · have zero : actualErrorClassPaperMarkedRow hd positive tau cls
           (fun point => (f0 point).toReal) (tensorMarks d) = fun _ => 0 := by
         funext head
-        rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_neg full]
+        rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right full]
       rw [zero]
       exact aemeasurable_const
   · have zero : actualErrorClassPaperMarkedRow hd positive tau cls
         (fun point => (f0 point).toReal) (tensorMarks d) = fun _ => 0 := by
       funext head
-      rw [actualErrorClassPaperMarkedRow, dif_neg present]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_right present]
     rw [zero]
     exact aemeasurable_const
 
@@ -211,7 +211,7 @@ theorem actualConstructedFirstErrorFamily_first_lintegral_le_originalTargetInteg
       ∑ cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s,
         actualErrorClassPaperMarkedRow hd parameters.epsilon_positive parameters.tau cls
           (fun point => (f0 point).toReal) (tensorMarks d) head at estimate
-    simpa only [actualConstructedFirstErrorFamily, dif_pos bounds,
+    simpa only [actualConstructedFirstErrorFamily, dite_eq_left bounds,
       Proposition325Parameters.definition57ParametersAt] using estimate
   have measured := fun cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s =>
     tensor_class_aemeasurable (ell := ell) hd parameters.epsilon_positive parameters.tau f0 finite

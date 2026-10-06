@@ -151,7 +151,7 @@ theorem ae_actualCreation_tracePaperWeight_eq_one
     with initial weight
   intro witnesses G created indexing interactions
   have existsTimes := Nonempty.intro (created.tracePaperTimeRealization indexing interactions)
-  rw [paperWeight, dif_pos existsTimes]
+  rw [paperWeight, dite_eq_left existsTimes]
   exact weight witnesses G created indexing (Classical.choice existsTimes)
 
 end

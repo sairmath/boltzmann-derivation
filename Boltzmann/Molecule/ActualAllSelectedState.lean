@@ -152,7 +152,7 @@ private theorem contact_symm_iff (data : MoleculeData) (wf : data.WellFormed) {d
     (generalCutOriginalBranchPresentation wf.linePathWellFormed wf.parentAcyclic Finset.univ
       (pM (allSelectedFreeAtomEquiv data wf atom))).definition73RegularContactStateSet epsilon ↔ _
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    mem_setOf_eq, generalCutOriginalState]
+    mem_ofPred_eq, generalCutOriginalState]
   simp only [pairs.1, pairs.2]
   rfl
 

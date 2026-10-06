@@ -109,10 +109,10 @@ private theorem contactWeight_zero_of_not_live
     · have empty : contactEvent pair epsilon tau test = ∅ := by
         apply Set.not_nonempty_iff_eq_empty.mp
         exact fun nonempty => notLive ⟨support, different, nonempty⟩
-      simp only [contactWeight, if_pos support, if_pos different, empty,
+      simp only [contactWeight, ite_eq_left support, ite_eq_left different, empty,
         Measure.restrict_empty, lintegral_zero_measure, mul_zero]
-    · simp only [contactWeight, if_pos support, if_neg different]
-  · simp only [contactWeight, if_neg support]
+    · simp only [contactWeight, ite_eq_left support, ite_eq_right different]
+  · simp only [contactWeight, ite_eq_right support]
 
 private theorem contactWeight_tsum_live
     {parameters : Definition57Parameters} {ell : ℕ} {d : ℕ}
@@ -265,7 +265,7 @@ private theorem expanded_mass_majorant
     (expanded pair).wellFormed.definition73AtomBranchPresentationFamily hd epsilon positive tau
     (root pair.1) test measurableTest g measurableG
   have top := congrArg Subtype.val (expanded_topEnd agreement pair)
-  simp only [contactWeight, if_pos pair.2.1, if_pos pair.2.2.1]
+  simp only [contactWeight, ite_eq_left pair.2.1, ite_eq_left pair.2.2.1]
   change ENNReal.ofReal (associatedIntegralEpsilonFactor d (original pair.1).data epsilon) *
       (∫⁻ state in contactEvent pair.1 epsilon tau test,
         ENNReal.ofReal |(original pair.1).data.section14InputQ tau g state|

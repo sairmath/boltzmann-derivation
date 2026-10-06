@@ -63,8 +63,8 @@ private theorem marked_input_read (H : Marks M) (fA : PhasePoint d → ℝ)
         line.val = initial ⟨M.1.labels line, bounds line⟩ :=
       canonicalPhysicalInput_line (definition514ExactFAtRootOneLayerMolecule M) bounds initial line
     by_cases belongs : M.1.labels line ∈ H.val
-    · simp only [if_pos belongs]
-    · simpa only [if_neg belongs] using congrArg fA read
+    · simp only [ite_eq_left belongs]
+    · simpa only [ite_eq_right belongs] using congrArg fA read
   · apply congrArg (cumulant.coherent.value H.val)
     funext label
     change canonicalPhysicalInput (definition514ExactFAtRootOneLayerMolecule M) bounds initial

@@ -105,12 +105,12 @@ theorem definition73FixedBottomResidualDiracMeasure_apply_time_eq_indicator
   rw [hmass]
   by_cases hevent : bottom ∈
       definition73RegularTimeExtensionBottomSet presentations epsilon timeSet
-  · rw [if_pos hevent]
+  · rw [ite_eq_left hevent]
     obtain ⟨state, hbottom, hregular, htime⟩ := hevent
     rw [schedule.definition73RawBottomBoundaryKernel_eq_dirac_of_regularContact
       hpath presentations epsilon bottom state hbottom hregular]
     exact Measure.dirac_apply_of_mem htime
-  · rw [if_neg hevent]
+  · rw [ite_eq_right hevent]
     by_cases hextension : ∃ state : Definition73AllEdgeRealAssociatedVariables d M,
         definition73BottomEndPhaseRestriction state.1 = bottom ∧
           ∀ atom : M.Atom,

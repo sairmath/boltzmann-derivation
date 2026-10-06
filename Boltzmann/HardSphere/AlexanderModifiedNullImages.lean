@@ -107,7 +107,7 @@ theorem volume_image_alexanderModifiedFlow_of_null
         change realization.flowMap t Z ∈ bad
         simpa only [ModifiedDynamicsRegularRealization.flowMap,
           ModifiedDynamicsRegularRealization.trajectory,
-          ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using hZ
+          ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using hZ
       · apply Or.inr
         let certificate := realization.certificate Z exceptional
         obtain ⟨p, hp⟩ := certificate.exists_physicalRealization_of_notMem_exceptional

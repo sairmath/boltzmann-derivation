@@ -95,7 +95,7 @@ theorem section15MaintrDnCoreRun_actual_weak_goodThirtyThreeB
       have nonempty : (M.section15UnreverseAction op).atoms ≠ ∅ := by
         rw [M.section15UnreverseAction_atoms]
         exact step.atoms_nonempty.ne_empty
-      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActionsReaders, if_neg nonempty]
+      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActionsReaders, ite_eq_right nonempty]
       intro output member shape
       rcases List.mem_append.mp member with member | member
       · exact first output member shape

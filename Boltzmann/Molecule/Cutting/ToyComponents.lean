@@ -228,11 +228,11 @@ theorem toy_exists_two_marked_descendants (M : RawIncidence)
       have hi := Finset.card_insert_le n
         (((M.toyChildren n).biUnion M.descendantsOf) ∩ T)
       have hb := hbranch n
-      simp only [if_pos hnT] at hb
+      simp only [ite_eq_left hnT] at hb
       omega
     · rw [Finset.insert_inter_of_notMem hnT]
       have hb := hbranch n
-      simp only [if_neg hnT] at hb
+      simp only [ite_eq_right hnT] at hb
       omega
   exact ⟨n, Nat.le_antisymm hupper (Finset.mem_filter.mp hn).2⟩
 

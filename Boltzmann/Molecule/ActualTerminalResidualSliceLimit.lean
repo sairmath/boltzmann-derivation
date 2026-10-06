@@ -147,14 +147,14 @@ private theorem integrable_inverse_slice
         q (coordinates.symm (insertConsumedZero tree presentations complement))
       else 0) ≠ 0 at nonzero
     by_cases member : insertConsumedZero tree presentations complement ∈ coordinates.target
-    · rw [if_pos member] at nonzero
+    · rw [ite_eq_left member] at nonzero
       refine ⟨coordinates.symm (insertConsumedZero tree presentations complement),
         subset_tsupport q (mul_ne_zero_iff.mp nonzero).2, ?_⟩
       change projectResidual tree presentations
         (coordinates (coordinates.symm
           (insertConsumedZero tree presentations complement))) = complement
       rw [coordinates.right_inv member, projectResidual_insertConsumedZero]
-    · exact False.elim (nonzero (by rw [if_neg member]))
+    · exact False.elim (nonzero (by rw [ite_eq_right member]))
   have onCompact : IntegrableOn slice compactSet (volume : Measure C) :=
     IntegrableOn.of_bound compactImage.measure_lt_top sliceMeasurable.aestronglyMeasurable
       bound (Filter.Eventually.of_forall fun complement =>

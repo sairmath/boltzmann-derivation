@@ -175,7 +175,7 @@ theorem actualFNativePaperRow_signedRootPairing {d : ℕ}
         marginal (fun _ => Kinetic.freeTransport (-clock) phase) := by
     funext phase
     unfold actualFNativePaperRow
-    rw [dif_pos supported, dif_pos hasAtom]
+    rw [dite_eq_left supported, dite_eq_left hasAtom]
     dsimp only
     exact congrArg (fun kernel : ProbabilityTheory.Kernel (FixedTopPhase d B.data.incidence)
         (Definition73AllEdgeRealAssociatedVariables d B.data.incidence) =>
@@ -192,11 +192,11 @@ theorem actualFNativePaperRow_signedRootPairing {d : ℕ}
     apply integral_congr_ae
     filter_upwards [] with fixed
     by_cases member : Kinetic.freeTransport clock (fixed (retainedRoot geometry M supported hasAtom)) ∈ s
-    · rw [if_pos member]
+    · rw [ite_eq_left member]
       apply integral_congr_ae
       exact Filter.Eventually.of_forall fun state => Set.indicator_of_mem
         (show (fixed, state) ∈ event from member) _
-    · rw [if_neg member]
+    · rw [ite_eq_right member]
       calc
         _ = ∫ _state, (0 : ℝ) ∂K fixed := integral_congr_ae
           (Filter.Eventually.of_forall fun state => Set.indicator_of_notMem
@@ -253,8 +253,8 @@ private theorem row_setIntegral {d : ℕ}
   split_ifs with supported hasAtom
   · exact (actualFNativePaperRow_signedRootPairing geometry M supported hasAtom hd positive
       tau g gMeasurable gIntegrable s hs).2
-  · simp only [actualFNativePaperRow, dif_pos supported, dif_neg hasAtom]
-  · simp only [actualFNativePaperRow, dif_neg supported, integral_zero]
+  · simp only [actualFNativePaperRow, dite_eq_left supported, dite_eq_right hasAtom]
+  · simp only [actualFNativePaperRow, dite_eq_right supported, integral_zero]
 
 /-- The actual complete class/orbit sum reads back to the proved whole
 signed source, with the original Definition 5.11 carrier and factorial. -/

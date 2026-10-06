@@ -76,7 +76,7 @@ theorem definition73WholeDomainTieStateSet_eq_iUnion_scheduledAdjacent
         ⋃ first : Fin M.atomCount, ⋃ second : Fin M.atomCount,
           definition73ScheduledAdjacentTieStateSet layers tau schedule first second := by
   ext state
-  simp only [Set.mem_setOf_eq, Set.mem_iUnion]
+  simp only [Set.mem_ofPred_eq, Set.mem_iUnion]
   constructor
   · rintro ⟨hD, notInjective⟩
     obtain ⟨schedule, _, first, second, adjacent, tied, _, _⟩ :=

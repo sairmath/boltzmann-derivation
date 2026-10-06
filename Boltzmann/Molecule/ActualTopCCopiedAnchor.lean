@@ -320,7 +320,7 @@ private theorem first_copy_geometry
     exact (((Fixed).mem_topPortsAt atom p.topFirst).mp p.topFirst_mem).2
   have notBelow : ¬ copy.val.val < (bondEdgesHighToLow segment).length := by
     intro below
-    have impossible := facts.2.trans (if_pos below)
+    have impossible := facts.2.trans (ite_eq_left below)
     rw [side] at impossible
     cases impossible
   have finalIndex : copy.val = Fin.last (bondEdgesHighToLow segment).length := by

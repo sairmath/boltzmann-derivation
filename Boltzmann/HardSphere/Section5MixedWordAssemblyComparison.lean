@@ -83,7 +83,7 @@ theorem originalWordLocalAssembly_eq_originalCAssembly
   · change mixed query = original query
     rw [mixedFree, originalFree]
     funext particle
-    simp only [historyFreeContinuation, dif_neg bounded, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_right bounded, restrictTrajectory]
     exact congrArg (Kinetic.freeTransport ((query : ℝ) - (tau : ℝ)))
       (congrFun (closed tau le_rfl) particle)
 

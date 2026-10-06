@@ -775,7 +775,7 @@ theorem c1215partner_spec (sel : Definition1212Upper data hbond Rf gamma K)
           (c1215Partner sel zeta p) := by
   classical
   unfold c1215Partner
-  rw [dif_pos h]
+  rw [dite_eq_left h]
   exact h.choose_spec
 
 /-- The printed set `S3`, page 148: "same as `S2`, but with the extra

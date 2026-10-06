@@ -246,7 +246,7 @@ theorem takeWhile_ne_eq_take_idxOf {α : Type*} [DecidableEq α] (a : α) :
       · subst same
         simp only [List.takeWhile_cons, ne_eq, not_true_eq_false, decide_false, List.idxOf_cons_self,
           List.take_zero, Bool.false_eq_true, ↓reduceIte]
-      · rw [List.takeWhile_cons, if_pos (by simpa only [ne_eq, decide_eq_true_eq] using same),
+      · rw [List.takeWhile_cons, ite_eq_left (by simpa only [ne_eq, decide_eq_true_eq] using same),
           List.idxOf_cons_ne _ same, List.take_succ_cons, takeWhile_ne_eq_take_idxOf a rest]
 
 /-! ## Terminal coordinates and original classes -/

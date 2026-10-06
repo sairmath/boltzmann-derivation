@@ -62,8 +62,8 @@ theorem ordered_free_partner_of_fixed {q : ℕ}
   subst first
   rcases second with ⟨⟨atom, side⟩, valid⟩
   by_cases bounded : fixed.val.val < q
-  · simp only [fixedCopyPort, dif_pos bounded, Incidence.portAtom, bottomPort] at sameAtom
-    simp only [fixedCopyPort, dif_pos bounded, Incidence.portSide, bottomPort] at opposite
+  · simp only [fixedCopyPort, dite_eq_left bounded, Incidence.portAtom, bottomPort] at sameAtom
+    simp only [fixedCopyPort, dite_eq_left bounded, Incidence.portSide, bottomPort] at opposite
     subst atom
     cases side with
     | bottom => exact False.elim (opposite rfl)
@@ -73,8 +73,8 @@ theorem ordered_free_partner_of_fixed {q : ℕ}
           (Incidence.portEdge A nonempty (topPort fixed.val valid)) = _
         rw [portEdge_unselected_internal_top A nonempty fixed.val fixed.property valid bounded]
         rfl
-  · simp only [fixedCopyPort, dif_neg bounded, Incidence.portAtom, topPort] at sameAtom
-    simp only [fixedCopyPort, dif_neg bounded, Incidence.portSide, topPort] at opposite
+  · simp only [fixedCopyPort, dite_eq_right bounded, Incidence.portAtom, topPort] at sameAtom
+    simp only [fixedCopyPort, dite_eq_right bounded, Incidence.portSide, topPort] at opposite
     subst atom
     cases side with
     | bottom => exact False.elim (bounded valid)

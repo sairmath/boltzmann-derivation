@@ -2,6 +2,7 @@ module
 
 public import Boltzmann.Estimates.Section92TruncationMemberPerLeaf
 public import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+import all Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
 
 /-!
 # The per-leaf (9.81) sector input for every source with the facts, and for `F^trc.err`
@@ -64,8 +65,6 @@ set_option warningAsError true
 
 namespace Boltzmann.Estimates.Section92TruncationMemberInputs
 
-open private exists_log_good_payment
-  from Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
 
 noncomputable section
 

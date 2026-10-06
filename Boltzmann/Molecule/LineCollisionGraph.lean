@@ -2970,7 +2970,7 @@ theorem two_mul_card_cAtom_add_card_collisionFreeLines_le (M : RawIncidence)
     by_cases hz : M.collisionsOnLine line = ∅
     · rw [hz, Finset.card_empty]
       simp
-    · rw [if_neg hz]
+    · rw [ite_eq_right hz]
       have hbound :=
         M.card_collisionsOnLine_le_card_bondsOnLine_add_one hpath htop hbottom
           line

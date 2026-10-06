@@ -124,7 +124,7 @@ theorem measurable_scheduledReducedResidual (epsilon : ℝ) :
     Measurable (fun input : Definition73BottomEndPhaseConfiguration d data.incidence ×
       (∀ index : Fin data.incidence.atomCount, CompressedOutput d (mask index)) =>
         scheduledReducedResidual tree schedule presentations epsilon input.1 input.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro index
   have incoming := measurable_scheduledIncoming tree schedule presentations
     (d := d) index

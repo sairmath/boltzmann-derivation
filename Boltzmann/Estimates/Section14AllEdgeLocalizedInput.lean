@@ -27,7 +27,7 @@ private theorem measurable_all_edge_ball {M : RawIncidence} {d : ℕ}
     (centers : M.Edge → Position d) (radius : ℝ) :
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
 
 private theorem localized_input_all_edges {d : ℕ}

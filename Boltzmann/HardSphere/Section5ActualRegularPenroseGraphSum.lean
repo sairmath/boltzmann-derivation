@@ -74,20 +74,20 @@ private theorem regular_filtered_expansion
     exact (selection_small_iff data Lambda
       (le_trans (by decide : 1 ≤ 2) certificate.two_le_Lambda) G).symm
   by_cases small : data.AllRootComponentsSmall Lambda forest.1
-  · rw [if_pos small]
+  · rw [ite_eq_left small]
     calc
       _ = ∑ G ∈ penroseFiber E (specification.selected forest) (specification.forbidden forest),
           (-1 : ℝ) ^ G.card * ∏ edge ∈ G, event edge := by
         apply Finset.sum_congr rfl
         intro G belongs
-        exact if_pos ((same G belongs).mpr small)
+        exact ite_eq_left ((same G belongs).mpr small)
       _ = _ := sum_penroseFiber_factorization E (specification.selected forest)
         (specification.forbidden forest) (specification.selected_subset forest member)
         (specification.selected_disjoint_forbidden forest member) event
-  · rw [if_neg small]
+  · rw [ite_eq_right small]
     apply Finset.sum_eq_zero
     intro G belongs
-    exact if_neg (fun regular => small ((same G belongs).mp regular))
+    exact ite_eq_right (fun regular => small ((same G belongs).mp regular))
 
 variable {d N ell s : ℕ} (base : Definition55FullOneLayerCMolecule N ell)
   (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
@@ -123,9 +123,9 @@ theorem actualRegularPenroseForestWeight_sum_eq_graphWeight
   apply Finset.sum_congr rfl
   intro forest _
   by_cases small : (definition510RootedTruncatedPenroseData base s_le_N).AllRootComponentsSmall Lambda forest.1
-  · simp only [if_pos small]
+  · simp only [ite_eq_left small]
     rfl
-  · simp only [if_neg small, mul_zero]
+  · simp only [ite_eq_right small, mul_zero]
 
 /-- The same complete regular forest operator is the same raw fiber sum
 with the graph-side weight. Existing finite component fibers justify the
@@ -164,9 +164,9 @@ theorem actualRegularPenroseForestOperator_sum_eq_graphOperator
       apply Finset.sum_congr rfl
       intro forest _
       by_cases small : (definition510RootedTruncatedPenroseData base s_le_N).AllRootComponentsSmall Lambda forest.1
-      · simp only [term, if_pos small]
+      · simp only [term, ite_eq_left small]
         rfl
-      · simp only [term, if_neg small, zero_mul, tsum_zero]
+      · simp only [term, ite_eq_right small, zero_mul, tsum_zero]
 
 end
 

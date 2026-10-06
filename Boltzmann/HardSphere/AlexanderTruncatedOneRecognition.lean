@@ -34,7 +34,7 @@ theorem alexanderTruncatedOneCollisionDomain_noEnabled_before
     {s : ℝ} (nonnegative : 0 ≤ s) (before : s < oneCollisionTime ε p.1.1 p.1.2 Z) :
     configurationFreeTransport s Z ∉ alexanderTruncatedEnabledContactLocus ε Λ Γ word := by
   intro member
-  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨i, j, contact, scalar, gate⟩ := member
   by_cases selected : (i = p.1.1 ∧ j = p.1.2) ∨ (i = p.1.2 ∧ j = p.1.1)
   · have separated := oneCollisionDomain_selected_separated_before domain.1 p.1.1 p.1.2 Z
@@ -64,7 +64,7 @@ theorem alexanderTruncatedOneCollisionDomain_noEnabled_after
       (oneCollisionNormal ε p.1.1 p.1.2 Z)) ∉
         alexanderTruncatedEnabledContactLocus ε Λ Γ (p :: word) := by
   intro member
-  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨i, j, contact, scalar, gate⟩ := member
   by_cases selected : (i = p.1.1 ∧ j = p.1.2) ∨ (i = p.1.2 ∧ j = p.1.1)
   · have separated := oneCollisionDomain_selected_separated_after domain.1 p.1.1 p.1.2

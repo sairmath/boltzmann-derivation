@@ -232,7 +232,7 @@ theorem retainedFixedTop_bound_of_original_serial_velocity_support
       have flux : -min (⟪anchor.2 - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ delta := by
         rw [← max_neg_neg, neg_zero]
         exact (max_le (neg_le_abs _) (abs_nonneg _)).trans close
-      rw [show box time v₂ = C by simp only [box, if_pos ht, if_pos hv₂]]
+      rw [show box time v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

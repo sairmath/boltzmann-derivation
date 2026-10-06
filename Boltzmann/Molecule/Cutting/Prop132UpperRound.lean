@@ -113,11 +113,11 @@ theorem p132_upper_round_exists
   have phaseBudget : P.fourCount + M.proposition1217FullComponentNumber W ≤ M.proposition1217FullComponentNumber U := by
     rw [pFour]
     by_cases degree : M.degreeIn U.state n = 4
-    · rw [if_pos degree]
+    · rw [ite_eq_left degree]
       have drop := p132_four_anchor_full_component_drop path acyclic regular top bottom
         canonical anchor choice degree wSubset wUpper nGone
       omega
-    · rw [if_neg degree, Nat.zero_add]
+    · rw [ite_eq_right degree, Nat.zero_add]
       exact proposition1217FullComponentNumber_mono_cut path regular top bottom U W wSubset wUpper
   have cleanupBudget := proposition1217FullComponentNumber_mono_cut path regular top bottom W V vSubset vUpper
   refine ⟨R, V, pStart, remaining, ?_, vSubset.trans wSubset,

@@ -81,7 +81,7 @@ theorem p1218_selectedCut_fixed_sdiff_iff
       fun intact => old (agree.mp intact)
     have forms :
         N.portForm (A \ T) p = M.portForm (Finset.univ \ T) p := by
-      simp only [portForm, actual, old, if_false]
+      simp only [portForm, actual, old, ite_false]
       rfl
     rw [forms]
 

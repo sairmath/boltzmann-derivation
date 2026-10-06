@@ -395,7 +395,7 @@ theorem p1124_sideAtom_of_mem (M : RawIncidence)
     M.p1124SideAtom hbond A e = hbond.parentAtom e := by
   classical
   unfold p1124SideAtom
-  exact if_pos h
+  exact ite_eq_left h
 
 /-- The named side is the child endpoint otherwise. -/
 theorem p1124_sideAtom_of_not_mem (M : RawIncidence)
@@ -404,7 +404,7 @@ theorem p1124_sideAtom_of_not_mem (M : RawIncidence)
     M.p1124SideAtom hbond A e = hbond.childAtom e := by
   classical
   unfold p1124SideAtom
-  exact if_neg h
+  exact ite_eq_right h
 
 /-- The left side of a joining bond really lies in the left part. -/
 theorem p1124_sideAtom_mem_left (M : RawIncidence)

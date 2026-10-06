@@ -51,14 +51,14 @@ private theorem actualCausalAERealization_query {d K : ℕ} (hd : 2 ≤ d)
       ModifiedDynamicsAERealization.flowMapWithFallback,
       ModifiedDynamicsRegularRealization.trajectory,
       ModifiedDynamicsRegularRealization.extendTrajectory,
-      alexanderModifiedDynamicsRegularRealization, dif_pos outside, dif_neg outside]
+      alexanderModifiedDynamicsRegularRealization, dite_eq_left outside, dite_eq_right outside]
   · have inside : initial ∈ alexanderDynamicalExceptionalSet d K epsilon :=
       not_not.mp outside
     simp only [actualCausalAERealization, ModifiedDynamicsAERealization.flowMap,
       ModifiedDynamicsAERealization.flowMapWithFallback,
       ModifiedDynamicsRegularRealization.trajectory,
       ModifiedDynamicsRegularRealization.extendTrajectory,
-      alexanderModifiedDynamicsRegularRealization, dif_neg outside, dif_pos inside]
+      alexanderModifiedDynamicsRegularRealization, dite_eq_right outside, dite_eq_left inside]
 
 private theorem ae_actualCausalQuery_noContact {d K : ℕ} (hd : 2 ≤ d)
     {epsilon : ℝ} (positive : 0 < epsilon) (Lambda Gamma : ℕ) (query : ℝ≥0) :

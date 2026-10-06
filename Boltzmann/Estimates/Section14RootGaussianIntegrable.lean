@@ -35,10 +35,10 @@ theorem integrable_section14RootGaussianIntegrand {d : ℕ} {b : ℝ} (positive 
   apply Filter.Eventually.of_forall
   intro parameters
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
-  · simp only [section14RootGaussianIntegrand, if_pos member, Set.indicator_of_mem member, one_mul,
+  · simp only [section14RootGaussianIntegrand, ite_eq_left member, Set.indicator_of_mem member, one_mul,
       Function.comp_apply, Prod.swap, collisionKernel, HardSphere.collisionCoefficient]
     ring
-  · simp only [section14RootGaussianIntegrand, if_neg member, Set.indicator_of_notMem member, zero_mul]
+  · simp only [section14RootGaussianIntegrand, ite_eq_right member, Set.indicator_of_notMem member, zero_mul]
 
 /-- The actual positive collision flux and incoming Gaussian are
 nonnegative at every integration parameter. -/

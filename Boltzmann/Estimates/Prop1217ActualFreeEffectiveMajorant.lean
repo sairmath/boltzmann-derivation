@@ -67,7 +67,7 @@ theorem q1217_actual_free_effective_subproduct (M : LabeledMolecule)
   change (∏ edge, factor edge) ≤ _
   calc
     _ ≤ ∏ edge ∈ reached, factor edge :=
-      Finset.prod_le_prod_of_subset_of_le_one (Finset.filter_subset _ _)
+      Finset.prod_le_prod_of_subset_of_le_one₀ (Finset.filter_subset _ _)
         (fun edge _ => (initialLinkRelaxedFactor_pos (boundary edge.val) D.eps_pos).le)
         (fun edge _ _ => initialLinkRelaxedFactor_le_one (boundary edge.val) D.eps_pos.le small)
     _ = ∏ edge : q1217ActualFreeEffectiveEdge M lowest A candidate, factor edge.val :=

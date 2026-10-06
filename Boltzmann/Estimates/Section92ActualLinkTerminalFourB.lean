@@ -880,7 +880,7 @@ theorem extendedTerminalAssignmentB_le_canonicalB (output : PerLeafCore constant
     (extendedTerminalAssignmentB output leaf select noTwo).terminalFactor original ≤
       (canonicalTerminalAssignmentB output leaf select noTwo).terminalFactor original := by
   rw [extendedTerminalAssignmentB_terminalFactor]
-  exact mul_le_of_le_one_right' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_right' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 /-- The terminal factor of the extended assignment is at most that of the
@@ -897,7 +897,7 @@ theorem extendedTerminalAssignmentB_le_linkB (output : PerLeafCore constants inp
         linkFactorB output leaf l₀ original := by
   rw [extendedTerminalAssignmentB_terminalFactor, ← Finset.mul_prod_erase _ _ member]
   refine mul_le_mul' le_rfl ?_
-  exact mul_le_of_le_one_right' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_right' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 end Links

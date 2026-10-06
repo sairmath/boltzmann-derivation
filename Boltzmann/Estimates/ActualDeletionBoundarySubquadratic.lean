@@ -104,7 +104,7 @@ private theorem decoded_boundary_mem
     · exact (data.incidence.edgeAtAtomOnSide_iff _ _ _).mpr ⟨port, rfl, rfl, edgeEq⟩
   · have sameForm : target.incidence.edgeForm edge = data.incidence.edgeForm (original edge) := by
       rw [RawIncidence.toyCutOutput_edgeForm, RawIncidence.toyCutRaw_edgeForm]
-      exact if_neg crossing
+      exact ite_eq_right crossing
     have targetEnd := ((target.incidence.isEndOnSide_iff side edge).mp boundary).1
     have originalEnd : original edge ∈ data.incidence.endEdges := by
       apply (data.incidence.mem_endEdges _).mpr

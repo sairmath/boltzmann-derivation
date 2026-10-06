@@ -83,7 +83,7 @@ private theorem card_le_mul_retainedTailNeighborSet_card
         (retainedTailNeighborSet retained tail epsilon : Set Q) := by
     intro p _hp
     simp only [retainedTailNeighborSet, Finset.coe_filter,
-      Finset.mem_univ, true_and, Set.mem_setOf_eq]
+      Finset.mem_univ, true_and, Set.mem_ofPred_eq]
     exact ⟨p, hchosen p⟩
   calc
     Fintype.card P =

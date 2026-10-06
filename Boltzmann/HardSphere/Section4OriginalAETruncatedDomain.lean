@@ -117,7 +117,7 @@ private theorem originalTruncatedDomain_indicator_nested
       extended horizon positive extendedFinite
   · exact Set.indicator_of_mem
       (originalTruncatedDomain_subset extended horizon positive extendedFinite member) _
-  · simp only [Set.indicator_apply, if_neg member, ite_self]
+  · simp only [Set.indicator_apply, ite_eq_right member, ite_self]
 
 include truncatedFinite in
 /-- Equation (4.7) for the ORIGINAL trajectory-defined D, on the literal

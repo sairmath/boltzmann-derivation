@@ -58,7 +58,7 @@ theorem measurable_definition73GrowingHistoryAppend (count : ℕ) :
   unfold definition73GrowingHistoryAppend
   apply Measurable.prodMk
   · fun_prop
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro coordinate
     cases coordinate using Fin.lastCases
     · simp only [Fin.snoc_last]

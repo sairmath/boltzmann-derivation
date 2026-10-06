@@ -50,7 +50,7 @@ private def wholeState (pair : (State (Out true)) × (State (Out false))) : Stat
 private theorem measurable_wholeState :
     Measurable (wholeState data wellFormed selection d) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     cases split : (generalCutOutputEdgeSumEquiv data wellFormed selection).symm edge with
     | inl free =>
@@ -59,7 +59,7 @@ private theorem measurable_wholeState :
     | inr fixed =>
       simp only [Sum.elim_inr]
       exact (measurable_pi_apply fixed).comp measurable_snd.fst
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     cases split : (generalCutOutputAtomSumEquiv data wellFormed selection).symm atom with
     | inl free =>

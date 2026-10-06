@@ -97,7 +97,7 @@ private theorem free_bonds_equal
       apply sub_eq_zero.mpr
       cases hbranch : row.2 <;>
         simpa only [branchTopEdge, branchBottomEdge, hbranch, Bool.false_eq_true,
-          if_false, if_true, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+          ite_false, ite_true, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
           RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair] using pair
     change branchPrintedResidual (cutFamily data wf selection p true) epsilon
       (definition73GlueFixedPhase d Free fixed input.1, input.2) row =

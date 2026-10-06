@@ -585,7 +585,7 @@ theorem ae_originalRegular_BODY_allowedPrime_failure_qualifiedContact
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       linearization.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau

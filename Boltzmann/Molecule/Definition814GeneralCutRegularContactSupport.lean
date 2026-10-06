@@ -75,7 +75,7 @@ theorem measurableSet_regularOriginalAffectedBondDiagonal :
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       OriginalAffectedBondDiagonal hpath selection d state.1} := by
   unfold OriginalAffectedBondDiagonal
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun first =>
     MeasurableSet.iInter fun second => measurableSet_eq_fun
       ((measurable_pi_apply first.val.val).comp measurable_fst)

@@ -62,7 +62,7 @@ private theorem exists_measurable_regular_reader
       ⟨state, rfl, regular⟩
     have unique := schedule.eq_of_regularContact_of_bottomEndPhase_eq
       hpath presentations epsilon existsHere.choose_spec.1 existsHere.choose_spec.2 regular
-    simp only [chosen, dif_pos existsHere, unique]
+    simp only [chosen, dite_eq_left existsHere, unique]
   refine ⟨chosen, ?_, reads⟩
   intro states measurableStates
   have preimage : chosen ⁻¹' states =
@@ -77,11 +77,11 @@ private theorem exists_measurable_regular_reader
       by_cases existsHere : existsState bottom
       · exact Or.inl ⟨existsHere.choose, existsHere.choose_spec.1,
           existsHere.choose_spec.2, by
-            simpa only [Set.mem_preimage, chosen, dif_pos existsHere] using member⟩
+            simpa only [Set.mem_preimage, chosen, dite_eq_left existsHere] using member⟩
       · refine Or.inr ⟨?_, ?_⟩
         · rintro ⟨state, boundary, regular, _⟩
           exact existsHere ⟨state, boundary, regular⟩
-        · simpa only [Set.mem_preimage, chosen, dif_neg existsHere] using member
+        · simpa only [Set.mem_preimage, chosen, dite_eq_right existsHere] using member
     · rintro (⟨state, boundary, regular, member⟩ | ⟨none, member⟩)
       · change chosen bottom ∈ states
         rw [← boundary, reads state regular]
@@ -89,7 +89,7 @@ private theorem exists_measurable_regular_reader
       · have absent : ¬ existsState bottom := by
           rintro ⟨state, boundary, regular⟩
           exact none ⟨state, boundary, regular, Set.mem_univ _⟩
-        simpa only [Set.mem_preimage, chosen, dif_neg absent] using member
+        simpa only [Set.mem_preimage, chosen, dite_eq_right absent] using member
   rw [preimage]
   exact (schedule.measurableSet_definition73RegularExtensionBottomSet hpath presentations
     epsilon _ (hreader measurableStates)).union
@@ -121,7 +121,7 @@ theorem exists_measurable_ae_actualReduction_final_reader
     Kinetic.freeTransport readingTime
       (state.1 (hpath.lineEnds.topEndOf (labels.symm particle)).1)
   have topMeasurable : Measurable topReader := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro particle
     exact (Kinetic.measurable_freeTransport readingTime).comp
       ((measurable_pi_apply _).comp measurable_fst)

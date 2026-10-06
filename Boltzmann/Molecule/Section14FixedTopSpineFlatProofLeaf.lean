@@ -286,7 +286,7 @@ theorem pinnedBottom_map_sole (L : MoleculeData) (lwf : L.WellFormed)
         (componentRestrictionData L lwf {component}).incidence.fixedEndEdges :=
       (FixedTopIsoVolume.fixed_mem_map (soleComponentIso L lwf small noEmpty component)
         original.1).mpr member
-    rw [dif_pos member, dif_pos image]
+    rw [dite_eq_left member, dite_eq_left image]
     apply congrArg fixed
     apply Subtype.ext
     exact ((soleComponentIso L lwf small noEmpty component).edgeEquiv.symm_apply_apply
@@ -295,7 +295,7 @@ theorem pinnedBottom_map_sole (L : MoleculeData) (lwf : L.WellFormed)
         (componentRestrictionData L lwf {component}).incidence.fixedEndEdges := fun inside =>
       member ((FixedTopIsoVolume.fixed_mem_map (soleComponentIso L lwf small noEmpty component)
         original.1).mp inside)
-    rw [dif_neg member, dif_neg image]
+    rw [dite_eq_right member, dite_eq_right image]
     let fixedEquiv : Definition73FixedEdge L.incidence ≃
         Definition73FixedEdge (componentRestrictionData L lwf {component}).incidence :=
       (soleComponentIso L lwf small noEmpty component).edgeEquiv.subtypeEquiv
@@ -369,9 +369,9 @@ theorem oSiteLeafKernel_map_sole (L : MoleculeData) (lwf : L.WellFormed)
   unfold oSiteLeafKernel
   by_cases pinned : ∃ edge : L.incidence.Edge, edge ∈ L.incidence.fixedEndEdges ∧
       L.incidence.IsTopEnd edge
-  · rw [if_pos pinned, if_pos (condition.mpr pinned)]
+  · rw [ite_eq_left pinned, ite_eq_left (condition.mpr pinned)]
     exact pinnedOKernel_map_sole L lwf small noEmpty component d epsilon fixed
-  · rw [if_neg pinned, if_neg (fun inside => pinned (condition.mp inside))]
+  · rw [ite_eq_right pinned, ite_eq_right (fun inside => pinned (condition.mp inside))]
     exact fixedSideKernel_bottom_map_sole L lwf small noEmpty component d fixed
 
 end Pinned
@@ -476,7 +476,7 @@ theorem pinnedOKernel_ae_readback (L : MoleculeData) (lwf : L.WellFormed)
       ((L.incidence.mem_bottomPortsAt atom bottom).mp pair.1).2
     rw [← topEdge, transparent, bottomValue _ (bottomOfPort bottom bottomSide)]
     unfold pinnedBottom
-    rw [dif_neg bottomFree]
+    rw [dite_eq_right bottomFree]
     refine Finset.sum_eq_single_of_mem target ?_ ?_
     · rw [Finset.mem_filter]
       refine ⟨Finset.mem_univ _, atom, ⟨bottom, pair.1, rfl⟩, ⟨top, pair.2.1, topEdge⟩, ?_⟩
@@ -501,7 +501,7 @@ theorem pinnedOKernel_ae_readback (L : MoleculeData) (lwf : L.WellFormed)
       have isBottom : L.incidence.IsBottomEnd target.1 := portEdge ▸ bottomOfPort port side
       rw [bottomValue _ isBottom]
       unfold pinnedBottom
-      rw [dif_pos target.2]
+      rw [dite_eq_left target.2]
   | top =>
       have atAtom : L.incidence.portAtom port = atom := onlyAtom _
       have topMember : port ∈ L.incidence.topPortsAt atom :=
@@ -527,9 +527,9 @@ theorem oSiteLeafKernel_ae_readback (L : MoleculeData) (lwf : L.WellFormed)
   unfold oSiteLeafKernel
   by_cases pinned : ∃ edge : L.incidence.Edge, edge ∈ L.incidence.fixedEndEdges ∧
       L.incidence.IsTopEnd edge
-  · rw [if_pos pinned]
+  · rw [ite_eq_left pinned]
     exact pinnedOKernel_ae_readback L lwf atom onlyAtom kindO noEmpty topFree d epsilon fixed
-  · rw [if_neg pinned]
+  · rw [ite_eq_right pinned]
     exact Section14SingleAtomLeafFactory.fixedSideKernel_ae_readback L lwf (canonicalFamily lwf)
       .bottom (fixedEndsAreBottom_of_no_fixedTop L lwf pinned) d epsilon fixed
 

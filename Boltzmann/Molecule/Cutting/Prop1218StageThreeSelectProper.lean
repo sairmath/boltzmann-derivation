@@ -143,7 +143,7 @@ theorem p1218_selectOutput_proper
         invariant.lowerForest invariant.noReverse hH family terminal hx
       have boundary : x ∈ M.proposition1218StageTwoOvBoundary U.state H C := by
         by_contra absent
-        rw [if_neg absent, Nat.add_zero] at law
+        rw [ite_eq_right absent, Nat.add_zero] at law
         change M.degreeIn S x = M.degreeIn U.state x at law
         omega
       obtain ⟨_, a, haC, adjacent⟩ := (p1218_mem_stageTwoOvBoundary U.state H C x).mp boundary

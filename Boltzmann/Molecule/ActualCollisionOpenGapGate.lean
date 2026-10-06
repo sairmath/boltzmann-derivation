@@ -87,10 +87,10 @@ theorem measurableSet_definition73ActualCollisionOpenGapGate_joint
       definition73ActualCollisionOpenGapGate epsilon state.1.1 state.1.2 state.2} := by
   let State := (ℝ × ℝ) × Definition73LinePhaseConfiguration d M
   unfold definition73ActualCollisionOpenGapGate
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro first
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro second
   let pair : State → PhasePoint d × PhasePoint d :=

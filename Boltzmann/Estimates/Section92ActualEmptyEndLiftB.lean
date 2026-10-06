@@ -504,7 +504,7 @@ theorem edge_eq_of_phase_eqB {M : RawIncidence} {e e' : M.Edge}
   change (if e = e then ((EuclideanSpace.single (⟨0, Nat.one_pos⟩ : Fin 1) (1 : ℝ), 0) :
       PhasePoint 1) else 0) = (if e' = e then ((EuclideanSpace.single (⟨0, Nat.one_pos⟩ : Fin 1)
         (1 : ℝ), 0) : PhasePoint 1) else 0) at read
-  rw [if_pos rfl, if_neg other] at read
+  rw [ite_eq_left rfl, ite_eq_right other] at read
   exact vNonzero read
 
 /-- **One peel composes the reader with the original STAR reader of the cut.** -/

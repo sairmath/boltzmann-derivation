@@ -102,7 +102,7 @@ def stateCopy {d : ℕ} (original : Definition73AllEdgeRealAssociatedVariables d
   (phaseCopy root original.1, original.2)
 
 theorem measurable_stateCopy (d : ℕ) : Measurable (stateCopy root (d := d)) :=
-  (measurable_pi_lambda _ fun edge =>
+  (Measurable.of_eval fun edge =>
     (measurable_pi_apply (originalEdge root ((edgeNaming root).symm edge))).comp measurable_fst).prodMk
       measurable_snd
 

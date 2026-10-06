@@ -323,8 +323,8 @@ theorem retainedAllowedPrimeAmbientFactor_dependsOnly_pairSupport
     · have firstTarget := firstEvent.mp firstSource
       by_cases secondSource : realization.allowedPrimeSecondClusterEvent index source
       · have secondTarget := secondEvent.mp secondSource
-        simp only [allowedPrimeInteraction, dif_pos firstSource,
-          dif_pos secondSource, dif_pos firstTarget, dif_pos secondTarget]
+        simp only [allowedPrimeInteraction, dite_eq_left firstSource,
+          dite_eq_left secondSource, dite_eq_left firstTarget, dite_eq_left secondTarget]
         exact definition57FixedInteractionContext_edgeInteraction_iff_of_pairRestrictions_eq
           (realization.interactionContext source index firstSource secondSource)
           (realization.interactionContext target index firstTarget secondTarget)
@@ -332,10 +332,10 @@ theorem retainedAllowedPrimeAmbientFactor_dependsOnly_pairSupport
           (realization.allowedPrimePair index).firstEdge
           (realization.allowedPrimePair index).secondEdge
       · have secondTarget := fun h => secondSource (secondEvent.mpr h)
-        simp only [allowedPrimeInteraction, dif_pos firstSource,
-          dif_neg secondSource, dif_pos firstTarget, dif_neg secondTarget]
+        simp only [allowedPrimeInteraction, dite_eq_left firstSource,
+          dite_eq_right secondSource, dite_eq_left firstTarget, dite_eq_right secondTarget]
     · have firstTarget := fun h => firstSource (firstEvent.mpr h)
-      simp only [allowedPrimeInteraction, dif_neg firstSource, dif_neg firstTarget]
+      simp only [allowedPrimeInteraction, dite_eq_right firstSource, dite_eq_right firstTarget]
   change realization.allowedPrimeNoninteractionFactor index source =
     realization.allowedPrimeNoninteractionFactor index target
   rw [← realization.one_sub_allowedPrimeInteractionIndicator_eq_noninteractionFactor

@@ -82,7 +82,7 @@ theorem ae_actualErrorRetainedMajorant_eq_full
     (actualErrorRetainedToFull two retained) hd positive tau two pair same] with output compare
   intro density
   unfold actualRetainedComplementErrorMajorant
-  rw [if_neg irregular]
+  rw [ite_eq_right irregular]
   rw [actualDiscarded_particleSet_eq_fullErrorComplement (actualErrorRetainedToFull two retained) two pair same]
   exact compare _
 
@@ -106,7 +106,7 @@ theorem ae_actualErrorRetainedMajorant_sum_le_full :
     have pairRegular : actualRealizedPairIsRegular two (actualRetainedImageRepresentative two retained) := by
       apply (actualPairRetainedClass_regular_iff two _).mp
       rwa [actualRetainedImageRepresentative_class]
-    exact if_pos pairRegular)]
+    exact ite_eq_left pairRegular)]
   apply Summable.tsum_le_tsum_of_inj (actualErrorRetainedToFull two)
     (actualErrorRetainedToFull_injective two)
     (fun retained _ => fullErrorRetainedComplementMajorant_nonneg retained hd positive tau density output)

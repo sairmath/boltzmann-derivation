@@ -208,8 +208,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) =
       .bond ↔ data.incidence.edgeForm edge = .bond
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, free edge member, reduceCtorEq]
-    · simp only [if_neg member]
+    · simp only [ite_eq_left member, free edge member, reduceCtorEq]
+    · simp only [ite_eq_right member]
   have markedBond : marked.incidence.edgeForm bond = .bond :=
     (bondIff bond).mpr bondForm
   have markedUnique : ∀ edge : marked.incidence.Edge,
@@ -221,8 +221,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) ≠
       .emptyEnd
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, ne_eq, reduceCtorEq, not_false_eq_true]
-    · simpa only [if_neg member] using noEmpty edge
+    · simp only [ite_eq_left member, ne_eq, reduceCtorEq, not_false_eq_true]
+    · simpa only [ite_eq_right member] using noEmpty edge
   have markedSupport : ∀ state, Q state ≠ 0 →
       (∀ edge : marked.incidence.Edge, ‖(state.1 edge).2‖ ≤ Rv) ∧
       state.2 ∈ definition73RealAssociatedTimeDomain marked.layers tau := by

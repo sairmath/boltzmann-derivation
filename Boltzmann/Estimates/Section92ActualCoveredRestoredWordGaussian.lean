@@ -208,8 +208,8 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readback
   have inGraph : (parameterProjection (wordSpine output leaf no33B).2 d theta, original) ∈
       wordReadbackGraph output leaf no33B choices orientations input.presentations := by
     by_contra outside
-    exact nonzero (if_neg outside)
-  rw [if_pos inGraph] at nonzero
+    exact nonzero (ite_eq_right outside)
+  rw [ite_eq_left inGraph] at nonzero
   have supported : chart.symm original ∈ input.support := by
     by_contra outside
     have notPreimage : original ∉ chart.symm ⁻¹' input.support := outside

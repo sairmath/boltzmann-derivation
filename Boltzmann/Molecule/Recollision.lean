@@ -333,14 +333,14 @@ theorem recollisionCardMap_of_representative (M : RawIncidence)
     (h : M.BondOrientationWellFormed) (A : Finset M.Atom)
     (a : M.AtomIn A) (ha : a = M.atomComponentRepresentative A a) :
     M.recollisionCardMap h A a = Sum.inr (M.atomBondComponent A a) := by
-  simp only [recollisionCardMap, dif_pos ha]
+  simp only [recollisionCardMap, dite_eq_left ha]
 
 theorem recollisionCardMap_of_nonrepresentative (M : RawIncidence)
     (h : M.BondOrientationWellFormed) (A : Finset M.Atom)
     (a : M.AtomIn A) (ha : a ≠ M.atomComponentRepresentative A a) :
     M.recollisionCardMap h A a =
       Sum.inl (M.bondDescent h A a ha).bond := by
-  simp only [recollisionCardMap, dif_neg ha]
+  simp only [recollisionCardMap, dite_eq_right ha]
 
 /-- The vertex-to-bond-or-component map is injective.  If two non-root atoms
 selected the same bond from opposite ends, their two strict distance

@@ -93,13 +93,13 @@ theorem tallyFarPorts_spec (i : I) :
   have different := (pkg.pairs i).different
   unfold tallyFarFirstPort tallyFarSecondPort
   rcases tallyFarAtoms_cases wf noEmpty fixedTop regular pkg leaves i with ⟨first, second⟩ | ⟨first, second⟩
-  · simp only [if_pos first]
+  · simp only [ite_eq_left first]
     rw [first, second]
     exact ⟨(pkg.pairs i).firstOwner, (pkg.pairs i).firstForm, (pkg.pairs i).secondOwner,
       (pkg.pairs i).secondForm⟩
   · have notFirst : ¬ tallyFarFirst wf noEmpty fixedTop regular pkg leaves i = (pkg.pairs i).firstAtom := by
       rw [first]; exact fun same => different same.symm
-    simp only [if_neg notFirst]
+    simp only [ite_eq_right notFirst]
     rw [first, second]
     exact ⟨(pkg.pairs i).secondOwner, (pkg.pairs i).secondForm, (pkg.pairs i).firstOwner,
       (pkg.pairs i).firstForm⟩

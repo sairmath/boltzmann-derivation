@@ -37,7 +37,7 @@ private theorem cutoff_measurable {N : RawIncidence} {d : ℕ}
       ENNReal.ofReal (Real.exp ((gamma / 2) * ∑ edge ∈ N.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2)) * Q state else 0) := by
   have region : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d N |
       ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
   apply Measurable.ite region _ measurable_const
   apply Measurable.mul _ measurableQ

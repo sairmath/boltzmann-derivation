@@ -108,7 +108,7 @@ theorem volume_flowMap_preimage_eq_zero_of_finiteCollisions
     exact member
   · apply Or.inl
     have fallback : realization.flowMap query initial = initial := by
-      simp only [flowMap, flowMapWithFallback, dif_neg outside]
+      simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
     have member' : realization.flowMap query initial ∈ exceptional := member
     rw [fallback] at member'
     exact member'

@@ -473,7 +473,7 @@ theorem definition514CanonicalSingleComponentClassAverage_eq_actualOrbitAverage
         epsilon fA cumulant z := by
   rw [definition514CanonicalMarkedEquation569ComponentClassAverage_some]
   rw [definition514CanonicalMarkedEquation569ComponentClasses_some]
-  simp only [if_pos]
+  simp only [ite_eq_left]
   change definition511FRemark513Average parameters ell 1
       provenance.rawTerm provenance.physicalInvariant
       (definition514CanonicalSingleDefinition511TClass marked root) = _

@@ -429,7 +429,7 @@ theorem covered_speed_gaussian_actual_prefix_piece_boxB
   have boxed := covered_speed_gaussian_actual_prefix_position_boxB p hd two f0 finite output
     leaf select noTwo choices orientations schedule theta tau_same beta betaPositive q ell before
       highest T horizon Bq BqNonnegative solutionBound alpha Cv n bound _ scalar parent nonzero'
-  simp only [boxEvent, Set.mem_setOf_eq]
+  simp only [boxEvent, Set.mem_ofPred_eq]
   refine ⟨domain, fun edge => ⟨?_, ?_⟩⟩
   · rw [isolated_piece_phaseB _ _ _ unaffected]
     exact (boxed _).trans (radiusBound _)

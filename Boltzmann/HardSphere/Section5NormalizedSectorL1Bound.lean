@@ -74,12 +74,12 @@ theorem normalizedFullRegularSectorTerm_L1_bound (cls : Definition511F parameter
         definition48InverseFactorialReal (n - (definition537Definition511FParticleCount cls - s)) := by
       simp only [definition48InverseFactorialReal_eq]
       positivity
-    simp only [normalizedFullRegularSectorTerm, dif_pos size]
+    simp only [normalizedFullRegularSectorTerm, dite_eq_left size]
     refine ⟨laws.1.const_mul _, ?_⟩
     simp only [abs_mul, abs_of_nonneg coefficient, integral_const_mul]
     exact (mul_le_mul_of_nonneg_left laws.2 coefficient).trans
       (factorial_bound _ _ _ (regular_card_le subset) _ (integral_nonneg (fun _ => abs_nonneg _)))
-  · simp only [normalizedFullRegularSectorTerm, dif_neg size, abs_zero, integral_zero]
+  · simp only [normalizedFullRegularSectorTerm, dite_eq_right size, abs_zero, integral_zero]
     refine ⟨integrable_zero _ _ _, ?_⟩
     apply mul_nonneg
     · simp only [definition48InverseFactorialReal_eq]
@@ -103,12 +103,12 @@ theorem normalizedFullErrorSectorTerm_L1_bound (cls : Definition511FError parame
         definition48InverseFactorialReal (n - (definition537Definition511FErrorParticleCount cls - s)) := by
       simp only [definition48InverseFactorialReal_eq]
       positivity
-    simp only [normalizedFullErrorSectorTerm, dif_pos size]
+    simp only [normalizedFullErrorSectorTerm, dite_eq_left size]
     refine ⟨laws.1.const_mul _, ?_⟩
     simp only [abs_mul, abs_of_nonneg coefficient, integral_const_mul]
     exact (mul_le_mul_of_nonneg_left laws.2 coefficient).trans
       (factorial_bound _ _ _ (error_card_le subset) _ (integral_nonneg (fun _ => abs_nonneg _)))
-  · simp only [normalizedFullErrorSectorTerm, dif_neg size, abs_zero, integral_zero]
+  · simp only [normalizedFullErrorSectorTerm, dite_eq_right size, abs_zero, integral_zero]
     refine ⟨integrable_zero _ _ _, ?_⟩
     apply mul_nonneg
     · simp only [definition48InverseFactorialReal_eq]

@@ -228,7 +228,7 @@ theorem portForm_eq_of_both_broken (M : RawIncidence) {S T : Finset M.Atom}
     M.portForm S p = M.portForm T p := by
   classical
   unfold portForm
-  simp only [hS, hT, if_false]
+  simp only [hS, hT, ite_false]
 
 /-- Cutting never turns a fixed end into a non-fixed edge at a surviving atom.
 This is the half of Definition 8.3 that Definition 12.1's monotonicity argument

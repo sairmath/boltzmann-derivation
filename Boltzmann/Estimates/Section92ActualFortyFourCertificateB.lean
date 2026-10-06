@@ -236,13 +236,13 @@ theorem remainder_portForm_fixed_iff_of_full (full : M.IsFull) (X : M.CutCompone
     intro q
     unfold RawIncidence.CutComponent.brokenForm
     by_cases kind : M.atomKind (M.portAtom q) = .C
-    · rw [if_pos kind]
+    · rw [ite_eq_left kind]
       exact ⟨fun _ => Or.inl kind, fun _ => rfl⟩
-    · rw [if_neg kind]
+    · rw [ite_eq_right kind]
       by_cases side : M.portSide q = .bottom
-      · rw [if_pos side]
+      · rw [ite_eq_left side]
         exact ⟨fun _ => Or.inr side, fun _ => rfl⟩
-      · rw [if_neg side]
+      · rw [ite_eq_right side]
         refine ⟨fun h => ?_, fun h => ?_⟩
         · cases h
         · rcases h with k | s

@@ -66,7 +66,7 @@ private theorem fixedTop_set_lintegral_eq_joint
   apply lintegral_congr
   intro fixed
   by_cases member : fixed ∈ region <;>
-    simp only [Set.indicator_apply, member, if_true, if_false, lintegral_zero]
+    simp only [Set.indicator_apply, member, ite_true, ite_false, lintegral_zero]
 
 namespace RawIncidence.Definition73AtomLinearization
 

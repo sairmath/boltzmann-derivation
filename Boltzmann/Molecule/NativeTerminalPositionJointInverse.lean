@@ -217,7 +217,7 @@ theorem exists_positive_threshold_joint_inverse (d : ℕ) :
     (measurablePsi.comp measurable_subtype_coe).measurableEmbedding
       (Set.injOn_iff_injective.mp injective)
   have imageMeasurable : MeasurableSet (psi '' domain) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact embedding.measurableSet_range
   obtain ⟨inverse, inverseMeasurable, inverseEq⟩ :=
     embedding.exists_measurable_extend

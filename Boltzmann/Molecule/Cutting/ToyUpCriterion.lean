@@ -93,11 +93,11 @@ theorem toy_initial_handshake (M : RawIncidence)
         ext p
         by_cases he : M.edgeForm e = .nonemptyEnd .fixed
         · simp only [P, Finset.mem_filter, Finset.mem_univ, true_and,
-            if_pos he, Finset.notMem_empty, iff_false, not_and]
+            ite_eq_left he, Finset.notMem_empty, iff_false, not_and]
           intro hne hpe
           exact hne (hpe ▸ he)
         · simp only [P, Finset.mem_filter, Finset.mem_univ, true_and,
-            if_neg he, M.mem_portsOfEdge]
+            ite_eq_right he, M.mem_portsOfEdge]
           constructor
           · exact And.right
           · intro hpe

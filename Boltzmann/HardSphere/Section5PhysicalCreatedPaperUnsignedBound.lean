@@ -54,8 +54,8 @@ private theorem original_abs_mul_le
       · obtain ⟨actual, _⟩ := active
         exact ⟨replay initial, actual, initialized initial, atOutput⟩
       · exact False.elim (nonzero (by
-          simp only [indicator_apply, mem_setOf_eq, if_pos atOutput, if_neg active]))
-    · exact False.elim (nonzero (by simp only [indicator_apply, mem_setOf_eq, if_neg atOutput]))
+          simp only [indicator_apply, mem_ofPred_eq, ite_eq_left atOutput, ite_eq_right active]))
+    · exact False.elim (nonzero (by simp only [indicator_apply, mem_ofPred_eq, ite_eq_right atOutput]))
   have pointwise (initial : {initial // replay initial query = output}) :
       ‖support.indicator (fun x => multiplier x * density x) initial.1‖ ≤
         support.indicator (fun x => |density x|) initial.1 := by

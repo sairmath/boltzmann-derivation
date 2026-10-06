@@ -65,8 +65,8 @@ theorem ae_actualSubsetOperator_relabel (lambda : Definition51ParticleSubset N) 
             (fun initial => density (fun label => initial (sigma label))) output := by
   let P : Definition51FullConfiguration d N ≃ᵐ Definition51FullConfiguration d N := {
     toEquiv := particleRelabelEquiv sigma
-    measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-    measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _) }
+    measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+    measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _) }
   have preserving : MeasurePreserving P volume volume := particleRelabel_measurePreserving sigma
   let first := actualSubsetExtendedFlow lambda hd positive Lambda Gamma query
   let second := actualSubsetExtendedFlow (lambda.image sigma) hd positive Lambda Gamma query

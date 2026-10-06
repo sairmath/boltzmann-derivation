@@ -175,7 +175,7 @@ theorem measurableSet_wordReadbackGraph (output : Output constants input)
       {state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
         ∀ atom : source.molecule.data.incidence.Atom, state ∈
           (sourcePresentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter

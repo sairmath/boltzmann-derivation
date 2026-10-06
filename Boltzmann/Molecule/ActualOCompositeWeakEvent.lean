@@ -110,7 +110,7 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ} {atom : M.Atom}
       MeasurableSet {state | ∃ edge edge' : M.Edge,
         edge ∈ M.edgesAtAtom atom ∧ edge' ∈ M.edgesAtAtom atom ∧
         legalPair p edge edge' ∧ ‖f state edge - f state edge'‖ ≤ radius} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
@@ -120,13 +120,13 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ} {atom : M.Atom}
         ∃ edge : M.Edge, edge ∈ M.edgesAtAtom atom ∧
           edge ≠ p.bottomEdgeAtSlot 0 ∧ edge ≠ p.topEdgeAtSlot 0 ∧
           ‖(state.1 edge).1 - center‖ ≤ radius} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
           (measurableSet_le (by fun_prop) measurable_const)))
   unfold event
-  simp only [Set.setOf_or]
+  simp only [Set.ofPred_or]
   exact (measurableSet_le (by fun_prop) measurable_const).union
     ((pairMeasurable (fun state edge => (state.1 edge).2) (fun _ => by fun_prop) r).union
       (external.union

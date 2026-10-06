@@ -445,11 +445,11 @@ theorem peelNodeB_selected_kindB (wf : T.WellFormed) (treg : T.incidence.IsRegul
     simp only [peelNodeOfTagB, threeNodeB]
     split_ifs
     · unfold threeCNodeB
-      rw [if_pos selected]
+      rw [ite_eq_left selected]
       exact Or.inr rfl
     · unfold threeONodeB
       dsimp only
-      rw [if_pos selected]
+      rw [ite_eq_left selected]
       exact Or.inl rfl
   exact key B.tag rfl three
 

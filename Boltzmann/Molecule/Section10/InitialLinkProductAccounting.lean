@@ -81,11 +81,11 @@ theorem initialLinkRelaxedProduct_ge_crossing_pow
         initialLinkRelaxedFactor (boundary edge) d epsilon (separation edge) := by
     intro edge
     by_cases belongs : edge ∈ crossings
-    · simpa only [if_pos belongs] using
+    · simpa only [ite_eq_left belongs] using
         initialLinkFarFactor_le_relaxed (boundary edge) positive.le small
-    · rw [if_neg belongs,
+    · rw [ite_eq_right belongs,
         initialLinkRelaxedFactor_of_lt (boundary edge) (internal edge belongs)]
-  have result := Finset.prod_le_prod
+  have result := Finset.prod_le_prod₀
     (fun edge (_belongs : edge ∈ (Finset.univ : Finset E)) =>
       show 0 ≤ (if edge ∈ crossings then initialLinkFarFactor d epsilon else 1) by
         split_ifs

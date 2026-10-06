@@ -104,16 +104,16 @@ private theorem representative_trace_mask_sum
   dsimp only
   by_cases member : ∃ forest, originalForestCreatedClassHasTrace representative.1 forest cls
   · obtain ⟨forest, hasTrace⟩ := member
-    rw [if_pos ⟨forest, hasTrace⟩, Finset.sum_eq_single forest]
-    · exact if_pos hasTrace
+    rw [ite_eq_left ⟨forest, hasTrace⟩, Finset.sum_eq_single forest]
+    · exact ite_eq_left hasTrace
     · intro other _ different
-      exact if_neg (fun otherTrace => different
+      exact ite_eq_right (fun otherTrace => different
         (originalForestCreatedClassHasTrace_forest_unique representative.1 otherTrace hasTrace))
     · exact fun absent => (absent (originalSelectionForest_mem_range _ two forest)).elim
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     apply Finset.sum_eq_zero
     intro forest _
-    exact if_neg (fun hasTrace => member ⟨forest, hasTrace⟩)
+    exact ite_eq_right (fun hasTrace => member ⟨forest, hasTrace⟩)
 
 /-- The actual regular graph operator on any original normalized physical
 representative is the disjoint trace mask of the existing created operators.
@@ -154,18 +154,18 @@ theorem ae_actualRegularGraphOperator_eq_traceMask_sum
           else 0 := by
         by_cases small : (definition510RootedTruncatedPenroseData base s_le_N).AllRootComponentsSmall
             parameters.Lambda forest.1
-        · simp only [if_pos small]
+        · simp only [ite_eq_left small]
           exact (forestRead forest density).2
-        · simp only [if_neg small, tsum_zero]
+        · simp only [ite_eq_right small, tsum_zero]
       _ = _ := by
         apply tsum_congr
         intro cls
         rw [maskRead forest cls density]
         by_cases member : originalForestCreatedClassHasTrace representative.1 forest cls
-        · rw [if_pos member, if_pos member]
+        · rw [ite_eq_left member, ite_eq_left member]
           unfold actualRegularTraceValue
           rw [propext (original_trace_regular_iff two representative.1 forest cls member)]
-        · simp only [if_neg member, ite_self]
+        · simp only [ite_eq_right member, ite_self]
   rw [← actualRegularPenroseForestOperator_sum_eq_graphOperator base hd positive
     parameters.Lambda parameters.Gamma tau s_le_N two density output]
   calc
@@ -225,9 +225,9 @@ private theorem trace_mask_predicate_eq
   intro cls
   by_cases trace : originalBaseCreatedClassHasTrace baseClass cls
   · have trace' : ∃ forest, originalForestCreatedClassHasTrace baseClass.out.1 forest cls := trace
-    rw [if_pos trace', if_pos trace]
+    rw [ite_eq_left trace', ite_eq_left trace]
   · have trace' : ¬ ∃ forest, originalForestCreatedClassHasTrace baseClass.out.1 forest cls := trace
-    rw [if_neg trace', if_neg trace]
+    rw [ite_eq_right trace', ite_eq_right trace]
 
 private theorem ae_graph_sum_eq_original_masks :
     ∀ᵐ output : Definition51FullConfiguration d N ∂volume,
@@ -315,9 +315,9 @@ private theorem ae_regular_pairs_eq_full_retained (ellPositive : 1 ≤ ell) :
     · filter_upwards [ae_actualRealizedPairOperator_eq_retained_comp_discarded
         two hd positive tau pair regular] with output read
       intro density
-      simpa only [if_pos regular, actualRegularPairTerm, dif_pos regular] using read density
+      simpa only [ite_eq_left regular, actualRegularPairTerm, dite_eq_left regular] using read density
     · exact Filter.Eventually.of_forall fun _ _ => by
-        simp only [if_neg regular, actualRegularPairTerm, dif_neg regular]
+        simp only [ite_eq_right regular, actualRegularPairTerm, dite_eq_right regular]
   filter_upwards [factors, ae_actualPairTerms_eq_ownC (ell := ell) (s_le_N := s_le_N) hd positive two tau,
     ae_actualRetainedImage_fiber_collapse (ell := ell) (s_le_N := s_le_N)
       hd positive two tau ellPositive] with output factorRead ownRead fibers
@@ -337,7 +337,7 @@ private theorem ae_regular_pairs_eq_full_retained (ellPositive : 1 ≤ ell) :
       apply actualRetainedImage_regular_sum_eq_full_regular_sum
       intro retained irregular
       unfold actualRetainedComplementRegularTerm
-      apply dif_neg
+      apply dite_eq_right
       intro regular
       apply irregular
       rw [← actualRetainedImageRepresentative_class two retained]

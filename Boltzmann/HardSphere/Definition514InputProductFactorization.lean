@@ -137,7 +137,7 @@ theorem definition514_lineLabel_prod_outsidePrevious_eq
       intro root
       apply Fintype.prod_congr
       intro line
-      rw [if_neg]
+      rw [ite_eq_right]
       exact definition514SingleComponent_label_not_mem_previous
         M Hprev root line
 

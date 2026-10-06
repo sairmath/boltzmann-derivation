@@ -234,7 +234,7 @@ theorem originalOnOpenInterval_glue_of_overlap
   rcases lt_trichotomy t cut with before | rfl | after
   · refine ⟨a, b, Γ, ⟨ht.1, before.trans firstCut.2⟩, first, ?_⟩
     filter_upwards [Iio_mem_nhds before] with s hs
-    exact if_pos hs.le
+    exact ite_eq_left hs.le
   · refine ⟨a, b, Γ, firstCut, first, ?_⟩
     have near := inter_mem (isOpen_Ioo.mem_nhds firstCut) (isOpen_Ioo.mem_nhds secondCut)
     filter_upwards [near] with s hs
@@ -244,6 +244,6 @@ theorem originalOnOpenInterval_glue_of_overlap
     · exact (agree hs).symm
   · refine ⟨c, e, Δ, ⟨secondCut.1.trans after, ht.2⟩, second, ?_⟩
     filter_upwards [Ioi_mem_nhds after] with s hs
-    exact if_neg (not_le.mpr hs)
+    exact ite_eq_right (not_le.mpr hs)
 
 end Boltzmann.HardSphere

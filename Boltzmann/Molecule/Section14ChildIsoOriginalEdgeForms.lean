@@ -94,7 +94,7 @@ theorem original_edge_form (edge : RetainedSubmoleculeEdge M.data (M.data.incide
       have original := (eMap).injective
         (same.trans (entering_edge source target slot child otherChild occupied otherOccupied iso).symm)
       exact isIncoming (congrArg Subtype.val original)
-    simp only [if_neg targetDifferent, if_neg isIncoming] at forms
+    simp only [ite_eq_right targetDifferent, ite_eq_right isIncoming] at forms
     exact forms
 
 end

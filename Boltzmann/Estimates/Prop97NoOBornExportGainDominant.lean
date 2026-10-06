@@ -1,6 +1,6 @@
 module
 
-public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+public import all Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
@@ -30,10 +30,6 @@ open Boltzmann.Molecule.RawIncidence.OperationTree.P818
 open Proposition97Qualified
 open scoped BigOperators
 
-open private direct_gain_word direct_gain_word_card direct_gain_word_gain direct_gain_word_readback
-  direct_good_positions_card full_no_top_fixed normal_count_le_rank tally_four_count
-  nineFiftyOne_of_gain_dominance canonical_log_one
-  from Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 
 noncomputable section
 attribute [local instance] Classical.propDecidable Classical.decEq

@@ -71,7 +71,7 @@ private theorem trimmedVelocity_of_incidence {d : ℕ}
     have member := (M.mem_portsOfEdge edge port).mpr atEdge
     rw [M.portsOfEdge_eq_empty_of_emptyEnd path.emptyEndArity empty] at member
     exact Finset.notMem_empty port member
-  exact if_neg nonempty
+  exact ite_eq_right nonempty
 
 private theorem trimmed_end_energy {d : ℕ}
     (M : RawIncidence) (path : M.LinePathWellFormed)
@@ -91,16 +91,16 @@ private theorem trimmed_end_energy {d : ℕ}
   intro edge member
   by_cases incident : ∃ atom, M.EdgeAtAtomOnSide atom side edge
   · obtain ⟨atom, atSide⟩ := incident
-    rw [if_pos ⟨atom, atSide⟩, trimmedVelocity_of_incidence M path velocity atSide]
+    rw [ite_eq_left ⟨atom, atSide⟩, trimmedVelocity_of_incidence M path velocity atSide]
   · have empty : M.edgeForm edge = .emptyEnd := by
       rcases ((M.isEndOnSide_iff side edge).mp member).2 with empty | ⟨port, atEdge, atSide⟩
       · exact empty
       · exact False.elim (incident ⟨M.portAtom port,
           (M.edgeAtAtomOnSide_iff _ side edge).mpr
             ⟨port, rfl, atSide, (M.mem_portsOfEdge edge port).mp atEdge⟩⟩)
-    rw [if_neg incident]
+    rw [ite_eq_right incident]
     change ‖(if M.edgeForm edge = .emptyEnd then (0 : Velocity d) else velocity edge)‖ ^ 2 = 0
-    rw [if_pos empty, norm_zero, zero_pow (by decide : 2 ≠ 0)]
+    rw [ite_eq_left empty, norm_zero, zero_pow (by decide : 2 ≠ 0)]
 
 private theorem incident_gaussian {d : ℕ}
     (M : RawIncidence) (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)

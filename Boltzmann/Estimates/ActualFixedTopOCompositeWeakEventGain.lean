@@ -226,7 +226,7 @@ theorem integrable_and_abs_normalizedIntegral_le_O_composite_event_log
   have measurableTime : MeasurableSet timeEvent :=
     measurableSet_le (by fun_prop) measurable_const
   have measurableVelocity : MeasurableSet velocityEvent := by
-    simp only [velocityEvent, Set.setOf_exists, Set.setOf_and]
+    simp only [velocityEvent, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
@@ -235,7 +235,7 @@ theorem integrable_and_abs_normalizedIntegral_le_O_composite_event_log
               ‖(state.1 edge).2 - (state.1 edge').2‖) from by fun_prop)
             measurable_const)))
   have measurableExternal : MeasurableSet externalEvent := by
-    simp only [externalEvent, Set.setOf_exists, Set.setOf_and]
+    simp only [externalEvent, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
@@ -244,7 +244,7 @@ theorem integrable_and_abs_normalizedIntegral_le_O_composite_event_log
               ‖(state.1 edge).1 - center‖) from by fun_prop)
             measurable_const)))
   have measurablePosition : MeasurableSet positionEvent := by
-    simp only [positionEvent, Set.setOf_exists, Set.setOf_and]
+    simp only [positionEvent, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter

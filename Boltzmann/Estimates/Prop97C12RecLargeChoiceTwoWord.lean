@@ -119,18 +119,18 @@ def ofRun (R : data.incidence.proposition1217Run)
     Chain data epsilon support R.start R.remaining where
   blocks := [R]
   states i := if i = 0 then R.start else R.remaining
-  states_zero := if_pos rfl
-  states_length := if_neg (by simp)
+  states_zero := ite_eq_left rfl
+  states_length := ite_eq_right (by simp)
   start i := by
     obtain ⟨k, hk⟩ := i
     have zero : k = 0 := by simpa using hk
     subst zero
-    exact (if_pos rfl).symm
+    exact (ite_eq_left rfl).symm
   finish i := by
     obtain ⟨k, hk⟩ := i
     have zero : k = 0 := by simpa using hk
     subst zero
-    exact (if_neg (by omega)).symm
+    exact (ite_eq_right (by omega)).symm
   shapes B member := by
     rw [List.mem_singleton] at member
     subst member

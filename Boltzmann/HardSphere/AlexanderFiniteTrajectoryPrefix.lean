@@ -100,7 +100,7 @@ theorem appendCollision_rawTrajectory_eq_of_le_eventTime
       p.velocity 0 a +
       (∑ k : Fin p.collisionCount,
         if p.eventTime k < s then p.velocity (k + 1) a - p.velocity k a else 0)
-    rw [Fin.sum_univ_castSucc, if_neg (not_lt.mpr hs), add_zero, hv 0 (by omega)]
+    rw [Fin.sum_univ_castSucc, ite_eq_right (not_lt.mpr hs), add_zero, hv 0 (by omega)]
     congr 1
     apply Finset.sum_congr rfl
     intro k _

@@ -121,7 +121,7 @@ theorem lowerSemicontinuous_bolLocalSup_densityDifference_on_interval
     have hc := ENNReal.continuous_ofReal.comp (hweight.mul hdelta)
     apply (hc.congr _).lowerSemicontinuous
     intro s
-    simp only [Function.comp_apply, Pi.mul_apply, Set.restrict_def]
+    simp only [Function.comp_apply, Pi.mul_apply, Set.domRestrict_def]
     rw [ENNReal.ofReal_mul (Real.exp_nonneg _)]
     rfl
 

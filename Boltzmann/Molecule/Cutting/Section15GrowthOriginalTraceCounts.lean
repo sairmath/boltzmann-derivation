@@ -128,7 +128,7 @@ theorem section15GrowthOriginalExtraction_exists_long
   have notFull : A ≠ Finset.univ := fun same => outside (same.symm ▸ Finset.mem_univ m)
   obtain ⟨chosen, length⟩ := chain.exists_executionPlan wf.atomsHaveTwoTopPorts
     wf.atomsHaveTwoBottomPorts rfl w
-  rw [if_neg notFull] at length
+  rw [ite_eq_right notFull] at length
   let extraction := data.section15GrowthOriginalExtraction wf allC full noTwo
     chosen growth w activation
   have spec := data.section15GrowthOriginalExtraction_spec wf allC full noTwo

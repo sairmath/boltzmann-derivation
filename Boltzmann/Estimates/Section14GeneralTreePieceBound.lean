@@ -155,7 +155,7 @@ theorem generalTree_source_majorant (hd : 0 < d) {epsilon : ℝ} (he : 0 < epsil
     intro other
     apply lintegral_congr_ae
     filter_upwards [source other] with state bound
-    exact (if_pos bound).symm
+    exact (ite_eq_left bound).symm
   have angular := section14RootBoundary_retained_angular M uniqueRoot connected hasAtom rhoZero schedule
     presentations hd he z hrestricted
   let realized := fun parameters : Fin (B).data.incidence.atomCount → Parameters =>
@@ -174,7 +174,7 @@ theorem generalTree_source_majorant (hd : 0 < d) {epsilon : ℝ} (he : 0 < epsil
       (B).data.incidence.atomCount le_rfl {root} transversal (fun _ => z) parameters
     by_cases inside : ((realized parameters).1.1, raw parameters) ∈ good
     · change (realized parameters).2 * (if _ then test (raw parameters) else 0) ≤ _
-      rw [if_pos inside]
+      rw [ite_eq_left inside]
       have nonnegativeSpeed : 0 ≤ speed (raw parameters) := Finset.prod_nonneg fun _ _ => by positivity
       have product : ENNReal.ofReal (speed (raw parameters)) =
           ∏ atom : (B).data.incidence.Atom,
@@ -204,7 +204,7 @@ theorem generalTree_source_majorant (hd : 0 < d) {epsilon : ℝ} (he : 0 < epsil
             G (raw parameters).2 := mul_le_mul_left weight _
         _ = _ := by rw [gaussian, show (raw parameters).2 = _ from clocks]; ac_rfl
     · change (realized parameters).2 * (if _ then test (raw parameters) else 0) ≤ _
-      rw [if_neg inside, mul_zero]
+      rw [ite_eq_right inside, mul_zero]
       exact zero_le
   calc
     _ = ENNReal.ofReal (definition73AssociatedEpsilonFactor d (B).data.incidence epsilon) *
@@ -310,7 +310,7 @@ theorem generalTree_piece_weighted_bound (hd : 0 < d) {beta : ℝ} (betaPositive
   by_cases zero : q state = 0
   · rw [zero, mul_zero]
     exact zero_le
-  · rw [if_pos (domain state zero), mul_one]
+  · rw [ite_eq_left (domain state zero), mul_one]
     calc
       maxwellianWeight outWeight phase * q state ≤
           ENNReal.ofReal (Real.exp (outWeight * ‖phase.2‖ ^ 2)) *

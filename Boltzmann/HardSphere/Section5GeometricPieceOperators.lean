@@ -98,7 +98,7 @@ theorem finite_injectedFlow_fiber
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}

@@ -158,7 +158,7 @@ theorem ae_definition73RawAtomStateKernel_self_support {d : ℕ}
     hpath presentations (writer := atom) (reader := atom) hnotParent initial output
   refine ⟨hincoming, ?_⟩
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, hincoming,
+    Set.mem_ofPred_eq, hincoming,
     (presentations atom).updateAllEdgePhaseTimeState_time_self,
     (presentations atom).updateAllEdgePhaseTimeState_outgoingPhasePair hpath] using houtput
 

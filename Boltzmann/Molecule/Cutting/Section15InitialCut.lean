@@ -82,7 +82,7 @@ theorem section15InitialCut_first_action
     (M.degreeIn_univ_eq_degree path acyclic m).trans
       ((M.forall_degree_eq_four_iff_isFull path acyclic top bottom).mpr full m)
   unfold section15GrowthCutAction
-  rw [if_neg (by rintro ⟨_, _, three⟩; omega)]
+  rw [ite_eq_right (by rintro ⟨_, _, three⟩; omega)]
 
 /-- Exact source order: the lowest atom first, then its recorded one-bond
 additions, with no relabeling or independent replacement execution. -/

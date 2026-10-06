@@ -182,9 +182,9 @@ theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [hz H1 hH1 F hF]
-  · simp only [hH0, if_false]
+  · simp only [hH0, ite_false]
 
 end
 

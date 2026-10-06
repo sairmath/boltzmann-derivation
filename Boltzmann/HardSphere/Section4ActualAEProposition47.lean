@@ -190,8 +190,8 @@ private theorem fiberIndicator_eq_of_restrictedFiber_iff
   classical
   funext initial
   by_cases member : initial ∈ domain
-  · simp only [Set.indicator_apply, Set.mem_setOf_eq, same initial member, if_pos member]
-  · simp only [Set.indicator_apply, Set.mem_setOf_eq, if_neg member, ite_self]
+  · simp only [Set.indicator_apply, Set.mem_ofPred_eq, same initial member, ite_eq_left member]
+  · simp only [Set.indicator_apply, Set.mem_ofPred_eq, ite_eq_right member, ite_self]
 
 include truncatedFinite in
 /-- Literal equation-(4.7) raw fiber sums for the ORIGINAL partition D.

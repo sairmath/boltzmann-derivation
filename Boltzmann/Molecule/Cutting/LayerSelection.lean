@@ -464,11 +464,11 @@ theorem layerSelectionZetaZero_lt {bounds : LayerBounds} (gamma : ℕ)
     (layerSelectionZetaZero gamma layerBelow zetaU).Lt zetaU := by
   unfold layerSelectionZetaZero
   by_cases hzero : zetaU.index = 0
-  · rw [if_pos hzero]
+  · rw [ite_eq_left hzero]
     show layerBelow.1 < zetaU.layer.1 ∨
       (layerBelow.1 = zetaU.layer.1 ∧ gamma + 1 < zetaU.index)
     omega
-  · rw [if_neg hzero]
+  · rw [ite_eq_right hzero]
     show zetaU.layer.1 < zetaU.layer.1 ∨
       (zetaU.layer.1 = zetaU.layer.1 ∧ zetaU.index - 1 < zetaU.index)
     omega
@@ -484,11 +484,11 @@ theorem layerSelection_le_zetaZero_of_lt {bounds : LayerBounds} {gamma : ℕ}
       (xi.layer.1 = zetaU.layer.1 ∧ xi.index < zetaU.index) := hlt
   unfold layerSelectionZetaZero
   by_cases hzero : zetaU.index = 0
-  · rw [if_pos hzero]
+  · rw [ite_eq_left hzero]
     show xi.layer.1 < layerBelow.1 ∨
       (xi.layer.1 = layerBelow.1 ∧ xi.index ≤ gamma + 1)
     omega
-  · rw [if_neg hzero]
+  · rw [ite_eq_right hzero]
     show xi.layer.1 < zetaU.layer.1 ∨
       (xi.layer.1 = zetaU.layer.1 ∧ xi.index ≤ zetaU.index - 1)
     omega

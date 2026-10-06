@@ -50,7 +50,7 @@ theorem lineExtend_retained (e : N.Line ↪ M.Line)
     (small : Definition73LinePhaseConfiguration d N) (line : N.Line) :
     lineExtend e top small (e line) = small line := by
   have present : e line ∈ Set.range e := ⟨line, rfl⟩
-  rw [lineExtend, dif_pos present]
+  rw [lineExtend, dite_eq_left present]
   exact congrArg small (e.injective present.choose_spec)
 
 theorem lineExtend_omitted (e : N.Line ↪ M.Line)
@@ -58,17 +58,17 @@ theorem lineExtend_omitted (e : N.Line ↪ M.Line)
     (small : Definition73LinePhaseConfiguration d N) (line : M.Line)
     (omitted : line ∉ Set.range e) :
     lineExtend e top small line = top line := by
-  rw [lineExtend, dif_neg omitted]
+  rw [lineExtend, dite_eq_right omitted]
 
 theorem measurable_lineExtend (e : N.Line ↪ M.Line) :
     Measurable (fun pair : Definition73LinePhaseConfiguration d M ×
       Definition73LinePhaseConfiguration d N => lineExtend e pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro line
   by_cases present : line ∈ Set.range e
-  · simp only [lineExtend, dif_pos present]
+  · simp only [lineExtend, dite_eq_left present]
     exact (measurable_pi_apply present.choose).comp measurable_snd
-  · simp only [lineExtend, dif_neg present]
+  · simp only [lineExtend, dite_eq_right present]
     exact (measurable_pi_apply line).comp measurable_fst
 
 theorem lineRestrict_lineExtend (e : N.Line ↪ M.Line)

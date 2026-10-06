@@ -88,10 +88,10 @@ theorem allLineAtomPrefixAssembledTrajectory_eq_historyFreeContinuation
   rw [lineFormula]
   by_cases before : query ≤ terminal
   · have realBefore : (query : ℝ) ≤ (terminal : ℝ) := before
-    simp only [if_pos realBefore, historyFreeContinuation, dif_pos before, restrictTrajectory]
+    simp only [ite_eq_left realBefore, historyFreeContinuation, dite_eq_left before, restrictTrajectory]
     exact (source.definition73AssembledTrajectory_line labels state.1 state.2 query line).symm
   · have realBefore : ¬ (query : ℝ) ≤ (terminal : ℝ) := before
-    simp only [if_neg realBefore, historyFreeContinuation, dif_neg before, restrictTrajectory]
+    simp only [ite_eq_right realBefore, historyFreeContinuation, dite_eq_right before, restrictTrajectory]
     rw [source.definition73AssembledTrajectory_line]
 
 end

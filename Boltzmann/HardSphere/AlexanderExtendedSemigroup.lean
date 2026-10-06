@@ -156,7 +156,7 @@ theorem alexanderExtendedInvariantFlowMap_add
     change realization.flowMap (t + s) Z = realization.flowMap t (realization.flowMap s Z)
     have hfixed (u : ℝ≥0) : realization.flowMap u Z = Z := by
       change realization.extendTrajectory (fun initial _ => initial) Z u = Z
-      simp only [ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional]
+      simp only [ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional]
     rw [hfixed (t + s), hfixed s, hfixed t]
 
 /-- The invariant-domain representative agrees with the originally

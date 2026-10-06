@@ -80,7 +80,7 @@ theorem ae_ambientComposedPartialFlowMap_relabel
       rintro ⟨index, member⟩
       obtain ⟨current, currentMember, equal⟩ := Finset.mem_image.mp member
       exact active ⟨index, sigma.injective equal ▸ currentMember⟩
-    simp only [ambientComposedPartialFlowMap, dif_neg active, dif_neg inactive]
+    simp only [ambientComposedPartialFlowMap, dite_eq_right active, dite_eq_right inactive]
 
 /-- The actual two-component union trajectory uses exactly the existing
 physical union-index equivalence, uniformly over all original pairs. -/

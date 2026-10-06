@@ -141,7 +141,7 @@ theorem physicalCollisionWordRawIncidence_parentVia_nextTouch (particle : Fin N)
     have nonzero : physicalCollisionWordTouchCount word particle ≠ 0 := by omega
     have notBoundary : ¬ (first.val + 1 = 0 ∨
         first.val + 1 = physicalCollisionWordTouchCount word particle) := by omega
-    rw [if_neg nonzero, Fin.val_succ, if_neg notBoundary]
+    rw [ite_eq_right nonzero, Fin.val_succ, ite_eq_right notBoundary]
   · simpa only [shared] using
       (physicalCollisionWordRawIncidence_serialAt_touch word particle second).1
 

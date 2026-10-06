@@ -133,7 +133,7 @@ theorem ae_clusterSupportIndicator_atomFree
       (fun _ event => actualTopologicalMoleculeEvent_of_footnoteEvent hd positive event)
   filter_upwards [ae_all_iff.mpr each] with initial events
   unfold Section5ActualAE.Topological.clusterSupportIndicator
-  exact Finset.prod_eq_one (fun cluster _ => if_pos (events cluster))
+  exact Finset.prod_eq_one (fun cluster _ => ite_eq_left (events cluster))
 
 /-- BODY and the full original ordered-contact factor are one AE at zero
 atoms. BODY is proved from the actual selected trajectories above. -/

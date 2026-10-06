@@ -105,7 +105,7 @@ theorem definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight
       fun h ↦ horthant
         (definition73RealAssociatedTimeDomain_subset_nonnegativeOrthant
           data.layers tau lowestLayerPositive h)
-    rw [definition73RealTimeZeroExtension, Set.indicator_of_notMem hinput, if_neg htime]
+    rw [definition73RealTimeZeroExtension, Set.indicator_of_notMem hinput, ite_eq_right htime]
 
 /-- After the exact inverse full-real and history charts, the original
 literal input is its supplied-bottom weight times the full real time-domain

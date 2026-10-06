@@ -154,7 +154,7 @@ private theorem mixed_weak_tree
   let old := actualSomeMixedLeafProgramOldLeaf input word originalD weak replacements leaf
   change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
     else leafReplacementProgram word replacements old) = leafWeakWitnessProgram input word originalD replacements old
-  exact if_pos selected
+  exact ite_eq_left selected
 
 /-- The corresponding published weak leaf reads this identical local
 program. This is a branch cast, not another execution or Word choice. -/
@@ -261,7 +261,7 @@ private theorem mixed_cutting_tree
   let old := actualSomeMixedLeafProgramOldLeaf input word originalD weak replacements leaf
   change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
     else leafReplacementProgram word replacements old) = leafReplacementProgram word replacements old
-  exact if_neg selected
+  exact ite_eq_right selected
 
 /-- The corresponding published cutting leaf reads this identical local
 program. This is a branch cast, not another execution or Word choice. -/
@@ -380,7 +380,7 @@ theorem actual_some_mixed_cutting_program_isCuttingSequence
       Option (word.target old.1).incidence.proposition1217Tally)
     (old : Leaf word) (selected : weak old ≠ true) :
     (q97ActualSomeMixedLeafProgram input word originalD weak replacements old).IsCuttingSequence := by
-  rw [q97ActualSomeMixedLeafProgram, if_neg selected]
+  rw [q97ActualSomeMixedLeafProgram, ite_eq_right selected]
   cases replaced : replacements old with
   | none =>
       simpa only [leafReplacementProgram, replaced] using old.2.forcedProgram_isCuttingSequence
@@ -406,7 +406,7 @@ theorem actual_some_mixed_weak_program_eq
         ((word.trace old.1).target_isFull input.full)
         (q1218_actual_prefix_splittingData (word.trace old.1)
           (q97ActualFreeSparseSourceData source.molecule.data originalD)) tally := by
-  simp only [q97ActualSomeMixedLeafProgram, if_pos selected, leafWeakWitnessProgram, replaced]
+  simp only [q97ActualSomeMixedLeafProgram, ite_eq_left selected, leafWeakWitnessProgram, replaced]
 
 /-- Genuine old legality and whole-start executions imply legal cutting
 and once-gain payment for the single mixed Word, including empty atoms. -/

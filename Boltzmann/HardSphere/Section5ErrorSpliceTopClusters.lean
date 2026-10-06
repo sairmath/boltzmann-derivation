@@ -2335,14 +2335,14 @@ theorem actualErrorTerminalSplice_exactErrorRepresentativeBounded
     by_cases isBottom : layer = sequence.terminalAnchoredCandidate.data.layers.bounds.bottom
     · subst layer
       unfold MoleculeData.Definition320ClauseDAt
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       apply structural_clauseDBottom sequence
       apply (definition514RootDescendsIntoLabels_of_initialLinkLabelSet_eq_iff
         (sequence.pieces (equation588FirstPositiveLayer ell)).1
         (roots (equation588ZeroRootIndex ell)) firstLinks).mp
       exact lowerDescent (equation588FirstPositiveLayer ell) before
     · unfold MoleculeData.Definition320ClauseDAt
-      rw [if_neg isBottom]
+      rw [ite_eq_right isBottom]
       let next : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
       have nextLower : 1 < next.1 := by
         have lowerBound := (Finset.mem_Icc.mp next.2).1
@@ -2566,11 +2566,11 @@ theorem actualErrorTerminalSplice_initialGain_exactErrorRepresentativeBounded
     by_cases isBottom : layer = (equation588CandidateMoleculeData sequence).layers.bounds.bottom
     · subst layer
       unfold InitialGainSet.Definition320ClauseDAt
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       exact structural_initialGain_clauseDBottom sequence firstGain firstSupport
         (lowerDescent (equation588FirstPositiveLayer ell) before)
     · unfold InitialGainSet.Definition320ClauseDAt
-      rw [if_neg isBottom]
+      rw [ite_eq_right isBottom]
       let next : PositiveCumulantLayerIndex ell.1 := ⟨layer.1, layer.2⟩
       have nextLower : 1 < next.1 := by
         have lowerBound := (Finset.mem_Icc.mp next.2).1

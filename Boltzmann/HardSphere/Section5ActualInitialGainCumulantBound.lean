@@ -71,7 +71,7 @@ private theorem coverage_measurable {d s n : ℕ} (epsilon : ℝ) (Q : PaperLabe
     Measurable (coverage (n := n) epsilon Q forest root) := by
   change Measurable (fun tail : Configuration d n => coverage epsilon Q forest root tail)
   by_cases good : admissible epsilon Q forest root
-  · simp only [coverage, if_pos good]
+  · simp only [coverage, ite_eq_left good]
     unfold retainedTailCoverageIndicator
     apply Finset.measurable_prod
     intro label _
@@ -80,7 +80,7 @@ private theorem coverage_measurable {d s n : ℕ} (epsilon : ℝ) (Q : PaperLabe
         ∃ index : Equation580TailLabel s n,
           dist (position (root ⟨label.1, gain_subset forest label.2⟩))
             (position (tail (equation580TailLabelEquivFin s n index))) ≤ epsilon}
-      rw [Set.setOf_exists]
+      rw [Set.ofPred_exists]
       apply MeasurableSet.iUnion
       intro index
       apply measurableSet_le _ measurable_const
@@ -88,7 +88,7 @@ private theorem coverage_measurable {d s n : ℕ} (epsilon : ℝ) (Q : PaperLabe
         (equation580TailLabelEquivFin s n index)).fst)
     · exact measurable_const
     · exact measurable_const
-  · simp only [coverage, if_neg good]
+  · simp only [coverage, ite_eq_right good]
     exact measurable_const
 
 private theorem gain_pairwise {d s : ℕ} (epsilon : ℝ) (Q : PaperLabelSubset s)
@@ -119,8 +119,8 @@ private theorem external_eq_one {d s : ℕ} (epsilon : ℝ) (Q : PaperLabelSubse
       Finset.Subset.rfl (gainRoot Q forest root) epsilon = 1 := by
   have separated := gain_pairwise epsilon Q forest root good
   unfold equation579H0RestrictedExternalIndicator retainedPairwiseNonoverlapIndicator
-  rw [if_pos separated, one_mul]
-  apply if_pos
+  rw [ite_eq_left separated, one_mul]
+  apply ite_eq_left
   intro _ second
   exact False.elim (second.2.2 second.2.1)
 
@@ -130,11 +130,11 @@ private theorem coverage_eq_one_of_supported {d s n : ℕ} (epsilon : ℝ)
       (actualInitialTailHitLabels epsilon Q.1 root tail)) :
     coverage epsilon Q forest.1 root tail = 1 := by
   have good : admissible epsilon Q forest.1 root := ⟨forest.2.1, forest.2.2.2⟩
-  rw [coverage, if_pos good]
+  rw [coverage, ite_eq_left good]
   unfold retainedTailCoverageIndicator
   apply Finset.prod_eq_one
   intro label _
-  apply if_pos
+  apply ite_eq_left
   have hit := forest.2.2.1 label.2
   obtain ⟨member, index, close⟩ := (Finset.mem_filter.mp hit).2
   refine ⟨(equation580TailLabelEquivFin s n).symm index, ?_⟩
@@ -161,9 +161,9 @@ private theorem supported_count_le_coverage {d s n : ℕ} (epsilon : ℝ)
   apply Finset.sum_le_sum
   intro forest _
   by_cases supported : condition forest
-  · rw [if_pos supported, coverage_eq_one_of_supported epsilon Q root tail ⟨forest, supported⟩]
+  · rw [ite_eq_left supported, coverage_eq_one_of_supported epsilon Q root tail ⟨forest, supported⟩]
     norm_num
-  · rw [if_neg supported]
+  · rw [ite_eq_right supported]
     simp only [Nat.cast_zero, zero_le]
 
 private def weightedCoverage {d s : ℕ} (epsilon : ℝ)
@@ -233,9 +233,9 @@ private theorem weightedCoverage_le_weight {d s : ℕ}
     rw [grandCanonicalWeightedEquation579H0RestrictedCoverageSeries,
       external_eq_one parameters.epsilon Q forest root good, one_mul] at both
     rw [weight_of_admissible parameters.epsilon_positive Q forest root boundary good]
-    simpa only [weightedCoverage, coverage, if_pos good, gainLabels, gainRoot,
+    simpa only [weightedCoverage, coverage, ite_eq_left good, gainLabels, gainRoot,
       Real.rpow_eq_pow] using both
-  · simp only [weightedCoverage, coverage, if_neg good, zero_mul,
+  · simp only [weightedCoverage, coverage, ite_eq_right good, zero_mul,
       lintegral_zero, mul_zero, tsum_zero]
     exact bot_le
 

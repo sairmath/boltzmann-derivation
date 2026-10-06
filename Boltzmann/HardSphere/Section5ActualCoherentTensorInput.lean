@@ -149,11 +149,11 @@ private theorem actualTensorTerm_integrable {d N : ℕ}
     change (∏ label, factor label) = _
     rw [← Fintype.prod_subtype_mul_prod_subtype selected factor]
     have selectedOne : (∏ label : {label : Definition46ParticleLabel N // selected label}, factor label.val) = 1 :=
-      Finset.prod_eq_one (fun label _ => if_pos label.property)
+      Finset.prod_eq_one (fun label _ => ite_eq_left label.property)
     rw [selectedOne, one_mul]
     apply Finset.prod_congr rfl
     intro label _
-    exact if_neg label.property
+    exact ite_eq_right label.property
   · rfl
 
 /-- Input L1 follows from the actual disjoint marked/complement coordinate

@@ -91,11 +91,11 @@ private theorem inverseCompactTest_bounded
           hpath presentations epsilon bottom (coordinates.symm residual)).toReal *
         q (coordinates.symm residual) else 0‖ ≤ max bound 0
   by_cases member : residual ∈ coordinates.target
-  · rw [if_pos member, definition73FixedBottomFluxRatio_toReal_eq_prod_radius
+  · rw [ite_eq_left member, definition73FixedBottomFluxRatio_toReal_eq_prod_radius
       hpath presentations hepsilon bottom (coordinates.symm residual)
       (coordinates.map_target member)]
     exact (bounded (coordinates.symm residual)).trans (le_max_left bound 0)
-  · simpa only [if_neg member, norm_zero] using le_max_right bound 0
+  · simpa only [ite_eq_right member, norm_zero] using le_max_right bound 0
 
 /-- The EXACT original scaled-profile/printed-flux integrand is integrable.
 A unit Bochner integral already supplies the profile's L1 property, so no
@@ -185,7 +185,7 @@ theorem integrable_definition73LiteralResidual_printedFlux_scaledProfile
     change (if residual outputs ∈ residual '' stratum then
       density (coordinates.symm (residual outputs)) * q (coordinates.symm (residual outputs))
       else 0) = density outputs * q outputs
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have actualOnStrict : IntegrableOn
       (fun outputs => kernel (residual outputs) * (flux outputs).toReal * q outputs)
       stratum originalVolume := by

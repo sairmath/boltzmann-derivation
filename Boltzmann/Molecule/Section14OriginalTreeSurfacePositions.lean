@@ -63,9 +63,9 @@ private theorem draw_position {d : ℕ} (kind : AtomKind) (slot : Fin 2)
   have unshifted : ‖a.1 - b.1‖ ≤ radius + |first - second| := near.trans (le_add_of_nonneg_right (abs_nonneg _))
   refine ⟨positions.1 ▸ shifted, ?_⟩
   by_cases slotZero : slot = 0
-  · rw [if_pos slotZero] at positions
+  · rw [ite_eq_left slotZero] at positions
     exact ⟨(congrArg norm (congrArg Prod.fst positions.2)).trans_le unshifted, (congrArg norm (congrArg Prod.snd positions.2)).trans_le shifted⟩
-  · rw [if_neg slotZero] at positions
+  · rw [ite_eq_right slotZero] at positions
     exact ⟨(congrArg norm (congrArg Prod.fst positions.2)).trans_le shifted, (congrArg norm (congrArg Prod.snd positions.2)).trans_le unshifted⟩
 
 variable (M : LabeledMolecule)

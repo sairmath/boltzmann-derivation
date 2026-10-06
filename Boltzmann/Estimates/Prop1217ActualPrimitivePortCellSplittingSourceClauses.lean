@@ -116,7 +116,7 @@ private theorem far_test_measurable (data : MoleculeData) (wf : data.WellFormed)
         measurableSet_le measurable_const
         ((phase (data.incidence.portEdge ports.firstPort)).fst.dist
           (phase (data.incidence.portEdge ports.secondPort)).fst)
-      simpa only [farTest, dif_pos shape, if_pos position, ports] using measurable
+      simpa only [farTest, dite_eq_left shape, ite_eq_left position, ports] using measurable
     · have measurable : MeasurableSet {z : Definition94Variables d data.incidence |
           nearThreshold d epsilon ≤
             dist (z.1 (data.incidence.portEdge ports.firstPort)).2
@@ -124,8 +124,8 @@ private theorem far_test_measurable (data : MoleculeData) (wf : data.WellFormed)
         measurableSet_le measurable_const
         ((phase (data.incidence.portEdge ports.firstPort)).snd.dist
           (phase (data.incidence.portEdge ports.secondPort)).snd)
-      simpa only [farTest, dif_pos shape, if_neg position, ports] using measurable
-  · simpa only [farTest, dif_neg shape, Set.setOf_false] using
+      simpa only [farTest, dite_eq_left shape, ite_eq_right position, ports] using measurable
+  · simpa only [farTest, dite_eq_right shape, Set.ofPred_false] using
       (MeasurableSet.empty : MeasurableSet (∅ : Set (Definition94Variables d data.incidence)))
 
 private theorem profile_cell_measurable (data : MoleculeData) (wf : data.WellFormed)
@@ -138,7 +138,7 @@ private theorem profile_cell_measurable (data : MoleculeData) (wf : data.WellFor
       ⋂ flag : Fin mol.length × Fin 2,
         {z | flag ∈ selected ↔ farTest data wf mol d epsilon flag z} := by
     ext z
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, portProfile,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, portProfile,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]

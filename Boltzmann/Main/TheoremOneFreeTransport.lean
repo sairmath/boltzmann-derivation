@@ -49,10 +49,10 @@ theorem theoremOneFreeTransportCoefficient_ne_top
     {beta T : ℝ} (hbeta : 0 < beta) (hT : 0 ≤ T) (d : ℕ) :
     theoremOneFreeTransportCoefficient beta T d ≠ ⊤ := by
   by_cases hzero : T = 0
-  · simp only [theoremOneFreeTransportCoefficient, hzero, if_true, ne_eq,
+  · simp only [theoremOneFreeTransportCoefficient, hzero, ite_true, ne_eq,
       ENNReal.one_ne_top, not_false_eq_true]
   · have hpos : 0 < T := lt_of_le_of_ne hT (Ne.symm hzero)
-    simp only [theoremOneFreeTransportCoefficient, hzero, if_false]
+    simp only [theoremOneFreeTransportCoefficient, hzero, ite_false]
     exact ENNReal.add_ne_top.mpr ⟨ENNReal.one_ne_top,
       freeTransport_bolNorm_coefficient_ne_top
         (theoremOneDecreasingWeight_properties hbeta hT).1 hpos⟩
@@ -104,7 +104,7 @@ theorem theoremOneClassical_bolNorm_initial_freeTransport_le
             ENNReal.ofReal B₀ := mul_le_mul' le_rfl hinitial
       _ ≤ _ := by
         apply mul_le_mul' _ le_rfl
-        simp only [theoremOneFreeTransportCoefficient, hTzero, if_false]
+        simp only [theoremOneFreeTransportCoefficient, hTzero, ite_false]
         exact le_add_of_nonneg_left (show (0 : ℝ≥0∞) ≤ 1 from bot_le)
 
 end

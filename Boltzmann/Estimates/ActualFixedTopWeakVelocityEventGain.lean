@@ -365,7 +365,7 @@ theorem integrable_and_abs_normalizedIntegral_le_O_weak_velocity_event_log
       (state.1 (p.topEdgeAtSlot 1)).2‖ ≤ epsilon ^ upsilon}
   let cutoff := target.indicator selected
   have measurableWeak : MeasurableSet weak := by
-    simp only [weak, Set.setOf_exists, Set.setOf_and]
+    simp only [weak, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter

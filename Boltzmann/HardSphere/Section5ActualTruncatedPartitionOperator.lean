@@ -41,7 +41,7 @@ private theorem finite_fiber_partition {Index Fiber : Type*} [Finite Fiber]
     rintro ⟨index, point⟩ nonzero
     have present : event index point := by
       by_contra absent
-      exact nonzero (if_neg absent)
+      exact nonzero (ite_eq_right absent)
     exact ⟨point, Prod.ext (only point index present).symm rfl⟩
   have absolute : Summable (fun pair : Index × Fiber =>
       if event pair.1 pair.2 then |density pair.2| else 0) :=
@@ -56,9 +56,9 @@ private theorem finite_fiber_partition {Index Fiber : Type*} [Finite Fiber]
       intro point
       symm
       rw [tsum_eq_single (chosen point)]
-      · exact if_pos (active point)
+      · exact ite_eq_left (active point)
       · intro index different
-        exact if_neg (fun present => different (only point index present))
+        exact ite_eq_right (fun present => different (only point index present))
     _ = _ := signed.tsum_comm
 
 variable {d N ell Lambda Gamma : ℕ}

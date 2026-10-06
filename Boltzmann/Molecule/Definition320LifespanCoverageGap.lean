@@ -154,14 +154,14 @@ private theorem emptyLineData_definition320ClauseDAt
       ∃ previous : AtomLayer bounds,
         (emptyLineData bounds).Definition320ClauseDAbove layer previous
   by_cases hbottom : layer = bounds.bottom
-  · rw [if_pos hbottom]
+  · rw [ite_eq_left hbottom]
     intro line hline
     change line ∈
       (emptyLineLayers bounds).linesCrossingAt bounds.bottom at hline
     rw [emptyLineLayers_linesCrossingAt_eq_empty bounds hlt bounds.bottom]
       at hline
     simp at hline
-  · rw [if_neg hbottom]
+  · rw [ite_eq_right hbottom]
     have hvalue_ne : layer.1 ≠ bounds.ellLo := by
       intro hvalue
       apply hbottom

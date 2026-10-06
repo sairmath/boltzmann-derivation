@@ -46,11 +46,11 @@ private theorem velocity_continuous_splice_of_ne
   · apply (continuousAt_const : ContinuousAt (fun _ : ℝ ↦ phase.2) query).congr
     filter_upwards [Iio_mem_nhds hbefore] with time htime
     change time < cutoff at htime
-    simp only [if_pos htime.le, Kinetic.freeTransport]
+    simp only [ite_eq_left htime.le, Kinetic.freeTransport]
   · apply hafter.congr
     filter_upwards [Ioi_mem_nhds hafterTime] with time htime
     change cutoff < time at htime
-    simp only [if_neg (not_le_of_gt htime)]
+    simp only [ite_eq_right (not_le_of_gt htime)]
 
 namespace LineTraversal
 
@@ -117,9 +117,9 @@ theorem velocityDiscontinuityTimes_definition73AssembledTrajectory_subset
     (hpath.definition73AssembledTrajectory labels phases times time (labels line)).2) query
   simp_rw [hpath.definition73AssembledTrajectory_line]
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos hempty]
+  · simp only [definition73LinePhasePath, dite_eq_left hempty]
     exact continuousAt_const
-  · simp only [definition73LinePhasePath, dif_neg hempty]
+  · simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact (hpath.definition73CertifiedLineTraversal line hempty).2.1.velocityContinuousAt_definition73PhasePath_nonnegative_of_notMem
       phases times query (fun atom _ ↦ hquery atom)
 

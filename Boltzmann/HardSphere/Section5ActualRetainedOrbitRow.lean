@@ -730,7 +730,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
       realization.retainedClass_eq realization.retainedQualified two hd positive tau fA cumulant
     filter_upwards [terms, classReadback] with z termEqual classEqual
     unfold actualRetainedAllocatedOrbitAverage
-    rw [dif_pos supported, if_pos supported, classEqual]
+    rw [dite_eq_left supported, ite_eq_left supported, classEqual]
     let term : (part : Definition514Equation561Component choice) →
         Definition514Equation561RealizedComponentPermutation (ordered realization) part → ℝ :=
       fun part => match part with
@@ -759,11 +759,11 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
           actualMarkedRepresentativeOrbitScalar realization.retainedRepresentative.marked
             realization.retainedQualified two hd positive tau fA cumulant z := by
       unfold actualMarkedRepresentativeOrbitScalar
-      rw [dif_pos retainedSupport]
+      rw [dite_eq_left retainedSupport]
       rfl
     exact congrArg₂ (fun a b : ℝ => a * b) retainedAverage rfl
   · exact Filter.Eventually.of_forall (fun _ => by
-      rw [actualRetainedAllocatedOrbitAverage, dif_neg supported, if_neg supported])
+      rw [actualRetainedAllocatedOrbitAverage, dite_eq_right supported, ite_eq_right supported])
 
 end
 
@@ -816,7 +816,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
     filter_upwards [terms, classReadback] with z termEqual classEqual
     intro singleTerm
     unfold actualRetainedAllocatedOrbitAverage
-    rw [dif_pos supported, if_pos supported, classEqual]
+    rw [dite_eq_left supported, ite_eq_left supported, classEqual]
     let term : (part : Definition514Equation561Component choice) →
         Definition514Equation561RealizedComponentPermutation (ordered realization) part → ℝ :=
       fun part => match part with
@@ -845,11 +845,11 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
           actualMarkedRepresentativeOrbitScalar realization.retainedRepresentative.marked
             realization.retainedQualified two hd positive tau fA cumulant z := by
       unfold actualMarkedRepresentativeOrbitScalar
-      rw [dif_pos retainedSupport]
+      rw [dite_eq_left retainedSupport]
       rfl
     exact congrArg₂ (fun a b : ℝ => a * b) retainedAverage rfl
   · exact Filter.Eventually.of_forall (fun _ _ => by
-      rw [actualRetainedAllocatedOrbitAverage, dif_neg supported, if_neg supported])
+      rw [actualRetainedAllocatedOrbitAverage, dite_eq_right supported, ite_eq_right supported])
 
 
 end

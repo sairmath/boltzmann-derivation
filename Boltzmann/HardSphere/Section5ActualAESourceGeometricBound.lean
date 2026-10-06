@@ -38,11 +38,11 @@ theorem paperWeight_mem_Icc
     paperWeight M boundary hd positive Lambda Gamma tau initial indexing ∈ Set.Icc (0 : ℝ) 1 := by
   by_cases supported : Nonempty
       (PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing)
-  · simp only [paperWeight, dif_pos supported, paperWeightAtRealization,
+  · simp only [paperWeight, dite_eq_left supported, paperWeightAtRealization,
       clusterSupportIndicator, definition57PropositionIndicator,
       definition55_finiteIndicatorProduct_eq_indicator_forall, Set.mem_Icc]
     split_ifs <;> norm_num
-  · simp only [paperWeight, dif_neg supported, Set.mem_Icc]
+  · simp only [paperWeight, dite_eq_right supported, Set.mem_Icc]
     norm_num
 
 /-- The complete original actual source weight has absolute value at most
@@ -137,11 +137,11 @@ theorem paperWeight_mem_Icc
     paperWeight M boundary hd positive Lambda Gamma tau initial indexing ∈ Set.Icc (0 : ℝ) 1 := by
   by_cases supported : Nonempty
       (PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing)
-  · simp only [paperWeight, dif_pos supported, paperWeightAtRealization,
+  · simp only [paperWeight, dite_eq_left supported, paperWeightAtRealization,
       clusterSupportIndicator, definition57PropositionIndicator,
       definition55_finiteIndicatorProduct_eq_indicator_forall, Set.mem_Icc]
     split_ifs <;> norm_num
-  · simp only [paperWeight, dif_neg supported, Set.mem_Icc]
+  · simp only [paperWeight, dite_eq_right supported, Set.mem_Icc]
     norm_num
 
 /-- The complete original actual source weight has absolute value at most

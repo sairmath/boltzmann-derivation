@@ -49,20 +49,20 @@ theorem normalizedFullRegularSectorTerm_coherent
           (regularAnchorFullSectorClass cls oldFits anchor full permutation (q + k) (Nat.le_add_right q k)) density point
       else 0 := by
     by_cases full : anchor.representative.1.data.IsFull
-    · rw [dif_pos full]
-      rw [fullRegularPlacementTerm, dif_pos (show retainedClassIsFull (placed.permutationToFiber permutation).1.1.1 from full)]
+    · rw [dite_eq_left full]
+      rw [fullRegularPlacementTerm, dite_eq_left (show retainedClassIsFull (placed.permutationToFiber permutation).1.1.1 from full)]
       rfl
-    · rw [dif_neg full]
-      exact dif_neg full
+    · rw [dite_eq_right full]
+      exact dite_eq_right full
   change normalizedFullRegularSectorTerm (fits := Nat.le_add_right s (q + k)) two hd positive tau cls density head = _
-  rw [normalizedFullRegularSectorTerm, dif_pos (Nat.le_add_right q k), Nat.add_sub_cancel_left]
+  rw [normalizedFullRegularSectorTerm, dite_eq_left (Nat.le_add_right q k), Nat.add_sub_cancel_left]
   rw [fullRegularSubsetTailIntegral, regular_placement_tsum_eq_permutationSum placed]
   unfold Definition537PhysicalRegularTailPlacementAnchor.permutationSum
   simp_rw [termRead]
   by_cases full : anchor.representative.1.data.IsFull
-  · simp only [dif_pos full]
+  · simp only [dite_eq_left full]
     rfl
-  · simp only [dif_neg full, integral_zero, Finset.sum_const_zero, mul_zero]
+  · simp only [dite_eq_right full, integral_zero, Finset.sum_const_zero, mul_zero]
 
 /-- The original broad normalized error sector retains its entire
 coherent permutation family and its original absolute full majorants. -/
@@ -92,20 +92,20 @@ theorem normalizedFullErrorSectorTerm_coherent
           (errorAnchorFullSectorClass cls oldFits anchor full permutation (q + k) (Nat.le_add_right q k)) hd positive tau density point
       else 0 := by
     by_cases full : anchor.representative.1.data.IsFull
-    · rw [dif_pos full]
-      rw [fullErrorPlacementTerm, dif_pos (show retainedClassIsFull (placed.permutationToFiber permutation).1.1.1 from full)]
+    · rw [dite_eq_left full]
+      rw [fullErrorPlacementTerm, dite_eq_left (show retainedClassIsFull (placed.permutationToFiber permutation).1.1.1 from full)]
       rfl
-    · rw [dif_neg full]
-      exact dif_neg full
+    · rw [dite_eq_right full]
+      exact dite_eq_right full
   change normalizedFullErrorSectorTerm hd positive tau cls density head = _
-  rw [normalizedFullErrorSectorTerm, dif_pos (Nat.le_add_right q k), Nat.add_sub_cancel_left]
+  rw [normalizedFullErrorSectorTerm, dite_eq_left (Nat.le_add_right q k), Nat.add_sub_cancel_left]
   rw [fullErrorSubsetTailIntegral, placed.tsum_eq_permutationSum (anchor_faithful placed)]
   unfold Definition537PhysicalErrorTailPlacementAnchor.permutationSum
   simp_rw [termRead]
   by_cases full : anchor.representative.1.data.IsFull
-  · simp only [dif_pos full]
+  · simp only [dite_eq_left full]
     rfl
-  · simp only [dif_neg full, integral_zero, Finset.sum_const_zero, mul_zero]
+  · simp only [dite_eq_right full, integral_zero, Finset.sum_const_zero, mul_zero]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -189,7 +189,7 @@ theorem exists_original_le_terminal_unweighted_physicalFlux
   have hProduct : Measurable physicalProduct :=
     measurable_originalProduct (selectedOriginalAtoms selection) presentations d epsilon
   have hRegular : MeasurableSet regular := by
-    simp only [regular, Set.setOf_forall]
+    simp only [regular, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   let good : Set (ℝ≥0∞ × Raw) :=

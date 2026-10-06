@@ -193,7 +193,7 @@ theorem measurable_copiedLeafIntegral (epsilon : ℝ)
   have hBottomInput : Measurable (fun free : Definition73AllEdgeRealAssociatedVariables d (OutT) =>
       fun edge : FixedBottomEdge (OutF) =>
         copiedBoundaryAt data wf S d fixed free ⟨edge.1.val, edge.property⟩) :=
-    measurable_pi_lambda _ fun edge =>
+    Measurable.of_eval fun edge =>
       (measurable_pi_apply _).comp (measurable_copiedBoundaryAt data wf S fixed)
   exact measurable_parameter_lintegral'' _ _ hBottomInput
     (hQ.comp (measurable_recoverOriginalCutPair data wf S d))

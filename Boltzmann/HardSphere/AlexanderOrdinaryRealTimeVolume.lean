@@ -52,9 +52,9 @@ theorem coe_alexanderOrdinaryRealTimeFlow
       alexanderOriginalRealTimeFlow hε t z.1.1 := by
   classical
   by_cases member : z.1.1 ∈ alexanderOriginalInvariantCarrier d N ε
-  · simp only [alexanderOrdinaryRealTimeFlow, alexanderOriginalRealTimeFlow, dif_pos member]
+  · simp only [alexanderOrdinaryRealTimeFlow, alexanderOriginalRealTimeFlow, dite_eq_left member]
     rfl
-  · simp only [alexanderOrdinaryRealTimeFlow, alexanderOriginalRealTimeFlow, dif_neg member]
+  · simp only [alexanderOrdinaryRealTimeFlow, alexanderOriginalRealTimeFlow, dite_eq_right member]
 
 /-- The same actual ordinary map is AE measurable and preserves its
 literal ordinary volume at every real time. The proof transfers the

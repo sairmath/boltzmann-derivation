@@ -55,7 +55,7 @@ theorem Section15MaintrCoreRun.actual_action_shapes
       have nonempty := step.atoms_nonempty.ne_empty
       have localShapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
         (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-      rw [if_neg nonempty] at localShapes
+      rw [ite_eq_right nonempty] at localShapes
       rw [step.remaining_eq] at ih
       let selection := M.toyCutStateSelection S stateMap op.atoms
       let inside := op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)
@@ -63,7 +63,7 @@ theorem Section15MaintrCoreRun.actual_action_shapes
         (data.toyCutMacroExecution_wellFormed wf selection inside).2
         (M.toyCutStateTransition S stateMap allC wf op.atoms)
       simp only [List.map_cons, section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dif_neg nonempty]
+      rw [toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append localShapes later
 
 /-- The exact selected core replay inherits original NoTwo on every

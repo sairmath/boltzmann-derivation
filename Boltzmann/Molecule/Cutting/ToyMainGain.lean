@@ -47,11 +47,11 @@ theorem ToyMainStep.cross_charge_modelI {M : RawIncidence}
   | choosePlusAny hkind => cases hkind
   | @upperSingle n _ hn _ =>
       simp only [ToyMainAction.atoms, ToyMainAction.isLowerSingleChange,
-        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, if_false, mul_zero, add_zero]
+        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, ite_false, mul_zero, add_zero]
       by_cases hex : ∃ m ∈ st.up.remaining ∩ D, M.BondAdjacent n m
-      · rw [if_pos hex]
+      · rw [ite_eq_left hex]
         exact M.toy_upperSingle_cross_le_one orientation hdis hcross (Finset.mem_inter.mp (hf hn.1)).2
-      · rw [if_neg hex, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation hdis
+      · rw [ite_eq_right hex, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation hdis
           (Finset.mem_inter.mp (hf hn.1)).2 (by simpa using hex)]
         simp
   | upperPair _ hn hm hadj _ _ =>
@@ -95,7 +95,7 @@ theorem ToyMainRun.cross_charge_modelI {M : RawIncidence}
         (fun e he => hnosplit e (List.mem_cons_of_mem _ he))
       by_cases ha : op.isLowerSingleChange st.up.remaining D <;>
         by_cases hg : op.isPairOrGreedy <;>
-          simp only [ha, hg, Bool.false_eq_true, if_true, if_false, add_zero, zero_add, mul_zero, mul_one] at hlocal <;>
+          simp only [ha, hg, Bool.false_eq_true, ite_true, ite_false, add_zero, zero_add, mul_zero, mul_one] at hlocal <;>
           simp [ha, hg] <;> omega
 
 /-- Every greedy macro is one of the pair-or-greedy events counted as a

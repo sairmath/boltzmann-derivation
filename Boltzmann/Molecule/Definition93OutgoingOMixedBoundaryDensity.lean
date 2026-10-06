@@ -129,7 +129,7 @@ theorem measurable_map_withDensity_and_rnDeriv_eq_actualFree_density
   let bottom := fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge free) => (fixedChart fixed).1
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact fixedChart.measurable.fst
   let conditionalFree := freeKernel.comap bottom hBottom

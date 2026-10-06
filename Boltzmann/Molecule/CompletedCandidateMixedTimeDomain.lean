@@ -106,10 +106,10 @@ theorem CompletedPrescribedCMoleculeReductionCandidate.eventTimes_mem_realAssoci
         candidate.reduction.events.eventTime atom ≤
           (((candidate.data.layers.atomLayer atom).1 : ℝ≥0) * tau.1) := by
       by_cases early : (candidate.data.layers.atomLayer atom).1 < candidate.data.layers.bounds.ellHi
-      · simpa only [prescribedLayerTimeWindow, if_pos early, layerTimeWindow, Set.mem_Icc] using windows
+      · simpa only [prescribedLayerTimeWindow, ite_eq_left early, layerTimeWindow, Set.mem_Icc] using windows
       · have last : (candidate.data.layers.atomLayer atom).1 = candidate.data.layers.bounds.ellHi :=
           le_antisymm (candidate.data.layers.atomLayer atom).le_upper (le_of_not_gt early)
-        simp only [prescribedLayerTimeWindow, if_neg early, Set.mem_Icc] at windows
+        simp only [prescribedLayerTimeWindow, ite_eq_right early, Set.mem_Icc] at windows
         constructor
         · simpa only [last] using windows.1
         · simpa only [last] using windows.2.trans candidate.reduction.terminal_in_band.2.2

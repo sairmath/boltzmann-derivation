@@ -91,7 +91,7 @@ theorem supportedFactor_mem_unit (L : MoleculeData) (hpath : L.incidence.LinePat
     have product : (1 : ℝ) ≤ ∏ atom : L.incidence.Atom,
         ((1 : ℝ) + ‖(state.1 ((family atom).bottomEdgeAtSlot 0)).2 -
           (state.1 ((family atom).bottomEdgeAtSlot 1)).2‖) := by
-      have bound := Finset.prod_le_prod (s := (Finset.univ : Finset L.incidence.Atom))
+      have bound := Finset.prod_le_prod₀ (s := (Finset.univ : Finset L.incidence.Atom))
         (f := fun _ => (1 : ℝ))
         (g := fun atom => (1 : ℝ) + ‖(state.1 ((family atom).bottomEdgeAtSlot 0)).2 -
           (state.1 ((family atom).bottomEdgeAtSlot 1)).2‖)
@@ -307,7 +307,7 @@ theorem section14_leaf_near_gain
       change Section14SupportedTerminalAmplitude.factor target family tau epsilon (beta / 8) y *
         loc.indicator (fun _ => (1 : ℝ)) y = 0
       unfold Section14SupportedTerminalAmplitude.factor
-      rw [if_neg fails, zero_mul]
+      rw [ite_eq_right fails, zero_mul]
     refine ⟨condition.1, fun edge => ⟨?_, ?_⟩⟩
     · rw [radiusPower]
       exact (located edge).1.trans (le_max_left _ _)

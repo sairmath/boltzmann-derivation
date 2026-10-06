@@ -59,11 +59,11 @@ theorem p1218_mainud_localTrace_thirtyThreeB_lower
       | pair hp proper degree hq three near tail =>
           rcases List.mem_append.mp member with first | last
           · by_cases pThree : M.degreeIn current.state p = 3
-            · simp only [if_pos pThree] at first
+            · simp only [ite_eq_left pThree] at first
               obtain rfl := List.mem_singleton.mp first
               exact False.elim (shape.2 (p1218_mainud_upper_pair_thirtyThreeA
                 path acyclic regular noTwo source upper lower noReverse avoid noTop hp hq near pThree three))
-            · simp only [if_neg pThree] at first
+            · simp only [ite_eq_right pThree] at first
               rcases List.mem_cons.mp first with rfl | first
               · exact False.elim (not_thirtyThree_singleton shape.1)
               · obtain rfl := List.mem_singleton.mp first

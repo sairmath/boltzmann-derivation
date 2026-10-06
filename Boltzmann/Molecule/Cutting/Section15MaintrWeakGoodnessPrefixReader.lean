@@ -98,13 +98,13 @@ def mainActions (reader : M.Section15MaintrWeakReader layers d S data stateMap)
   | cons op rest ih =>
       dsimp only
       by_cases empty : op.atoms = ∅
-      · rw [toyCutMainActions, dif_pos empty]
+      · rw [toyCutMainActions, dite_eq_left empty]
         apply resultCast (T := (op :: rest).foldl (fun T op => T \ op.atoms) S) ?_ _ _ (ih reader wf)
         simp only [List.foldl_cons, empty, Finset.sdiff_empty]
       · let next := reader.fixed allC wf op.atoms
         have later := ih next
           (data.toyCutOutput_wellFormed wf (M.toyCutStateSelection S stateMap op.atoms) false)
-        rw [toyCutMainActions, dif_neg empty]
+        rw [toyCutMainActions, dite_eq_right empty]
         exact later
 
 /-- A component's literal empty/nonempty SELECT2 branch updates the
@@ -119,14 +119,14 @@ def componentAdvance {state : M.Section15MaintrComponentState}
     (entry.cutDown path allC).remainder (entry.cutDown path allC).stateMap
   unfold Section15MaintrComponentSelection.cutDown
   by_cases empty : entry.selected path allC = ∅
-  · rw [dif_pos empty]
+  · rw [dite_eq_left empty]
     have unchanged : state.remaining = entry.before \ entry.selected path allC := by
       rw [empty, Finset.sdiff_empty]
       rfl
     exact stateCast unchanged
       (congrArg (fun R => (M.toyRefinementPiece R R).ToyCutIncidenceMap state.data.incidence)
         unchanged.symm) reader
-  · rw [dif_neg empty]
+  · rw [dite_eq_right empty]
     exact reader.fixed allC state.wellFormed (entry.selected path allC)
 
 /-- Compose the genuine saved-outer readers in the existing ordered

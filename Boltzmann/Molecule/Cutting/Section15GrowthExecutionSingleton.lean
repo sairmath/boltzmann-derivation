@@ -87,7 +87,7 @@ theorem Section15OneBondGrowth.singleton_output_threes
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition (Finset.univ \ C) stateMap allC wf {n})
       dsimp only
-      rw [List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append,
         List.length_cons]

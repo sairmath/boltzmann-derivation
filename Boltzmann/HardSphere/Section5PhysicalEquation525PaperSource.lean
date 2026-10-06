@@ -71,7 +71,7 @@ theorem definition510PhysicalSourceAllowedNoninteractionMultiplier_mem_Icc
   · apply Finset.prod_nonneg
     intro overlap _
     exact (factor overlap).1
-  · apply Finset.prod_le_one
+  · apply Finset.prod_le_one₀
     · intro overlap _
       exact (factor overlap).1
     · intro overlap _

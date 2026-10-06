@@ -33,7 +33,7 @@ def insertConfiguration {d K N : ℕ} (embedding : Fin K ↪ Fin N)
 private theorem insert_on {d K N : ℕ} (embedding : Fin K ↪ Fin N)
     (localInput : Configuration d K) (ambient : Configuration d N) (particle : Fin K) :
     insertConfiguration embedding localInput ambient (embedding particle) = localInput particle := by
-  rw [insertConfiguration, dif_pos ⟨particle, rfl⟩]
+  rw [insertConfiguration, dite_eq_left ⟨particle, rfl⟩]
   exact congrArg localInput ((Equiv.ofInjective embedding embedding.injective).symm_apply_apply particle)
 
 private theorem project_insert {d K N : ℕ} (embedding : Fin K ↪ Fin N)
@@ -50,7 +50,7 @@ private theorem insert_project {d K N : ℕ} (embedding : Fin K ↪ Fin N)
   by_cases present : particle ∈ range embedding
   · obtain ⟨original, rfl⟩ := present
     exact insert_on embedding _ output original
-  · exact (dif_neg present).trans (outside particle present).symm
+  · exact (dite_eq_right present).trans (outside particle present).symm
 
 variable {data : MoleculeData} (deleted : AllODeletedCMolecule data)
   (labels : NormalizedLineLabeling data.incidence)
@@ -81,7 +81,7 @@ private theorem fiber_insert
     rw [injectedFlow_on, project_insert, atOutput]
   · change (if present : particle ∈ range embedding then _ else
       insertConfiguration embedding localInput output particle) = output particle
-    rw [dif_neg present, insertConfiguration, dif_neg present]
+    rw [dite_eq_right present, insertConfiguration, dite_eq_right present]
 
 private theorem fiber_reconstruct
     (initial : Configuration d N)
@@ -90,7 +90,7 @@ private theorem fiber_reconstruct
   apply insert_project
   intro particle absent
   have unchanged : injectedFlow deleted labels hd positive tau query embedding initial particle = initial particle :=
-    dif_neg absent
+    dite_eq_right absent
   exact unchanged.symm.trans (congrFun atOutput particle)
 
 private def fiberEquiv :
@@ -129,13 +129,13 @@ private theorem injectedOperator_readback
   · rename_i supported
     change (fun particle => initial.1 (embedding particle)) ∈
       geometricReductionSupport deleted labels hd positive tau at supported
-    rw [if_pos supported]
+    rw [ite_eq_left supported]
     exact congrArg density
       (fiber_reconstruct deleted labels hd positive tau query embedding output initial.1 initial.2).symm
   · rename_i unsupported
     change (fun particle => initial.1 (embedding particle)) ∉
       geometricReductionSupport deleted labels hd positive tau at unsupported
-    rw [if_neg unsupported]
+    rw [ite_eq_right unsupported]
 
 /-- The full-coordinate piece operator is exactly the existing geometric
 unsigned operator on the original piece, with the actual output's

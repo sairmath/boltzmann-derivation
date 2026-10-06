@@ -225,7 +225,7 @@ theorem cutting_sequence_actual_eq_restored {source : MoleculeData} (wf : source
     (Staged.cutStaged_cuttingBranch_noSplit s h)]
   beta_reduce
   rw [Staged.cumulativeCell_cuttingBranch hfull s h]
-  simp only [Set.mem_univ, Set.setOf_true, Set.indicator_univ, Set.univ_inter]
+  simp only [Set.mem_univ, Set.ofPred_true, Set.indicator_univ, Set.univ_inter]
   rfl
 
 /-! ## 3. Definition 8.3 on the whole current molecule -/

@@ -173,22 +173,22 @@ theorem elementary_charge_bound (htop : M.AtomsHaveTwoTopPorts)
     2 * X.atoms.card + 2 * posShape X ≤ charge X + 2 * negShape X := by
   unfold posShape negShape
   by_cases hpos : X.IsTwo ∨ X.IsThirtyThree
-  · rw [if_pos hpos]
+  · rw [ite_eq_left hpos]
     rcases hpos with two | thirtyThree
     · have := charge_ge_of_isTwo htop hbottom two
       omega
     · have := charge_ge_of_isThirtyThree htop hbottom thirtyThree
       omega
-  · rw [if_neg hpos]
+  · rw [ite_eq_right hpos]
     rcases hX with two | three | four | thirtyThree | fortyFour
     · exact absurd (Or.inl two) hpos
     · have := charge_ge_of_isThree htop hbottom three
       omega
-    · rw [if_pos (Or.inl four)]
+    · rw [ite_eq_left (Or.inl four)]
       have := charge_ge_of_isFour four
       omega
     · exact absurd (Or.inr thirtyThree) hpos
-    · rw [if_pos (Or.inr fortyFour)]
+    · rw [ite_eq_left (Or.inr fortyFour)]
       have := charge_ge_of_isFortyFour htop hbottom fortyFour
       omega
 

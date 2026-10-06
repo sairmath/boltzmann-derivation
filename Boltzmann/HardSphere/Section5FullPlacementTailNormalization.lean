@@ -82,13 +82,13 @@ theorem ae_fullRegularPlacementTailIntegral_normalize {cls : Definition511F para
     filter_upwards [ae_fullRegularTailIntegral_eq_of_symmetric (s_le_N := s_le_N) two hd positive tau first second
       ⟨placement.1.1.1, placement.1.1.2, full⟩ (congrArg Subtype.val placement.2)] with head transport
     intro density symmetric
-    simp only [fullRegularPlacementTerm, dif_pos full, dif_pos targetFull]
+    simp only [fullRegularPlacementTerm, dite_eq_left full, dite_eq_left targetFull]
     rw [← sameRetained]
     exact transport density symmetric
   · have targetNotFull := fun targetFull => full (fullness.mp targetFull)
     filter_upwards [] with head
     intro density _symmetric
-    simp only [fullRegularPlacementTerm, dif_neg full, dif_neg targetNotFull, integral_zero]
+    simp only [fullRegularPlacementTerm, dite_eq_right full, dite_eq_right targetNotFull, integral_zero]
 
 /-- The original error placement-fiber normalization preserves the full
 integrated actual majorant, with no actual-image restriction. -/
@@ -120,13 +120,13 @@ theorem ae_fullErrorPlacementTailIntegral_normalize {cls : Definition511FError p
     filter_upwards [ae_fullErrorTailIntegral_eq_of_symmetric hd positive tau first second
       ⟨placement.1.1.1, placement.1.1.2, full⟩] with head transport
     intro density symmetric
-    simp only [fullErrorPlacementTerm, dif_pos full, dif_pos targetFull]
+    simp only [fullErrorPlacementTerm, dite_eq_left full, dite_eq_left targetFull]
     rw [← sameRetained]
     exact transport density symmetric
   · have targetNotFull := fun targetFull => full (fullness.mp targetFull)
     filter_upwards [] with head
     intro density _symmetric
-    simp only [fullErrorPlacementTerm, dif_neg full, dif_neg targetNotFull, integral_zero]
+    simp only [fullErrorPlacementTerm, dite_eq_right full, dite_eq_right targetNotFull, integral_zero]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

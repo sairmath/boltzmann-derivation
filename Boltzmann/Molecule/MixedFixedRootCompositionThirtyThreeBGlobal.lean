@@ -199,7 +199,7 @@ theorem joinAt_ne {M : RawIncidence} (edge : M.BottomEnd)
     (pair : PhasePoint d × ({other : M.BottomEnd // other ≠ edge} → PhasePoint d))
     {other : M.BottomEnd} (different : other ≠ edge) :
     joinAt edge pair other = pair.2 ⟨other, different⟩ := by
-  simp only [joinAt, dif_neg different]
+  simp only [joinAt, dite_eq_right different]
 
 end Law
 

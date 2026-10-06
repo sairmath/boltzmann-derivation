@@ -203,7 +203,7 @@ theorem retainedFixedTop_bound_of_original_time_support
         simpa only [Metric.mem_closedBall, dist_zero_right] using norm₂
       have flux : -min (⟪anchor.2 - velocity, (omega : Velocity d)⟫_ℝ) 0 ≤ R₁ + R₂ :=
         (negative_flux_le_speed_sum anchor.2 velocity omega).trans (add_le_add norm₁ norm₂)
-      rw [show box time velocity = C by simp only [box, if_pos ht, if_pos hv]]
+      rw [show box time velocity = C by simp only [box, ite_eq_left ht, ite_eq_left hv]]
       calc
         _ ≤ ENNReal.ofReal (R₁ + R₂) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

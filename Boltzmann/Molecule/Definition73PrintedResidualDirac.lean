@@ -144,7 +144,7 @@ theorem map_definition73PrintedRadiusResidualMeasurableEquiv_pi_dirac
   have htranslation : Measurable
       (fun residuals : M.Atom → Definition73LocalPhaseTimeOutput d ↦
         fun atom ↦ definition73PrintedRadiusResidualMeasurableEquiv epsilon (residuals atom)) :=
-    measurable_pi_lambda _ fun atom ↦
+    Measurable.of_eval fun atom ↦
       (definition73PrintedRadiusResidualMeasurableEquiv epsilon).measurable.comp
         (measurable_pi_apply atom)
   rw [definition73PrintedResidualDirac_pi epsilon, Measure.map_dirac' htranslation]

@@ -77,7 +77,7 @@ theorem q1217_original_weak_atom_count_le_good
   let step (n : M.Atom) := if member : n ∈ weak then Classical.choose (witness n member) else (∅, ∅)
   have facts (n : M.Atom) (member : n ∈ weak) :
       step n ∈ T.steps ∧ (step n).2 = {n} ∧ M.IsGoodPiece (step n).1 (step n).2 D := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness n member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness n member)
   have injective : Set.InjOn step (weak : Set M.Atom) := by
     intro a ha b hb equal
     apply Finset.singleton_inj.mp

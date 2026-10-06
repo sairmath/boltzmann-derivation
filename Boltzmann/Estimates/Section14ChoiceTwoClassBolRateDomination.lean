@@ -71,7 +71,7 @@ theorem stateRecover_root_eq {d : ℕ} (tree : CutTree (Reg) (regWf)) (z : Boltz
         (Section14RootSegment.edgeNaming (Root) (.inr (⟨(Root).1.1, split⟩, .bottom)))
     else (originalState tree d (fun _ => z) x).1
         (Section14RootSegment.edgeNaming (Root) (.inl ⟨(Root).1.1, split⟩))) = z
-  rw [dif_neg notSplit]
+  rw [dite_eq_right notSplit]
   exact definition73GlueFixedPhase_apply_fixed d (Reg).incidence (fun _ => z) _ ⟨_, fixedMem⟩
 
 /-- The product of the supported terminal factors of a cut tree of the

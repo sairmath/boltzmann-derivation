@@ -81,14 +81,14 @@ theorem toy_crossing_descends_to_distinct_roots
   | _ fuel ih =>
       have hD := hclauses current
       by_cases hbottom : current = data.layers.bounds.bottom
-      · rw [Definition320ClauseDAt, if_pos hbottom] at hD
+      · rw [Definition320ClauseDAt, ite_eq_left hbottom] at hD
         have hl := hbottom ▸ hline
         rcases hD line hl with ⟨other, ho, hne, hconn⟩ | ⟨linked, hlink, _⟩ | hlink
         · exact ⟨data.layers.bounds.bottom, by have hv := congrArg Subtype.val hbottom; omega, line, hl,
             other, ho, hne.symm, hconn, Or.inl rfl⟩
         · exact False.elim (hnoInitial linked hlink)
         · exact False.elim (hnoInitial line hlink)
-      · rw [Definition320ClauseDAt, if_neg hbottom] at hD
+      · rw [Definition320ClauseDAt, ite_eq_right hbottom] at hD
         obtain ⟨previous, hprevious, hD⟩ := hD
         have hpcurrent : previous.1 < current.1 := by omega
         have hrecurse (oldLine : data.incidence.Line)

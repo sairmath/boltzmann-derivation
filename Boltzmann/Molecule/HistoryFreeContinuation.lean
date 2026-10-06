@@ -51,7 +51,7 @@ theorem restrictTrajectory_historyFreeContinuation {d N : ℕ} {terminal : ℝ�
     (history : TrajectoryHistory d N terminal) :
     restrictTrajectory (historyFreeContinuation history) terminal = history := by
   funext query particle
-  simp only [restrictTrajectory, historyFreeContinuation, dif_pos query.2.2]
+  simp only [restrictTrajectory, historyFreeContinuation, dite_eq_left query.2.2]
 
 /-- The exact post-terminal formula includes the endpoint itself, where the
 elapsed real time is zero and the phase remains the incoming phase. -/
@@ -64,9 +64,9 @@ theorem historyFreeContinuation_apply_of_ge {d N : ℕ} {terminal query : ℝ≥
   by_cases hle : query ≤ terminal
   · have heq : query = terminal := le_antisymm hle hquery
     subst query
-    simp only [historyFreeContinuation, dif_pos le_rfl, sub_self,
+    simp only [historyFreeContinuation, dite_eq_left le_rfl, sub_self,
       Kinetic.freeTransport_zero]
-  · simp only [historyFreeContinuation, dif_neg hle]
+  · simp only [historyFreeContinuation, dite_eq_right hle]
 
 /-- Every velocity is continuous at and after the continuation endpoint,
 using the original incoming left continuity and the literal free future. -/
@@ -80,7 +80,7 @@ theorem velocityContinuousAt_historyFreeContinuation_of_ge
   have hpast (time : ℝ≥0) (htime : time ≤ terminal) :
       continuation time = gamma time := by
     funext index
-    simp only [continuation, historyFreeContinuation, dif_pos htime, restrictTrajectory]
+    simp only [continuation, historyFreeContinuation, dite_eq_left htime, restrictTrajectory]
   have hfuture (time : ℝ≥0) (htime : terminal ≤ time) :
       trajectoryVelocity continuation particle time =
         trajectoryVelocity gamma particle terminal := by

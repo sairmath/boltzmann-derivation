@@ -293,8 +293,8 @@ theorem ae_actualErrorClassPaperMarkedRow_eq_chosen :
     · have each := ae_all_iff.mpr (fun permutation : NonrootLinePermutation anchor.representative.1 =>
         ae_actualOrbitRow_eq_chosen cls hd positive tau factor cumulant anchor full permutation)
       filter_upwards [each] with head equal
-      rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_pos full,
-        actualErrorClassChosenPaperMarkedRow, dif_pos present, dif_pos full]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_left full,
+        actualErrorClassChosenPaperMarkedRow, dite_eq_left present, dite_eq_left full]
       change ENNReal.ofReal (definition48InverseFactorialReal
         (definition537Definition511FErrorParticleCount cls - s)) *
           (∑ permutation : NonrootLinePermutation anchor.representative.1,
@@ -324,10 +324,10 @@ theorem ae_actualErrorClassPaperMarkedRow_eq_chosen :
     · have absentFull : ¬(Classical.choice present).representative.1.data.IsFull := full
       exact Filter.Eventually.of_forall (fun head => by
         simp only [actualErrorClassPaperMarkedRow, actualErrorClassChosenPaperMarkedRow,
-          dif_pos present]
-        rw [dif_neg absentFull, dif_neg absentFull])
+          dite_eq_left present]
+        rw [dite_eq_right absentFull, dite_eq_right absentFull])
   · exact Filter.Eventually.of_forall (fun head => by
-      simp only [actualErrorClassPaperMarkedRow, actualErrorClassChosenPaperMarkedRow, dif_neg present])
+      simp only [actualErrorClassPaperMarkedRow, actualErrorClassChosenPaperMarkedRow, dite_eq_right present])
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorPaperOrbitCollapse
@@ -371,7 +371,7 @@ theorem ae_actualErrorClassPaperMarkedRow_eq_identity
   have identity := ae_actualOrbitRow_eq_chosen cls hd positive tau factor cumulant
     (Classical.choice present) full 1
   filter_upwards [collapsed, identity] with head average row
-  rw [actualErrorClassChosenPaperMarkedRow, dif_pos present, dif_pos full] at average
+  rw [actualErrorClassChosenPaperMarkedRow, dite_eq_left present, dite_eq_left full] at average
   exact average.trans row.symm
 
 end

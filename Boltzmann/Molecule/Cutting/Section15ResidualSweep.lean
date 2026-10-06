@@ -73,7 +73,7 @@ theorem section15Residual_mainActions_noEmpty (M : RawIncidence) (allC : M.IsCMo
         have fold : rest.foldl (fun T op => T \ op.atoms) S =
             (op :: rest).foldl (fun T op => T \ op.atoms) S := by
           simp only [List.foldl_cons, empty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos empty]
+        rw [toyCutMainActions, dite_eq_left empty]
         rw [residual_cast_remainder M fold (congrArg M.ToyCutMainResult fold.symm)]
         exact ih
       · let selection := M.toyCutStateSelection S stateMap op.atoms
@@ -83,7 +83,7 @@ theorem section15Residual_mainActions_noEmpty (M : RawIncidence) (allC : M.IsCMo
           (data.toyCutMacroExecution_wellFormed wf selection innerCuts).2
           (M.toyCutStateTransition S stateMap allC wf op.atoms) rest
           (Or.inl (data.section15Residual_fixed_noEmpty wf selection))
-        rw [toyCutMainActions, dif_neg empty]
+        rw [toyCutMainActions, dite_eq_right empty]
         exact ih
 termination_by ops.length
 

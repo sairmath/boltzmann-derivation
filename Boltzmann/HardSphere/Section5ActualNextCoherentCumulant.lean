@@ -39,8 +39,8 @@ private theorem canonicalRepresentative_symmetric (n : ℕ)
     canonicalRepresentative (ell := ell) two hd positive tau fA cumulant n (fun label => z (names label)) =
       canonicalRepresentative (ell := ell) two hd positive tau fA cumulant n z := by
   by_cases empty : n = 0
-  · simp only [canonicalRepresentative, if_pos empty]
-  · simp only [canonicalRepresentative, if_neg empty]
+  · simp only [canonicalRepresentative, ite_eq_left empty]
+  · simp only [canonicalRepresentative, ite_eq_right empty]
     exact symmetricDensityRepresentative_symmetric _ names z
 
 private def cardinalValue (n : ℕ) (z : Configuration d n) : ℝ :=
@@ -104,7 +104,7 @@ private theorem canonicalRepresentative_ae_eq (n : ℕ) :
     change actualNextLayerRawCumulant parameters ell two hd positive tau fA cumulant ∅ (chart z) = 1 at emptyOne
     rw [chartRead] at emptyOne
     exact (normalization.trans emptyOne).symm
-  · rw [canonicalRepresentative, if_neg empty]
+  · rw [canonicalRepresentative, ite_eq_right empty]
     exact symmetricDensityRepresentative_ae_eq _
       (ae_actualNextLayerRawCumulant_Icc_symmetric two hd positive tau fA cumulant
         ellPositive f0 finite factorL1 previousL1 n)

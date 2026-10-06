@@ -1466,7 +1466,7 @@ def definition514Equation561FiniteAssemblyState_cons
     else
       have htail : part ∈ tail := (List.mem_cons.1 hpart).resolve_left heq
       simp only [definition514Equation561FiniteAssemblyConsLineEmbedding,
-        dif_neg heq]
+        dite_eq_right heq]
       change assembled.labels
         (RawIncidence.inrLine headMolecule.data.incidence
           tailState.molecule.data.incidence

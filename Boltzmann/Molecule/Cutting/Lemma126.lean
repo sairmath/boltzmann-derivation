@@ -318,7 +318,7 @@ theorem CutComponent.portForm_remainder_eq_fixed_of_seesAtom (M : RawIncidence)
     (C.remainder A).portForm p = .nonemptyEnd .fixed := by
   rw [(C.remainder A).portForm_of_dead (Or.inr ⟨b, hb, M.mem_segmentAtoms_of_seesAtom hsees⟩)]
   unfold CutComponent.brokenForm
-  rw [if_pos hC]
+  rw [ite_eq_left hC]
 
 /-! ## Lemma 12.6 -/
 

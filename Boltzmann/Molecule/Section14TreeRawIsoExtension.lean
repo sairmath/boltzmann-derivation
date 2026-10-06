@@ -44,9 +44,9 @@ private theorem finish_code {k : ℕ} {P : LabeledMolecule}
     FinishLayer.exactCode (P.data.layers.finishLayer line) =
       if line = P.section14RootLine tree.uniqueRoot then none else some 1 := by
   by_cases root : line = P.section14RootLine tree.uniqueRoot
-  · rw [if_pos root, (isRoot_iff tree line).mpr root]
+  · rw [ite_eq_left root, (isRoot_iff tree line).mpr root]
     rfl
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     cases form : P.data.layers.finishLayer line with
     | rootSentinel => exact False.elim (root ((isRoot_iff tree line).mp form))
     | physical layer => exact congrArg some (physical_layer_one tree layer)

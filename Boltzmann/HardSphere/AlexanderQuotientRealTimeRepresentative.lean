@@ -52,7 +52,7 @@ theorem alexanderCollisionQuotientRealTimeFlow_apply_core
     alexanderCollisionQuotientRealTimeFlow hε t q.1 =
       (alexanderInvariantQuotientRealTimeEquiv hε t q :
         AlexanderCollisionQuotient d N ε hε) := by
-  simp only [alexanderCollisionQuotientRealTimeFlow, dif_pos q.property]
+  simp only [alexanderCollisionQuotientRealTimeFlow, dite_eq_left q.property]
 
 /-- The explicitly uncertified complement has stationary values. This
 identity is not an original-trajectory assertion on that complement. -/
@@ -61,7 +61,7 @@ theorem alexanderCollisionQuotientRealTimeFlow_apply_outside
     (q : AlexanderCollisionQuotient d N ε hε)
     (outside : q ∉ alexanderOriginalInvariantQuotientCarrier d N hε) :
     alexanderCollisionQuotientRealTimeFlow hε t q = q := by
-  simp only [alexanderCollisionQuotientRealTimeFlow, dif_neg outside]
+  simp only [alexanderCollisionQuotientRealTimeFlow, dite_eq_right outside]
 
 /-- The actual quotient representative has the exact initial identity
 on the full carrier, with its stationary complement kept explicit. -/
@@ -71,7 +71,7 @@ theorem alexanderCollisionQuotientRealTimeFlow_zero
     alexanderCollisionQuotientRealTimeFlow hε 0 q = q := by
   classical
   by_cases member : q ∈ alexanderOriginalInvariantQuotientCarrier d N hε
-  · simp only [alexanderCollisionQuotientRealTimeFlow, dif_pos member,
+  · simp only [alexanderCollisionQuotientRealTimeFlow, dite_eq_left member,
       alexanderInvariantQuotientRealTimeEquiv_zero, Equiv.refl_apply]
   · exact alexanderCollisionQuotientRealTimeFlow_apply_outside hε 0 q member
 
@@ -87,9 +87,9 @@ theorem alexanderCollisionQuotientRealTimeFlow_add
   classical
   by_cases member : q ∈ alexanderOriginalInvariantQuotientCarrier d N hε
   · have imageMember := (alexanderInvariantQuotientRealTimeEquiv hε s ⟨q, member⟩).property
-    simp only [alexanderCollisionQuotientRealTimeFlow, dif_pos member, dif_pos imageMember,
+    simp only [alexanderCollisionQuotientRealTimeFlow, dite_eq_left member, dite_eq_left imageMember,
       alexanderInvariantQuotientRealTimeEquiv_add, Equiv.trans_apply]
-  · simp only [alexanderCollisionQuotientRealTimeFlow, dif_neg member]
+  · simp only [alexanderCollisionQuotientRealTimeFlow, dite_eq_right member]
 
 /-- Negative real time is the actual pointwise inverse of the same
 representative. No inverse supplied by a caller or time discretization is used. -/
@@ -122,7 +122,7 @@ theorem continuousOn_alexanderCollisionQuotientRealTimeFlow
     {d N : ℕ} {ε : ℝ} (hε : 0 < ε) (t : ℝ) :
     ContinuousOn (alexanderCollisionQuotientRealTimeFlow (d := d) (N := N) hε t)
       (alexanderOriginalInvariantQuotientCarrier d N hε) := by
-  rw [continuousOn_iff_continuous_restrict]
+  rw [continuousOn_iff_continuous_domRestrict]
   change Continuous (fun q : alexanderOriginalInvariantQuotientCarrier d N hε =>
     alexanderCollisionQuotientRealTimeFlow hε t q.1)
   have actual : (fun q : alexanderOriginalInvariantQuotientCarrier d N hε =>
@@ -147,7 +147,7 @@ theorem aemeasurable_alexanderCollisionQuotientRealTimeFlow
   have full := ae_mem_alexanderOriginalInvariantQuotientCarrier (N := N) hd hε
   have coreMeasurable : NullMeasurableSet (alexanderOriginalInvariantQuotientCarrier d N hε)
       (alexanderCollisionQuotientVolume d N hε) :=
-    MeasurableSet.univ.nullMeasurableSet.congr (eventuallyEq_univ.mpr full).symm
+    MeasurableSet.univ.nullMeasurableSet.congr (eventuallyEqSet_univ.mpr full).symm
   have measurable := (continuousOn_alexanderCollisionQuotientRealTimeFlow hε t).aemeasurable₀
     coreMeasurable
   rw [Measure.restrict_eq_self_of_ae_mem full] at measurable

@@ -128,7 +128,7 @@ theorem volume_extendedAEFlowMap_image_eq_zero
   · apply Or.inr
     have fallback : input.extendedAERealization.flowMap query initial = initial := by
       simp only [ModifiedDynamicsAERealization.flowMap,
-        ModifiedDynamicsAERealization.flowMapWithFallback, extendedAERealization, dif_neg outside]
+        ModifiedDynamicsAERealization.flowMapWithFallback, extendedAERealization, dite_eq_right outside]
     rw [fallback]
     exact initialIn
 

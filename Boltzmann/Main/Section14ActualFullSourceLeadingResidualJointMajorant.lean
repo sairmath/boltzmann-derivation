@@ -121,7 +121,7 @@ private theorem residual_zero_outside
     (outside : state.2 ∉ definition73RealAssociatedTimeDomain M.1.data.layers tau) :
     actualFullSourceLeadingResidualRootJointTest M two supported permutation hd positive tau g test state = 0 := by
   unfold actualFullSourceLeadingResidualRootJointTest MoleculeData.section14InputQ
-  rw [if_neg outside, mul_zero]
+  rw [ite_eq_right outside, mul_zero]
   split_ifs <;> rfl
 
 private theorem residual_lintegral_eq_domain
@@ -214,14 +214,14 @@ theorem actualFullSourceLeadingResidualJointMass_le_pairMass
           overlapAtomSign M.1.data| = 0
       · have zero : actualMixedOrbitMask M two supported permutation hd positive tau state -
             overlapAtomSign M.1.data = 0 := abs_eq_zero.mp residual
-        simp only [actualFullSourceLeadingResidualRootJointTest, if_pos rootMember, zero, zero_mul,
+        simp only [actualFullSourceLeadingResidualRootJointTest, ite_eq_left rootMember, zero, zero_mul,
           abs_zero, ENNReal.ofReal_zero]
         exact bot_le
       · obtain ⟨edges, ownerDifferent, query, _, qualified⟩ := cover residual
         have different : edges 0 ≠ edges 1 := fun equal => ownerDifferent (congrArg _ equal)
         have pairMember : state ∈ events (edges 0, edges 1) := by
           change state ∈ pairEvent M epsilon tau test (edges 0, edges 1)
-          rw [pairEvent, if_pos different]
+          rw [pairEvent, ite_eq_left different]
           refine ⟨inDomain, ?_, ?_⟩
           · change Kinetic.freeTransport ((M.1.data.layers.bounds.ellHi : ℝ) * (tau.1 : ℝ))
                 (state.1 (M.1.wellFormed.lineEndWellFormed.topEndOf (originalRoot M).1).1) ∈ test
@@ -233,7 +233,7 @@ theorem actualFullSourceLeadingResidualJointMass_le_pairMass
             exact qualified
         have unionMember : state ∈ ⋃ pair, events pair := Set.mem_iUnion.mpr ⟨_, pairMember⟩
         rw [Set.indicator_of_mem unionMember]
-        simp only [actualFullSourceLeadingResidualRootJointTest, if_pos rootMember]
+        simp only [actualFullSourceLeadingResidualRootJointTest, ite_eq_left rootMember]
         change ENNReal.ofReal |(actualMixedOrbitMask M two supported permutation hd positive tau state -
             overlapAtomSign M.1.data) * M.1.data.section14InputQ tau g state| ≤
           2 * ENNReal.ofReal |M.1.data.section14InputQ tau g state|
@@ -243,7 +243,7 @@ theorem actualFullSourceLeadingResidualJointMass_le_pairMass
             ENNReal.ofReal_le_ofReal (mul_le_mul_of_nonneg_right
               (residual_mask_abs_le_two M two supported permutation hd positive tau state) (abs_nonneg _))
           _ = _ := by rw [ENNReal.ofReal_mul (by norm_num : (0 : ℝ) ≤ 2)]; norm_num
-    · simp only [actualFullSourceLeadingResidualRootJointTest, if_neg rootMember, abs_zero, ENNReal.ofReal_zero]
+    · simp only [actualFullSourceLeadingResidualRootJointTest, ite_eq_right rootMember, abs_zero, ENNReal.ofReal_zero]
       exact bot_le
   have massBound :
       (∫⁻ state, ENNReal.ofReal |actualFullSourceLeadingResidualRootJointTest M two supported permutation
@@ -265,8 +265,8 @@ theorem actualFullSourceLeadingResidualJointMass_le_pairMass
     intro pair
     rw [Measure.restrict_restrict_of_subset (pairEvent_subset_domain M epsilon tau test pair)]
     by_cases different : pair.1 ≠ pair.2
-    · simp only [pairEvent, if_pos different, qualifiedContactWholeQJointMass, weight, mu]
-    · simp only [pairEvent, if_neg different, Measure.restrict_empty, lintegral_zero_measure, mul_zero]
+    · simp only [pairEvent, ite_eq_left different, qualifiedContactWholeQJointMass, weight, mu]
+    · simp only [pairEvent, ite_eq_right different, Measure.restrict_empty, lintegral_zero_measure, mul_zero]
   unfold actualFullSourceLeadingResidualJointMass
   rw [residual_lintegral_eq_domain M two supported permutation hd positive tau g test mu]
   calc
@@ -301,7 +301,7 @@ private theorem pairMass_iso
       have different : (reindex pair).1 ≠ (reindex pair).2 ↔ pair.1 ≠ pair.2 :=
         not_congr iso.dataIso.incidenceIso.edgeEquiv.injective.eq_iff
       by_cases distinct : pair.1 ≠ pair.2
-      · simp only [targetWeight, if_pos distinct, if_pos (different.mpr distinct)]
+      · simp only [targetWeight, ite_eq_left distinct, ite_eq_left (different.mpr distinct)]
         have mappedEdges : iso.dataIso.incidenceIso.edgeEquiv ∘ ![pair.1, pair.2] =
             ![(reindex pair).1, (reindex pair).2] := by
           funext i
@@ -313,7 +313,7 @@ private theorem pairMass_iso
           ![pair.1, pair.2] epsilon tau g measurableG test
         rw [mappedEdges] at transported
         exact transported
-      · simp only [if_neg distinct, targetWeight, if_neg (fun h => distinct (different.mp h))]
+      · simp only [ite_eq_right distinct, targetWeight, ite_eq_right (fun h => distinct (different.mp h))]
     _ = _ := reindex.tsum_eq targetWeight
 
 /-- A genuine unique-root representative isomorphism transports the common
@@ -436,16 +436,16 @@ private theorem canonicalPairSum_eq_contactOrbitPairSum {d : ℕ}
   apply Finset.sum_congr rfl
   intro permutation _
   by_cases support : (Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0
-  · rw [canonicalPairMass, if_pos support]
+  · rw [canonicalPairMass, ite_eq_left support]
     unfold originalQualifiedContactPairMass
     apply tsum_congr
     intro pair
     change (if pair.1 ≠ pair.2 then _ else 0) =
       (if (Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0 then
         (if pair.1 ≠ pair.2 then _ else 0) else 0)
-    rw [if_pos support]
+    rw [ite_eq_left support]
     rfl
-  · rw [canonicalPairMass, if_neg support]
+  · rw [canonicalPairMass, ite_eq_right support]
     symm
     calc
       _ = ∑' _ : (Quotient.out cls).1.data.incidence.Edge ×
@@ -454,7 +454,7 @@ private theorem canonicalPairSum_eq_contactOrbitPairSum {d : ℕ}
         intro pair
         change (if (Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0
           then _ else (0 : ℝ≥0∞)) = 0
-        rw [if_neg support]
+        rw [ite_eq_right support]
       _ = 0 := tsum_zero
 
 /-- The actual leading residual sum over the original Definition-5.11
@@ -494,24 +494,24 @@ theorem actualFullSourceLeadingResidualClassJointMass_le_contactOrbitPairSum
   apply ENNReal.tsum_le_tsum
   intro cls
   by_cases support : (Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0
-  · rw [dif_pos support]
+  · rw [dite_eq_left support]
     by_cases hasAtom : Nonempty (Quotient.out cls).1.data.incidence.Atom
-    · rw [dif_pos hasAtom]
+    · rw [dite_eq_left hasAtom]
       by_cases leading : Section14ActualLeadingRepresentative earlier
           (Quotient.out cls).1.data.incidence.atomCount
           (actualLeadingFullSourceBoundary (Quotient.out cls) support hasAtom)
-      · rw [if_pos leading, canonicalPairMass, if_pos support]
+      · rw [ite_eq_left leading, canonicalPairMass, ite_eq_left support]
         have branch := (actualLeadingFullSourceBoundary_leading_iff
           (Quotient.out cls) support hasAtom earlier agreement).mp leading
         exact actualFullSourceLeadingResidualOrbitJointMass_le_pairMass (Quotient.out cls) two support
           agreement hasAtom branch.1 branch.2 hd positive tau
           (Quotient.out cls).1.wellFormed.parentAcyclic.definition73AtomLinearization
           (Quotient.out cls).1.wellFormed.definition73AtomBranchPresentationFamily g test
-      · rw [if_neg leading]
+      · rw [ite_eq_right leading]
         exact bot_le
-    · rw [dif_neg hasAtom]
+    · rw [dite_eq_right hasAtom]
       exact bot_le
-  · rw [dif_neg support]
+  · rw [dite_eq_right support]
     exact bot_le
 
 /-- The concrete leading residual mass is bounded by original exact-error

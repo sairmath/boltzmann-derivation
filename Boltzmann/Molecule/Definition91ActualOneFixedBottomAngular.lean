@@ -109,7 +109,7 @@ theorem lintegral_retainedFixedBottomKernel_normalized_angular
   have hseed : Measurable seed :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id)))
+        (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id)))
   let test : PhasePoint d × Definition73LocalPhaseTimeOutput d → ℝ≥0∞ :=
     fun pair => Q (presentation.updateAllEdgePhaseTimeState (seed pair.1) pair.2)
   have htest : Measurable test :=

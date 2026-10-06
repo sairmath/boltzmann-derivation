@@ -29,18 +29,18 @@ variable {M : RawIncidence} (root : FixedTopEdge M)
 
 theorem measurable_stateRecover (d : ℕ) : Measurable (stateRecover root (d := d)) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     by_cases split : SplitAt root edge
     · change Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d (incidence root) =>
         if h : SplitAt root edge then state.1 (edgeNaming root (.inr (⟨edge, h⟩, .bottom)))
           else state.1 (edgeNaming root (.inl ⟨edge, h⟩)))
-      simp only [dif_pos split]
+      simp only [dite_eq_left split]
       fun_prop
     · change Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d (incidence root) =>
         if h : SplitAt root edge then state.1 (edgeNaming root (.inr (⟨edge, h⟩, .bottom)))
           else state.1 (edgeNaming root (.inl ⟨edge, h⟩)))
-      simp only [dif_neg split]
+      simp only [dite_eq_right split]
       fun_prop
   · exact measurable_snd
 

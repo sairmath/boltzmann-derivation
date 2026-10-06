@@ -151,11 +151,11 @@ private theorem code_at_one (M : LabeledMolecule)
       rw [form]
       intro impossible
       cases impossible
-    rw [if_neg notRoot]
+    rw [ite_eq_right notRoot]
     exact congrArg some (layer_value M lower upper layer)
   | rootSentinel =>
     have root : M.data.layers.IsRootLine line := form
-    rw [if_pos root]
+    rw [ite_eq_left root]
     rfl
 
 /-- Restore the original layer and normalize again: the original

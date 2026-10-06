@@ -80,7 +80,7 @@ theorem section14TreeClassRootSum_eq_convolution {d : ℕ} (n : ℕ) (tau : Posi
   apply Finset.sum_congr rfl
   intro kind _
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
-  · simp only [orderSplitData, section14TreeRootClassIntegrand, if_pos member]
+  · simp only [orderSplitData, section14TreeRootClassIntegrand, ite_eq_left member]
     rw [Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro orders _
@@ -93,7 +93,7 @@ theorem section14TreeClassRootSum_eq_convolution {d : ℕ} (n : ℕ) (tau : Posi
     apply Finset.sum_congr (by ext; simp)
     intro right _
     rfl
-  · simp only [orderSplitData, section14TreeRootClassIntegrand, if_neg member, mul_zero, Finset.sum_const_zero]
+  · simp only [orderSplitData, section14TreeRootClassIntegrand, ite_eq_right member, mul_zero, Finset.sum_const_zero]
 
 end
 end Boltzmann.Molecule

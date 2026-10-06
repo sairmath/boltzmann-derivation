@@ -84,13 +84,13 @@ private theorem selected_flux_le_full_speed
     (∏ atom ∈ selected, definition73IncomingFlux epsilon
         (state.2 atom, (presentations atom).incomingPhasePair state.1)) ≤
         ∏ atom ∈ selected, ENNReal.ofReal (speed atom) :=
-      Finset.prod_le_prod' (fun atom _ => localBound atom)
+      Finset.prod_le_prod (fun atom _ => localBound atom)
     _ = ENNReal.ofReal (∏ atom ∈ selected, speed atom) :=
       (ENNReal.ofReal_prod_of_nonneg
         (fun atom _ => zero_le_one.trans (one_le_speed atom))).symm
     _ ≤ ENNReal.ofReal (∏ atom : M.Atom, speed atom) :=
       ENNReal.ofReal_le_ofReal
-        (Finset.prod_le_prod_of_subset_of_one_le (Finset.subset_univ selected)
+        (Finset.prod_le_prod_of_subset_of_one_le₀ (Finset.subset_univ selected)
           (fun atom _ => zero_le_one.trans (one_le_speed atom))
           (fun atom _ _ => one_le_speed atom))
 

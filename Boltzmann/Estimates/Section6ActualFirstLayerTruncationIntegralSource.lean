@@ -215,7 +215,7 @@ theorem firstLayer_initialSectorMass_le_fullRegularAssociatedLIntegral
   intro initial
   rw [initialSectorDensity_eq]
   by_cases allowed : Boltzmann.Nonoverlap parameters.epsilon initial <;>
-    simp only [nonoverlapIndicator, allowed, if_true, if_false, mul_one, mul_zero,
+    simp only [nonoverlapIndicator, allowed, ite_true, ite_false, mul_one, mul_zero,
       zero_le, le_refl]
 
 end

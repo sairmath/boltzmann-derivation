@@ -112,7 +112,7 @@ theorem definition73LinePhasePath_eq_of_fullTraversal (hpath : M.LinePathWellFor
     intro bond
     have endMember := ((M.isTopEnd_iff _).mp (hpath.lineEnds.topEndOf line).2).1
     simp [bond] at endMember
-  rw [definition73LinePhasePath, dif_neg nonempty]
+  rw [definition73LinePhasePath, dite_eq_right nonempty]
   exact (hpath.definition73CertifiedLineTraversal line nonempty).2.1.definition73PhasePath_eq_of_nonbond_terminal
     hpath phases times nonbond walk
 

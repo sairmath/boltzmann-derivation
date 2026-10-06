@@ -39,7 +39,7 @@ theorem q1217_original_pair_family_components
     apply Finset.eq_empty_iff_forall_notMem.mpr
     intro pr member
     obtain ⟨inFamily, none⟩ := Finset.mem_filter.mp member
-    simp only [owner, dif_pos inFamily] at none
+    simp only [owner, dite_eq_left inFamily] at none
     cases none
   have total : family.card = ∑ c, (fiber c).card := by
     have sum : family.card = ∑ tag, (family.filter (fun pr => owner pr = tag)).card :=
@@ -62,13 +62,13 @@ theorem q1217_original_pair_family_components
       (onLayer pr inFamily) (primitive pr inFamily)
     have equal : data.incidence.atomBondComponent (data.layers.atomsAt layer)
         ⟨pr.1, (data.layers.mem_atomsAt layer pr.1).mpr (onLayer pr inFamily)⟩ = c := by
-      exact Option.some.inj (by simpa only [owner, dif_pos inFamily] using named)
+      exact Option.some.inj (by simpa only [owner, dite_eq_left inFamily] using named)
     simpa only [equal] using carrier
   · intro pr member
     let c := data.incidence.atomBondComponent (data.layers.atomsAt layer)
       ⟨pr.1, (data.layers.mem_atomsAt layer pr.1).mpr (onLayer pr member)⟩
     have pairMember : pr ∈ fiber c := Finset.mem_filter.mpr
-      ⟨member, by simp only [owner, dif_pos member, c]⟩
+      ⟨member, by simp only [owner, dite_eq_left member, c]⟩
     exact ⟨c, Finset.mem_filter.mpr ⟨Finset.mem_univ _, ⟨pr, pairMember⟩⟩, pairMember⟩
   · intro c c' different
     apply Finset.disjoint_left.mpr

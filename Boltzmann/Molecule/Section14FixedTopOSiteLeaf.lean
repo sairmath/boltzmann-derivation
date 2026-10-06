@@ -535,7 +535,7 @@ theorem pinnedBottom_leaf {d : ℕ}
           leafEdge_isBottomEnd data wf site _ _ (serialBottomPort_side data wf site port atSite top)⟩ =
       fixedValues ⟨leafEdge data wf site port atSite, topFixed⟩ := by
   unfold pinnedBottom
-  rw [dif_neg bottomNotFixed]
+  rw [dite_eq_right bottomNotFixed]
   apply Finset.sum_eq_single_of_mem
   · exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,
       ⟨leafAtom data wf site, leaf_serialAt data wf site port atSite top⟩⟩
@@ -647,7 +647,7 @@ theorem leafBottom_uLine {d : ℕ} (fixedValues : Definition73FixedPhaseConfigur
     leafBottom data wf site fixedValues w (uBottomEdge data wf site line) = w line := by
   have h : ∃ other, uBottomEdge data wf site other = uBottomEdge data wf site line := ⟨line, rfl⟩
   unfold leafBottom
-  rw [dif_pos h, uBottomEdge_injective data wf site (Classical.choose_spec h)]
+  rw [dite_eq_left h, uBottomEdge_injective data wf site (Classical.choose_spec h)]
 
 theorem leafBottom_of_not_uLine {d : ℕ} (fixedValues : Definition73FixedPhaseConfiguration d (OutF))
     (w : ULine data wf site → PhasePoint d) (edge : (OutF).BottomEnd)
@@ -655,7 +655,7 @@ theorem leafBottom_of_not_uLine {d : ℕ} (fixedValues : Definition73FixedPhaseC
     leafBottom data wf site fixedValues w edge =
       pinnedBottom (generalCutOutputData data wf S false) d fixedValues edge := by
   unfold leafBottom
-  rw [dif_neg notU]
+  rw [dite_eq_right notU]
 
 theorem leafBottom_fixed (fixedAreTop : FixedEndsAreTop data) {d : ℕ}
     (fixedValues : Definition73FixedPhaseConfiguration d (OutF))
@@ -669,18 +669,18 @@ theorem leafBottom_fixed (fixedAreTop : FixedEndsAreTop data) {d : ℕ}
     exact fixed
   rw [leafBottom_of_not_uLine data wf site fixedValues w edge notU]
   unfold pinnedBottom
-  rw [dif_pos fixed]
+  rw [dite_eq_left fixed]
 
 theorem measurable_leafBottom {d : ℕ} :
     Measurable (fun pair : Definition73FixedPhaseConfiguration d (OutF) × (ULine data wf site → PhasePoint d) =>
       leafBottom data wf site pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold leafBottom
   by_cases h : ∃ line, uBottomEdge data wf site line = edge
-  · simp only [dif_pos h]
+  · simp only [dite_eq_left h]
     exact (measurable_pi_apply _).comp measurable_snd
-  · simp only [dif_neg h]
+  · simp only [dite_eq_right h]
     exact (measurable_pi_apply edge).comp ((measurable_pinnedBottom _ d).comp measurable_fst)
 
 /-! ## U-lines in the pinned and unpinned cases -/

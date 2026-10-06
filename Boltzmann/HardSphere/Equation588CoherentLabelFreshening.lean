@@ -214,7 +214,7 @@ theorem equation588FreshPushoutLabel_mk_of_required
         (equation588PushoutLineMk sequence line) =
       equation588TaggedLineLabel sequence line := by
   classical
-  rw [equation588FreshPushoutLabel, if_pos]
+  rw [equation588FreshPushoutLabel, ite_eq_left]
   · rfl
   · exact ⟨line, hline, rfl⟩
 
@@ -230,7 +230,7 @@ theorem equation588FreshPushoutLabel_mk_of_required_class
         (equation588PushoutLineMk sequence line) =
       equation588TaggedLineLabel sequence line := by
   classical
-  rw [equation588FreshPushoutLabel, if_pos hline]
+  rw [equation588FreshPushoutLabel, ite_eq_left hline]
   rfl
 
 theorem equation588FreshPushoutLabel_injective
@@ -247,7 +247,7 @@ theorem equation588FreshPushoutLabel_injective
     · have hquotientLabel : equation588PushoutLineLabel sequence first =
           equation588PushoutLineLabel sequence second := by
         simpa only [equation588FreshPushoutLabel, hfirst, hsecond,
-          if_true] using heq
+          ite_true] using heq
       rcases hfirst with ⟨firstSource, hfirstRequired, hfirstMk⟩
       rcases hsecond with ⟨secondSource, hsecondRequired, hsecondMk⟩
       have hlabel : equation588TaggedLineLabel sequence firstSource =
@@ -269,11 +269,11 @@ theorem equation588FreshPushoutLabel_injective
         exact equation588TaggedLineLabel_le_bound sequence firstSource
       have hgt : equation588TaggedLineLabelBound sequence <
           equation588FreshPushoutLabel sequence second := by
-        rw [equation588FreshPushoutLabel, if_neg hsecond]
+        rw [equation588FreshPushoutLabel, ite_eq_right hsecond]
         omega
       have : equation588PushoutLineLabel sequence first =
           equation588FreshPushoutLabel sequence second := by
-        rw [equation588FreshPushoutLabel, if_pos hfirstClass] at heq
+        rw [equation588FreshPushoutLabel, ite_eq_left hfirstClass] at heq
         exact heq
       omega
   · by_cases hsecond : Equation588RequiredPushoutClass sequence second
@@ -285,15 +285,15 @@ theorem equation588FreshPushoutLabel_injective
         exact equation588TaggedLineLabel_le_bound sequence secondSource
       have hgt : equation588TaggedLineLabelBound sequence <
           equation588FreshPushoutLabel sequence first := by
-        rw [equation588FreshPushoutLabel, if_neg hfirst]
+        rw [equation588FreshPushoutLabel, ite_eq_right hfirst]
         omega
       have : equation588FreshPushoutLabel sequence first =
           equation588PushoutLineLabel sequence second := by
         apply heq.trans
-        rw [equation588FreshPushoutLabel, if_pos hsecondClass]
+        rw [equation588FreshPushoutLabel, ite_eq_left hsecondClass]
       omega
-    · rw [equation588FreshPushoutLabel, if_neg hfirst,
-          equation588FreshPushoutLabel, if_neg hsecond] at heq
+    · rw [equation588FreshPushoutLabel, ite_eq_right hfirst,
+          equation588FreshPushoutLabel, ite_eq_right hsecond] at heq
       have hfin :
           (Fintype.equivFin (Equation588PushoutLine sequence) first).1 =
             (Fintype.equivFin (Equation588PushoutLine sequence) second).1 := by
@@ -409,7 +409,7 @@ theorem equation588TaggedLineLabelBound_lt_freshPieceLabeling_of_not_required_cl
   change equation588TaggedLineLabelBound sequence <
     equation588FreshPushoutLabel sequence
       (equation588PushoutLineMk sequence ⟨k, line⟩)
-  rw [equation588FreshPushoutLabel, if_neg hclass]
+  rw [equation588FreshPushoutLabel, ite_eq_right hclass]
   omega
 
 theorem equation588FreshPieceLabeling_apply_root

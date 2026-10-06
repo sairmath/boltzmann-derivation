@@ -562,7 +562,7 @@ theorem pinnedOKernel_apply_eq_mixedFixedKernel (target : MoleculeData)
     refine Prod.ext ?_ ?_
     · show pinnedBottom target d fixed ⟨_, _⟩ = _
       unfold pinnedBottom
-      rw [dif_neg freeBottom]
+      rw [dite_eq_right freeBottom]
       apply Finset.sum_eq_single_of_mem
         (⟨(presentations (schedule.atomAt (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 0,
           topFixed⟩ : Definition73FixedEdge target.incidence)
@@ -579,7 +579,7 @@ theorem pinnedOKernel_apply_eq_mixedFixedKernel (target : MoleculeData)
         · exact bottomOneNotTop atom (isBottom ▸ serial.2.1)
     · show pinnedBottom target d fixed ⟨_, _⟩ = _
       unfold pinnedBottom
-      rw [dif_pos bottomFixed]
+      rw [dite_eq_left bottomFixed]
   have atoms : List.ofFn schedule.atomAt = [schedule.atomAt (Fin.cast one.symm (0 : Fin 1))] := by
     calc
       _ = List.ofFn (fun index : Fin 1 => schedule.atomAt (Fin.cast one.symm index)) :=

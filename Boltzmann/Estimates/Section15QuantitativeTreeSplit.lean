@@ -152,7 +152,7 @@ theorem mem_timeDomain (input : QualifiedSourceInput S family d epsilon)
   by_contra hnot
   apply hx.1
   unfold QualifiedSourceInput.originalPlusQ
-  rw [if_neg hnot, mul_zero]
+  rw [ite_eq_right hnot, mul_zero]
 
 /-- **On the support a parent is strictly later than its child.** -/
 theorem time_lt_of_parent (input : QualifiedSourceInput S family d epsilon)

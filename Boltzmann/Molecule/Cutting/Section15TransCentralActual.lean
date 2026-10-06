@@ -96,7 +96,7 @@ theorem Section15TransDnRun.actual_action_output_shapes
         have hfold : ops.foldl (fun S op => S \ op.atoms) st.remaining =
             (op :: ops).foldl (fun S op => S \ op.atoms) st.remaining := by
           simp only [List.foldl_cons, hop, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hop]
+        rw [toyCutMainActions, dite_eq_left hop]
         rw [result_cast_outputs hfold (congrArg M.ToyCutMainResult hfold.symm)]
         simpa [empty] using ih' data wf stateMap
       · have hop : op.atoms ≠ ∅ := fun h => empty (hatoms.symm.trans h)
@@ -119,7 +119,7 @@ theorem Section15TransDnRun.actual_action_output_shapes
           simp only [inner, href, List.dropLast_singleton, List.map_nil,
             MoleculeData.toyCutMacroExecution_nil]
           exact List.Forall₂.cons (by simpa only [actualC, hatoms] using localShape) List.Forall₂.nil
-        rw [toyCutMainActions, dif_neg hop]
+        rw [toyCutMainActions, dite_eq_right hop]
         simpa [empty, actualC, inner] using List.rel_append hlocal later
 
 /-- The exact replay selected by the implementation, not an alternative
@@ -155,11 +155,11 @@ theorem section15ActualOutputCount_eq_of_forall₂
   | @cons output entry outputs entries eq _ ih =>
       by_cases yes : Q entry
       · simp only [section15ActualOutputCount, List.filter_cons,
-          decide_eq_true (eq.mpr yes), decide_eq_true yes, if_true, List.length_cons]
+          decide_eq_true (eq.mpr yes), decide_eq_true yes, ite_true, List.length_cons]
         exact congrArg Nat.succ ih
       · have no : ¬ P output.incidence := fun h => yes (eq.mp h)
         simp only [section15ActualOutputCount, List.filter_cons,
-          decide_eq_false no, decide_eq_false yes, Bool.false_eq_true, if_false]
+          decide_eq_false no, decide_eq_false yes, Bool.false_eq_true, ite_false]
         exact ih
 
 /-- Filtering out control transitions leaves any nonempty source shape

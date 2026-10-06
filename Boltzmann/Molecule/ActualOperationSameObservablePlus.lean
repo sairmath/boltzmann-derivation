@@ -434,7 +434,7 @@ theorem cutting_sequence_le_sameOriginalQ {source : MoleculeData} (wf : source.W
     (Staged.cutStaged_cuttingBranch_noSplit s h)] at key
   simpa only [Staged.branchOriginalCell, Staged.cumulativeCell_cuttingBranch,
     CutStaged.finalCell_cuttingBranch, terminalCell, Set.univ_inter, Set.preimage_univ,
-    Set.mem_univ, Set.setOf_true, Set.indicator_univ, Staged.branchOriginalQ,
+    Set.mem_univ, Set.ofPred_true, Set.indicator_univ, Staged.branchOriginalQ,
     Function.comp_apply] using key
 
 

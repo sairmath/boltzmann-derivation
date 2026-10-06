@@ -316,7 +316,7 @@ theorem nearGain_of_external {data : MoleculeData} {wf : data.WellFormed} {tree 
           ((currentState tree d fixed x e).1 ((terminalData tree e).incidence.portEdge w)).1‖ ≤
             epsilon ^ (1 - initialLinkUpsilon d)} := by
       ext y
-      simp only [Set.mem_setOf_eq, nearExternal, stable y]
+      simp only [Set.mem_ofPred_eq, nearExternal, stable y]
     rw [equal]
     exact measurableSet_le ((measurable_position d current _).sub measurable_const).norm
       measurable_const

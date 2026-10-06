@@ -74,7 +74,7 @@ private theorem blockLeaf_free_splice
     (k : ℕ) (bound : k < (blocks free).length) :
     blockLeaf (CutTree.cut A free fixed) k (freeIndex_lt_parent N wf A free fixed k bound) =
       Sum.inl (blockLeaf free k bound) := by
-  simp only [blockLeaf, dif_pos bound]
+  simp only [blockLeaf, dite_eq_left bound]
 
 private theorem freeBlock_splice
     (N : MoleculeData) (wf : N.WellFormed) (A : Finset N.incidence.Atom)
@@ -462,7 +462,7 @@ private theorem staged_whole_free_tree
     refine ⟨.cut 0 bound A subset (castPhase graft phase), ?_⟩
     change OperationTree.cut 0 A (CutStaged.normalize (castPhase graft phase)) = _
     rw [normalize_castPhase, same]
-    exact (if_pos nonempty).symm
+    exact (ite_eq_left nonempty).symm
   · have empty : (Finset.univ : Finset N.incidence.Atom) = ∅ := not_ne_iff.mp nonempty
     have freeEmpty : (Finset.univ : Finset F.incidence.Atom) = ∅ := by
       apply Finset.eq_empty_iff_forall_notMem.mpr
@@ -485,7 +485,7 @@ private theorem staged_whole_free_tree
     obtain ⟨phase, same⟩ := staged_of_legal_tree
       (mapAtomOperations (outputAtomEmbedding N wf A true) operations) (.leaf N wf)
       initial Set.univ initialCorrespond mappedCertified mappedLegal
-    exact ⟨phase, same.trans (if_neg nonempty).symm⟩
+    exact ⟨phase, same.trans (ite_eq_right nonempty).symm⟩
 
 private theorem wholeFreeOperations_cases
     (N : MoleculeData) (wf : N.WellFormed) (A : Finset N.incidence.Atom)
@@ -522,18 +522,18 @@ private theorem wholeFreeOperations_decode
         refine ⟨decodeMapAtomBranch (outputAtomEmbedding N wf A true) tail,
           mapAtomOperations_cells (outputAtomEmbedding N wf A true) tail, ?_⟩
         change (0, A) :: OperationTree.P818.Branch.cutList tail = _
-        rw [mapAtomOperations_cuts, if_pos nonempty]
+        rw [mapAtomOperations_cuts, ite_eq_left nonempty]
         rfl
     have same : wholeFreeOperations N wf A operations = OperationTree.cut 0 A
-        (mapAtomOperations (outputAtomEmbedding N wf A true) operations) := if_pos nonempty
+        (mapAtomOperations (outputAtomEmbedding N wf A true) operations) := ite_eq_left nonempty
     exact same.symm ▸ explicit
   · have explicit : property (mapAtomOperations (outputAtomEmbedding N wf A true) operations) := by
       intro branch
       refine ⟨decodeMapAtomBranch (outputAtomEmbedding N wf A true) branch,
         mapAtomOperations_cells (outputAtomEmbedding N wf A true) branch, ?_⟩
-      rw [mapAtomOperations_cuts, if_neg nonempty, List.nil_append]
+      rw [mapAtomOperations_cuts, ite_eq_right nonempty, List.nil_append]
     have same : wholeFreeOperations N wf A operations =
-        mapAtomOperations (outputAtomEmbedding N wf A true) operations := if_neg nonempty
+        mapAtomOperations (outputAtomEmbedding N wf A true) operations := ite_eq_right nonempty
     exact same.symm ▸ explicit
 
 private def castOperationBranch {M : RawIncidence} {V : Type}
@@ -911,8 +911,8 @@ theorem actual_leaf_free_refinement_transport
     · rw [pullbackOperations_cuts readAll native] at cuts
       have joined := (castOperationBranch_cuts same branch).trans cuts
       by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-      · simpa only [program, tally, profiled, next, profileOperations, if_pos nonempty] using joined
-      · simpa only [program, tally, profiled, next, profileOperations, if_neg nonempty] using joined
+      · simpa only [program, tally, profiled, next, profileOperations, ite_eq_left nonempty] using joined
+      · simpa only [program, tally, profiled, next, profileOperations, ite_eq_right nonempty] using joined
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

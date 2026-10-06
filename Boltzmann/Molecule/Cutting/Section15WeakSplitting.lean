@@ -81,7 +81,7 @@ theorem section15WeakCell_measurableSet (orientation : M.BondOrientationWellForm
   have cell : M.section15WeakCell orientation d epsilon profile =
       ⋂ test, {z | M.section15WeakProfile orientation d epsilon z test = profile test} := by
     ext z
-    simp only [section15WeakCell, Set.mem_setOf_eq, Set.mem_iInter, funext_iff]
+    simp only [section15WeakCell, Set.mem_ofPred_eq, Set.mem_iInter, funext_iff]
   rw [cell]
   apply MeasurableSet.iInter
   intro test

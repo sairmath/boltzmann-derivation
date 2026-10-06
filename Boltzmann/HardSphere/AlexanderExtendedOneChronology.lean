@@ -50,7 +50,7 @@ theorem isClosed_extendedOtherEnabledContactLocus {d N : ℕ}
   · simp only [other, not_false_eq_true, and_true]
     exact (isClosed_setOf_activeContact ε k l).inter
       (isClosed_le (continuous_contactNormalVelocityScalar k l) continuous_const)
-  · simp only [other, and_false, Set.setOf_false]
+  · simp only [other, and_false, Set.ofPred_false]
     exact isClosed_empty
 
 /-- The full geometric E one-collision window. Other-pair overlaps and

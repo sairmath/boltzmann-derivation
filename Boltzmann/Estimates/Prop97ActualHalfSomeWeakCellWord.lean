@@ -190,7 +190,7 @@ private theorem uniform_atom_count {M : RawIncidence} {d : ℕ}
       step n ∈ T.steps ∧ (step n).2 = {n} ∧
         ∀ i, T.steps[i]? = some (step n) → ctx.IsGood ((q1217TallyComponents T).take i)
           ((CutComponent.remainderOf M (step n).1).piece (step n).2) := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness n member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness n member)
   have injective : Set.InjOn step (atoms : Set M.Atom) := by
     intro a ha b hb equal
     exact Finset.singleton_inj.mp ((facts a ha).2.1.symm.trans
@@ -273,7 +273,7 @@ private theorem uniform_pair_count {M : RawIncidence} {d : ℕ}
         (step pair).2 = {b} ∧ a ∉ (step pair).1 ∧
         M.pieceDegree (step pair).1 {b} b = 3 ∧
         M.CutPrecedes (q1217StepsCutTree M T.steps) {a} {b} := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness pair member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness pair member)
   have injective : Set.InjOn step (pairs : Set (Finset M.Atom)) := by
     intro pair member other inOther equal
     obtain ⟨_, a, b, pairEq, weak, single, removed, degree, _⟩ := facts pair member

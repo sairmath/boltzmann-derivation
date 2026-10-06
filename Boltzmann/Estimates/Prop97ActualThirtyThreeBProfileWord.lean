@@ -210,7 +210,7 @@ private theorem sameOriginal_envelope_measurable (data : MoleculeData) (wf : dat
   have contacts : MeasurableSet {state : Definition94Variables d data.incidence |
       ∀ atom, state ∈
         (wf.definition73AtomBranchPresentationFamily atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (wf.definition73AtomBranchPresentationFamily atom).measurableSet_definition73RegularContactStateSet epsilon
   exact contacts.inter
@@ -587,25 +587,25 @@ private theorem profileCellSplit_certified {M : RawIncidence} (d : ℕ)
   refine ⟨?_, ?_, fun _ => True.intro⟩
   · intro state
     by_cases inside : state ∈ cell
-    · refine ⟨0, by simpa only [if_true] using inside, ?_⟩
+    · refine ⟨0, by simpa only [ite_true] using inside, ?_⟩
       intro side member
       by_contra different
-      have absent : state ∉ cell := by simpa only [if_neg different, Set.mem_compl_iff] using member
+      have absent : state ∉ cell := by simpa only [ite_eq_right different, Set.mem_compl_iff] using member
       exact absent inside
     · refine ⟨1, by simpa using inside, ?_⟩
       intro side member
       have different : side ≠ 0 := by
         intro equal
         rw [equal] at member
-        exact inside (by simpa only [if_true] using member)
+        exact inside (by simpa only [ite_true] using member)
       apply Fin.ext
       have bound := side.isLt
       have nonzero : side.val ≠ 0 := fun equal => different (Fin.ext equal)
       omega
   · intro side
     by_cases equal : side = 0
-    · simpa only [if_pos equal] using measurable
-    · simpa only [if_neg equal] using measurable.compl
+    · simpa only [ite_eq_left equal] using measurable
+    · simpa only [ite_eq_right equal] using measurable.compl
 
 def actualNonweakProfileCellWord {M N : LabeledMolecule} (gain : InitialGainSet M.data) (d : ℕ)
     (trace : ODeletionPrefix M.data N.data)
@@ -625,8 +625,8 @@ def actualNonweakProfileCellWord {M N : LabeledMolecule} (gain : InitialGainSet 
     | split side rest =>
       cases rest
       by_cases equal : side = 0
-      · simpa only [if_pos equal] using CutStaged.splitCertified_normalize phase
-      · simp only [if_neg equal, SplitCertified]
+      · simpa only [ite_eq_left equal] using CutStaged.splitCertified_normalize phase
+      · simp only [ite_eq_right equal, SplitCertified]
 
 private theorem profileCellWord_legal {M N : LabeledMolecule} (gain : InitialGainSet M.data) (d : ℕ)
     (trace : ODeletionPrefix M.data N.data)

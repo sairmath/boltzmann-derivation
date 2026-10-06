@@ -118,9 +118,9 @@ theorem Section15OneBondGrowth.cutPhase_piece_shapes_of_state
         · right
           have allPairs := (Section15OneBondGrowth.cons fresh bond attached unique trans tail).cutPhase_pair_shapes
             path acyclic allC full top bottom noTwo w outside weakState
-          exact allPairs (S, op) List.mem_cons_self ⟨n, by simp only [op, section15GrowthCutAction, if_pos pair]⟩
+          exact allPairs (S, op) List.mem_cons_self ⟨n, by simp only [op, section15GrowthCutAction, ite_eq_left pair]⟩
         · left
-          simpa only [op, section15GrowthCutAction, if_neg pair, ToyMainAction.atoms] using
+          simpa only [op, section15GrowthCutAction, ite_eq_right pair, ToyMainAction.atoms] using
             M.pieceIsThree_of_degreeIn_eq_three path (M.isRegular_of_isCMolecule allC) nThree
       have nextState : M.Section15GrowthCutElementaryState m B (insert n C) (S \ op.atoms) := by
         rcases state with first | ⟨second, remote⟩
@@ -129,14 +129,14 @@ theorem Section15OneBondGrowth.cutPhase_piece_shapes_of_state
             refine ⟨?_, M.section15GrowthCut_partner_no_other_base_neighbor path acyclic allC full
               top bottom w inBase outside nB fresh pair.2.1 (first ▸ pair.2.2)⟩
             dsimp [op, section15GrowthCutAction]
-            rw [if_pos pair, first]
+            rw [ite_eq_left pair, first]
             ext q
             simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
               true_and, Finset.mem_insert, Finset.mem_singleton]
             tauto
           · left
             dsimp [op, section15GrowthCutAction]
-            rw [if_neg pair, first]
+            rw [ite_eq_right pair, first]
             ext q
             simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
               true_and, Finset.mem_insert, Finset.mem_singleton]
@@ -147,7 +147,7 @@ theorem Section15OneBondGrowth.cutPhase_piece_shapes_of_state
           right
           refine ⟨?_, ?_⟩
           · dsimp [op, section15GrowthCutAction]
-            rw [if_neg noPair, second]
+            rw [ite_eq_right noPair, second]
             ext q
             simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
               true_and, Finset.mem_insert, Finset.mem_singleton]

@@ -149,7 +149,7 @@ theorem section15MaintrDnCoreStep_actual_weak_goodThirtyThreeB
       inside disjoint
     have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ (M.section15UnreverseAction op)
       inside disjoint
-    rw [if_neg nonempty] at paired shapes
+    rw [ite_eq_right nonempty] at paired shapes
     rw [← forgotten] at shapes
     have shapePairs := List.forall₂_map_left_iff.mp shapes
     apply paired_good paired (shapePairs.imp (fun _ _ h => h.2.2))

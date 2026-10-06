@@ -41,8 +41,8 @@ private def nativeChart {first second : MoleculeData}
     (iso : MoleculeDataIso first second) (d : ℕ) :
     Configuration d second.incidence.lineCount ≃ᵐ Configuration d first.incidence.lineCount where
   toEquiv := iso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-  measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
+  measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+  measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
 
 private theorem nativeChart_preserving {first second : MoleculeData}
     (iso : MoleculeDataIso first second) (d : ℕ) : MeasurePreserving (nativeChart iso d) := by
@@ -289,7 +289,7 @@ private theorem representative_integrable
   by_cases supported : (singleAllMarked M).molecule.1.data.IsFull ∧
       (singleAllMarked M).molecule.1.data.incidence.linkCount = 0
   · unfold actualMarkedRepresentativeOrbitScalar
-    simp only [dif_pos supported]
+    simp only [dite_eq_left supported]
     apply Integrable.div_const
     apply integrable_finsetSum
     intro permutation _
@@ -298,7 +298,7 @@ private theorem representative_integrable
         (singleAllMarked_qualified M) two supported permutation)
       (orbit_complete M permutation) hd positive tau f0 finite fA factorL1
   · unfold actualMarkedRepresentativeOrbitScalar
-    simp only [dif_neg supported]
+    simp only [dite_eq_right supported]
     exact integrable_zero _ _ _
 
 /-- Input factor L1 yields the original actual T-class scalar L1 through

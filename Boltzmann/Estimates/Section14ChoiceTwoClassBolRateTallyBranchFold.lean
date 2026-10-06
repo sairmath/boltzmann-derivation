@@ -140,10 +140,10 @@ theorem tallyBranchInd_causal (fixed : Definition73FixedPhaseConfiguration d dat
   split_ifs with near
   · rw [tallyGainTerminal_of_near wf noEmpty fixedTop regular pkg leaves nearS branch i near] at later
     have same := tallyNearPred_causal wf noEmpty fixedTop regular pkg leaves nearS hd he i fixed x t y later
-    simp only [Set.indicator, Set.mem_setOf_eq, same, Pi.one_apply]
+    simp only [Set.indicator, Set.mem_ofPred_eq, same, Pi.one_apply]
   · rw [tallyGainTerminal_of_far wf noEmpty fixedTop regular pkg leaves nearS branch i near] at later
     have same := tallyFarPred_causal wf noEmpty fixedTop regular pkg leaves farS hd he i fixed x t y later.le
-    simp only [Set.indicator, Set.mem_setOf_eq, same, Pi.one_apply]
+    simp only [Set.indicator, Set.mem_ofPred_eq, same, Pi.one_apply]
 
 /-- The gain indicators are measurable in the replacement of their gain
 terminal. -/
@@ -157,7 +157,7 @@ theorem tallyBranchInd_measurable (fixed : Definition73FixedPhaseConfiguration d
   · have gain := tallyGainTerminal_of_near wf noEmpty fixedTop regular pkg leaves nearS branch i near
     have measurableSet := tallyNearPred_measurable wf noEmpty fixedTop regular pkg leaves nearS hd he i fixed x
     unfold tallyBranchInd
-    simp only [if_pos near]
+    simp only [ite_eq_left near]
     rw [gain]
     have equal : (fun y : Definition73AllEdgeRealAssociatedVariables d (terminalData (Tr) (terminalOfOriginalAtom (Tr)
           (tallyNearCreator wf noEmpty fixedTop regular pkg nearS i))).incidence =>
@@ -169,7 +169,7 @@ theorem tallyBranchInd_measurable (fixed : Definition73FixedPhaseConfiguration d
             (tallyNearCreator wf noEmpty fixedTop regular pkg nearS i)) y)}).indicator
           (fun _ => (1 : ℝ≥0∞)) := by
       funext y
-      simp only [Set.indicator, Set.mem_setOf_eq, Pi.one_apply]
+      simp only [Set.indicator, Set.mem_ofPred_eq, Pi.one_apply]
     rw [equal]
     exact measurable_const.indicator measurableSet
   · have constant (y : Definition73AllEdgeRealAssociatedVariables d
@@ -178,11 +178,11 @@ theorem tallyBranchInd_measurable (fixed : Definition73FixedPhaseConfiguration d
           (update (Tr) d x (tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i) y) =
         tallyBranchInd wf noEmpty fixedTop regular pkg leaves nearS farS branch hd he fixed i x := by
       unfold tallyBranchInd
-      simp only [if_neg near]
+      simp only [ite_eq_right near]
       have same := tallyFarPred_causal wf noEmpty fixedTop regular pkg leaves farS hd he i fixed x
         (tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i) y
         (by rw [tallyGainTerminal_of_far wf noEmpty fixedTop regular pkg leaves nearS branch i near])
-      simp only [Set.indicator, Set.mem_setOf_eq, same, Pi.one_apply]
+      simp only [Set.indicator, Set.mem_ofPred_eq, same, Pi.one_apply]
     simp_rw [constant]
     exact measurable_const
 
@@ -216,7 +216,7 @@ theorem tallyBranch_singleGain (tau : PositiveLayerWidth) (smallLog : epsilon < 
         ({x' | tallyNearPred wf noEmpty fixedTop regular pkg leaves nearS hd he i fixed x'} :
           Set (Inputs (Tr) d)).indicator 1 x' := by
     unfold tallyBranchInd
-    rw [if_pos near]
+    rw [ite_eq_left near]
   simp_rw [indicator]
   generalize tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i = t at gain ⊢
   subst gain
@@ -263,7 +263,7 @@ theorem tallyBranch_pairGain (tau : PositiveLayerWidth) {T : ℝ}
         ({x' | tallyFarPred wf noEmpty fixedTop regular pkg leaves farS hd he k fixed x'} :
           Set (Inputs (Tr) d)).indicator 1 x' := by
     unfold tallyBranchInd
-    rw [if_neg farK]
+    rw [ite_eq_right farK]
   by_cases far : tallyFarPred wf noEmpty fixedTop regular pkg leaves farS hd he k fixed x
   · have one (y : Definition73AllEdgeRealAssociatedVariables d
         (terminalData (Tr) (tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch k)).incidence) :
@@ -272,7 +272,7 @@ theorem tallyBranch_pairGain (tau : PositiveLayerWidth) {T : ℝ}
       rw [indicator]
       have stays := tallyFarPred_causal wf noEmpty fixedTop regular pkg leaves farS hd he k fixed x
         (tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch k) y (by rw [gain])
-      simp only [Set.indicator, Set.mem_setOf_eq, stays.mpr far, if_true, Pi.one_apply]
+      simp only [Set.indicator, Set.mem_ofPred_eq, stays.mpr far, ite_true, Pi.one_apply]
     simp_rw [one, mul_one]
     generalize tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch k = t at gain ⊢
     subst gain secondK
@@ -285,8 +285,8 @@ theorem tallyBranch_pairGain (tau : PositiveLayerWidth) {T : ℝ}
       rw [indicator]
       have stays := tallyFarPred_causal wf noEmpty fixedTop regular pkg leaves farS hd he k fixed x
         (tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch k) y (by rw [gain])
-      simp only [Set.indicator, Set.mem_setOf_eq]
-      rw [if_neg (fun holds => far (stays.mp holds))]
+      simp only [Set.indicator, Set.mem_ofPred_eq]
+      rw [ite_eq_right (fun holds => far (stays.mp holds))]
     simp_rw [zero, mul_zero, zero_mul, lintegral_zero, mul_zero]
     exact bot_le
 
@@ -304,11 +304,11 @@ theorem tallyBranchInd_one (family : data.incidence.Definition73AtomBranchPresen
   · rw [near] at side
     have holds := tallyNearPred_support wf noEmpty fixedTop regular pkg leaves nearS hd he i fixed x family contact
       side
-    simp only [Set.indicator, Set.mem_setOf_eq, holds, if_true, Pi.one_apply]
+    simp only [Set.indicator, Set.mem_ofPred_eq, holds, ite_true, Pi.one_apply]
   · rw [Fin.eq_one_of_ne_zero _ near] at side
     have far := tallyFarPorts_far wf noEmpty fixedTop regular pkg leaves i _ region.1 side
     have holds := tallyFarPred_support wf noEmpty fixedTop regular pkg leaves farS hd he i fixed x family contact far
-    simp only [Set.indicator, Set.mem_setOf_eq, holds, if_true, Pi.one_apply]
+    simp only [Set.indicator, Set.mem_ofPred_eq, holds, ite_true, Pi.one_apply]
 
 /-- **The reverse integration of a branch of a tally spine** (`generic_branch_le`
 with the tally leaves, the near gains at the single blocks and the far gains at

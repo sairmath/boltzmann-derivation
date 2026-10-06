@@ -50,7 +50,7 @@ theorem gaussian_le_tsum_dyadicCutoff
   change ENNReal.ofReal (Real.exp (-(gamma / 2) * r ^ 2)) ≤ ∑' n, term n
   by_cases low : r ≤ 1
   · have zeroMember : r ∈ {x : ℝ | x ≤ (2 : ℝ) ^ (0 : ℕ)} := by
-      simpa only [Set.mem_setOf_eq, pow_zero] using low
+      simpa only [Set.mem_ofPred_eq, pow_zero] using low
     have oneMember : r ∈ {x : ℝ | x ≤ (2 : ℝ) ^ (1 : ℕ)} := by
       change r ≤ (2 : ℝ) ^ (1 : ℕ)
       norm_num only [pow_one]
@@ -120,7 +120,7 @@ theorem allEndGaussian_le_prod_dyadicCutoff
     Finset.sum_coe_sort M.endEdges (fun edge : M.Edge => ‖velocity edge‖ ^ 2)
   rw [← endSum, Finset.mul_sum, Real.exp_sum,
     ENNReal.ofReal_prod_of_nonneg (fun _ _ => Real.exp_nonneg _)]
-  apply Finset.prod_le_prod'
+  apply Finset.prod_le_prod
   intro edge _member
   exact gaussian_le_tsum_dyadicCutoff positive small (norm_nonneg (velocity edge.val))
 

@@ -103,10 +103,10 @@ private theorem possibleOverlapWeight_eq_indicator (initial : Definition51FullCo
       possibleOverlapNoninteractionFactor base hd positive Lambda Gamma tau.1 overlap initial =
         if ¬ PossibleOverlapInteraction base hd positive Lambda Gamma tau.1 overlap initial then (1 : ℝ) else 0 := by
     by_cases active : PossibleOverlapInteraction base hd positive Lambda Gamma tau.1 overlap initial
-    · simp only [possibleOverlapNoninteractionFactor, definition57PropositionIndicator, if_pos active,
-        if_neg (not_not_intro active), sub_self]
-    · simp only [possibleOverlapNoninteractionFactor, definition57PropositionIndicator, if_neg active,
-        if_pos active, sub_zero]
+    · simp only [possibleOverlapNoninteractionFactor, definition57PropositionIndicator, ite_eq_left active,
+        ite_eq_right (not_not_intro active), sub_self]
+    · simp only [possibleOverlapNoninteractionFactor, definition57PropositionIndicator, ite_eq_right active,
+        ite_eq_left active, sub_zero]
   unfold actualPossibleOverlapWeight actualCanonicalComponentIndicatorProduct
   simp only [definition510PossibleOverlapSet, factor,
     definition55_finiteIndicatorProduct_eq_indicator_forall]
@@ -115,10 +115,10 @@ private theorem possibleOverlapWeight_eq_indicator (initial : Definition51FullCo
         ((definition55CanonicalIndexedComponentFamily base).component index) initial
   · by_cases overlaps : ∀ overlap : Definition510PossibleOverlap base,
         ¬ PossibleOverlapInteraction base hd positive Lambda Gamma tau.1 overlap initial
-    · rw [if_pos components, if_pos overlaps, if_pos ⟨components, overlaps⟩, one_mul]
-    · rw [if_pos components, if_neg overlaps, if_neg (fun both => overlaps both.2), one_mul]
-  · rw [if_neg components, zero_mul]
-    rw [if_neg (fun both => components both.1)]
+    · rw [ite_eq_left components, ite_eq_left overlaps, ite_eq_left ⟨components, overlaps⟩, one_mul]
+    · rw [ite_eq_left components, ite_eq_right overlaps, ite_eq_right (fun both => overlaps both.2), one_mul]
+  · rw [ite_eq_right components, zero_mul]
+    rw [ite_eq_right (fun both => components both.1)]
 
 /-- The COMPLETE original (5.6) edge weight is the SAME original E-product
 used by the existing Penrose theorem, including component support and all
@@ -135,8 +135,8 @@ theorem ae_actualComponentEdgeWeight_eq_possibleOverlapWeight :
   rw [weight, possibleOverlapWeight_eq_indicator]
   by_cases supported : orderedComponentConditions hd positive Lambda Gamma
       (definition55CanonicalIndexedComponentFamily base) tau.1 initial
-  · rw [if_pos supported, if_pos (equivalent.mp supported)]
-  · rw [if_neg supported, if_neg (mt equivalent.mpr supported)]
+  · rw [ite_eq_left supported, ite_eq_left (equivalent.mp supported)]
+  · rw [ite_eq_right supported, ite_eq_right (mt equivalent.mpr supported)]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

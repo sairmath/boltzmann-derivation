@@ -165,7 +165,7 @@ private theorem boundaryPaperRow_eq {d : ℕ} (p : Proposition325Parameters)
         (Quotient.out cls).1.data.incidence.recollisionNumber
           (Quotient.out cls).1.wellFormed.bondOrientation Finset.univ = 0 ∧
         (Quotient.out cls).1.data.incidence.lineCount < p.Lambda current.1 at readback
-      simp only [boundaryPaperRow, dif_pos supported, dif_pos hasAtom, leadingPaperRow]
+      simp only [boundaryPaperRow, dite_eq_left supported, dite_eq_left hasAtom, leadingPaperRow]
       rw [propext readback]
       simp only [supported.1, supported.2, hasAtom, true_and]
       split_ifs <;> rfl
@@ -177,7 +177,7 @@ private theorem boundaryPaperRow_eq {d : ℕ} (p : Proposition325Parameters)
           (Quotient.out cls).1.wellFormed.bondOrientation Finset.univ = 0 ∧
         (Quotient.out cls).1.data.incidence.lineCount < p.Lambda current.1) :=
       fun active => supported ⟨active.1, active.2.1⟩
-    simp only [boundaryPaperRow, dif_neg supported, leadingPaperRow, if_neg noLeading]
+    simp only [boundaryPaperRow, dite_eq_right supported, leadingPaperRow, ite_eq_right noLeading]
 
 private theorem paper_add_free_eq_finite {d : ℕ} (p : Proposition325Parameters)
     (current : PositiveCumulantLayerIndex p.L) (two : 2 ≤ p.Lambda current.1) (hd : 2 ≤ d)

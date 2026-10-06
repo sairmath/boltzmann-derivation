@@ -89,7 +89,7 @@ theorem definition73PhasePath_recorded_transition
               (rest.atom_mem_atoms_of_mem_transitions member))
         have hrest := ih member
         refine ⟨?_, ?_⟩
-        · simpa only [definition73PhasePath, if_neg (not_le_of_gt hbefore)] using hrest.1
+        · simpa only [definition73PhasePath, ite_eq_right (not_le_of_gt hbefore)] using hrest.1
         · have hsame :
               (LineTraversal.step serial parentVia rest).definition73PhasePath phases times
                 =ᶠ[𝓝[>] (times atom)] rest.definition73PhasePath phases times := by
@@ -97,7 +97,7 @@ theorem definition73PhasePath_recorded_transition
               (Ioi_mem_nhds hbefore)]
               with query hquery
             change times child < query at hquery
-            simp only [definition73PhasePath, if_neg (not_le_of_gt hquery)]
+            simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hquery)]
           exact hsame.trans hrest.2
 
 /-- An original serial pair at any listed atom reads the path once its

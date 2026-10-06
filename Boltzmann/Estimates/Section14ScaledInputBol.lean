@@ -183,12 +183,12 @@ theorem section14_originalTree_inputProduct_scaled_bol_bound
       ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index / Real.sqrt gamma := by
     have velocities : ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index / Real.sqrt gamma := by
       by_contra outside
-      exact nonzero (if_neg outside)
+      exact nonzero (ite_eq_right outside)
     have qNonzero : Q state ≠ 0 := by
       intro zero
       apply nonzero
       dsimp only [cutoff, raised]
-      rw [if_pos velocities, zero, mul_zero]
+      rw [ite_eq_left velocities, zero, mul_zero]
     exact ⟨wholeDomain state qNonzero, velocities⟩
   let density : (State → ℝ≥0∞) → PhasePoint d → ℝ≥0∞ :=
     M.section14OriginalTreeRetainedDensity uniqueRoot connected hasAtom schedule presentations epsilon query
@@ -215,7 +215,7 @@ theorem section14_originalTree_inputProduct_scaled_bol_bound
       (2 * previous) adjustedRange query inputs inputFinite (cutoff index) (cutoffInput index) (by positivity) (cutoffSupport index)
     rw [outputWeight] at actual
     refine actual.trans ?_
-    have product := Finset.prod_le_prod' (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => inputNorm edge)
+    have product := Finset.prod_le_prod (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => inputNorm edge)
     have integralConstant := uniform_tail_integral_coefficient (d := d) (n := M.data.incidence.atomCount) betaPositive lower timeNonnegative tau
     exact mul_le_mul_right (mul_le_mul' product integralConstant) (count index)
   calc

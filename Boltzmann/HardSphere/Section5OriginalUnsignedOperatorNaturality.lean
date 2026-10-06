@@ -63,21 +63,21 @@ theorem ae_raw_fibers_of_supported_null_images
     · by_cases supported : initial ∈ firstSupport
       · have secondSupported := agrees.1.mp supported
         have same := agrees.2 supported
-        simp only [indicator_apply, mem_setOf_eq, if_pos supported, if_pos secondSupported, same]
+        simp only [indicator_apply, mem_ofPred_eq, ite_eq_left supported, ite_eq_left secondSupported, same]
       · have secondUnsupported := mt agrees.1.mpr supported
-        simp only [indicator_apply, mem_setOf_eq, if_neg supported, if_neg secondUnsupported, ite_self]
+        simp only [indicator_apply, mem_ofPred_eq, ite_eq_right supported, ite_eq_right secondUnsupported, ite_self]
     · have firstZero : {initial | first initial = output}.indicator (firstSupport.indicator density) initial = 0 := by
         by_cases supported : initial ∈ firstSupport
         · have absent : first initial ≠ output := fun equal =>
             avoidsFirst ⟨initial, ⟨agrees, supported⟩, equal⟩
-          simp only [indicator_apply, mem_setOf_eq, if_neg absent]
-        · simp only [indicator_apply, mem_setOf_eq, if_neg supported, ite_self]
+          simp only [indicator_apply, mem_ofPred_eq, ite_eq_right absent]
+        · simp only [indicator_apply, mem_ofPred_eq, ite_eq_right supported, ite_self]
       have secondZero : {initial | second initial = output}.indicator (secondSupport.indicator density) initial = 0 := by
         by_cases supported : initial ∈ secondSupport
         · have absent : second initial ≠ output := fun equal =>
             avoidsSecond ⟨initial, ⟨agrees, supported⟩, equal⟩
-          simp only [indicator_apply, mem_setOf_eq, if_neg absent]
-        · simp only [indicator_apply, mem_setOf_eq, if_neg supported, ite_self]
+          simp only [indicator_apply, mem_ofPred_eq, ite_eq_right absent]
+        · simp only [indicator_apply, mem_ofPred_eq, ite_eq_right supported, ite_self]
       rw [firstZero, secondZero]
   have firstSummable (density : X → ℝ) :
       Summable (fun initial : {initial // first initial = output} => firstSupport.indicator density initial.1) := by
@@ -90,8 +90,8 @@ theorem ae_raw_fibers_of_supported_null_images
     by_cases atOutput : first initial = output
     · by_cases supported : initial ∈ firstSupport
       · exact ⟨atOutput, supported⟩
-      · exact False.elim (nonzero (by simp only [indicator_apply, mem_setOf_eq, if_pos atOutput, if_neg supported]))
-    · exact False.elim (nonzero (by simp only [indicator_apply, mem_setOf_eq, if_neg atOutput]))
+      · exact False.elim (nonzero (by simp only [indicator_apply, mem_ofPred_eq, ite_eq_left atOutput, ite_eq_right supported]))
+    · exact False.elim (nonzero (by simp only [indicator_apply, mem_ofPred_eq, ite_eq_right atOutput]))
   have secondSummable (density : X → ℝ) :
       Summable (fun initial : {initial // second initial = output} => secondSupport.indicator density initial.1) := by
     have total : Summable ({initial | first initial = output}.indicator (firstSupport.indicator density)) :=

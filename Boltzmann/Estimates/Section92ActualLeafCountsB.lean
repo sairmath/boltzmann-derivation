@@ -256,27 +256,27 @@ private theorem threeNodeB_count (R : FreeRemainder T) (B : BlockB T.incidence)
     (image : ∀ y, y ∈ B.atoms ∪ rest ↔ y ∈ Set.range R.atom) :
     PeelCountB (threeNodeB R B rest v disjoint image) (if B.select = true then 1 else 0) := by
   cases hsel : B.select
-  · simp only [Bool.false_eq_true, if_false]
+  · simp only [Bool.false_eq_true, ite_false]
     unfold threeNodeB
     dsimp only
     split_ifs with hC
     · unfold threeCNodeB
-      simp only [hsel, Bool.false_eq_true, if_false]
+      simp only [hsel, Bool.false_eq_true, ite_false]
       exact peelCountB_ofKept _ _
     · unfold threeONodeB
       dsimp only
-      simp only [hsel, Bool.false_eq_true, if_false]
+      simp only [hsel, Bool.false_eq_true, ite_false]
       exact peelCountB_ofKept _ _
-  · simp only [if_true]
+  · simp only [ite_true]
     unfold threeNodeB
     dsimp only
     split_ifs with hC
     · unfold threeCNodeB
-      simp only [hsel, if_true]
+      simp only [hsel, ite_true]
       exact fun _ _ => rfl
     · unfold threeONodeB
       dsimp only
-      simp only [hsel, if_true]
+      simp only [hsel, ite_true]
       exact fun _ _ => rfl
 
 /-- **The selected leaves of one peel node**: a selected `{3}` block is peeled by a selected
@@ -295,7 +295,7 @@ theorem peelNodeB_selectedCount (twf : T.WellFormed) (treg : T.incidence.IsRegul
     intro tag htag
     cases tag with
     | two =>
-        rw [if_neg (fun h => TagB.noConfusion h.2)]
+        rw [ite_eq_right (fun h => TagB.noConfusion h.2)]
         exact twoNodeB_count twf R B rest _ disjoint image
     | three =>
         have hH : (if B.select = true ∧ TagB.three = TagB.three then 1 else 0) =
@@ -304,10 +304,10 @@ theorem peelNodeB_selectedCount (twf : T.WellFormed) (treg : T.incidence.IsRegul
         rw [hH]
         exact threeNodeB_count R B rest _ disjoint image
     | isolated =>
-        rw [if_neg (fun h => TagB.noConfusion h.2)]
+        rw [ite_eq_right (fun h => TagB.noConfusion h.2)]
         exact peelCountB_ofKept _ _
     | thirtyThreeB =>
-        rw [if_neg (fun h => TagB.noConfusion h.2)]
+        rw [ite_eq_right (fun h => TagB.noConfusion h.2)]
         exact fun _ _ => rfl
   exact key B.tag rfl
 
@@ -361,7 +361,7 @@ private theorem length_refineComponentB_le (select : Bool) (k : ℕ) (X : M.CutC
 private theorem length_refineComponentB_three (select : Bool) (k : ℕ) {X : M.CutComponent}
     (three : X.IsThree) : (refineComponentB select k X).length = 1 := by
   unfold refineComponentB
-  rw [if_neg (not_two_of_three three), if_pos three]
+  rw [ite_eq_right (not_two_of_three three), ite_eq_left three]
   rfl
 
 /-- One block per selected (`{3}`) component and at most two per other component: the `{33B}`
@@ -379,9 +379,9 @@ private theorem length_refinePlanFromB_add_le (select : ℕ → Bool) :
           (if select (i + 0) = true then 1 else 0) ≤ 2 := by
         rw [Nat.add_zero]
         by_cases flag : select i = true
-        · rw [if_pos flag,
+        · rw [ite_eq_left flag,
             length_refineComponentB_three _ _ (three 0 X rfl (by simpa using flag))]
-        · rw [if_neg flag]
+        · rw [ite_eq_right flag]
           exact length_refineComponentB_le _ _ X
       have tail := length_refinePlanFromB_add_le select (i + 1) rest (by
         intro j Y hY flagged
@@ -401,13 +401,13 @@ private theorem selectedThreeCount_refineComponentB (b : Bool) (k : ℕ) (X : M.
     selectedThreeCountB (refineComponentB b k X) = if b = true then 1 else 0 := by
   cases b with
   | false =>
-      rw [if_neg Bool.false_ne_true]
+      rw [ite_eq_right Bool.false_ne_true]
       unfold refineComponentB
       split_ifs <;> simp [selectedThreeCountB]
   | true =>
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       unfold refineComponentB
-      rw [if_neg (not_two_of_three (three rfl)), if_pos (three rfl)]
+      rw [ite_eq_right (not_two_of_three (three rfl)), ite_eq_left (three rfl)]
       simp [selectedThreeCountB]
 
 /-- One selected `{3}` block per flagged component, provided only `{3}` components are

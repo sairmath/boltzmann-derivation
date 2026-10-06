@@ -156,7 +156,7 @@ theorem ledgerAssignmentB_terminalFactor_le_matched (output : PerLeafCore consta
   change ∏ l ∈ matchedLinksB output leaf ∪ firstFourLinksB output leaf select,
       linkFactorB output leaf l original ≤ _
   rw [← Finset.prod_sdiff (Finset.subset_union_left (s₂ := firstFourLinksB output leaf select))]
-  exact mul_le_of_le_one_left' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_left' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 /-- The terminal factor of the ledger assignment is at most the product of the
@@ -180,7 +180,7 @@ theorem ledgerAssignmentB_terminalFactor_le_link (output : PerLeafCore constants
     · exact Finset.mem_union_left _ matched
   rw [← Finset.prod_sdiff subset, Finset.prod_insert notMatched, mul_comm
     (linkFactorB output leaf l₀ original)]
-  exact mul_le_of_le_one_left' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_left' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 /-- **The matched links are at most the empty ends**: each is the matched link
@@ -211,7 +211,7 @@ theorem card_matchedLinksB_le (output : PerLeafCore constants input) (leaf : Lea
   refine Finset.card_le_card_of_injOn f ?_ ?_
   · intro l _
     obtain ⟨-, empty, -⟩ := fSpec l
-    simp only [Finset.coe_filter, Set.mem_setOf_eq]
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq]
     exact ⟨by simp [RawIncidence.edgeFinset], empty⟩
   · intro l _ l' _ same
     obtain ⟨hb, -, matched⟩ := fSpec l

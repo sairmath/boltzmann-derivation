@@ -564,7 +564,7 @@ private theorem ambient_product_norm_summable
         data i family sources z definition511Class k
   · intro definition511Class n unsupported
     unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-    rw [dif_neg unsupported]
+    rw [dite_eq_right unsupported]
 
 /-- The original actual ambient source series is genuinely summable.  Its
 proof uses only the shifted product-norm field and the actual-only fixed-tail
@@ -630,7 +630,7 @@ theorem eq_classFirstShifted
             data i family sources z definition511Class k
       · intro definition511Class n unsupported
         unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-        rw [dif_neg unsupported]
+        rw [dite_eq_right unsupported]
 
 end Definition538PhysicalPaperRootActualErrorClassFirstBoundary
 

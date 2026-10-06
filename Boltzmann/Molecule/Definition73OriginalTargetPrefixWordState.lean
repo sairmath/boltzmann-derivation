@@ -246,7 +246,7 @@ theorem definition73OriginalTargetPrefixWordState_regular
     (physicalCollisionWordRawIncidence_isCMolecule Word atom).trans
       (hC ((AtomEquiv) atom).1).symm
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, incoming, outgoing, kind,
+    Set.mem_ofPred_eq, incoming, outgoing, kind,
     definition73OriginalTargetPrefixWordState_atomTime] using sourceRegular
 
 end

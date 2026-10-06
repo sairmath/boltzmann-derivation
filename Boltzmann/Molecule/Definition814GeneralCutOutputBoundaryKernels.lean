@@ -75,7 +75,7 @@ def generalCutOutputBottomConfiguration (side : Bool)
 
 theorem measurable_generalCutOutputBottomConfiguration (side : Bool) :
     Measurable (generalCutOutputBottomConfiguration (d := d) data wellFormed selection side) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (generalCutOutputBottomEndDecoder data wellFormed selection side edge)
 

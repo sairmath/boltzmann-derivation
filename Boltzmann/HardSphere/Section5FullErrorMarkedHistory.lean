@@ -106,9 +106,9 @@ private theorem sourceInput_history_L1
       Fintype.prod_equiv Identity.equivFin _ _ (fun _ => rfl)
     rw [lineProd, ← Fintype.prod_subtype_mul_prod_subtype (selectedIndex M H) value]
     have selected : (∏ k : {k // selectedIndex M H k}, value k.1) = 1 :=
-      Finset.prod_eq_one fun k _ => if_pos k.2
+      Finset.prod_eq_one fun k _ => ite_eq_left k.2
     rw [selected, one_mul]
-    exact Finset.prod_congr rfl fun k _ => (if_neg k.2).symm
+    exact Finset.prod_congr rfl fun k _ => (ite_eq_right k.2).symm
 
 /-- Every actual full error terminal and every original previous subset
 have a jointly integrable marked paper-history kernel. The same prior's

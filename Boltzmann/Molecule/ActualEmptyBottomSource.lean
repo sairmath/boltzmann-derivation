@@ -39,7 +39,7 @@ def allFixedToFixedBottom (d : ℕ) (M : RawIncidence)
 
 theorem measurable_allFixedToFixedBottom (d : ℕ) (M : RawIncidence) :
     Measurable (allFixedToFixedBottom d M) :=
-  measurable_pi_lambda _ fun edge =>
+  Measurable.of_eval fun edge =>
     measurable_pi_apply (⟨edge.val.val, edge.property⟩ : Definition73FixedEdge M)
 
 /-- Projecting the proved bottom-only expansion returns the SAME supplied

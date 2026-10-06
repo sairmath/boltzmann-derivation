@@ -54,7 +54,7 @@ theorem aemeasurable_clusterSupportIndicator
   convert indicator using 1
   funext initial
   simp only [clusterSupportIndicator, definition55_finiteIndicatorProduct_eq_indicator_forall,
-    Set.indicator_apply, Set.mem_iInter, Set.mem_setOf_eq]
+    Set.indicator_apply, Set.mem_iInter, Set.mem_ofPred_eq]
 
 /-- The original complete first factor of (5.10) is an integrable
 multiplier of the original signed L1 input, with no measurability premise. -/

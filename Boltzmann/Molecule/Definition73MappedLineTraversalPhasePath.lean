@@ -77,9 +77,9 @@ theorem definition73PhasePath_mapOfLocalRelations
       funext query
       by_cases before : query ≤ times child
       · simp only [mapOfLocalRelations, definition73PhasePath, headTime,
-          if_pos before, lowerPhase]
+          ite_eq_left before, lowerPhase]
       · simpa only [mapOfLocalRelations, definition73PhasePath, headTime,
-          if_neg before] using congrFun restEqual query
+          ite_eq_right before] using congrFun restEqual query
 
 end RawIncidence.LineTraversal
 

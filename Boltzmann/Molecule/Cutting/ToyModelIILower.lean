@@ -33,7 +33,7 @@ theorem toyUpCutAtomCount_singleton (M : RawIncidence) (n : M.Atom)
   induction steps with
   | nil => simp [toyUpCount_nil]
   | cons entry steps ih =>
-      rw [M.toyUpCutAtomCount_cons, if_pos trivial, M.toyUpCount_cons]
+      rw [M.toyUpCutAtomCount_cons, ite_eq_left trivial, M.toyUpCount_cons]
       by_cases hn : n ∈ entry.2 <;> simp [hn, ih, Nat.add_comm]
 
 /-- A completed actual UP trace cuts each original atom exactly once. -/

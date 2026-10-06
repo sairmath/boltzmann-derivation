@@ -628,12 +628,12 @@ theorem mgcClosedWalk_of_bondCycle (hbond : M.BondOrientationWellFormed)
       else ⟨c.bond 0, hmem 0 c.length_pos⟩, ?_, ?_, ?_⟩⟩
   · exact Subtype.ext c.closed
   · intro i hi
-    rw [dif_pos hi, M.inducedBondMultigraph_connects_iff]
+    rw [dite_eq_left hi, M.inducedBondMultigraph_connects_iff]
     exact (mgcBondBetween_iff hbond (c.bond i) (c.atom i)
       (c.atom (i + 1))).mp (c.step i hi)
   · intro i hi
-    rw [dif_pos (show i < c.length by omega),
-      dif_pos (show i + 1 < c.length by omega)]
+    rw [dite_eq_left (show i < c.length by omega),
+      dite_eq_left (show i + 1 < c.length by omega)]
     intro hEq
     exact c.noBacktrack i hi (congrArg Subtype.val hEq)
 

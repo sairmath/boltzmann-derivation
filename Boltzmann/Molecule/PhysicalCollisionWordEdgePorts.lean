@@ -264,12 +264,12 @@ theorem physicalCollisionWordRawIncidence_bondOrientationWellFormed :
     obtain ⟨original, rfl⟩ := (physicalCollisionWordEdgeEquivIdentity word).surjective edge
     rw [physicalCollisionWordRawIncidence_edgeForm_naming] at bond
     rw [physicalCollisionWordRawIncidence_portsOfEdgeOnSide_card]
-    simp only [if_pos (bounds original bond).2]
+    simp only [ite_eq_left (bounds original bond).2]
   · intro edge bond
     obtain ⟨original, rfl⟩ := (physicalCollisionWordEdgeEquivIdentity word).surjective edge
     rw [physicalCollisionWordRawIncidence_edgeForm_naming] at bond
     rw [physicalCollisionWordRawIncidence_portsOfEdgeOnSide_card]
-    simp only [if_pos (bounds original bond).1]
+    simp only [ite_eq_left (bounds original bond).1]
 
 /-- Every original nonempty end has exactly one port. -/
 theorem physicalCollisionWordRawIncidence_nonemptyEndsHaveOnePort :
@@ -284,7 +284,7 @@ theorem physicalCollisionWordRawIncidence_nonemptyEndsHaveOnePort :
       original.2.val = physicalCollisionWordTouchCount word original.1 := by
     by_contra interior
     unfold physicalCollisionWordEdgeForm at form
-    rw [if_neg nonzero, if_neg interior] at form
+    rw [ite_eq_right nonzero, ite_eq_right interior] at form
     cases form
   rw [physicalCollisionWordRawIncidence_portsOfEdge_card]
   rcases endpoint with first | last

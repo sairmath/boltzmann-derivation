@@ -44,7 +44,7 @@ theorem section15MaintrSelectiveDn_outer_records
   | @cons S T V op steps step tail ih =>
     have nonempty := step.atoms_nonempty.ne_empty
     simp only [List.map_cons, section15MaintrDnOriginalActions, M.section15UnreverseAction_atoms,
-      List.filter_cons, decide_eq_true nonempty, if_true, section15GrowthOriginalRecords]
+      List.filter_cons, decide_eq_true nonempty, ite_true, section15GrowthOriginalRecords]
     congr 1
     simpa only [step.remaining_eq, section15MaintrDnOriginalActions,
       M.section15UnreverseAction_atoms] using ih

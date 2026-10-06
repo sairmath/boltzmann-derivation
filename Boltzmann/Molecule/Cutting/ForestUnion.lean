@@ -394,7 +394,7 @@ theorem forestUnion_sideAtom_of_mem (M : RawIncidence)
     M.forestUnionSideAtom hbond A e = hbond.parentAtom e := by
   classical
   unfold forestUnionSideAtom
-  exact if_pos h
+  exact ite_eq_left h
 
 /-- The named side is the child endpoint otherwise. -/
 theorem forestUnion_sideAtom_of_not_mem (M : RawIncidence)
@@ -403,7 +403,7 @@ theorem forestUnion_sideAtom_of_not_mem (M : RawIncidence)
     M.forestUnionSideAtom hbond A e = hbond.childAtom e := by
   classical
   unfold forestUnionSideAtom
-  exact if_neg h
+  exact ite_eq_right h
 
 /-- The left side of a joining bond really lies in the left part. -/
 theorem forestUnion_sideAtom_mem_left (M : RawIncidence)

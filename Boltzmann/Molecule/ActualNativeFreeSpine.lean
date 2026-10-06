@@ -185,12 +185,12 @@ private def sideKernel (data : MoleculeData) (wf : data.WellFormed)
       (canonicalSchedule wf) presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
         (edge : FixedBottomEdge data.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
   | .top => (retainedFixedTopKernel (d := d) (canonicalSchedule wf) wf.linePathWellFormed
       presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
         (edge : FixedTopEdge data.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
 
 private theorem sideKernel_sfinite (data : MoleculeData) (wf : data.WellFormed)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)

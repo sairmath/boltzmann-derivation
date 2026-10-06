@@ -85,15 +85,15 @@ theorem ae_actualErrorClassSeries_eq_correlation
           fullErrorRetainedComplementMajorant
             (errorAnchorFullSectorClass cls le_rfl anchor full permutation (q + k) (Nat.le_add_right q k)) hd positive tau
             (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + (q + k))) (actualTailAppend head tail)
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_pos full]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_left full]
       apply original_shifted_finite_series q _ rows _ _ _ converges
       · intro n small
-        exact dif_neg (by omega : ¬ definition537Definition511FErrorParticleCount cls - s ≤ n)
+        exact dite_eq_right (by omega : ¬ definition537Definition511FErrorParticleCount cls - s ≤ n)
       · intro k
         have law := normalizedFullErrorSectorTerm_coherent cls le_rfl anchor hd positive tau k
           (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + (q + k))) head
         dsimp only at law
-        rw [dif_pos full] at law
+        rw [dite_eq_left full] at law
         rw [law]
         simp only [Finset.mul_sum]
         apply Finset.sum_congr rfl
@@ -102,17 +102,17 @@ theorem ae_actualErrorClassSeries_eq_correlation
         ring
       · exact each
     · filter_upwards [] with head
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_neg full]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_right full]
       have zeroTerm (n : ℕ) : normalizedFullErrorSectorTerm hd positive tau cls
           (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + n)) head = 0 := by
         by_cases size : q ≤ n
         · obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le size
-          exact (normalizedFullErrorSectorTerm_coherent cls le_rfl anchor hd positive tau k _ head).trans (dif_neg full)
-        · exact dif_neg size
+          exact (normalizedFullErrorSectorTerm_coherent cls le_rfl anchor hd positive tau k _ head).trans (dite_eq_right full)
+        · exact dite_eq_right size
       simp_rw [zeroTerm]
       simp only [tsum_zero, mul_zero]
   · filter_upwards [] with head
-    rw [actualErrorCorrelationClassTerm, dif_neg present]
+    rw [actualErrorCorrelationClassTerm, dite_eq_right present]
     simp_rw [normalizedFullErrorSectorTerm_zero_of_no_anchor cls present hd positive tau]
     simp only [tsum_zero, mul_zero]
 

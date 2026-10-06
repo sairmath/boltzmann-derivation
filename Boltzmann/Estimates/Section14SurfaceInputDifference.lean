@@ -27,21 +27,21 @@ private theorem product_difference {I : Type*} [DecidableEq I]
   | @insert i s outside ih =>
       have productBound : |∏ j ∈ s, a j| ≤ ∏ j ∈ s, f j := by
         rw [Finset.abs_prod]
-        exact Finset.prod_le_prod (fun _ _ => abs_nonneg _) (fun j _ => ha j)
+        exact Finset.prod_le_prod₀ (fun _ _ => abs_nonneg _) (fun j _ => ha j)
       have expansion : (∑ j ∈ insert i s, ∏ k ∈ insert i s, if k=j then g k else f k) =
           g i * (∏ j ∈ s, f j) + f i * ∑ j ∈ s, ∏ k ∈ s, if k=j then g k else f k := by
         rw [Finset.sum_insert outside]
         have first : (∏ k ∈ insert i s, if k=i then g k else f k) = g i * ∏ k ∈ s, f k := by
-          rw [Finset.prod_insert outside, if_pos rfl]
+          rw [Finset.prod_insert outside, ite_eq_left rfl]
           congr 1
           apply Finset.prod_congr rfl
           intro k hk
-          exact if_neg (by intro h; subst k; exact outside hk)
+          exact ite_eq_right (by intro h; subst k; exact outside hk)
         rw [first, Finset.mul_sum]
         congr 1
         apply Finset.sum_congr rfl
         intro j hj
-        rw [Finset.prod_insert outside, if_neg (by intro h; subst j; exact outside hj)]
+        rw [Finset.prod_insert outside, ite_eq_right (by intro h; subst j; exact outside hj)]
       rw [Finset.prod_insert outside, Finset.prod_insert outside, expansion]
       calc
         _ = |(a i-b i) * (∏ j ∈ s, a j) + b i * ((∏ j ∈ s, a j)-(∏ j ∈ s, b j))| := by congr 1; ring
@@ -124,15 +124,15 @@ theorem section14TreeSurfaceInputSource_difference_bound {beta epsilon : ℝ}
   by_cases inside : clocks ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧ ∀ atom, clocks atom < time
   · dsimp only [clocks] at inside
     change |(realized epsilon).2.toReal * (if _ then _ else 0) - (realized 0).2.toReal * (if _ then _ else 0)| ≤ _
-    rw [if_pos inside, if_pos inside, show (realized epsilon).2 = (realized 0).2 from same.2.2.2,
+    rw [ite_eq_left inside, ite_eq_left inside, show (realized epsilon).2 = (realized 0).2 from same.2.2.2,
       ← mul_sub, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
     have scaled := mul_le_mul_of_nonneg_left product (show 0 ≤ (realized 0).2.toReal from ENNReal.toReal_nonneg)
     apply scaled.trans_eq
-    simp only [section14TreeSurfaceInputSource, if_pos inside, ← Finset.mul_sum]
+    simp only [section14TreeSurfaceInputSource, ite_eq_left inside, ← Finset.mul_sum]
     simp only [f,g,b,ite_apply,delta,realized]
     ring
   · dsimp only [clocks] at inside
-    simp only [section14TreeSurfaceInputSource, if_neg inside, mul_zero, sub_self, abs_zero, Finset.sum_const_zero, le_refl]
+    simp only [section14TreeSurfaceInputSource, ite_eq_right inside, mul_zero, sub_self, abs_zero, Finset.sum_const_zero, le_refl]
 
 end LabeledMolecule
 end

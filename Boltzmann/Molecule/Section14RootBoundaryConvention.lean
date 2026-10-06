@@ -108,7 +108,7 @@ theorem section14RootBoundary_otherEnd_free (edge : M.data.incidence.Edge)
       | other => other
   change form = .nonemptyEnd .free ∨ form = .emptyEnd
   dsimp only [form]
-  simp only [Finset.mem_singleton, if_neg different]
+  simp only [Finset.mem_singleton, ite_eq_right different]
   rcases (M.data.incidence.mem_endEdges edge).mp isEnd with original | original | original <;>
     simp only [original, or_true, true_or]
 

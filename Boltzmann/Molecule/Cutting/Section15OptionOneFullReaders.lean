@@ -113,7 +113,7 @@ theorem section15MacroFinishReaders_forget (M : RawIncidence) (allC : M.IsCMolec
       have foldEqual : rest.foldl (fun T op => T \ op.1) S =
           ((A, direction) :: rest).foldl (fun T op => T \ op.1) S := by
         simp only [List.foldl_cons, unchanged]
-      rw [section15MacroFinishReaders, if_pos empty, section15MacroSweeps, dif_pos empty]
+      rw [section15MacroFinishReaders, ite_eq_left empty, section15MacroSweeps, dite_eq_left empty]
       rw [section15_macro_cast_finish_fields foldEqual]
       exact ih S data wf stateMap reader
     · let selection := M.toyCutStateSelection S stateMap A
@@ -129,7 +129,7 @@ theorem section15MacroFinishReaders_forget (M : RawIncidence) (allC : M.IsCMolec
       have laterOutputs := congrArg Prod.fst later
       have laterRemainders := congrArg (fun fields => fields.2.1) later
       have laterFinal := congrArg (fun fields => fields.2.2) later
-      rw [section15MacroFinishReaders, if_neg empty, section15MacroSweeps, dif_neg empty]
+      rw [section15MacroFinishReaders, ite_eq_right empty, section15MacroSweeps, dite_eq_right empty]
       dsimp only [Section15MacroReadResult.forget, Section15MacroSweepResult.finish,
         Section15MacroSweepResult.dataFields] at laterOutputs laterRemainders laterFinal ⊢
       simp only [List.map_append, List.map_cons,

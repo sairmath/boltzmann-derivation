@@ -96,7 +96,7 @@ theorem measurable_integral_actual_fixed_output_original_test
   let top := fun (input : Input) (edge : FixedTopEdge Fixed) =>
     parameters input ⟨edge.1.1, edge.2⟩
   have topMeasurable : Measurable top := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     have coordinate : Measurable
         (fun fixed : Definition73FixedPhaseConfiguration d Fixed =>

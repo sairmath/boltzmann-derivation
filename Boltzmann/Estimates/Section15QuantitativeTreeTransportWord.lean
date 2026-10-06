@@ -76,7 +76,7 @@ theorem carrier_dominates :
   · rw [finishLayer_eq_top_of_chosen (selection.chosenTopLines (removal source)) member]
     exact AtomLayer.le_upper layer
   · have same : (carrier source selection).molecule.data.layers.finishLayer line =
-        (removal source).molecule.data.layers.finishLayer line := if_neg member
+        (removal source).molecule.data.layers.finishLayer line := ite_eq_right member
     rw [same] at contains
     exact contains
 

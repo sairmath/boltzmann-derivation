@@ -172,7 +172,7 @@ theorem free_readback_of_regular_extra
         (generalCutOutputAtomEquiv source deletion.sourceWellFormed S true atom).property)).1
     change (if h : original = deletion.site.atom then (0 : ℝ)
       else whole.2 (deletion.atomEquiv ⟨original, h⟩)) = state.2 atom
-    rw [dif_neg retained]
+    rw [dite_eq_right retained]
     have decoded := cutRetainedAtomEquiv_decode deletion S true ⟨atom, retained⟩
     change (generalCutOutputAtomEquiv target deletion.targetWellFormed
       (targetSelection deletion S) true (freeCutAtomEquiv deletion S

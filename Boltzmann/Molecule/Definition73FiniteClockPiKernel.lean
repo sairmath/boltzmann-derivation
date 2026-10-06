@@ -92,7 +92,7 @@ theorem finiteOverlapClockKernel_mass_le_one (x : X) :
   letI : ∀ i, IsFiniteMeasure (overlapClockKernel d (input x i)) :=
     fun i => isFiniteMeasure_overlapClockKernel (input x i).1 (input x i).2
   rw [finiteOverlapClockKernel_apply, Measure.pi_univ]
-  exact Finset.prod_le_one' (fun i _ =>
+  exact Finset.prod_le_one (fun i _ =>
     overlapClockKernel_mass_le_one (input x i).1 (input x i).2)
 
 /-- Uniform finiteness follows from the proved original clock mass bound. -/

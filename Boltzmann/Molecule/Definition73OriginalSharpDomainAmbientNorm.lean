@@ -116,11 +116,10 @@ theorem memLp_pointwise_bound_and_raw_norm_eq
   refine ⟨bounded.1, (fun state => bounded.2 (chart state)), ?_⟩
   calc
     lpNorm rawQ ∞ rawAmbient = (eLpNorm rawQ ∞ rawAmbient).toReal :=
-      (toReal_eLpNorm (f := rawQ) (p := ∞) (μ := rawAmbient)
-        rawMem.aestronglyMeasurable).symm
+      (toReal_eLpNorm (f := rawQ) (p := ∞) (μ := rawAmbient)).symm
     _ = (eLpNorm sharpQ ∞ ambient).toReal := congrArg ENNReal.toReal normEq
     _ = lpNorm sharpQ ∞ ambient :=
-      toReal_eLpNorm (f := sharpQ) (p := ∞) (μ := ambient) bounded.1.aestronglyMeasurable
+      toReal_eLpNorm (f := sharpQ) (p := ∞) (μ := ambient)
 
 end
 

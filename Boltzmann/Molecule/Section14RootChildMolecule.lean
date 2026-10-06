@@ -116,8 +116,8 @@ theorem rootChildMolecule_edgeForm (edge : RetainedSubmoleculeEdge M.data (M.dat
     ⟨congrArg Subtype.val, fun equal => Subtype.ext equal⟩
   simp only [Finset.mem_singleton, Equiv.apply_eq_iff_eq, same]
   by_cases root : edge.1 = enteringEdge tree slot
-  · simp only [if_pos root]
-  · simp only [if_neg root]
+  · simp only [ite_eq_left root]
+  · simp only [ite_eq_right root]
     have unchanged := tree.descendant_edgeForm_of_ne_entering (R) child (enteringEdge tree slot)
       (enteringVia tree slot child occupied) edge root
     change (match (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.edgeForm

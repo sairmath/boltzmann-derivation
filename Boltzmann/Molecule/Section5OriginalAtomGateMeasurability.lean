@@ -33,12 +33,12 @@ theorem measurableSet_of_finiteHistoryTests
   let agrees := fun (mask : Finset I) (point : X) => ∀ index, index ∈ mask ↔ test point index
   have fibers (mask : Finset I) : MeasurableSet {point | agrees mask point} := by
     change MeasurableSet {point | ∀ index, index ∈ mask ↔ test point index}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro index
     by_cases member : index ∈ mask
     · simpa only [member, true_iff] using measurableTest index
-    · simpa only [member, false_iff, Set.compl_setOf] using (measurableTest index).compl
+    · simpa only [member, false_iff, Set.compl_ofPred] using (measurableTest index).compl
   let active := {mask : Finset I // ∃ point, agrees mask point ∧ gate point}
   have event : {point | gate point} = ⋃ mask : active, {point | agrees mask.1 point} := by
     ext point

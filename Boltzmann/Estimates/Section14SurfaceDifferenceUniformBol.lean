@@ -87,7 +87,7 @@ theorem section14_surface_difference_uniform_bol_bound {epsilon : ℝ}
       intro selected _
       apply mul_le_mul' le_rfl
       simpa only [Finset.prod_const, Finset.card_univ] using
-        Finset.prod_le_prod' (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => normBound selected edge)
+        Finset.prod_le_prod (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => normBound selected edge)
     _ = _ := by
       simp only [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
       ring

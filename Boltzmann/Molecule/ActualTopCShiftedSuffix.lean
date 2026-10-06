@@ -94,7 +94,7 @@ theorem measurable_prependHistory {d : ℕ} (count : ℕ) :
       prependHistory source wf site count pair.1 pair.2) := by
   apply Measurable.prodMk
   · exact measurable_fst.comp measurable_fst
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro index
     cases index using Fin.cases with
     | zero =>

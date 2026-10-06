@@ -288,9 +288,9 @@ def dataIso : MoleculeDataIso (source.layerCutMoleculeData sourceWF sourceLayer)
     rw [rawLineEquiv_naming, target.layerCutLayerData_finishLayer_naming,
       source.layerCutLayerData_finishLayer_naming]
     by_cases sourceCrosses : source.layers.LineCrossesAt original.1 sourceLayer
-    · rw [if_pos sourceCrosses, if_pos ((corr.crosses_iff original).mpr sourceCrosses)]
+    · rw [ite_eq_left sourceCrosses, ite_eq_left ((corr.crosses_iff original).mpr sourceCrosses)]
       rfl
-    · rw [if_neg sourceCrosses, if_neg (fun h => sourceCrosses ((corr.crosses_iff original).mp h))]
+    · rw [ite_eq_right sourceCrosses, ite_eq_right (fun h => sourceCrosses ((corr.crosses_iff original).mp h))]
       exact congrArg some corr.sameLayer.symm
   linkEnds_map link := by
     apply (corr.rawIso.linkEnds_map_iff_linkLines_map

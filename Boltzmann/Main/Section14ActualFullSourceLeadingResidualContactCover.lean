@@ -199,9 +199,9 @@ private theorem noninteraction_eq_one {proposition : Prop}
     1 - definition57PropositionIndicator proposition = 1 := by
   classical
   by_cases active : proposition
-  · rw [definition57PropositionIndicator, if_pos active, sub_self] at nonzero
+  · rw [definition57PropositionIndicator, ite_eq_left active, sub_self] at nonzero
     exact False.elim (nonzero rfl)
-  · rw [definition57PropositionIndicator, if_neg active, sub_zero]
+  · rw [definition57PropositionIndicator, ite_eq_right active, sub_zero]
 
 private theorem numerical_transport {source target : LabeledMolecule}
     {earlier : MoleculeData.Definition320TParameters}
@@ -662,7 +662,7 @@ private theorem body_eq_one {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive :
   unfold clusterSupportIndicator
   apply Finset.prod_eq_one
   intro cluster _
-  exact if_pos (events cluster)
+  exact ite_eq_left (events cluster)
 
 private theorem allowed_eq_one {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (tau : PositiveLayerWidth) (initial : Definition51FullConfiguration d (ambientCount M))

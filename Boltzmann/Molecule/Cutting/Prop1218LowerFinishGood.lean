@@ -34,9 +34,9 @@ private theorem count_good {d : ℕ} (D : M.SplittingData d)
       simp only [List.countP_cons]
       by_cases shape : M.PieceIsThirtyThreeB sa.1 sa.2
       · have head := good sa (List.mem_cons_self) shape
-        simp only [shape, head, decide_true, if_true]
+        simp only [shape, head, decide_true, ite_true]
         omega
-      · simp only [shape, decide_false, Bool.false_eq_true, if_false]
+      · simp only [shape, decide_false, Bool.false_eq_true, ite_false]
         split <;> omega
 
 /-- Original proper source and zero weak degeneracies construct one complete

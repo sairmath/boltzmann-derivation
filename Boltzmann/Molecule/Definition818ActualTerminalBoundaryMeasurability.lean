@@ -44,7 +44,7 @@ theorem measurable_terminalFixedParameters
       terminalFixedParameters tree d input.1 input.2) := by
   induction tree with
   | leaf data wellFormed =>
-      apply measurable_pi_lambda
+      apply Measurable.of_eval
       intro component
       exact (measurable_fixedRestriction data wellFormed d component).comp measurable_fst
   | @cut data wellFormed selection free fixed ihFree ihFixed =>
@@ -54,12 +54,12 @@ theorem measurable_terminalFixedParameters
             (terminalData (.cut selection free fixed) terminal).incidence)
       have freeInputs : Measurable (fun input : Input =>
           fun terminal : TerminalComponent free => input.2 (Sum.inl terminal)) := by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro terminal
         exact (measurable_pi_apply (Sum.inl terminal)).comp measurable_snd
       have fixedInputs : Measurable (fun input : Input =>
           fun terminal : TerminalComponent fixed => input.2 (Sum.inr terminal)) := by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro terminal
         exact (measurable_pi_apply (Sum.inr terminal)).comp measurable_snd
       have freeBoundary : Measurable (fun input : Input =>
@@ -77,7 +77,7 @@ theorem measurable_terminalFixedParameters
                 (fun terminal => input.2 (Sum.inl terminal))))) :=
         (measurable_generalCutAnchoredFixedOutputParameters
           data wellFormed selection d).comp (measurable_fst.prodMk freeState)
-      apply measurable_pi_lambda
+      apply Measurable.of_eval
       intro terminal
       cases terminal with
       | inl terminal =>

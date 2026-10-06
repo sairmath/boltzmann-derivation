@@ -64,7 +64,7 @@ private theorem formsPathOld (line : (Section14GraftBranch.source (branches slot
       intro same
       simp only [oldEdge, Equiv.symm_apply_apply] at same
       cases (edgeEquiv branches).injective same
-    · rw [edgesOfLine_eq, if_pos root, empty.2, Finset.image_singleton, bottom]
+    · rw [edgesOfLine_eq, ite_eq_left root, empty.2, Finset.image_singleton, bottom]
       ext edge
       simp [RawIncidence.LineTraversal.edges]
   · obtain ⟨_, _, start, walk, edgesNodup, atomsNodup, cover⟩ := nonempty

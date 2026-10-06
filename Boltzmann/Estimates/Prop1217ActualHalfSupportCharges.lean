@@ -52,7 +52,7 @@ theorem q1217_half_retained_connected_eq (lowest : M.data.layers.bounds.ellLo = 
     exact False.elim (q1217_original_first_selected_no_lower M R lowest sel.layerOne first
       sel.thinIndex p selected joined.first_intersects)
   · by_contra different
-    rw [q1217HalfNoneRetained, if_neg first] at pRetained
+    rw [q1217HalfNoneRetained, ite_eq_right first] at pRetained
     obtain ⟨selected, excluded⟩ := Finset.mem_sdiff.mp pRetained
     apply excluded
     apply Finset.mem_filter.mpr

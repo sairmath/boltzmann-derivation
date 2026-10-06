@@ -597,7 +597,7 @@ private theorem actual_selected_program_actors
       packet.measurable packet.phases code branch with hold
     by_cases selected : weak old = true
     · unfold q97ActualSomeMixedLeafProgram
-      rw [if_pos selected]
+      rw [ite_eq_left selected]
       cases replaced : replacements old with
       | none =>
         exact Or.inl (by

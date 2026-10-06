@@ -110,10 +110,10 @@ private theorem product_eq_of_original_nonzero
           (terminalPresentations tree p terminal) weight (terminalState tree d fixed input terminal)) := by
   have clock : input.2 ∈ definition73RealAssociatedTimeDomain data.layers tau := by
     by_contra outside
-    exact nonzero (by rw [MoleculeData.section14SubleadingInputQ, if_neg outside])
+    exact nonzero (by rw [MoleculeData.section14SubleadingInputQ, ite_eq_right outside])
   apply Finset.prod_congr rfl
   intro terminal _
-  exact if_pos ⟨Section14RootSegment.terminal_time_domain tree d tau input clock terminal, contacts terminal⟩
+  exact ite_eq_left ⟨Section14RootSegment.terminal_time_domain tree d tau input clock terminal, contacts terminal⟩
 
 end
 end Boltzmann.Molecule.Section14SupportedTerminalAmplitude

@@ -96,7 +96,7 @@ theorem section15_exists_measurable_causalAE_commonGoodDomain
     {initial | ¬ (initial ∉ realization.exceptional ∧ law initial)}
   have badNull : volume bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using goodAE
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using goodAE
   let good : Set (Configuration d M.lineCount) := (toMeasurable volume bad)ᶜ
   have property : ∀ initial ∈ good, initial ∉ realization.exceptional ∧ law initial := by
     intro initial inside

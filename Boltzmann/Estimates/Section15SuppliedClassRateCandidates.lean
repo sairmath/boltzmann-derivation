@@ -136,12 +136,12 @@ theorem candidateInput_originalPlusQ_eq_relaxed (original : InitialGainMolecule)
     else 0
   by_cases inside : state.2 ∈
       definition73RealAssociatedTimeDomain original.molecule.data.layers input.tau
-  · rw [if_pos inside, if_pos inside]
+  · rw [ite_eq_left inside, ite_eq_left inside]
     unfold Proposition97Qualified.QualifiedSourceInput.bottomWeight
     rw [linkValue]
     unfold InitialGainNormalization.factor bottomDensityProduct
     exact (mul_assoc _ _ _).symm
-  · rw [if_neg inside, if_neg inside, mul_zero]
+  · rw [ite_eq_right inside, ite_eq_right inside, mul_zero]
 
 /-- **The typed candidate decomposition** for any source with `ellLo = 1` and a bottom
 initial-link forest: the original complete PLUS functional (gain scalar once) is at most the sum

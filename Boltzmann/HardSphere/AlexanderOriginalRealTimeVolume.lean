@@ -48,7 +48,7 @@ theorem alexanderOriginalRealTimeFlow_eq_trajectory
     (fun t => alexanderOriginalRealTimeFlow hε t Z) =
       alexanderOriginalRealTimeTrajectory hε Z := by
   funext t
-  simp only [alexanderOriginalRealTimeFlow, dif_pos Z.property,
+  simp only [alexanderOriginalRealTimeFlow, dite_eq_left Z.property,
     alexanderOriginalRealTimeTrajectory]
 
 /-- The raw representative has the exact initial identity, including its
@@ -58,9 +58,9 @@ theorem alexanderOriginalRealTimeFlow_zero
     alexanderOriginalRealTimeFlow hε 0 Z = Z := by
   classical
   by_cases member : Z ∈ alexanderOriginalInvariantCarrier d N ε
-  · simp only [alexanderOriginalRealTimeFlow, dif_pos member,
+  · simp only [alexanderOriginalRealTimeFlow, dite_eq_left member,
       alexanderOriginalRealTimeEquiv_zero, Equiv.refl_apply]
-  · simp only [alexanderOriginalRealTimeFlow, dif_neg member]
+  · simp only [alexanderOriginalRealTimeFlow, dite_eq_right member]
 
 /-- The total representative inherits the real-time group composition
 law on the core and has the identity action on its complement. -/
@@ -71,9 +71,9 @@ theorem alexanderOriginalRealTimeFlow_add
   classical
   by_cases member : Z ∈ alexanderOriginalInvariantCarrier d N ε
   · have imageMember := (alexanderOriginalRealTimeEquiv hε s ⟨Z, member⟩).property
-    simp only [alexanderOriginalRealTimeFlow, dif_pos member, dif_pos imageMember,
+    simp only [alexanderOriginalRealTimeFlow, dite_eq_left member, dite_eq_left imageMember,
       alexanderOriginalRealTimeEquiv_add, Equiv.trans_apply]
-  · simp only [alexanderOriginalRealTimeFlow, dif_neg member]
+  · simp only [alexanderOriginalRealTimeFlow, dite_eq_right member]
 
 /-- At every fixed nonnegative time the real-time representative agrees
 almost everywhere with the actual original forward map. -/
@@ -82,7 +82,7 @@ theorem alexanderOriginalRealTimeFlow_coe_ae
     alexanderOriginalRealTimeFlow (d := d) (N := N) hε (T : ℝ) =ᵐ[
       volume.restrict (Boltzmann.nonoverlapSet d N ε)] alexanderOriginalFlow ε T := by
   filter_upwards [ae_mem_alexanderOriginalInvariantCarrier (N := N) hd hε] with Z member
-  simp only [alexanderOriginalRealTimeFlow, dif_pos member,
+  simp only [alexanderOriginalRealTimeFlow, dite_eq_left member,
     alexanderOriginalRealTimeEquiv_coe, alexanderOriginalInvariantEquiv_apply]
 
 /-- At every fixed negative time the actual core inverse agrees almost
@@ -102,7 +102,7 @@ theorem alexanderOriginalRealTimeFlow_neg_coe_ae
   have inverse : (alexanderOriginalInvariantEquiv hε T).symm ⟨Y, member⟩ =
       ⟨alexanderOriginalReverseCandidate ε T Y, past⟩ := by
     rw [← forward, Equiv.symm_apply_apply]
-  simp only [alexanderOriginalRealTimeFlow, dif_pos member,
+  simp only [alexanderOriginalRealTimeFlow, dite_eq_left member,
     alexanderOriginalRealTimeEquiv_neg, alexanderOriginalRealTimeEquiv_coe]
   exact congrArg Subtype.val inverse
 

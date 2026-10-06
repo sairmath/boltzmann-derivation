@@ -65,7 +65,7 @@ def section15ShiftA (parameters : Proposition325Parameters) (k : ℕ) : ℕ :=
 theorem section15ShiftA_of_pos (parameters : Proposition325Parameters) {k : ℕ}
     (positive : 1 ≤ k) : section15ShiftA parameters k = parameters.A (k - 1) := by
   unfold section15ShiftA
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
 
 /-- **The scale record with one more layer below**: the same dimension, `τ`,
 `ε` and `C*`; `A'_k = A_{k-1}` for `k ≥ 1`, hence `A'_{L+1} = A_L`;
@@ -85,7 +85,7 @@ def section15ShiftParameters (parameters : Proposition325Parameters) (Gamma : �
     by_cases zero : k = 0
     · subst zero
       unfold section15ShiftA
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       exact Nat.one_le_pow _ _
         (Nat.one_le_pow _ _ (parameters.A_positive 0 (Nat.zero_le _)))
     · rw [section15ShiftA_of_pos parameters (Nat.one_le_iff_ne_zero.mpr zero)]
@@ -167,20 +167,20 @@ private theorem section15_caps_le_shift (parameters : Proposition325Parameters)
     have particle : (artificialParameters parameters ell).particleCap k =
         3 * parameters.Lambda k + 2 := by
       dsimp only [artificialParameters]
-      rw [if_pos top, ← top]
+      rw [ite_eq_left top, ← top]
     have cluster : (artificialParameters parameters ell).clusterCap k =
         3 * parameters.Lambda k + 1 := by
       dsimp only [artificialParameters]
-      rw [if_pos top, ← top]
+      rw [ite_eq_left top, ← top]
     rw [particle, cluster]
     exact ⟨bound, (by omega : 3 * parameters.Lambda k + 1 ≤ 3 * parameters.Lambda k + 2).trans
       (bound.trans previousPower)⟩
   · have particle : (artificialParameters parameters ell).particleCap k = parameters.A k := by
       dsimp only [artificialParameters]
-      rw [if_neg top]
+      rw [ite_eq_right top]
     have cluster : (artificialParameters parameters ell).clusterCap k = parameters.Lambda k := by
       dsimp only [artificialParameters]
-      rw [if_neg top]
+      rw [ite_eq_right top]
     rw [particle, cluster]
     exact ⟨particleLambda.trans lambdaPrevious, lambdaPrevious.trans previousPower⟩
 

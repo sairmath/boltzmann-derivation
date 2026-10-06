@@ -190,7 +190,7 @@ theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact mul_le_mul_of_nonneg_left
       (hz H1 (Finset.mem_univ H1) F (Finset.mem_univ F))
       (by

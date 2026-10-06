@@ -118,7 +118,7 @@ def fixedBottomReader (state : Definition73AllEdgeRealAssociatedVariables d M) :
 
 theorem measurable_fixedBottomReader :
     Measurable (fixedBottomReader (d := d) (M := M)) := by
-  exact measurable_pi_lambda _ fun edge =>
+  exact Measurable.of_eval fun edge =>
     (measurable_pi_apply edge.1.1).comp measurable_fst
 
 /-- Fixed-bottom coordinates are the first genuine bottom-partition block. -/

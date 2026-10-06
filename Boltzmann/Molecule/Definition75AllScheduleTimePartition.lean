@@ -576,7 +576,7 @@ theorem definition73RealAssociatedTimeDomain_ae_eq_iUnion_layered
   have hExact := Set.ext_iff.mp
     (definition73RealAssociatedTimeDomain_inter_noTie_eq_iUnion_layered
       layers tau lowestLayerPositive) times
-  simpa only [Set.mem_inter_iff, Set.mem_setOf_eq, hinjective, and_true]
+  simpa only [Set.mem_inter_iff, Set.mem_ofPred_eq, hinjective, and_true]
     using hExact
 
 end RawIncidence

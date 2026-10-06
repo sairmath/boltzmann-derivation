@@ -63,7 +63,7 @@ theorem measurableSet_section14LeafLocalization (L : MoleculeData) {d : ℕ}
     (centers : L.incidence.Edge → Position d) (radius speed : ℝ) :
     MeasurableSet (section14LeafLocalization L centers radius speed) := by
   unfold section14LeafLocalization
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   refine MeasurableSet.iInter fun edge => ?_
   have position : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d L.incidence =>
       ‖(state.1 edge).1 - centers edge‖) := by fun_prop
@@ -87,7 +87,7 @@ theorem measurable_supportedTerminalFactor (L : MoleculeData)
       Section14SupportedTerminalAmplitude.factor L family tau epsilon weight state) := by
   have contact : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d L.incidence |
       ∀ atom, state ∈ (family atom).definition73RegularContactStateSet epsilon} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (family atom).measurableSet_definition73RegularContactStateSet epsilon
   have amplitude : Measurable
@@ -129,7 +129,7 @@ theorem section14LeafFactor_support (L : MoleculeData)
     by_contra outside
     apply nonzero
     unfold Section14SupportedTerminalAmplitude.factor
-    rw [if_neg outside, ENNReal.ofReal_zero, zero_mul]
+    rw [ite_eq_right outside, ENNReal.ofReal_zero, zero_mul]
   · exfalso
     apply nonzero
     rw [Set.indicator_of_notMem located, mul_zero]

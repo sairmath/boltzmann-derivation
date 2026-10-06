@@ -104,7 +104,7 @@ theorem toyFreePiece_parentVia (M : RawIncidence)
     · exact ⟨he, hn, hm⟩
   · rintro ⟨he, hn, hm⟩
     refine ⟨?_, hn, hm⟩
-    rw [M.toyFreePiece_edgeForm, if_pos (M.toy_segmentIntact_of_parentVia
+    rw [M.toyFreePiece_edgeForm, ite_eq_left (M.toy_segmentIntact_of_parentVia
       hpath hC ⟨he, hn, hm⟩ (M.toyFreeAtomEquiv A n).2 (M.toyFreeAtomEquiv A m).2)]
     exact he
 

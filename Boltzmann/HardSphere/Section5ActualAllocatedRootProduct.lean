@@ -129,18 +129,18 @@ theorem ae_actualAllocatedRootOrbitAverage_eq_classes
           (ae_actualAllocatedSingleOrbitTerm_average realization two supported.1 supported.2 root
             hd positive tau fA))
     filter_upwards [retained, singles] with z retainedEqual singleEqual
-    rw [actualAllocatedRootOrbitAverage, dif_pos supported, if_pos supported]
+    rw [actualAllocatedRootOrbitAverage, dite_eq_left supported, ite_eq_left supported]
     have equal := retainedEqual (fun root permutation =>
       actualAllocatedSingleOrbitTerm realization two supported.1 supported.2 root permutation
         hd positive tau fA (z ⟨root.1, (Finset.mem_sdiff.mp root.2).1⟩))
-    rw [if_pos supported] at equal
+    rw [ite_eq_left supported] at equal
     refine equal.trans ?_
     apply congrArg (fun value : ℝ =>
       actualEligibleMarkedClassOrbitScalar (retainedClassAtOriginalRoots realization)
         two hd positive tau fA cumulant (actualAllocatedRetainedRootRestriction realization z) * value)
     exact Finset.prod_congr rfl (fun root _ => singleEqual root)
   · filter_upwards [] with z
-    rw [actualAllocatedRootOrbitAverage, dif_neg supported, if_neg supported]
+    rw [actualAllocatedRootOrbitAverage, dite_eq_right supported, ite_eq_right supported]
 
 end
 
@@ -436,8 +436,8 @@ private theorem ae_rowProductAverage_encoded
         (actualRetainedAllocatedOrbitRow realization permutation two supported.1 supported.2)
         hd positive tau supported.1 supported.2 fA cumulant)
     filter_upwards [rows] with z equal
-    rw [rowProductAverage, dif_pos supported, actualAllocatedRootOrbitAverage, dif_pos supported,
-      actualRetainedAllocatedOrbitAverage, dif_pos supported, definition48InverseFactorialReal_eq,
+    rw [rowProductAverage, dite_eq_left supported, actualAllocatedRootOrbitAverage, dite_eq_left supported,
+      actualRetainedAllocatedOrbitAverage, dite_eq_left supported, definition48InverseFactorialReal_eq,
       mul_comm, ← div_eq_mul_inv]
     apply congrArg (fun value : ℝ => value /
       ((assembly realization).ambient.molecule.1.data.layers.nonrootLineNumber.factorial : ℝ))
@@ -445,7 +445,7 @@ private theorem ae_rowProductAverage_encoded
     intro permutation _
     exact equal permutation
   · filter_upwards [] with z
-    rw [rowProductAverage, dif_neg supported, actualAllocatedRootOrbitAverage, dif_neg supported]
+    rw [rowProductAverage, dite_eq_right supported, actualAllocatedRootOrbitAverage, dite_eq_right supported]
 
 section OriginalAnchor
 
@@ -466,7 +466,7 @@ private theorem originalAnchor_average_read
   let actual := actualRegularAnchorIndependentRealization cls anchor H
   by_cases supported : Supported actual
   · rw [actualRegularAnchorAssemblyProductAverage, rowProductAverage,
-      dif_pos supported, dif_pos supported]
+      dite_eq_left supported, dite_eq_left supported]
     apply congrArg (fun value : ℝ =>
       definition48InverseFactorialReal (assembly actual).ambient.molecule.1.data.layers.nonrootLineNumber * value)
     apply Finset.sum_congr rfl
@@ -481,7 +481,7 @@ private theorem originalAnchor_average_read
     exact rowProduct_paper_read row hd positive tau fA cumulant
       ((paperConfigurationMeasurableEquiv d s).symm head)
   · rw [actualRegularAnchorAssemblyProductAverage, rowProductAverage,
-      dif_neg supported, dif_neg supported]
+      dite_eq_right supported, dite_eq_right supported]
 
 /-- The original anchor's actual equation-(5.60) product orbit reads the
 allocated retained/single orbit on its SAME original paper root. Every

@@ -73,7 +73,7 @@ theorem measurePreserving_definition73AtomSlotPhasePairs
   have hmeasurable : Measurable
       (fun phases : M.Atom × Fin 2 → PhasePoint d ↦
         fun atom ↦ (phases (atom, 0), phases (atom, 1))) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro atom
     exact (measurable_pi_apply (atom, 0)).prodMk (measurable_pi_apply (atom, 1))
   refine (hpair.comp (hsplit.comp hindex)).congr hmeasurable ?_
@@ -136,7 +136,7 @@ theorem measurePreserving_definition73AtomOutputHistoryMeasurableEquiv
           (definition73BottomEndPhaseRestriction phases,
             fun atom ↦ (presentations atom).outgoingPhasePair phases)) :=
       measurable_definition73BottomEndPhaseRestriction.prodMk
-        (measurable_pi_lambda _ fun atom ↦ (presentations atom).measurable_outgoingPhasePair)
+        (Measurable.of_eval fun atom ↦ (presentations atom).measurable_outgoingPhasePair)
     refine (hpair.comp (hsplit.comp hindex)).congr hmeasurable ?_
     exact Filter.Eventually.of_forall (fun _ ↦ rfl)
   have hassoc := measurePreserving_prodAssoc

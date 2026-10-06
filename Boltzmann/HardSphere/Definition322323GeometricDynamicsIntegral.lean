@@ -138,7 +138,7 @@ theorem summable_abs_geometricSupportedFiber {data : MoleculeData}
   convert summable using 1
   funext initial
   by_cases member : initial.1 ∈ geometricReductionSupport deleted labels hd positive tau <;>
-    simp only [indicator_apply, member, if_true, if_false, abs_zero]
+    simp only [indicator_apply, member, ite_true, ite_false, abs_zero]
 
 /-- The unsigned operator in (3.10) is the raw preimage sum AFTER the
 original mixed indicator. These bars do not take the absolute value of f. -/

@@ -101,7 +101,7 @@ theorem strictPastCollisionWordGapPhase_top
       (physicalCollisionWordParticipant regular.strictPastCollisionOrderedPairs event slot))
     event (participant_mem_touches certificate regular event slot)
   unfold strictPastCollisionWordGapPhase
-  simp only [physicalCollisionWordPortEdge, dif_neg positive, Nat.add_sub_cancel]
+  simp only [physicalCollisionWordPortEdge, dite_eq_right positive, Nat.add_sub_cancel]
   unfold physicalCollisionWordRank
   erw [decoded]
 
@@ -259,7 +259,7 @@ theorem strictPastCollisionWordGapPhase_bottom
     have zeroOriginal : physicalCollisionWordRank regular.strictPastCollisionOrderedPairs event slot = 0 :=
       zeroRank
     simpa only [strictPastCollisionWordGapPhase, physicalCollisionWordPortEdge,
-      Nat.add_zero, dif_pos zeroOriginal] using actualInitial.symm
+      Nat.add_zero, dite_eq_left zeroOriginal] using actualInitial.symm
   · have rankPositive : 0 < rank := Nat.pos_of_ne_zero zeroRank
     have rankBound : rank < touches.card :=
       physicalCollisionWordRank_lt_touchCount regular.strictPastCollisionOrderedPairs event slot
@@ -278,7 +278,7 @@ theorem strictPastCollisionWordGapPhase_bottom
     have nonzeroOriginal : physicalCollisionWordRank regular.strictPastCollisionOrderedPairs event slot ≠ 0 :=
       zeroRank
     unfold strictPastCollisionWordGapPhase
-    simp only [physicalCollisionWordPortEdge, Nat.add_zero, dif_neg nonzeroOriginal]
+    simp only [physicalCollisionWordPortEdge, Nat.add_zero, dite_eq_right nonzeroOriginal]
     exact persistence.symm
 
 /-- Literal bottom-port phase reader, without any supplied phase alignment. -/

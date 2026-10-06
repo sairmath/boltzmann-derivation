@@ -50,10 +50,10 @@ theorem section15RootPadding_finishIndex (line : (Padded).data.incidence.Line) :
     ((Padded).data.layers.finishLayer line).endpointIndex =
       if (Padded).labels line ∈ H then ell + 1 else ell := by
   by_cases root : (Padded).labels line ∈ H
-  · rw [if_pos root]
+  · rw [ite_eq_left root]
     exact ((Padded).data.layers.isRootLine_iff_endpointIndex line).mp
       ((section15RootPadding_root_iff M ell H noLinks line).mpr root)
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     cases finish : (Padded).data.layers.finishLayer line with
     | physical layer =>
         exact Nat.le_antisymm (AtomLayer.le_upper layer) (AtomLayer.lower_le layer)

@@ -168,7 +168,7 @@ theorem ToyUpRun.four_count_zero_below_marked_source (M : RawIncidence)
   | @cons st st' fin cut steps hstep _ ih =>
       have hnot := M.toyUpStep_not_four_below_marked_source hpath hacyclic hC htop hbottom
         hconn hmarked hstep hinv hmono hRS
-      rw [toyUpCount_cons, if_neg hnot, Nat.add_zero]
+      rw [toyUpCount_cons, ite_eq_right hnot, Nat.add_zero]
       exact ih (hstep.upInvariant hinv)
         (M.monoProperty_step hpath hacyclic (M.isRegular_of_isCMolecule hC)
           htop hbottom hstep hinv hmono)

@@ -404,9 +404,9 @@ theorem p1218_remote_contact_weights_balance {ι : Type*} [Fintype ι]
   by_cases pair : M.PieceIsThirtyThreeA sa.1 sa.2
   · have noException : ¬ M.proposition1218StageTwoRemoteException S A sa.1 sa.2 :=
       fun exception => p1218_remoteException_not_pair exception pair
-    simp only [if_pos pair, if_neg noException, Nat.add_zero]
+    simp only [ite_eq_left pair, ite_eq_right noException, Nat.add_zero]
   · by_cases exception : M.proposition1218StageTwoRemoteException S A sa.1 sa.2
-    · simp only [if_neg pair, if_pos exception, Nat.zero_add]
+    · simp only [ite_eq_right pair, ite_eq_left exception, Nat.zero_add]
     · have empty : proposition1218StageTwoContactWeight events sa = 0 := by
         apply Finset.card_eq_zero.mpr
         apply Finset.eq_empty_iff_forall_notMem.mpr
@@ -415,7 +415,7 @@ theorem p1218_remote_contact_weights_balance {ι : Type*} [Fintype ι]
         have source := classified c
         rw [same] at source
         exact source.elim pair exception
-      simp only [if_neg pair, if_neg exception, empty, Nat.zero_add]
+      simp only [ite_eq_right pair, ite_eq_right exception, empty, Nat.zero_add]
 
 /-- The contacts and exact weights attached to the original I followed
 by Q, keeping its original single-component suffix D. All fields are

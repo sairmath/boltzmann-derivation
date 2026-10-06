@@ -77,7 +77,7 @@ private theorem fixedSide_apply_on_boundary {d N m : ℕ} {ε T : ℝ}
         (M.left e) (M.right e) (oneCollisionNormal ε (M.left e) (M.right e) p.1.1) k := by
   obtain ⟨side, atRoot⟩ := mem_matchingSectorBoundaryMask_iff.mp boundary
   rw [matchingFixedSideRealBranch_apply_of_contains ε M σ p.1.1 p.2.1 e k contains,
-    if_pos side, atRoot, sub_self]
+    ite_eq_left side, atRoot, sub_self]
   simp only [configurationFreeTransport, freeTransport_zero]
   change configurationCollisionUpdate
       (configurationFreeTransport (oneCollisionTime ε (M.left e) (M.right e) p.1.1) p.1.1)
@@ -100,18 +100,18 @@ private theorem fixedSide_apply_off_boundary {d N m : ℕ} {ε T : ℝ}
   rw [matchingFixedSideRealBranch_apply_of_contains ε M σ p.1.1 p.2.1 e k contains,
     matchingRealCandidate_apply_of_contains ε M p.1.1 p.2.1 e k contains]
   by_cases side : σ e = true
-  · rw [if_pos side]
+  · rw [ite_eq_left side]
     have afterWeak : oneCollisionTime ε (M.left e) (M.right e) p.1.1 ≤ p.2.1 := by
-      simpa only [if_pos side] using inSector e
+      simpa only [ite_eq_left side] using inSector e
     have notEqual : p.2.1 ≠ oneCollisionTime ε (M.left e) (M.right e) p.1.1 := by
       intro equal
       exact notBoundary (mem_matchingSectorBoundaryMask_iff.mpr ⟨side, equal⟩)
     have after : oneCollisionTime ε (M.left e) (M.right e) p.1.1 < p.2.1 :=
       lt_of_le_of_ne afterWeak notEqual.symm
     rw [oneCollisionRealCandidate_eq_outgoing ε (M.left e) (M.right e) p.1.1 after]
-  · rw [if_neg side]
+  · rw [ite_eq_right side]
     have before : p.2.1 ≤ oneCollisionTime ε (M.left e) (M.right e) p.1.1 := by
-      simpa only [if_neg side] using inSector e
+      simpa only [ite_eq_right side] using inSector e
     rw [oneCollisionRealCandidate_eq_incoming ε (M.left e) (M.right e) p.1.1 before]
 
 /-- On its own sector the fixed-side branch has exactly the finite

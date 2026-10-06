@@ -274,7 +274,7 @@ theorem definition73OriginalTargetPrefixEdgeEquiv_untouched
       Sum.inr ⟨labels.symm particle, noAtoms⟩ := by
   rw [originalGapDecode hWF hC firstLayer labels presentations tau hepsilon state hregular
     hD hinjective query particle gap]
-  simp only [originalLineGapEquiv, dif_neg noAtoms, Equiv.trans_apply, emptyLineFiberEquiv]
+  simp only [originalLineGapEquiv, dite_eq_right noAtoms, Equiv.trans_apply, emptyLineFiberEquiv]
   rfl
 
 /-- On each touched line the SAME map is literal indexing of ONE genuine
@@ -313,7 +313,7 @@ theorem definition73OriginalTargetPrefixEdgeEquiv_chronologicalGaps
   refine ⟨((originalPrefix.2.2.2.2.1 _).mp (List.get_mem originalPrefix.2.2.1.edges index)).2, ?_⟩
   rw [originalGapDecode hWF hC firstLayer labels presentations tau hepsilon state hregular
     hD hinjective query particle gap]
-  simp only [originalLineGapEquiv, dif_pos intersects, Equiv.trans_apply]
+  simp only [originalLineGapEquiv, dite_eq_left intersects, Equiv.trans_apply]
   exact retainedListFiberEquiv_apply target Selected labels particle originalPrefix.2.2.1.edges
     originalPrefix.2.2.2.1 originalPrefix.2.2.2.2.1 intersects index
 

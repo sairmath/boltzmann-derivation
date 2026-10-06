@@ -44,10 +44,10 @@ theorem section15RepairedA_record_count_eq_card (M : RawIncidence)
     simp only [List.get_eq_getElem, Fin.val_zero, Fin.val_succ,
       List.getElem_cons_zero, List.getElem_cons_succ] at ih ⊢
     by_cases shape : M.PieceIsThirtyThreeA entry.1 entry.2
-    · simp only [List.filter_cons, decide_eq_true shape, if_true, List.length_cons, if_pos shape]
+    · simp only [List.filter_cons, decide_eq_true shape, ite_true, List.length_cons, ite_eq_left shape]
       rw [ih, Nat.add_comm]
       congr 1
-    · simp only [List.filter_cons, decide_eq_false shape, Bool.false_eq_true, if_false, if_neg shape]
+    · simp only [List.filter_cons, decide_eq_false shape, Bool.false_eq_true, ite_false, ite_eq_right shape]
       rw [ih, Nat.zero_add]
       apply Finset.sum_congr rfl
       intro i _

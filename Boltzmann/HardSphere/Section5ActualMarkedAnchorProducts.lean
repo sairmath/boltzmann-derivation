@@ -455,7 +455,7 @@ theorem ae_actualRegularAnchorMarkedOrbitProducts_eq_assembly
         (actualRetainedAllocatedOrbitRow (realization cls anchor H) permutation two supported.1 supported.2)
         hd positive tau full f0 finite fA factorL1 cumulant previousL1)
     filter_upwards [each] with head equal
-    rw [dif_pos full, anchor_average_read, actualRegularAnchorAssemblyProductAverage, dif_pos supported,
+    rw [dite_eq_left full, anchor_average_read, actualRegularAnchorAssemblyProductAverage, dite_eq_left supported,
       actualRegularAnchorAssembly_nonrootCount]
     apply congrArg (fun value : ℝ =>
       definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) * value)
@@ -467,7 +467,7 @@ theorem ae_actualRegularAnchorMarkedOrbitProducts_eq_assembly
   · have notFull : ¬ anchor.representative.1.data.IsFull := fun full =>
       supported ((actualRegularAnchorAssembly_supported_iff cls anchor H).mpr full)
     filter_upwards [] with head
-    rw [dif_neg notFull, actualRegularAnchorAssemblyProductAverage, dif_neg supported]
+    rw [dite_eq_right notFull, actualRegularAnchorAssemblyProductAverage, dite_eq_right supported]
 
 end OriginalAnchor
 
@@ -498,16 +498,16 @@ theorem ae_actualRegularClassMarkedProducts_eq_assemblySum
       ae_actualRegularAnchorMarkedOrbitProducts_eq_assembly cls anchor H two hd positive tau
         f0 finite fA factorL1 cumulant previousL1)
     filter_upwards [each] with head equal
-    rw [actualRegularClassMarkedProducts_eq_markedOrbitSum, dif_pos present, dif_pos present]
+    rw [actualRegularClassMarkedProducts_eq_markedOrbitSum, dite_eq_left present, dite_eq_left present]
     by_cases full : anchor.representative.1.data.IsFull
-    · rw [dif_pos full]
+    · rw [dite_eq_left full]
       apply Finset.sum_congr rfl
       intro H _
-      exact (dif_pos full).symm.trans (equal H)
-    · rw [dif_neg full]
-      exact (Finset.sum_eq_zero (fun H _ => (dif_neg full).symm.trans (equal H) |>.symm)).symm
+      exact (dite_eq_left full).symm.trans (equal H)
+    · rw [dite_eq_right full]
+      exact (Finset.sum_eq_zero (fun H _ => (dite_eq_right full).symm.trans (equal H) |>.symm)).symm
   · filter_upwards [] with head
-    rw [actualRegularClassMarkedProducts_eq_markedOrbitSum, dif_neg present, dif_neg present]
+    rw [actualRegularClassMarkedProducts_eq_markedOrbitSum, dite_eq_right present, dite_eq_right present]
 
 end OriginalClass
 

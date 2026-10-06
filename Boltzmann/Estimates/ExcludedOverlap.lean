@@ -75,7 +75,7 @@ theorem compl_nonoverlapSet_eq_iUnion (d s : ℕ) (ε : ℝ) :
       ⋃ p : {p : Fin s × Fin s // p.1 ≠ p.2},
         closePairSet d s ε p.1.1 p.1.2 := by
   ext z
-  simp only [Set.mem_compl_iff, Boltzmann.nonoverlapSet, Set.mem_setOf_eq,
+  simp only [Set.mem_compl_iff, Boltzmann.nonoverlapSet, Set.mem_ofPred_eq,
     Boltzmann.Nonoverlap, Set.mem_iUnion, closePairSet, not_forall, not_le]
   constructor
   · rintro ⟨i, j, hij, hlt⟩

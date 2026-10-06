@@ -98,7 +98,7 @@ theorem section15TransUpRun_actual_action_output_shapes
         have hfold : ops.foldl (fun S op => S \ op.atoms) st.remaining =
             (op :: ops).foldl (fun S op => S \ op.atoms) st.remaining := by
           simp only [List.foldl_cons, hop, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hop]
+        rw [toyCutMainActions, dite_eq_left hop]
         rw [result_cast_outputs (M := M) hfold (congrArg M.ToyCutMainResult hfold.symm)]
         simpa [empty] using ih' data wf stateMap
       · have hop : op.atoms ≠ ∅ := fun h => empty (hatoms.symm.trans h)
@@ -121,7 +121,7 @@ theorem section15TransUpRun_actual_action_output_shapes
           simp only [inner, href, List.dropLast_singleton, List.map_nil,
             MoleculeData.toyCutMacroExecution_nil]
           exact List.Forall₂.cons (by simpa only [actualC, hatoms] using localShape) List.Forall₂.nil
-        rw [toyCutMainActions, dif_neg hop]
+        rw [toyCutMainActions, dite_eq_right hop]
         simpa [empty, actualC, inner] using List.rel_append hlocal later
 
 /-- The precise existing original-data replay has this correspondence,

@@ -61,7 +61,7 @@ theorem measurable_fixedRestriction (d : ℕ)
     (component : data.incidence.MoleculeComponent) :
     Measurable (fun fixed : Definition73FixedPhaseConfiguration d data.incidence =>
       fixedRestriction data wellFormed d fixed component) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (fixedEdgeOriginal data wellFormed component edge)
 

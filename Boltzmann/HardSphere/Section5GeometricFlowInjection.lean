@@ -147,7 +147,7 @@ trajectory value, read through the SAME physical particle embedding. -/
 theorem injectedFlow_on (phases : Configuration d N) (particle : Fin data.incidence.lineCount) :
     injectedFlow deleted labels hd positive tau query embedding phases (embedding particle) =
       geometricAllOTrajectory deleted labels hd positive tau (fun p => phases (embedding p)) query particle := by
-  rw [injectedFlow, dif_pos ⟨particle, rfl⟩]
+  rw [injectedFlow, dite_eq_left ⟨particle, rfl⟩]
   exact congrArg (geometricAllOTrajectory deleted labels hd positive tau (fun p => phases (embedding p)) query)
     ((Equiv.ofInjective embedding embedding.injective).symm_apply_apply particle)
 
@@ -165,7 +165,7 @@ theorem ae_injectedFlow_preserves
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 end
 end Boltzmann.HardSphere.Section5GeometricFlowInjection

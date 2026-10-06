@@ -85,7 +85,7 @@ private theorem restrict_spatial_closedBall_eq_open (d : ℕ)
     simp [same, bolLocalizationOpenRadius]
   · have positive : 0 < (d : ℝ) := by exact_mod_cast Nat.pos_of_ne_zero hd
     have nonzero : Real.sqrt (d : ℝ) ≠ 0 := (Real.sqrt_pos.mpr positive).ne'
-    simp only [bolLocalizationOpenRadius, if_neg hd]
+    simp only [bolLocalizationOpenRadius, ite_eq_right hd]
     have hnull : volume {x : Boltzmann.Position d | ‖x - a‖ = Real.sqrt (d : ℝ)} = 0 := by
       simpa only [sphere, dist_eq_norm] using
         Measure.addHaar_sphere_of_ne_zero (volume : Measure (Boltzmann.Position d)) a nonzero

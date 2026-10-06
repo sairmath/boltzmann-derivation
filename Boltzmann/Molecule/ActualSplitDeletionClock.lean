@@ -127,7 +127,7 @@ private theorem extendClock_apply
     (atom : ↥selected) :
     extendClock data hdata selected times atom.1 =
       times (selectedEquiv data hdata selected atom) := by
-  simp only [extendClock, dif_pos atom.2]
+  simp only [extendClock, dite_eq_left atom.2]
 
 private theorem clockReader_extendClock
     (data : MoleculeData) (hdata : data.WellFormed)

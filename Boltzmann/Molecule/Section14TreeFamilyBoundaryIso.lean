@@ -26,9 +26,9 @@ private theorem boundaryEdgeForm (edge : M.data.incidence.Edge) :
       | other => other) = M.data.incidence.edgeForm edge
   simp only [Finset.mem_singleton]
   by_cases root : edge = (M.wellFormed.lineEndWellFormed.topEndOf (M.section14RootLine tree.uniqueRoot)).val
-  · rw [if_pos root]
+  · rw [ite_eq_left root]
     exact ((tree.fixedRootEnd edge).mpr root).symm
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl

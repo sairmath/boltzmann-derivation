@@ -80,7 +80,7 @@ theorem q97_primitive_port_near_event_measurable (data : MoleculeData) {d k : �
           dist (z.1 (data.incidence.portEdge (witness.val i).1)).2
             (z.1 (data.incidence.portEdge (witness.val i).2)).2 ≤ D.epsOneMinusUpsilon} := by
     ext z
-    simp only [q97PrimitivePortNearEvent, Set.mem_setOf_eq, Set.mem_iInter]
+    simp only [q97PrimitivePortNearEvent, Set.mem_ofPred_eq, Set.mem_iInter]
   rw [description]
   refine MeasurableSet.iInter fun i => ?_
   exact (measurableSet_le
@@ -112,11 +112,11 @@ private theorem firstHitCell_measurable {V : Type} [MeasurableSpace V]
     (n : ℕ) (events : Fin n → Set V) (measurable : ∀ i, MeasurableSet (events i))
     (code : Fin (n + 1)) : MeasurableSet (firstHitCell n events code) := by
   by_cases early : code.val < n
-  · rw [firstHitCell, dif_pos early]
+  · rw [firstHitCell, dite_eq_left early]
     have description : {z : V | ∀ i : Fin n, i.val < code.val → z ∉ events i} =
         ⋂ i : Fin n, if i.val < code.val then (events i)ᶜ else Set.univ := by
       ext z
-      simp only [Set.mem_setOf_eq, Set.mem_iInter]
+      simp only [Set.mem_ofPred_eq, Set.mem_iInter]
       apply forall_congr'
       intro i
       by_cases before : i.val < code.val <;> simp [before]
@@ -125,11 +125,11 @@ private theorem firstHitCell_measurable {V : Type} [MeasurableSpace V]
     split_ifs
     · exact (measurable i).compl
     · exact MeasurableSet.univ
-  · rw [firstHitCell, dif_neg early]
+  · rw [firstHitCell, dite_eq_right early]
     have description : {z : V | ∀ i : Fin n, z ∉ events i} =
         ⋂ i : Fin n, (events i)ᶜ := by
       ext z
-      simp only [Set.mem_setOf_eq, Set.mem_iInter, Set.mem_compl_iff]
+      simp only [Set.mem_ofPred_eq, Set.mem_iInter, Set.mem_compl_iff]
     rw [description]
     exact MeasurableSet.iInter fun i => (measurable i).compl
 
@@ -151,14 +151,14 @@ private theorem firstHitCell_wellFormed {V : Type}
       exact order
     refine ⟨first.castSucc, ?_, ?_⟩
     · unfold firstHitCell
-      simp only [Fin.val_castSucc, dif_pos first.isLt]
+      simp only [Fin.val_castSucc, dite_eq_left first.isLt]
       refine ⟨nearFirst, ?_⟩
       intro i before member
       have order := least i member
       omega
     · intro other member
       by_cases early : other.val < n
-      · rw [firstHitCell, dif_pos early] at member
+      · rw [firstHitCell, dite_eq_left early] at member
         have order := least ⟨other.val, early⟩ member.1
         change first.val ≤ other.val at order
         have notBefore : ¬ first.val < other.val := fun before =>
@@ -166,15 +166,15 @@ private theorem firstHitCell_wellFormed {V : Type}
         apply Fin.ext
         change other.val = first.val
         omega
-      · rw [firstHitCell, dif_neg early] at member
+      · rw [firstHitCell, dite_eq_right early] at member
         exact False.elim (member first nearFirst)
   · refine ⟨Fin.last n, ?_, ?_⟩
     · unfold firstHitCell
-      simp only [Fin.val_last, dif_neg (Nat.lt_irrefl n)]
+      simp only [Fin.val_last, dite_eq_right (Nat.lt_irrefl n)]
       exact fun i member => found ⟨i, member⟩
     · intro other member
       by_cases early : other.val < n
-      · rw [firstHitCell, dif_pos early] at member
+      · rw [firstHitCell, dite_eq_left early] at member
         exact False.elim (found ⟨⟨other.val, early⟩, member.1⟩)
       · apply Fin.ext
         change other.val = n
@@ -248,7 +248,7 @@ theorem q97_primitive_port_witness_cell_near (data : MoleculeData) {d : ℕ}
       q97PrimitivePortNearEvent data D (q97PrimitivePortWitnessAt data k code) := by
   intro z member
   unfold q97PrimitivePortWitnessCell firstHitCell at member
-  simp only [Fin.val_castSucc, dif_pos code.isLt] at member
+  simp only [Fin.val_castSucc, dite_eq_left code.isLt] at member
   exact member.1
 
 /-- The final cell excludes every true static witness, including those not
@@ -261,7 +261,7 @@ theorem q97_primitive_port_witness_none_cell (data : MoleculeData) {d : ℕ}
         z ∉ q97PrimitivePortNearEvent data D witness} := by
   ext z
   rw [q97PrimitivePortWitnessCell, firstHitCell,
-    dif_neg (show ¬ (Fin.last (Fintype.card (q97PrimitivePortWitness data k))).val <
+    dite_eq_right (show ¬ (Fin.last (Fintype.card (q97PrimitivePortWitness data k))).val <
       Fintype.card (q97PrimitivePortWitness data k) from Nat.lt_irrefl _)]
   constructor
   · intro absent witness

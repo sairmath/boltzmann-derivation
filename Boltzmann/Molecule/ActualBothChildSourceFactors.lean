@@ -60,7 +60,7 @@ private theorem chosen_profiles (data : MoleculeData) (wf : data.WellFormed)
         simp only [childMaskLift, Finset.image_empty, Finset.union_empty] at aligned
         refine aligned.trans ?_
         simp only [maskedResidualProfiles, maskedVectorCoordinateProfile,
-          Finset.notMem_empty, and_false, if_false]
+          Finset.notMem_empty, and_false, ite_false]
         rfl
   | true =>
       have both := masked_profiles_both_children data wf selection parent mask ∅ vectors radial
@@ -72,7 +72,7 @@ private theorem chosen_profiles (data : MoleculeData) (wf : data.WellFormed)
         simp only [childMaskLift, Finset.image_empty, Finset.union_empty] at aligned
         refine aligned.trans ?_
         simp only [maskedResidualProfiles, maskedVectorCoordinateProfile,
-          Finset.notMem_empty, and_false, if_false]
+          Finset.notMem_empty, and_false, ite_false]
         rfl
 
 variable (data : MoleculeData) (wf : data.WellFormed)

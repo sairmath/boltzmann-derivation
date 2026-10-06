@@ -461,7 +461,7 @@ theorem subquadratic_product_on_same_partition
           velocity ((presentations atom).bottomEdgeAtSlot 1)‖) := by
       rw [← Finset.prod_biUnion disjoint, cover]
     _ ≤ ∏ entry ∈ pieces, blockB entry * Real.exp (c * blockWeight entry) :=
-      Finset.prod_le_prod
+      Finset.prod_le_prod₀
         (fun entry _ => Finset.prod_nonneg (fun _ _ => add_nonneg zero_le_one (norm_nonneg _)))
         blockEstimate
     _ = (∏ entry ∈ pieces, blockB entry) *

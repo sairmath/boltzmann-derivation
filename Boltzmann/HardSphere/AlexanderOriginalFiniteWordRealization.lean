@@ -56,7 +56,7 @@ private theorem glue_eventuallyEq_first_of_le
     · rfl
     · exact hs.symm
   · filter_upwards [Iio_mem_nhds before] with s hs
-    exact if_pos hs.le
+    exact ite_eq_left hs.le
 
 private theorem glue_eventuallyEq_second_of_le
     {d N : ℕ} {Γ Δ : ℝ → Boltzmann.Configuration d N} {cut t : ℝ}
@@ -69,7 +69,7 @@ private theorem glue_eventuallyEq_second_of_le
     · exact hs
     · rfl
   · filter_upwards [Ioi_mem_nhds after] with s hs
-    exact if_neg (not_le.mpr hs)
+    exact ite_eq_right (not_le.mpr hs)
 
 /-- Concatenate two actual local physical realizations with the same
 intermediate phase. Their free germs prove the real overlap equality;

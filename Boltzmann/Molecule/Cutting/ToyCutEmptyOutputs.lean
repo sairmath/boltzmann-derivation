@@ -52,7 +52,7 @@ theorem toyCutRaw_empty_iff (M : RawIncidence) (A : Finset M.Atom)
     have notCrosses : ¬ M.ToyCutCrosses A (M.toyCutEdgeEquiv A edge).val.1 := by
       rintro ⟨⟨p, hp, _⟩, _⟩
       exact noPort original p hp
-    rw [M.toyCutRaw_edgeForm, if_neg notCrosses, original]
+    rw [M.toyCutRaw_edgeForm, ite_eq_right notCrosses, original]
 
 variable (M : RawIncidence) (A : Finset M.Atom)
   (hempty : M.EmptyEndsHaveNoPorts)

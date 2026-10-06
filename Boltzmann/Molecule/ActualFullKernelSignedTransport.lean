@@ -122,7 +122,7 @@ theorem measurableEmbedding_fullFreeReader :
   refine MeasurableEmbedding.of_measurable_inverse reader ?_ recover
     (freeRootRecover_reader data wf first child d)
   rw [rangeDescription]
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun bond => ?_
   have leftClass : Measurable (fun free : FF =>
       (fullFreeReader data wf first child d (freeRootRecover data wf first child d free)).2
@@ -159,7 +159,7 @@ theorem measurableEmbedding_fullFixedReader (free : FF) :
   refine MeasurableEmbedding.of_measurable_inverse reader ?_ recover
     (fixedRootRecover_reader data wf first child d free)
   rw [rangeDescription]
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun bond => ?_
   have leftClass : Measurable (fun fixed : FX =>
       (fullFixedReader data wf first child d free (fixedRootRecover data wf first child d fixed)).2

@@ -39,7 +39,7 @@ theorem section15StrongFirstCut_atom_decode (data : MoleculeData)
     ⟨fun _ => ⟨0, 0⟩, fun atom => if atom = first then 1 else 0⟩
   have same := (data.toyCutInitialFreeMap_reader_port wf allC A 0 p z).2
   change (if first = first then (1 : ℝ) else 0) = (if second = first then 1 else 0) at same
-  simp only [if_neg unequal] at same
+  simp only [ite_eq_right unequal] at same
   norm_num at same
 
 end

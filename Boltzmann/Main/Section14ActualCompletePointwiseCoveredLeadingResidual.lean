@@ -159,7 +159,7 @@ private theorem paperRow_eq_boundary {parameters : Definition57Parameters} {ell 
       regularValue (actualLeadingFullSourceBoundary M supported hasAtom) epsilon tau g
         (Kinetic.freeTransport (-((ell : ℝ) * (tau.val : ℝ))) phase) := by
   unfold actualFNativePaperRow
-  rw [dif_pos supported, dif_pos hasAtom]
+  rw [dite_eq_left supported, dite_eq_left hasAtom]
   dsimp only
   exact signedTerm_choices (actualLeadingFullSourceBoundary M supported hasAtom)
     _ _ _ _ positive tau g _
@@ -252,7 +252,7 @@ private theorem qualified_at_measurable {d : ℕ} (data : MoleculeData)
     change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence | ∀ i,
       (∀ atom, data.incidence.EdgeAtAtomOnSide atom .top (edges i) → state.2 atom < (reader state : ℝ)) ∧
       (∀ atom, data.incidence.EdgeAtAtomOnSide atom .bottom (edges i) → (reader state : ℝ) ≤ state.2 atom)}
-    simp only [Set.setOf_forall, Set.setOf_and]
+    simp only [Set.ofPred_forall, Set.ofPred_and]
     exact MeasurableSet.iInter fun i =>
       (MeasurableSet.iInter fun atom => MeasurableSet.iInter fun _ =>
         measurableSet_lt (clockMeasurable atom) queryMeasurable).inter
@@ -260,7 +260,7 @@ private theorem qualified_at_measurable {d : ℕ} (data : MoleculeData)
         measurableSet_le queryMeasurable (clockMeasurable atom))
   have upper : MeasurableSet {state | ∀ i atom,
       data.incidence.EdgeAtAtomOnSide atom .bottom (edges i) → (reader state : ℝ) < state.2 atom} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun _ => MeasurableSet.iInter fun atom =>
       MeasurableSet.iInter fun _ => measurableSet_lt queryMeasurable (clockMeasurable atom)
   have incoming : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
@@ -397,7 +397,7 @@ private theorem paperRow_regularInput {parameters : Definition57Parameters} {ell
         ((M.1.section14RootBoundary_parent_iff r.uniqueRoot r.connected hasAtom parent r.current).mp relation)))
     B.section14CanonicalPresentations
   unfold actualFNativePaperRow
-  rw [dif_pos supported, dif_pos hasAtom]
+  rw [dite_eq_left supported, dite_eq_left hasAtom]
   dsimp only
   erw [← kernelRead, epsilonRead]
   unfold ownKernel ownChart
@@ -492,12 +492,12 @@ private theorem residual_lintegral_le_pairs {d : ℕ} (p : Proposition325Paramet
         by_contra outside
         apply nonzeroQ
         unfold Q MoleculeData.section14InputQ
-        rw [if_neg outside]
+        rw [ite_eq_right outside]
       obtain ⟨edges, owners, query, _, qualified⟩ := (cover state rhoZero particleCap residual).1
       have different : edges 0 ≠ edges 1 := fun equal => owners (congrArg _ equal)
       have inEvent : state ∈ events (edges 0, edges 1) := by
         change state ∈ pairEvent M (edges 0, edges 1) p.epsilon p.tau
-        rw [pairEvent, if_pos different]
+        rw [pairEvent, ite_eq_left different]
         refine ⟨domain, query, ?_⟩
         have read : ![edges 0, edges 1] = edges := by funext i; fin_cases i <;> rfl
         rw [read]
@@ -644,7 +644,7 @@ private theorem contacts_read {parameters : Definition57Parameters} {ell d : ℕ
       else 0)) / ((definition537Definition511FParticleCount cls - 1).factorial : ℝ≥0∞) = _
   by_cases supported : (Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0
   · by_cases hasAtom : Nonempty (Quotient.out cls).1.data.incidence.Atom
-    · simp only [dif_pos supported, dif_pos hasAtom]
+    · simp only [dite_eq_left supported, dite_eq_left hasAtom]
       have pairRead (pair : (Quotient.out cls).1.data.incidence.Edge ×
           (Quotient.out cls).1.data.incidence.Edge) :
         (if pair.1 ≠ pair.2 then
@@ -655,8 +655,8 @@ private theorem contacts_read {parameters : Definition57Parameters} {ell d : ℕ
                 (ownChart (Quotient.out cls) supported hasAtom tau phase)
           else 0) = pairMass (Quotient.out cls) supported hasAtom pair epsilon tau g phase := by
         by_cases different : pair.1 ≠ pair.2
-        · simp only [pairMass, pairEvent, if_pos different]
-        · simp only [if_neg different, pairMass, pairEvent, Set.indicator_empty,
+        · simp only [pairMass, pairEvent, ite_eq_left different]
+        · simp only [ite_eq_right different, pairMass, pairEvent, Set.indicator_empty,
             lintegral_zero, mul_zero]
       change (∑ _ : NonrootLinePermutation (Quotient.out cls).1,
         ∑' pair : (Quotient.out cls).1.data.incidence.Edge × (Quotient.out cls).1.data.incidence.Edge,
@@ -671,16 +671,16 @@ private theorem contacts_read {parameters : Definition57Parameters} {ell d : ℕ
         (L := SummationFilter.unconditional
           ((Quotient.out cls).1.data.incidence.Edge × (Quotient.out cls).1.data.incidence.Edge)) pairRead
       rw [sumRead]
-      simp only [classContacts, dif_pos supported, dif_pos hasAtom]
+      simp only [classContacts, dite_eq_left supported, dite_eq_left hasAtom]
       rw [Finset.sum_const, Finset.card_univ, NonrootLinePermutation.card,
         original_nonroot_count, nsmul_eq_mul, mul_comm]
       exact ENNReal.mul_div_cancel_right
         (by exact_mod_cast Nat.factorial_ne_zero (definition537Definition511FParticleCount cls - 1))
         (ENNReal.natCast_ne_top _)
-    · simp only [classContacts, dif_pos supported, dif_neg hasAtom, tsum_zero,
+    · simp only [classContacts, dite_eq_left supported, dite_eq_right hasAtom, tsum_zero,
         Finset.sum_const_zero]
       exact ENNReal.zero_div
-  · simp only [classContacts, dif_neg supported, tsum_zero, Finset.sum_const_zero]
+  · simp only [classContacts, dite_eq_right supported, tsum_zero, Finset.sum_const_zero]
     exact ENNReal.zero_div
 
 private def paperClass {parameters : Definition57Parameters} {ell d : ℕ}
@@ -731,8 +731,8 @@ private theorem class_bound {d : ℕ} (p : Proposition325Parameters)
   have read : actualCompletePointwiseCoveredNativeClass p current cls two hd g phase -
       paperClass cls p.epsilon p.tau g phase = (∑ permutation, (native permutation - paper permutation)) / denominator := by
     unfold actualCompletePointwiseCoveredNativeClass
-    rw [dif_pos supported, dif_pos hasAtom]
-    erw [if_pos (show M.1.data.incidence.recollisionNumber M.1.wellFormed.bondOrientation Finset.univ = 0 ∧
+    rw [dite_eq_left supported, dite_eq_left hasAtom]
+    erw [ite_eq_left (show M.1.data.incidence.recollisionNumber M.1.wellFormed.bondOrientation Finset.univ = 0 ∧
       M.1.data.incidence.lineCount < p.Lambda current.1 from ⟨rhoZero, particleCap⟩)]
     change (∑ permutation, native permutation) / denominator -
       (∑ permutation, paper permutation) / denominator = _
@@ -749,7 +749,7 @@ private theorem class_bound {d : ℕ} (p : Proposition325Parameters)
   have nonroot : P.1.data.layers.nonrootLineNumber = definition537Definition511FParticleCount cls - 1 := by
     change M.1.data.layers.nonrootLineNumber = _
     exact original_nonroot_count cls
-  simp only [classContacts, dif_pos supported, dif_pos hasAtom]
+  simp only [classContacts, dite_eq_left supported, dite_eq_left hasAtom]
   rw [Finset.sum_const, Finset.card_univ, NonrootLinePermutation.card, nonroot, nsmul_eq_mul]
   have denominatorRead : ENNReal.ofReal denominator =
       ((definition537Definition511FParticleCount cls - 1).factorial : ℝ≥0∞) := by
@@ -826,7 +826,7 @@ theorem actualCompletePointwiseCoveredNative_positiveLeadingResidual_le_errorOwn
           (Quotient.out cls).1.data.incidence.lineCount < p.Lambda current.1 := active
       have fields := active
       obtain ⟨full, links, hasAtom, rhoZero, particleCap⟩ := fields
-      simp only [native, paper, if_pos literal]
+      simp only [native, paper, ite_eq_left literal]
       exact class_bound p current cls two hd ⟨full, links⟩ hasAtom rhoZero particleCap
         g gMeasurable gIntegrable phase
     · have literal : ¬ ((Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0 ∧
@@ -834,7 +834,7 @@ theorem actualCompletePointwiseCoveredNative_positiveLeadingResidual_le_errorOwn
           (Quotient.out cls).1.data.incidence.recollisionNumber
             (Quotient.out cls).1.wellFormed.bondOrientation Finset.univ = 0 ∧
           (Quotient.out cls).1.data.incidence.lineCount < p.Lambda current.1) := active
-      simp only [native, paper, if_neg literal, sub_self, abs_zero, ENNReal.ofReal_zero]
+      simp only [native, paper, ite_eq_right literal, sub_self, abs_zero, ENNReal.ofReal_zero]
       exact bot_le
   have agreement : Definition57320ExactTParameterAgreement parameters current.1 (p.tParameters current) :=
     ⟨rfl, rfl, rfl⟩

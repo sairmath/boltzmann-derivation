@@ -84,7 +84,7 @@ instance measurableEqParameters (mask : Mask spine) (d : ℕ) :
           ((ℝ × Velocity d) × Parameters next d) ×
             ((ℝ × Velocity d) × Parameters next d) => point.1.2))
         measurable_snd.snd
-      simpa only [Set.diagonal, Prod.ext_iff, Set.setOf_and] using head.inter tail
+      simpa only [Set.diagonal, Prod.ext_iff, Set.ofPred_and] using head.inter tail
   | sameSideTwo _ _ _ _ _ next ih => exact ih
   | mixedTwo _ _ _ _ _ _ _ _ _ _ next ih => exact ih
 

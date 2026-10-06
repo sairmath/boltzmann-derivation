@@ -38,7 +38,7 @@ theorem section14RootBoundary_inputQ (M : LabeledMolecule)
   unfold MoleculeData.section14InputQ
   by_cases inside : state.2 ∈ definition73RealAssociatedTimeDomain M.data.layers tau
   · have boundaryInside : boundaryState.2 ∈ definition73RealAssociatedTimeDomain B.data.layers tau := domain.mpr inside
-    rw [if_pos inside, if_pos boundaryInside]
+    rw [ite_eq_left inside, ite_eq_left boundaryInside]
     rw [← B.wellFormed.lineEndWellFormed.lineEquivBottomEnd.prod_comp,
       ← M.wellFormed.lineEndWellFormed.lineEquivBottomEnd.prod_comp]
     apply Finset.prod_congr rfl
@@ -51,7 +51,7 @@ theorem section14RootBoundary_inputQ (M : LabeledMolecule)
     rfl
   · have boundaryOutside : boundaryState.2 ∉ definition73RealAssociatedTimeDomain B.data.layers tau :=
       fun member => inside (domain.mp member)
-    rw [if_neg inside, if_neg boundaryOutside]
+    rw [ite_eq_right inside, ite_eq_right boundaryOutside]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

@@ -177,7 +177,7 @@ theorem generalCutRaw_portEdge_untouched (port : M.Port)
   classical
   change generalCutEdgeNaming hpath hacyclic selection
     (generalCutPortTarget hpath hacyclic selection port) = _
-  simp only [generalCutPortTarget, originalPortEncode, dif_neg untouched, generalCutPortBlockTarget]
+  simp only [generalCutPortTarget, originalPortEncode, dite_eq_right untouched, generalCutPortBlockTarget]
 
 /-- Each affected source block is routed to exactly its derived local incidence. -/
 theorem generalCutRaw_portEdge_affected (block : AffectedOriginalPortBlocks hpath selection) :

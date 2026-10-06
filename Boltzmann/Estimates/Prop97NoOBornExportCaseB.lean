@@ -1,6 +1,6 @@
 module
 
-public import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
+public import all Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
@@ -89,9 +89,6 @@ open Boltzmann.Molecule.ActualProfileCutTree.P818 Boltzmann.Molecule.RawIncidenc
 open Boltzmann.HardSphere.Proposition97ErrorFinale
 open scoped BigOperators
 
-open private caseBScaleData caseB_jOne_choose caseB_leaf_count caseB_parent_image caseB_parent_shape
-  caseB_rank_credit caseB_upper_layer_thin caseB_upper_rank caseB_upper_sum_le
-  from Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
 
 /-- The Case B target of Proposition 12.11 with the lower no-weak export of
 its Output. -/

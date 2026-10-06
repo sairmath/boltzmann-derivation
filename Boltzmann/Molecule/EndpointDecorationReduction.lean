@@ -37,14 +37,14 @@ private theorem markedParent (data : MoleculeData) (marks : Finset data.incidenc
       data.incidence.edgeForm edge) = .bond ∧ _ ∧ _) ↔ _
   constructor <;> rintro ⟨edge, bond, bottom, top⟩
   · by_cases member : edge ∈ marks
-    · simp only [if_pos member, reduceCtorEq] at bond
-    · exact ⟨edge, by simpa only [if_neg member] using bond, bottom, top⟩
+    · simp only [ite_eq_left member, reduceCtorEq] at bond
+    · exact ⟨edge, by simpa only [ite_eq_right member] using bond, bottom, top⟩
   · refine ⟨edge, ?_, bottom, top⟩
     have absent : edge ∉ marks := by
       intro member
       rw [free edge member] at bond
       cases bond
-    simpa only [if_neg absent] using bond
+    simpa only [ite_eq_right absent] using bond
 
 /-- Mark selected free ends in an actual associated reduction. Every
 segment/event map and the trajectory itself stay literal. -/

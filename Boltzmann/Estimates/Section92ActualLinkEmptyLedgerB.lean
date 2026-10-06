@@ -183,7 +183,7 @@ theorem terminalFactor_le_one (a : MultiLinkAssignmentB output leaf select)
     (positive : 0 < epsilon) (small : epsilon ≤ 1)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) :
     a.terminalFactor state ≤ 1 :=
-  Finset.prod_le_one' fun l _ => linkFactorB_le_one output leaf positive small l state
+  Finset.prod_le_one fun l _ => linkFactorB_le_one output leaf positive small l state
 
 /-- At the terminal index the weight times the terminal factor is the product of
 the factors of all links. -/
@@ -411,11 +411,11 @@ theorem prod_emptyEndFactorCore_eq (ledger : EmptyEndLedgerB output leaf select)
     intro e _
     unfold relievedFactor
     by_cases member : e ∈ ledger.relocated ∪ ledger.unpaid
-    · rw [if_pos member, if_pos member]
+    · rw [ite_eq_left member, ite_eq_left member]
       obtain ⟨empty, good⟩ := ledger.goodEmpty e member
       unfold emptyEndFactorCore
-      rw [if_pos empty, if_pos good]
-    · rw [if_neg member, if_neg member, mul_one]
+      rw [ite_eq_left empty, ite_eq_left good]
+    · rw [ite_eq_right member, ite_eq_right member, mul_one]
   rw [Finset.prod_congr rfl termwise, Finset.prod_mul_distrib, Finset.prod_ite_mem,
     Finset.prod_const]
   congr 2

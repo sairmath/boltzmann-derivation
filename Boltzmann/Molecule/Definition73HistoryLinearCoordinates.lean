@@ -78,9 +78,9 @@ def definition73AtomOutputHistoryContinuousLinearEquiv
       | inl bottom => fun_prop
       | inr atomSlot =>
         by_cases hslot : atomSlot.2 = 0
-        · simp only [if_pos hslot]
+        · simp only [ite_eq_left hslot]
           fun_prop
-        · simp only [if_neg hslot]
+        · simp only [ite_eq_right hslot]
           fun_prop
     · fun_prop
 

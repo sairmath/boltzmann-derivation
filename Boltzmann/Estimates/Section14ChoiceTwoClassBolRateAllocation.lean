@@ -234,7 +234,7 @@ theorem piece_weighted_le_supported
   have factorEq : Section14SupportedTerminalAmplitude.factor (Bd).data original tau epsilon (beta / 8) state =
       Real.exp (-(beta / 8) * ((∑ edge ∈ (Bd).data.incidence.bottomEndEdges, energyOf edge) -
         ∑ edge ∈ (Bd).data.incidence.fixedEndEdges, energyOf edge)) / P := by
-    rw [Section14SupportedTerminalAmplitude.factor, if_pos ⟨domain, contact⟩]
+    rw [Section14SupportedTerminalAmplitude.factor, ite_eq_left ⟨domain, contact⟩]
     rfl
   have amplitudeEq : Section14SupportedTerminalAmplitude.factor (Bd).data original tau epsilon (beta / 8) state =
       Real.exp (-(beta / 8) * rest) / P := by

@@ -331,14 +331,14 @@ theorem CPSAtB.support {target : MoleculeData} {dimension : ℕ}
     funext b original
     by_cases hQ : Q original = 0
     · simp only [hQ, zero_mul]
-    · rw [if_pos (originalSupport original hQ)]
+    · rw [ite_eq_left (originalSupport original hQ)]
   have same := joint (fun b state original => if regular state then H b original else 0)
     scalar state
   rw [← gate] at same
   have vanishes : current.lift
       (fun b original => Q original * (if regular state then H b original else 0))
       scalar state = 0 := by
-    simpa only [if_neg outside, mul_zero] using zero scalar state
+    simpa only [ite_eq_right outside, mul_zero] using zero scalar state
   exact nonzero (same.trans vanishes)
 
 /-- An integration node with the free-input readback keeps zero and joint. -/

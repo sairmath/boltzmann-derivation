@@ -54,14 +54,14 @@ theorem isOpen_matchingRawBranchDomain {d N m : ℕ} (ε : ℝ)
       ⋂ e, {Z : Boltzmann.Configuration d N |
         σ e = true → Z ∈ oneCollisionRawDomain ε (M.left e) (M.right e)} := by
     ext Z
-    simp only [matchingRawBranchDomain, mem_setOf_eq, mem_iInter]
+    simp only [matchingRawBranchDomain, mem_ofPred_eq, mem_iInter]
   rw [equal]
   apply isOpen_iInter_of_finite
   intro e
   by_cases reflected : σ e = true
   · simpa only [reflected, true_implies, setOf_mem_eq] using
       isOpen_oneCollisionRawDomain (d := d) ε (M.left e) (M.right e)
-  · simpa only [reflected, Bool.false_eq_true, false_implies, setOf_true] using
+  · simpa only [reflected, Bool.false_eq_true, false_implies, ofPred_true] using
       (isOpen_univ : IsOpen (Set.univ : Set (Boltzmann.Configuration d N)))
 
 private theorem contDiffAt_actualOutgoingPairFlight_raw
@@ -131,10 +131,10 @@ theorem contDiffAt_matchingFixedSideRealBranch {d N m : ℕ} (ε : ℝ)
       exact matchingFixedSideRealBranch_apply_of_contains ε M σ q.1 q.2 e k contains
     rw [formula]
     by_cases reflected : σ e = true
-    · simp only [if_pos reflected]
+    · simp only [ite_eq_left reflected]
       exact contDiffAt_pi.mp (contDiffAt_actualOutgoingPairFlight_raw ε
         (M.left e) (M.right e) (M.left_ne_right e) p (raw e reflected)) k
-    · simp only [if_neg reflected]
+    · simp only [ite_eq_right reflected]
       unfold configurationFreeTransport freeTransport
       fun_prop
   · have unused : ∀ e, ¬ M.Contains e k := not_exists.mp hasEdge
@@ -180,18 +180,18 @@ private theorem contDiffAt_oneCollisionBranch_joint_raw
   apply contDiffAt_pi.mpr
   intro k
   by_cases first : k = i
-  · simp only [oneCollisionBranch, if_pos first]
+  · simp only [oneCollisionBranch, ite_eq_left first]
     unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
       collisionCoefficient Boltzmann.position Boltzmann.velocity
     dsimp only
     fun_prop
   · by_cases second : k = j
-    · simp only [oneCollisionBranch, if_neg first, if_pos second]
+    · simp only [oneCollisionBranch, ite_eq_right first, ite_eq_left second]
       unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
         collisionCoefficient Boltzmann.position Boltzmann.velocity
       dsimp only
       fun_prop
-    · simp only [oneCollisionBranch, if_neg first, if_neg second]
+    · simp only [oneCollisionBranch, ite_eq_right first, ite_eq_right second]
       unfold freeTransport
       fun_prop
 
@@ -247,7 +247,7 @@ theorem matchingFixedBackwardBranch_apply_of_contains {d N m : ℕ}
   have hasEdge : ∃ f, M.Contains f k := ⟨e, contains⟩
   have same : Classical.choose hasEdge = e :=
     M.contains_unique (Classical.choose_spec hasEdge) contains
-  simp only [matchingFixedBackwardBranch, dif_pos hasEdge, same]
+  simp only [matchingFixedBackwardBranch, dite_eq_left hasEdge, same]
 
 /-- Unused labels in the backward formula are exactly free transports,
 independently of all other edges and their computed root times. -/
@@ -258,7 +258,7 @@ theorem matchingFixedBackwardBranch_apply_unused {d N m : ℕ}
     matchingFixedBackwardBranch ε M σ Z t k = configurationFreeTransport (-t) Z k := by
   classical
   have noEdge : ¬ ∃ e, M.Contains e k := not_exists.mpr unused
-  simp only [matchingFixedBackwardBranch, dif_neg noEdge]
+  simp only [matchingFixedBackwardBranch, dite_eq_right noEdge]
 
 /-- An empty matching has the literal everywhere-defined free backward
 formula, with no physical-state certification inserted. -/
@@ -293,10 +293,10 @@ theorem contDiffAt_matchingFixedBackwardBranch {d N m : ℕ} (ε : ℝ)
       exact matchingFixedBackwardBranch_apply_of_contains ε M σ q.1 q.2 e k contains
     rw [formula]
     by_cases reflected : σ e = true
-    · simp only [if_pos reflected]
+    · simp only [ite_eq_left reflected]
       exact contDiffAt_pi.mp (contDiffAt_oneCollisionInverse_joint_raw ε
         (M.left e) (M.right e) p (raw e reflected)) k
-    · simp only [if_neg reflected]
+    · simp only [ite_eq_right reflected]
       unfold configurationFreeTransport freeTransport
       fun_prop
   · have unused : ∀ e, ¬ M.Contains e k := not_exists.mp hasEdge

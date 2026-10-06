@@ -94,7 +94,7 @@ theorem section14_absent_child_line_only_root (M : LabeledMolecule) (root : M.da
     intro bond
     change (if hb : N.edgeForm edge = .bond then
       some (M.wellFormed.bondOrientation.childAtom ⟨edge, hb⟩) else none) = none at absent
-    rw [dif_pos bond] at absent
+    rw [dite_eq_left bond] at absent
     cases absent
   have notEmpty : N.edgeForm edge ≠ .emptyEnd :=
     N.edgeForm_ne_emptyEnd_of_edgeAtAtomOnSide M.wellFormed.linePathWellFormed.emptyEndArity incidence
@@ -151,11 +151,11 @@ theorem section14_original_branch_lines_disjoint (M : LabeledMolecule)
   cases first : M.section14OriginalChildAtSlot root presentation 0 with
   | none =>
       have owner : line = M.data.incidence.lineOfEdge (M.data.incidence.portEdge presentation.bottomFirst) := by
-        simpa only [section14OriginalBranchLines, first, if_true, Finset.mem_singleton] using firstLine
+        simpa only [section14OriginalBranchLines, first, ite_true, Finset.mem_singleton] using firstLine
       cases second : M.section14OriginalChildAtSlot root presentation 1 with
       | none =>
           have otherOwner : line = M.data.incidence.lineOfEdge (M.data.incidence.portEdge presentation.bottomSecond) := by
-            simpa only [section14OriginalBranchLines, second, show (1 : Fin 2) ≠ 0 by decide, if_false, Finset.mem_singleton] using secondLine
+            simpa only [section14OriginalBranchLines, second, show (1 : Fin 2) ≠ 0 by decide, ite_false, Finset.mem_singleton] using secondLine
           let pair : M.data.incidence.BottomPortPair root :=
             ⟨presentation.bottomFirst, presentation.bottomSecond,
               presentation.bottomFirst_ne_second, presentation.bottomPortsAt_eq_pair⟩
@@ -174,7 +174,7 @@ theorem section14_original_branch_lines_disjoint (M : LabeledMolecule)
       cases second : M.section14OriginalChildAtSlot root presentation 1 with
       | none =>
           have owner : line = M.data.incidence.lineOfEdge (M.data.incidence.portEdge presentation.bottomSecond) := by
-            simpa only [section14OriginalBranchLines, second, show (1 : Fin 2) ≠ 0 by decide, if_false, Finset.mem_singleton] using secondLine
+            simpa only [section14OriginalBranchLines, second, show (1 : Fin 2) ≠ 0 by decide, ite_false, Finset.mem_singleton] using secondLine
           have equal := M.section14_absent_child_line_only_root root allDescendants presentation 1 second firstAtom
             (owner ▸ firstOnLine)
           exact rootAbsent 0 firstChild first (equal ▸ firstBelow)

@@ -151,14 +151,14 @@ theorem legacyLeaves_of_empty : {O : ToyCutReadOutput N.incidence d} →
       rw [BaseCorrespondence.legacyState_atoms, hB]
       rfl
   | _, .cut _ _ _ _, _, _, _, hB => by
-      rw [legacyLeaves, if_pos hB]
+      rw [legacyLeaves, ite_eq_left hB]
 
 theorem legacyCuts_of_empty : {O : ToyCutReadOutput N.incidence d} →
     (tree : Section15NativeCutTree N.incidence d O) → {S B : Finset N.incidence.Atom} →
       (R : NativeRealizes N d S B O) → (i : ℕ) → B = ∅ → legacyCuts base hN hC tree R i = []
   | _, .leaf _, _, _, _, _, _ => rfl
   | _, .cut _ _ _ _, _, _, _, _, hB => by
-      rw [legacyCuts, if_pos hB]
+      rw [legacyCuts, ite_eq_left hB]
 
 /-- Every realized leaf lies inside the root's atoms. -/
 theorem realizedLeaves_subset : {O : ToyCutReadOutput N.incidence d} →
@@ -188,12 +188,12 @@ theorem legacyLeaves_eq_flatMap : {O : ToyCutReadOutput N.incidence d} →
       rw [legacyLeaves, realizedLeaves, List.flatMap_append,
         ← legacyLeaves_eq_flatMap free, ← legacyLeaves_eq_flatMap fixed]
       by_cases hB : B = ∅
-      · rw [if_pos hB, legacyLeaves_of_empty base hN hC free _
+      · rw [ite_eq_left hB, legacyLeaves_of_empty base hN hC free _
           (Finset.subset_empty.mp (hB ▸ R.decodeSet_subset A)),
           legacyLeaves_of_empty base hN hC fixed _
             (Finset.subset_empty.mp ((Finset.sdiff_subset).trans (Finset.subset_empty.mpr hB)))]
         rfl
-      · rw [if_neg hB]
+      · rw [ite_eq_right hB]
 
 /-- **The legacy cuts are legal and replace the root's legacy component by the
 legacy leaves.**  From any molecule `pre ++ legacyState S B :: post` with
@@ -296,7 +296,7 @@ theorem legal_and_foldl_legacyCuts : {O : ToyCutReadOutput N.incidence d} →
             have := (base.mem_image_iff (B \ Af) a).mpr ha
             rw [h] at this
             exact Finset.notMem_empty _ this
-      rw [legacyCuts, if_neg hB, legacyLeaves, if_neg hB]
+      rw [legacyCuts, ite_eq_right hB, legacyLeaves, ite_eq_right hB]
       refine ⟨⟨hlegal₀, ?_⟩, ?_⟩
       · rw [hcut, CutList.legal_append]
         refine ⟨by simpa only [List.append_assoc] using hfree.1, ?_⟩

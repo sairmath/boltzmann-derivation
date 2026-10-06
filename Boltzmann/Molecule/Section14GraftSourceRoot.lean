@@ -43,7 +43,7 @@ include occupied in
 theorem rootEdge_bond : edgeForm branch (rootEdge branch) = .bond := by
   cases branch with
   | none => exact False.elim (occupied rfl)
-  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [edgeForm, if_true]
+  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [edgeForm, ite_true]
 
 end
 end Boltzmann.Molecule.Section14GraftBranch

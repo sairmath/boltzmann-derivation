@@ -227,7 +227,7 @@ def endRadiusSet (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
 theorem measurableSet_endRadiusSet (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (endRadiusSet (source := source) (d := d) X) := by
   unfold endRadiusSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -242,7 +242,7 @@ def velocityCapSet (Cv : ℝ) :
 theorem measurableSet_velocityCapSet (Cv : ℝ) :
     MeasurableSet (velocityCapSet (source := source) (d := d) p Cv) := by
   unfold velocityCapSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

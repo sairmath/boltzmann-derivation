@@ -169,7 +169,7 @@ theorem continuousOn_alexanderInvariantQuotientRealTimeEquiv_matchingChart
   have restricted : Continuous (fun p : B =>
       alexanderInvariantQuotientRealTimeEquiv hε p.1.1 p.1.2) :=
     ambient.subtype_mk (fun p => (alexanderInvariantQuotientRealTimeEquiv hε p.1.1 p.1.2).property)
-  exact continuousOn_iff_continuous_restrict.mpr restricted
+  exact continuousOn_iff_continuous_domRestrict.mpr restricted
 
 /-- Every point of the actual invariant quotient image has a genuine
 open matching neighborhood and a positive time interval on which the

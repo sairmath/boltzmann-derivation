@@ -124,10 +124,10 @@ theorem section14_originalTree_zero_input_le_retained_liminf
     dsimp only [F]
     simp_rw [flux]
     by_cases member : section14SignedAngularAtomTimes schedule (fun index => (parameters index).1) ∈ D
-    · simp only [if_pos member]
+    · simp only [ite_eq_left member]
       exact ENNReal.Tendsto.const_mul product (Or.inr (M.surface_flux_finite uniqueRoot connected hasAtom allDescendants rhoZero
         schedule presentations 0 M.data.incidence.atomCount le_rfl (fun _ => z) parameters))
-    · simp only [if_neg member, mul_zero]
+    · simp only [ite_eq_right member, mul_zero]
       exact tendsto_const_nhds
   let Q := fun state : State => ∏ edge : (B).data.incidence.BottomEnd, ENNReal.ofReal |h edge (state.1 edge.1)|
   have hQ : Measurable Q := by

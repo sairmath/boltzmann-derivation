@@ -72,10 +72,10 @@ private theorem weighted_scaled_branch
     rw [same]
     exact scalarEmbedding.comp residualEmbedding
   have imageMeasurable : MeasurableSet (phi '' s) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact positionEmbedding.measurableSet_range
   have residualImageMeasurable : MeasurableSet (f '' s) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact residualEmbedding.measurableSet_range
   obtain ⟨inverse, inverseMeasurable, inverseEq⟩ :=
     positionEmbedding.exists_measurable_extend

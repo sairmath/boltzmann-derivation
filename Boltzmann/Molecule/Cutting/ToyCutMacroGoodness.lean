@@ -174,7 +174,7 @@ private theorem macro_comparisons (data : MoleculeData) (hdata : data.WellFormed
     rw [M.toyCutOutputFree_edgeForm A (data.toyCutLayers hdata A)
       (data.toyCutLinks hdata A) (data.toyCutData_wellFormed hdata A) hC]
     change _ = if M.SegmentIntact Finset.univ _ then _ else _
-    rw [if_pos (M.segmentIntact_univ _)]
+    rw [ite_eq_left (M.segmentIntact_univ _)]
   have hlayer : ∀ a : R.Atom, (F.layers.atomLayer (atoms a)).1 =
       ((M.toyRefinementLayerReaders data.layers Finset.univ A).atomLayer a).1 := by
     intro a

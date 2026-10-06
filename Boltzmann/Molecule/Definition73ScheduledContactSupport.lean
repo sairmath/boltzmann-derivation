@@ -80,7 +80,7 @@ theorem mem_definition73RegularContactStateSet_update_of_index_lt
       ((presentations writer).updateAllEdgePhaseTimeState state output).2 reader =
         state.2 reader := congrArg Prod.snd hcoordinates
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, hincoming, houtgoing, htime]
+    Set.mem_ofPred_eq, hincoming, houtgoing, htime]
 
 private theorem ae_mem_regularContactStateSet_after_later_step
     (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)

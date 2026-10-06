@@ -103,7 +103,7 @@ theorem definition73FixedBottomLiteralResidualCompactTest_zero_eq_integral
           hpath presentations epsilon bottom (coordinates.symm 0)).toReal *
         test (coordinates.symm 0) else 0) = _
   by_cases zeroIn : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∈ coordinates.target
-  · simp only [if_pos zeroIn]
+  · simp only [ite_eq_left zeroIn]
     have strict : coordinates.symm 0 ∈
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom :=
       coordinates.map_target zeroIn
@@ -112,7 +112,7 @@ theorem definition73FixedBottomLiteralResidualCompactTest_zero_eq_integral
       coordinates.right_inv zeroIn
     rw [fluxRatio_toReal_eq_one_of_literalResidual_zero hpath presentations epsilon
       bottom (coordinates.symm 0) strict literalZero, one_mul]
-  · simp only [if_neg zeroIn]
+  · simp only [ite_eq_right zeroIn]
 
 end
 

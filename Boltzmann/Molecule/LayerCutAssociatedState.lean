@@ -219,7 +219,7 @@ theorem layerCutAssociatedState_regular {d : ℕ} {epsilon : ℝ}
   have kindRead : (data.layerCutMoleculeData wellFormed layer).incidence.atomKind atom =
       data.incidence.atomKind ((data.layerCutAtomEquivIdentity layer).symm atom).1 := rfl
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+    Set.mem_ofPred_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair,
     originalPresentation, layerCutAssociatedState_port, timeRead, kindRead] using actual
 

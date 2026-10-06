@@ -85,8 +85,8 @@ theorem ae_sourceDiscardedOperator_eq_actualBody (capPositive : 1 ≤ parameters
     dsimp only
     rw [same]
     by_cases member : initial.1 ∈ support
-    · rw [if_pos member, one_mul, Set.indicator_of_mem member]
-    · rw [if_neg member, zero_mul, Set.indicator_of_notMem member]
+    · rw [ite_eq_left member, one_mul, Set.indicator_of_mem member]
+    · rw [ite_eq_right member, zero_mul, Set.indicator_of_notMem member]
   exact weight.trans (raw.1 density).2.2
 
 /-- The coefficient-one realized-pair expansion now uses this actual

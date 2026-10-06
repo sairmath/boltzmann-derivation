@@ -42,8 +42,8 @@ theorem p1218_stageFour_retained_layer_component_iff
   let outside := if hbond.parentAtom e ∈ A then hbond.childAtom e else hbond.parentAtom e
   have outsideNot : outside ∉ A := by
     rcases crossing with forward | backward
-    · simpa only [outside, if_pos forward.1] using forward.2
-    · simpa only [outside, if_neg backward.1] using backward.1
+    · simpa only [outside, ite_eq_left forward.1] using forward.2
+    · simpa only [outside, ite_eq_right backward.1] using backward.1
   let root : M.AtomIn (S \ A) :=
     if member : outside ∈ S then ⟨outside, Finset.mem_sdiff.mpr ⟨member, outsideNot⟩⟩ else a
   let label (q : M.AtomIn S) : M.BondComponent (S \ A) :=
@@ -52,18 +52,18 @@ theorem p1218_stageFour_retained_layer_component_iff
   have boundaryLabel (parentS : hbond.parentAtom e ∈ S) (childS : hbond.childAtom e ∈ S) :
       label ⟨hbond.parentAtom e, parentS⟩ = label ⟨hbond.childAtom e, childS⟩ := by
     rcases crossing with forward | backward
-    · simp only [label, dif_pos forward.1, dif_neg forward.2]
-      have outsideEq : outside = hbond.childAtom e := if_pos forward.1
+    · simp only [label, dite_eq_left forward.1, dite_eq_right forward.2]
+      have outsideEq : outside = hbond.childAtom e := ite_eq_left forward.1
       have outsideS : outside ∈ S := outsideEq.symm ▸ childS
       apply congrArg (M.atomBondComponent (S \ A))
       apply Subtype.ext
-      exact (show root.val = outside by simp only [root, dif_pos outsideS]).trans outsideEq
-    · simp only [label, dif_neg backward.1, dif_pos backward.2]
-      have outsideEq : outside = hbond.parentAtom e := if_neg backward.1
+      exact (show root.val = outside by simp only [root, dite_eq_left outsideS]).trans outsideEq
+    · simp only [label, dite_eq_right backward.1, dite_eq_left backward.2]
+      have outsideEq : outside = hbond.parentAtom e := ite_eq_right backward.1
       have outsideS : outside ∈ S := outsideEq.symm ▸ parentS
       apply congrArg (M.atomBondComponent (S \ A))
       apply Subtype.ext
-      exact ((show root.val = outside by simp only [root, dif_pos outsideS]).trans outsideEq).symm
+      exact ((show root.val = outside by simp only [root, dite_eq_left outsideS]).trans outsideEq).symm
   have boundaryOnly (c : M.BondEdge)
       (cross : (hbond.parentAtom c ∈ A ∧ hbond.childAtom c ∉ A) ∨
         (hbond.parentAtom c ∉ A ∧ hbond.childAtom c ∈ A)) : c = e := by
@@ -78,7 +78,7 @@ theorem p1218_stageFour_retained_layer_component_iff
     obtain ⟨c, parentEq, childEq⟩ := (hbond.parent_iff_exists_bondEdge p.val q.val).mp parent
     by_cases first : p.val ∈ A
     · by_cases last : q.val ∈ A
-      · simp only [label, dif_pos first, dif_pos last]
+      · simp only [label, dite_eq_left first, dite_eq_left last]
       · have cross : c = e := boundaryOnly c (Or.inl ⟨parentEq ▸ first, childEq ▸ last⟩)
         have pEqual : p.val = hbond.parentAtom e := parentEq.trans (congrArg hbond.parentAtom cross)
         have qEqual : q.val = hbond.childAtom e := childEq.trans (congrArg hbond.childAtom cross)
@@ -94,7 +94,7 @@ theorem p1218_stageFour_retained_layer_component_iff
         have lastSubtype : q = ⟨hbond.childAtom e, qEqual ▸ q.property⟩ := Subtype.ext qEqual
         rw [firstSubtype, lastSubtype]
         exact boundaryLabel _ _
-      · simp only [label, dif_neg first, dif_neg last]
+      · simp only [label, dite_eq_right first, dite_eq_right last]
         apply (M.bondComponentMk_eq_iff (S \ A) _ _).mpr
         exact Relation.EqvGen.rel _ _ (Or.inl parent)
   constructor
@@ -117,7 +117,7 @@ theorem p1218_stageFour_retained_layer_component_iff
     apply (M.bondComponentMk_eq_iff (S \ A) a b).mp
     change M.atomBondComponent (S \ A) a = M.atomBondComponent (S \ A) b
     have same := invariant _ _ path
-    simpa only [label, dif_neg (Finset.mem_sdiff.mp a.property).2,
-      dif_neg (Finset.mem_sdiff.mp b.property).2] using same
+    simpa only [label, dite_eq_right (Finset.mem_sdiff.mp a.property).2,
+      dite_eq_right (Finset.mem_sdiff.mp b.property).2] using same
 
 end Boltzmann.Molecule.RawIncidence

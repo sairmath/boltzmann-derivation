@@ -205,7 +205,7 @@ def copyPhases (parentless : Parentless data site)
 
 theorem measurable_copyPhases (parentless : Parentless data site) :
     Measurable (copyPhases (d := d) data wf site parentless) :=
-  measurable_pi_lambda _ fun _ => (measurable_pi_apply _).comp measurable_fst
+  Measurable.of_eval fun _ => (measurable_pi_apply _).comp measurable_fst
 
 /-! ## Phases of the new tops and of the copies -/
 

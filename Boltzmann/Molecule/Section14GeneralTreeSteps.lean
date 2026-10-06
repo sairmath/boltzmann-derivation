@@ -75,7 +75,7 @@ theorem lmarginal_congr_outside (S : Finset M.Line) {f g : Lines → ℝ≥0∞}
   intro y
   apply same
   intro line outside
-  simp only [Function.updateFinset_def, dif_neg outside]
+  simp only [Function.updateFinset_def, dite_eq_right outside]
 
 /-- Updating a pinned coordinate commutes with the marginal. -/
 theorem lmarginal_comp_update (S : Finset M.Line) {f : Lines → ℝ≥0∞} (hf : Measurable f)

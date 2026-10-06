@@ -208,7 +208,7 @@ theorem joining_o_degree_three (atom : M.data.incidence.OAtom) :
   have regular := Section14RootSegment.incidence_isRegular (Root) (Boundary).wellFormed.linePathWellFormed uniqueFixed
   have notC : M.data.incidence.atomKind atom.val ≠ .C := by rw [atom.property]; decide
   have owner : atomOwner M member atom.val = oOwner M member atom := by
-    simp only [atomOwner, dif_neg notC]
+    simp only [atomOwner, dite_eq_right notC]
   have alive : atom.val ∈ S := by
     apply Finset.mem_filter.mpr
     exact ⟨Finset.mem_univ _, by rw [owner]⟩

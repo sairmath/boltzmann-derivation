@@ -53,7 +53,7 @@ theorem product_reindex
       rintro ⟨index, member⟩
       obtain ⟨source, rfl⟩ := indices.surjective index
       exact active ⟨source, (subsets source).symm ▸ member⟩
-    simp only [ambientComposedPartialFlowMap, dif_neg active, dif_neg inactive]
+    simp only [ambientComposedPartialFlowMap, dite_eq_right active, dite_eq_right inactive]
 
 /-- The original ambient actual cluster products are equal at every input
 and time under a complete physical-label presentation isomorphism.

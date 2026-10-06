@@ -88,7 +88,7 @@ theorem Section15MaintrCoreRun.actual_weak_goodThirtyThreeB
         (data.toyCutOutputReader wf selected false d ∘ reader)
         (M.toyCutStateTransition_reader_port S stateMap d reader hReader allC wf op.atoms)
         (M.toyCutStateTransition_atomLayer S layers stateMap allC wf hLayer op.atoms)
-      rw [List.map_cons, toyCutMainActionsReaders, if_neg step.atoms_nonempty.ne_empty]
+      rw [List.map_cons, toyCutMainActionsReaders, ite_eq_right step.atoms_nonempty.ne_empty]
       intro output member shape
       rcases List.mem_append.mp member with member | member
       · exact first output member shape

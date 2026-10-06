@@ -36,7 +36,7 @@ private def normalizeFreeMap (M : RawIncidence) (A : Finset M.Atom)
     classical
     have h := map.edgeForm e
     change _ = if M.SegmentIntact Finset.univ _ then _ else _ at h
-    simpa only [M.segmentIntact_univ, if_pos] using h
+    simpa only [M.segmentIntact_univ, ite_eq_left] using h
 
 private def initialFreeMapPackage (data : MoleculeData) (hdata : data.WellFormed)
     (A B : Finset data.incidence.Atom) : Type :=

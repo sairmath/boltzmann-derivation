@@ -79,12 +79,12 @@ theorem lintegral_complementTop_eq_lmarginal (fixed : FixedTopPhase d N)
     funext line
     simp only [Function.updateFinset_def]
     by_cases member : line ∈ S
-    · rw [dif_pos member]
+    · rw [dite_eq_left member]
       have free : (path.lineEnds.topEndOf line).1 ∉ N.fixedEndEdges := (Finset.mem_filter.mp member).2
       have atLine := congrFun (congrArg Prod.snd readers) ⟨line, free⟩
       exact atLine.trans (MeasurableEquiv.piCongrLeft_apply_apply σ
         (β := fun _ : ComplementTopLine path => PhasePoint d) y ⟨line, member⟩)
-    · rw [dif_neg member]
+    · rw [dite_eq_right member]
       have fixedTop : (path.lineEnds.topEndOf line).1 ∈ N.fixedEndEdges := by
         by_contra notFixed
         exact member (Finset.mem_filter.mpr ⟨Finset.mem_univ _, notFixed⟩)

@@ -461,7 +461,7 @@ theorem blocks_getElem?_blockLeaf {data : MoleculeData} {wf : data.WellFormed} :
   | .cut selection free fixed => fun k hk => by
       by_cases hfree : k < (blocks free).length
       · have hleaf : blockLeaf (.cut selection free fixed) k hk = Sum.inl (blockLeaf free k hfree) := by
-          simp only [blockLeaf, dif_pos hfree]
+          simp only [blockLeaf, dite_eq_left hfree]
         rw [hleaf, leafAtoms_inl]
         show ((blocks free).map (Finset.map (outputAtomEmbedding _ _ selection true)) ++
           (blocks fixed).map (Finset.map (outputAtomEmbedding _ _ selection false)))[k]? = _
@@ -473,7 +473,7 @@ theorem blocks_getElem?_blockLeaf {data : MoleculeData} {wf : data.WellFormed} :
           omega
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inr (blockLeaf fixed (k - (blocks free).length) hfixed) := by
-          simp only [blockLeaf, dif_neg hfree]
+          simp only [blockLeaf, dite_eq_right hfree]
         rw [hleaf, leafAtoms_inr]
         show ((blocks free).map (Finset.map (outputAtomEmbedding _ _ selection true)) ++
           (blocks fixed).map (Finset.map (outputAtomEmbedding _ _ selection false)))[k]? = _
@@ -495,20 +495,20 @@ theorem leafRank_blockLeaf_lt {data : MoleculeData} {wf : data.WellFormed} :
   | .cut selection free fixed => fun k k' hk hk' hlt => by
       by_cases h : k < (blocks free).length <;> by_cases h' : k' < (blocks free).length
       · have hleaf : blockLeaf (.cut selection free fixed) k hk = Sum.inl (blockLeaf free k h) := by
-          simp only [blockLeaf, dif_pos h]
+          simp only [blockLeaf, dite_eq_left h]
         have hleaf' : blockLeaf (.cut selection free fixed) k' hk' =
             Sum.inl (blockLeaf free k' h') := by
-          simp only [blockLeaf, dif_pos h']
+          simp only [blockLeaf, dite_eq_left h']
         rw [hleaf, hleaf']
         exact leafRank_blockLeaf_lt free k k' h h' hlt
       · have hleaf : blockLeaf (.cut selection free fixed) k hk = Sum.inl (blockLeaf free k h) := by
-          simp only [blockLeaf, dif_pos h]
+          simp only [blockLeaf, dite_eq_left h]
         have hfixed : k' - (blocks free).length < (blocks fixed).length := by
           rw [blocks_length_cut selection free fixed] at hk'
           omega
         have hleaf' : blockLeaf (.cut selection free fixed) k' hk' =
             Sum.inr (blockLeaf fixed (k' - (blocks free).length) hfixed) := by
-          simp only [blockLeaf, dif_neg h']
+          simp only [blockLeaf, dite_eq_right h']
         rw [hleaf, hleaf']
         show leafRank free _ < (leafList free).length + leafRank fixed _
         exact lt_of_lt_of_le (leafRank_lt_length free _) (Nat.le_add_right _ _)
@@ -521,10 +521,10 @@ theorem leafRank_blockLeaf_lt {data : MoleculeData} {wf : data.WellFormed} :
           omega
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inr (blockLeaf fixed (k - (blocks free).length) hfixed) := by
-          simp only [blockLeaf, dif_neg h]
+          simp only [blockLeaf, dite_eq_right h]
         have hleaf' : blockLeaf (.cut selection free fixed) k' hk' =
             Sum.inr (blockLeaf fixed (k' - (blocks free).length) hfixed') := by
-          simp only [blockLeaf, dif_neg h']
+          simp only [blockLeaf, dite_eq_right h']
         rw [hleaf, hleaf']
         show (leafList free).length + leafRank fixed _ < (leafList free).length + leafRank fixed _
         exact Nat.add_lt_add_left (leafRank_blockLeaf_lt fixed _ _ hfixed hfixed' (by omega)) _
@@ -736,7 +736,7 @@ theorem treeConsumedMask_graftAt {data : MoleculeData} {wf : data.WellFormed} :
           simp [graftAt, hfree]
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inl (blockLeaf free k hfree) := by
-          simp only [blockLeaf, dif_pos hfree]
+          simp only [blockLeaf, dite_eq_left hfree]
         rw [hgraft, hleaf, treeConsumedMask_cut, treeConsumedMask_cut,
           treeConsumedMask_graftAt free k hfree, childMaskLift_union,
           leafPresentations_inl, leafSelection_inl, childMaskLift_leafMaskLift_inl,
@@ -752,7 +752,7 @@ theorem treeConsumedMask_graftAt {data : MoleculeData} {wf : data.WellFormed} :
           simp [graftAt, hfree]
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inr (blockLeaf fixed (k - (blocks free).length) hfixed) := by
-          simp only [blockLeaf, dif_neg hfree]
+          simp only [blockLeaf, dite_eq_right hfree]
         rw [hgraft, hleaf, treeConsumedMask_cut, treeConsumedMask_cut,
           treeConsumedMask_graftAt fixed _ hfixed, childMaskLift_union,
           leafPresentations_inr, leafSelection_inr, childMaskLift_leafMaskLift_inr]

@@ -364,7 +364,7 @@ theorem nativeGoodCount_le :
       obtain ⟨a'⟩ := ha
       exact realized_B_ne_of_atom _ a'
     have hmem := hpos_mem entry.1.val hi hB
-    simp only [Finset.coe_filter, Finset.mem_range, Set.mem_setOf_eq]
+    simp only [Finset.coe_filter, Finset.mem_range, Set.mem_ofPred_eq]
     refine ⟨(List.getElem?_eq_some_iff.mp hmem).1,
       base.legacyState RL[entry.1.val].S RL[entry.1.val].B, hmem, ?_⟩
     rw [ListPositions.take_flatMap_pos (legacyOf base) _ hi]

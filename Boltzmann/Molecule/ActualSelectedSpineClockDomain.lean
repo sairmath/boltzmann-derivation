@@ -104,7 +104,7 @@ theorem literal_allEdgeQ_ne_zero_timeDomain
       (definition73FullLiteralEquation78Input full lowest labels tau fA initialLinks)
         input = 0 := by
     rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
-      if_neg inputOutside]
+      ite_eq_right inputOutside]
   apply nonzero
   change event.indicator (fun value => ENNReal.ofReal
     (definition73RealTimeZeroExtension

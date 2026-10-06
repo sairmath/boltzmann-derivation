@@ -377,9 +377,9 @@ private theorem ae_choice_expand (choice : NextChoice parameters layer Q) :
         (nextPrevious_positive parameters layer Q positiveQ choice) hd positive tau fA
         (boundaries _ (forest (normalizedSections parameters) source.1)) root)
       (lowerBound M.previousLabels (nextPrevious_positive parameters layer Q positiveQ choice))
-    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dif_pos full] using law
+    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_left full] using law
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [previousChoicePaperRow, expandedChoicePaperRow, dif_neg full, le_refl])
+      simp only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_right full, le_refl])
 
 include small capPositive two f0 finite initialL1 factorL1 previousL1 lowerBound in
 /-- The actual next raw cumulant enters the COMPLETE lower PAPER source
@@ -559,9 +559,9 @@ private theorem ae_choice_expand_of_bounded_prior (choice : NextChoice parameter
         (boundaries _ (forest (normalizedSections parameters) source.1)) root)
       (lowerBound M.previousLabels (nextPrevious_positive parameters layer Q positiveQ choice)
         (boundedNextPrevious_card_le parameters layer Q choice dimension hd nextBound rootCap))
-    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dif_pos full] using law
+    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_left full] using law
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [previousChoicePaperRow, expandedChoicePaperRow, dif_neg full, le_refl])
+      simp only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_right full, le_refl])
 
 include small capPositive two f0 finite initialL1 factorL1 previousL1 dimension nextBound rootCap lowerBound in
 /-- The same actual next raw cumulant and full PAPER choice sum, requiring

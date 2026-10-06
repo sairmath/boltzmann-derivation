@@ -994,9 +994,9 @@ theorem definition55Equation53RightHandSide_eq_conditionsIndicator
     truncated family z0
   by_cases hconditions : Definition56Conditions truncated family z0
   · have hall := hiff.mp hconditions
-    rw [if_pos hconditions, if_pos hall.1, if_pos hall.2]
+    rw [ite_eq_left hconditions, ite_eq_left hall.1, ite_eq_left hall.2]
     norm_num
-  · rw [if_neg hconditions]
+  · rw [ite_eq_right hconditions]
     by_cases hcomponents : ∀ index : Definition55ComponentLabel k,
         Definition53TruncatedMoleculeEvent truncated
           (family.component index) z0
@@ -1005,9 +1005,9 @@ theorem definition55Equation53RightHandSide_eq_conditionsIndicator
             (family.pair pair.first pair.second pair.first_ne_second) z0 := by
         intro allPairs
         exact hconditions (hiff.mpr ⟨hcomponents, allPairs⟩)
-      rw [if_pos hcomponents, if_neg hpairs]
+      rw [ite_eq_left hcomponents, ite_eq_right hpairs]
       norm_num
-    · rw [if_neg hcomponents]
+    · rw [ite_eq_right hcomponents]
       norm_num
 
 /-- Equation (5.3).  The equality is almost everywhere, exactly as inherited
@@ -1040,13 +1040,13 @@ theorem lemma55_equation53
       hiff.mp hfull
     have hmolecule : Definition53TruncatedMoleculeEvent
         truncated ambient.1 z0 := hfull
-    rw [if_pos hmolecule, if_pos hconditions]
+    rw [ite_eq_left hmolecule, ite_eq_left hconditions]
   · have hconditions : ¬ Definition56Conditions truncated family z0 := by
       intro h
       exact hfull (hiff.mpr h)
     have hmolecule : ¬ Definition53TruncatedMoleculeEvent
         truncated ambient.1 z0 := hfull
-    rw [if_neg hmolecule, if_neg hconditions]
+    rw [ite_eq_right hmolecule, ite_eq_right hconditions]
 
 /-- The representative-level support transfer needed to pass from the
 almost-everywhere set equivalence in Lemma 5.6 to the pointwise fiber-sum
@@ -1215,7 +1215,7 @@ theorem lemma55_equation55
     definition53NoCrossCollisionIndicator]
   by_cases hcollision : Definition53NoCrossCollision truncated molecules z0
   · have hedge := collisionBridge.mp hcollision
-    rw [if_pos hcollision, if_pos hedge]
+    rw [ite_eq_left hcollision, ite_eq_left hedge]
   · have hedge : ¬ ∀ edges : molecules.first.data.incidence.Edge ×
         molecules.second.data.incidence.Edge,
         Definition53EdgeNoninteraction
@@ -1223,7 +1223,7 @@ theorem lemma55_equation55
           edges.1 edges.2 := by
       intro h
       exact hcollision (collisionBridge.mpr h)
-    rw [if_neg hcollision, if_neg hedge]
+    rw [ite_eq_right hcollision, ite_eq_right hedge]
 
 /-! ## Lemma 5.5(4): the unordered carrier in equation (5.6) -/
 
@@ -1415,7 +1415,7 @@ theorem definition55Equation56InteractionWeight_eq_equation53
   by_cases componentEvents : ∀ index : Definition55ComponentLabel k,
       Definition53TruncatedMoleculeEvent truncated
         (realization.indexed.component index) z0
-  · rw [definition55Equation56InteractionWeight, dif_pos componentEvents,
+  · rw [definition55Equation56InteractionWeight, dite_eq_left componentEvents,
       definition55Equation53RightHandSide,
       definition55Equation56ComponentIndicatorProduct]
     congr 1
@@ -1425,14 +1425,14 @@ theorem definition55Equation56InteractionWeight_eq_equation53
       (realization.history z0 componentEvents pair)
       (componentEvents pair.first) (componentEvents pair.second)
       (realization.collisionBridge z0 componentEvents pair)).symm
-  · rw [definition55Equation56InteractionWeight, dif_neg componentEvents,
+  · rw [definition55Equation56InteractionWeight, dite_eq_right componentEvents,
       definition55Equation53RightHandSide]
     have hzero : (∏ index : Definition55ComponentLabel k,
         definition53TruncatedMoleculeIndicator truncated
           (realization.indexed.component index) z0) = 0 := by
       simp_rw [definition53TruncatedMoleculeIndicator]
       rw [definition55_finiteIndicatorProduct_eq_indicator_forall,
-        if_neg componentEvents]
+        ite_eq_right componentEvents]
     rw [hzero]
     norm_num
 

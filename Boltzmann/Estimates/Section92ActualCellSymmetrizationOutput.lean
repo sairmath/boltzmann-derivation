@@ -358,11 +358,11 @@ theorem bottomWeight_graft_ne_zero (hε : 0 < epsilon)
     (Finset.prod_ne_zero_iff.mpr fun endEdge _ => ?_)
   by_cases he : endEdge.1 ∈ P
   · have same : definition73BottomEndPhaseRestriction (fun e => if e ∈ P then donor e else z e)
-        endEdge = definition73BottomEndPhaseRestriction donor endEdge := if_pos he
+        endEdge = definition73BottomEndPhaseRestriction donor endEdge := ite_eq_left he
     rw [same]
     exact hd' endEdge (Finset.mem_univ _)
   · have same : definition73BottomEndPhaseRestriction (fun e => if e ∈ P then donor e else z e)
-        endEdge = definition73BottomEndPhaseRestriction z endEdge := if_neg he
+        endEdge = definition73BottomEndPhaseRestriction z endEdge := ite_eq_right he
     rw [same]
     exact hz' endEdge (Finset.mem_univ _)
 
@@ -381,16 +381,16 @@ theorem originalPlusQ_symmSource_ne_zero (hε : 0 < epsilon)
   obtain ⟨-, restDonor⟩ := mul_ne_zero_iff.mp hd
   refine mul_ne_zero gainNe ?_
   by_cases hdom : s.2 ∈ definition73RealAssociatedTimeDomain source.molecule.data.layers input.tau
-  · rw [if_pos hdom] at rest ⊢
+  · rw [ite_eq_left hdom] at rest ⊢
     have hdonor : input.bottomWeight (definition73BottomEndPhaseRestriction
         (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full donor).1) ≠ 0 := by
       by_cases hdom' : donor.2 ∈
           definition73RealAssociatedTimeDomain source.molecule.data.layers input.tau
-      · rwa [if_pos hdom'] at restDonor
-      · rw [if_neg hdom'] at restDonor
+      · rwa [ite_eq_left hdom'] at restDonor
+      · rw [ite_eq_right hdom'] at restDonor
         exact absurd rfl restDonor
     exact bottomWeight_graft_ne_zero hε input _ _ _ hdonor rest
-  · rw [if_neg hdom] at rest
+  · rw [ite_eq_right hdom] at rest
     exact absurd rfl rest
 
 /-- The regular-contact equations at an atom read only port edges and clocks. -/
@@ -405,7 +405,7 @@ theorem mem_regularContactStateSet_of_portAgree {M : RawIncidence} {atom : M.Ato
     simp only [RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair, agree.2]
   have htime : z'.2 = z.2 := agree.1.symm
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq] at hz ⊢
+    Set.mem_ofPred_eq] at hz ⊢
   rw [hin, hout, htime]
   exact hz
 
@@ -434,7 +434,7 @@ theorem canonicalDonor_mem (input : QualifiedSourceInput source family d epsilon
     {s : Definition73RealAssociatedVariables d source.molecule.data.incidence}
     (hs : s ∈ input.support) : canonicalDonor input ∈ input.support := by
   unfold canonicalDonor
-  rw [dif_pos ⟨s, hs⟩]
+  rw [dite_eq_left ⟨s, hs⟩]
   exact Set.Nonempty.some_mem _
 
 /-- **The support is stable under the substitution by the canonical donor.** -/

@@ -236,7 +236,7 @@ theorem q1217_uniform_completed_original_family_choice13_run
       have hA : carrier c ∈ G := Finset.mem_image.mpr ⟨c, hc, rfl⟩
       have same : Classical.choose (owner (carrier c) hA) = c :=
         injective (Classical.choose_spec (owner (carrier c) hA)).2
-      simp only [Q, dif_pos hA, same]
+      simp only [Q, dite_eq_left hA, same]
     let f := fun A : Finset source.Atom => (Q A).fourCount
     let g := fun A : Finset source.Atom => ctx.goodCount ((Q A).steps.map piece)
     obtain ⟨three, threeStart, threeEnd, threeFour, threeCuts, threeRaw, threeNormal, credit⟩ :=

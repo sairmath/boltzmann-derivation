@@ -45,9 +45,9 @@ theorem card_positive_exact_clusters_le_original_layer_recollision
       apply Finset.sum_le_sum
       intro cluster _
       by_cases positive : 0 < data.exactLayerClusterRecollisionNumber h layer cluster
-      · rw [if_pos positive]
+      · rw [ite_eq_left positive]
         omega
-      · rw [if_neg positive]
+      · rw [ite_eq_right positive]
         exact data.exactLayerClusterRecollisionNumber_nonneg h layer cluster
     _ ≤ _ := sum_exact_cluster_rank_le_original_layer_recollision data h layer
 

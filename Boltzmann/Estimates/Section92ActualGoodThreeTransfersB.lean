@@ -467,14 +467,14 @@ variable {d : ℕ}
 theorem measurableSet_regularSetB (data : MoleculeData) (wf : data.WellFormed) (epsilon : ℝ) :
     MeasurableSet (regularSet (d := d) data wf epsilon) := by
   unfold regularSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   exact MeasurableSet.iInter fun atom =>
     (canonicalFamily wf atom).measurableSet_definition73RegularContactStateSet epsilon
 
 theorem measurableSet_speedCapSetB (M : RawIncidence) (R : ℝ) :
     MeasurableSet (speedCapSet (d := d) M R) := by
   unfold speedCapSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   exact MeasurableSet.iInter fun edge => measurableSet_le (by fun_prop) measurable_const
 
 theorem measurableSet_velocityPairEventB (M : RawIncidence) (P₁ P₂ : M.Port) (delta : ℝ) :

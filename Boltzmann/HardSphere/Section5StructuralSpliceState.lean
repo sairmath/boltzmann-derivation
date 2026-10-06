@@ -176,7 +176,7 @@ private theorem state_port {d : ℕ}
       (equation588CandidateRawIncidence sequence).portEdge (equation588CandidateRawPort piece port) then
       taggedPhase sequence states (equation588TaggedPortEdge sequence
         ((equation588TaggedPortEquivIdentity sequence).symm hasPort.choose)) else _) = _
-  rw [dif_pos hasPort]
+  rw [dite_eq_left hasPort]
   have equal := port_phases_eq sequence states compatible
     ((equation588TaggedPortEquivIdentity sequence).symm hasPort.choose) ⟨piece, port⟩
     (by simpa only [Equiv.apply_symm_apply, equation588CandidateRawPort] using hasPort.choose_spec)
@@ -214,7 +214,7 @@ private theorem state_regular {d : ℕ} {epsilon : ℝ}
       (equation588CandidateRawAtom piece original) = (sequence.pieces piece).1.data.incidence.atomKind original :=
     equation588CandidateRawIncidence_atomKind_naming sequence ⟨piece, original⟩
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+    Set.mem_ofPred_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair,
     liftPresentation, state_port sequence _ states emptyPhases compatible, state_time, kind]
     using regular piece original

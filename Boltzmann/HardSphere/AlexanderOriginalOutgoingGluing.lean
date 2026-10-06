@@ -121,7 +121,7 @@ private theorem outgoing_incomingContactPair
     change ε⁻¹ • (Boltzmann.position (γ a i) - Boltzmann.position (γ a j)) = ω
     rw [collision.contact.1, smul_smul, inv_mul_cancel₀ hε.ne', one_smul]
   unfold ordinaryIncomingContactPair
-  rw [if_neg notIncoming]
+  rw [ite_eq_right notIncoming]
   change phaseCollisionMap (original.outgoingConfiguration a i)
     (original.outgoingConfiguration a j)
       (ε⁻¹ • (Boltzmann.position (original.outgoingConfiguration a i) -
@@ -165,7 +165,7 @@ theorem OriginalHardSphereTrajectory.outgoingConfiguration_eqvGen
       have pair := ordinaryIncomingContactPair_eq_of_eqvGen related i j activeOutgoing
       calc
         w.1.1 i = (ordinaryIncomingContactPair ε w.1.1 i j).1 := by
-          simp only [ordinaryIncomingContactPair, if_pos (strictlyIncoming activeNormalForm)]
+          simp only [ordinaryIncomingContactPair, ite_eq_left (strictlyIncoming activeNormalForm)]
         _ = (ordinaryIncomingContactPair ε outgoing.1.1 i j).1 :=
           congrArg Prod.fst pair.symm
         _ = γ a i := congrArg Prod.fst (outgoing_incomingContactPair original hε active)

@@ -71,17 +71,17 @@ theorem IntervalClassicalBoltzmannSolution.measurable_intervalDuhamelIntegrand
   have identification : integrand = representative := by
     funext s
     by_cases hzero : s = 0
-    · simp only [representative, hzero, if_pos]
+    · simp only [representative, hzero, ite_eq_left]
     by_cases hterminal : s = T
     · subst s
-      simp only [representative, if_neg hzero, if_pos]
+      simp only [representative, ite_eq_right hzero, ite_eq_left]
     by_cases hopen : s ∈ Set.Ioo (0 : ℝ) T
-    · simpa only [representative, if_neg hzero, if_neg hterminal, if_pos hopen]
+    · simpa only [representative, ite_eq_right hzero, ite_eq_right hterminal, ite_eq_left hopen]
         using interior s hopen
     · have hclosed : s ∉ Set.Icc (0 : ℝ) T := by
         intro hs
         exact hopen ⟨lt_of_le_of_ne hs.1 (Ne.symm hzero), lt_of_le_of_ne hs.2 hterminal⟩
-      simpa only [representative, if_neg hzero, if_neg hterminal, if_neg hopen]
+      simpa only [representative, ite_eq_right hzero, ite_eq_right hterminal, ite_eq_right hopen]
         using exterior s hclosed
   rw [show intervalDuhamelIntegrand T f solution.collision_finite t z = representative
     from identification]

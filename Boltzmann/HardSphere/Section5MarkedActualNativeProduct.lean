@@ -42,8 +42,8 @@ variable {d : ℕ}
 private def nativeChart : Configuration d (whole split small).molecule.data.incidence.lineCount ≃ᵐ
     Configuration d (original split).molecule.data.incidence.lineCount where
   toEquiv := (rootedIso split small roots).dataIso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-  measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
+  measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+  measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
 
 private theorem nativeChart_preserving : MeasurePreserving (nativeChart (d := d) split small roots) := by
   let iso := (rootedIso split small roots).dataIso

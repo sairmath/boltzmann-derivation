@@ -52,7 +52,7 @@ private theorem ambientComposed_swap
           label ∈ (definition53SwapDisjointMoleculePair molecules).composedSubsets.subset index := by
         rintro ⟨index, member⟩
         fin_cases index <;> simp_all
-      simp only [ambientComposedPartialFlowMap, dif_neg originalInactive, dif_neg swappedInactive]
+      simp only [ambientComposedPartialFlowMap, dite_eq_right originalInactive, dite_eq_right swappedInactive]
 
 /-- Swapping the two actual component slots preserves the physical
 composed path through the existing identity-on-labels union chart. -/

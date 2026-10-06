@@ -130,9 +130,9 @@ private theorem boundary_form (M : LabeledMolecule)
     | form => form) = M.data.incidence.edgeForm edge
   simp only [Finset.mem_singleton]
   by_cases same : edge = top
-  · rw [if_pos same]
+  · rw [ite_eq_left same]
     exact ((fixedRootEnd edge).mpr same).symm
-  · rw [if_neg same]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl
@@ -253,7 +253,7 @@ private theorem paperRow_eq_boundary {parameters : Definition57Parameters} {ell 
       regularValue (actualLeadingFullSourceBoundary M supported hasAtom) epsilon tau g
         (Kinetic.freeTransport (-((ell : ℝ) * (tau.val : ℝ))) phase) := by
   unfold actualFNativePaperRow
-  rw [dif_pos supported, dif_pos hasAtom]
+  rw [dite_eq_left supported, dite_eq_left hasAtom]
   dsimp only
   exact signedTerm_choices (actualLeadingFullSourceBoundary M supported hasAtom)
     _ _ _ _ positive tau g _
@@ -414,7 +414,7 @@ private theorem selectedRow_active {parameters : Definition57Parameters} {ell d 
     (g : PhasePoint d → ℝ) (phase : PhasePoint d) :
     selectedRow earlier cls epsilon tau g phase = paperClassRow cls epsilon tau g phase := by
   obtain ⟨support, hasAtom, leading⟩ := active
-  simp only [selectedRow, dif_pos support, dif_pos hasAtom, if_pos leading]
+  simp only [selectedRow, dite_eq_left support, dite_eq_left hasAtom, ite_eq_left leading]
 
 private theorem selectedRow_inactive {parameters : Definition57Parameters} {ell d : ℕ}
     (earlier : MoleculeData.Definition320TParameters) (cls : Definition511T parameters ell)

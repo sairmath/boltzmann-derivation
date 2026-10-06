@@ -256,8 +256,8 @@ theorem cellEmptyInvariantB_of_symmSource (output : PerLeafCore constants input)
     rw [Φ.apply_symm_apply, Φ.apply_symm_apply]
     refine Prod.ext (funext fun e => ?_) rfl
     by_cases empty : source.molecule.data.incidence.edgeForm e = .emptyEnd
-    · simp only [graftB, Set.mem_setOf_eq, empty, if_true]
-    · simp only [graftB, Set.mem_setOf_eq, empty, if_false]
+    · simp only [graftB, Set.mem_ofPred_eq, empty, ite_true]
+    · simp only [graftB, Set.mem_ofPred_eq, empty, ite_false]
   have read := symm (Φ.symm (ζ, original.2)) (Φ.symm original)
   change Φ.symm (substSetB source.molecule.data.incidence
       (fun e => source.molecule.data.incidence.edgeForm e = .emptyEnd) original ζ) ∈

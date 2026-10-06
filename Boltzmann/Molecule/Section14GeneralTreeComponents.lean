@@ -67,11 +67,11 @@ theorem prefixRep_succ (count : ℕ) (h : count < M.atomCount) (line : M.Line) :
         prefixRep schedule presentations count
           (actualBottomOwnerPair schedule presentations ⟨count, h⟩).1
       else prefixRep schedule presentations count line := by
-  rw [prefixRep, dif_pos h]
+  rw [prefixRep, dite_eq_left h]
 
 theorem prefixRep_succ_of_le (count : ℕ) (h : M.atomCount ≤ count) (line : M.Line) :
     prefixRep schedule presentations (count + 1) line = prefixRep schedule presentations count line := by
-  rw [prefixRep, dif_neg (Nat.not_lt.mpr h)]
+  rw [prefixRep, dite_eq_right (Nat.not_lt.mpr h)]
 
 private theorem merge_eq_iff {α : Type*} [DecidableEq α] (first second a b : α) :
     (if a = second then first else a) = (if b = second then first else b) ↔
@@ -81,7 +81,7 @@ private theorem merge_eq_iff {α : Type*} [DecidableEq α] (first second a b : �
     by_cases hb : b = a
     · subst hb
       simp
-    · rw [if_pos rfl, if_neg hb]
+    · rw [ite_eq_left rfl, ite_eq_right hb]
       constructor
       · intro h
         exact Or.inr ⟨Or.inr rfl, Or.inl h.symm⟩
@@ -91,7 +91,7 @@ private theorem merge_eq_iff {α : Type*} [DecidableEq α] (first second a b : �
         · exact absurd h hb
   · by_cases hb : b = second
     · subst hb
-      rw [if_neg ha, if_pos rfl]
+      rw [ite_eq_right ha, ite_eq_left rfl]
       constructor
       · intro h
         exact Or.inr ⟨Or.inl h, Or.inr rfl⟩
@@ -99,7 +99,7 @@ private theorem merge_eq_iff {α : Type*} [DecidableEq α] (first second a b : �
         · exact absurd h ha
         · exact h
         · exact absurd h ha
-    · rw [if_neg ha, if_neg hb]
+    · rw [ite_eq_right ha, ite_eq_right hb]
       constructor
       · exact Or.inl
       · rintro (h | ⟨h | h, h' | h'⟩)
@@ -275,15 +275,15 @@ private theorem image_merge_card_same {α : Type*} [DecidableEq α] (S : Finset 
   constructor
   · rintro ⟨y, member, rfl⟩
     by_cases h : y = first
-    · rw [if_pos h]
+    · rw [ite_eq_left h]
       exact h ▸ member
-    · rw [if_neg h]
+    · rw [ite_eq_right h]
       exact member
   · intro member
     refine ⟨x, member, ?_⟩
     by_cases h : x = first
-    · rw [if_pos h, h]
-    · rw [if_neg h]
+    · rw [ite_eq_left h, h]
+    · rw [ite_eq_right h]
 
 private theorem image_merge_card_ne {α : Type*} [DecidableEq α] (S : Finset α) (first second : α)
     (firstMem : first ∈ S) (secondMem : second ∈ S) (different : first ≠ second) :
@@ -294,12 +294,12 @@ private theorem image_merge_card_ne {α : Type*} [DecidableEq α] (S : Finset α
     constructor
     · rintro ⟨y, member, rfl⟩
       by_cases h : y = second
-      · rw [if_pos h]
+      · rw [ite_eq_left h]
         exact ⟨different, firstMem⟩
-      · rw [if_neg h]
+      · rw [ite_eq_right h]
         exact ⟨h, member⟩
     · rintro ⟨ne, member⟩
-      exact ⟨x, member, if_neg ne⟩
+      exact ⟨x, member, ite_eq_right ne⟩
   rw [erased, Finset.card_erase_add_one secondMem]
 
 /-- The number of classes plus the number of joining atoms is the number of lines. -/

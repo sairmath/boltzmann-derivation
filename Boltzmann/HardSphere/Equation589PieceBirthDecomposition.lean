@@ -453,7 +453,7 @@ decreasing_by
     rw [equation588PreviousRootIndex_first_eq_zeroRootIndex]
     rw [hlabel]
     exact initial.2
-  rw [dif_pos hprevious]
+  rw [dite_eq_left hprevious]
   simp only [equation588FirstPositiveLayer_value, dite_true]
   apply congrArg Sum.inr
   apply Subtype.ext

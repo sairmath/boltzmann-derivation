@@ -166,7 +166,7 @@ private theorem splice_bottom_birthPhases
     have bottomOwner := wf.lineEndWellFormed.lineOfEdge_bottomEndOf line
     change (if hasPort : ∃ port, (equation588CandidateRawIncidence S).portEdge port = bottom.1 then
       _ else emptyPhases ((equation588CandidateMoleculeData S).incidence.lineOfEdge bottom.1)) = _
-    rw [dif_neg noPort, bottomOwner]
+    rw [dite_eq_right noPort, bottomOwner]
 
 /-- The private assembler consumes only internally produced actual piece
 reductions. It returns the SAME whole physical source with its explicit
@@ -396,7 +396,7 @@ theorem appendRoots_lower {parameters : Proposition325Parameters}
     (k : CumulantLayerIndex (nextIndex i nextBound).1) (bounded : k.1 ≤ i.1) :
     appendRoots regular nextBound top k =
       regular.roots ⟨k.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, bounded⟩⟩ := by
-  simp only [appendRoots, dif_pos bounded]
+  simp only [appendRoots, dite_eq_left bounded]
 
 def appendPiece {parameters : Proposition325Parameters}
     {i : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
@@ -414,7 +414,7 @@ def appendPiece {parameters : Proposition325Parameters}
         if bounded : k.1 ≤ i.1 then
           regular.roots ⟨k.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, bounded⟩⟩
         else top.labels.rootLabelSet top.data.layers
-    rw [dif_pos bounded]
+    rw [dite_eq_left bounded]
     exact regular.piece_rootLabelSet_eq old
   · have terminal : k.1 = i.1 + 1 := by
       have upper := (Finset.mem_Icc.mp k.2).2
@@ -426,7 +426,7 @@ def appendPiece {parameters : Proposition325Parameters}
         if bounded : k.1 ≤ i.1 then
           regular.roots ⟨k.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, bounded⟩⟩
         else top.labels.rootLabelSet top.data.layers
-      rw [dif_neg bounded]
+      rw [dite_eq_right bounded]
 
 theorem appendPiece_lower {parameters : Proposition325Parameters}
     {i : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
@@ -436,7 +436,7 @@ theorem appendPiece_lower {parameters : Proposition325Parameters}
     (k : PositiveCumulantLayerIndex (nextIndex i nextBound).1) (bounded : k.1 ≤ i.1) :
     (appendPiece regular nextBound top topLayer k).1 =
       (regular.pieces (priorIndex nextBound k bounded)).1 := by
-  simp only [appendPiece, dif_pos bounded]
+  simp only [appendPiece, dite_eq_left bounded]
 
 theorem appendPiece_terminal {parameters : Proposition325Parameters}
     {i : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
@@ -446,7 +446,7 @@ theorem appendPiece_terminal {parameters : Proposition325Parameters}
     (k : PositiveCumulantLayerIndex (nextIndex i nextBound).1)
     (outside : ¬ k.1 ≤ i.1) :
     (appendPiece regular nextBound top topLayer k).1 = top := by
-  simp only [appendPiece, dif_neg outside]
+  simp only [appendPiece, dite_eq_right outside]
 
 def appendSequence {parameters : Proposition325Parameters}
     {i : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
@@ -485,7 +485,7 @@ def appendSequence {parameters : Proposition325Parameters}
       exact previous
   terminalRoot_eq := by
     change (if bounded : i.1 + 1 ≤ i.1 then _ else _) = _
-    rw [dif_neg (by omega)]
+    rw [dite_eq_right (by omega)]
 
 private def appendedTrajectories
     (regular : Equation587ExactRegularRepresentativeSequence parameters i H)
@@ -496,8 +496,8 @@ private def appendedTrajectories
     (piece : PositiveCumulantLayerIndex (nextIndex i nextBound).1) :
     RawTrajectory d ((appendSequence regular nextBound top topLayer previous).pieces piece).1.data.incidence.lineCount := by
   by_cases bounded : piece.1 ≤ i.1
-  · simpa only [appendSequence, appendPiece, dif_pos bounded] using lower (priorIndex nextBound piece bounded)
-  · simpa only [appendSequence, appendPiece, dif_neg bounded] using terminal
+  · simpa only [appendSequence, appendPiece, dite_eq_left bounded] using lower (priorIndex nextBound piece bounded)
+  · simpa only [appendSequence, appendPiece, dite_eq_right bounded] using terminal
 
 private def appendedLabels
     (regular : Equation587ExactRegularRepresentativeSequence parameters i H)
@@ -507,9 +507,9 @@ private def appendedLabels
     (piece : PositiveCumulantLayerIndex (nextIndex i nextBound).1) :
     NormalizedLineLabeling ((appendSequence regular nextBound top topLayer previous).pieces piece).1.data.incidence := by
   by_cases bounded : piece.1 ≤ i.1
-  · simpa only [appendSequence, appendPiece, dif_pos bounded] using
+  · simpa only [appendSequence, appendPiece, dite_eq_left bounded] using
       (Identity.equivFin : NormalizedLineLabeling (regular.pieces (priorIndex nextBound piece bounded)).1.data.incidence)
-  · simpa only [appendSequence, appendPiece, dif_neg bounded] using terminal
+  · simpa only [appendSequence, appendPiece, dite_eq_right bounded] using terminal
 
 private def appendedReductions
     (regular : Equation587ExactRegularRepresentativeSequence parameters i H)
@@ -525,13 +525,13 @@ private def appendedReductions
     AssociatedTopologicalReduction ((appendSequence regular nextBound top topLayer previous).pieces piece).1.data
       parameters.epsilon (appendedTrajectories regular nextBound top topLayer previous lower terminal piece) tau.1 := by
   by_cases bounded : piece.1 ≤ i.1
-  · simp only [appendedTrajectories, appendSequence, appendPiece, dif_pos bounded]
+  · simp only [appendedTrajectories, appendSequence, appendPiece, dite_eq_left bounded]
     convert lowerReduction (priorIndex nextBound piece bounded) using 1
-    · simp only [dif_pos bounded]
+    · simp only [dite_eq_left bounded]
     · exact cast_heq _ (lower (priorIndex nextBound piece bounded))
-  · simp only [appendedTrajectories, appendSequence, appendPiece, dif_neg bounded]
+  · simp only [appendedTrajectories, appendSequence, appendPiece, dite_eq_right bounded]
     convert terminalReduction using 1
-    · simp only [dif_neg bounded]
+    · simp only [dite_eq_right bounded]
     · exact cast_heq _ terminal
 
 /-- Dependent transports of the SAME actual reduction retain its particle
@@ -826,31 +826,31 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
         congrArg LabeledMolecule.data (appendPiece_lower regular nextBound top topLayer piece bounded)
       have gammaEq : HEq (trajectories piece) (lowerTrajectory (priorIndex nextBound piece bounded)) := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_pos bounded]
+        rw [dite_eq_left bounded]
         exact cast_heq _ _
       have reductionEq : HEq (reductions piece) (lowerReductions (priorIndex nextBound piece bounded)) := by
         dsimp only [reductions, appendedReductions]
-        rw [dif_pos bounded]
+        rw [dite_eq_left bounded]
         exact (cast_heq _ _).trans (cast_heq _ _)
       have labelsEq : HEq (pieceLabels piece)
           (Identity.equivFin : NormalizedLineLabeling (regular.pieces (priorIndex nextBound piece bounded)).1.data.incidence) := by
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_pos bounded]
+        rw [dite_eq_left bounded]
         exact cast_heq _ _
       exact reduction_named_of_heq dataEq gammaEq reductionEq labelsEq (lowerNamed _)
     · have dataEq : (S.pieces piece).1.data = top.data :=
         congrArg LabeledMolecule.data (appendPiece_terminal regular nextBound top topLayer piece bounded)
       have gammaEq : HEq (trajectories piece) terminalTrajectory := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_neg bounded]
+        rw [dite_eq_right bounded]
         exact cast_heq _ _
       have reductionEq : HEq (reductions piece) topReduction := by
         dsimp only [reductions, appendedReductions]
-        rw [dif_neg bounded]
+        rw [dite_eq_right bounded]
         exact (cast_heq _ _).trans (cast_heq _ _)
       have labelsEq : HEq (pieceLabels piece) topLabels := by
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_neg bounded]
+        rw [dite_eq_right bounded]
         exact cast_heq _ _
       exact reduction_named_of_heq dataEq gammaEq reductionEq labelsEq topNamed
   have eachGeneric : ∀ piece,
@@ -866,11 +866,11 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
         congrArg LabeledMolecule.data (appendPiece_lower regular nextBound top topLayer piece bounded)
       have gammaEq : HEq (trajectories piece) (lowerTrajectory (priorIndex nextBound piece bounded)) := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_pos bounded]
+        rw [dite_eq_left bounded]
         exact cast_heq _ _
       have reductionEq : HEq (reductions piece) (lowerReductions (priorIndex nextBound piece bounded)) := by
         dsimp only [reductions, appendedReductions]
-        rw [dif_pos bounded]
+        rw [dite_eq_left bounded]
         exact (cast_heq _ _).trans (cast_heq _ _)
       exact reduction_generic_of_heq (S.pieces piece).1.wellFormed
         (regular.pieces (priorIndex nextBound piece bounded)).1.wellFormed dataEq gammaEq reductionEq
@@ -879,11 +879,11 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
         congrArg LabeledMolecule.data (appendPiece_terminal regular nextBound top topLayer piece bounded)
       have gammaEq : HEq (trajectories piece) terminalTrajectory := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_neg bounded]
+        rw [dite_eq_right bounded]
         exact cast_heq _ _
       have reductionEq : HEq (reductions piece) topReduction := by
         dsimp only [reductions, appendedReductions]
-        rw [dif_neg bounded]
+        rw [dite_eq_right bounded]
         exact (cast_heq _ _).trans (cast_heq _ _)
       exact reduction_generic_of_heq (S.pieces piece).1.wellFormed top.wellFormed
         dataEq gammaEq reductionEq (genericTop terminalTrajectory topReduction topInitial)
@@ -924,12 +924,12 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
           (oldNextLabel.trans (lowerS.interfaceLineEquiv_label oldCurrent oldNext oldAdjacent oldLine).symm)
       have nextGammaEq : HEq (trajectories next) (lowerTrajectory oldNext) := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_pos nextLower]
+        rw [dite_eq_left nextLower]
         exact cast_heq _ _
       have nextLabelsEq : HEq (pieceLabels next)
           (Identity.equivFin : NormalizedLineLabeling (regular.pieces oldNext).1.data.incidence) := by
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_pos nextLower]
+        rw [dite_eq_left nextLower]
         exact cast_heq _ _
       have nextPhaseRead : trajectories next 0
           ((pieceLabels next) (S.interfaceLineEquiv current next adjacent line).1) =
@@ -939,12 +939,12 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
           (nextLineEq.trans (heq_of_eq sameNextLine)) 0
       have currentGammaEq : HEq (trajectories current) (lowerTrajectory oldCurrent) := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_pos currentBound]
+        rw [dite_eq_left currentBound]
         exact cast_heq _ _
       have currentLabelsEq : HEq (pieceLabels current)
           (Identity.equivFin : NormalizedLineLabeling (regular.pieces oldCurrent).1.data.incidence) := by
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_pos currentBound]
+        rw [dite_eq_left currentBound]
         exact cast_heq _ _
       have currentPhaseRead : trajectories current parameters.tau.1 ((pieceLabels current) line.1) =
           lowerTrajectory oldCurrent parameters.tau.1 (Identity.equivFin oldLine.1) :=
@@ -1025,11 +1025,11 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
           (congrArg (definition46ParticleLabelEquivFin _) (Subtype.ext sameLabel))
       have nextGammaEq : HEq (trajectories next) terminalTrajectory := by
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_neg nextLower]
+        rw [dite_eq_right nextLower]
         exact cast_heq _ _
       have nextLabelsEq : HEq (pieceLabels next) topLabels := by
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_neg nextLower]
+        rw [dite_eq_right nextLower]
         exact cast_heq _ _
       have nextPhaseRead : trajectories next 0
           ((pieceLabels next) (S.interfaceLineEquiv current next adjacent line).1) =
@@ -1039,14 +1039,14 @@ theorem section6_ae_actualPositiveLayerTruncationSplice
           (lowerTrajectory (equation587TerminalPositiveLayer i)) := by
         rw [← currentEq]
         dsimp only [trajectories, appendedTrajectories]
-        rw [dif_pos currentBound]
+        rw [dite_eq_left currentBound]
         exact cast_heq _ _
       have currentLabelsEq : HEq (pieceLabels current)
           (Identity.equivFin : NormalizedLineLabeling
             (regular.pieces (equation587TerminalPositiveLayer i)).1.data.incidence) := by
         rw [← currentEq]
         dsimp only [pieceLabels, appendedLabels]
-        rw [dif_pos currentBound]
+        rw [dite_eq_left currentBound]
         exact cast_heq _ _
       have currentPhaseRead : trajectories current parameters.tau.1 ((pieceLabels current) line.1) =
           lowerTrajectory (equation587TerminalPositiveLayer i) parameters.tau.1

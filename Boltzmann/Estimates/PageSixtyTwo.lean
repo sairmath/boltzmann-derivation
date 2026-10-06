@@ -441,15 +441,15 @@ theorem measurable_oneParticleTensorComplement {d s : ℕ}
   unfold oneParticleTensorComplement
   refine Finset.measurable_prod _ fun label _ ↦ ?_
   by_cases h : label.1 ∈ H
-  · simp only [h, if_true]
+  · simp only [h, ite_true]
     exact measurable_const
-  · simp only [h, if_false]
+  · simp only [h, ite_false]
     exact hf.comp (measurable_pi_apply label)
 
 theorem measurable_restrictPaperConfiguration {d s : ℕ}
     (H : PaperLabelSubset s) :
     Measurable (restrictPaperConfiguration (d := d) H) :=
-  measurable_pi_lambda _ fun _ ↦ measurable_pi_apply _
+  Measurable.of_eval fun _ ↦ measurable_pi_apply _
 
 /-- **Step 4, summed.**
 

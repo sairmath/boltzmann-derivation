@@ -165,7 +165,7 @@ theorem definition73AtomTimeCoe_mem_realAssociatedTimeDomain_iff
       times ∈ definition73AssociatedTimeDomain layers tau := by
   simp only [definition73RealAssociatedTimeDomain,
     definition73AssociatedTimeDomain, definition73AtomTimeCoe,
-    Set.mem_setOf_eq, NNReal.coe_lt_coe]
+    Set.mem_ofPred_eq, NNReal.coe_lt_coe]
 
 /-- Set-level form of the exact implementation-to-paper carrier bridge. -/
 theorem definition73AtomTimeCoe_preimage_realAssociatedTimeDomain
@@ -182,7 +182,7 @@ theorem isOpen_definition73RealAssociatedTimeDomain
     (layers : LayerData M) (tau : PositiveLayerWidth) :
     IsOpen (definition73RealAssociatedTimeDomain layers tau) := by
   unfold definition73RealAssociatedTimeDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom ↦ ?_).inter ?_
   · exact (isOpen_lt continuous_const (continuous_apply atom)).inter
       (isOpen_lt (continuous_apply atom) continuous_const)
@@ -284,7 +284,7 @@ theorem isOpen_definition75ChronologicalTimeSector
     (schedule : M.Definition73AtomLinearization) (tMin : ℝ) :
     IsOpen (definition75ChronologicalTimeSector schedule tMin) := by
   unfold definition75ChronologicalTimeSector
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom ↦
     isOpen_lt continuous_const (continuous_apply atom)).inter ?_
   refine isOpen_iInter_of_finite fun first ↦

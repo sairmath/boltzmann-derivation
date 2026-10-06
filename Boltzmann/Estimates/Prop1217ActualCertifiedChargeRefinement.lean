@@ -387,9 +387,9 @@ private theorem charge_count_of_replacement {data : MoleculeData} {d : ℕ}
     rcases lt_trichotomy j i with earlier | rfl | later
     · obtain ⟨earlierPrefix, entry⟩ := proper_cut_earlier before.molecule atX proper earlier
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, entry]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, entry]
         exact atY
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, earlierPrefix]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, earlierPrefix]
         rcases charged with good | shape
         · apply Or.inl
           rcases good with old | marked
@@ -398,14 +398,14 @@ private theorem charge_count_of_replacement {data : MoleculeData} {d : ℕ}
         · exact Or.inr shape
     · obtain ⟨Y, atY, good⟩ := newGood
       refine ⟨Y, ?_, ?_⟩
-      · simpa only [index, if_pos (le_refl j)] using atY
-      · simp only [index, if_pos (le_refl j)]
+      · simpa only [index, ite_eq_left (le_refl j)] using atY
+      · simp only [index, ite_eq_left (le_refl j)]
         exact Or.inl (Or.inl good)
     · obtain ⟨oldPrefix, newPrefix, entry⟩ := proper_cut_later before.molecule atX proper later
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, entry]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, entry]
         exact atY
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, newPrefix]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, newPrefix]
         rcases charged with good | shape
         · apply Or.inl
           rw [oldPrefix] at good
@@ -524,22 +524,22 @@ private theorem step_good_certified
     rcases lt_trichotomy j i with earlier | rfl | later
     · obtain ⟨samePrefix, entry⟩ := proper_cut_earlier current.molecule atX proper earlier
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, entry]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, entry]
         exact atY
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, samePrefix]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, samePrefix]
         rcases good with old | marked
         · exact Or.inl (good_restrict (ctx := currentCtx) restricted old)
         · exact Or.inr marked
     · obtain ⟨newY, atNew, newGood⟩ := goodAtCut
       refine ⟨newY, ?_, ?_⟩
-      · simpa only [index, if_pos (le_refl j)] using atNew
-      · simp only [index, if_pos (le_refl j)]
+      · simpa only [index, ite_eq_left (le_refl j)] using atNew
+      · simp only [index, ite_eq_left (le_refl j)]
         exact Or.inl newGood
     · obtain ⟨oldPrefix, newPrefix, entry⟩ := proper_cut_later current.molecule atX proper later
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, entry]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, entry]
         exact atY
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, newPrefix]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, newPrefix]
         rw [oldPrefix] at good
         refine q1217_refinement_later_initial_gain_good_transport fullData
           ({ ctx with restriction := (branch.run current).restriction } : GoodnessContext d data.incidence) gain

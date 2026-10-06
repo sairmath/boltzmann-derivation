@@ -233,22 +233,22 @@ theorem chronoValidB_refineComponent {X : M.CutComponent} {E : Finset M.Atom}
   have equiv := equiv_piece_of_dead hdead
   unfold refineComponentB
   by_cases htwo : X.IsTwo
-  · rw [if_pos htwo]
+  · rw [ite_eq_left htwo]
     exact ⟨⟨validB_two hpath hacyclic hreg equiv htwo false source, disjoint, trivial⟩,
       by simp [atomsOfB]⟩
-  rw [if_neg htwo]
+  rw [ite_eq_right htwo]
   by_cases hthree : X.IsThree
-  · rw [if_pos hthree]
+  · rw [ite_eq_left hthree]
     exact ⟨⟨validB_three hpath hacyclic hreg equiv hthree select source, disjoint, trivial⟩,
       by simp [atomsOfB]⟩
-  rw [if_neg hthree]
+  rw [ite_eq_right hthree]
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · rw [if_pos hiso]
+  · rw [ite_eq_left hiso]
     exact ⟨⟨validB_isolated hpath hacyclic hreg equiv hiso false source, disjoint, trivial⟩,
       by simp [atomsOfB]⟩
-  rw [if_neg hiso]
+  rw [ite_eq_right hiso]
   by_cases hA : X.IsThirtyThreeA
-  · rw [dif_pos hA]
+  · rw [dite_eq_left hA]
     obtain ⟨hne, hatoms, _⟩ := thirtyThreeA_spec hA
     obtain ⟨⟨m, hm1, hm2⟩, ⟨n, hn1, hn2, hn3⟩⟩ :=
       valid_thirtyThreeA hpath hacyclic hreg hdead hA select source
@@ -268,7 +268,7 @@ theorem chronoValidB_refineComponent {X : M.CutComponent} {E : Finset M.Atom}
     · simp only [atomsOfB, Finset.union_empty]
       rw [hatoms]
       rfl
-  rw [dif_neg hA]
+  rw [dite_eq_right hA]
   have hB : X.IsThirtyThreeB := by
     rcases shape_casesB elementary with h | h | h | h | h
     · exact absurd h htwo
@@ -276,7 +276,7 @@ theorem chronoValidB_refineComponent {X : M.CutComponent} {E : Finset M.Atom}
     · exact absurd h hiso
     · exact absurd h hA
     · exact h
-  rw [if_pos hB]
+  rw [ite_eq_left hB]
   exact ⟨⟨validB_thirtyThreeB hpath hacyclic hreg equiv hB (kinds hB) false source, disjoint,
     trivial⟩, by simp [atomsOfB]⟩
 
@@ -386,20 +386,20 @@ theorem refineComponentB_atoms (select : Bool) (source : ℕ) (X : M.CutComponen
         (refineComponentB select source X).map BlockB.atoms = [{m}, {n}] := by
   unfold refineComponentB
   by_cases htwo : X.IsTwo
-  · left; rw [if_pos htwo]; rfl
-  rw [if_neg htwo]
+  · left; rw [ite_eq_left htwo]; rfl
+  rw [ite_eq_right htwo]
   by_cases hthree : X.IsThree
-  · left; rw [if_pos hthree]; rfl
-  rw [if_neg hthree]
+  · left; rw [ite_eq_left hthree]; rfl
+  rw [ite_eq_right hthree]
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · left; rw [if_pos hiso]; rfl
-  rw [if_neg hiso]
+  · left; rw [ite_eq_left hiso]; rfl
+  rw [ite_eq_right hiso]
   by_cases hA : X.IsThirtyThreeA
   · right
-    rw [dif_pos hA]
+    rw [dite_eq_left hA]
     obtain ⟨hne, hatoms, _⟩ := thirtyThreeA_spec hA
     exact ⟨_, _, hne, hatoms, hA, rfl⟩
-  rw [dif_neg hA]
+  rw [dite_eq_right hA]
   have hB : X.IsThirtyThreeB := by
     rcases shape_casesB elementary with h | h | h | h | h
     · exact absurd h htwo
@@ -408,7 +408,7 @@ theorem refineComponentB_atoms (select : Bool) (source : ℕ) (X : M.CutComponen
     · exact absurd h hA
     · exact h
   left
-  rw [if_pos hB]
+  rw [ite_eq_left hB]
   rfl
 
 /-- A `{33B}` component is refined as exactly one `{33B}` block with its
@@ -441,7 +441,7 @@ theorem refineComponentB_of_thirtyThreeB (select : Bool) (source : ℕ) {X : M.C
       · rw [hm''] at hm'; exact absurd hm' (by norm_num)
       · rw [hn''] at hm'; exact absurd hm' (by norm_num)
   unfold refineComponentB
-  rw [if_neg notTwo, if_neg notThree, if_neg notIso, dif_neg hB.2, if_pos hB]
+  rw [ite_eq_right notTwo, ite_eq_right notThree, ite_eq_right notIso, dite_eq_right hB.2, ite_eq_left hB]
 
 /-- The refined plan's atom sets, component by component. -/
 theorem refinePlanFromB_atoms (select : ℕ → Bool) :

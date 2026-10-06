@@ -445,7 +445,7 @@ theorem fixFreeEnds_piecePortForm_fixed_iff (I : RawIncidence) (hIpath : I.LineP
       else I.edgeForm (I.portEdge r)) = .nonemptyEnd .fixed ↔ _
     by_cases hsel : I.portEdge r ∈ ({I.portEdge f, I.portEdge g} : Finset I.Edge) ∧
         I.edgeForm (I.portEdge r) = .nonemptyEnd .free
-    · rw [if_pos hsel]
+    · rw [ite_eq_left hsel]
       refine ⟨fun _ => Or.inl ?_, fun _ => rfl⟩
       obtain ⟨hmemE, hfree⟩ := hsel
       rcases Finset.mem_insert.mp hmemE with he | he
@@ -453,7 +453,7 @@ theorem fixFreeEnds_piecePortForm_fixed_iff (I : RawIncidence) (hIpath : I.LineP
       · rw [Finset.mem_singleton] at he
         have hrg : r = g := I.nonemptyEnd_unique_port hIpath hfree rfl he.symm
         exact absurd (hrk.symm.trans (hrg ▸ hg)) hkm
-    · rw [if_neg hsel]
+    · rw [ite_eq_right hsel]
       constructor
       · exact fun h => Or.inr (Or.inl h)
       · rintro (rfl | h | h)

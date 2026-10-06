@@ -82,10 +82,10 @@ theorem symmetricDensityRepresentative_symmetric {d N : ℕ}
   by_cases good : ∀ other : Equiv.Perm (Definition46ParticleLabel N),
       density (fun label => initial (other label)) = density initial
   · have moved := (orbitSymmetric_relabel_iff density initial permutation).mpr good
-    simp only [symmetricDensityRepresentative, if_pos good, if_pos moved]
+    simp only [symmetricDensityRepresentative, ite_eq_left good, ite_eq_left moved]
     exact good permutation
   · have moved := fun same => good ((orbitSymmetric_relabel_iff density initial permutation).mp same)
-    simp only [symmetricDensityRepresentative, if_neg good, if_neg moved]
+    simp only [symmetricDensityRepresentative, ite_eq_right good, ite_eq_right moved]
 
 /-- AE symmetric original densities and their symmetric representatives
 are equal on original full volume. Finite permutations give one common set. -/
@@ -95,7 +95,7 @@ theorem symmetricDensityRepresentative_ae_eq {d N : ℕ}
       (fun initial => density (fun label => initial (permutation label))) =ᵐ[volume] density) :
     symmetricDensityRepresentative density =ᵐ[volume] density := by
   filter_upwards [ae_all_iff.mpr symmetric] with initial good
-  simp only [symmetricDensityRepresentative, if_pos good]
+  simp only [symmetricDensityRepresentative, ite_eq_left good]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

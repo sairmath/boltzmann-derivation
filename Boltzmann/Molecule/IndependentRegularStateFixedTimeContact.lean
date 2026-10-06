@@ -36,7 +36,7 @@ private theorem phase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -109,7 +109,7 @@ theorem ae_definition73IndependentRegularStates_no_edge_contact_at_fixed_time
   intro firstState secondState firstBoundary secondBoundary firstRegular secondRegular
   have avoided := avoids firstState secondState firstBoundary secondBoundary
     (fun atom _ => firstRegular atom) (fun atom _ => secondRegular atom)
-  dsimp only [bad, Set.mem_setOf_eq] at avoided
+  dsimp only [bad, Set.mem_ofPred_eq] at avoided
   rw [firstRead, secondRead] at avoided
   exact avoided
 

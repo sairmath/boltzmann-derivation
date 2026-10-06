@@ -146,9 +146,9 @@ theorem definition57CanonicalPairReorient_val (M : LabeledMolecule)
   by_cases increasing :
       sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
         sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))
-  · rw [dif_pos increasing]
+  · rw [dite_eq_left increasing]
     exact Or.inl rfl
-  · rw [dif_neg increasing]
+  · rw [dite_eq_right increasing]
     exact Or.inr rfl
 
 /-- Reorient a pair that is canonical downstream so that its labels increase in
@@ -181,7 +181,7 @@ theorem definition57CanonicalPairReorient_val_pos {M : LabeledMolecule}
     (definition57CanonicalPairReorient M sigma pair).1 = pair.1 := by
   classical
   unfold definition57CanonicalPairReorient
-  rw [dif_pos increasing]
+  rw [dite_eq_left increasing]
   rfl
 
 theorem definition57CanonicalPairReorient_val_neg {M : LabeledMolecule}
@@ -192,7 +192,7 @@ theorem definition57CanonicalPairReorient_val_neg {M : LabeledMolecule}
     (definition57CanonicalPairReorient M sigma pair).1 = pair.1.swap := by
   classical
   unfold definition57CanonicalPairReorient
-  rw [dif_neg decreasing]
+  rw [dite_eq_right decreasing]
   rfl
 
 theorem definition57CanonicalPairReorientBack_val_pos {M : LabeledMolecule}
@@ -204,7 +204,7 @@ theorem definition57CanonicalPairReorientBack_val_pos {M : LabeledMolecule}
     (definition57CanonicalPairReorientBack M sigma pair).1 = pair.1 := by
   classical
   unfold definition57CanonicalPairReorientBack
-  rw [dif_pos increasing]
+  rw [dite_eq_left increasing]
 
 theorem definition57CanonicalPairReorientBack_val_neg {M : LabeledMolecule}
     {sigma : Equiv.Perm ℕ}
@@ -215,7 +215,7 @@ theorem definition57CanonicalPairReorientBack_val_neg {M : LabeledMolecule}
     (definition57CanonicalPairReorientBack M sigma pair).1 = pair.1.swap := by
   classical
   unfold definition57CanonicalPairReorientBack
-  rw [dif_neg decreasing]
+  rw [dite_eq_right decreasing]
 
 /-- The orientation-swap bijection between the canonical joinable pairs of a
 molecule and those of its relabeling.

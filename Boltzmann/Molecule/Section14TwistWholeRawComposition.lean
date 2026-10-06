@@ -169,7 +169,7 @@ private theorem raw_step_coupled
       · exact congrArg (fun times => Function.update times current time)
           (congrArg Prod.snd agreement)
     · have kind : (M.section14TwistAt current).atomKind reader = M.atomKind reader := by
-        simp only [if_neg same]
+        simp only [ite_eq_right same]
       change (presentations current).section14RetainOtherEdges
           ((presentations reader).updateAllEdgePhaseTimeState first _) =
         (presentations current).section14RetainOtherEdges

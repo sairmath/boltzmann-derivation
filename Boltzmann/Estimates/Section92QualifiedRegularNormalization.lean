@@ -123,12 +123,12 @@ theorem actualRegularCandidateInput_originalPlusQ_eq_relaxed
     else 0
   by_cases inside : state.2 ∈
       definition73RealAssociatedTimeDomain original.molecule.data.layers input.tau
-  · rw [if_pos inside, if_pos inside]
+  · rw [ite_eq_left inside, ite_eq_left inside]
     unfold Proposition97Qualified.QualifiedSourceInput.bottomWeight
     rw [linkValue]
     unfold InitialGainNormalization.factor bottomDensityProduct
     exact (mul_assoc _ _ _).symm
-  · rw [if_neg inside, if_neg inside, mul_zero]
+  · rw [ite_eq_right inside, ite_eq_right inside, mul_zero]
 
 /-- The original complete NN functional is majorized by the fixed typed
 qualified candidate inputs on the same full regular associated measure.
@@ -191,10 +191,10 @@ theorem original_plus_gain_lintegral_le_eligible_candidate_sum
       else 0 := by
   classical
   by_cases noTwo : original.molecule.data.incidence.NoTwoOvSegments
-  · rw [if_pos noTwo]
+  · rw [ite_eq_left noTwo]
     exact original_plus_gain_lintegral_le_typed_candidate_sum parameters ell original member
       boundary input schedule small supportSmall
-  · rw [if_neg noTwo]
+  · rw [ite_eq_right noTwo]
     exact le_of_eq (Section92OriginalPlusNoTwo.original_plus_gain_lintegral_eq_zero_of_not_noTwo
       original.molecule.data original.molecule.wellFormed input.dimension input.full
       member.1.symm.le input.labels input.presentations schedule input.tau parameters.epsilon

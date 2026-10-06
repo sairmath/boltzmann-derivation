@@ -44,7 +44,7 @@ private theorem phase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage

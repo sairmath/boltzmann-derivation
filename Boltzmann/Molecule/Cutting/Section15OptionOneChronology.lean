@@ -103,7 +103,7 @@ theorem section15OptionOneCutRank_eq
     M.section15OptionOneCutRank records a = i.val := by
   have existsIndex : ∃ j : Fin records.length, a ∈ (records.get j).2 := ⟨i, member⟩
   unfold section15OptionOneCutRank
-  rw [dif_pos existsIndex]
+  rw [dite_eq_left existsIndex]
   exact congrArg Fin.val (M.section15OptionOne_index_unique disjoint
     (Classical.choose_spec existsIndex) member)
 

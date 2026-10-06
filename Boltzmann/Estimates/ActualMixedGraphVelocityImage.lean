@@ -136,7 +136,7 @@ theorem exists_parameter_image_of_readbackGraph
       have originalKind : data.incidence.atomKind
           ((selectedAtomTerminalEquiv selection).symm terminal).val = .C :=
         (selectedTerminalAtom_kind selection terminal (atom terminal)).symm.trans kind
-      rw [← parameterEq, projection terminal, if_pos originalKind] at actual
+      rw [← parameterEq, projection terminal, ite_eq_left originalKind] at actual
       exact actual)
     (by
       intro terminal kind

@@ -117,7 +117,7 @@ theorem section14_zero_signed_inputProduct_bol_bound
       measurableSet_lt ((measurable_pi_apply atom).comp hclocks)
         (measurable_const : Measurable (fun _ : Fin M.data.incidence.atomCount → Parameters => time))) using 1
     ext parameters
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hF (phase : PhasePoint d) : Measurable (F phase) := by
     have hrealized : Measurable (realized phase) :=
@@ -137,10 +137,10 @@ theorem section14_zero_signed_inputProduct_bol_bound
       0 M.data.incidence.atomCount le_rfl (fun _ => freeTransport (-(tau.1 : ℝ)) phase) parameters
     dsimp only [F, A]
     by_cases member : clocks parameters ∈ D ∧ ∀ atom, clocks parameters atom < time
-    · rw [if_pos member, if_pos member.1, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg,
+    · rw [ite_eq_left member, ite_eq_left member.1, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg,
         ENNReal.ofReal_mul ENNReal.toReal_nonneg, ENNReal.ofReal_toReal fluxFinite, Finset.abs_prod,
         ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
-    · rw [if_neg member, mul_zero, abs_zero, ENNReal.ofReal_zero]
+    · rw [ite_eq_right member, mul_zero, abs_zero, ENNReal.ofReal_zero]
       exact zero_le
   have actual := M.section14_originalTree_zero_input_bol_bound uniqueRoot connected hasAtom allDescendants rhoZero
     schedule presentations hd positiveLayers betaPositive largeLayers tau timeBudget singleLayer previous inRange

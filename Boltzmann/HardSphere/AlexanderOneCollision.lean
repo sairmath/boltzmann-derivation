@@ -300,18 +300,18 @@ theorem contDiffOn_oneCollisionBranch {d N : ℕ} (epsilon t : ℝ) (i j : Fin N
   apply contDiffAt_pi.mpr
   intro k
   by_cases hki : k = i
-  · simp only [oneCollisionBranch, if_pos hki]
+  · simp only [oneCollisionBranch, ite_eq_left hki]
     unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
       collisionCoefficient Boltzmann.position Boltzmann.velocity
     dsimp only
     fun_prop
   · by_cases hkj : k = j
-    · simp only [oneCollisionBranch, if_neg hki, if_pos hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_left hkj]
       unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
         collisionCoefficient Boltzmann.position Boltzmann.velocity
       dsimp only
       fun_prop
-    · simp only [oneCollisionBranch, if_neg hki, if_neg hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_right hkj]
       unfold freeTransport
       fun_prop
 

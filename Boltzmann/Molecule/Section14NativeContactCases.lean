@@ -42,10 +42,10 @@ private theorem measurable_copied_contact {M : RawIncidence} {d : ℕ}
       exact ⟨rfl, contact⟩
     · rintro ⟨same, contact⟩
       exact ⟨stateRecover root state, contact, same⟩
-  rw [image, Set.setOf_and]
+  rw [image, Set.ofPred_and]
   apply MeasurableSet.inter
   · exact measurableSet_eq_fun ((measurable_stateCopy root d).comp (measurable_stateRecover root d)) measurable_id
-  · simp only [Set.setOf_forall]
+  · simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (original atom).measurableSet_definition73RegularContactStateSet epsilon |>.preimage (measurable_stateRecover root d)
 
@@ -94,7 +94,7 @@ theorem native_contact_case_decomposition {M : RawIncidence} {d : ℕ}
   let qCase := fun branch => (region branch).indicator q
   have measurableRegion (branch) : MeasurableSet (region branch) := by
     apply (measurable_copied_contact root original epsilon).inter
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun index => measurable_near_far epsilon (pairs index) (branch index)
   have measurableCase (branch) : Measurable (qCase branch) := measurableQ.indicator (measurableRegion branch)
   have partition (state) (member : state ∈ support) : q state = ∑ branch, qCase branch state := by

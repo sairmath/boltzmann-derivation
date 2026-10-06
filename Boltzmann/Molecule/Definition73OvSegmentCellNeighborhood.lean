@@ -105,7 +105,7 @@ theorem definition73OvSegmentTimeCell_mem_nhds_of_not_velocityDiscontinuousAt
       (near : ℝ) < state.2 atom)}
   have openNeighborhood : IsOpen neighborhood := by
     dsimp only [neighborhood]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_iInter_of_finite fun atom ↦
       isOpen_iInter_of_finite fun _ ↦ ?_).inter ?_
     · exact isOpen_lt continuous_const NNReal.continuous_coe

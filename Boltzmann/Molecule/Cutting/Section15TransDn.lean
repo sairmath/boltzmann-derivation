@@ -168,7 +168,7 @@ theorem Section15TransDnStep.measure_lt {M : RawIncidence}
   cases step with
   | degTwo hf hn _ =>
       have hc := Finset.card_erase_add_one (Finset.mem_inter.mp hn).2
-      simp only [section15TransMeasure, if_pos hf]
+      simp only [section15TransMeasure, ite_eq_left hf]
       split <;> omega
   | @chooseThree n hf _ hn =>
       have hmem := Finset.mem_of_mem_filter n hn.1

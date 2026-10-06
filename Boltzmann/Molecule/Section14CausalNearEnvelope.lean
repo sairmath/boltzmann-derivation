@@ -78,7 +78,7 @@ private theorem measurableSet_box (d : ℕ) (terminal : TerminalComponent tree) 
   · exact (measurableSet_definition73RealAssociatedTimeDomain _ _).preimage measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (terminalData tree terminal).incidence |
       ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius ∧ ‖(state.1 edge).2‖ ≤ speed}
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     have position : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d
@@ -166,7 +166,7 @@ theorem le_envelope (d : ℕ) (terminal : TerminalComponent tree) (tau : Positiv
     (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
     |q state| ≤ envelope tree d terminal tau centers radius speed threshold port location state := by
   by_cases nonzero : q state ≠ 0
-  · rw [envelope, if_pos ⟨support state nonzero, near state nonzero⟩]
+  · rw [envelope, ite_eq_left ⟨support state nonzero, near state nonzero⟩]
     exact bound state
   · rw [not_not] at nonzero
     rw [nonzero, abs_zero]

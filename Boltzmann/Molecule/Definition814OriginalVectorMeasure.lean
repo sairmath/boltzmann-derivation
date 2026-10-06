@@ -91,7 +91,7 @@ private theorem measurableSet_bondDiagonal
     (edgeClass : AffectedOriginalClass hpath selection) :
     MeasurableSet {phases : OriginalBond (canonicalOriginalSegment hpath edgeClass.val) → PhasePoint d |
       ∀ first second, phases first = phases second} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun first => MeasurableSet.iInter fun second =>
     measurableSet_eq_fun (measurable_pi_apply first) (measurable_pi_apply second)
 
@@ -177,7 +177,7 @@ theorem measurableSet_originalAffectedBondDiagonal :
     MeasurableSet {source : Definition73AllEdgePhaseConfiguration d M |
       OriginalAffectedBondDiagonal hpath selection d source} := by
   unfold OriginalAffectedBondDiagonal
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun first =>
     MeasurableSet.iInter fun second =>
       measurableSet_eq_fun (measurable_pi_apply first.val.val) (measurable_pi_apply second.val.val)
@@ -215,7 +215,7 @@ theorem ae_originalVectorOnly_fixed (fixed : Definition73FixedPhaseConfiguration
       ∀ edge : Definition73FixedEdge M, source edge.val = fixed edge := by
   have measurableFixed : MeasurableSet {source : Definition73AllEdgePhaseConfiguration d M |
       ∀ edge : Definition73FixedEdge M, source edge.val = fixed edge} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge =>
       measurableSet_eq_fun (measurable_pi_apply edge.val) measurable_const
   unfold originalVectorOnlyMeasure

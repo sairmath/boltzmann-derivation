@@ -62,7 +62,7 @@ private theorem c_form (S : Finset M.Atom) (p : M.Port)
   unfold portForm
   rw [M.toyReverse_segmentIntact]
   change (if _ then M.edgeForm (M.portEdge p) else if M.atomKind (M.portAtom p) = AtomKind.C then _ else _) = _
-  simp only [kind, if_true]
+  simp only [kind, ite_true]
 
 /-- The original lower no-C-bottom condition becomes no-C-top on the
 same atom carrier under direction reversal. -/

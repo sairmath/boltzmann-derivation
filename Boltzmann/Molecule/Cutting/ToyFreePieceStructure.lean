@@ -117,7 +117,7 @@ theorem toyFreePiece_nonemptyEndArity (M : RawIncidence)
   rw [M.toyFreePiece_edgeForm] at he
   rw [M.toyFreePiece_portsOfEdge_card]
   by_cases hi : M.SegmentIntact A (M.toyFreeEdgeEquiv A e).1
-  · rw [if_pos hi] at he
+  · rw [ite_eq_left hi] at he
     have hfilter : ((M.portsOfEdge (M.toyFreeEdgeEquiv A e).1).filter
         fun p => M.portAtom p ∈ A) = M.portsOfEdge (M.toyFreeEdgeEquiv A e).1 := by
       apply Finset.filter_eq_self.mpr

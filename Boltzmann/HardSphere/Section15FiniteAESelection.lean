@@ -47,7 +47,7 @@ theorem section15_exists_finiteAERealization
   let bad : Set (Configuration d N) := {initial | ¬ good initial}
   have badNull : volume bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using input
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using input
   let realization : ModifiedDynamicsAERealization epsilon Pro :=
     { exceptional := bad
       exceptional_null := badNull

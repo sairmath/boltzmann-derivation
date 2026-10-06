@@ -74,7 +74,7 @@ theorem p1218_connected_endpoint_sigmaTwo
         ⟨remaining, b, hb, adjacent⟩
     have degree := p1218_boundary_degree_law hpath hacyclic hreg hnoTwo hbond
       forest hno lower nonemptyB connectedB remaining
-    rw [if_pos boundary] at degree
+    rw [ite_eq_left boundary] at degree
     have current : m ∈ U.state \ B := Finset.mem_sdiff.mpr
       ⟨proposition1217_lower_subset_state U (hA hmA), hmB⟩
     have law := M.sigmaTwo_erase hpath hacyclic hreg hnoTwo current

@@ -149,10 +149,10 @@ def optional (C : M.CutComponent) : M.CutMolecule :=
   if C.atoms = ∅ then [] else [C]
 
 theorem optional_of_ne (C : M.CutComponent) (h : C.atoms ≠ ∅) : optional C = [C] := by
-  unfold optional; rw [if_neg h]
+  unfold optional; rw [ite_eq_right h]
 
 theorem optional_of_eq (C : M.CutComponent) (h : C.atoms = ∅) : optional C = [] := by
-  unfold optional; rw [if_pos h]
+  unfold optional; rw [ite_eq_left h]
 
 /-- **Definition 8.3 at one component.**  The component at position `i` is
 replaced, in place, by its free piece followed by its fixed remainder; a side

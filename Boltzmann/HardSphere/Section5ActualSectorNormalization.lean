@@ -73,11 +73,11 @@ theorem ae_fullRegularSector_factorial_normalized :
     · filter_upwards [ae_fullRegularSubset_factorial_normalized (s_le_N := fits)
         two hd positive tau cls size] with head normalized
       intro density symmetric
-      simpa only [normalizedFullRegularSectorTerm, dif_pos size] using normalized density symmetric
+      simpa only [normalizedFullRegularSectorTerm, dite_eq_left size] using normalized density symmetric
     · haveI : IsEmpty (Definition537PhysicalRegularAdmissibleTailSubset n cls) :=
         ⟨fun subset => size (definition537_regularDefinition511_nonroot_le_ambientTail subset)⟩
       exact Filter.Eventually.of_forall (fun head density _ => by
-        simp only [normalizedFullRegularSectorTerm, dif_neg size, tsum_empty, mul_zero])
+        simp only [normalizedFullRegularSectorTerm, dite_eq_right size, tsum_empty, mul_zero])
   filter_upwards [ae_all_iff.mpr perClass] with head normalized
   intro density symmetric
   simp only [tsum_fintype, Finset.mul_sum]
@@ -110,11 +110,11 @@ theorem ae_fullErrorSector_factorial_normalized :
     · filter_upwards [ae_fullErrorSubset_factorial_normalized hd positive tau cls size]
         with head normalized
       intro density symmetric
-      simpa only [normalizedFullErrorSectorTerm, dif_pos size] using normalized density symmetric
+      simpa only [normalizedFullErrorSectorTerm, dite_eq_left size] using normalized density symmetric
     · haveI : IsEmpty (Definition537PhysicalErrorAdmissibleTailSubset n cls) :=
         ⟨fun subset => size (definition537_errorDefinition511_nonroot_le_ambientTail subset)⟩
       exact Filter.Eventually.of_forall (fun head density _ => by
-        simp only [normalizedFullErrorSectorTerm, dif_neg size, tsum_empty, mul_zero])
+        simp only [normalizedFullErrorSectorTerm, dite_eq_right size, tsum_empty, mul_zero])
   filter_upwards [ae_all_iff.mpr perClass] with head normalized
   intro density symmetric
   simp only [tsum_fintype, Finset.mul_sum]

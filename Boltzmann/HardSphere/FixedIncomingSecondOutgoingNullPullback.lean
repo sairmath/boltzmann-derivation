@@ -311,7 +311,7 @@ theorem quasiMeasurePreserving_postPartnerVelocity_fixedIncoming
   refine ⟨hm, Measure.AbsolutelyContinuous.mk fun s hs hnull => ?_⟩
   rw [Measure.map_apply hm hs]
   have hsAE : ∀ᵐ u : Boltzmann.Velocity d ∂volume, u ∉ s := by
-    simpa only [ae_iff, not_not, Set.setOf_mem_eq] using hnull
+    simpa only [ae_iff, not_not, Set.ofPred_mem_eq] using hnull
   have horder := ae_ae_postPartner_of_ae_internal hd v hsAE
   have hmeas : MeasurableSet
       {p : Boltzmann.Velocity d × CollisionNormal d | postPartnerVelocity v p.1 p.2 ∉ s} :=

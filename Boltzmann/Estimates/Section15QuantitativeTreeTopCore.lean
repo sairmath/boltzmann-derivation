@@ -325,8 +325,8 @@ def toRemoval
       rw [hin', hout']
     by_cases hc : source.molecule.data.incidence.ToyCutCrosses
         (TopMolecule.topAtoms source.molecule.data) (source.molecule.data.incidence.portEdge (base.portOf q))
-    · rw [if_pos hc, if_pos (hcross.mpr hc)]
-    · rw [if_neg hc, if_neg (fun h => hc (hcross.mp h)), hform]
+    · rw [ite_eq_left hc, ite_eq_left (hcross.mpr hc)]
+    · rw [ite_eq_right hc, ite_eq_right (fun h => hc (hcross.mp h)), hform]
   segment_iff q x hx := by
     have hwf := (removal source).molecule.wellFormed
     have hCo : (removal source).molecule.data.incidence.IsCAtomSet

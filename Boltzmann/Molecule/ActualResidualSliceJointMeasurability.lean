@@ -91,7 +91,7 @@ theorem measurable_inverseTest_joint
           definition73FixedBottomPrintedFluxProduct hpath presentations epsilon history.val.1
             (coordinates.symm (coordinates history.val.2))).toReal *
           Q (history.val.1, coordinates.symm (coordinates history.val.2)) else 0) = _
-      rw [if_pos inTarget, coordinates.left_inv strict]
+      rw [ite_eq_left inTarget, coordinates.left_inv strict]
     · have outside : input.2 ∉ definition73FixedBottomLiteralPrintedResidual
           hpath presentations epsilon input.1 ''
             definition73FixedBottomPrintedStrictStratum hpath presentations input.1 := by
@@ -102,7 +102,7 @@ theorem measurable_inverseTest_joint
           hpath presentations epsilon input.1 ''
             definition73FixedBottomPrintedStrictStratum hpath presentations input.1 then
           _ else 0) = extended input
-      rw [if_neg outside]
+      rw [ite_eq_right outside]
       exact (Function.extend_apply'
         (fun history : S => weighted history.val) (fun _ : B × R => (0 : ℝ))
         input member).symm

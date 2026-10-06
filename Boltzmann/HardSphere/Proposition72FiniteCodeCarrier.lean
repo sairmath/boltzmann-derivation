@@ -71,7 +71,7 @@ theorem proposition72LayerCodeFamily_card_le
     Nat.card (Proposition72LayerCodeFamily Index m R s P) ≤
       ∏ layer, ((3125 * 2 ^ 33) ^ m layer * (4 * m layer) ^ (2 * R layer)) * (s layer + 1) := by
   rw [Nat.card_pi]
-  exact Finset.prod_le_prod' (fun layer _ => proposition72BoundedLayerCode_card_le _ _ _ _)
+  exact Finset.prod_le_prod (fun layer _ => proposition72BoundedLayerCode_card_le _ _ _ _)
 
 /-- The full decoration fiber has a bound uniform in every allowed actual
 incidence-code choice, including all empty and zero-cardinality cases. -/
@@ -86,10 +86,10 @@ theorem proposition72FullDecorationChoices_card_le
           ((P * P + 1) ^ s0 * (P * H.card) ^ s last)) := by
   rw [Nat.card_prod, Nat.card_prod, Nat.card_prod, Nat.card_pi, Nat.card_pi]
   apply Nat.mul_le_mul
-  · exact Finset.prod_le_prod' (fun layer _ => proposition72RootSubsetChoices_card_le _ _ _
+  · exact Finset.prod_le_prod (fun layer _ => proposition72RootSubsetChoices_card_le _ _ _
       (codes layer).lines_card_le)
   · apply Nat.mul_le_mul
-    · apply Finset.prod_le_prod'
+    · apply Finset.prod_le_prod
       intro boundary _
       exact (proposition72MatchingGraphChoices_card_le _ _ _).trans
         (Nat.pow_le_pow_left (Nat.mul_le_mul (codes (lower boundary)).lines_card_le

@@ -158,7 +158,7 @@ private theorem measurableSet_original_support_raw
   have contact : MeasurableSet
       {raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
         ∀ atom, raw ∈ (input.presentations atom).definition73RegularContactStateSet p.epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (input.presentations atom).measurableSet_definition73RegularContactStateSet p.epsilon
   have supportEq : ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
@@ -168,11 +168,11 @@ private theorem measurableSet_original_support_raw
       {raw | ∀ atom, raw ∈
         (input.presentations atom).definition73RegularContactStateSet p.epsilon} := by
     ext raw
-    simp only [Set.mem_preimage, QualifiedSourceInput.support, Set.mem_setOf_eq,
+    simp only [Set.mem_preimage, QualifiedSourceInput.support, Set.mem_ofPred_eq,
       Set.mem_inter_iff,
       (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).apply_symm_apply]
   rw [supportEq]
-  simpa only [Set.compl_setOf] using nonzero.inter contact
+  simpa only [Set.compl_ofPred] using nonzero.inter contact
 
 /-- Measurability of this SAME masked native source is produced from the
 strictly earlier Covered fields and original measurable geometry. -/
@@ -275,7 +275,7 @@ private theorem linkValue_bounds (input : QualifiedSourceInput source family d p
       · exact Finset.prod_nonneg fun link _ =>
           (Section10.initialLinkRelaxedFactor_pos (input.initialLinks link)
             p.epsilon_positive).le
-      · apply Finset.prod_le_one
+      · apply Finset.prod_le_one₀
         · intro link _
           exact (Section10.initialLinkRelaxedFactor_pos (input.initialLinks link)
             p.epsilon_positive).le
@@ -287,7 +287,7 @@ private theorem linkValue_bounds (input : QualifiedSourceInput source family d p
       refine ⟨((input.initialLinks.satisfies z).pos p.epsilon_positive).le, ?_⟩
       rcases input.initialLinks.satisfies z with ⟨contribution, allowed, valueEq⟩
       rw [valueEq]
-      apply Finset.prod_le_one
+      apply Finset.prod_le_one₀
       · intro link _
         exact ((allowed link).pos p.epsilon_positive).le
       · intro link _
@@ -426,7 +426,7 @@ theorem covered_bottom_lattice_weight_spec
         coveredBottomLatticeWeight p hd two f0 finite beta q alpha) ≤
       ENNReal.ofReal ((Bq + 1) ^ source.molecule.data.incidence.lineCount) := by
     rw [sumProduct]
-    exact (Finset.prod_le_prod' (fun edge _ => (layer edge).1)).trans_eq normalized
+    exact (Finset.prod_le_prod (fun edge _ => (layer edge).1)).trans_eq normalized
   refine ⟨total, fun alpha => ?_⟩
   exact ne_top_of_le_ne_top ENNReal.ofReal_ne_top ((ENNReal.le_tsum alpha).trans total)
 
@@ -478,7 +478,7 @@ theorem covered_bottom_product_lattice_gaussian
           p hd two f0 finite beta q
             ((source.molecule.data.layers.startLayerOfBottomEnd edge).1 - 1) (alpha edge) *
           ENNReal.ofReal (Real.exp (-(2 * beta / 5) * ‖(raw.1 edge.val).2‖ ^ 2))) := by
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro edge _
       simpa only [freeTransport] using factor edge
     _ = _ := by

@@ -187,7 +187,7 @@ theorem measurableSet_boxEvent {M : RawIncidence} (layers : LayerData M)
   show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M | ∀ edge : M.Edge,
     ‖(state.1 edge).1 - centers edge‖ ≤ |Real.log epsilon| ^ Cx ∧
       ‖(state.1 edge).2‖ ≤ |Real.log epsilon| ^ Cv}
-  rw [← Set.iInter_setOf]
+  rw [← Set.iInter_ofPred]
   refine MeasurableSet.iInter fun edge => ?_
   refine MeasurableSet.inter ?_ ?_
   · show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |

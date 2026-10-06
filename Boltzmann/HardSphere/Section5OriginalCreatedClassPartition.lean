@@ -72,17 +72,17 @@ theorem originalForestCreatedClass_mask_sum
   dsimp only
   by_cases member : originalBaseCreatedClassHasTrace baseClass cls
   · obtain ⟨forest, hasTrace⟩ := member
-    rw [if_pos ⟨forest, hasTrace⟩]
+    rw [ite_eq_left ⟨forest, hasTrace⟩]
     rw [Finset.sum_eq_single forest]
-    · exact if_pos hasTrace
+    · exact ite_eq_left hasTrace
     · intro other _ different
-      exact if_neg (fun otherTrace => different
+      exact ite_eq_right (fun otherTrace => different
         (originalForestCreatedClassHasTrace_forest_unique baseClass.out.1 otherTrace hasTrace))
     · exact fun absent => (absent (originalSelectionForest_mem_range _ two forest)).elim
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     apply Finset.sum_eq_zero
     intro forest _
-    exact if_neg (fun hasTrace => member ⟨forest, hasTrace⟩)
+    exact ite_eq_right (fun hasTrace => member ⟨forest, hasTrace⟩)
 
 /-- The complete original-base series of one created class is summable
 and has coefficient exactly one on the actual trace image. -/
@@ -98,18 +98,18 @@ theorem originalBaseCreatedClass_mask_tsum
     have outside (other : NormalizedPhysicalCClass N ell parameters.Lambda parameters.Gamma)
         (different : other ≠ baseClass) :
         (if originalBaseCreatedClassHasTrace other cls then value else 0) = 0 :=
-      if_neg (fun otherTrace => different (originalBaseCreatedClassHasTrace_base_unique otherTrace hasTrace))
+      ite_eq_right (fun otherTrace => different (originalBaseCreatedClassHasTrace_base_unique otherTrace hasTrace))
     constructor
     · apply summable_of_hasFiniteSupport
       apply (Set.finite_singleton baseClass).subset
       intro other nonzero
       by_contra different
       exact nonzero (outside other different)
-    · rw [tsum_eq_single baseClass outside, if_pos hasTrace, if_pos ⟨baseClass, hasTrace⟩]
+    · rw [tsum_eq_single baseClass outside, ite_eq_left hasTrace, ite_eq_left ⟨baseClass, hasTrace⟩]
   · have allZero (baseClass : NormalizedPhysicalCClass N ell parameters.Lambda parameters.Gamma) :
         (if originalBaseCreatedClassHasTrace baseClass cls then value else 0) = 0 :=
-      if_neg (fun hasTrace => member ⟨baseClass, hasTrace⟩)
-    simp only [allZero, summable_zero, tsum_zero, if_neg member, and_self]
+      ite_eq_right (fun hasTrace => member ⟨baseClass, hasTrace⟩)
+    simp only [allZero, summable_zero, tsum_zero, ite_eq_right member, and_self]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

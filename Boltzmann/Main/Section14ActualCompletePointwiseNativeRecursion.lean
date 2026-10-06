@@ -121,7 +121,7 @@ private theorem average_setIntegral_readback
       actualCompletePointwiseNativeClass cls two hd positive tau g phase ∂volume) =
       (∑ permutation, ∫ phase in s, native permutation phase ∂volume) / denominator := by
     unfold actualCompletePointwiseNativeClass
-    simp only [dif_pos supported, dif_pos hasAtom]
+    simp only [dite_eq_left supported, dite_eq_left hasAtom]
     exact setIntegral_average volume native nativeL1 denominator s
   have paperIntegral : (∫ phase in s, paperAverage phase ∂volume) =
       (∑ permutation, ∫ phase in s, paper permutation phase ∂volume) / denominator :=
@@ -189,12 +189,12 @@ theorem actualCompletePointwiseNativeClass_spec
           M.1.wellFormed.definition73AtomBranchPresentationFamily g gMeasurable gIntegrable
       have newMeasurable : Measurable (actualCompletePointwiseNativeClass cls two hd positive tau g) := by
         unfold actualCompletePointwiseNativeClass
-        simp only [dif_pos supported, dif_pos hasAtom]
+        simp only [dite_eq_left supported, dite_eq_left hasAtom]
         exact (Finset.measurable_fun_sum Finset.univ
           (fun permutation _ => (qualification permutation).1)).div_const _
       have newIntegrable : Integrable (actualCompletePointwiseNativeClass cls two hd positive tau g) volume := by
         unfold actualCompletePointwiseNativeClass
-        simp only [dif_pos supported, dif_pos hasAtom]
+        simp only [dite_eq_left supported, dite_eq_left hasAtom]
         exact (integrable_finsetSum Finset.univ
           (fun permutation _ => (qualification permutation).2)).div_const _
       refine ⟨newMeasurable, newIntegrable, ?_⟩
@@ -204,11 +204,11 @@ theorem actualCompletePointwiseNativeClass_spec
         (actualSingleClassOrbitScalar cls two hd positive tau g) newIntegrable oldL1
         (fun s hs _ => average_setIntegral_readback cls two supported hasAtom hd positive tau
           f0 finite g gMeasurable gIntegrable s hs)
-      simpa only [positiveOldClass, dif_pos supported, dif_pos hasAtom] using same
+      simpa only [positiveOldClass, dite_eq_left supported, dite_eq_left hasAtom] using same
     · simp only [actualCompletePointwiseNativeClass, positiveOldClass,
-        dif_pos supported, dif_neg hasAtom]
+        dite_eq_left supported, dite_eq_right hasAtom]
       exact ⟨measurable_const, integrable_zero _ _ _, Filter.EventuallyEq.rfl⟩
-  · simp only [actualCompletePointwiseNativeClass, positiveOldClass, dif_neg supported]
+  · simp only [actualCompletePointwiseNativeClass, positiveOldClass, dite_eq_right supported]
     exact ⟨measurable_const, integrable_zero _ _ _, Filter.EventuallyEq.rfl⟩
 
 /-- The complete explicit measurable source: the whole atom-free term and
@@ -230,7 +230,7 @@ private theorem unsupported_zero {parameters : Definition57Parameters} {ell d : 
   unfold actualSingleClassOrbitScalar actualSingleRepresentativeOrbitScalar actualMarkedRepresentativeOrbitScalar
   change (if supported : (Quotient.out cls).1.data.IsFull ∧
     (Quotient.out cls).1.data.incidence.linkCount = 0 then _ else 0) = 0
-  rw [dif_neg unsupported]
+  rw [dite_eq_right unsupported]
 
 private theorem complete_source_split
     {parameters : Definition57Parameters} {ell d : ℕ}
@@ -257,18 +257,18 @@ private theorem complete_source_split
     · have inactive : ¬ (((Quotient.out cls).1.data.IsFull ∧
           (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
             ¬ Nonempty (Quotient.out cls).1.data.incidence.Atom) := fun active => active.2 hasAtom
-      rw [if_neg inactive]
-      simp only [positiveOldClass, dif_pos supported, dif_pos hasAtom, zero_add]
+      rw [ite_eq_right inactive]
+      simp only [positiveOldClass, dite_eq_left supported, dite_eq_left hasAtom, zero_add]
     · have active : ((Quotient.out cls).1.data.IsFull ∧
           (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
             ¬ Nonempty (Quotient.out cls).1.data.incidence.Atom := ⟨supported, hasAtom⟩
-      rw [if_pos active]
-      simp only [positiveOldClass, dif_pos supported, dif_neg hasAtom, add_zero]
+      rw [ite_eq_left active]
+      simp only [positiveOldClass, dite_eq_left supported, dite_eq_right hasAtom, add_zero]
   · have inactive : ¬ (((Quotient.out cls).1.data.IsFull ∧
         (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
           ¬ Nonempty (Quotient.out cls).1.data.incidence.Atom) := fun active => supported active.1
-    rw [if_neg inactive]
-    simp only [positiveOldClass, dif_neg supported, add_zero]
+    rw [ite_eq_right inactive]
+    simp only [positiveOldClass, dite_eq_right supported, add_zero]
     exact unsupported_zero cls supported two hd positive tau g phase
 
 /-- The new complete source is genuinely measurable and L1, and equals
@@ -377,7 +377,7 @@ theorem actualCompletePointwiseNativeLayerFactors_recursion :
       qualifiedNext parameters hd two f0 finite n active
         (actualCompletePointwiseNativeLayerFactors parameters hd two f0 finite n)
       else actualCompletePointwiseNativeLayerFactors parameters hd two f0 finite n).1 = _
-    rw [dif_pos bounded]
+    rw [dite_eq_left bounded]
     rfl
 
 /-- Whole-volume identity with the same actual measurable approximation
@@ -416,7 +416,7 @@ theorem actualCompletePointwiseNativeLayerFactors_spec (ell : ℕ) (bounded : el
             qualifiedNext parameters hd two f0 finite n active
               (actualCompletePointwiseNativeLayerFactors parameters hd two f0 finite n)
             else actualCompletePointwiseNativeLayerFactors parameters hd two f0 finite n).1 =ᵐ[volume] _
-          rw [dif_pos nextBounded]
+          rw [dite_eq_left nextBounded]
           exact native
         have congruence := ae_actualNextLayerFactor_congr
           ⟨parameters.Lambda (n + 1), parameters.Gamma⟩ (n + 1)

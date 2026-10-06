@@ -221,7 +221,7 @@ private theorem allMarked_tensor_input
       apply marked.molecule.1.labels.injective
       exact definition514MarkedLineOfPreviousLabel_label marked (names line)
     rw [reader]
-  simp only [definition514MarkedEquation542Input, member, if_pos, Finset.prod_const_one,
+  simp only [definition514MarkedEquation542Input, member, ite_eq_left, Finset.prod_const_one,
     one_mul, tensorFamily, definition514MarkedLabelConfigurationOfFull]
   exact product.symm
 

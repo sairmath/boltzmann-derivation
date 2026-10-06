@@ -131,7 +131,7 @@ theorem historyFreeContinuation_eq_freeTransport_gapPhase
       particle time noPrior
     have phase : certificate.strictPastCollisionWordGapPhase regular ⟨particle, gap⟩ =
         initial particle := by
-      simp only [strictPastCollisionWordGapPhase, dif_pos zeroGap]
+      simp only [strictPastCollisionWordGapPhase, dite_eq_left zeroGap]
     rw [phase]
     exact reader
   · let previous : Fin (physicalCollisionWordTouchCount word particle) :=
@@ -160,7 +160,7 @@ theorem historyFreeContinuation_eq_freeTransport_gapPhase
     have phase : certificate.strictPastCollisionWordGapPhase regular ⟨particle, gap⟩ =
         certificate.strictPastOutgoingLinePhases (M := physicalCollisionWordRawIncidence regular.strictPastCollisionOrderedPairs) regular.strictPastCollisionWordLineLabeling
           regular previousIndex (physicalCollisionWordLineEquivIdentity word particle) := by
-      simp only [strictPastCollisionWordGapPhase, dif_neg zeroGap]
+      simp only [strictPastCollisionWordGapPhase, dite_eq_right zeroGap]
       rfl
     have actualLimit : Tendsto (fun atTime => certificate.trajectory atTime particle)
         (𝓝[Ioi start] start)

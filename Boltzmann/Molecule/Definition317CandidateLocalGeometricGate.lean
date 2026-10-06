@@ -89,7 +89,7 @@ theorem candidateFinalLayerSource_geometricPrefix
         (labels ((ambient.layerCutLineEquivIdentity originalLayer).symm (cutLabels.symm particle)).1) =
       gamma (time.1 + start)
         (labels ((ambient.layerCutLineEquivIdentity originalLayer).symm (cutLabels.symm particle)).1)
-    simp only [historyFreeContinuation, dif_pos boundedQuery, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_left boundedQuery, restrictTrajectory]
   rw [same] at geometric
   exact geometric
 

@@ -100,11 +100,11 @@ private theorem coherentTensor_eq_complementSum {d : ℕ} (s : ℕ)
   change (∏ label, weight label) = _
   rw [← Fintype.prod_subtype_mul_prod_subtype selected weight]
   have selectedOne : (∏ label : {label : Definition46ParticleLabel s // selected label},
-      weight label.1) = 1 := Finset.prod_eq_one (fun label _ => if_pos label.2)
+      weight label.1) = 1 := Finset.prod_eq_one (fun label _ => ite_eq_left label.2)
   rw [selectedOne, one_mul]
   apply Fintype.prod_equiv names
   intro label
-  exact if_neg label.2
+  exact ite_eq_right label.2
 
 /-- The next residual retains the original signed regular propagation and
 the original one-layer error as its two defining summands. -/

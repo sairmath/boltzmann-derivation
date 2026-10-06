@@ -141,12 +141,12 @@ def fixedSideKernel (target : MoleculeData) (twf : target.WellFormed)
       presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d target.incidence)
         (edge : FixedBottomEdge target.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
   | .top => (retainedFixedTopKernel (d := d) (canonicalSchedule twf) twf.linePathWellFormed
       presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d target.incidence)
         (edge : FixedTopEdge target.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
 
 instance isSFiniteKernel_fixedSideKernel (target : MoleculeData) (twf : target.WellFormed)
     (presentations : target.incidence.Definition73AtomBranchPresentationFamily)

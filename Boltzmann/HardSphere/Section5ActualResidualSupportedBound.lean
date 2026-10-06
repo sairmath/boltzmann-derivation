@@ -66,7 +66,7 @@ private theorem supported_regular_bound
     by_contra absent
     have zero : actualRegularClassPropagatedResidual two hd positive tau cls residual head = 0 := by
       unfold actualRegularClassPropagatedResidual
-      exact dif_neg absent
+      exact dite_eq_right absent
     exact nonzero zero
   have each (cls : ActualRegularResidualSupport parameters ell s) :=
     actualRegularClassPropagatedResidual_L1_bound two hd positive tau cls.1
@@ -121,7 +121,7 @@ private theorem supported_error_bound
       (definition537PhysicalActualErrorNormalizedAdmissibleTailSubset
         (definition537Definition511FErrorParticleCount cls - s) cls le_rfl)) at absent
     have zero : (actualErrorClassPropagatedAbsoluteResidual hd positive tau cls residual head).toReal = 0 := by
-      rw [actualErrorClassPropagatedAbsoluteResidual, dif_neg absent, ENNReal.toReal_zero]
+      rw [actualErrorClassPropagatedAbsoluteResidual, dite_eq_right absent, ENNReal.toReal_zero]
     exact nonzero zero
   have each (cls : ActualErrorResidualSupport parameters ell s) :=
     actualErrorClassPropagatedAbsoluteResidual_L1_bound hd positive tau cls.1

@@ -67,7 +67,7 @@ theorem stateCopy_regularContact {d : ℕ}
   have pairs := presentation_phasePairs root (original atom) state.1
   have contact := regular atom
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq] at contact ⊢
+    Set.mem_ofPred_eq] at contact ⊢
   simp only [presentations, stateCopy]
   rw [pairs.1, pairs.2]
   exact contact

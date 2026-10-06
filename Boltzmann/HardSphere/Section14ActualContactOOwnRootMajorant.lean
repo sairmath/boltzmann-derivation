@@ -169,7 +169,7 @@ private theorem qualified_at_measurable {d : ℕ} (data : MoleculeData)
     change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence | ∀ i,
       (∀ atom, data.incidence.EdgeAtAtomOnSide atom .top (edges i) → state.2 atom < (reader state : ℝ)) ∧
       (∀ atom, data.incidence.EdgeAtAtomOnSide atom .bottom (edges i) → (reader state : ℝ) ≤ state.2 atom)}
-    simp only [Set.setOf_forall, Set.setOf_and]
+    simp only [Set.ofPred_forall, Set.ofPred_and]
     exact MeasurableSet.iInter fun i =>
       (MeasurableSet.iInter fun atom => MeasurableSet.iInter fun _ =>
         measurableSet_lt (clockMeasurable atom) queryMeasurable).inter
@@ -177,7 +177,7 @@ private theorem qualified_at_measurable {d : ℕ} (data : MoleculeData)
         measurableSet_le queryMeasurable (clockMeasurable atom))
   have upper : MeasurableSet {state | ∀ i atom,
       data.incidence.EdgeAtAtomOnSide atom .bottom (edges i) → (reader state : ℝ) < state.2 atom} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun _ => MeasurableSet.iInter fun atom =>
       MeasurableSet.iInter fun _ => measurableSet_lt queryMeasurable (clockMeasurable atom)
   have incoming : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
@@ -351,11 +351,11 @@ private theorem contactWeight_zero_of_not_live {parameters : Definition57Paramet
     · by_cases different : pair.2.1 ≠ pair.2.2
       · have empty : contactEvent pair (d := d) epsilon tau = ∅ :=
           Set.not_nonempty_iff_eq_empty.mp (fun nonempty => notLive ⟨support, hasAtom, different, nonempty⟩)
-        simp only [contactWeight, if_pos support, dif_pos hasAtom, if_pos different, empty,
+        simp only [contactWeight, ite_eq_left support, dite_eq_left hasAtom, ite_eq_left different, empty,
           Set.indicator_empty, lintegral_zero, mul_zero]
-      · simp only [contactWeight, if_pos support, dif_pos hasAtom, if_neg different]
-    · simp only [contactWeight, if_pos support, dif_neg hasAtom]
-  · simp only [contactWeight, if_neg support]
+      · simp only [contactWeight, ite_eq_left support, dite_eq_left hasAtom, ite_eq_right different]
+    · simp only [contactWeight, ite_eq_left support, dite_eq_right hasAtom]
+  · simp only [contactWeight, ite_eq_right support]
 
 private theorem originalIsT {parameters : Definition57Parameters} {ell : ℕ}
     {earlier : MoleculeData.Definition320TParameters}
@@ -469,7 +469,7 @@ private theorem extended_input_read {parameters : Definition57Parameters} {ell d
       actual.1 bottom.1 = state.1 ((created pair).creation.bottomEndEquiv bottom).1) :
     (expanded pair).data.section14InputQ tau g actual = (original pair.1).data.section14InputQ tau g state := by
   unfold MoleculeData.section14InputQ
-  rw [if_pos expandedDomain, if_pos originalDomain,
+  rw [ite_eq_left expandedDomain, ite_eq_left originalDomain,
     ← (created pair).creation.bottomEndEquiv.prod_comp]
   apply Finset.prod_congr rfl
   intro bottom _
@@ -579,7 +579,7 @@ private theorem expanded_mass_majorant {parameters : Definition57Parameters} {el
       (Section14ErrorRootVolume.complementPhases generation pair.2.2.1 d).measurableEmbedding sourceIntegrand
   have epsilonRead : associatedIntegralEpsilonFactor d source.data epsilon =
       associatedIntegralEpsilonFactor d target.data epsilon := rfl
-  simp only [contactWeight, if_pos pair.2.1, dif_pos pair.2.2.1, if_pos pair.2.2.2.1]
+  simp only [contactWeight, ite_eq_left pair.2.1, dite_eq_left pair.2.2.1, ite_eq_left pair.2.2.2.1]
   unfold wholeRootMass
   rw [epsilonRead, sourceFormula, targetFormula]
   apply mul_le_mul_right

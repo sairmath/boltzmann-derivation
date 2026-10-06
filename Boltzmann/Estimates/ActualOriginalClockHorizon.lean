@@ -74,16 +74,16 @@ theorem original_line_clock_sum_le_horizon
       (originalLineAtomCount hpath line : ℝ) * originalClockHorizon data tau := by
   by_cases empty :
       data.incidence.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [originalLineClockSum, originalLineAtomCount, dif_pos empty,
+  · simp only [originalLineClockSum, originalLineAtomCount, dite_eq_left empty,
       Nat.cast_zero, zero_mul, le_refl]
   · let chosen := hpath.definition73CertifiedLineTraversal line empty
-    have sumBound := List.sum_le_card_nsmul
+    have sumBound := List.sum_le_length_nsmul
       (chosen.2.1.atoms.map fun atom => |times atom|)
       (originalClockHorizon data tau) (by
         intro value member
         obtain ⟨atom, _, rfl⟩ := List.mem_map.mp member
         exact abs_original_time_le_horizon data tau lowest times domain atom)
-    simpa only [originalLineClockSum, originalLineAtomCount, dif_neg empty,
+    simpa only [originalLineClockSum, originalLineAtomCount, dite_eq_right empty,
       traversalClockSum, List.length_map, nsmul_eq_mul] using sumBound
 
 /-- The literal original bottom start, including an empty bottom end, is

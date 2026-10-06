@@ -80,7 +80,7 @@ theorem section15Residual_macro_inner_components (M : RawIncidence) (allC : M.Is
         have fold : rest.foldl (fun T op => T \ op.1) S =
             ((A, direction) :: rest).foldl (fun T op => T \ op.1) S := by
           simp only [List.foldl_cons, unchanged]
-        rw [section15MacroSweeps, dif_pos empty]
+        rw [section15MacroSweeps, dite_eq_left empty]
         rw [(residual_macro_cast M fold (congrArg M.Section15MacroSweepResult fold.symm) _).1]
         exact M.section15Residual_macro_inner_components allC S data wf stateMap rest
       · let selection := M.toyCutStateSelection S stateMap A
@@ -96,7 +96,7 @@ theorem section15Residual_macro_inner_components (M : RawIncidence) (allC : M.Is
         have later := M.section15Residual_macro_inner_components allC (S \ A)
           (data.toyCutOutput wf selection false) (data.toyCutOutput_wellFormed wf selection false)
           (M.toyCutStateTransition S stateMap allC wf A) rest
-        rw [section15MacroSweeps, dif_neg empty]
+        rw [section15MacroSweeps, dite_eq_right empty]
         intro residual member
         rcases List.mem_cons.mp member with rfl | member
         · exact first
@@ -126,7 +126,7 @@ theorem section15Residual_macro_noEmpty (M : RawIncidence) (allC : M.IsCMolecule
           simp only [List.foldl_cons, unchanged]
         have tail : data.incidence.emptyEndEdges = ∅ ∨ rest.foldl (fun T op => T \ op.1) S ≠ S := by
           simpa only [List.foldl_cons, unchanged] using active
-        rw [section15MacroSweeps, dif_pos empty]
+        rw [section15MacroSweeps, dite_eq_left empty]
         rw [(residual_macro_cast M fold (congrArg M.Section15MacroSweepResult fold.symm) _).2]
         exact M.section15Residual_macro_noEmpty allC S data wf stateMap rest tail
       · let selection := M.toyCutStateSelection S stateMap A
@@ -134,7 +134,7 @@ theorem section15Residual_macro_noEmpty (M : RawIncidence) (allC : M.IsCMolecule
           (data.toyCutOutput wf selection false) (data.toyCutOutput_wellFormed wf selection false)
           (M.toyCutStateTransition S stateMap allC wf A) rest
           (Or.inl (data.section15Residual_fixed_noEmpty wf selection))
-        rw [section15MacroSweeps, dif_neg empty]
+        rw [section15MacroSweeps, dite_eq_right empty]
         exact later
 termination_by macros.length
 

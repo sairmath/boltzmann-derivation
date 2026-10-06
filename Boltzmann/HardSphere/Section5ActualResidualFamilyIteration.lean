@@ -118,7 +118,7 @@ private theorem actualFamilies_spec {d : ℕ} (parameters : Proposition325Parame
         (parameters := ⟨parameters.Lambda (n + 1), parameters.Gamma⟩) (ell := n + 1)
         (two (n + 1) (by omega) bounded) hd parameters.epsilon_positive parameters.tau
         state.1 state.2 (by omega) f0 finite previous.1 previous.2.1 H
-      simpa only [actualFactorCumulantFamily, actualLayerResidualFamily, dif_pos bounded,
+      simpa only [actualFactorCumulantFamily, actualLayerResidualFamily, dite_eq_left bounded,
         state, residual] using
         And.intro nextFactor (And.intro nextCumulant
           (And.intro (fun N => (next N).1) (fun N => (next N).2)))
@@ -256,12 +256,12 @@ theorem exists_pos_actualLayerResidualFamily_le_sum
         parameters.Lambda (ell - 1) f0 (residual (ell - 1)) := by
       cases ell with
       | zero => omega
-      | succ n => simp only [residual, actualLayerResidualFamily, dif_pos bounded, Nat.succ_sub_one]
+      | succ n => simp only [residual, actualLayerResidualFamily, dite_eq_left bounded, Nat.succ_sub_one]
     have firstRead (s : ℕ) : firstError ell s = actualNextErrorOne
         (parameters := ⟨parameters.Lambda ell, parameters.Gamma⟩) (ell := ell) (s := s)
         (two ell positive bounded) hd parameters.epsilon_positive parameters.tau
         parameters.Lambda (ell - 1) f0 (residual (ell - 1)) := by
-      simp only [firstError, dif_pos (And.intro positive bounded)]
+      simp only [firstError, dite_eq_left (And.intro positive bounded)]
     have each (s : ℕ) (rootBound : s ≤ parameters.A ell) :
         (∫ head : Configuration d s, |residual ell s head|) ≤
           actualResidualFamilyL1Max (parameters.A ell) (firstError ell) +

@@ -60,9 +60,9 @@ def freeRawIso : RawIncidenceIso (cutData sequence piece).definition73FreeEndRet
       (equation588CandidateLayerCutEdgeEquiv sequence piece edge)) =
         retag ((cutData sequence piece).incidence.edgeForm edge)
     by_cases marked : edge ∈ equation588CandidateLayerCutConsumedFixedMarks sequence piece
-    · exact (congrArg retag recovered).trans ((congrArg retag (if_pos marked)).trans
+    · exact (congrArg retag recovered).trans ((congrArg retag (ite_eq_left marked)).trans
         (congrArg retag (equation588CandidateLayerCut_consumedFixedMark_free sequence piece edge marked)).symm)
-    · exact (congrArg retag recovered).trans (congrArg retag (if_neg marked))
+    · exact (congrArg retag recovered).trans (congrArg retag (ite_eq_right marked))
   portEdge_map port := (equation588CandidateLayerCutEdgeEquiv_portEdge sequence piece port).symm
   portAtom_map := equation588CandidateLayerCutPortEquiv_atom sequence piece
   portSide_map := equation588CandidateLayerCutPortEquiv_side sequence piece

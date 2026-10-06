@@ -179,7 +179,7 @@ theorem terminalOriginalEdge_eq_sourceEdge {data : MoleculeData} {wf : data.Well
   rw [readback] at same
   have backward : sourceEdge tree terminal edge ≠ terminalOriginalEdge tree terminal edge :=
     Ne.symm different
-  exact distinct (by simpa only [phases, if_pos rfl, if_neg backward] using same)
+  exact distinct (by simpa only [phases, ite_eq_left rfl, ite_eq_right backward] using same)
 
 /-- Exact class compatibility for the ALREADY used terminal reader. This
 is the consumer form needed to align canonical terminal copied anchors. -/

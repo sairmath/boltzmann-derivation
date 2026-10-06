@@ -138,7 +138,7 @@ theorem bottom_gaussian_product_le {N : RawIncidence} {d : ℕ} (V : Finset N.Ed
     rw [← energy, Finset.mul_sum, Real.exp_sum]
     exact (ENNReal.ofReal_prod_of_nonneg (fun _ _ => (Real.exp_pos _).le)).symm
   rw [← gaussian]
-  apply Finset.prod_le_prod'
+  apply Finset.prod_le_prod
   intro edge _
   apply ENNReal.ofReal_le_ofReal
   apply Real.exp_le_exp.mpr

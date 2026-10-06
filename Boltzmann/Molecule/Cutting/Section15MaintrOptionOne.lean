@@ -63,7 +63,7 @@ theorem section15OptionOne_cons_finish_outputs (hC : M.IsCMolecule)
     ((M.section15MacroSweeps hC S data wf map ((A, direction) :: rest)).finish hC last).outputs =
       (free.section15ActualSweep freeWF freeC direction).outputs ++ (later.finish hC last).outputs := by
   dsimp only
-  rw [section15MacroSweeps, dif_neg nonempty]
+  rw [section15MacroSweeps, dite_eq_right nonempty]
   exact List.append_assoc _ _ _
 
 /-- Only the structural incidence part of the Option-1 output claim.

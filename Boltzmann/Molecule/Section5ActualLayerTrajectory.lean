@@ -312,7 +312,7 @@ theorem actualReduction_nativeLayer_regularTrajectory
     rw [pairEq, Sym2.mem_iff]
     exact Or.inr rfl
   · intro time before particle
-    simp only [historyFreeContinuation, dif_pos before, restrictTrajectory, rawTrajectoryTimeShift]
+    simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory, rawTrajectoryTimeShift]
 
 private theorem timeShift_pair_iff
     {d N : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d N}

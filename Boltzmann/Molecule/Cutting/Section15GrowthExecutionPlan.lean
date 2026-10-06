@@ -90,7 +90,7 @@ theorem Section15ClosureGrowth.exists_executionPlan
         rw [full, terminal] at bound
         have emptyLength : steps.length = 0 := by omega
         exact ⟨.finish added finishedGrowth, by
-          simp only [Section15GrowthExecutionPlan.activeCount, if_neg notFull,
+          simp only [Section15GrowthExecutionPlan.activeCount, ite_eq_right notFull,
             List.length_cons, emptyLength]⟩
       · have nextActive : M.section15XZero h B ≠ ∅ := by
           cases tail with
@@ -99,8 +99,8 @@ theorem Section15ClosureGrowth.exists_executionPlan
         obtain ⟨m, activation⟩ := Finset.nonempty_iff_ne_empty.mpr nextActive
         obtain ⟨nextPlan, count⟩ := ih terminal nextWitness
         refine ⟨.active added growth nextWitness m activation nextPlan, ?_⟩
-        simp only [Section15GrowthExecutionPlan.activeCount, if_neg notFull, List.length_cons]
-        rw [if_neg full] at count
+        simp only [Section15GrowthExecutionPlan.activeCount, ite_eq_right notFull, List.length_cons]
+        rw [ite_eq_right full] at count
         omega
 
 end

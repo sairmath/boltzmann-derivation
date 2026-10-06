@@ -62,12 +62,12 @@ theorem ToyDownRun.section15_actual_read_piece_certificates
       have sameState : next.remaining = st.remaining := by
         simpa only [empty, Finset.sdiff_empty] using toyUpStep_remaining_eq_sdiff step
       rw [sameState] at later
-      rw [toyCutMainActionsReaders, if_pos hop]
+      rw [toyCutMainActionsReaders, ite_eq_left hop]
       simpa [empty] using later data wf stateMap reader hReader
     · have hop : op.atoms ≠ ∅ := fun h => empty (atoms.symm.trans h)
       have refinement : op.refinement = [op.atoms] := by
         rw [atoms]
-        simpa only [if_neg empty] using code.2
+        simpa only [ite_eq_right empty] using code.2
       have inside : op.atoms ⊆ st.remaining := by rw [atoms]; exact toyUpStep_cut_subset step inv
       rw [toyUpStep_remaining_eq_sdiff step, ← atoms] at later
       let actualC := M.toyCutStateSelection st.remaining stateMap op.atoms
@@ -84,12 +84,12 @@ theorem ToyDownRun.section15_actual_read_piece_certificates
       have head' : Nonempty (M.Section15WeakReadPiece d (st.remaining, C)
           ⟨data.toyCutOutput wf actualC true, freeReader⟩) := by
         simpa only [atoms] using head
-      rw [toyCutMainActionsReaders, if_neg hop]
+      rw [toyCutMainActionsReaders, ite_eq_right hop]
       simpa only [refinement, List.dropLast_singleton, List.map_nil,
         MoleculeData.toyCutMacroExecutionReaders, MoleculeData.toyCutExecutionReaders,
         List.nil_append, List.singleton_append, MoleculeData.toyCutMacroExecution,
         List.filter_cons, show decide (((st, C) : UpState M.toyReverse × Finset M.Atom).2 ≠ ∅) = true
-          from decide_eq_true empty, if_true, actualC, freeReader, fixedReader, nextMap]
+          from decide_eq_true empty, ite_true, actualC, freeReader, fixedReader, nextMap]
         using List.Forall₂.cons head' later'
 
 /-- Only the raw local witness is dualized; its source coordinates and

@@ -81,16 +81,16 @@ theorem OriginalIntervalTransition.trans {d N : ℕ} {ε : ℝ} {hε : 0 < ε}
   have overlap := original.eqOn_inter_of_eq_at other hε firstEnd secondStart samePhase
   have glued := originalOnOpenInterval_glue_of_overlap original other firstEnd secondStart overlap
   have leftValue : originalRealPathGlue Γ Δ b a = za.1.1 := by
-    rw [originalRealPathGlue, if_pos hab]
+    rw [originalRealPathGlue, ite_eq_left hab]
     exact atStart
   have rightValue : originalRealPathGlue Γ Δ b c = zc.1.1 := by
     unfold originalRealPathGlue
     by_cases before : c ≤ b
-    · rw [if_pos before]
+    · rw [ite_eq_left before]
       have equal : c = b := le_antisymm before hbc
       rw [equal]
       exact samePhase.trans (equal ▸ atEnd')
-    · rw [if_neg before]
+    · rw [ite_eq_right before]
       exact atEnd'
   refine ⟨originalRealPathGlue Γ Δ b, u, v', glued,
     ⟨firstStart.1, hab.trans_lt secondStart.2⟩,

@@ -357,7 +357,7 @@ theorem originalPlusQ_eq_removal_mul (input : QualifiedSourceInput source .regul
           definition73RealAssociatedTimeDomain (removal source).molecule.data.layers
             (removalInput input).tau :=
       (removal_timeDomain_iff source input.tau raw.2).mpr inside
-    rw [if_pos inside, if_pos insideKept, mul_assoc]
+    rw [ite_eq_left inside, ite_eq_left insideKept, mul_assoc]
     congr 1
     exact bottomWeight_eq_removal_mul source T hT input raw
   · have outsideKept : ((canonicalComponentRestrictionRealization source.molecule.wellFormed
@@ -365,7 +365,7 @@ theorem originalPlusQ_eq_removal_mul (input : QualifiedSourceInput source .regul
           definition73RealAssociatedTimeDomain (removal source).molecule.data.layers
             (removalInput input).tau :=
       fun insideKept => inside ((removal_timeDomain_iff source input.tau raw.2).mp insideKept)
-    rw [if_neg inside, if_neg outsideKept, mul_zero, zero_mul]
+    rw [ite_eq_right inside, ite_eq_right outsideKept, mul_zero, zero_mul]
 
 end Pointwise
 

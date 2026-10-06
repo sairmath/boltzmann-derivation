@@ -74,8 +74,8 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit
     (hiter n).1.ennreal_toReal.piecewise hset measurable_const
   have hFCauchy (p : ℝ × PhasePoint d) : CauchySeq (fun n : ℕ => F n p) := by
     by_cases hp : p.1 ∈ Icc 0 T
-    · simpa only [F, if_pos hp] using hCauchy p.1 hp p.2
-    · simpa only [F, if_neg hp] using (cauchySeq_const (0 : ℝ) :
+    · simpa only [F, ite_eq_left hp] using hCauchy p.1 hp p.2
+    · simpa only [F, ite_eq_right hp] using (cauchySeq_const (0 : ℝ) :
         CauchySeq (fun _ : ℕ => (0 : ℝ)))
   choose L hL using fun p : ℝ × PhasePoint d => cauchySeq_tendsto_of_complete (hFCauchy p)
   have hLm : Measurable L :=
@@ -89,7 +89,7 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit
     · exact le_rfl
   have hLoutside (t : ℝ) (ht : t ∉ Icc 0 T) (z : PhasePoint d) : L (t, z) = 0 := by
     apply tendsto_nhds_unique (hL (t, z))
-    simpa only [F, if_neg ht] using
+    simpa only [F, ite_eq_right ht] using
       (tendsto_const_nhds : Tendsto (fun _ : ℕ => (0 : ℝ)) atTop (𝓝 0))
   have hLcap (t : ℝ) (ht : t ∈ Icc 0 T) (z : PhasePoint d) :
       L (t, z) ≤ A * Real.exp (-(beta0-c*t) * ‖z.2‖ ^ 2) := by
@@ -103,13 +103,13 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit
     have hreal := (ENNReal.toReal_le_toReal hfinite hRfinite).2 hcap
     rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal hA,
       ENNReal.toReal_ofReal (Real.exp_nonneg _)] at hreal
-    simpa only [F, if_pos ht] using hreal
+    simpa only [F, ite_eq_left ht] using hreal
   have hzero : (0 : ℝ) ∈ Icc 0 T := ⟨le_rfl, hT.le⟩
   have hLinitial (z : PhasePoint d) : L (0, z) = (initial z).toReal := by
     apply tendsto_nhds_unique (hL (0, z))
     have heq : (fun n : ℕ => F n (0, z)) = (fun _ : ℕ => (initial z).toReal) := by
       funext n
-      simp only [F, if_pos hzero, (hiter n).2.1 z]
+      simp only [F, ite_eq_left hzero, (hiter n).2.1 z]
     rw [heq]
     exact tendsto_const_nhds
   let q : TimeDependentDensity d := fun t z => ENNReal.ofReal (L (t, z))
@@ -131,7 +131,7 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit
     exact ENNReal.ofReal_le_ofReal (hLcap t ht z)
   · intro t ht z
     rw [hqreal]
-    simpa only [F, if_pos ht] using hL (t, z)
+    simpa only [F, ite_eq_left ht] using hL (t, z)
 
 end
 

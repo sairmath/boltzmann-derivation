@@ -94,7 +94,7 @@ theorem ae_paperWeight_eq_atRealization :
   intro times
   have existsTimes : Nonempty
       (PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing) := ⟨times⟩
-  rw [paperWeight, dif_pos existsTimes]
+  rw [paperWeight, dite_eq_left existsTimes]
   unfold paperWeightAtRealization
   rw [same (Classical.choice existsTimes) times]
 

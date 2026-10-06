@@ -98,7 +98,7 @@ private def extend {d : ℕ} (Q : Finset ℕ) (root : LabelConfiguration d Q) :
 private theorem extend_read {d : ℕ} (Q : Finset ℕ)
     (root : LabelConfiguration d Q) (label : {label // label ∈ Q}) :
     extend Q root label.1 = root label := by
-  simp only [extend, dif_pos label.2]
+  simp only [extend, dite_eq_left label.2]
 
 private theorem tensor_global {d : ℕ} (f : PhasePoint d → ℝ)
     (global : ℕ → PhasePoint d) (Q : Finset ℕ) (H : Equation570Subset Q) :

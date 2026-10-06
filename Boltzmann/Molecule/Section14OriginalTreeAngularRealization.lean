@@ -92,7 +92,7 @@ theorem measurable_section14OriginalTreeAngularRealization (epsilon : ℝ)
       have hupdated : Measurable updated := by dsimp only [updated]; fun_prop
       let earlier := fun input : X => fun coordinate : Fin count => input.2 coordinate.castSucc
       have hearlier : Measurable earlier := by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro coordinate
         exact (measurable_pi_apply coordinate.castSucc).comp measurable_snd
       let previous := fun input : X => M.section14OriginalTreeAngularRealization uniqueRoot connected hasAtom allDescendants rhoZero

@@ -220,7 +220,7 @@ theorem product_prefactors_mul_projected_volume_le
         rw [ENNReal.ofReal_prod_of_nonneg (fun layer _ => bNonnegative layer),
           Finset.prod_mul_distrib]
       _ ≤ ∏ layer : AtomLayer data.layers.bounds, ENNReal.ofReal (bound layer) :=
-        Finset.prod_le_prod' (fun layer _ => perLayer layer)
+        Finset.prod_le_prod (fun layer _ => perLayer layer)
       _ = ENNReal.ofReal (∏ layer : AtomLayer data.layers.bounds, bound layer) :=
         (ENNReal.ofReal_prod_of_nonneg (fun layer _ => boundNonnegative layer)).symm
       _ = _ := congrArg ENNReal.ofReal scalar

@@ -118,7 +118,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerWholeClassPLUSSum_fixedSca
       dsimp only at first
       dsimp only [actualFullTruncationWholeClassPLUSLayerMass,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_pos initial, add_zero, sameLayer]
+      rw [ite_eq_left initial, add_zero, sameLayer]
       simpa only [rootScale, bad, initial, zero_add] using first
     · let previous : PositiveCumulantLayerIndex parameters.L :=
         ⟨prior.1, Finset.mem_Icc.mpr ⟨by omega, by omega⟩⟩
@@ -133,7 +133,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerWholeClassPLUSSum_fixedSca
       rw [sameLayer] at actual
       dsimp only [actualFullTruncationWholeClassPLUSLayerMass,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_neg initial]
+      rw [ite_eq_right initial]
       simpa only [rootScale, bad, previous] using actual
   have original := actualErrorCorrelation_lintegral_le_physicalBadMass parameters hd two f0 s
   calc

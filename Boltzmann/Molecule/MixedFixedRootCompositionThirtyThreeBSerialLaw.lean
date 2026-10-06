@@ -79,7 +79,7 @@ theorem Geometry.lintegral_leafKernel (g : Geometry L lwf) (hd : 0 < d) (epsilon
     ∫⁻ state, P state ∂g.leafKernel d epsilon pair =
       g.density d epsilon (Classical.choice (collisionNormal_nonempty hd)) P pair := by
   unfold Geometry.leafKernel
-  rw [dif_pos (collisionNormal_nonempty hd)]
+  rw [dite_eq_left (collisionNormal_nonempty hd)]
   exact g.lintegral_kernel d epsilon _ hP pair
 
 /-- **Fixed-tuple readback.** -/

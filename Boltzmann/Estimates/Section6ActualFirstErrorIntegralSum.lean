@@ -144,7 +144,7 @@ private theorem class_sum_eq_source_sum (head : Configuration d s) :
       ¬∃ present : Nonempty (Anchor cls), (Classical.choice present).representative.1.data.IsFull}, value cls.1) = 0 := by
     apply Finset.sum_eq_zero
     intro cls _
-    exact dif_neg cls.2
+    exact dite_eq_right cls.2
   rw [vanish, add_zero] at split
   calc
     _ = ∑ cls : SupportedClass (parameters := parameters) (ell := ell) (s := s), value cls.1 := split.symm
@@ -154,7 +154,7 @@ private theorem class_sum_eq_source_sum (head : Configuration d s) :
             ENNReal.ofReal (sourcePaper later hd fA convention ⟨cls, H, source⟩ head) := by
       apply Finset.sum_congr rfl
       intro cls _
-      exact dif_pos cls.2
+      exact dite_eq_left cls.2
     _ = _ := by
       rw [Fintype.sum_sigma]
       apply Finset.sum_congr rfl
@@ -257,7 +257,7 @@ private theorem ae_class_le_paper
         ENNReal.ofReal (fullErrorPaperPriorIntegral retained H.1 (Finset.mem_powerset.mp H.2)
           hd parameters.epsilon_positive parameters.tau factor
           (fun root => |cumulant.value H.1 root|) (sourceRoot supportedCls head)) at equal
-    rw [equal, classPaper, dif_pos supported]
+    rw [equal, classPaper, dite_eq_left supported]
     apply Finset.sum_le_sum
     intro H _
     have bound := ENNReal.ofReal_le_ofReal (bounds H)
@@ -265,12 +265,12 @@ private theorem ae_class_le_paper
       (paper_spec later hd fA convention two f0 finite initialL1 prefixFactorL1 terminalFactorL1
         ⟨supportedCls, H, source⟩).2 head))
   · filter_upwards [] with head
-    rw [classPaper, dif_neg supported]
+    rw [classPaper, dite_eq_right supported]
     by_cases available : Nonempty (Anchor cls)
     · have notFull : ¬(Classical.choice available).representative.1.data.IsFull :=
         fun full => supported ⟨available, full⟩
-      rw [actualErrorClassPaperMarkedRow, dif_pos available, dif_neg notFull]
-    · rw [actualErrorClassPaperMarkedRow, dif_neg available]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_left available, dite_eq_right notFull]
+    · rw [actualErrorClassPaperMarkedRow, dite_eq_right available]
 
 include two f0 finite initialL1 prefixFactorL1 terminalFactorL1 in
 private theorem paperIntegral_le_imageIntegralSum :
@@ -366,7 +366,7 @@ theorem exists_pos_actualConstructedFirstErrorFamily_later_lintegral_le_imageWho
         ∑' cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s,
           actualErrorClassPaperMarkedRow hd parameters.epsilon_positive parameters.tau cls
             (fA (((ell.1 - 1 : ℕ) : ℝ≥0) * parameters.tau.1)) prior.2.coherent head := by
-      simpa only [actualConstructedFirstErrorFamily, dif_pos bounds,
+      simpa only [actualConstructedFirstErrorFamily, dite_eq_left bounds,
         Proposition325Parameters.definition57ParametersAt] using firstBound
     apply firstBound'.trans
     rw [← class_sum_eq_source_sum later hd fA convention head]

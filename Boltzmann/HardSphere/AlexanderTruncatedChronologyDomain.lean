@@ -51,7 +51,7 @@ theorem isClosed_alexanderTruncatedEnabledContactLocus {d N : ℕ} (ε : ℝ) (�
   · simp only [enabled, and_true]
     exact (isClosed_setOf_activeContact ε i j).inter
       (isClosed_le (continuous_contactNormalVelocityScalar i j) continuous_const)
-  · simp only [enabled, and_false, Set.setOf_false]
+  · simp only [enabled, and_false, Set.ofPred_false]
     exact isClosed_empty
 
 /-- Compact free-flight test with the full incoming contact convention. -/
@@ -103,7 +103,7 @@ theorem isClosed_alexanderTruncatedOtherEnabledContactLocus {d N : ℕ}
   · simp only [enabled, not_false_eq_true, and_true]
     exact (isClosed_setOf_activeContact ε i j).inter
       (isClosed_le (continuous_contactNormalVelocityScalar i j) continuous_const)
-  · simp only [enabled, and_false, Set.setOf_false]
+  · simp only [enabled, and_false, Set.ofPred_false]
     exact isClosed_empty
 
 /-- The history-sensitive one-collision source: different enabled sets are

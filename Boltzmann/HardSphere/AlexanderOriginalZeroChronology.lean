@@ -87,7 +87,7 @@ theorem isOpen_originalZeroCollisionChronologyDomain
   have carrier : originalZeroCollisionChronologyDomain d N ε T =
       ⋂ i : Fin N, ⋂ j : Fin N, ⋂ (_distinct : i ≠ j), (bad i j)ᶜ := by
     ext Z
-    simp only [originalZeroCollisionChronologyDomain, Set.mem_setOf_eq,
+    simp only [originalZeroCollisionChronologyDomain, Set.mem_ofPred_eq,
       Set.mem_iInter, Set.mem_compl_iff, bad, not_exists, not_le]
     constructor
     · intro separated i j distinct t

@@ -78,7 +78,7 @@ theorem incoming_end_iff (side : Side) :
   · rintro ⟨notBond, port, atEdge, atSide⟩
     have absent : branches slot = none := by
       by_contra occupied
-      exact notBond (form.trans (if_neg occupied))
+      exact notBond (form.trans (ite_eq_right occupied))
     obtain ⟨port, rfl⟩ := (portEquiv branches).surjective port
     have same : portEdge branches port = .inr ⟨slot, Section14GraftBranch.rootEdge (branches slot)⟩ :=
       (edgeEquiv branches).injective ((portEdge_read branches kind port).symm.trans atEdge)
@@ -88,7 +88,7 @@ theorem incoming_end_iff (side : Side) :
       exact False.elim (empty.false original)
   · rintro ⟨absent, rfl⟩
     refine ⟨?_, portEquiv branches (.inl (false, slot)), portEdge_read _ _ _, portSide_read _ _ _⟩
-    rw [form, if_pos absent]
+    rw [form, ite_eq_left absent]
     simp
 
 end

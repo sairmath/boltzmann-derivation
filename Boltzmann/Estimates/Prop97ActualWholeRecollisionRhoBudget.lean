@@ -222,8 +222,8 @@ private def recoverDropped (M : LabeledMolecule) : DroppedCode M → WholeBond M
 private theorem recover_droppedCode (M : LabeledMolecule) (bond : DroppedBond M) :
     recoverDropped M (droppedCode M bond) = bond.1 := by
   by_cases same : childLayer M bond.1 = parentLayer M bond.1
-  · simp only [droppedCode, dif_pos same, recoverDropped, wholeName, sameLayerBond]
-  · simp only [droppedCode, dif_neg same, recoverDropped, crossLayerName]
+  · simp only [droppedCode, dite_eq_left same, recoverDropped, wholeName, sameLayerBond]
+  · simp only [droppedCode, dite_eq_right same, recoverDropped, crossLayerName]
 
 private theorem droppedCode_injective (M : LabeledMolecule) : Function.Injective (droppedCode M) := by
   intro first second equal

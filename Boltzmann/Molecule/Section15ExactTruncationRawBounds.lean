@@ -55,11 +55,11 @@ theorem ExactIsFTruncationErrorRepresentative.section15_layer_lines_le
   rcases hF with ⟨_, hi, _, clauseA, clauseB, _, _, _, top⟩
   by_cases equal : layer.1 = parameters.ell
   · have layerEq : layer = M.data.layers.bounds.top := Subtype.ext (equal.trans hi.symm)
-    rw [Definition320Parameters.section15TruncationLayerLineBound, if_pos equal, layerEq]
+    rw [Definition320Parameters.section15TruncationLayerLineBound, ite_eq_left equal, layerEq]
     exact top.2.2.1
   · have earlier : layer.1 < parameters.ell := lt_of_le_of_ne
       ((AtomLayer.le_upper layer).trans_eq hi) equal
-    rw [Definition320Parameters.section15TruncationLayerLineBound, if_neg equal]
+    rw [Definition320Parameters.section15TruncationLayerLineBound, ite_eq_right equal]
     exact card_linesOccurringAt_le_particleCap_mul_clusterCap_sq parameters M.data M.wellFormed
       layer (clauseA layer earlier) (clauseB layer earlier)
 
@@ -71,7 +71,7 @@ theorem ExactIsFTruncationErrorRepresentative.section15_layer_atoms_le
   rcases hF with ⟨_, hi, _, clauseA, clauseB, forests, _, _, top⟩
   by_cases equal : layer.1 = parameters.ell
   · have layerEq : layer = M.data.layers.bounds.top := Subtype.ext (equal.trans hi.symm)
-    rw [Definition320Parameters.section15TruncationLayerAtomBound, if_pos equal, layerEq]
+    rw [Definition320Parameters.section15TruncationLayerAtomBound, ite_eq_left equal, layerEq]
     have raw := M.data.section15ExactLayer_atom_count_le_lines_add_rank
       M.wellFormed M.data.layers.bounds.top
     have lines := top.2.2.1
@@ -79,7 +79,7 @@ theorem ExactIsFTruncationErrorRepresentative.section15_layer_atoms_le
     omega
   · have earlier : layer.1 < parameters.ell := lt_of_le_of_ne
       ((AtomLayer.le_upper layer).trans_eq hi) equal
-    rw [Definition320Parameters.section15TruncationLayerAtomBound, if_neg equal,
+    rw [Definition320Parameters.section15TruncationLayerAtomBound, ite_eq_right equal,
       M.data.card_atomsAt_eq_card_layerCAtom_add_card_layerOAtom]
     exact Nat.add_le_add
       (M.card_layerCAtom_le_particleCap_mul_clusterCap_sq_mul_succ_recollisionCap parameters

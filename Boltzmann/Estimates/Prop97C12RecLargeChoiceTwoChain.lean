@@ -126,13 +126,13 @@ def append {S T U : Finset data.incidence.Atom} (C₁ : Chain data epsilon suppo
   states i := if i < C₁.blocks.length then C₁.states i else C₂.states (i - C₁.blocks.length)
   states_zero := by
     by_cases pos : 0 < C₁.blocks.length
-    · simp only [if_pos pos]; exact C₁.states_zero
+    · simp only [ite_eq_left pos]; exact C₁.states_zero
     · have zero : C₁.blocks.length = 0 := by omega
-      simp only [if_neg pos, Nat.zero_sub]
+      simp only [ite_eq_right pos, Nat.zero_sub]
       rw [C₂.states_zero, ← C₁.states_length, zero, C₁.states_zero]
   states_length := by
     simp only [List.length_append]
-    rw [if_neg (by omega), Nat.add_sub_cancel_left]
+    rw [ite_eq_right (by omega), Nat.add_sub_cancel_left]
     exact C₂.states_length
   start i := by
     have bound : i.1 < C₁.blocks.length + C₂.blocks.length := by
@@ -140,12 +140,12 @@ def append {S T U : Finset data.incidence.Atom} (C₁ : Chain data epsilon suppo
     change ((C₁.blocks ++ C₂.blocks)[i.1]'i.2).start = _
     by_cases left : i.1 < C₁.blocks.length
     · have value : (C₁.blocks[i.1]'left).start = C₁.states i.1 := C₁.start ⟨i.1, left⟩
-      simp only [List.getElem_append_left left, if_pos left]
+      simp only [List.getElem_append_left left, ite_eq_left left]
       exact value
     · have right : i.1 - C₁.blocks.length < C₂.blocks.length := by omega
       have value : (C₂.blocks[i.1 - C₁.blocks.length]'right).start =
           C₂.states (i.1 - C₁.blocks.length) := C₂.start ⟨i.1 - C₁.blocks.length, right⟩
-      simp only [List.getElem_append_right (Nat.le_of_not_lt left), if_neg left]
+      simp only [List.getElem_append_right (Nat.le_of_not_lt left), ite_eq_right left]
       exact value
   finish i := by
     have bound : i.1 < C₁.blocks.length + C₂.blocks.length := by
@@ -156,14 +156,14 @@ def append {S T U : Finset data.incidence.Atom} (C₁ : Chain data epsilon suppo
       simp only [List.getElem_append_left left]
       rw [value]
       by_cases next : i.1 + 1 < C₁.blocks.length
-      · simp only [if_pos next]
+      · simp only [ite_eq_left next]
       · have edge : i.1 + 1 = C₁.blocks.length := by omega
-        rw [if_neg next, edge, Nat.sub_self, C₁.states_length, C₂.states_zero]
+        rw [ite_eq_right next, edge, Nat.sub_self, C₁.states_length, C₂.states_zero]
     · have right : i.1 - C₁.blocks.length < C₂.blocks.length := by omega
       have value : (C₂.blocks[i.1 - C₁.blocks.length]'right).remaining =
           C₂.states (i.1 - C₁.blocks.length + 1) := C₂.finish ⟨i.1 - C₁.blocks.length, right⟩
       have next : ¬ i.1 + 1 < C₁.blocks.length := by omega
-      simp only [List.getElem_append_right (Nat.le_of_not_lt left), if_neg next]
+      simp only [List.getElem_append_right (Nat.le_of_not_lt left), ite_eq_right next]
       rw [value]
       congr 1
       omega

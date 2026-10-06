@@ -175,7 +175,7 @@ private theorem measurableSet_qualified_at_reader (epsilon : ℝ) (tau : Positiv
         state.2 atom < (reader state : ℝ)) ∧
       (∀ atom, source.incidence.EdgeAtAtomOnSide atom .bottom (edges i) →
         (reader state : ℝ) ≤ state.2 atom)}
-    simp only [setOf_forall, setOf_and]
+    simp only [ofPred_forall, ofPred_and]
     exact MeasurableSet.iInter fun i =>
       (MeasurableSet.iInter fun atom => MeasurableSet.iInter fun _ =>
         measurableSet_lt (clockMeasurable atom) queryMeasurable).inter
@@ -184,7 +184,7 @@ private theorem measurableSet_qualified_at_reader (epsilon : ℝ) (tau : Positiv
   have upper : MeasurableSet {state | ∀ i atom,
       source.incidence.EdgeAtAtomOnSide atom .bottom (edges i) →
         (reader state : ℝ) < state.2 atom} := by
-    simp only [setOf_forall]
+    simp only [ofPred_forall]
     exact MeasurableSet.iInter fun _ => MeasurableSet.iInter fun atom =>
       MeasurableSet.iInter fun _ => measurableSet_lt queryMeasurable (clockMeasurable atom)
   have incoming : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d source.incidence |
@@ -416,7 +416,7 @@ private theorem inputQ_magnitude_eq_bottom (tau : PositiveLayerWidth)
     ENNReal.ofReal |source.section14InputQ tau g state| =
       bottomMagnitude source tau g (definition73BottomEndPhaseRestriction state.1) := by
   unfold MoleculeData.section14InputQ bottomMagnitude
-  rw [if_pos domain]
+  rw [ite_eq_left domain]
   rfl
 
 private theorem bottomMagnitude_transport (sourceWellFormed : source.WellFormed)

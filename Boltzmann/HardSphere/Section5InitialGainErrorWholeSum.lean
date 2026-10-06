@@ -177,7 +177,7 @@ private theorem supported_row_read
       ∑ H : {H : Finset ℕ // H ∈ (terminal cls).labels.labelSet.powerset},
         ∑ source : FullSource parameters (prefixLayer two) H.1,
           sourceRow two hd positive tau fA boundaries ⟨cls, H, source⟩ head := by
-  rw [actualErrorClassPrefixSourceRow, dif_pos (present cls), dif_pos (anchor_full cls)]
+  rw [actualErrorClassPrefixSourceRow, dite_eq_left (present cls), dite_eq_left (anchor_full cls)]
   rfl
 
 private theorem unsupported_row_zero
@@ -188,8 +188,8 @@ private theorem unsupported_row_zero
   by_cases present : Nonempty (Anchor cls)
   · have notFull : ¬(Classical.choice present).representative.1.data.IsFull :=
       fun full => unsupported ⟨present, full⟩
-    rw [actualErrorClassPrefixSourceRow, dif_pos present, dif_neg notFull]
-  · rw [actualErrorClassPrefixSourceRow, dif_neg present]
+    rw [actualErrorClassPrefixSourceRow, dite_eq_left present, dite_eq_right notFull]
+  · rw [actualErrorClassPrefixSourceRow, dite_eq_right present]
 
 private theorem class_sum_eq_source_sum (head : Configuration d s) :
     (∑' cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s,

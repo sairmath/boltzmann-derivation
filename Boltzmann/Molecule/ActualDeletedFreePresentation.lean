@@ -196,7 +196,7 @@ theorem mem_regularContact_deletedFreeState_iff {source target : MoleculeData} {
         (targetSelection deletion selection) true (freeCutAtomEquiv deletion selection outside atom)).val)
     rw [Equiv.apply_symm_apply, freeCutAtomEquiv_original] at mapped
     exact mapped
-  simp only [definition73RegularContactStateSet, mem_setOf_eq,
+  simp only [definition73RegularContactStateSet, mem_ofPred_eq,
     deletedFreeStateEquiv_time, ← incoming, ← outgoing, kind]
 
 end

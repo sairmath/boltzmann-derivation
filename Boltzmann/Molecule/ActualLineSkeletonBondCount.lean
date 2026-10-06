@@ -199,9 +199,9 @@ theorem card_bondsOnLine_add_one_eq_collisions
   by_cases empty : M.collisionsOnLine line = ∅
   · rw [empty, Finset.card_empty] at portCount
     rw [empty, Finset.card_empty] at split
-    rw [if_pos empty, empty, Finset.card_empty]
+    rw [ite_eq_left empty, empty, Finset.card_empty]
     omega
-  · rw [if_neg empty]
+  · rw [ite_eq_right empty]
     have nonempty := Finset.nonempty_iff_ne_empty.mpr empty
     have bottomNonempty := bottom_nonempty_of_collision M path line nonempty
     have atMostOne : ((M.collisionTopPortsOnLine line).filter (fun port =>

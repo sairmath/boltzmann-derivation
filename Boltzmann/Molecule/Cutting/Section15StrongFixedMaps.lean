@@ -70,12 +70,12 @@ def section15RefinementFixedMap (M : RawIncidence) (full : M.IsFull)
     simp only [section15RefinementFixedEdges, Finset.mem_filter, Finset.mem_univ, true_and]
     by_cases intact : M.SegmentIntact S (M.toyFreeEdgeEquiv A edge).val
     · have notFixed := (M.toyFreePiece A).isFull_iff_no_fixedEnd.mp (M.toyFreePiece_isFull full A) edge
-      simp only [if_pos intact, notFixed, false_and, ↓reduceIte]
+      simp only [ite_eq_left intact, notFixed, false_and, ↓reduceIte]
     · have broken : ¬ M.SegmentIntact A (M.toyFreeEdgeEquiv A edge).val :=
         fun original => intact (original.mono inside)
       have free : (M.toyFreePiece A).edgeForm edge = .nonemptyEnd .free := by
-        rw [M.toyFreePiece_edgeForm, if_neg broken]
-      simp only [if_neg intact, free, and_self, ↓reduceIte]
+        rw [M.toyFreePiece_edgeForm, ite_eq_right broken]
+      simp only [ite_eq_right intact, free, and_self, ↓reduceIte]
 
 /-- Every edge of the actual free-piece prototype has an actual port;
 the native cut's extra empty edges are handled by its separate embedding. -/

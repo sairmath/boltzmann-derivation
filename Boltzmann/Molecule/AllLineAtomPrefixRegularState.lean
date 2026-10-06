@@ -123,7 +123,7 @@ theorem allLineAtomPrefixRealAssociatedState_regular {d : ℕ} (data : MoleculeD
   have time : restricted.2 atom = state.2 original.1 := rfl
   change restricted ∈ _
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, incoming, outgoing, time, kind] using originalRegular
+    Set.mem_ofPred_eq, incoming, outgoing, time, kind] using originalRegular
 
 end
 

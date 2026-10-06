@@ -145,17 +145,17 @@ private theorem upperLift_eq_old_iff (edge old : source.incidence.Edge) :
       edge = old ∧ edge ≠ edges 0 ∧ edge ≠ edges 1 := by
   unfold upperLift
   by_cases first : edge = edges 0
-  · rw [if_pos first]
+  · rw [ite_eq_left first]
     constructor
     · intro equal; exact False.elim (Sum.inr_ne_inl equal)
     · rintro ⟨_, absent, _⟩; exact False.elim (absent first)
-  · rw [if_neg first]
+  · rw [ite_eq_right first]
     by_cases second : edge = edges 1
-    · rw [if_pos second]
+    · rw [ite_eq_left second]
       constructor
       · intro equal; exact False.elim (Sum.inr_ne_inl equal)
       · rintro ⟨_, _, absent⟩; exact False.elim (absent second)
-    · rw [if_neg second]
+    · rw [ite_eq_right second]
       constructor
       · intro equal; exact ⟨Sum.inl.inj equal, first, second⟩
       · rintro ⟨equal, _, _⟩; exact congrArg Sum.inl equal
@@ -166,31 +166,31 @@ private theorem upperLift_eq_new_iff (different : edges 0 ≠ edges 1)
   unfold upperLift
   fin_cases i
   · by_cases first : edge = edges 0
-    · rw [if_pos first]
+    · rw [ite_eq_left first]
       exact ⟨fun _ => first, fun _ => rfl⟩
-    · rw [if_neg first]
+    · rw [ite_eq_right first]
       by_cases second : edge = edges 1
-      · rw [if_pos second]
+      · rw [ite_eq_left second]
         constructor
         · intro equal
           have unequal : (1 : Fin 2) ≠ 0 := by decide
           exact False.elim (unequal (Sum.inr.inj equal))
         · intro equal; exact False.elim (first equal)
-      · rw [if_neg second]
+      · rw [ite_eq_right second]
         exact ⟨fun equal => False.elim (Sum.inl_ne_inr equal),
           fun equal => False.elim (first equal)⟩
   · by_cases first : edge = edges 0
-    · rw [if_pos first]
+    · rw [ite_eq_left first]
       constructor
       · intro equal
         have unequal : (0 : Fin 2) ≠ 1 := by decide
         exact False.elim (unequal (Sum.inr.inj equal))
       · intro equal; exact False.elim (different (first.symm.trans equal))
-    · rw [if_neg first]
+    · rw [ite_eq_right first]
       by_cases second : edge = edges 1
-      · rw [if_pos second]
+      · rw [ite_eq_left second]
         exact ⟨fun _ => second, fun _ => rfl⟩
-      · rw [if_neg second]
+      · rw [ite_eq_right second]
         exact ⟨fun equal => False.elim (Sum.inl_ne_inr equal),
           fun equal => False.elim (second equal)⟩
 
@@ -328,11 +328,11 @@ private theorem collapseCarrier_upperLift (edge : source.incidence.Edge) :
       | Sum.inr i => edges i) = edge := by
   unfold upperLift
   by_cases first : edge = edges 0
-  · rw [if_pos first]; exact first.symm
-  · rw [if_neg first]
+  · rw [ite_eq_left first]; exact first.symm
+  · rw [ite_eq_right first]
     by_cases second : edge = edges 1
-    · rw [if_pos second]; exact second.symm
-    · rw [if_neg second]
+    · rw [ite_eq_left second]; exact second.symm
+    · rw [ite_eq_right second]
 
 /-- Remote old ports of a selected strand point to its correct half; after
 collapse they read precisely the same original edge as before insertion. -/
@@ -569,13 +569,13 @@ theorem site_spliceAdmissible
     rw [selected_lower_form, selected_upper_form]
     by_cases lower : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .top (edges i)
     · by_cases upper : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .bottom (edges i)
-      · exact ⟨.bond, by simpa only [if_pos lower, if_pos upper] using OSpliceEdgeForms.bondBond⟩
+      · exact ⟨.bond, by simpa only [ite_eq_left lower, ite_eq_left upper] using OSpliceEdgeForms.bondBond⟩
       · exact ⟨.nonemptyEnd .free,
-          by simpa only [if_pos lower, if_neg upper] using OSpliceEdgeForms.bondFree⟩
+          by simpa only [ite_eq_left lower, ite_eq_right upper] using OSpliceEdgeForms.bondFree⟩
     · by_cases upper : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .bottom (edges i)
       · exact ⟨.nonemptyEnd .free,
-          by simpa only [if_neg lower, if_pos upper] using OSpliceEdgeForms.freeBond⟩
-      · exact ⟨.emptyEnd, by simpa only [if_neg lower, if_neg upper] using OSpliceEdgeForms.freeFree⟩
+          by simpa only [ite_eq_right lower, ite_eq_left upper] using OSpliceEdgeForms.freeBond⟩
+      · exact ⟨.emptyEnd, by simpa only [ite_eq_right lower, ite_eq_right upper] using OSpliceEdgeForms.freeFree⟩
   exact ⟨strand 0, strand 1⟩
 
 /-- Every retained-to-retained parent step is an original parent step. -/
@@ -1189,7 +1189,7 @@ private theorem selected_lower_arity (path : source.incidence.LinePathWellFormed
     rw [lower_top_fiber, Finset.card_image_of_injective _ (oldPort_injective source edges)]
   by_cases incident : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .top (edges i)
   · have form := selected_lower_form source edges i
-    rw [if_pos incident] at form
+    rw [ite_eq_left incident] at form
     have topOne := side_card_of_incidence source path _ _ incident
     refine ⟨?_, ?_, ?_⟩
     · intro side _bond; cases side
@@ -1198,7 +1198,7 @@ private theorem selected_lower_arity (path : source.incidence.LinePathWellFormed
     · intro status endForm; simp [form] at endForm
     · intro empty; simp [form] at empty
   · have form := selected_lower_form source edges i
-    rw [if_neg incident] at form
+    rw [ite_eq_right incident] at form
     have topZero := side_empty_of_no_incidence source _ _ incident
     refine ⟨?_, ?_, ?_⟩
     · intro side bond; simp [form] at bond
@@ -1219,7 +1219,7 @@ private theorem selected_upper_arity (path : source.incidence.LinePathWellFormed
       Finset.card_image_of_injective _ (oldPort_injective source edges)]
   by_cases incident : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .bottom (edges i)
   · have form := selected_upper_form source edges i
-    rw [if_pos incident] at form
+    rw [ite_eq_left incident] at form
     have bottomOne := side_card_of_incidence source path _ _ incident
     refine ⟨?_, ?_, ?_⟩
     · intro side _bond; cases side
@@ -1228,7 +1228,7 @@ private theorem selected_upper_arity (path : source.incidence.LinePathWellFormed
     · intro status endForm; simp [form] at endForm
     · intro empty; simp [form] at empty
   · have form := selected_upper_form source edges i
-    rw [if_neg incident] at form
+    rw [ite_eq_right incident] at form
     have bottomZero := side_empty_of_no_incidence source _ _ incident
     refine ⟨?_, ?_, ?_⟩
     · intro side bond; simp [form] at bond
@@ -1425,16 +1425,16 @@ private theorem liftedUpper_unselected (edge : source.incidence.Edge)
       source.incidence.lineOfEdge edge := by
   unfold liftedUpper upperLift
   by_cases first : edge = edges 0
-  · rw [if_pos first]
+  · rw [ite_eq_left first]
     change (raw source edges).lineOfEdge (upperEdge source edges 0) = _
     exact (upperEdge_owner source edges 0).trans (congrArg source.incidence.lineOfEdge first.symm)
-  · rw [if_neg first]
+  · rw [ite_eq_right first]
     by_cases second : edge = edges 1
-    · rw [if_pos second]
+    · rw [ite_eq_left second]
       change (raw source edges).lineOfEdge (upperEdge source edges 1) = _
       exact (upperEdge_owner source edges 1).trans
         (congrArg source.incidence.lineOfEdge second.symm)
-    · rw [if_neg second]
+    · rw [ite_eq_right second]
       exact lowerEdge_owner source edges edge
 
 @[simp] theorem collapseEdge_liftedUpper (edge : source.incidence.Edge) :
@@ -1583,7 +1583,7 @@ private theorem selected_lower_parent {child : source.incidence.Atom} (i : Fin 2
     (raw source edges).ParentVia (lowerEdge source edges (edges i))
       (insertedAtom source edges) (oldAtom source edges child) := by
   refine ⟨?_, (inserted_serial source edges i).1, ?_⟩
-  · rw [selected_lower_form, if_pos ⟨child, incident⟩]
+  · rw [selected_lower_form, ite_eq_left ⟨child, incident⟩]
   · exact (old_top_incidence source edges child (Sum.inl (edges i))).mpr
       ⟨edges i, rfl, incident⟩
 
@@ -1593,7 +1593,7 @@ private theorem selected_upper_parent (different : edges 0 ≠ edges 1)
     (raw source edges).ParentVia (upperEdge source edges i)
       (oldAtom source edges parent) (insertedAtom source edges) := by
   refine ⟨?_, ?_, (inserted_serial source edges i).2.1⟩
-  · rw [selected_upper_form, if_pos ⟨parent, incident⟩]
+  · rw [selected_upper_form, ite_eq_left ⟨parent, incident⟩]
   · exact (old_bottom_incidence source edges parent (Sum.inr i)).mpr
       ⟨edges i, ((upperLift_eq_new_iff source edges different (edges i) i).mpr rfl).symm,
         incident⟩
@@ -1620,31 +1620,31 @@ private theorem edgeExpansion_selected (different : edges 0 ≠ edges 1) (i : Fi
       [lowerEdge source edges (edges i), upperEdge source edges i] := by
   rcases fin_two_cases i with rfl | rfl
   · unfold edgeExpansion
-    rw [if_pos rfl]
+    rw [ite_eq_left rfl]
   · unfold edgeExpansion
-    rw [if_neg (Ne.symm different), if_pos rfl]
+    rw [ite_eq_right (Ne.symm different), ite_eq_left rfl]
 
 private theorem edgeExpansion_unselected (edge : source.incidence.Edge)
     (first : edge ≠ edges 0) (second : edge ≠ edges 1) :
     edgeExpansion source edges edge = [lowerEdge source edges edge] := by
   unfold edgeExpansion
-  rw [if_neg first, if_neg second]
+  rw [ite_eq_right first, ite_eq_right second]
 
 private theorem expansion_member_collapse (edge : source.incidence.Edge)
     {expanded : (raw source edges).Edge} (member : expanded ∈ edgeExpansion source edges edge) :
     collapseEdge source edges expanded = edge := by
   by_cases first : edge = edges 0
-  · simp only [edgeExpansion, if_pos first, List.mem_cons, List.not_mem_nil, or_false] at member
+  · simp only [edgeExpansion, ite_eq_left first, List.mem_cons, List.not_mem_nil, or_false] at member
     rcases member with rfl | rfl
     · exact collapseEdge_lower source edges edge
     · exact (collapseEdge_upper source edges 0).trans first.symm
   by_cases second : edge = edges 1
-  · simp only [edgeExpansion, if_neg first, if_pos second, List.mem_cons,
+  · simp only [edgeExpansion, ite_eq_right first, ite_eq_left second, List.mem_cons,
       List.not_mem_nil, or_false] at member
     rcases member with rfl | rfl
     · exact collapseEdge_lower source edges edge
     · exact (collapseEdge_upper source edges 1).trans second.symm
-  simp only [edgeExpansion, if_neg first, if_neg second, List.mem_singleton] at member
+  simp only [edgeExpansion, ite_eq_right first, ite_eq_right second, List.mem_singleton] at member
   simpa only [member] using collapseEdge_lower source edges edge
 
 private theorem expansion_member_iff (different : edges 0 ≠ edges 1)
@@ -1677,11 +1677,11 @@ private theorem expansion_nodup (list : List source.incidence.Edge) (nodup : lis
   · intro edge _member
     unfold edgeExpansion
     by_cases first : edge = edges 0
-    · rw [if_pos first]; simp
-    · rw [if_neg first]
+    · rw [ite_eq_left first]; simp
+    · rw [ite_eq_right first]
       by_cases second : edge = edges 1
-      · rw [if_pos second]; simp
-      · rw [if_neg second]; simp
+      · rw [ite_eq_left second]; simp
+      · rw [ite_eq_right second]; simp
   · exact nodup.imp (fun {first second} different => by
       apply List.disjoint_left.mpr
       intro expanded firstMember secondMember
@@ -1907,10 +1907,10 @@ private theorem path_data_selected_empty (path : source.incidence.LinePathWellFo
   have noBottom := empty_no_incidence source.incidence path.emptyEndArity empty .bottom
   have lowerForm : (raw source edges).edgeForm (lowerEdge source edges (edges i)) =
       .nonemptyEnd .free := by
-    rw [selected_lower_form, if_neg noTop]
+    rw [selected_lower_form, ite_eq_right noTop]
   have upperForm : (raw source edges).edgeForm (liftedUpper source edges (edges i)) =
       .nonemptyEnd .free := by
-    rw [liftedUpper_selected source edges different i, selected_upper_form, if_neg noBottom]
+    rw [liftedUpper_selected source edges different i, selected_upper_form, ite_eq_right noBottom]
   have serial : (raw source edges).SerialAt (insertedAtom source edges)
       (lowerEdge source edges (edges i)) (liftedUpper source edges (edges i)) := by
     rw [liftedUpper_selected source edges different i]
@@ -2188,7 +2188,7 @@ private theorem collapse_eq_iff (differentLines : source.incidence.lineOfEdge (e
       (collapseEdge source edges first) first).mpr rfl
     have secondMember := (expansion_member_iff source edges different
       (collapseEdge source edges first) second).mpr equal.symm
-    simp only [edgeExpansion, if_neg firstSelected, if_neg secondSelected, List.mem_singleton]
+    simp only [edgeExpansion, ite_eq_right firstSelected, ite_eq_right secondSelected, List.mem_singleton]
       at firstMember secondMember
     exact Or.inl (firstMember.trans secondMember.symm)
   · rintro (equal | ⟨firstMember, secondMember⟩ | ⟨firstMember, secondMember⟩)
@@ -2215,11 +2215,11 @@ private theorem original_splice_form (path : source.incidence.LinePathWellFormed
       have hasBottom : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .bottom (edges i) :=
         (incidence_exists_iff source.incidence _ _).mpr
           (Finset.card_pos.mp (by rw [path.bondOrientation.bottomPort_card _ form]; decide))
-      simpa only [if_pos hasTop, if_pos hasBottom] using OSpliceEdgeForms.bondBond
+      simpa only [ite_eq_left hasTop, ite_eq_left hasBottom] using OSpliceEdgeForms.bondBond
   | emptyEnd =>
       have noTop := empty_no_incidence source.incidence path.emptyEndArity form .top
       have noBottom := empty_no_incidence source.incidence path.emptyEndArity form .bottom
-      simpa only [if_neg noTop, if_neg noBottom] using OSpliceEdgeForms.freeFree
+      simpa only [ite_eq_right noTop, ite_eq_right noBottom] using OSpliceEdgeForms.freeFree
   | nonemptyEnd status =>
       cases status with
       | fixed =>
@@ -2238,7 +2238,7 @@ private theorem original_splice_form (path : source.incidence.LinePathWellFormed
                 have same := unique chosen ((source.incidence.mem_portsOfEdge _ chosen).mpr chosenEdge)
                 have chosenSide := ((source.incidence.mem_portsAtAtomOnSide atom .top chosen).mp chosenMember).2
                 simp [same, onSide] at chosenSide
-              simpa only [if_neg noTop, if_pos hasBottom] using OSpliceEdgeForms.freeBond
+              simpa only [ite_eq_right noTop, ite_eq_left hasBottom] using OSpliceEdgeForms.freeBond
           | top =>
               have hasTop : ∃ atom, source.incidence.EdgeAtAtomOnSide atom .top (edges i) :=
                 ⟨source.incidence.portAtom port, (source.incidence.edgeAtAtomOnSide_iff _ _ _).mpr
@@ -2248,7 +2248,7 @@ private theorem original_splice_form (path : source.incidence.LinePathWellFormed
                 have same := unique chosen ((source.incidence.mem_portsOfEdge _ chosen).mpr chosenEdge)
                 have chosenSide := ((source.incidence.mem_portsAtAtomOnSide atom .bottom chosen).mp chosenMember).2
                 simp [same, onSide] at chosenSide
-              simpa only [if_pos hasTop, if_neg noBottom] using OSpliceEdgeForms.bondFree
+              simpa only [ite_eq_left hasTop, ite_eq_right noBottom] using OSpliceEdgeForms.bondFree
 
 /-- Exact reverse raw surgery has the original M as target, with the true
 two-strand quotient and every retained original port. The existing deletion

@@ -149,7 +149,7 @@ private theorem extendRankAlongEmbedding_apply
     extendRankAlongEmbedding embedding rank (embedding source) = rank source := by
   let hexists : ∃ source', embedding source' = embedding source :=
     ⟨source, rfl⟩
-  rw [extendRankAlongEmbedding, dif_pos hexists]
+  rw [extendRankAlongEmbedding, dite_eq_left hexists]
   apply congrArg rank
   exact embedding.injective (Classical.choose_spec hexists)
 

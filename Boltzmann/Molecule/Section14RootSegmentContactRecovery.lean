@@ -51,14 +51,14 @@ private theorem copy_recover {d : ℕ}
     · change (stateRecover root state).1
         (originalEdge root ((edgeNaming root).symm (edgeNaming root (.inl original)))) = _
       rw [Equiv.symm_apply_apply]
-      exact dif_neg original.property
+      exact dite_eq_right original.property
     · change (stateRecover root state).1
         (originalEdge root ((edgeNaming root).symm (edgeNaming root (.inr (original, side))))) = _
       rw [Equiv.symm_apply_apply]
       change (if split : SplitAt root original.val then
         state.1 (edgeNaming root (.inr (⟨original.val, split⟩, .bottom)))
         else state.1 (edgeNaming root (.inl ⟨original.val, split⟩))) = _
-      rw [dif_pos original.property]
+      rw [dite_eq_left original.property]
       cases side with
       | bottom => rfl
       | top => exact copies original
@@ -123,7 +123,7 @@ theorem recover_contact_top {d : ℕ} (path : M.LinePathWellFormed) (acyclic : M
     rw [← recovered] at contact
     have pairs := presentation_phasePairs root (original atom) (stateRecover root state).1
     simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-      Set.mem_setOf_eq, presentations, stateCopy] at contact
+      Set.mem_ofPred_eq, presentations, stateCopy] at contact
     rw [pairs.1, pairs.2] at contact
     exact contact
 

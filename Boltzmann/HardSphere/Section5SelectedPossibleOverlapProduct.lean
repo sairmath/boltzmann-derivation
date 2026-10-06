@@ -111,7 +111,7 @@ private theorem selectedWeight_eq_indicator (initial : Definition51FullConfigura
         else 1) =
       if selected index → actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1
         ((definition55CanonicalIndexedComponentFamily base).component index) initial then 1 else 0 := by
-    by_cases member : selected index <;> simp only [member, if_true, if_false, true_implies, false_implies]
+    by_cases member : selected index <;> simp only [member, ite_true, ite_false, true_implies, false_implies]
   have factor (overlap : Definition510PossibleOverlap base) :
       (if selected (edgeIndex base overlap.firstEdge) ∧ selected (edgeIndex base overlap.secondEdge) then
         possibleOverlapNoninteractionFactor base hd positive Lambda Gamma tau.1 overlap initial else 1) =
@@ -121,10 +121,10 @@ private theorem selectedWeight_eq_indicator (initial : Definition51FullConfigura
     · by_cases second : selected (edgeIndex base overlap.secondEdge)
       · by_cases active : PossibleOverlapInteraction base hd positive Lambda Gamma tau.1 overlap initial <;>
           simp only [first, second, active, possibleOverlapNoninteractionFactor,
-            definition57PropositionIndicator, true_and, true_implies, if_true, if_false,
+            definition57PropositionIndicator, true_and, true_implies, ite_true, ite_false,
             not_true_eq_false, not_false_eq_true, sub_self, sub_zero]
-      · simp only [second, and_false, if_false, false_implies, implies_true, if_true]
-    · simp only [first, false_and, if_false, false_implies, if_true]
+      · simp only [second, and_false, ite_false, false_implies, implies_true, ite_true]
+    · simp only [first, false_and, ite_false, false_implies, ite_true]
   unfold actualSelectedPossibleOverlapWeight selectedOverlapSupport
   simp only [body, factor, definition55_finiteIndicatorProduct_eq_indicator_forall]
   by_cases components : ∀ index, selected index → actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1
@@ -132,9 +132,9 @@ private theorem selectedWeight_eq_indicator (initial : Definition51FullConfigura
   · by_cases overlaps : ∀ overlap : Definition510PossibleOverlap base,
         selected (edgeIndex base overlap.firstEdge) → selected (edgeIndex base overlap.secondEdge) →
           ¬ PossibleOverlapInteraction base hd positive Lambda Gamma tau.1 overlap initial
-    · rw [if_pos components, if_pos overlaps, if_pos ⟨components, overlaps⟩, one_mul]
-    · rw [if_pos components, if_neg overlaps, if_neg (fun both => overlaps both.2), one_mul]
-  · rw [if_neg components, zero_mul, if_neg (fun both => components both.1)]
+    · rw [ite_eq_left components, ite_eq_left overlaps, ite_eq_left ⟨components, overlaps⟩, one_mul]
+    · rw [ite_eq_left components, ite_eq_right overlaps, ite_eq_right (fun both => overlaps both.2), one_mul]
+  · rw [ite_eq_right components, zero_mul, ite_eq_right (fun both => components both.1)]
 
 /-- The entire original selected multiplier is the actual selected BODY
 and no-cross indicator on one input conull set, in either forest regime. -/

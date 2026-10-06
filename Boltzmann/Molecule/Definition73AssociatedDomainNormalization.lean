@@ -318,7 +318,7 @@ theorem isOpen_definition73AssociatedTimeDomain {M : RawIncidence}
     (layers : LayerData M) (tau : PositiveLayerWidth) :
     IsOpen (definition73AssociatedTimeDomain layers tau) := by
   unfold definition73AssociatedTimeDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom ↦ ?_).inter ?_
   · exact (isOpen_lt continuous_const (by fun_prop)).inter
       (isOpen_lt (by fun_prop) continuous_const)

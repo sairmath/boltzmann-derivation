@@ -106,8 +106,8 @@ def freeTailCandidate (later : ℝ≥0) (after : query ≤ later)
       intro atom
       have original := candidate.reduction.layer_time atom
       by_cases earlier : (candidate.data.layers.atomLayer atom).1 < candidate.data.layers.bounds.ellHi
-      · simpa only [prescribedLayerTimeWindow, if_pos earlier] using original
-      · simp only [prescribedLayerTimeWindow, if_neg earlier, Set.mem_Icc] at original ⊢
+      · simpa only [prescribedLayerTimeWindow, ite_eq_left earlier] using original
+      · simp only [prescribedLayerTimeWindow, ite_eq_right earlier, Set.mem_Icc] at original ⊢
         exact ⟨original.1, original.2.trans after⟩ }
 
 include admissible in
@@ -141,8 +141,8 @@ private theorem freeContinuation_restrict_later {d N : ℕ} (gamma : RawTrajecto
       historyFreeContinuation (restrictTrajectory gamma query) := by
   funext time particle
   by_cases before : time ≤ later
-  · simp only [historyFreeContinuation, dif_pos before, restrictTrajectory]
-  · rw [historyFreeContinuation, dif_neg before]
+  · simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory]
+  · rw [historyFreeContinuation, dite_eq_right before]
     change Kinetic.freeTransport ((time : ℝ) - (later : ℝ))
       (historyFreeContinuation (restrictTrajectory gamma query) later particle) =
       historyFreeContinuation (restrictTrajectory gamma query) time particle

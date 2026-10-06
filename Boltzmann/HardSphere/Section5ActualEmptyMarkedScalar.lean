@@ -224,7 +224,7 @@ private theorem representative_one {parameters : Definition57Parameters} {ell : 
   letI := no_lines marked.molecule
   have count := nonroot_zero marked.molecule.1
   unfold actualMarkedRepresentativeOrbitScalar
-  rw [dif_pos supported]
+  rw [dite_eq_left supported]
   have rows (permutation : NonrootLinePermutation (definition514QNormalizedMarkedExactFAtRoot marked).molecule.1) :=
     presented_one (actualMarkedRepresentativeOrbitPresentation marked qualified two supported permutation)
       hd positive tau fA cumulant z

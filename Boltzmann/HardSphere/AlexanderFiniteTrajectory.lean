@@ -141,9 +141,9 @@ private theorem ramp_sum_at_knot (p : PhysicalFiniteTrajectory N d ε)
   intro k _
   change max 0 (p.knotTime m - p.knotTime (k + 1)) • jump p k i = _
   by_cases hk : (k : ℕ) < m
-  · rw [if_pos hk, max_eq_right]
+  · rw [ite_eq_left hk, max_eq_right]
     exact sub_nonneg.mpr (knotTime_mono p (by omega) (by omega))
-  · rw [if_neg hk, max_eq_left, zero_smul]
+  · rw [ite_eq_right hk, max_eq_left, zero_smul]
     exact sub_nonpos.mpr (knotTime_mono p (by omega) (by omega))
 
 /-- Exact initial phase data, with no spurious collision at time zero. -/
@@ -184,11 +184,11 @@ private theorem step_continuousAt {τ t : ℝ≥0} (w : Boltzmann.Velocity d) (h
   · have hc : ContinuousAt (fun _ : ℝ≥0 => (0 : Boltzmann.Velocity d)) t := continuousAt_const
     apply hc.congr_of_eventuallyEq
     filter_upwards [Iio_mem_nhds h] with s hs
-    simp only [step, if_neg (not_lt.mpr (le_of_lt (Set.mem_Iio.mp hs)))]
+    simp only [step, ite_eq_right (not_lt.mpr (le_of_lt (Set.mem_Iio.mp hs)))]
   · have hc : ContinuousAt (fun _ : ℝ≥0 => w) t := continuousAt_const
     apply hc.congr_of_eventuallyEq
     filter_upwards [Ioi_mem_nhds h] with s hs
-    simp only [step, if_pos (Set.mem_Ioi.mp hs)]
+    simp only [step, ite_eq_left (Set.mem_Ioi.mp hs)]
 
 private theorem step_leftContinuous (τ t : ℝ≥0) (w : Boltzmann.Velocity d) :
     ContinuousWithinAt (fun s => step τ s w) (Set.Iic t) t := by
@@ -198,8 +198,8 @@ private theorem step_leftContinuous (τ t : ℝ≥0) (w : Boltzmann.Velocity d) 
       continuousWithinAt_const
     apply hc.congr
     · intro s hs
-      simp only [step, if_neg (not_lt.mpr (le_trans (Set.mem_Iic.mp hs) (le_of_not_gt h)))]
-    · simp only [step, if_neg h]
+      simp only [step, ite_eq_right (not_lt.mpr (le_trans (Set.mem_Iic.mp hs) (le_of_not_gt h)))]
+    · simp only [step, ite_eq_right h]
 
 /-- Continuous positions follow directly from the actual finite affine
 ramps; no continuity certificate is assumed. -/
@@ -221,14 +221,14 @@ private theorem step_rightLimit (τ t : ℝ≥0) (w : Boltzmann.Velocity d) :
     Tendsto (fun s => step τ s w) (nhdsWithin t (Set.Ioi t))
       (nhds (if τ ≤ t then w else 0)) := by
   by_cases h : τ ≤ t
-  · rw [if_pos h]
+  · rw [ite_eq_left h]
     apply tendsto_const_nhds.congr'
     filter_upwards [self_mem_nhdsWithin] with s hs
-    simp only [step, if_pos (lt_of_le_of_lt h (Set.mem_Ioi.mp hs))]
-  · rw [if_neg h]
+    simp only [step, ite_eq_left (lt_of_le_of_lt h (Set.mem_Ioi.mp hs))]
+  · rw [ite_eq_right h]
     apply tendsto_const_nhds.congr'
     filter_upwards [mem_nhdsWithin_of_mem_nhds (Iio_mem_nhds (lt_of_not_ge h))] with s hs
-    simp only [step, if_neg (not_lt.mpr (le_of_lt (Set.mem_Iio.mp hs)))]
+    simp only [step, ite_eq_right (not_lt.mpr (le_of_lt (Set.mem_Iio.mp hs)))]
 
 /-- The right velocity limit at each physical collision is exactly the
 outgoing velocity produced by that event's actual pair update. -/
@@ -403,20 +403,20 @@ private theorem freeFlight_of_interior_jumps_zero (p : PhysicalFiniteTrajectory 
       step (p.eventTime k) t (jump p k i) = w k := by
     intro t ht k
     by_cases hka : p.eventTime k ≤ a
-    · simp only [step, w, if_pos hka, if_pos (lt_of_le_of_lt hka ht.1)]
-    · simp only [w, if_neg hka]
+    · simp only [step, w, ite_eq_left hka, ite_eq_left (lt_of_le_of_lt hka ht.1)]
+    · simp only [w, ite_eq_right hka]
       by_cases hkt : p.eventTime k < t
       · rw [hzero k (lt_of_not_ge hka) (hkt.trans ht.2)]
         simp [step]
-      · simp only [step, if_neg hkt]
+      · simp only [step, ite_eq_right hkt]
   have hramp : ∀ t ∈ Set.Ioo a b, ∀ k,
       max 0 ((t : ℝ) - (p.eventTime k : ℝ)) • jump p k i = (t : ℝ) • w k - y k := by
     intro t ht k
     by_cases hka : p.eventTime k ≤ a
-    · simp only [w, y, if_pos hka]
+    · simp only [w, y, ite_eq_left hka]
       rw [max_eq_right (sub_nonneg.mpr (by exact_mod_cast (lt_of_le_of_lt hka ht.1).le))]
       module
-    · simp only [w, y, if_neg hka, smul_zero, sub_self]
+    · simp only [w, y, ite_eq_right hka, smul_zero, sub_self]
       by_cases hkt : p.eventTime k < t
       · rw [hzero k (lt_of_not_ge hka) (hkt.trans ht.2), smul_zero]
       · rw [max_eq_left (sub_nonpos.mpr (by exact_mod_cast le_of_not_gt hkt)), zero_smul]
@@ -510,7 +510,7 @@ theorem rawTrajectory_straightTail (p : PhysicalFiniteTrajectory N d ε)
     module
   · change p.velocity 0 i + (∑ k : Fin p.collisionCount,
       step (p.eventTime k) t (jump p k i)) = _
-    simp only [step, if_pos (hbefore _)]
+    simp only [step, ite_eq_left (hbefore _)]
     rw [hsumjump]
     abel
 
@@ -550,10 +550,10 @@ theorem rawTrajectory_on_piece (p : PhysicalFiniteTrajectory N d ε)
     apply Finset.sum_congr rfl
     intro k _
     by_cases hkm : (k : ℕ) < m
-    · rw [if_pos hkm, max_eq_right (sub_nonneg.mpr
+    · rw [ite_eq_left hkm, max_eq_right (sub_nonneg.mpr
         (show (p.eventTime k : ℝ) ≤ (t : ℝ) from ((hequiv k).mpr hkm).le))]
       rfl
-    · rw [if_neg hkm, max_eq_left, zero_smul]
+    · rw [ite_eq_right hkm, max_eq_left, zero_smul]
       exact sub_nonpos.mpr (by exact_mod_cast le_of_not_gt (fun h => hkm ((hequiv k).mp h)))
   have hsplit : (∑ k ∈ Finset.range m, ((t : ℝ) - p.knotTime (k + 1)) • jump p k i) =
       (∑ k ∈ Finset.range m, (p.knotTime m - p.knotTime (k + 1)) • jump p k i) +

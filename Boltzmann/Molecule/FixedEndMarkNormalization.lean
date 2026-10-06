@@ -43,7 +43,7 @@ theorem starEdges_eq_sdiff (M : RawIncidence) (marks : Finset M.Edge) :
     edge ∈ M.starEdges ∧ edge ∉ marks
   by_cases marked : edge ∈ marks
   · simp [marked]
-  · simpa only [marked, if_false, not_false_eq_true, and_true] using
+  · simpa only [marked, ite_false, not_false_eq_true, and_true] using
       (M.mem_starEdges edge).symm
 
 /-- Admissible free-end marks remove their exact cardinality, including

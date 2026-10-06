@@ -43,7 +43,7 @@ def originalTopReader (hpath : M.LinePathWellFormed)
 
 theorem measurable_originalTopReader (hpath : M.LinePathWellFormed) :
     Measurable (originalTopReader (d := d) hpath) := by
-  exact measurable_pi_lambda _ fun line =>
+  exact Measurable.of_eval fun line =>
     (measurable_pi_apply (hpath.lineEnds.topEndOf line).1).comp measurable_fst
 
 /-- EVERY supplied terminal top configuration is read back under its

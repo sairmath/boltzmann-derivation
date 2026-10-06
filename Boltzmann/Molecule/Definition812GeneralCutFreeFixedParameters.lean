@@ -75,7 +75,7 @@ def generalCutFreeFixedParameters (d : ℕ)
 free-output fixed tuple, including empty original or output carriers. -/
 theorem measurable_generalCutFreeFixedParameters (d : ℕ) :
     Measurable (generalCutFreeFixedParameters data wellFormed selection d) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (Classical.choose (freeFixed_inherited data wellFormed selection edge))
 
@@ -106,7 +106,7 @@ theorem measurable_generalCutAnchoredFixedOutputParameters (d : ℕ) :
         Definition73RealAssociatedVariables d Free =>
       generalCutOutputFixedParameters data wellFormed selection d false
         (generalCutAnchoredParameters data wellFormed selection d input.1 input.2)) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   change Measurable (fun input : Definition73FixedPhaseConfiguration d M ×
       Definition73RealAssociatedVariables d Free =>

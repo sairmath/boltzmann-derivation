@@ -59,7 +59,7 @@ private theorem edgeLayerOwner_of_incident_C
   let line := data.exactLayerLineOfAtomOnLine h layer atom.1.1 atom.2
     (data.incidence.lineOfEdge edge) onLine
   have occurs : data.incidence.lineOfEdge edge ∈ data.layers.linesOccurringAt layer := line.2
-  rw [edgeLayerOwner, dif_pos occurs]
+  rw [edgeLayerOwner, dite_eq_left occurs]
   exact congrArg some (data.exactLayerClusterOfLine_eq_clusterOfCAtom h layer atom
     (data.incidence.lineOfEdge edge) onLine)
 

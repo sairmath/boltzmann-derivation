@@ -90,7 +90,7 @@ theorem componentRestrictionChain_edge_source
       · let localFirst := ODeletion.InsideRestriction.deletionCertificate
           first components hselected
         dsimp only [componentRestrictionChain]
-        rw [dif_pos hselected]
+        rw [dite_eq_left hselected]
         change ((canonicalComponentRestrictionRealization rest.target_wellFormed
             (rest.selectedComponentSet (first.selectedTargetComponents components))
           ).edgeEquiv.symm
@@ -107,7 +107,7 @@ theorem componentRestrictionChain_edge_source
       · let stepIso := first.componentRestrictionDataIsoOfSiteNotSelected components hselected
         let moved := transportSourceIso stepIso tail.localDeletion
         dsimp only [componentRestrictionChain]
-        rw [dif_neg hselected]
+        rw [dite_eq_right hselected]
         change ((canonicalComponentRestrictionRealization rest.target_wellFormed
             (rest.selectedComponentSet (first.selectedTargetComponents components))
           ).edgeEquiv.symm

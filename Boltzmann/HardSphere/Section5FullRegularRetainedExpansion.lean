@@ -107,7 +107,7 @@ theorem ae_actualTruncatedOperator_eq_full_regular_complement_plus_error (ellPos
   apply actualRetainedImage_regular_sum_eq_full_regular_sum
   intro retained irregular
   unfold actualRetainedComplementRegularTerm
-  apply dif_neg
+  apply dite_eq_right
   intro regular
   apply irregular
   rw [← actualRetainedImageRepresentative_class two retained]

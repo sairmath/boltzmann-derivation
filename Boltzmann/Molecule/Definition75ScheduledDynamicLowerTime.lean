@@ -88,7 +88,7 @@ theorem definition75ScheduledPreviousIndex_eq_some_iff
       dsimp only at hval
       omega
     · rintro ⟨_, hvalue⟩
-      rw [definition75ScheduledPreviousIndex, dif_neg hzero]
+      rw [definition75ScheduledPreviousIndex, dite_eq_right hzero]
       congr 1
       apply Fin.ext
       dsimp only

@@ -141,7 +141,7 @@ theorem equation588Candidate_definition320ClauseDAt_of_ne_bottom
     else ∃ previous : AtomLayer (equation588CandidateLayerBounds (ell := ell)),
       (equation588CandidateMoleculeData sequence).Definition320ClauseDAbove
         layer previous
-  rw [if_neg hbottom]
+  rw [ite_eq_right hbottom]
   let next := (equation588PieceIndexEquivCandidateLayer (ell := ell)).symm layer
   have hnextName : equation588CandidatePieceLayer (ell := ell) next = layer :=
     (equation588PieceIndexEquivCandidateLayer (ell := ell)).apply_symm_apply layer
@@ -238,7 +238,7 @@ theorem equation588Candidate_definition320ClauseDAt
       (equation588CandidateMoleculeData
         data.toEquation587ExactRegularRepresentativeSequence).layers.bounds.bottom
     unfold MoleculeData.Definition320ClauseDAt
-    rw [if_pos rfl]
+    rw [ite_eq_left rfl]
     exact equation588Candidate_definition320ClauseDBottom data
   · exact equation588Candidate_definition320ClauseDAt_of_ne_bottom
       data.toEquation587ExactRegularRepresentativeSequence layer hbottom

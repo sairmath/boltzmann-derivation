@@ -67,7 +67,7 @@ theorem local_energy_eq_of_regularContact
       have nonzero : input.2.1.1 - input.2.2.1 +
           input.1 • (input.2.1.2 - input.2.2.2) ≠ 0 := by
         intro vanishes
-        simp only [definition73IncomingTimes, Set.mem_setOf_eq, vanishes,
+        simp only [definition73IncomingTimes, Set.mem_ofPred_eq, vanishes,
           inner_zero_right, lt_self_iff_false] at incoming
       have positive : 0 < epsilon := radius ▸ (norm_pos_iff.mpr nonzero)
       have unit := norm_definition73ContactNormal positive input radius

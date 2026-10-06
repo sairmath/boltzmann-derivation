@@ -372,7 +372,7 @@ theorem plexcAscentDataOfPick {β γ : Type*} [DecidableEq β] {n : ℕ}
         (by rw [hex.choose_spec.2]; exact hbexc)
     refine ⟨hex.choose, hcarr, hex.choose_spec.2, ?_⟩
     simp only [hstepdef]
-    exact dif_pos hex
+    exact dite_eq_left hex
   refine ⟨⟨fun k => (A.carr k).image (A.pick k), A.exc, step, ?_, ?_⟩,
     fun _ => rfl, fun _ => rfl⟩
   · intro k hkn b hb hbexc

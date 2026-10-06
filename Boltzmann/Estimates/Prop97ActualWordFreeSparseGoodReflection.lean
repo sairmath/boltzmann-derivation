@@ -240,9 +240,9 @@ private theorem leafWitness_exists (parameters : MoleculeData.Definition320Param
     dsimp only [sparseProgram, profileTree, sparseCell, leafFreeRestriction, leafFreeData,
       Free, Variables] at cuts ⊢
     by_cases nonempty : (Finset.univ : Finset (word.target old.1).incidence.Atom) ≠ ∅
-    · simp only [if_pos nonempty] at cuts ⊢
+    · simp only [ite_eq_left nonempty] at cuts ⊢
       exact cuts
-    · simp only [if_neg nonempty] at cuts ⊢
+    · simp only [ite_eq_right nonempty] at cuts ⊢
       exact cuts
 
 private def chooseLeafWitness (parameters : MoleculeData.Definition320Parameters)
@@ -604,10 +604,10 @@ theorem actual_word_free_sparse_good_reflection
     · dsimp only [N, wf, phases, old, leafPhaseWordBranchEquiv] at cuts ⊢
       by_cases nonempty : (Finset.univ : Finset (word.target old.1).incidence.Atom) ≠ ∅
       · dsimp only [phases, old, leafPhaseWordBranchEquiv] at nonempty
-        simp only [if_pos nonempty] at cuts ⊢
+        simp only [ite_eq_left nonempty] at cuts ⊢
         exact cuts
       · dsimp only [phases, old, leafPhaseWordBranchEquiv] at nonempty
-        simp only [if_neg nonempty] at cuts ⊢
+        simp only [ite_eq_right nonempty] at cuts ⊢
         exact cuts
     · obtain ⟨index, refined, profile, same, subset, filled⟩ := (witnesses old).decoded native
       refine ⟨index, refined, profile, same, subset, ?_⟩

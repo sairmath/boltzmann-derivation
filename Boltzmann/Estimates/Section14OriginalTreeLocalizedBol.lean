@@ -92,7 +92,7 @@ theorem section14_originalTree_retained_weighted_bound
       exact zero_le
     · have member := wholeDomain state nonzero
       dsimp only [target]
-      rw [if_pos member, mul_one]
+      rw [ite_eq_left member, mul_one]
       calc
         _ ≤ weight * (ENNReal.ofReal amplitude * ENNReal.ofReal (Real.exp (-(Boltzmann.layerBeta L beta previous) *
             ∑ edge ∈ (B).data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2))) :=

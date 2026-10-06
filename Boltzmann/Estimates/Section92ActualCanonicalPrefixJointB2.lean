@@ -428,7 +428,7 @@ private theorem speed_gaussian_original_zero_of_weighted_zeroB
     · have payloadZero : Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload
           p hd two f0 finite input beta original = 0 := by
         simpa only [coveredWeightedGraphOriginalTestB, Set.indicator_of_mem cell,
-          if_pos paid.1] using zeroQ
+          ite_eq_left paid.1] using zeroQ
       exact False.elim (paid.2.2 payloadZero)
     · rfl
   · exact Set.indicator_of_notMem cell _
@@ -628,7 +628,7 @@ private theorem covered_weighted_payload_zero_outside_time
       p hd two f0 finite input beta original = 0 := by
   have qZero : coveredPlusQ p hd two f0 finite input original = 0 := by
     unfold coveredPlusQ
-    rw [if_neg outside, mul_zero]
+    rw [ite_eq_right outside, mul_zero]
   have payloadZero : coveredPlusPayload p hd two f0 finite input original = 0 := by
     unfold coveredPlusPayload
     by_cases member : original ∈
@@ -908,7 +908,7 @@ private theorem actual_prefix_original_gaussian_position_boxB
         ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
           original).2 ∉ definition73RealAssociatedTimeDomain
             source.molecule.data.layers input.tau := outside
-    rw [if_neg outsideInput, mul_zero]
+    rw [ite_eq_right outsideInput, mul_zero]
   have sector := (covered_speed_gaussian_reweight_dataB p hd two f0 finite output leaf select
     noTwo choices orientations schedule theta tau_same beta betaPositive q ell before highest
       T horizon Bq BqNonnegative solutionBound alpha Cv).2.2.2 state nonzero

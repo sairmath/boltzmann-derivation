@@ -69,7 +69,7 @@ theorem q1217_actual_history_sound {M : RawIncidence} {d : ℕ}
       have distinct : sa ≠ sb := by
         intro same
         apply different
-        exact (List.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
+        exact (List.Nodup.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
           (by rw [atFirst, atSecond, same])
       rcases q1217_tally_steps_compare T (List.mem_of_getElem? atFirst)
           (List.mem_of_getElem? atSecond) distinct with ⟨_order, apart⟩ | ⟨_order, apart⟩

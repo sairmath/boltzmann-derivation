@@ -118,7 +118,7 @@ theorem topPiece_virtualPhase_eq_inverse_terminal (line : candidate.data.inciden
   change piece.1.virtualPhase = _ at phase
   rw [lines.segmentPiece_particle,
     candidate.reduction.moleculeWellFormed.lineEndWellFormed.lineOfEdge_topEndOf] at phase
-  simpa only [historyFreeContinuation, dif_pos le_rfl, restrictTrajectory] using phase
+  simpa only [historyFreeContinuation, dite_eq_left le_rfl, restrictTrajectory] using phase
 
 include admissible lines in
 /-- The genuine global top piece contains the complete free tail after the

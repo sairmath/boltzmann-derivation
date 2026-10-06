@@ -275,7 +275,7 @@ theorem definition538Equation517PostL1ActualOutput_of_normalized_noLinks
   funext configuration
   have support : Definition538Equation517ActualErrorPhysicalSupport M :=
     ⟨normalized, noLinks⟩
-  simp only [definition538Equation517PostL1ActualOutput, dif_pos support]
+  simp only [definition538Equation517PostL1ActualOutput, dite_eq_left support]
 
 theorem definition538Equation517PostL1ActualOutput_of_not_normalized
     {d s : ℕ} {parameters : Definition48Parameters}
@@ -293,7 +293,7 @@ theorem definition538Equation517PostL1ActualOutput_of_not_normalized
   have notSupport : ¬ Definition538Equation517ActualErrorPhysicalSupport M :=
     fun support ↦ notNormalized support.1
   simp only [definition538Equation517PostL1ActualOutput,
-    dif_neg notSupport, Pi.zero_apply]
+    dite_eq_right notSupport, Pi.zero_apply]
 
 theorem definition538Equation517PostL1ActualOutput_of_linkCount_ne_zero
     {d s : ℕ} {parameters : Definition48Parameters}
@@ -311,7 +311,7 @@ theorem definition538Equation517PostL1ActualOutput_of_linkCount_ne_zero
   have notSupport : ¬ Definition538Equation517ActualErrorPhysicalSupport M :=
     fun support ↦ hasLinks support.2
   simp only [definition538Equation517PostL1ActualOutput,
-    dif_neg notSupport, Pi.zero_apply]
+    dite_eq_right notSupport, Pi.zero_apply]
 
 /-! ## The distinct retained equation-(5.32) target -/
 

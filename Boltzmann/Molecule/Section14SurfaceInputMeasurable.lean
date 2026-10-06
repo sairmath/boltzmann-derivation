@@ -53,7 +53,7 @@ theorem measurable_section14TreeSurfaceInputSource (epsilon : ℝ) (tau : Positi
       measurableSet_lt ((measurable_pi_apply atom).comp hclocks)
         (measurable_const : Measurable (fun _ : Fin M.data.incidence.atomCount → Parameters => time))) using 1
     ext parameters
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hrealized : Measurable realized :=
     (M.measurable_section14OriginalTreeSurfaceRealization uniqueRoot connected hasAtom allDescendants rhoZero

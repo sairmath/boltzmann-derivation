@@ -85,7 +85,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.continuousOn_characteristic_rea
       ∀ᵐ x : Boltzmann.Position d ∂volume, q s (x, v) = (f s (x, v)).toReal)
     (w : Boltzmann.PhasePoint d) :
     ContinuousOn (fun s : ℝ ↦ q s (freeTransport s w)) (paperSolutionTimeInterval T) := by
-  apply continuousOn_iff_continuous_restrict.mpr
+  apply continuousOn_iff_continuous_domRestrict.mpr
   exact solution.continuous_characteristic_realRepresentative_of_forall_velocity_ae_eq
     (q := fun s ↦ q s.1) (fun s ↦ hlip s.1 s.2) (fun s ↦ heq s.1 s.2) w
 

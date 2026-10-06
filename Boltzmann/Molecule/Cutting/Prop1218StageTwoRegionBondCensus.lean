@@ -143,9 +143,9 @@ theorem p1218_regionBonds_erase_card_le
     apply Finset.sum_le_sum
     intro q _
     by_cases nonempty : (M.newlyFixedPortsAt T (T.erase m) q).Nonempty
-    · simp only [if_pos nonempty]
+    · simp only [ite_eq_left nonempty]
       exact Finset.card_pos.mpr nonempty
-    · simp only [if_neg nonempty, Nat.zero_le]
+    · simp only [ite_eq_right nonempty, Nat.zero_le]
   have partition : lost.card + next.card = old.card :=
     Finset.card_sdiff_add_card_eq_card nextSubset
   change old.card ≤ next.card + _

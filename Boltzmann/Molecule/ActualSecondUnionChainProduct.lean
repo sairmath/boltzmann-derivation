@@ -126,7 +126,7 @@ theorem rootJoin_nonempty
     rootJoin data wf first child d pair (Subtype.val edgeClass) = pair.1 edgeClass := by
   change (if h : (secondFreeBonds data wf first child (Subtype.val edgeClass)).Nonempty
     then pair.1 ⟨Subtype.val edgeClass, h⟩ else pair.2 ⟨Subtype.val edgeClass, h⟩) = _
-  rw [dif_pos edgeClass.property]
+  rw [dite_eq_left edgeClass.property]
 
 theorem rootJoin_empty
     (pair : (FreeRootClass data wf first child → PhasePoint d) ×
@@ -135,7 +135,7 @@ theorem rootJoin_empty
     rootJoin data wf first child d pair (Subtype.val edgeClass) = pair.2 edgeClass := by
   change (if h : (secondFreeBonds data wf first child (Subtype.val edgeClass)).Nonempty
     then pair.1 ⟨Subtype.val edgeClass, h⟩ else pair.2 ⟨Subtype.val edgeClass, h⟩) = _
-  rw [dif_neg edgeClass.property]
+  rw [dite_eq_right edgeClass.property]
 
 private instance freeRootVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FreeRootClass data wf first child → PhasePoint d)) := by

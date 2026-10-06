@@ -41,7 +41,7 @@ def section15FiniteAECanonicalSelection
   exceptional := {initial | ¬ ∃ certificate : ModifiedDynamicsCertificate epsilon Pro initial,
     ∀ horizon : ℝ≥0, (collisionTimesUpTo epsilon certificate.trajectory horizon).Finite}
   exceptional_null := measure_eq_zero_iff_ae_notMem.mpr (by
-    simpa only [Set.mem_setOf_eq, not_not] using input)
+    simpa only [Set.mem_ofPred_eq, not_not] using input)
   certificate initial outside := (not_not.mp outside).choose
 
 variable (input : ∀ᵐ initial : Configuration d N ∂volume,

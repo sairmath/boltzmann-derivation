@@ -44,7 +44,7 @@ private theorem product_gaussian {I : Type*} [DecidableEq I] {d : ℕ}
   rw [Finset.abs_prod]
   calc
     _ ≤ ∏ index ∈ indices, bound * Real.exp (-weight * ‖(phase index).2‖ ^ 2) :=
-      Finset.prod_le_prod (fun _ _ => abs_nonneg _)
+      Finset.prod_le_prod₀ (fun _ _ => abs_nonneg _)
         (fun index _ => gaussian_of_norm_le weight input nonneg normBound (phase index))
     _ = _ := by
       rw [Finset.prod_mul_distrib, Finset.prod_const, ← Real.exp_sum, Finset.mul_sum]

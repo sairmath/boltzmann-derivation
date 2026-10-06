@@ -328,8 +328,8 @@ theorem generalTreeAnchor_other_owners (count : ℕ) (index : Fin M.atomCount) (
       generalTreeOther schedule presentations count index pins = (actualBottomOwnerPair schedule presentations index).1) := by
   unfold generalTreeAnchor generalTreeOther
   by_cases slot : generalTreeSlot schedule presentations count index pins = 0
-  · exact Or.inl ⟨slot, if_pos slot, if_pos slot⟩
-  · refine Or.inr ⟨?_, if_neg slot, if_neg slot⟩
+  · exact Or.inl ⟨slot, ite_eq_left slot, ite_eq_left slot⟩
+  · refine Or.inr ⟨?_, ite_eq_right slot, ite_eq_right slot⟩
     have := (generalTreeSlot schedule presentations count index pins).isLt
     apply Fin.ext
     have value : (generalTreeSlot schedule presentations count index pins).val ≠ 0 :=
@@ -388,7 +388,7 @@ theorem measurable_generalTreeRealize (epsilon : ℝ) (count : ℕ) (bound : cou
   | succ count ih =>
       have hearlier : Measurable (fun input : Lines × (Fin (count + 1) → Param) =>
           fun earlier : Fin count => input.2 earlier.castSucc) :=
-        measurable_pi_lambda _ fun earlier => (measurable_pi_apply earlier.castSucc).comp measurable_snd
+        Measurable.of_eval fun earlier => (measurable_pi_apply earlier.castSucc).comp measurable_snd
       have hlast : Measurable (fun input : Lines × (Fin (count + 1) → Param) => input.2 (Fin.last count)) :=
         (measurable_pi_apply (Fin.last count)).comp measurable_snd
       have hprevious : ∀ (pins' : Finset M.Line) {f : Lines × (Fin (count + 1) → Param) → Lines},
@@ -435,7 +435,7 @@ theorem measurable_generalTreeRealize (epsilon : ℝ) (count : ℕ) (bound : cou
               other pins input.1 slot (input.1 anchor)
               (section14AngularDraw kind slot epsilon (input.1 anchor) (input.2 (Fin.last count)))) := by
           funext input
-          rw [generalTreeRealize_succ, if_pos pinned]
+          rw [generalTreeRealize_succ, ite_eq_left pinned]
         rw [eq]
         exact freeCase
       · have eq : (fun input : Lines × (Fin (count + 1) → Param) =>
@@ -449,7 +449,7 @@ theorem measurable_generalTreeRealize (epsilon : ℝ) (count : ℕ) (bound : cou
               (generalTreeContactSecond epsilon (generalTreeSignedClock kind (input.2 (Fin.last count)).1)
                 ((previous input (insert other pins) input.1).1.1 anchor) (input.2 (Fin.last count)))) := by
           funext input
-          rw [generalTreeRealize_succ, if_neg pinned]
+          rw [generalTreeRealize_succ, ite_eq_right pinned]
         rw [eq]
         exact contactCase
 

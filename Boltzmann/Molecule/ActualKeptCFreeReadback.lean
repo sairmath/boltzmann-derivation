@@ -55,7 +55,7 @@ private theorem ae_recovered_free
       ((recoverOriginalCutPair source wf cut d) ⁻¹'
         {output | ¬ freeReader source wf cut d output = state}) = ∅ := by
     ext fixed
-    simp only [Set.mem_preimage, Set.mem_setOf_eq, Set.mem_empty_iff_false,
+    simp only [Set.mem_preimage, Set.mem_ofPred_eq, Set.mem_empty_iff_false,
       freeReader_recover_of_full source wf cut d full, not_true_eq_false]
   rw [empty, measure_empty]
 

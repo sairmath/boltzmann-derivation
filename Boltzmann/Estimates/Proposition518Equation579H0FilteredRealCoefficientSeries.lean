@@ -155,10 +155,10 @@ theorem summable_equation579H0FilteredFixedNRealCoefficientSum
     by_cases hH0 :
         (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-    · simp only [term, hH0, if_true]
+    · simp only [term, hH0, ite_true]
       exact (summable_equation579FixedNRealCoefficient
         h316 H H1 z).mul_right _
-    · simp only [term, hH0, if_false, summable_zero]
+    · simp only [term, hH0, ite_false, summable_zero]
   unfold equation579H0FilteredFixedNRealCoefficientSum
     equation579UnorderedPenroseH0FilteredFixedMultiplierSum
   change Summable (fun n : ℕ ↦ ∑ H1, ∑ F, term H1 F n)
@@ -205,10 +205,10 @@ private theorem
     by_cases hH0 :
         (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-    · simp only [term, hH0, if_true]
+    · simp only [term, hH0, ite_true]
       exact (summable_equation579FixedNRealCoefficient
         h316 H H1 z).mul_right _
-    · simp only [term, hH0, if_false, summable_zero]
+    · simp only [term, hH0, ite_false, summable_zero]
   unfold equation579H0FilteredFixedNRealCoefficientSum
     equation579UnorderedPenroseH0FilteredFixedMultiplierSum
   change (∑' n : ℕ, ∑ H1, ∑ F, term H1 F n) = _
@@ -223,10 +223,10 @@ private theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [term, hH0, if_true]
+  · simp only [term, hH0, ite_true]
     exact (summable_equation579FixedNRealCoefficient
       h316 H H1 z).tsum_mul_right _
-  · simp only [term, hH0, if_false, tsum_zero]
+  · simp only [term, hH0, ite_false, tsum_zero]
 
 /-- The honest real coefficient after summing the tail particle number,
 still retaining the independent tensor carrier `H` and full ambient `z`. -/
@@ -301,10 +301,10 @@ theorem tsum_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [tsum_equation579FixedNRealCoefficient_eq_ambientCoefficient
       h316 H H1 z]
-  · simp only [hH0, if_false]
+  · simp only [hH0, ite_false]
 
 private theorem equation579H0FilteredAmbientSeriesSum_ae_eq_printed
     {d s : ℕ} {parameters : Proposition325Parameters}

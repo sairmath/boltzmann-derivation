@@ -183,7 +183,7 @@ theorem leafSplitting_part_iff [MeasurableSpace V] (t : OperationTree M V)
     (leafSplitting t h).Part j v ↔ v ∈ Branch.cells ((branchEquivFin t).symm j) := by
   unfold Splitting.Part
   show branchEquivFin t (Classical.choose (cells_existsUnique t h v).exists) = j ↔ _
-  rw [Equiv.apply_eq_iff_eq_symm_apply]
+  rw [← Equiv.eq_symm_apply]
   constructor
   · intro heq
     rw [← heq]

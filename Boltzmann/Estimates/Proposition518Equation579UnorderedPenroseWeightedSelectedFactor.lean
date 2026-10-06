@@ -234,7 +234,7 @@ theorem equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFa
       (d := d) H1 F (fun _ ↦ .near) boundary hepsilon
   filter_upwards [hae] with z hz
   rw [← hz, ← Finset.prod_attach]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro edge _
     by_cases hclose : equation579UnorderedPenroseCloseEvent z epsilon edge.1
     · simp [penroseEventIndicator, hclose]

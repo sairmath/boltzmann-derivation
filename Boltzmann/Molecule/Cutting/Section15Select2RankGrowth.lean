@@ -101,7 +101,7 @@ theorem recollisionNumber_add_one_le (p : M.Section15BondPath orientation A)
   let project : M.AtomIn T → M.BondComponent S := fun v =>
     if hv : v.1 ∈ S then M.atomBondComponent S ⟨v.1, hv⟩ else root
   have project_old (v : M.AtomIn S) : project ⟨v.1, subset v.2⟩ =
-      M.atomBondComponent S v := by simp only [project, dif_pos v.2]
+      M.atomBondComponent S v := by simp only [project, dite_eq_left v.2]
   have project_path : ∀ i, project ⟨p.vertex i, inside i⟩ = root := by
     intro i
     by_cases initial : i.val = 0
@@ -118,7 +118,7 @@ theorem recollisionNumber_add_one_le (p : M.Section15BondPath orientation A)
           Finset.mem_image.mpr ⟨i,
             Finset.mem_filter.mpr ⟨Finset.mem_univ _, by omega⟩, rfl⟩
         have notOld : p.vertex i ∉ S := fun old => Finset.disjoint_left.mp clean internal old
-        simp only [project, dif_neg notOld]
+        simp only [project, dite_eq_right notOld]
   have mappedAdjacent : ∀ x y : M.AtomIn T, graph.Adjacent x y → project x = project y := by
     rintro x y ⟨e, he⟩
     cases e with

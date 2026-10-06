@@ -270,7 +270,7 @@ theorem classRootReader_owned (earlier : EarlierClass tree terminal → PhasePoi
     then constantOwned tree terminal d roots ⟨edgeClass.val, h⟩
     else copies tree terminal d earlier ⟨edgeClass.val, h⟩) :
       BondAt tree terminal edgeClass.val → PhasePoint d) bond = _
-  rw [dif_pos edgeClass.property]
+  rw [dite_eq_left edgeClass.property]
   rfl
 
 theorem classRootReader_nonowned (earlier : EarlierClass tree terminal → PhasePoint d)
@@ -282,7 +282,7 @@ theorem classRootReader_nonowned (earlier : EarlierClass tree terminal → Phase
     then constantOwned tree terminal d roots ⟨edgeClass.val, h⟩
     else copies tree terminal d earlier ⟨edgeClass.val, h⟩) :
       BondAt tree terminal edgeClass.val → PhasePoint d) bond = _
-  rw [dif_neg edgeClass.property]
+  rw [dite_eq_right edgeClass.property]
   rfl
 
 /-- Local one-root-per-owner normalization, proved after independent definition. -/

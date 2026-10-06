@@ -57,12 +57,12 @@ theorem alexanderScatteringCompletion_eqOn
   change (if t ≤ right then
     (if t ≤ left then configurationFreeTransport (t - left) (Γ left) else Γ t)
     else configurationFreeTransport (t - right) (Γ right)) = Γ t
-  rw [if_pos ht.2]
+  rw [ite_eq_left ht.2]
   by_cases before : t ≤ left
   · have same : t = left := le_antisymm before ht.1
     subst t
-    simp only [le_refl, if_true, sub_self, free_at_zero]
-  · exact if_neg before
+    simp only [le_refl, ite_true, sub_self, free_at_zero]
+  · exact ite_eq_right before
 
 /-- The complete past is the actual un-reversed free shear of the left
 endpoint state, including the endpoint itself. -/
@@ -72,7 +72,7 @@ theorem alexanderScatteringCompletion_past
     alexanderScatteringCompletion Γ left right t =
       configurationFreeTransport (t - left) (Γ left) := by
   simp only [alexanderScatteringCompletion, originalRealPathGlue,
-    if_pos (before.trans order), if_pos before]
+    ite_eq_left (before.trans order), ite_eq_left before]
 
 /-- The complete future is the actual free shear of the right endpoint
 state, with equality at the join proved rather than discarded. -/
@@ -84,7 +84,7 @@ theorem alexanderScatteringCompletion_future
   rcases eq_or_lt_of_le after with rfl | later
   · simpa only [sub_self, free_at_zero] using
       alexanderScatteringCompletion_eqOn Γ left right ⟨order, le_rfl⟩
-  · exact if_neg (not_le.mpr later)
+  · exact ite_eq_right (not_le.mpr later)
 
 /-- Geometric tails at two interior noncollisional endpoints construct
 ALL whole-real original laws for the literal displayed completion. Neither
@@ -123,7 +123,7 @@ theorem OriginalHardSphereTrajectoryOnOpenInterval.original_scatteringCompletion
   have futureValue :
       originalRealPathGlue (fun s => configurationFreeTransport (s - left) (Γ left))
         Γ left right = configurationFreeTransport (right - right) (Γ right) := by
-    simp only [originalRealPathGlue, if_neg (not_le.mpr order), sub_self, free_at_zero]
+    simp only [originalRealPathGlue, ite_eq_right (not_le.mpr order), sub_self, free_at_zero]
   have completed := originalOnOpenInterval_glue_of_overlap first futureOriginal
     firstCut futureCut
     (first.eqOn_inter_of_eq_at futureOriginal positive firstCut futureCut futureValue)

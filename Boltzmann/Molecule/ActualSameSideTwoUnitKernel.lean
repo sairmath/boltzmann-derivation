@@ -112,10 +112,10 @@ theorem sameSideStepKernel_unit_bound
       (Definition73AllEdgeRealAssociatedVariables d (B)) := fun selected => match selected with
     | .bottom => (retainedFixedBottomKernel schedule pB epsilon).comap
         (fun fixed (edge : FixedBottomEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
     | .top => (retainedFixedTopKernel schedule (bwf).linePathWellFormed pB epsilon).comap
         (fun fixed (edge : FixedTopEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
   let native := nativeAt side
   letI : IsSFiniteKernel native := by
     cases hside : side with

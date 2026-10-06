@@ -46,9 +46,9 @@ private theorem marked_bond_iff (marks : Finset M.Edge)
     (M.withFixedEndMarks marks).edgeForm edge = .bond ↔
       M.edgeForm edge = .bond := by
   by_cases member : edge ∈ marks
-  · simp only [RawIncidence.withFixedEndMarks, if_pos member, free edge member,
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_left member, free edge member,
       reduceCtorEq]
-  · simp only [RawIncidence.withFixedEndMarks, if_neg member]
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_right member]
 
 private theorem marked_parent_eq (marks : Finset M.Edge)
     (free : ∀ edge ∈ marks, M.edgeForm edge = .nonemptyEnd .free) :
@@ -126,12 +126,12 @@ theorem bottomSeed_eq (marks : Finset M.Edge)
     by_cases member : M.IsBottomEnd edge
     · have markedMember : (M.withFixedEndMarks marks).IsBottomEnd edge :=
         (M.withFixedEndMarks_isBottomEnd_iff marks free edge).mpr member
-      simpa only [definition73BottomSeed, dif_pos member, dif_pos markedMember] using
+      simpa only [definition73BottomSeed, dite_eq_left member, dite_eq_left markedMember] using
         (show bottomPhaseChart marks free d bottom ⟨edge, markedMember⟩ =
           bottom ⟨edge, member⟩ from rfl)
     · have markedNotMember : ¬ (M.withFixedEndMarks marks).IsBottomEnd edge :=
         fun h => member ((M.withFixedEndMarks_isBottomEnd_iff marks free edge).mp h)
-      simp only [definition73BottomSeed, dif_neg member, dif_neg markedNotMember]
+      simp only [definition73BottomSeed, dite_eq_right member, dite_eq_right markedNotMember]
   · rfl
 
 /-- An actual atom transition reads and writes the same edges and signed

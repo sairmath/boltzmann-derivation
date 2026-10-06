@@ -146,11 +146,11 @@ theorem volume_definition73IncomingGrazingDiscriminant_zero
     apply Filter.Eventually.of_forall
     intro firstVelocity
     change (volume : Measure (Velocity d)) {secondVelocity | firstVelocity = secondVelocity} = 0
-    simpa only [Set.setOf_eq_eq_singleton'] using
+    simpa only [Set.ofPred_eq_eq_singleton'] using
       (measure_singleton firstVelocity : (volume : Measure (Velocity d)) {firstVelocity} = 0)
   have differentAE : ∀ᵐ velocities : Velocity d × Velocity d,
       velocities.1 ≠ velocities.2 := by
-    simpa only [Set.mem_setOf_eq] using measure_eq_zero_iff_ae_notMem.mp diagonalNull
+    simpa only [Set.mem_ofPred_eq] using measure_eq_zero_iff_ae_notMem.mp diagonalNull
   have productNull :
       ((volume : Measure (Velocity d × Velocity d)).prod
         (volume : Measure (Position d × Position d))) bad = 0 := by

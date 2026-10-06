@@ -48,12 +48,12 @@ theorem measurable_pastClockReplace (index : Fin count) (replacement : ℝ) :
     Measurable (pastClockReplace (d := d) (M := M) index replacement) := by
   unfold pastClockReplace
   apply Measurable.prodMk measurable_fst
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro position
   by_cases same : position = index
-  · simp only [if_pos same]
+  · simp only [ite_eq_left same]
     fun_prop
-  · simp only [if_neg same]
+  · simp only [ite_eq_right same]
     fun_prop
 
 /-- The replacement real parameter is itself jointly measurable with the
@@ -63,12 +63,12 @@ theorem measurable_pastClockReplace_joint (index : Fin count) :
       pastClockReplace index point.1 point.2) := by
   unfold pastClockReplace
   apply Measurable.prodMk (measurable_fst.comp measurable_snd)
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro position
   by_cases same : position = index
-  · simp only [if_pos same]
+  · simp only [ite_eq_left same]
     fun_prop
-  · simp only [if_neg same]
+  · simp only [ite_eq_right same]
     fun_prop
 
 theorem pastClockReplace_bottom (index : Fin count) (replacement : ℝ)
@@ -91,7 +91,7 @@ theorem pastClockReplace_clock (index : Fin count) (replacement : ℝ)
 theorem pastClockReplace_output_of_ne (index position : Fin count) (replacement : ℝ)
     (history : Definition73GrowingHistoryPrefix d M count) (different : position ≠ index) :
     (pastClockReplace index replacement history).2 position = history.2 position := by
-  simp only [pastClockReplace, if_neg different]
+  simp only [pastClockReplace, ite_eq_right different]
 
 /-- In the suffix's later carrier, the literal castLE of a past index
 cannot alter any actual future entry, even its stored real event time. -/
@@ -126,7 +126,7 @@ theorem pastClockReplace_append (index : Fin count) (replacement : ℝ)
   · funext position
     refine Fin.lastCases ?_ (fun earlier => ?_) position
     · simp only [pastClockReplace, definition73GrowingHistoryAppend, Fin.snoc_last,
-        if_neg (Fin.castSucc_ne_last index).symm]
+        ite_eq_right (Fin.castSucc_ne_last index).symm]
     · simp only [pastClockReplace, definition73GrowingHistoryAppend, Fin.snoc_castSucc,
         Fin.castSucc_inj]
 
@@ -145,7 +145,7 @@ theorem pastClockReplace_append_last (replacement : ℝ)
     refine Fin.lastCases ?_ (fun earlier => ?_) position
     · simp [pastClockReplace, definition73GrowingHistoryAppend]
     · simp only [pastClockReplace, definition73GrowingHistoryAppend, Fin.snoc_castSucc,
-        if_neg (Fin.castSucc_ne_last earlier)]
+        ite_eq_right (Fin.castSucc_ne_last earlier)]
 
 variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)
   (presentations : M.Definition73AtomBranchPresentationFamily)

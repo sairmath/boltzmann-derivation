@@ -165,10 +165,10 @@ theorem normalStepKernel_original_clock_cap_unit_bound
       (Definition73AllEdgeRealAssociatedVariables d (B)) := fun selected => match selected with
     | .bottom => (retainedFixedBottomKernel schedule pB epsilon).comap
         (fun fixed (edge : FixedBottomEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
     | .top => (retainedFixedTopKernel schedule (bwf).linePathWellFormed pB epsilon).comap
         (fun fixed (edge : FixedTopEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
   let native := nativeAt side
   letI : IsSFiniteKernel native := by
     cases hside : side with
@@ -189,7 +189,7 @@ theorem normalStepKernel_original_clock_cap_unit_bound
         measurable_snd
     · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
         source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun edge => measurableSet_le
         (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
   let R := fun child : Definition73AllEdgeRealAssociatedVariables d (B) =>

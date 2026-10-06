@@ -174,7 +174,7 @@ theorem actual_leaf_free_refinement_inputs_of_source_forests
         definition73RealAssociatedTimeDomain source.molecule.data.layers input.tau := by
       by_contra outside
       have zero : input.originalPlusQ originalState = 0 := by
-        simp only [QualifiedSourceInput.originalPlusQ, if_neg outside, mul_zero]
+        simp only [QualifiedSourceInput.originalPlusQ, ite_eq_right outside, mul_zero]
       exact inSupport.1 zero
     have domain := trace.stateTransport_mem_realTimeDomain input.tau
       (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full originalState)

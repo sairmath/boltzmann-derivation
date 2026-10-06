@@ -61,9 +61,9 @@ theorem section14_bolNorm_zero_supported_ball_le {d : ℕ}
     change maxwellianWeight 0 phase.1 * f phase.1 ≤ _
     rw [maxwellianWeight, zero_mul, Real.exp_zero, ENNReal.ofReal_one, one_mul]
     by_cases inside : index ∈ active
-    · rw [if_pos inside]
+    · rw [ite_eq_left inside]
       exact pointwise phase.1
-    · rw [if_neg inside]
+    · rw [ite_eq_right inside]
       have outside : radius < ‖phase.1.1 - latticePosition center‖ := by
         by_contra! near
         apply inside

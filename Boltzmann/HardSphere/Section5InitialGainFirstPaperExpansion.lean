@@ -164,9 +164,9 @@ private theorem choice_expand (parameters : Proposition325Parameters) (Q : Finse
       (fun previous => |(actualInitialCoherentCumulant hd parameters.epsilon_positive f0 finite).coherent.value
         (marked parameters Q choice).previousLabels previous|) (fun _ => abs_nonneg _)
       family (fun forest => (each forest).2) (fun forest previous => ((each forest).1 previous).1) bounded
-    simpa only [choiceForestRow, dif_pos supported, family] using comparison
+    simpa only [choiceForestRow, dite_eq_left supported, family] using comparison
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [choiceForestRow, dif_neg supported, le_refl])
+      simp only [choiceForestRow, dite_eq_right supported, le_refl])
 
 /-- The genuine actual first raw cumulant enters its complete corrected
 forest PAPER expansion. The initial estimate is proved from the spatial
@@ -206,16 +206,16 @@ theorem exists_pos_ae_actualFirstRawCumulant_le_forestPaperSum_fixedScales
   by_cases supported : (marked parameters Q choice).molecule.1.data.IsFull ∧
       (marked parameters Q choice).molecule.1.data.incidence.linkCount = 0
   · have comparison := comparisons choice
-    rw [dif_pos supported] at comparison
+    rw [dite_eq_left supported] at comparison
     change (if (marked parameters Q choice).molecule.1.data.IsFull ∧
         (marked parameters Q choice).molecule.1.data.incidence.linkCount = 0 then
       (if full : (marked parameters Q choice).molecule.1.data.IsFull then _ else 0) else 0) ≤ _
-    rw [if_pos supported, dif_pos supported.1]
+    rw [ite_eq_left supported, dite_eq_left supported.1]
     exact comparison
   · change (if (marked parameters Q choice).molecule.1.data.IsFull ∧
         (marked parameters Q choice).molecule.1.data.incidence.linkCount = 0 then _ else 0) ≤ _
-    rw [if_neg supported]
-    simp only [choiceForestRow, dif_neg supported, le_refl]
+    rw [ite_eq_right supported]
+    simp only [choiceForestRow, dite_eq_right supported, le_refl]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainFirstPaperExpansion

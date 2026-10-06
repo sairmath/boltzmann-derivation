@@ -75,11 +75,11 @@ theorem measurableSet_originalOvSegmentTimeCell
   change MeasurableSet {point | ∃ edge ∈ segment.1,
     (∀ atom, M.EdgeAtAtomOnSide atom .top edge → times point atom < (query point : ℝ)) ∧
     (∀ atom, M.EdgeAtAtomOnSide atom .bottom edge → (query point : ℝ) ≤ times point atom)}
-  simp only [Set.setOf_exists]
+  simp only [Set.ofPred_exists]
   apply MeasurableSet.iUnion
   intro edge
   by_cases member : edge ∈ segment.1
-  · simp only [member, true_and, Set.setOf_and, Set.setOf_forall]
+  · simp only [member, true_and, Set.ofPred_and, Set.ofPred_forall]
     apply MeasurableSet.inter
     · apply MeasurableSet.iInter
       intro atom
@@ -91,7 +91,7 @@ theorem measurableSet_originalOvSegmentTimeCell
       apply MeasurableSet.iInter
       intro _incidence
       exact measurableSet_le queryMeasurable.coe_nnreal_real ((measurable_pi_apply atom).comp timesMeasurable)
-  · simp only [member, false_and, Set.setOf_false]
+  · simp only [member, false_and, Set.ofPred_false]
     exact MeasurableSet.empty
 
 end

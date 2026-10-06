@@ -117,9 +117,9 @@ private theorem slotEdge_of_slotPort {M : RawIncidence} {atom : M.Atom}
     (if side = .bottom then presentation.bottomEdgeAtSlot slot
       else presentation.topEdgeAtSlot slot) = M.portEdge port := by
   by_cases onBottom : side = .bottom
-  · rw [if_pos onBottom] at anchor ⊢
+  · rw [ite_eq_left onBottom] at anchor ⊢
     exact congrArg M.portEdge anchor
-  · rw [if_neg onBottom] at anchor ⊢
+  · rw [ite_eq_right onBottom] at anchor ⊢
     exact congrArg M.portEdge anchor
 
 private theorem oriented_pair_integrable_norm_bound

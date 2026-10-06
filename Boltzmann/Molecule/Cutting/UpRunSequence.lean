@@ -67,9 +67,9 @@ theorem Equiv.portForm_eq {C D : M.CutComponent} (h : C.Equiv D) {p : M.Port}
   unfold portForm
   by_cases hdead : C.dead (M.portEdge p)
   · have hdead' := (h.dead_iff p hp).mp hdead
-    simp only [hdead, hdead', if_true]
+    simp only [hdead, hdead', ite_true]
   · have hdead' : ¬ D.dead (M.portEdge p) := fun h' => hdead ((h.dead_iff p hp).mpr h')
-    simp only [hdead, hdead', if_false]
+    simp only [hdead, hdead', ite_false]
     exact if_congr hcont rfl rfl
 
 theorem Equiv.nonFixedPortsAt_eq {C D : M.CutComponent} (h : C.Equiv D) {a : M.Atom}

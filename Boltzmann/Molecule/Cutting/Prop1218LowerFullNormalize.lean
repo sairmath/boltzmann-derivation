@@ -91,7 +91,7 @@ theorem p1218_lower_full_normalize_exists
       · exact Or.inr (Or.inr pair)
   · change ((S, {n}) :: N.steps).countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 1
     change N.steps.countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0 at nFour
-    simp only [List.countP_cons, shape, decide_true, if_true, nFour]
+    simp only [List.countP_cons, shape, decide_true, ite_true, nFour]
   · intro sa entry
     change sa ∈ (S, {n}) :: N.steps at entry
     rcases List.mem_cons.mp entry with rfl | entry

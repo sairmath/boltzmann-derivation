@@ -71,11 +71,11 @@ theorem exists_prefix_with_definition73PhasePath_reader_of_atoms_eq_append
             · cases rest <;> rfl
             · intro d phases times query before
               by_cases headBefore : query ≤ times start
-              · simp only [definition73PhasePath, if_pos headBefore]
+              · simp only [definition73PhasePath, ite_eq_left headBefore]
               · have parentMem : parent ∈ after := by
                   rw [← List.nil_append after, ← tailSplit]
                   exact rest.current_mem_atoms
-                simp only [definition73PhasePath, if_neg headBefore]
+                simp only [definition73PhasePath, ite_eq_right headBefore]
                 exact rest.definition73PhasePath_of_le phases times
                   (before parent parentMem)
           · obtain ⟨upper, initial, atomReader, edgeReader, pathReader⟩ :=
@@ -86,8 +86,8 @@ theorem exists_prefix_with_definition73PhasePath_reader_of_atoms_eq_append
                 congrArg (List.cons incoming) edgeReader
             · intro d phases times query before
               by_cases headBefore : query ≤ times start
-              · simp only [definition73PhasePath, if_pos headBefore]
-              · simp only [definition73PhasePath, if_neg headBefore]
+              · simp only [definition73PhasePath, ite_eq_left headBefore]
+              · simp only [definition73PhasePath, ite_eq_right headBefore]
                 exact pathReader phases times query before
 
 /-- With literal strict-past and weak-future event inequalities, an actual
@@ -113,12 +113,12 @@ theorem exists_prefix_with_definition73PhasePath_freeContinuation_of_atoms_eq_ap
   refine ⟨upper, initial, atomReader, edgeReader, ?_⟩
   intro d phases times terminal query retained omitted
   by_cases before : query ≤ terminal
-  · rw [if_pos before]
+  · rw [ite_eq_left before]
     symm
     apply pathReader
     intro atom member
     exact before.trans (omitted atom member)
-  · rw [if_neg before, pathReader phases times terminal omitted]
+  · rw [ite_eq_right before, pathReader phases times terminal omitted]
     have atTerminal := initial.definition73PhasePath_of_gt_all_atoms phases times terminal
       (by simpa only [atomReader] using retained)
     have atQuery := initial.definition73PhasePath_of_gt_all_atoms phases times query

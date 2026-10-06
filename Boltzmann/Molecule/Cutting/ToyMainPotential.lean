@@ -127,10 +127,10 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
   | choosePlus hkind => cases hkind
   | choosePlusAny hkind => cases hkind
   | @upperSingle n _ hn hnot =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false, sub_zero]
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false, sub_zero]
       rw [eraseE (outside hn.1)]
       by_cases hex : ∃ m ∈ st.up.remaining ∩ D, M.BondAdjacent n m
-      · rw [if_pos hex]
+      · rw [ite_eq_left hex]
         obtain ⟨m, hm, hadj⟩ := hex
         have h4 : M.degreeIn st.up.remaining m = 4 := by
           rcases hdeg m hm with h3 | h4
@@ -140,7 +140,7 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
           Finset.inter_subset_left (Finset.mem_inter.mp (hf hn.1)).1
           (fun hmem => outside hn.1 (Finset.mem_inter.mp hmem).2) hm h4 hadj
           (fun q hq hnq => unique hn.1 q hq m hm hnq hadj)
-      · rw [if_neg hex, add_zero]
+      · rw [ite_eq_right hex, add_zero]
         apply M.toyLowerPotential_congr_state Finset.inter_subset_left
         · intro q hq
           exact Finset.mem_erase.mpr
@@ -151,7 +151,7 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
               ⟨fun heq => outside hn.1 (heq ▸ (Finset.mem_inter.mp hq).2), (Finset.mem_inter.mp hq).1⟩
           · exact fun hadj => hex ⟨q, hq, hadj⟩
   | upperPair hs hn hm hadj h3 _ =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false,
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false,
         add_zero, sub_zero]
       rw [pairE (outside hn.1)]
       exact (hproper (by simp [hs])).lowerPotential_cross_pair hpath hacyclic hC h104
@@ -159,7 +159,7 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
         (fun hmem => outside hn.1 (Finset.mem_inter.mp hmem).2) hm h3
         (fun q hq hnq => unique hn.1 q hq _ hm hnq hadj)
   | upperSplitPair hs hn hm hadj h3 _ =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false,
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false,
         add_zero, sub_zero]
       rw [pairE (outside hn.1)]
       exact (hproper (by simp [hs])).lowerPotential_cross_pair hpath hacyclic hC h104
@@ -168,7 +168,7 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
         (fun q hq hnq => unique hn.1 q hq _ hm hnq hadj)
   | @greedy action _ hop =>
       simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy,
-        if_false, if_true, add_zero]
+        ite_false, ite_true, add_zero]
       have heq : (st.up.remaining \ action.atoms) ∩ D =
           (st.up.remaining ∩ D) \ action.atoms := by
         ext q
@@ -178,7 +178,7 @@ theorem ToyMainStep.lowerPotential_modelI {M : RawIncidence}
       exact hop.inter.lowerPotential_drop_one hpath hacyclic hC h104 hnear
         Finset.inter_subset_left hforestS
   | @finalLowerSingle n _ _ _ hp hn h3 =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false,
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false,
         add_zero, sub_zero]
       have heq : st.up.remaining.erase n ∩ D = (st.up.remaining ∩ D).erase n := by
         ext q

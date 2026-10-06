@@ -38,10 +38,10 @@ theorem toyRefinementPiece_piece_form (M : RawIncidence)
         else .nonemptyEnd .fixed := by
   let F := M.toyRefinementPiece S A
   by_cases hR : F.SegmentIntact (M.toyRefinementAtoms A R) (F.portEdge p)
-  · rw [if_pos hR]
+  · rw [ite_eq_left hR]
     by_cases hCi : F.SegmentIntact (M.toyRefinementAtoms A C) (F.portEdge p)
-    · rw [if_pos hCi, F.piecePortForm_of_inside hR hCi]
-    · rw [if_neg hCi]
+    · rw [ite_eq_left hCi, F.piecePortForm_of_inside hR hCi]
+    · rw [ite_eq_right hCi]
       apply F.piecePortForm_eq_free hR hCi
       rintro ⟨n, hn, _, hsee⟩
       have hseeM := (M.toyRefinementPiece_seesAtom hC S A p n).mp hsee
@@ -53,7 +53,7 @@ theorem toyRefinementPiece_piece_form (M : RawIncidence)
           M.portEdge (M.toyFreePortEquiv A p).1 := M.toyFreePiece_portEdge A p
       rw [he]
       exact Finset.inter_subset_left.trans hi
-  · rw [if_neg hR, F.piecePortForm_of_broken hR,
+  · rw [ite_eq_right hR, F.piecePortForm_of_broken hR,
       F.portForm_of_broken_cAtom hR (M.toyRefinementPiece_isCMolecule hC S A _)]
 
 /-- **Nested free-cut composition, pointwise.** The macro is first cut as
@@ -122,6 +122,6 @@ theorem toyRefinementPiece_nested_form (M : RawIncidence)
       M.toyRefinement_original_piece_form hpath hC hpA,
       M.toyRefinement_original_piece_form hpath hC hp]
     dsimp only [q] at hAi hCi hRiff
-    rw [propext hRiff, if_neg hAi, if_neg hCi]
+    rw [propext hRiff, ite_eq_right hAi, ite_eq_right hCi]
 
 end Boltzmann.Molecule.RawIncidence

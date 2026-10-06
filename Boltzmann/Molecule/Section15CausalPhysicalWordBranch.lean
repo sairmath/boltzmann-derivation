@@ -95,7 +95,7 @@ theorem measurableSet_section15CausalPhysicalWordBranch_source_joint
   let State := (ℝ × ℝ) × Configuration d M.lineCount
   have chartMeasurable : Measurable (fun state : State =>
       definition73PhysicalLineClockMeasurableEquiv labels state.1.1 state.2) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro line
     have particle : Measurable (fun state : State => state.2 (labels line)) :=
       (measurable_pi_apply (labels line)).comp measurable_snd
@@ -110,8 +110,8 @@ theorem measurableSet_section15CausalPhysicalWordBranch_source_joint
     measurable_fst.prodMk chartMeasurable
   have pulled := (measurableSet_section15CausalWordGate_joint
     (M := M) (d := d) he reading Lambda Gamma word past).preimage coordinatesMeasurable
-  simpa only [section15CausalPhysicalWordBranch_source, Set.mem_setOf_eq,
-    Set.preimage_setOf_eq] using pulled
+  simpa only [section15CausalPhysicalWordBranch_source, Set.mem_ofPred_eq,
+    Set.preimage_ofPred_eq] using pulled
 
 /-- Both original maps and both exact restricted domains are measurable. -/
 theorem section15CausalPhysicalWordBranch_measurableData

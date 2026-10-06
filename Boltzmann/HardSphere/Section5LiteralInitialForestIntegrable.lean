@@ -59,7 +59,7 @@ theorem initialForestInput_integrable {d : ℕ} {H0 : Finset ℕ}
   have edgesNonnegative (phases : LabelConfiguration d H0) : 0 ≤ edges phases :=
     Finset.prod_nonneg (fun edge _ => (initialLinkDistanceFactor_pos (boundary edge) positive).le)
   have edgesBound (phases : LabelConfiguration d H0) : edges phases ≤ 1 := by
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro edge _
       exact (initialLinkDistanceFactor_pos (boundary edge) positive).le
     · intro edge _

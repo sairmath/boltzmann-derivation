@@ -163,7 +163,7 @@ theorem AllODeletion.layerCut_twoTargets_trajectoryConjugate
   · exact closed query bounded particle
   · have nativeTail := congrFun (congrFun nativeFree query) particle
     have localTail := congrFun (congrFun localFree query) (particles particle)
-    simp only [historyFreeContinuation, dif_neg bounded, restrictTrajectory] at nativeTail localTail
+    simp only [historyFreeContinuation, dite_eq_right bounded, restrictTrajectory] at nativeTail localTail
     exact nativeTail.trans
       ((congrArg (Kinetic.freeTransport ((query : ℝ) - (tau.1 : ℝ)))
         (closed tau.1 le_rfl particle)).trans localTail.symm)

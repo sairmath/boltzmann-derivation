@@ -53,7 +53,7 @@ theorem measurable_copiedTop (full : source.IsFull) {d : ℕ} :
         (ReviewerP814MixedTwoNativeInsertion.full_original_fixed source full d)).comp
         (((measurable_definition73RestrictStarPhase d (Free)).comp measurable_fst).prodMk
           measurable_snd))
-  exact measurable_pi_lambda _ fun edge => (measurable_pi_apply _).comp hp
+  exact Measurable.of_eval fun edge => (measurable_pi_apply _).comp hp
 
 /-- Joint measurability of the literal retained-TOP decoder with the
 actual copied tuple and genuine reverse-C output. -/
@@ -96,7 +96,7 @@ theorem measurable_nativeState
   let top := fun pair : X => (topSplit fixedPath).symm
     (fixed pair, fun _ : ComplementTopLine fixedPath => partner pair)
   have htop : Measurable top := (topSplit fixedPath).symm.measurable.comp
-    (hfixed.prodMk (measurable_pi_lambda _ fun _ => hpartner))
+    (hfixed.prodMk (Measurable.of_eval fun _ => hpartner))
   have hlines : Measurable (fun pair : X =>
       Function.update (Function.update (top pair) owners.1 (output pair).1)
         owners.2 (output pair).2) := by fun_prop

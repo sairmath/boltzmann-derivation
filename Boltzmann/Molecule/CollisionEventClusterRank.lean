@@ -121,7 +121,7 @@ private theorem lineBondTag_eq_atom
   classical
   have nonempty : (M.atomsOnLine line).Nonempty :=
     ⟨atom, (M.mem_atomsOnLine line atom).mpr onLine⟩
-  rw [lineBondTag, dif_pos nonempty]
+  rw [lineBondTag, dite_eq_left nonempty]
   congr 1
   exact M.atomBond_componentOf_eq_of_atomsOnLine path line
     ((M.mem_atomsOnLine line _).mp (Classical.choose_spec nonempty)) onLine
@@ -132,7 +132,7 @@ private theorem lineBondTag_eq_atomless
     M.lineBondTag orientation line.1 = Sum.inr line := by
   classical
   have empty : M.atomsOnLine line.1 = ∅ := (M.mem_atomlessLines _).mp line.2
-  rw [lineBondTag, dif_neg (Finset.not_nonempty_iff_eq_empty.mpr empty)]
+  rw [lineBondTag, dite_eq_right (Finset.not_nonempty_iff_eq_empty.mpr empty)]
 
 private theorem lineBondTag_eq_of_adjacent
     (path : M.LinePathWellFormed) (bottom : M.AtomsHaveTwoBottomPorts)

@@ -291,7 +291,7 @@ theorem emptyBoxEvent_indicator_eq_prod {d : ℕ} {M : RawIncidence} (center : M
     refine Finset.prod_eq_one fun edge _ => ?_
     rw [Set.indicator_of_mem ((member edge).mpr (inside edge)), Pi.one_apply]
   · rw [Set.indicator_of_notMem inside]
-    simp only [emptyBoxEvent, Set.mem_setOf_eq, not_forall] at inside
+    simp only [emptyBoxEvent, Set.mem_ofPred_eq, not_forall] at inside
     obtain ⟨edge, outside⟩ := inside
     symm
     exact Finset.prod_eq_zero (Finset.mem_univ edge)
@@ -359,7 +359,7 @@ theorem normalized_free_link_integral_le (data : MoleculeData) (wf : data.WellFo
             (Metric.closedBall (0 : Velocity d) (|Real.log epsilon| ^ Cv))) := by
     intro edge
     by_cases linked : edge ∈ links.image g
-    · rw [if_pos linked]
+    · rw [ite_eq_left linked]
       obtain ⟨i, member, same⟩ := Finset.mem_image.mp linked
       have inFiber : i ∈ links.filter (fun i => g i = edge) :=
         Finset.mem_filter.mpr ⟨member, same⟩
@@ -372,10 +372,10 @@ theorem normalized_free_link_integral_le (data : MoleculeData) (wf : data.WellFo
               ENNReal.ofReal (linkMajorant d epsilon (dist z.1 (y i))) := by
             refine lintegral_mono fun z => mul_le_mul' le_rfl ?_
             rw [← Finset.mul_prod_erase _ _ inFiber]
-            refine mul_le_of_le_one_right' (Finset.prod_le_one' fun j _ => ?_)
+            refine mul_le_of_le_one_right' (Finset.prod_le_one fun j _ => ?_)
             exact ENNReal.ofReal_le_one.mpr (linkMajorant_le_one positive epsilonOne _)
         _ ≤ _ := empty_end_link_integral_le d hd positive epsilonOne (center edge) (y i) rXOne _
-    · rw [if_neg linked, one_mul]
+    · rw [ite_eq_right linked, one_mul]
       have emptyFiber : links.filter (fun i => g i = edge) = ∅ := by
         apply Finset.eq_empty_of_forall_notMem
         intro i inFiber
@@ -420,7 +420,7 @@ theorem normalized_free_link_integral_le (data : MoleculeData) (wf : data.WellFo
             (volume : Measure (Velocity d))
               (Metric.closedBall (0 : Velocity d) (|Real.log epsilon| ^ Cv))) ^
             data.incidence.edgeCount) :=
-        mul_le_mul' le_rfl ((Finset.prod_le_prod' fun edge _ => endBound edge).trans
+        mul_le_mul' le_rfl ((Finset.prod_le_prod fun edge _ => endBound edge).trans
           productEq.le)
     _ = (ENNReal.ofReal (epsilon ^ (-((d : ℝ) - 1))) *
           ((volume : Measure (Position d))

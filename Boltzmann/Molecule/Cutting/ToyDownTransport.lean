@@ -84,7 +84,7 @@ theorem toyReverse_portForm (M : RawIncidence) (hC : M.IsCMolecule)
   unfold portForm
   rw [M.toyReverse_segmentIntact]
   change (if _ then _ else if M.atomKind (M.portAtom p) = AtomKind.C then _ else _) = _
-  simp only [hC (M.portAtom p), if_true]
+  simp only [hC (M.portAtom p), ite_true]
 
 theorem toyReverse_degreeIn (M : RawIncidence) (hC : M.IsCMolecule)
     (S : Finset M.Atom) (a : M.Atom) :

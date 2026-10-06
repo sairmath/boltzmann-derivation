@@ -724,9 +724,9 @@ private theorem equation579SelectedRankOnH0_decreases
   intro edge
   unfold equation579SelectedRankOnH0
     equation579SelectedParentOnH0 equation579SelectedChildOnH0
-  simp only [dif_neg
+  simp only [dite_eq_right
     ((equation579SelectedRankedForestCertificate H1 F).edgeParent edge).2.2,
-    dif_neg
+    dite_eq_right
       ((equation579SelectedRankedForestCertificate H1 F).edgeChild edge).2.2]
   exact (equation579SelectedRankedForestCertificate H1 F).rank_decreases edge
 

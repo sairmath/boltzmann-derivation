@@ -87,9 +87,9 @@ theorem ae_actualConstructedFirstErrorFamily_zero
       (two n active.1 active.2) hd parameters.epsilon_positive parameters.tau
       parameters.Lambda (n - 1) f0 (actualLayerResidualFamily parameters hd two f0 (n - 1))
       active.1 capPositive capNext finite
-    simpa only [actualConstructedFirstErrorFamily, dif_pos active] using result
+    simpa only [actualConstructedFirstErrorFamily, dite_eq_left active] using result
   · filter_upwards [] with head
-    simp only [actualConstructedFirstErrorFamily, dif_neg active]
+    simp only [actualConstructedFirstErrorFamily, dite_eq_right active]
 
 end
 end Boltzmann.Estimates.Section6ActualFirstErrorZero

@@ -78,19 +78,19 @@ theorem ToyDownRun.toyCut_outputs_shapes (M : RawIncidence)
         have hfold : ops.foldl (fun T op => T \ op.atoms) st.remaining =
             (op :: ops).foldl (fun T op => T \ op.atoms) st.remaining := by
           simp only [List.foldl_cons, hopEmpty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hopEmpty]
+        rw [toyCutMainActions, dite_eq_left hopEmpty]
         rw [result_cast_outputs M hfold (congrArg M.ToyCutMainResult hfold.symm)]
         simpa [hempty] using ih' data hdata stateMap
       · have hopNe : op.atoms ≠ ∅ := fun he => hempty (hcode.1.symm.trans he)
         have href : op.refinement = [A] := by
-          simpa only [if_neg hempty] using hcode.2
+          simpa only [ite_eq_right hempty] using hcode.2
         have hpairwise : op.refinement.Pairwise Disjoint := by simp [href]
         have hcut : op.atoms ⊆ st.remaining := by
           rw [hcode.1]
           exact toyUpStep_cut_subset step hinv
         have hlocal := M.toyCutMainAction_shapes st.remaining stateMap hpath hC hdata
           st.focus st.anchor op hcut hpairwise
-        rw [if_neg hopNe] at hlocal
+        rw [ite_eq_right hopNe] at hlocal
         have hlocal' : List.Forall₂ (fun output entry =>
             (output.incidence.PieceIsElementary Finset.univ Finset.univ ↔
               M.PieceIsElementary entry.1.remaining entry.2) ∧
@@ -111,7 +111,7 @@ theorem ToyDownRun.toyCut_outputs_shapes (M : RawIncidence)
         have hlater := ih' (data.toyCutMacroExecution hdata actualA innerCuts).2
           (data.toyCutMacroExecution_wellFormed hdata actualA innerCuts).2
           (M.toyCutStateTransition st.remaining stateMap hC hdata op.atoms)
-        rw [toyCutMainActions, dif_neg hopNe]
+        rw [toyCutMainActions, dite_eq_right hopNe]
         simpa [hempty] using List.rel_append hlocal' hlater
 
 end

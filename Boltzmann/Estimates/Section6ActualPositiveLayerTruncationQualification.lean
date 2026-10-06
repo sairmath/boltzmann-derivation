@@ -451,7 +451,7 @@ theorem actualPositiveLayerTruncation_exactRepresentative
     have ambientEq : equation587AmbientPositiveLayer (nextIndex i nextBound) piece =
         equation587AmbientPositiveLayer i (priorIndex nextBound piece bounded) := Subtype.ext rfl
     rw [ambientEq]
-    simpa only [S, appendSequence, appendPiece, appendRoots, dif_pos bounded,
+    simpa only [S, appendSequence, appendPiece, appendRoots, dite_eq_left bounded,
       equation587CurrentRootIndex, priorIndex] using (regular.pieces (priorIndex nextBound piece bounded)).2
   have lowerDescent (piece : PositiveCumulantLayerIndex (nextIndex i nextBound).1)
       (before : piece.1 < (nextIndex i nextBound).1) :
@@ -459,19 +459,19 @@ theorem actualPositiveLayerTruncation_exactRepresentative
         (S.roots (equation587PreviousRootIndex piece)) := by
     have bounded := lowerBound piece before
     have previousBound : piece.1 - 1 ≤ i.1 := (Nat.sub_le _ _).trans bounded
-    simpa only [S, appendSequence, appendPiece, appendRoots, dif_pos bounded,
-      equation587PreviousRootIndex, dif_pos previousBound, priorIndex] using
+    simpa only [S, appendSequence, appendPiece, appendRoots, dite_eq_left bounded,
+      equation587PreviousRootIndex, dite_eq_left previousBound, priorIndex] using
       regular.rootDescends (priorIndex nextBound piece bounded)
   have lowerCaps (piece : PositiveCumulantLayerIndex (nextIndex i nextBound).1)
       (before : piece.1 < (nextIndex i nextBound).1) :
       (S.roots (equation587CurrentRootIndex piece)).card ≤ parameters.A piece.1 := by
     have bounded := lowerBound piece before
-    simpa only [S, appendSequence, appendRoots, equation587CurrentRootIndex, dif_pos bounded, priorIndex] using
+    simpa only [S, appendSequence, appendRoots, equation587CurrentRootIndex, dite_eq_left bounded, priorIndex] using
       allCaps (equation587CurrentRootIndex (priorIndex nextBound piece bounded))
   have allFull : ∀ piece, (S.pieces piece).1.data.IsFull := by
     intro piece
     by_cases bounded : piece.1 ≤ i.1
-    · simpa only [S, appendSequence, appendPiece, dif_pos bounded] using
+    · simpa only [S, appendSequence, appendPiece, dite_eq_left bounded] using
         source.2 (priorIndex nextBound piece bounded)
     · have pieceEq : (S.pieces piece).1 = top :=
         appendPiece_terminal regular nextBound top M.isSingleLayerAt piece bounded
@@ -511,11 +511,11 @@ theorem actualPositiveLayerTruncation_exactRepresentative
       by_cases bottom : layer = (equation588CandidateMoleculeData S).layers.bounds.bottom
       · subst layer
         unfold InitialGainSet.Definition320ClauseDAt
-        rw [if_pos rfl]
+        rw [ite_eq_left rfl]
         exact structural_initialGain_clauseDBottom S firstGain firstSupport
           (lowerDescent (equation588FirstPositiveLayer (nextIndex i nextBound)) before)
       · unfold InitialGainSet.Definition320ClauseDAt
-        rw [if_neg bottom]
+        rw [ite_eq_right bottom]
         let next : PositiveCumulantLayerIndex (nextIndex i nextBound).1 := ⟨layer.1, layer.2⟩
         have nextLower : 1 < next.1 := by
           have bound := (Finset.mem_Icc.mp next.2).1

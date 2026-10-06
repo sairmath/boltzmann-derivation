@@ -117,7 +117,7 @@ theorem measurable_restore {d : ℕ} (old : (A).Edge) (epsilon : ℝ) :
       fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧
           target.incidence.edgeForm edge = .emptyEnd} => phase point) :=
-    measurable_pi_lambda _ fun _ => hPhase
+    Measurable.of_eval fun _ => hPhase
   have hInput : Measurable (fun point : X =>
       (point.1, fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧

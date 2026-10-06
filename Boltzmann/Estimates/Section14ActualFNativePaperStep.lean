@@ -141,7 +141,7 @@ theorem actualFNativePaperRow_measurable {parameters : Definition57Parameters} {
           boundary.wellFormed.linePathWellFormed boundary.section14CanonicalPresentations
           epsilon)).measurable
     exact measurable_const.mul
-      (measurableIntegral.comp (measurable_pi_lambda _ fun _ =>
+      (measurableIntegral.comp (Measurable.of_eval fun _ =>
         Kinetic.measurable_freeTransport _))
   · exact hg.comp (Kinetic.measurable_freeTransport _)
   · exact measurable_const
@@ -194,7 +194,7 @@ theorem nativeLayerFactors_succ {d : ℕ} (parameters : Proposition325Parameters
       actualFNativePaperStep ⟨parameters.Lambda (n + 1), parameters.Gamma⟩ (n + 1)
         (geometry.layer (n + 1) (by omega) bounded) parameters.epsilon parameters.tau
         (nativeLayerFactors parameters geometry f0 n) := by
-  rw [nativeLayerFactors, dif_pos bounded]
+  rw [nativeLayerFactors, dite_eq_left bounded]
 
 end
 end Boltzmann.Estimates.Section14ActualFNativePaperStep

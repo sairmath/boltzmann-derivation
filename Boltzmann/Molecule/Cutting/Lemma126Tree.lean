@@ -141,7 +141,7 @@ theorem lemma_12_6_tree (M : RawIncidence) (hpath : M.LinePathWellFormed)
   unfold lemma126Tree
   by_cases hgood33 : (GoodnessContext.mk epsilon (R ∩ timeCases d M epsilon n n' ⟨1, by norm_num⟩)
       links layers : GoodnessContext d M).IsGoodThirtyThreeA X
-  · rw [if_pos hgood33]
+  · rw [ite_eq_left hgood33]
     intro b
     change OperationTree.Branch (OperationTree.split 2 _ _) at b
     cases b with
@@ -153,7 +153,7 @@ theorem lemma_12_6_tree (M : RawIncidence) (hpath : M.LinePathWellFormed)
         rcases (show jv = 0 ∨ jv = 1 by omega) with rfl | rfl
         · exact hfarCase hjv
         · exact Or.inr (Or.inl hgood33)
-  · rw [if_neg hgood33]
+  · rw [ite_eq_right hgood33]
     intro b
     change OperationTree.Branch (OperationTree.split 2 _ _) at b
     cases b with

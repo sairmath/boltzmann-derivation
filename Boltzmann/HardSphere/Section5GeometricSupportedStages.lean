@@ -60,7 +60,7 @@ private theorem pieceFlow_outside
     pieceFlow sequence piece deleted labels pieceLabels hd positive tau phases (labels line) =
       phases (labels line) := by
   unfold pieceFlow injectedFlow
-  apply dif_neg
+  apply dite_eq_right
   rintro ⟨particle, equal⟩
   have lineName : equation588PieceLineToCandidateRaw sequence piece (pieceLabels.symm particle) = line :=
     labels.injective equal
@@ -212,12 +212,12 @@ theorem ae_actualSupports_replayComparison
             hd positive tau phases original
           rw [lineName] at left
           rw [left]
-          simp only [pieceLayerMap, Equiv.symm_apply_apply, dif_pos occurs]
+          simp only [pieceLayerMap, Equiv.symm_apply_apply, dite_eq_left occurs]
           have actual := history piece tau.1 le_rfl original
           simpa only [previous] using actual.symm
         · rw [pieceFlow_outside sequence piece (deleted piece) labels (pieceLabels piece)
             hd positive tau phases line occurs]
-          simp only [pieceLayerMap, Equiv.symm_apply_apply, dif_neg occurs]
+          simp only [pieceLayerMap, Equiv.symm_apply_apply, dite_eq_right occurs]
       unfold stage equation594SourcePieceAllOStage
       rw [List.ofFn_succ', List.ofFn_succ', List.concat_eq_append, List.foldl_append,
         List.concat_eq_append, List.foldl_append]

@@ -90,7 +90,7 @@ theorem section15StrongCell_measurableSet (orientation : M.BondOrientationWellFo
   have cell : M.section15StrongCell orientation d epsilon profile =
       ⋂ test, {z | M.section15StrongProfile orientation d epsilon z test = profile test} := by
     ext z
-    simp only [section15StrongCell, Set.mem_setOf_eq, Set.mem_iInter, funext_iff]
+    simp only [section15StrongCell, Set.mem_ofPred_eq, Set.mem_iInter, funext_iff]
   rw [cell]
   apply MeasurableSet.iInter
   intro test

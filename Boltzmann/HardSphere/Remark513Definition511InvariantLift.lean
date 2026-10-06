@@ -80,7 +80,7 @@ theorem definition57ExactFRemark513ExtendedPointwiseTerm_coe
     definition57ExactFRemark513ExtendedPointwiseTerm parameters ell s rawTerm
         M.1 parameter = rawTerm M parameter := by
   simp only [definition57ExactFRemark513ExtendedPointwiseTerm,
-    dif_pos M.2]
+    dite_eq_left M.2]
 
 @[simp]
 theorem definition57ExactFErrorRemark513ExtendedPointwiseTerm_coe
@@ -90,7 +90,7 @@ theorem definition57ExactFErrorRemark513ExtendedPointwiseTerm_coe
     definition57ExactFErrorRemark513ExtendedPointwiseTerm parameters ell s
         rawTerm M.1 parameter = rawTerm M parameter := by
   simp only [definition57ExactFErrorRemark513ExtendedPointwiseTerm,
-    dif_pos M.2]
+    dite_eq_left M.2]
 
 /-! ## Direct quotient lifts -/
 
@@ -182,7 +182,7 @@ theorem definition511FRemark513SubtypePointwiseAverage_eq_invariantLift
         (normalized.1.relabelByNonrootPermutationIso permutation)).symm
     _ = rawTerm normalized parameter := by
       simp only [definition57ExactFRemark513ExtendedPointwiseTerm,
-        dif_pos normalized.2]
+        dite_eq_left normalized.2]
     _ = rawTerm M parameter :=
       (invariant parameter M normalized
         (definition57ExactFRemark513NormalizationIso
@@ -226,7 +226,7 @@ theorem definition511FErrorRemark513SubtypePointwiseAverage_eq_invariantLift
         (normalized.1.relabelByNonrootPermutationIso permutation)).symm
     _ = rawTerm normalized parameter := by
       simp only [definition57ExactFErrorRemark513ExtendedPointwiseTerm,
-        dif_pos normalized.2]
+        dite_eq_left normalized.2]
     _ = rawTerm M parameter :=
       (invariant parameter M normalized
         (definition57ExactFErrorRemark513NormalizationIso

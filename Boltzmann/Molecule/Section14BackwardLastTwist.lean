@@ -104,7 +104,7 @@ private theorem reverse_step_average
       have twistedKind : (M.section14TwistAt current).atomKind (twisted.atomAt index) = .O := by
         rw [selectedTwisted]
         dsimp only [RawIncidence.section14TwistAt]
-        rw [if_pos rfl, kind]
+        rw [ite_eq_left rfl, kind]
         rfl
       rw [actualReverseLiveKernel_of_C schedule path presentations index epsilon originalKind,
         actualReverseLiveKernel_of_O twisted twistedPath twistedPresentations index epsilon twistedKind]
@@ -114,7 +114,7 @@ private theorem reverse_step_average
       have twistedKind : (M.section14TwistAt current).atomKind (twisted.atomAt index) = .C := by
         rw [selectedTwisted]
         dsimp only [RawIncidence.section14TwistAt]
-        rw [if_pos rfl, kind]
+        rw [ite_eq_left rfl, kind]
         rfl
       rw [actualReverseLiveKernel_of_O schedule path presentations index epsilon originalKind,
         actualReverseLiveKernel_of_C twisted twistedPath twistedPresentations index epsilon twistedKind]

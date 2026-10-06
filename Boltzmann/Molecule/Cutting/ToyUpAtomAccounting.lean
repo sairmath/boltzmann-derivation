@@ -57,7 +57,7 @@ theorem ToyUpRun.atom_count_conservation (M : RawIncidence) (T : Finset M.Atom)
       have hc := Finset.card_sdiff_add_card_eq_card hsub
       rw [← hdiff] at hc
       have hi := ih (hstep.upInvariant hinv)
-      simp only [toyUpCutAtomCount_cons, if_true]
+      simp only [toyUpCutAtomCount_cons, ite_true]
       omega
 
 /-- Restricting the fixed atom carrier can only decrease its count. -/
@@ -82,7 +82,7 @@ theorem toyUpCutAtomCount_le_all (M : RawIncidence) (T : Finset M.Atom)
   induction steps with
   | nil => simp
   | cons entry steps ih =>
-      simp only [toyUpCutAtomCount_cons, if_true]
+      simp only [toyUpCutAtomCount_cons, ite_true]
       split_ifs <;> omega
 
 /-- A predicate accepting every cut containing a selected atom counts all
@@ -183,7 +183,7 @@ theorem toy_cut_atom_mark_accounting (M : RawIncidence) (T S cut : Finset M.Atom
         have h2 := M.card_eq_two_of_pieceIsThirtyThree h33
         omega
       have hcard := M.card_eq_one_of_pieceIsTwo h2
-      simp only [h2, true_or, if_true, hnot33, if_false, mul_zero,
+      simp only [h2, true_or, ite_true, hnot33, ite_false, mul_zero,
         Nat.add_zero, hnot3]
       omega
     · have hnot2 := M.toy_not_two_of_three_or_four (Or.inl h3)
@@ -204,7 +204,7 @@ theorem toy_cut_atom_mark_accounting (M : RawIncidence) (T S cut : Finset M.Atom
         have h2 := M.card_eq_two_of_pieceIsThirtyThree h33
         omega
       have hcard := M.card_eq_two_of_pieceIsThirtyThree h33
-      simp only [h33, or_true, if_true, hnot2, if_false, hnot3]
+      simp only [h33, or_true, ite_true, hnot2, ite_false, hnot3]
       omega
   · have hempty := Finset.not_nonempty_iff_eq_empty.mp hne
     have hnot2 : ¬ M.PieceIsTwo S cut := by
@@ -219,7 +219,7 @@ theorem toy_cut_atom_mark_accounting (M : RawIncidence) (T S cut : Finset M.Atom
       intro h
       have := M.card_eq_two_of_pieceIsThirtyThree h
       simp [hempty] at this
-    simp only [hnot2, hnot3, hnot33, false_or, if_false, Nat.add_zero, Nat.mul_zero]
+    simp only [hnot2, hnot3, hnot33, false_or, ite_false, Nat.add_zero, Nat.mul_zero]
     simp [hempty]
 
 /-- Summing the pointwise marked/unmarked partition gives an exact aggregate
@@ -242,7 +242,7 @@ theorem toyUpCutAtomCount_mark_accounting (M : RawIncidence) (T : Finset M.Atom)
       have hlocal := M.toy_cut_atom_mark_accounting T st.remaining cut
         (hshape (st, cut) (List.mem_cons_self ..))
       have htail := ih (fun e he => hshape e (List.mem_cons_of_mem _ he))
-      simp only [toyUpCutAtomCount_cons, toyUpCount_cons, if_true]
+      simp only [toyUpCutAtomCount_cons, toyUpCount_cons, ite_true]
       omega
 
 /-- Every actual UP cut is either degree two, degree three, or `{33}` when
@@ -263,7 +263,7 @@ theorem ToyUpRun.shapes_of_no_four (M : RawIncidence)
   | @cons st st' fin cut steps hstep _ ih =>
       have hnot := (M.toyUpCount_eq_zero_iff _ _).mp hnoFour (st, cut) (List.mem_cons_self ..)
       have htail : M.toyUpCount M.PieceIsFour steps = 0 := by
-        simpa only [toyUpCount_cons, if_neg hnot, Nat.add_zero] using hnoFour
+        simpa only [toyUpCount_cons, ite_eq_right hnot, Nat.add_zero] using hnoFour
       intro entry he hnonempty
       rcases List.mem_cons.mp he with rfl | he
       · rcases M.upStep_pieceShape hpath hacyclic (M.isRegular_of_isCMolecule hC)

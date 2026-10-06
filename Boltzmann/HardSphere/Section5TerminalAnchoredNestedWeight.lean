@@ -127,7 +127,7 @@ theorem iteratedSourceWeight_terminalAnchored
         forest boundary false n (by omega)
       let factor := fA (((piece.1 - 1 : ℕ) : ℝ≥0) * tau.1)
       funext phases
-      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, if_false,
+      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, ite_false,
         Function.comp_apply]
       rw [ih (by omega)]
       change Section5GeometricMixedSourceWeight.sourceStep ((anchoredSequence sequence).pieces piece).1

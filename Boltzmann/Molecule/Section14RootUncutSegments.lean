@@ -29,7 +29,7 @@ private theorem unchanged_port_edge_eq {p q : M.Port}
   apply congrArg (edgeNaming root)
   have other : ¬ SplitAt root (M.portEdge q) := same ▸ notSplit
   unfold portTarget
-  rw [dif_neg notSplit, dif_neg other]
+  rw [dite_eq_right notSplit, dite_eq_right other]
   exact congrArg Sum.inl (Subtype.ext same)
 
 private theorem serial_ports_lift {atom : M.Atom} {lower upper : M.Edge}

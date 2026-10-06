@@ -257,7 +257,7 @@ theorem stateShift_mem_branch (g : NonserialGeometry L lwf) (n0 : CollisionNorma
     (choice : Bool × Bool) (offset : PhasePoint d)
     (state : Definition73AllEdgeRealAssociatedVariables d L.incidence) :
     stateShift offset state ∈ g.branch n0 choice ↔ state ∈ g.branch n0 choice := by
-  simp only [branch, rawHemisphereBranch, Set.mem_setOf_eq, stateShift, Prod.snd_add,
+  simp only [branch, rawHemisphereBranch, Set.mem_ofPred_eq, stateShift, Prod.snd_add,
     add_sub_add_right_eq_sub]
 
 theorem choiceKernel_shift (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)

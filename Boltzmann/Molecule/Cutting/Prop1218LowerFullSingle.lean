@@ -59,7 +59,7 @@ theorem p1218_proper_single_nearProper_of_boundary_four
       have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
         (U := U) proper.1 noReverse inside (Finset.singleton_nonempty n) connected alive
       change M.degreeIn (S \ {n}) q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-      rw [if_pos boundary, four] at law
+      rw [ite_eq_left boundary, four] at law
       exact Or.inr ⟨four, by omega⟩
     · exact Or.inl (unchanged alive boundary)
   · intro q r same qChanged rChanged

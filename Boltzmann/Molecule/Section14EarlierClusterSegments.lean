@@ -51,7 +51,7 @@ theorem earlier_segment_removed_or_root (current : M.data.incidence.DeletedClust
     have atC := raw.deletedClusterOfCAtom_eq M.wellFormed.atomsHaveTwoBottomPorts ⟨atom, kind⟩
       ((raw.edgeAtAtomOnSide_iff _ _ _).mpr ⟨port, owner, rfl, rfl⟩)
     change M.data.incidence.atomKind atom = .C at kind
-    simp only [atomOwner, dif_pos kind]
+    simp only [atomOwner, dite_eq_left kind]
     exact atC.symm.trans cluster.symm
   · have noC : ∀ atom ∈ raw.segmentAtoms edge, raw.atomKind atom ≠ .C := by
       intro atom inside kind
@@ -78,7 +78,7 @@ theorem earlier_segment_removed_or_root (current : M.data.incidence.DeletedClust
         (raw.mem_segmentAtoms _ _).mpr ⟨port, atAtom, by rw [atEdge]; exact same⟩
       refine Or.inr ⟨atom.val, inside, removed atom.val ?_⟩
       have notC : M.data.incidence.atomKind atom.val ≠ .C := by rw [atom.property]; decide
-      simpa only [atomOwner, dif_neg notC] using owner
+      simpa only [atomOwner, dite_eq_right notC] using owner
 
 end
 end Boltzmann.Molecule.Section14ClusterPieces

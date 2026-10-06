@@ -1,6 +1,6 @@
 module
 
-public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+public import all Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
@@ -27,8 +27,6 @@ namespace Boltzmann.HardSphere.Proposition97Qualified.NoOBorn
 open Classical Boltzmann.Molecule Boltzmann.Molecule.RawIncidence
 open scoped BigOperators
 
-open private same_owner_original_upper_sum_le
-  from Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
 
 noncomputable section
 attribute [local instance] Classical.propDecidable Classical.decEq

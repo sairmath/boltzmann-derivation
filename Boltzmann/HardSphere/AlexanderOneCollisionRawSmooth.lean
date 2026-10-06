@@ -57,18 +57,18 @@ theorem contDiffAt_oneCollisionBranch {d N : ℕ} (ε t : ℝ) (i j : Fin N)
   apply contDiffAt_pi.mpr
   intro k
   by_cases first : k = i
-  · simp only [oneCollisionBranch, if_pos first]
+  · simp only [oneCollisionBranch, ite_eq_left first]
     unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
       collisionCoefficient Boltzmann.position Boltzmann.velocity
     dsimp only
     fun_prop
   · by_cases second : k = j
-    · simp only [oneCollisionBranch, if_neg first, if_pos second]
+    · simp only [oneCollisionBranch, ite_eq_right first, ite_eq_left second]
       unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
         collisionCoefficient Boltzmann.position Boltzmann.velocity
       dsimp only
       fun_prop
-    · simp only [oneCollisionBranch, if_neg first, if_neg second]
+    · simp only [oneCollisionBranch, ite_eq_right first, ite_eq_right second]
       unfold freeTransport
       fun_prop
 

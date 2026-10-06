@@ -45,11 +45,11 @@ def step (i : Fin n) (x : ∀ j, E j) : ∀ j, E j :=
 
 theorem tailResidual_apply_of_lt (k : ℕ) (x : ∀ i, E i) (i : Fin n)
     (before : i.val < k) : tailResidual F k x i = x i := by
-  exact if_neg (Nat.not_le_of_lt before)
+  exact ite_eq_right (Nat.not_le_of_lt before)
 
 theorem tailResidual_apply_of_le (k : ℕ) (x : ∀ i, E i) (i : Fin n)
     (after : k ≤ i.val) : tailResidual F k x i = F x i := by
-  exact if_pos after
+  exact ite_eq_left after
 
 /-- The initial residual is literally the identity, even when n = 0. -/
 theorem tailResidual_n : tailResidual F n = id := by
@@ -126,11 +126,11 @@ theorem tailResidual_injOn
   apply injective xA yA
   funext i
   by_cases after : k ≤ i.val
-  · simpa only [tailResidual, if_pos after] using congrFun same i
+  · simpa only [tailResidual, ite_eq_left after] using congrFun same i
   · apply causal
     intro j earlier
     have before : j.val < k := lt_of_le_of_lt earlier (Nat.lt_of_not_ge after)
-    simpa only [tailResidual, if_neg (Nat.not_le_of_lt before)] using congrFun same j
+    simpa only [tailResidual, ite_eq_right (Nat.not_le_of_lt before)] using congrFun same j
 
 /-- The precise image recursion needed by a later substitution proof. -/
 theorem tailResidual_image_eq_step_image
@@ -163,12 +163,12 @@ variable [∀ i, MeasurableSpace (E i)]
 /-- Measurability of a residual needs no causality assumption. -/
 theorem measurable_tailResidual (measurableF : Measurable F) (k : ℕ) :
     Measurable (tailResidual F k) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro i
   by_cases after : k ≤ i.val
-  · simp only [tailResidual, if_pos after]
+  · simp only [tailResidual, ite_eq_left after]
     exact (measurable_pi_apply (X := E) i).comp measurableF
-  · simp only [tailResidual, if_neg after]
+  · simp only [tailResidual, ite_eq_right after]
     exact measurable_pi_apply (X := E) i
 
 /-- The dependent single-coordinate update is a measurable map. -/

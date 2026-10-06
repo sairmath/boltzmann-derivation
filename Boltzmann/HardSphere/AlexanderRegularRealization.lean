@@ -89,7 +89,7 @@ theorem extendTrajectory_eq_certificate
     (fallback : Boltzmann.Configuration d N → RawTrajectory d N)
     {z : Boltzmann.Configuration d N} (hz : z ∉ realization.exceptional) :
     realization.extendTrajectory fallback z = (realization.certificate z hz).trajectory := by
-  simp only [extendTrajectory, dif_neg hz]
+  simp only [extendTrajectory, dite_eq_right hz]
 
 /-- Two independently chosen conull realizations and arbitrary exceptional
 extensions agree almost everywhere as full time-indexed trajectories. -/
@@ -135,7 +135,7 @@ including on the exceptional set. -/
 theorem trajectory_zero (realization : ModifiedDynamicsRegularRealization epsilon Pro)
     (z : Boltzmann.Configuration d N) : realization.trajectory z 0 = z := by
   by_cases hz : z ∈ realization.exceptional
-  · simp only [trajectory, extendTrajectory, dif_pos hz]
+  · simp only [trajectory, extendTrajectory, dite_eq_left hz]
   · rw [trajectory, realization.extendTrajectory_eq_certificate _ hz]
     exact (realization.certificate z hz).initial
 

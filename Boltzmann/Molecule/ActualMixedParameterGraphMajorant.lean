@@ -54,7 +54,7 @@ theorem measurableSet_readbackGraph (selection : Selection tree) (choices : Choi
       {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ atom : data.incidence.Atom, state ∈
           (presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter
@@ -144,7 +144,7 @@ theorem exists_original_le_unweighted_physicalFlux_graph
     · have same : obs.1 = physicalProduct obs.2 := member.2
       apply le_of_eq
       rw [show W (parameter, obs) = Q obs.2 from Set.indicator_of_mem member _,
-        same, if_pos member.1]
+        same, ite_eq_left member.1]
     · rw [show W (parameter, obs) = 0 from Set.indicator_of_notMem member _, mul_zero]
       exact bot_le
   calc

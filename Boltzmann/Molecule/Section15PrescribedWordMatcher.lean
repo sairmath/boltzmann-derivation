@@ -44,7 +44,7 @@ theorem section15PrescribedWordStep_of_enabled (wf : data.WellFormed)
     (intersects : NormalizedParticlePairIntersectsAtAtom data labels pair atom) :
     section15PrescribedWordStep labels completed pair = some (insert atom completed) := by
   have gate : MoleculePrescribedGate data labels completed pair := ⟨atom, enabled, intersects⟩
-  rw [section15PrescribedWordStep, dif_pos gate]
+  rw [section15PrescribedWordStep, dite_eq_left gate]
   have equal := wf.eq_of_enabledNextCollisionAtom_same_pair labels completed pair
     gate.choose atom gate.choose_spec.1 enabled gate.choose_spec.2 intersects
   rw [equal]

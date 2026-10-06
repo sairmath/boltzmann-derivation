@@ -145,7 +145,7 @@ theorem ae_physicalCreatedPaperWeight_presentation_eq
         (PaperOverlapTimeRealization secondM secondBoundary hd positive Lambda Gamma tau initial secondIndex) := by
       rintro ⟨times⟩
       exact existsTimes ⟨times.physicalPresentationMap iso.symm firstIndex⟩
-    rw [paperWeight, dif_neg existsTimes, paperWeight, dif_neg noTarget]
+    rw [paperWeight, dite_eq_right existsTimes, paperWeight, dite_eq_right noTarget]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE

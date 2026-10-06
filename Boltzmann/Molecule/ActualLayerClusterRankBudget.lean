@@ -83,7 +83,7 @@ private theorem lineClusterTag_eq_collision
   classical
   have nonempty : (M.collisionsOnLine line).Nonempty :=
     ⟨atom.1, (M.mem_collisionsOnLine line atom.1).mpr ⟨onLine, atom.2⟩⟩
-  rw [lineClusterTag, dif_pos nonempty]
+  rw [lineClusterTag, dite_eq_left nonempty]
   congr 1
   exact skeletonCluster_eq_of_onLine M path bottom line _ atom
     ((M.mem_collisionsOnLine line _).mp (Classical.choose_spec nonempty)).1 onLine
@@ -95,7 +95,7 @@ private theorem lineClusterTag_eq_free
   classical
   have empty : M.collisionsOnLine line.1 = ∅ :=
     (Finset.mem_filter.mp line.2).2
-  rw [lineClusterTag, dif_neg (Finset.not_nonempty_iff_eq_empty.mpr empty)]
+  rw [lineClusterTag, dite_eq_right (Finset.not_nonempty_iff_eq_empty.mpr empty)]
 
 private theorem lineClusterTag_eq_of_adjacent
     (M : RawIncidence) (path : M.LinePathWellFormed)

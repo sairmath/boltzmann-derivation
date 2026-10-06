@@ -602,7 +602,7 @@ private theorem raw_inputQ_bottom {data : MoleculeData} {d : ℕ}
         (rawBottomCoordinates ends d (((layer : ℝ) - 1) * (tau.1 : ℝ))
           (definition73BottomEndPhaseRestriction state.1)) := by
   unfold MoleculeData.section14InputQ
-  rw [if_pos domain, lowest]
+  rw [ite_eq_left domain, lowest]
   unfold tensor
   rw [← ends.lineEquivBottomEnd.prod_comp]
   apply Finset.prod_congr rfl
@@ -734,17 +734,17 @@ private theorem nativeJointTest_indicator {d : ℕ} (hd : 2 ≤ d) {epsilon : �
       change state.2 ∈ definition73RealAssociatedTimeDomain
         (nativeData M two supported permutation).layers tau at member
       unfold nativeJointTest
-      rw [if_pos rootMember, inputQ_bottom M two supported permutation tau g state member]
+      rw [ite_eq_left rootMember, inputQ_bottom M two supported permutation tau g state member]
       rfl
     · rw [Set.indicator_of_notMem member]
       change state.2 ∉ definition73RealAssociatedTimeDomain
         (nativeData M two supported permutation).layers tau at member
       unfold nativeJointTest MoleculeData.section14InputQ
-      rw [if_pos rootMember, if_neg member, mul_zero]
+      rw [ite_eq_left rootMember, ite_eq_right member, mul_zero]
   · rw [Set.indicator_of_notMem rootMember]
     change nativeRootPhase M two supported permutation tau state ∉ s at rootMember
     unfold nativeJointTest
-    rw [if_neg rootMember]
+    rw [ite_eq_right rootMember]
 
 private theorem bottomWeight_integrable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ}
     (positive : 0 < epsilon) (tau : PositiveLayerWidth)
@@ -1041,20 +1041,20 @@ private theorem fiber_indicator_read {d : ℕ} {X Y : Type*} (F : X → Y) (weig
         (if reader (F initial) ∈ s then density initial else 0)) output =
       (if reader output ∈ s then phaseFiberSumReal F (fun initial => weight initial * density initial) output else 0) := by
   by_cases member : reader output ∈ s
-  · rw [if_pos member]
+  · rw [ite_eq_left member]
     apply tsum_congr
     intro initial
     change weight initial.val * (if reader (F initial.val) ∈ s then density initial.val else 0) =
       weight initial.val * density initial.val
-    rw [initial.property, if_pos member]
-  · rw [if_neg member]
+    rw [initial.property, ite_eq_left member]
+  · rw [ite_eq_right member]
     unfold phaseFiberSumReal
     calc
       _ = ∑' _initial : { initial // F initial = output }, (0 : ℝ) := by
         apply tsum_congr
         intro initial
         change weight initial.val * (if reader (F initial.val) ∈ s then density initial.val else 0) = 0
-        rw [initial.property, if_neg member, mul_zero]
+        rw [initial.property, ite_eq_right member, mul_zero]
       _ = 0 := tsum_zero
 
 private theorem nativeOperator_root_pairing {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ}

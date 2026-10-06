@@ -131,7 +131,7 @@ private theorem initialGain_closedPrefix_roots_alternative
       have hlocalUpper := data.layers.regularClosedPrefixAtoms_contains_layer hcurrentUpper
       have hclause := hD current hcurrentUpper
       by_cases hbottom : current = data.layers.bounds.bottom
-      · rw [InitialGainSet.Definition320ClauseDAt, if_pos hbottom] at hclause
+      · rw [InitialGainSet.Definition320ClauseDAt, ite_eq_left hbottom] at hclause
         rcases hclause line (hbottom ▸ hline) with ⟨other, ho, hne, hconn⟩ | ⟨linked, hlink, hconn⟩ | hlink
         · exact Or.inl ⟨other, hbottom.symm ▸ ho, hne,
             data.incidence.toy_linesConnectedVia_mono hlocalCurrent (hbottom.symm ▸ hconn)⟩
@@ -139,7 +139,7 @@ private theorem initialGain_closedPrefix_roots_alternative
             (data.incidence.toy_linesConnectedVia_mono hlocalUpper (hbottom.symm ▸ hconn)), hlink⟩)
         · exact Or.inr (Or.inr
             ⟨line, Or.inl rfl, hlink⟩)
-      · rw [InitialGainSet.Definition320ClauseDAt, if_neg hbottom] at hclause
+      · rw [InitialGainSet.Definition320ClauseDAt, ite_eq_right hbottom] at hclause
         obtain ⟨previous, hprevious, hclause⟩ := hclause
         rcases hclause line hline with hother | hold
         · obtain ⟨other, ho, hne, hconn⟩ := hother

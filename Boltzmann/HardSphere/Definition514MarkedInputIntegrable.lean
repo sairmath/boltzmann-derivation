@@ -114,9 +114,9 @@ theorem definition514MarkedEquation542Input_eq_split
     Fintype.prod_equiv Identity.equivFin _ _ (fun line => rfl)
   rw [hlines, ← Fintype.prod_subtype_mul_prod_subtype (Definition514IsMarkedIndex marked) h]
   have hmarked : (∏ k : {k // Definition514IsMarkedIndex marked k}, h k.1) = 1 :=
-    Finset.prod_eq_one fun k _ => if_pos k.2
+    Finset.prod_eq_one fun k _ => ite_eq_left k.2
   rw [hmarked, one_mul]
-  exact Finset.prod_congr rfl fun k _ => if_neg k.2
+  exact Finset.prod_congr rfl fun k _ => ite_eq_right k.2
 
 /-- **The tensor input `f^A ⊗ E_H` is integrable** when `f^A` and `E_H` are. -/
 theorem definition514MarkedEquation542Input_integrable

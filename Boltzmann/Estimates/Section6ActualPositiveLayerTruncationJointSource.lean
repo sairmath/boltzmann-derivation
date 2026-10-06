@@ -240,7 +240,7 @@ private theorem sourcePieceUpdate_native
   have occurs := (Section15StructuralEngine.equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   unfold sourcePieceAllOUpdate
   simp only [Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (Section15StructuralEngine.equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨Section15StructuralEngine.equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (Section15StructuralEngine.equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line
@@ -264,7 +264,7 @@ private theorem sourcePieceUpdate_outside
           Identity.equivFin) hd positive tau phases (Identity.equivFin line) =
       phases (Identity.equivFin line) := by
   unfold sourcePieceAllOUpdate
-  simp only [Equiv.symm_apply_apply, dif_neg outside]
+  simp only [Equiv.symm_apply_apply, dite_eq_right outside]
 
 variable {parameters : Proposition325Parameters}
   {i : PositiveCumulantLayerIndex parameters.L} {s : ℕ}
@@ -1779,13 +1779,13 @@ theorem actualJointTopBornProduct_eq_retainedComplementTensor
           (actualJointBirthTop M roots).labels line ∈ H.1}, fullFactor line.1) = 1 := by
     apply Finset.prod_eq_one
     intro line _
-    exact if_pos line.2
+    exact ite_eq_left line.2
   have bornRead : (∏ line : actualJointBirthTopBorn M roots H, fullFactor line.1) =
       ∏ line : actualJointBirthTopBorn M roots H,
         |factor (current (remark513CanonicalPhysicalNormalizedLineLabeling M s roots line.1))| := by
     apply Finset.prod_congr rfl
     intro line _
-    exact if_neg line.2
+    exact ite_eq_right line.2
   have partition := Fintype.prod_subtype_mul_prod_subtype
     (fun line : (actualJointBirthTop M roots).data.incidence.Line =>
       (actualJointBirthTop M roots).labels line ∈ H.1) fullFactor
@@ -2599,9 +2599,9 @@ private theorem actualJoint_originalPaperTerm_lintegral_eq_joint
     apply Finset.measurable_prod
     intro label _
     by_cases retained : label.1 ∈ H.1
-    · simp only [if_pos retained]
+    · simp only [ite_eq_left retained]
       exact measurable_const
-    · simp only [if_neg retained]
+    · simp only [ite_eq_right retained]
       exact ((fA.measurable_phase _).comp
         ((measurable_pi_apply label).comp
           (paperConfigurationMeasurableEquiv d M.molecule.data.incidence.lineCount).symm.measurable)).abs

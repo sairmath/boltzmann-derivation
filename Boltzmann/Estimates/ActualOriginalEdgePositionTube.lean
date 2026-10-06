@@ -166,7 +166,7 @@ theorem original_edge_position_tube
     have bound : ‖(state.1 edge).1 - center line‖ ≤ radius line := by
       rw [edgeEq]
       exact bottom line
-    simpa only [originalLineClockSum, dif_pos empty, mul_zero, add_zero] using bound
+    simpa only [originalLineClockSum, dite_eq_left empty, mul_zero, add_zero] using bound
   · let chosen := hpath.definition73CertifiedLineTraversal line empty
     have member : edge ∈ chosen.2.1.edges := by
       apply List.mem_toFinset.mp
@@ -186,7 +186,7 @@ theorem original_edge_position_tube
         _ ≤ 2 * L * traversalClockSum chosen.2.1 state.2 + radius line :=
           add_le_add bound (bottom line)
         _ = _ := add_comm _ _
-    simpa only [originalLineClockSum, dif_neg empty] using total
+    simpa only [originalLineClockSum, dite_eq_right empty] using total
 
 /-- The literal minus-shift cell gives the actual original bottom radius
 `sqrt(d) + |startTime| * L`; no replacement by an unshifted cell is made. -/

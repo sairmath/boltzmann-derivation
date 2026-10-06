@@ -308,7 +308,7 @@ private theorem initial_cut_prefix (N : MoleculeData) (A : Finset N.incidence.At
       (CutMolecule.optional (CutComponent.remainderOf N.incidence Finset.univ)) =
     (CutMolecule.optional (CutComponent.remainderOf N.incidence Finset.univ)).cutAt 0 A := by
   by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-  · simp only [if_pos nonempty, List.foldl_cons, List.foldl_nil]
+  · simp only [ite_eq_left nonempty, List.foldl_cons, List.foldl_nil]
   · have empty := not_ne_iff.mp nonempty
     simp [empty, CutMolecule.optional, CutMolecule.cutAt, CutComponent.remainderOf]
 

@@ -69,7 +69,7 @@ private theorem anchor_selected_ordered_port
       rfl, ?_⟩
     rw [Incidence.portEdge_selected_bottom _ _ _
       (affectedHighestSelected_mem hp ha selection edgeClass)]
-    simp only [affectedAnchorOutput, dif_pos down]
+    simp only [affectedAnchorOutput, dite_eq_left down]
   · have positive : 0 < (affectedHighestSelected hp ha selection edgeClass).val := by
       have bondsPositive := affectedOriginalBondCount_positive hp ha selection edgeClass
       omega
@@ -78,7 +78,7 @@ private theorem anchor_selected_ordered_port
     change Incidence.portEdge _ _
       (Incidence.topPort (anchor _ _) positive) = _
     rw [Incidence.portEdge_anchor_top]
-    simp only [affectedAnchorOutput, dif_neg down]
+    simp only [affectedAnchorOutput, dite_eq_right down]
 
 /-- Every constructed anchor edge has an actual incident original port
 whose literal original atom is selected. No output-membership premise is used. -/
@@ -256,7 +256,7 @@ is either a supplied constant or one evaluation at a fixed actual free edge. -/
 theorem measurable_generalCutFixedPhaseFromFree (d : ℕ)
     (originalFixed : Definition73FixedPhaseConfiguration d M) :
     Measurable (generalCutFixedPhaseFromFree data wellFormed selection d originalFixed) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   change Measurable (fun freePhase : Definition73StarPhaseConfiguration d Free =>
     match generalCutFixedEdgeEquiv hp ha selection edge with

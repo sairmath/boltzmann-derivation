@@ -215,32 +215,32 @@ private theorem union_forest_of_separated_sides
   · intro edge
     change edge.1 = Sym2.mk (parent edge) (child edge)
     by_cases belongs : edge.1 ∈ first.pairs
-    · simp only [parent, child, dif_pos belongs]
+    · simp only [parent, child, dite_eq_left belongs]
       exact f.connects ⟨edge.1, belongs⟩
-    · simp only [parent, child, dif_neg belongs]
+    · simp only [parent, child, dite_eq_right belongs]
       exact s.connects ⟨edge.1, (Finset.mem_union.mp edge.2).resolve_left belongs⟩
   · intro edge
     by_cases belongs : edge.1 ∈ first.pairs
-    · simp only [parent, child, dif_pos belongs, if_neg (fp _), if_neg (fc _)]
+    · simp only [parent, child, dite_eq_left belongs, ite_eq_right (fp _), ite_eq_right (fc _)]
       exact f.rank_decreases ⟨edge.1, belongs⟩
-    · simp only [parent, child, dif_neg belongs, if_pos (sp _), if_pos (sc _)]
+    · simp only [parent, child, dite_eq_right belongs, ite_eq_left (sp _), ite_eq_left (sc _)]
       exact s.rank_decreases ⟨edge.1, (Finset.mem_union.mp edge.2).resolve_left belongs⟩
   · intro left right equal
     by_cases leftIn : left.1 ∈ first.pairs
     · by_cases rightIn : right.1 ∈ first.pairs
-      · simp only [child, dif_pos leftIn, dif_pos rightIn] at equal
+      · simp only [child, dite_eq_left leftIn, dite_eq_left rightIn] at equal
         exact Subtype.ext (congrArg (fun edge : first.Edge => edge.1)
           (f.edgeChild_injective equal))
-      · simp only [child, dif_pos leftIn, dif_neg rightIn] at equal
+      · simp only [child, dite_eq_left leftIn, dite_eq_right rightIn] at equal
         have absent := fc ⟨left.1, leftIn⟩
         rw [equal] at absent
         exact False.elim (absent (sc _))
     · by_cases rightIn : right.1 ∈ first.pairs
-      · simp only [child, dif_neg leftIn, dif_pos rightIn] at equal
+      · simp only [child, dite_eq_right leftIn, dite_eq_left rightIn] at equal
         have absent := fc ⟨right.1, rightIn⟩
         rw [← equal] at absent
         exact False.elim (absent (sc _))
-      · simp only [child, dif_neg leftIn, dif_neg rightIn] at equal
+      · simp only [child, dite_eq_right leftIn, dite_eq_right rightIn] at equal
         exact Subtype.ext (congrArg (fun edge : second.Edge => edge.1)
           (s.edgeChild_injective equal))
 

@@ -61,7 +61,7 @@ theorem section15ExceptionalPiece_lower (k : PositiveCumulantLayerIndex ell.1)
     (before : k.1 < ell.1) :
     (section15ExceptionalPiece ell H roots terminalRoot lower terminal terminalLayer terminalLabels k).1 =
       (lower k before).1 := by
-  simp only [section15ExceptionalPiece, dif_pos before]
+  simp only [section15ExceptionalPiece, dite_eq_left before]
 
 theorem section15ExceptionalPiece_terminal :
     (section15ExceptionalPiece ell H roots terminalRoot lower terminal terminalLayer terminalLabels

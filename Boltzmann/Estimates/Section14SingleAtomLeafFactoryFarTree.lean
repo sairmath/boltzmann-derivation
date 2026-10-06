@@ -243,14 +243,14 @@ theorem section14_far_pair_tree_bound
       lintegral_congr_ae (localFactor_update_self_ae tree d fixed t₂ g₂ (update tree d x t₁ y) _
         (readback₂ _))
     rw [factorRead, innerStep]
-    simp only [inner, if_pos onFiber]
+    simp only [inner, ite_eq_left onFiber]
   -- the inner function has the contact support of the bond line and the own fixed end
   have innerContact (y : Definition73AllEdgeRealAssociatedVariables d (terminalData tree t₁).incidence) :
       inner y ≤ (lineContactPairs epsilon (-T) T ∩
           {pair : PhasePoint d × PhasePoint d | ‖pair.2.2‖ ≤ speed}).indicator 1
         (y.1 bondEdge, own) := by
     by_cases onFiber : definition73RestrictFixedPhase d (terminalData tree t₁).incidence y.1 = b₁
-    · simp only [inner, if_pos onFiber]
+    · simp only [inner, ite_eq_left onFiber]
       have contact := contact₂ (terminalFixedParameters tree d fixed (update tree d x t₁ y) t₂)
       have copyRead : terminalFixedParameters tree d fixed (update tree d x t₁ y) t₂
           ⟨copyEdge, copyMem⟩ = y.1 bondEdge := by
@@ -259,7 +259,7 @@ theorem section14_far_pair_tree_bound
           currentState_update_self tree d fixed x t₁ y onFiber]
       rw [copyRead, ownStable y] at contact
       exact contact
-    · simp only [inner, if_neg onFiber]
+    · simp only [inner, ite_eq_right onFiber]
       exact zero_le
   have outer := section14_far_pair_outer_bound hd tau he hsmall hbeta Cv speed speedCap
     (terminalData tree t₁) (terminalWellFormed tree t₁) noEmpty₁ threeShape side₁ sided₁ window₁

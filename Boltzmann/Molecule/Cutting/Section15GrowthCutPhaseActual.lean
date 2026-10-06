@@ -77,7 +77,7 @@ theorem section15GrowthCutPhase_output_shapes
         (M.toyCutMainActions allC S data wf stateMap
           (op :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1.map Prod.snd)).outputs
         ((S, op) :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1)
-      rw [toyCutMainActions, dif_neg nonempty]
+      rw [toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append head later
 
 /-- The named actual replay, with its exact final-state transport, has the

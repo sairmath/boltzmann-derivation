@@ -65,7 +65,7 @@ theorem OriginalIntervalTransition.mem_ordinaryFiniteWindowDomain_of_target_sour
   have overlap := original.eqOn_inter_of_eq_at other hε cut cut' phase
   have glued := originalOnOpenInterval_glue_of_overlap original other cut cut' overlap
   refine ⟨originalRealPathGlue Γ Δ 0, a, v, start.1, final.2, glued, z, ?_, represents⟩
-  rw [originalRealPathGlue, if_pos le_rfl]
+  rw [originalRealPathGlue, ite_eq_left le_rfl]
   exact atCut
 
 /-- The full unchanged two-sided original existence domain is open in

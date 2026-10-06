@@ -135,7 +135,7 @@ theorem genericE_eq_factor
             (ActualTerminalAllEdgeOrigin.terminalOriginalEdge tree t edge))))
         radius speed := by
     unfold HardSphere.section14LeafLocalization
-    rw [Set.mem_setOf_eq]
+    rw [Set.mem_ofPred_eq]
     intro edge
     rw [readPhase]
     exact ⟨located _, cutoff _⟩

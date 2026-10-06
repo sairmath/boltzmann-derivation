@@ -72,12 +72,12 @@ theorem ae_actualRetainedImage_fiber_collapse (ellPositive : 1 ≤ ell) :
       with output collapse
     intro density
     refine ⟨?_, ?_⟩
-    · simpa only [actualRetainedComplementRegularTerm, dif_pos regular] using collapse density
+    · simpa only [actualRetainedComplementRegularTerm, dite_eq_left regular] using collapse density
     · have zero : ∀ other : ActualRetainedFiber two pair,
           actualOwnCErrorPairMajorant hd positive two tau other.1 density output = 0 := by
         intro other
-        exact if_pos ((regimes other).mpr regular)
-      simp only [zero, tsum_zero, actualRetainedComplementErrorMajorant, if_pos regular, le_refl]
+        exact ite_eq_left ((regimes other).mpr regular)
+      simp only [zero, tsum_zero, actualRetainedComplementErrorMajorant, ite_eq_left regular, le_refl]
   · filter_upwards [ae_actualErrorFiber_majorant_sum_le_retained_complement two pair hd positive tau regular]
       with output bound
     intro density
@@ -85,9 +85,9 @@ theorem ae_actualRetainedImage_fiber_collapse (ellPositive : 1 ≤ ell) :
     · have zero : ∀ other : ActualRetainedFiber two pair,
           actualOwnCRegularPairTerm hd positive two tau other.1 density output = 0 := by
         intro other
-        exact dif_neg (fun active => regular ((regimes other).mp active))
-      simp only [zero, tsum_zero, actualRetainedComplementRegularTerm, dif_neg regular]
-    · simpa only [actualRetainedComplementErrorMajorant, if_neg regular] using bound density
+        exact dite_eq_right (fun active => regular ((regimes other).mp active))
+      simp only [zero, tsum_zero, actualRetainedComplementRegularTerm, dite_eq_right regular]
+    · simpa only [actualRetainedComplementErrorMajorant, ite_eq_right regular] using bound density
 
 /-- The complete actual regular pair sum has now collapsed to a retained-only
 sum with actual complementary dynamics, and the ORIGINAL error sum obeys

@@ -84,13 +84,13 @@ theorem actualEquation561DecodedClassSum_eq_nextLayer
       apply tsum_congr
       intro marked
       dsimp only
-      rw [retainedWeight, dif_pos]
+      rw [retainedWeight, dite_eq_left]
       · rfl
       · exact (definition514Equation561MarkedClassChoiceDecoder parameters ell Q marked.1
           ).retainedRootLabels_subset
     _ = _ := by
       refine separation.trans (tsum_congr fun H => ?_)
-      simp only [retainedWeight, dif_pos H.2, actualNextLayerRawCumulant, actualNextLayerFactor]
+      simp only [retainedWeight, dite_eq_left H.2, actualNextLayerRawCumulant, actualNextLayerFactor]
 
 /-- The existing covered regular-class/previous-subset equivalence consumes
 exactly these actual class weights, including layer one. -/
@@ -239,7 +239,7 @@ private theorem ae_decoded_product_zero_of_unsupported (unsupported : ¬ Support
       filter_upwards [ae_actualEligibleMarkedClassOrbitScalar_readback (retainedClass realization)
         realization.retainedRepresentative.marked realization.retainedClass_eq realization.retainedQualified
         two hd positive tau fA cumulant.coherent] with phases read
-      rw [read, actualMarkedRepresentativeOrbitScalar, dif_neg retainedSupported]
+      rw [read, actualMarkedRepresentativeOrbitScalar, dite_eq_right retainedSupported]
     have pulled := (actualRootRestriction_quasiMeasurePreserving
       (d := d) (retained_included realization)).ae retainedZero
     filter_upwards [pulled] with z zero
@@ -257,7 +257,7 @@ theorem ae_actualAllocatedRootOrbitAverage_eq_decodedClassProduct :
   by_cases supported : Supported realization
   · filter_upwards [ae_actualAllocatedRootOrbitAverage_eq_classes
       realization two hd positive tau fA cumulant.coherent] with z read
-    rw [if_pos supported] at read
+    rw [ite_eq_left supported] at read
     refine read.trans ?_
     exact congrArg (fun value : ℝ => value *
       ∏ root : Definition514Equation561DiscardedRoot choice,
@@ -268,7 +268,7 @@ theorem ae_actualAllocatedRootOrbitAverage_eq_decodedClassProduct :
       realization two hd positive tau fA cumulant.coherent,
       ae_decoded_product_zero_of_unsupported two hd positive tau fA cumulant realization supported]
       with z read zero
-    rw [if_neg supported] at read
+    rw [ite_eq_right supported] at read
     exact read.trans zero.symm
 
 end ActualSupport
@@ -505,7 +505,7 @@ private theorem ae_original_class_eq_previous_sum
       ae_anchor_average_eq_decoded two hd positive tau fA cumulant original anchor H)
     filter_upwards [ae_actualRegularClassMarkedProducts_eq_assemblySum two hd positive tau original
       f0 finite fA factorL1 cumulant previousL1, each] with head sourceRead rowRead
-    rw [dif_pos present] at sourceRead
+    rw [dite_eq_left present] at sourceRead
     change actualRegularClassMarkedProducts two hd positive tau original fA cumulant head =
       ∑ H : {H : Finset ℕ // H ∈ anchor.representative.1.labels.labelSet.powerset},
         actualRegularAnchorAssemblyProductAverage original anchor H two hd positive tau fA cumulant head
@@ -516,7 +516,7 @@ private theorem ae_original_class_eq_previous_sum
       sourceRead.trans (tsum_fintype _).symm
     rw [previous_sum_eq_tsum two hd positive tau fA cumulant]
     have selected : (anchorSection (parameters := parameters) (ell := ell) (s := s)).choose cls =
-        anchorRepresentative original anchor := dif_pos present
+        anchorRepresentative original anchor := dite_eq_left present
     rw [selected]
     unfold representativePreviousSum
     refine sourceTsum.trans ?_
@@ -529,7 +529,7 @@ private theorem ae_original_class_eq_previous_sum
         (definition514MarkedExactFAtRootClass parameters ell (Finset.Icc 1 s)
           (actualRegularAnchorMarked original anchor H)) _
     rw [markedClassWeight,
-      if_pos ((definition514MarkedInitialLinksCoveredClass_mk _).mpr covered),
+      ite_eq_left ((definition514MarkedInitialLinksCoveredClass_mk _).mpr covered),
       definition514Equation561MarkedClassChoiceDecoder_mk]
     exact rowRead H
   · have each : ∀ H : {H : Finset ℕ // H ∈ (Quotient.out cls).1.labels.labelSet.powerset},
@@ -555,18 +555,18 @@ private theorem ae_original_class_eq_previous_sum
         change markedClassWeight two hd positive tau fA cumulant
           (definition514MarkedExactFAtRootClass parameters ell (Finset.Icc 1 s) marked) z = 0
         rw [markedClassWeight,
-          if_pos ((definition514MarkedInitialLinksCoveredClass_mk marked).mpr covered),
+          ite_eq_left ((definition514MarkedInitialLinksCoveredClass_mk marked).mpr covered),
           definition514Equation561MarkedClassChoiceDecoder_mk]
         exact zero
       · exact Filter.Eventually.of_forall fun z => by
-          exact if_neg covered
+          exact ite_eq_right covered
     have pulled := ((measurePreserving_paperConfigurationToConfiguration d s).symm
       (paperConfigurationMeasurableEquiv d s)).quasiMeasurePreserving.ae (ae_all_iff.mpr each)
     filter_upwards [pulled] with head zero
     rw [previous_sum_eq_tsum two hd positive tau fA cumulant]
     have selected : (anchorSection (parameters := parameters) (ell := ell) (s := s)).choose cls =
-        Quotient.out cls := dif_neg present
-    rw [selected, actualRegularClassMarkedProducts, dif_neg present]
+        Quotient.out cls := dite_eq_right present
+    rw [selected, actualRegularClassMarkedProducts, dite_eq_right present]
     unfold representativePreviousSum
     symm
     calc

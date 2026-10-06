@@ -93,7 +93,7 @@ theorem toyReline_portForm (S : Finset M.Atom) (p : M.Port) :
     N.portForm (S.map atoms.toEmbedding) (ports p) = M.portForm S p := by
   simp only [portForm, hEdge,
     toyReline_segmentIntact atoms ports edges hM hN hAtom hEdge, hForm,
-    hN (N.portAtom (ports p)), hM (M.portAtom p), if_true]
+    hN (N.portAtom (ports p)), hM (M.portAtom p), ite_true]
 
 include hM hN hAtom hSide hEdge hForm in
 /-- Existing free-side piece forms survive relining at every actual port. -/

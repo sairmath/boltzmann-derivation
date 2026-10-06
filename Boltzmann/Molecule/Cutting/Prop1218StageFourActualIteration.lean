@@ -155,9 +155,9 @@ theorem p1218_stageFour_actual_iteration
             (last.incidence.proposition1218GoodUDConnections V).card +
               2 * (n + if data.incidence.proposition1217IsUDConnection U e.val then 1 else 0) := by
           by_cases boundaryUD : data.incidence.proposition1217IsUDConnection U e.val
-          · rw [if_pos boundaryUD] at loss ⊢
+          · rw [ite_eq_left boundaryUD] at loss ⊢
             omega
-          · rw [if_neg boundaryUD] at loss ⊢
+          · rw [ite_eq_right boundaryUD] at loss ⊢
             omega
         refine ⟨last, wfLast, V, ⟨generalCutOutputData data wf Aᶜ false, tally⟩ :: tail,
           n + if data.incidence.proposition1217IsUDConnection U e.val then 1 else 0,

@@ -101,15 +101,15 @@ private theorem exists_anchored_family
   refine ⟨presentations, ?_, ?_⟩
   · rw [atFirst]
     by_cases onBottom : data.incidence.portSide first = .bottom
-    · rw [if_pos onBottom] at firstAnchor ⊢
+    · rw [ite_eq_left onBottom] at firstAnchor ⊢
       exact congrArg data.incidence.portEdge firstAnchor
-    · rw [if_neg onBottom] at firstAnchor ⊢
+    · rw [ite_eq_right onBottom] at firstAnchor ⊢
       exact congrArg data.incidence.portEdge firstAnchor
   · rw [atLast]
     by_cases onBottom : data.incidence.portSide last = .bottom
-    · rw [if_pos onBottom] at lastAnchor ⊢
+    · rw [ite_eq_left onBottom] at lastAnchor ⊢
       exact congrArg data.incidence.portEdge lastAnchor
-    · rw [if_neg onBottom] at lastAnchor ⊢
+    · rw [ite_eq_right onBottom] at lastAnchor ⊢
       exact congrArg data.incidence.portEdge lastAnchor
 
 private theorem oriented_pair_integrable_norm_bound

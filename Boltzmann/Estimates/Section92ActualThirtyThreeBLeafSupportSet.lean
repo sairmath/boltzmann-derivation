@@ -71,7 +71,7 @@ theorem measurableSet_leafSupportSet {L : MoleculeData} {lwf : L.WellFormed}
     fun atom => (measurable_pi_apply atom).comp measurable_snd
   have capped : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d L.incidence |
       ∀ edge : L.incidence.Edge, ‖(state.1 edge).2‖ ≤ cap} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge =>
       measurableSet_le (velocity edge).norm measurable_const
   have domain : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d L.incidence |
@@ -87,7 +87,7 @@ theorem measurableSet_leafSupportSet {L : MoleculeData} {lwf : L.WellFormed}
         (∃ side, L.incidence.EdgeAtAtomOnSide atom side edge) →
         (∃ side, L.incidence.EdgeAtAtomOnSide atom side edge') →
         epsilon ^ RawIncidence.upsilon d ≤ ‖(state.1 edge).2 - (state.1 edge').2‖} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     refine MeasurableSet.iInter fun atom => MeasurableSet.iInter fun edge =>
       MeasurableSet.iInter fun edge' => ?_
     exact MeasurableSet.iInter fun _ => MeasurableSet.iInter fun _ => MeasurableSet.iInter fun _ =>

@@ -92,7 +92,7 @@ theorem tsum_bottomLocalizationCoefficient_le_of_earlier
   rw [tsum_bottomLocalizationCoefficient]
   calc
     _ ≤ ∏ _bottom : data.incidence.BottomEnd, (ENNReal.ofReal B + 1) := by
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro bottom _member
       let previous := (data.layers.startLayerOfBottomEnd bottom).1 - 1
       have startPositive : 1 ≤ (data.layers.startLayerOfBottomEnd bottom).1 :=

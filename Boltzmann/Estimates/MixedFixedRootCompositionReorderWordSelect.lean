@@ -59,15 +59,15 @@ theorem mem_selectedBlockAtoms {M : RawIncidence} :
       constructor
       · rintro (h | ⟨C, hC, hsel, htag, ha⟩)
         · by_cases hB : B.select = true ∧ B.tag = .three
-          · rw [if_pos hB] at h
+          · rw [ite_eq_left hB] at h
             exact ⟨B, List.mem_cons.mpr (Or.inl rfl), hB.1, hB.2, h⟩
-          · rw [if_neg hB] at h
+          · rw [ite_eq_right hB] at h
             exact absurd h (Finset.notMem_empty a)
         · exact ⟨C, List.mem_cons.mpr (Or.inr hC), hsel, htag, ha⟩
       · rintro ⟨C, hC, hsel, htag, ha⟩
         rcases List.mem_cons.mp hC with rfl | hC
         · left
-          rw [if_pos ⟨hsel, htag⟩]
+          rw [ite_eq_left ⟨hsel, htag⟩]
           exact ha
         · right
           exact ⟨C, hC, hsel, htag, ha⟩
@@ -153,27 +153,27 @@ private theorem threeNode_readback (R : FreeRemainder T) (B : Block T.incidence)
     rw [blockAtom_spec R (Classical.choose_spec v).1 image]
     exact (Classical.choose_spec v).1
   cases hsel : B.select
-  · simp only [Bool.false_eq_true, if_false]
+  · simp only [Bool.false_eq_true, ite_false]
     unfold threeNode
     dsimp only
     split_ifs with hC
     · unfold threeCNode
-      simp only [hsel, Bool.false_eq_true, if_false]
+      simp only [hsel, Bool.false_eq_true, ite_false]
       exact peelReadback_ofKept R _ _
     · unfold threeONode
       dsimp only
-      simp only [hsel, Bool.false_eq_true, if_false]
+      simp only [hsel, Bool.false_eq_true, ite_false]
       exact peelReadback_ofKept R _ _
-  · simp only [if_true]
+  · simp only [ite_true]
     unfold threeNode
     dsimp only
     split_ifs with hC
     · unfold threeCNode
-      simp only [hsel, if_true]
+      simp only [hsel, ite_true]
       exact peelReadback_congr R _ atoms.symm (peelReadback_collision R _ _ _)
     · unfold threeONode
       dsimp only
-      simp only [hsel, if_true]
+      simp only [hsel, ite_true]
       refine peelReadback_congr R _ ?_ (peelReadback_normal R _ _)
       exact (congrArg (fun x => ({R.atom x} : Finset T.incidence.Atom))
         (siteDeletion_atom _ _ _ _ _)).trans atoms.symm
@@ -190,7 +190,7 @@ private theorem peelNode_readback (twf : T.WellFormed) (R : FreeRemainder T)
     intro tag htag
     cases tag with
     | two =>
-        rw [if_neg (fun h => Tag.noConfusion h.2)]
+        rw [ite_eq_right (fun h => Tag.noConfusion h.2)]
         exact twoNode_readback twf R B rest _ disjoint image
     | three =>
         have hH : (if B.select = true ∧ Tag.three = Tag.three then B.atoms else ∅) =
@@ -199,7 +199,7 @@ private theorem peelNode_readback (twf : T.WellFormed) (R : FreeRemainder T)
         rw [hH]
         exact threeNode_readback R B rest _ disjoint image
     | isolated =>
-        rw [if_neg (fun h => Tag.noConfusion h.2)]
+        rw [ite_eq_right (fun h => Tag.noConfusion h.2)]
         exact peelReadback_ofKept R _ _
   exact key B.tag rfl
 
@@ -432,7 +432,7 @@ theorem mem_selectedAtoms_wordSpine (output : Output constants input) (leaf : Le
     have flagged : sel k = true := by
       unfold refineComponent at inComponent
       have notTwo : ¬ X.IsTwo := fun two => not_three_of_two two three
-      rw [if_neg notTwo, if_pos three, List.mem_singleton] at inComponent
+      rw [ite_eq_right notTwo, ite_eq_left three, List.mem_singleton] at inComponent
       rw [inComponent] at selected
       exact selected
     obtain ⟨Y, hY, _, normal⟩ := (normalThreeSelect_iff output leaf k).mp flagged
@@ -451,7 +451,7 @@ theorem mem_selectedAtoms_wordSpine (output : Output constants input) (leaf : Le
     have inComponent : B ∈ refineComponent (sel k) k X := by
       unfold refineComponent
       have notTwo : ¬ X.IsTwo := fun two => not_three_of_two two three
-      rw [if_neg notTwo, if_pos three, flagged]
+      rw [ite_eq_right notTwo, ite_eq_left three, flagged]
       exact List.mem_singleton.mpr rfl
     have inPlan : B ∈ refinePlanFrom sel 0 mol :=
       (mem_refinePlanFrom sel 0 mol B).mpr ⟨k, X, hX, by rw [Nat.zero_add]; exact inComponent⟩

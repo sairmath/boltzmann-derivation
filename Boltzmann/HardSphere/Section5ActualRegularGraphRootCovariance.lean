@@ -187,7 +187,7 @@ theorem ae_actualRegularPenroseGraphWeight_relabel :
   · intro G _
     have gate := actualRegularGraphRelabel_small_iff base admissible s_le_N roots rootMap Lambda G
     by_cases small : (definition510RootedTruncatedPenroseData base s_le_N).AllRootComponentsSmall Lambda G
-    · rw [if_pos small, if_pos (gate.mpr small)]
+    · rw [ite_eq_left small, ite_eq_left (gate.mpr small)]
       change (-1 : ℝ) ^ G.card * _ =
         (-1 : ℝ) ^ (G.map (definition510PossibleOverlapRelabelEquiv admissible base).toEmbedding).card *
           ∏ overlap ∈ G.map (definition510PossibleOverlapRelabelEquiv admissible base).toEmbedding,
@@ -201,7 +201,7 @@ theorem ae_actualRegularPenroseGraphWeight_relabel :
       intro overlap _
       exact congrArg definition57PropositionIndicator
         (propext (events 0 ell sigma admissible base overlap tau.1))
-    · rw [if_neg small, if_neg (mt gate.mp small)]
+    · rw [ite_eq_right small, ite_eq_right (mt gate.mp small)]
 
 private theorem update_relabel (M : Definition53OneLayerCMolecule N ell)
     (query : ℝ≥0) (initial : Definition51FullConfiguration d N)

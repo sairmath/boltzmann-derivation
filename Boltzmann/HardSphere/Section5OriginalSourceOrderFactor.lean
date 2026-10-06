@@ -113,7 +113,7 @@ theorem ae_tracePaperWeight_eq_body_mul_order
           width.1 initial indexing).mpr ⟨times, order⟩)
       rw [read times, paperWeightAtRealization,
         (definition57PropositionIndicator_eq_zero_iff _).mpr noOrder, mul_zero]
-    · exact dif_neg existsTimes
+    · exact dite_eq_right existsTimes
 
 variable {s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
 

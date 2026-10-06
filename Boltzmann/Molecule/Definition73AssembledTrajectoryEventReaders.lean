@@ -94,7 +94,7 @@ theorem definition73AssembledTrajectory_serial_event
         chosen.2.1.definition73PhasePath phases times (query : ℝ) := by
     rw [hpath.definition73AssembledTrajectory_line]
     change hpath.definition73LinePhasePath line phases times (query : ℝ) = _
-    simp only [definition73LinePhasePath, dif_neg hnonemptyLine]
+    simp only [definition73LinePhasePath, dite_eq_right hnonemptyLine]
     rfl
   refine ⟨?_, ?_⟩
   · rw [reader]

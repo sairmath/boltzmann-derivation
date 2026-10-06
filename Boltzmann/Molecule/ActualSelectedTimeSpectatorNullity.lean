@@ -56,7 +56,7 @@ private theorem freeTransport_position_contact_volume_zero
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -87,7 +87,7 @@ theorem measurableSet_definition73SelectedTimeSpectatorContactSet
   have timeMeasurable : Measurable time :=
     (measurable_definition73ActualCollisionContactTime epsilon).comp measurable_fst
   have activeMeasurable : Measurable active := by
-    cases chooseFirst <;> simp only [active, Bool.false_eq_true, if_false, if_true] <;> fun_prop
+    cases chooseFirst <;> simp only [active, Bool.false_eq_true, ite_false, ite_true] <;> fun_prop
   have spectatorPosition : Measurable (fun state : State =>
       (Kinetic.freeTransport (time state) state.2).1) :=
     measurable_snd.fst.add (timeMeasurable.smul measurable_snd.snd)

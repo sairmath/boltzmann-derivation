@@ -52,7 +52,7 @@ theorem section15Maintr_action_time_coverage
           output.1.incidence.edgeForm (output.1.incidence.portEdge p) = .bond) ∧
         ∀ z, (output.2 z).2 (output.1.incidence.portAtom p) = z.2 q := by
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have forgotten := congrArg Prod.fst (data.toyCutMacroExecutionReaders_forget wf
     (M.toyCutStateSelection S stateMap op.atoms)
     (op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)) M d reader)

@@ -82,8 +82,8 @@ theorem definition514Equation561ForwardClassChoice_eq_of_markedIso
     have classes :
         canonicalSingleClassByRootLabel source ⟨label, sourceSingle⟩ =
           canonicalSingleClassByRootLabel target ⟨label, targetSingle⟩ := by
-      simpa only [canonicalSingleClassAtRootLabel, dif_pos sourceSingle,
-        dif_pos targetSingle, Option.some.injEq] using
+      simpa only [canonicalSingleClassAtRootLabel, dite_eq_left sourceSingle,
+        dite_eq_left targetSingle, Option.some.injEq] using
         (iso.canonicalSingleClassAtRootLabel_natural label).symm
     exact classes
 

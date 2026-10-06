@@ -93,7 +93,7 @@ private theorem blockEncode_decode (block : StarBlocks tree) :
     blockEncode tree (blockDecode tree block) = block := by
   rcases block with untouched | ⟨⟨edgeClass, classSplit⟩, ⟨⟨edge, isBond⟩, member⟩⟩
   · unfold blockDecode blockEncode
-    rw [dif_neg untouched.property]
+    rw [dite_eq_right untouched.property]
   · have classEq : data.incidence.maximalOvSegmentOf edge = edgeClass :=
       canonicalBond_class (wf := wf) edgeClass ⟨⟨edge, isBond⟩, member⟩
     have splitBond : IsSplitBond tree edge := by
@@ -102,7 +102,7 @@ private theorem blockEncode_decode (block : StarBlocks tree) :
       exact classSplit
     change blockEncode tree
       ⟨edge, (data.incidence.mem_starEdges _).mpr (Or.inl isBond)⟩ = _
-    rw [blockEncode, dif_pos splitBond]
+    rw [blockEncode, dite_eq_left splitBond]
     subst edgeClass
     rfl
 

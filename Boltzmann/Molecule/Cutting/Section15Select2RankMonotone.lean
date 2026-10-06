@@ -38,10 +38,10 @@ theorem section15RecollisionNumber_mono (M : RawIncidence)
     rcases v with c | a
     · let source : M.AtomIn S := Quotient.out c
       refine ⟨⟨source.1, subset source.2⟩, ?_⟩
-      simp only [vertexMap, dif_pos source.2]
+      simp only [vertexMap, dite_eq_left source.2]
       exact congrArg Sum.inl (Quotient.out_eq c)
     · refine ⟨⟨a.1, (Finset.mem_sdiff.mp a.2).1⟩, ?_⟩
-      simp only [vertexMap, dif_neg (Finset.mem_sdiff.mp a.2).2]
+      simp only [vertexMap, dite_eq_right (Finset.mem_sdiff.mp a.2).2]
   let dropped := M.bondsWithin orientation T \ M.bondsWithin orientation S
   let graph : FiniteUndirectedMultigraph Vertex ↥dropped := {
     endpoints := fun edge =>
@@ -68,7 +68,7 @@ theorem section15RecollisionNumber_mono (M : RawIncidence)
         · exact hc ▸ endpoints.2
         · exact hp ▸ endpoints.1
       have equal : vertexMap a = vertexMap b := by
-        simp only [vertexMap, dif_pos ha, dif_pos hb]
+        simp only [vertexMap, dite_eq_left ha, dite_eq_left hb]
         apply congrArg Sum.inl
         exact (M.bondComponentMk_eq_iff S ⟨a.1, ha⟩ ⟨b.1, hb⟩).mpr
           (Relation.EqvGen.rel _ _ adjacent)

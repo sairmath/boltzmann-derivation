@@ -112,14 +112,14 @@ theorem Section15OneBondGrowth.cutPhase_pair_shapes
           by_cases pair : m ∈ S ∧ M.BondAdjacent n m ∧ M.degreeIn S m = 3
           · right
             dsimp [op, section15GrowthCutAction]
-            rw [if_pos pair]
+            rw [ite_eq_left pair]
             ext q
             simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
               true_and, Finset.mem_insert, Finset.mem_singleton]
             tauto
           · left
             dsimp [op, section15GrowthCutAction]
-            rw [if_neg pair]
+            rw [ite_eq_right pair]
             ext q
             simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
               true_and, Finset.mem_insert, Finset.mem_singleton]
@@ -129,7 +129,7 @@ theorem Section15OneBondGrowth.cutPhase_pair_shapes
           have notPair : ¬ (m ∈ S ∧ M.BondAdjacent n m ∧ M.degreeIn S m = 3) :=
             fun pair => absent pair.1
           dsimp [op, section15GrowthCutAction]
-          rw [if_neg notPair, second]
+          rw [ite_eq_right notPair, second]
           ext q
           simp only [ToyMainAction.atoms, Finset.mem_sdiff, Finset.mem_univ,
             true_and, Finset.mem_insert, Finset.mem_singleton]
@@ -149,12 +149,12 @@ theorem Section15OneBondGrowth.cutPhase_pair_shapes
             (fun a ha => tail.subset (Finset.mem_insert_of_mem ha)) nB fresh outside
             pair.2.1 nThree (exactState ▸ pair.2.2)
           change M.PieceIsThirtyThreeA S (M.section15GrowthCutAction m n S).atoms
-          rw [section15GrowthCutAction, if_pos pair]
+          rw [section15GrowthCutAction, ite_eq_left pair]
           change M.PieceIsThirtyThreeA S {n, m}
           rw [exactState]
           exact result
         · obtain ⟨k, equal⟩ := isPair
-          simp only [section15GrowthCutAction, if_neg pair] at equal
+          simp only [section15GrowthCutAction, ite_eq_right pair] at equal
           cases equal
       · exact ih w outside nextState entry later isPair
 

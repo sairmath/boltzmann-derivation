@@ -61,10 +61,10 @@ private theorem recorded_pieces (M : RawIncidence)
       rcases entry with ⟨st, A⟩
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty, List.map_cons,
-          upRunPieces, if_neg empty]
+          upRunPieces, ite_eq_right empty]
         exact congrArg (List.cons ((CutComponent.remainderOf M st.remaining).piece A)) ih
 
 private theorem fixed_prefix_readback {M : RawIncidence} (V : Type) [MeasurableSpace V]
@@ -565,10 +565,10 @@ theorem actual_half_completed_phase_of_source_clauses
     by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
     · simpa only [initial, initialState, Proposition97Blueprint.initialState, parentPiece,
         fixedRemainder, Finset.compl_eq_univ_sdiff,
-        if_pos nonempty] using originalSame
+        ite_eq_left nonempty] using originalSame
     · simpa only [initial, initialState, Proposition97Blueprint.initialState, parentPiece,
         fixedRemainder, Finset.compl_eq_univ_sdiff,
-        if_neg nonempty] using originalSame
+        ite_eq_right nonempty] using originalSame
   let offset := fun earlier : (CutStaged.normalize freePhase).Branch =>
     (earlier.run initial).molecule.length - fixedRemainder.length
   let tails := fun earlier : (CutStaged.normalize freePhase).Branch =>

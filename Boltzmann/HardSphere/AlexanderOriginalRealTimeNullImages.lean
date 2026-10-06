@@ -38,11 +38,11 @@ theorem alexanderOriginalRealTimeFlow_mapsTo_nonoverlap
       (Boltzmann.nonoverlapSet d N ε) (Boltzmann.nonoverlapSet d N ε) := by
   intro Z physical
   by_cases member : Z ∈ alexanderOriginalInvariantCarrier d N ε
-  · simp only [alexanderOriginalRealTimeFlow, dif_pos member]
+  · simp only [alexanderOriginalRealTimeFlow, dite_eq_left member]
     exact originalDynamicsExistsDomain_subset_nonoverlap
       (alexanderOriginalInvariantCarrier_subset_existsDomain
         (alexanderOriginalRealTimeEquiv hε t ⟨Z, member⟩).property)
-  · simpa only [alexanderOriginalRealTimeFlow, dif_neg member] using physical
+  · simpa only [alexanderOriginalRealTimeFlow, dite_eq_right member] using physical
 
 /-- The exact original raw flow sends every ambient null source to a
 null image. The proof uses the actual inverse and restricted physical
@@ -70,6 +70,6 @@ theorem volume_image_alexanderOriginalRealTimeFlow_of_null
   · have outside : Z ∉ alexanderOriginalInvariantCarrier d N ε :=
       fun core => physical (originalDynamicsExistsDomain_subset_nonoverlap
         (alexanderOriginalInvariantCarrier_subset_existsDomain core))
-    exact Or.inl (by simpa only [alexanderOriginalRealTimeFlow, dif_neg outside] using member)
+    exact Or.inl (by simpa only [alexanderOriginalRealTimeFlow, dite_eq_right outside] using member)
 
 end Boltzmann.HardSphere

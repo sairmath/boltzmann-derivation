@@ -38,7 +38,7 @@ theorem aemeasurable_actualPossibleOverlapNoninteractionFactor
     AEMeasurable (fun _ : Definition51FullConfiguration d N => (1 : ℝ)) volume).sub indicator using 1
   funext initial
   simp only [possibleOverlapNoninteractionFactor, PossibleOverlapInteraction,
-    definition57PropositionIndicator, Set.indicator_apply, Set.mem_setOf_eq, Pi.sub_apply]
+    definition57PropositionIndicator, Set.indicator_apply, Set.mem_ofPred_eq, Pi.sub_apply]
   rfl
 
 /-- Every finite original AL or AL-prime carrier gives an AE measurable

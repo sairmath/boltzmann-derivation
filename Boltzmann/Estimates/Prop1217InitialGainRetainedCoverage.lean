@@ -119,12 +119,12 @@ theorem q1217_initialGain_missing_subset_single (source : InitialGainMolecule)
     rcases larger with initial | cycle | ⟨second, different, crosses, joined⟩
     · exact unsupported (Finset.mem_filter.mpr ⟨retained,
         link_within_is_supported source target trace _ line initial⟩)
-    · rw [q1217HalfNoneRetained, if_neg first] at retained
+    · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
       apply (Finset.mem_sdiff.mp retained).2
       apply Finset.mem_filter.mpr
       refine ⟨selected, Or.inl ?_⟩
       rwa [region]
-    · rw [q1217HalfNoneRetained, if_neg first] at retained
+    · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
       apply (Finset.mem_sdiff.mp retained).2
       apply Finset.mem_filter.mpr
       refine ⟨selected, Or.inr ⟨second, ?_, different, ?_⟩⟩

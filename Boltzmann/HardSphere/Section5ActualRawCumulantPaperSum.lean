@@ -192,8 +192,8 @@ private theorem ae_choiceWeight_nonnegative (choice : StepChoice parameters laye
       (choiceQualified (selectedSection parameters layer Q) choice) two hd positive tau fA cumulant.coherent
       f0 finite factorL1 (previousL1 _)
     filter_upwards [bound] with root good
-    exact (abs_nonneg _).trans (by simpa only [choiceWeight, dif_pos full] using good)
-  · exact Filter.Eventually.of_forall (fun _ => by simp only [choiceWeight, dif_neg full, le_refl])
+    exact (abs_nonneg _).trans (by simpa only [choiceWeight, dite_eq_left full] using good)
+  · exact Filter.Eventually.of_forall (fun _ => by simp only [choiceWeight, dite_eq_right full, le_refl])
 
 private theorem ae_class_bound (retained : Eligible (layerCaps parameters layer) layer Q) :
     ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
@@ -211,14 +211,14 @@ private theorem ae_class_bound (retained : Eligible (layerCaps parameters layer)
       (choiceQualified (selectedSection parameters layer Q) choice) two hd positive tau fA cumulant.coherent
       retained sameClass f0 finite factorL1 (previousL1 _)
     filter_upwards [bound] with root good
-    exact (by simpa only [choiceWeight, dif_pos full] using good)
+    exact (by simpa only [choiceWeight, dite_eq_left full] using good)
   · have unsupported : ¬ (marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0) :=
       fun both => full both.1
     filter_upwards [ae_actualEligibleMarkedClassOrbitScalar_readback retained marked sameClass
       (choiceQualified (selectedSection parameters layer Q) choice) two hd positive tau fA cumulant.coherent]
       with root same
-    rw [same, actualMarkedRepresentativeOrbitScalar, dif_neg unsupported, abs_zero]
-    simp only [choiceWeight, dif_neg full, le_refl]
+    rw [same, actualMarkedRepresentativeOrbitScalar, dite_eq_right unsupported, abs_zero]
+    simp only [choiceWeight, dite_eq_right full, le_refl]
 
 /-- The ORIGINAL raw eligible-class cumulant sum is bounded by the finite
 native PAPER Choice row with coefficient one. The original class orbit
@@ -317,7 +317,7 @@ theorem ae_abs_actualNextLayerRawCumulant_le_normalizedNoLinkChoicePaperSum :
         if marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0 then
           choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
         else 0
-      rw [if_pos supported]
+      rw [ite_eq_left supported]
       exact bounded
     · have sameClass :
           definition514AnyRootMarkedExactFClass (layerCaps parameters 1) 1 ⟨Q, marked⟩ = retained.1 :=
@@ -325,12 +325,12 @@ theorem ae_abs_actualNextLayerRawCumulant_le_normalizedNoLinkChoicePaperSum :
       filter_upwards [ae_actualEligibleMarkedClassOrbitScalar_readback retained marked sameClass
         (choiceQualified (selectedSection parameters 1 Q) choice) two hd positive tau fA cumulant.coherent]
         with root same
-      rw [same, actualMarkedRepresentativeOrbitScalar, dif_neg supported, abs_zero]
+      rw [same, actualMarkedRepresentativeOrbitScalar, dite_eq_right supported, abs_zero]
       change 0 ≤
         if marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0 then
           choiceWeight parameters 1 Q positiveQ hd positive tau fA cumulant choice root
         else 0
-      simp only [if_neg supported, le_refl]
+      simp only [ite_eq_right supported, le_refl]
   have eachRow : ∀ choice : StepChoice parameters 1 Q,
       ∀ᵐ root : Definition514RootLabelConfiguration d Q ∂volume,
         0 ≤ row choice root := by

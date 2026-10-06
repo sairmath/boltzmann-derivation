@@ -297,7 +297,7 @@ theorem equation579H0RestrictedSelectedMajorant_factorsThrough
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct
         H0 H1 F hH0 z parameters.epsilon,
       equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct
@@ -378,7 +378,7 @@ theorem equation579H0RestrictedWeightedSelectedMajorant_factorsThrough
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct
         H0 H1 F hH0 (boundary H1 F) z parameters.epsilon,
       equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct

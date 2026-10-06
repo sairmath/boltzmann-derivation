@@ -234,16 +234,16 @@ private theorem selectedClass_abs_le {parameters : Definition57Parameters} {ell 
     · by_cases leading : Section14ActualLeadingRepresentative earlier
           (Quotient.out cls).1.data.incidence.atomCount
           (actualLeadingFullSourceBoundary (Quotient.out cls) support hasAtom)
-      · simp only [selectedRow, selectedMass, dif_pos support, dif_pos hasAtom, if_pos leading,
+      · simp only [selectedRow, selectedMass, dite_eq_left support, dite_eq_left hasAtom, ite_eq_left leading,
           integral_zero, abs_zero, ENNReal.ofReal_zero, le_refl]
-      · simp only [selectedRow, selectedMass, dif_pos support, dif_pos hasAtom, if_neg leading]
+      · simp only [selectedRow, selectedMass, dite_eq_left support, dite_eq_left hasAtom, ite_eq_right leading]
         exact nativeClass_abs_le_wholeQ cls two support hasAtom hd positive tau f0 finite
           (Quotient.out cls).1.wellFormed.parentAcyclic.definition73AtomLinearization
           (Quotient.out cls).1.wellFormed.definition73AtomBranchPresentationFamily
           g gMeasurable gIntegrable s hs
-    · simp only [selectedRow, selectedMass, dif_pos support, dif_neg hasAtom,
+    · simp only [selectedRow, selectedMass, dite_eq_left support, dite_eq_right hasAtom,
         integral_zero, abs_zero, ENNReal.ofReal_zero, le_refl]
-  · simp only [selectedRow, selectedMass, dif_neg support,
+  · simp only [selectedRow, selectedMass, dite_eq_right support,
       integral_zero, abs_zero, ENNReal.ofReal_zero, le_refl]
 
 private theorem finite_slice_abs_le {X I : Type*} [MeasurableSpace X] [Fintype I]

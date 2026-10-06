@@ -58,8 +58,8 @@ private theorem actual_layer_cyclic_credit (M : LabeledMolecule)
     apply Finset.sum_le_sum
     intro cluster _member
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed layer cluster
-    · simpa only [if_pos live, mul_one] using caps cluster
-    · rw [if_neg live, mul_zero]
+    · simpa only [ite_eq_left live, mul_one] using caps cluster
+    · rw [ite_eq_right live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed layer cluster
       omega
   exact_mod_cast bound

@@ -403,7 +403,7 @@ private theorem assembled_active_readback {M N : LabeledMolecule}
   intro assembled leaf binary
   let first : binary.preSplit.Branch := .split 0 .leaf
   have treeSame : binary.tree first = CutStaged.normalize (phases code) := by
-    simp only [binary, first, actualNonweakProfileCellWord, if_true]
+    simp only [binary, first, actualNonweakProfileCellWord, ite_true]
   let active : Leaf binary := ⟨first, castBranch treeSame.symm branch⟩
   refine ⟨active, ?_, ?_⟩
   · change (branch.run (initialState (d := d) N.data)).molecule =
@@ -419,7 +419,7 @@ private theorem assembled_active_readback {M N : LabeledMolecule}
           ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full) ⁻¹'
             {state | splitting.Part code state})ᶜ) ∩ Set.univ) ∩
           stageMap trace input.full ⁻¹' Branch.cells (castBranch treeSame.symm branch)
-      rw [if_pos rfl, castBranch_cells]
+      rw [ite_eq_left rfl, castBranch_cells]
     exact congrArg (fun cell : Set (Definition73RealAssociatedVariables d M.data.incidence) =>
       (⟨epsilon, definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
           (trace.target_isFull input.full) ''

@@ -162,7 +162,7 @@ theorem coveredWeightedPlusPayload_graph_le_gaussianB
   intro trace tree target transported fixed star
   by_cases graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta, raw) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations
-  · rw [if_pos graph]
+  · rw [ite_eq_left graph]
     let M := source.molecule.data.incidence
     let E : ℝ := ∑ edge ∈ M.bottomEndEdges, ‖(raw.1 edge).2‖ ^ 2
     let C : ℝ := source.gain.factor d p.epsilon * (Bq + 1) ^ M.lineCount
@@ -184,7 +184,7 @@ theorem coveredWeightedPlusPayload_graph_le_gaussianB
             ∑ edge ∈ (terminalData tree terminal).incidence.fixedEndEdges,
               ‖((terminalState tree d fixed star terminal).1 edge).2‖ ^ 2))))
       weighted allocationNN)
-  · rw [if_neg graph]
+  · rw [ite_eq_right graph]
     exact bot_le
 
 end

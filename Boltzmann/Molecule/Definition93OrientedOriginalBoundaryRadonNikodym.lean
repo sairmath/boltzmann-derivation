@@ -135,7 +135,7 @@ theorem measurable_and_rnDeriv_weighted_joint_fixed_eq_actual_nested_density
   let bottom := fun (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact measurable_pi_apply firstFixed
   let conditionalFree := freeKernel.comap bottom hBottom

@@ -56,18 +56,18 @@ private theorem input_product_cell {N : RawIncidence} {d : ℕ} (beta : ℝ)
       ENNReal.ofReal (Real.exp (-beta * ‖(state.1 edge.1).2‖ ^ 2)) * coefficient edge := by
     by_cases same : edge = root
     · subst edge
-      simpa only [coefficient, if_pos rfl] using Estimates.le_gaussian_mul_bolLocalSup (h root) cell inside
+      simpa only [coefficient, ite_eq_left rfl] using Estimates.le_gaussian_mul_bolLocalSup (h root) cell inside
     · obtain ⟨otherCell, member⟩ := Estimates.latticeBallsCover_all_dimensions d (state.1 edge.1).1
       exact (Estimates.le_gaussian_mul_bolLocalSup (beta := beta) (h edge) otherCell member).trans
         (mul_le_mul_right (ENNReal.le_tsum otherCell) _ |>.trans_eq
-          (by simp only [coefficient, if_neg same, bolNorm]))
+          (by simp only [coefficient, ite_eq_right same, bolNorm]))
   have coefficients : (∏ edge, coefficient edge) = rootCellWeight beta h root cell := by
     rw [← Finset.mul_prod_erase Finset.univ coefficient (Finset.mem_univ root)]
-    simp only [coefficient, if_pos rfl, rootCellWeight]
+    simp only [coefficient, ite_eq_left rfl, rootCellWeight]
     congr 1
     apply Finset.prod_congr rfl
     intro edge member
-    exact if_neg (Finset.mem_erase.mp member).1
+    exact ite_eq_right (Finset.mem_erase.mp member).1
   have energy : (∑ edge : N.BottomEnd, ‖(state.1 edge.1).2‖ ^ 2) =
       ∑ edge ∈ N.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2 := by
     let index : N.BottomEnd ≃ ↥N.bottomEndEdges := Equiv.refl _
@@ -80,7 +80,7 @@ private theorem input_product_cell {N : RawIncidence} {d : ℕ} (beta : ℝ)
     exact (ENNReal.ofReal_prod_of_nonneg (fun _ _ => (Real.exp_pos _).le)).symm
   calc
     _ ≤ ∏ edge, ENNReal.ofReal (Real.exp (-beta * ‖(state.1 edge.1).2‖ ^ 2)) * coefficient edge :=
-      Finset.prod_le_prod' (fun edge _ => one edge)
+      Finset.prod_le_prod (fun edge _ => one edge)
     _ = _ := by rw [Finset.prod_mul_distrib, gaussian, coefficients, mul_comm]
 
 private theorem bol_tsum_le {I : Type*} [Countable I] {d : ℕ}
@@ -169,7 +169,7 @@ theorem section14_originalTree_inputProduct_cutoff_bol_bound
     have clocks : MeasurableSet {state : State | state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau} :=
       (measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd
     have velocity : MeasurableSet {state : State | ∀ edge, ‖(state.1 edge).2‖ ≤ R} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
     have position : MeasurableSet {state : State |
         ‖(state.1 root.1).1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} :=
@@ -180,7 +180,7 @@ theorem section14_originalTree_inputProduct_cutoff_bol_bound
     (measurable_const.mul (show Measurable gaussian by dsimp only [gaussian]; fun_prop)).piecewise (hregion cell) measurable_const
   have localSupported (cell) (state : State) (nonzero : localized cell state ≠ 0) : state ∈ region cell := by
     by_contra outside
-    exact nonzero (if_neg outside)
+    exact nonzero (ite_eq_right outside)
   have localGaussian (cell) (state : State) : localized cell state ≤ ENNReal.ofReal (A cell).toReal * gaussian state := by
     dsimp only [localized]
     split_ifs <;> simp only [le_refl, zero_le]
@@ -193,7 +193,7 @@ theorem section14_originalTree_inputProduct_cutoff_bol_bound
     have member : state ∈ region cell := ⟨domain, velocity, inside⟩
     calc
       _ ≤ A cell * gaussian state := (inputBound state).trans (input_product_cell initial h root state cell inside)
-      _ = localized cell state := by rw [show localized cell state = _ from if_pos member, ENNReal.ofReal_toReal (finiteA cell)]
+      _ = localized cell state := by rw [show localized cell state = _ from ite_eq_left member, ENNReal.ofReal_toReal (finiteA cell)]
       _ ≤ _ := ENNReal.le_tsum cell
   let density : (State → ℝ≥0∞) → PhasePoint d → ℝ≥0∞ :=
     M.section14OriginalTreeRetainedDensity uniqueRoot connected hasAtom schedule presentations epsilon query

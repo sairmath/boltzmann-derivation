@@ -118,12 +118,12 @@ def earlierAtoms {α : Type*} [DecidableEq α] (l : List α) (a : α) : Finset �
 theorem earlierAtoms_append_of_mem {α : Type*} [DecidableEq α] (l₁ l₂ : List α) {a : α}
     (member : a ∈ l₁) : earlierAtoms (l₁ ++ l₂) a = earlierAtoms l₁ a := by
   unfold earlierAtoms
-  rw [List.idxOf_append, if_pos member, List.take_append_of_le_length List.idxOf_le_length]
+  rw [List.idxOf_append, ite_eq_left member, List.take_append_of_le_length List.idxOf_le_length]
 
 theorem earlierAtoms_append_of_not_mem {α : Type*} [DecidableEq α] (l₁ l₂ : List α) {a : α}
     (notMem : a ∉ l₁) : earlierAtoms (l₁ ++ l₂) a = l₁.toFinset ∪ earlierAtoms l₂ a := by
   unfold earlierAtoms
-  rw [List.idxOf_append, if_neg notMem, List.take_append, List.take_of_length_le (by omega),
+  rw [List.idxOf_append, ite_eq_right notMem, List.take_append, List.take_of_length_le (by omega),
     Nat.add_sub_cancel, List.toFinset_append]
 
 theorem earlierAtoms_map {α β : Type*} [DecidableEq α] [DecidableEq β] {f : α → β}

@@ -128,7 +128,7 @@ theorem equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, if_true]
+  · simp only [hretained, ite_true]
     rw [sum_penroseFiber_factorization
       (equation579UnorderedPenrosePossibleEdges H1)
       ((equation579UnorderedPenroseSpecification H1).selected F.1)

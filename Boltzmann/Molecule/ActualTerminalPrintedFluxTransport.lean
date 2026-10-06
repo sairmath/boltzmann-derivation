@@ -188,7 +188,7 @@ theorem integral_and_integrable_tree_printedFlux
       ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations bottom output)⁻¹ *
         definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon bottom output).toReal *
         q output else 0) = density z * q (decoded z)
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (z : Z) (strict : z ∈ stratum) :
       (jacobian z).toReal * density z = (flux z).toReal := by
     have positiveFinite := definition73FixedBottomRadialJacobianProduct_pos_ne_top
@@ -231,7 +231,7 @@ theorem integral_and_integrable_tree_printedFlux
         ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations bottom output)⁻¹ *
           definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon bottom output).toReal *
           q output else 0) = 0
-      exact if_neg notFullImage
+      exact ite_eq_right notFullImage
     exact mul_eq_zero_of_right (kernel r) zero
   have transport := radial_integral_and_integrable tree schedule presentations
     epsilon bottom target

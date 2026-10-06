@@ -166,7 +166,7 @@ private theorem fixedTopSeed_reader {M : RawIncidence} {d : ℕ}
   funext edge
   change (if h : M.IsTopEnd edge.1.1 ∧ edge.1.1 ∈ M.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- At every supplied original fixed tuple and every supplied actual free
 raw state, the literal current copied boundary is exactly the fixed-top

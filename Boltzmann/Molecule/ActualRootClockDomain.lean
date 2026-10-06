@@ -125,7 +125,7 @@ theorem mem_rootClockDomain_iff_root_children
 theorem isOpen_rootClockDomain (M : RawIncidence) (root : M.Atom) (a b : ℝ) :
     IsOpen (rootClockDomain M root a b) := by
   unfold rootClockDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom =>
     isOpen_iInter_of_finite fun _ => ?_).inter ?_
   · exact (isOpen_lt continuous_const (continuous_apply atom)).inter

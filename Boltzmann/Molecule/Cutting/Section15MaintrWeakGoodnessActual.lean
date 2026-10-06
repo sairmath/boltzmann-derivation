@@ -138,7 +138,7 @@ theorem Section15MaintrCoreStep.actual_weak_goodThirtyThreeB
       (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
     have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
       (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-    rw [if_neg step.atoms_nonempty.ne_empty] at paired shapes
+    rw [ite_eq_right step.atoms_nonempty.ne_empty] at paired shapes
     rw [← forgotten] at shapes
     have shapePairs := List.forall₂_map_left_iff.mp shapes
     apply paired_good paired (shapePairs.imp (fun _ _ h => h.2.2))

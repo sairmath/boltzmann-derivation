@@ -103,7 +103,7 @@ theorem regularContact_shift {M : RawIncidence} {d : ℕ} {atom : M.Atom}
     (offset : PhasePoint d) (state : Definition73AllEdgeRealAssociatedVariables d M) :
     stateShift offset state ∈ presentation.definition73RegularContactStateSet epsilon ↔
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq,
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq,
     ← definition73PrintedVectorResidual_eq_zero_iff]
   change (_ ∧ _ ∧ definition73PrintedVectorResidual _ epsilon
       (state.2 atom, (presentation.incomingPhasePair state.1).1 + offset,

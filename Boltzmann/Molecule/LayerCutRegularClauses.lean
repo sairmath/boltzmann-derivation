@@ -127,7 +127,7 @@ theorem layerCutDefinition320ClauseDAt_bottom_iff (data : MoleculeData)
   change (data.layerCutMoleculeData h layer).Definition320ClauseDAt
     (data.layerCutMoleculeData_wellFormed h layer) (data.layerCutSoleLayer layer) ↔
     data.Definition320ClauseDAt h layer
-  erw [Definition320ClauseDAt, if_pos soleBottom, Definition320ClauseDAt, if_pos rfl]
+  erw [Definition320ClauseDAt, ite_eq_left soleBottom, Definition320ClauseDAt, ite_eq_left rfl]
   constructor
   · intro clause line crossing
     let original : data.ExactLayerLine layer :=
@@ -181,7 +181,7 @@ theorem layerCutDefinition320ClauseDAt_of_ne_one_iff (data : MoleculeData)
         data.ConnectedToAnotherCrossingLine layer line := by
   have soleBottom : data.layerCutSoleLayer layer =
       (data.layerCutMoleculeData h layer).layers.bounds.bottom := Subtype.ext rfl
-  erw [Definition320ClauseDAt, if_pos soleBottom]
+  erw [Definition320ClauseDAt, ite_eq_left soleBottom]
   constructor
   · intro clause line crossing
     let original : data.ExactLayerLine layer :=

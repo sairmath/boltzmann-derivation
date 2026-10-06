@@ -151,7 +151,7 @@ theorem lintegral_retainedFixedTopKernel_normalized_reflected_angular
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

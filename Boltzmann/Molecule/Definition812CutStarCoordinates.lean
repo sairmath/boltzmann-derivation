@@ -74,7 +74,7 @@ integrated block,with the original fixed block held fixed. -/
 theorem measurable_toyCutFixedPhaseReader (d : ℕ)
     (fixed : Definition73FixedPhaseConfiguration d M) :
     Measurable (M.toyCutFixedPhaseReader A d fixed) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact (measurable_pi_apply _).comp (measurable_definition73GlueFixedPhase d M fixed)
 

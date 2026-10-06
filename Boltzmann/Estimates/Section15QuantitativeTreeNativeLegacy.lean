@@ -144,8 +144,8 @@ theorem piecePortForm_eq (hN : N.WellFormed) (hC : N.IsCMolecule)
       rcases Finset.mem_union.mp h with h | h
       · exact (Finset.mem_sdiff.mp h).2 hrB
       · exact hrS' h
-    rw [if_pos (houtO.mpr ⟨r, hr, hrB, hrS'⟩), if_pos ⟨r, hr, hr''⟩]
-  · rw [if_neg (fun h => hout (houtO.mp h))]
+    rw [ite_eq_left (houtO.mpr ⟨r, hr, hrB, hrS'⟩), ite_eq_left ⟨r, hr, hr''⟩]
+  · rw [ite_eq_right (fun h => hout (houtO.mp h))]
     -- every port of `E` in `B` lies in `S'`
     have hin : ∀ r : N.incidence.Port, N.incidence.portEdge r = E →
         N.incidence.portAtom r ∈ B → N.incidence.portAtom r ∈ R.decodeSet S' :=
@@ -169,7 +169,7 @@ theorem piecePortForm_eq (hN : N.WellFormed) (hC : N.IsCMolecule)
         · exact Finset.mem_union_left _ (Finset.mem_sdiff.mpr ⟨h, hrB⟩)
     by_cases hall : ∀ r : N.incidence.Port, N.incidence.portEdge r = E →
         N.incidence.portAtom r ∈ B → N.incidence.portAtom r ∈ R.decodeSet B'
-    · rw [if_pos (hallO.mpr hall)]
+    · rw [ite_eq_left (hallO.mpr hall)]
       have hallB : (∀ r : N.incidence.Port, N.incidence.portEdge r = E →
             N.incidence.portAtom r ∈ B) ↔
           ∀ r : N.incidence.Port, N.incidence.portEdge r = E →
@@ -180,7 +180,7 @@ theorem piecePortForm_eq (hN : N.WellFormed) (hC : N.IsCMolecule)
         · intro h r hr
           exact hS'B (hB'S'd (h r hr))
       simp only [houtS, hallB]
-    · rw [if_neg (fun h => hall (hallO.mp h))]
+    · rw [ite_eq_right (fun h => hall (hallO.mp h))]
       obtain ⟨r, hr, hrB, hrB'⟩ : ∃ r : N.incidence.Port, N.incidence.portEdge r = E ∧
           N.incidence.portAtom r ∈ B ∧ N.incidence.portAtom r ∉ R.decodeSet B' := by
         by_contra hcon
@@ -203,7 +203,7 @@ theorem piecePortForm_eq (hN : N.WellFormed) (hC : N.IsCMolecule)
         · exact hr'out (h ▸ R.subset hrB)
       have hnotAll : ¬ ∀ r' : N.incidence.Port, N.incidence.portEdge r' = E →
           N.incidence.portAtom r' ∈ R.decodeSet B' := fun h => hrB' (h r hr)
-      rw [if_neg hnotS, if_neg hnotAll]
+      rw [ite_eq_right hnotS, ite_eq_right hnotAll]
 
 /-- In the output a port sees an atom exactly when its source port sees the
 decoded atom. -/
@@ -490,7 +490,7 @@ theorem legacy_piecePortForm (hN : N.WellFormed) (hC : N.IsCMolecule) (S B : Fin
   set E := N.incidence.portEdge q with hE
   by_cases hout : ∃ r : N.incidence.Port, N.incidence.portEdge r = E ∧
       N.incidence.portAtom r ∉ S
-  · rw [if_pos hout]
+  · rw [ite_eq_left hout]
     have hbroken : ¬ M.SegmentIntact (base.survivors S) (M.portEdge (base.portOf q)) := by
       rw [base.segmentIntact_survivors_iff S q]
       obtain ⟨r, hr, hrS⟩ := hout
@@ -498,7 +498,7 @@ theorem legacy_piecePortForm (hN : N.WellFormed) (hC : N.IsCMolecule) (S B : Fin
     rw [M.piecePortForm_of_broken hbroken, M.portForm_of_broken_cAtom hbroken]
     rw [← base.portAtom_eq]
     exact base.kind_C hC _
-  · rw [if_neg hout]
+  · rw [ite_eq_right hout]
     have hintS : M.SegmentIntact (base.survivors S) (M.portEdge (base.portOf q)) := by
       rw [base.segmentIntact_survivors_iff S q]
       intro r hr
@@ -508,7 +508,7 @@ theorem legacy_piecePortForm (hN : N.WellFormed) (hC : N.IsCMolecule) (S B : Fin
     have hbase := base.form_eq q
     by_cases hall : ∀ r : N.incidence.Port, N.incidence.portEdge r = E →
         N.incidence.portAtom r ∈ B
-    · rw [if_pos hall]
+    · rw [ite_eq_left hall]
       by_cases hT : M.SegmentIntact T (M.portEdge (base.portOf q))
       · have hintB : M.SegmentIntact (base.image B) (M.portEdge (base.portOf q)) :=
           (base.segmentIntact_image_iff B q).mpr ⟨hT, hall⟩
@@ -535,7 +535,7 @@ theorem legacy_piecePortForm (hN : N.WellFormed) (hC : N.IsCMolecule) (S B : Fin
             M.piecePortForm_eq_bond (M.segmentIntact_univ _) hT hsee]
         · rw [M.piecePortForm_eq_free hintS hnotB (fun h => hsee (hseen.mp h)),
             M.piecePortForm_eq_free (M.segmentIntact_univ _) hT hsee]
-    · rw [if_neg hall]
+    · rw [ite_eq_right hall]
       have hnotB : ¬ M.SegmentIntact (base.image B) (M.portEdge (base.portOf q)) :=
         fun h => hall ((base.segmentIntact_image_iff B q).mp h).2
       apply M.piecePortForm_eq_free hintS hnotB

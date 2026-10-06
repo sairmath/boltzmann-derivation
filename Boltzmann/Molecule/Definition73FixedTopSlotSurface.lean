@@ -136,7 +136,7 @@ theorem lintegral_reverseContact_atSlot (epsilon : ℝ) (slot : Fin 2)
   apply lintegral_congr
   intro partner
   by_cases hslot : slot = 0
-  · simp only [topAtSlot, orientJoint, hslot, if_pos]
+  · simp only [topAtSlot, orientJoint, hslot, ite_eq_left]
     have hswap := reverseContactKernel_branchSwap epsilon (partner, anchor)
     change reverseContactKernel d epsilon (anchor, partner) = _ at hswap
     have houtput : Measurable (fun output : ℝ × (PhasePoint d × PhasePoint d) =>
@@ -146,7 +146,7 @@ theorem lintegral_reverseContact_atSlot (epsilon : ℝ) (slot : Fin 2)
     rw [hswap, lintegral_map houtput
       (definition73LocalTimePhaseBranchSwap d).measurable]
     rfl
-  · simp only [topAtSlot, orientJoint, hslot, if_false]
+  · simp only [topAtSlot, orientJoint, hslot, ite_false]
 
 /-- Exact independent surface representation at either supplied original
 top slot. The selected slot is read pointwise; bottoms remain a genuine

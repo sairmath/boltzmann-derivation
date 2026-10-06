@@ -237,7 +237,7 @@ theorem integrable_and_abs_normalizedIntegral_le_C_external_position_event_log
     · exact secondBottom
     · exact otherTop
   have measurableE : MeasurableSet E := by
-    simp only [E, Set.setOf_exists, Set.setOf_and]
+    simp only [E, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         (measurableSet_le

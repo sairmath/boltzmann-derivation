@@ -129,7 +129,7 @@ theorem normalized_lintegral_joint_fixed_boundary_test
   intro alpha
   dsimp only
   by_cases radial : epsilon < ‖pair.2.1 - pair.1.1 + timeF • (pair.2.2 - pair.1.2)‖
-  · simp only [if_pos radial]
+  · simp only [ite_eq_left radial]
     let zeta := pair.2.1 - pair.1.1 + timeF • (pair.2.2 - pair.1.2)
     apply congrArg (fun value : ℝ≥0∞ =>
       (ENNReal.ofReal (|timeF - timeG| ^ (d - 1)))⁻¹ * value)
@@ -159,7 +159,7 @@ theorem normalized_lintegral_joint_fixed_boundary_test
       firstBond secondBond fixed_shape noEmpty schedule omega0 omega0 he pair.1 pair.2
       timeF timeG clockDifferent.symm radial theta alpha w
     exact congrArg (fun fixed => H (fixed, state)) reads.1
-  · simp only [if_neg radial]
+  · simp only [ite_eq_right radial]
 
 end
 

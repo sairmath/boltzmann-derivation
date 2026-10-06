@@ -164,10 +164,10 @@ theorem originalOutputOwner_originalBondOutputEquiv_endpoint
       (Definition812OrderedCut.anchor
         (originalSelectedIndices hpath hacyclic segment hmax nonemptyAtoms selection)
         (originalSelectedIndices_nonempty hpath hacyclic segment hmax nonemptyAtoms selection selected)).val
-  · rw [if_pos higher]
+  · rw [ite_eq_left higher]
     have indexEq : atoms.symm actual = index.succ := by
       apply Fin.ext
-      simpa only [if_pos higher, Fin.val_succ] using coordinate
+      simpa only [ite_eq_left higher, Fin.val_succ] using coordinate
     have actualEq : actual = atoms index.succ := by
       simpa only [Equiv.apply_symm_apply] using congrArg atoms indexEq
     have child := childAtom_bondIndexEquiv_eq_atomBondCountIndexEquiv
@@ -176,10 +176,10 @@ theorem originalOutputOwner_originalBondOutputEquiv_endpoint
       actual.val = (atoms index.succ).val := congrArg Subtype.val actualEq
       _ = hpath.bondOrientation.childAtom bond.val := by
         simpa only [index, Equiv.apply_symm_apply] using child.symm
-  · rw [if_neg higher]
+  · rw [ite_eq_right higher]
     have indexEq : atoms.symm actual = index.castSucc := by
       apply Fin.ext
-      simpa only [if_neg higher, Fin.val_castSucc] using coordinate
+      simpa only [ite_eq_right higher, Fin.val_castSucc] using coordinate
     have actualEq : actual = atoms index.castSucc := by
       simpa only [Equiv.apply_symm_apply] using congrArg atoms indexEq
     have parent := parentAtom_bondIndexEquiv_eq_atomBondCountIndexEquiv

@@ -48,9 +48,9 @@ theorem originalLineAtomCount_le_atomCount {M : RawIncidence}
     (hpath : M.LinePathWellFormed) (line : M.Line) :
     originalLineAtomCount hpath line ≤ M.atomCount := by
   by_cases empty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [originalLineAtomCount, dif_pos empty]
+  · simp only [originalLineAtomCount, dite_eq_left empty]
     exact Nat.zero_le _
-  · simpa only [originalLineAtomCount, dif_neg empty, Identity.card] using
+  · simpa only [originalLineAtomCount, dite_eq_right empty, Identity.card] using
       (hpath.definition73CertifiedLineTraversal line empty).2.2.2.1.length_le_card
 
 private theorem radius_le_log_power (d : ℕ) (data : MoleculeData)

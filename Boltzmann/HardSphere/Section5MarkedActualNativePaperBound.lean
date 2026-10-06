@@ -100,7 +100,7 @@ private theorem abs_nativeWeight_le_paper
       hd positive tau.1 point none| ≤ 1 := by
     unfold markedActualAllowedMultiplier
     rw [Finset.abs_prod]
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro overlap _
       exact abs_nonneg _
     · intro overlap _

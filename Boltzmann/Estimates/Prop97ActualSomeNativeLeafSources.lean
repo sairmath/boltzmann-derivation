@@ -137,7 +137,7 @@ private theorem mixed_replacement_cuts
         (T.steps.map Prod.snd) 0 := by
     change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
       else leafReplacementProgram word replacements old) = _
-    rw [if_neg flag, leafReplacementProgram, selected]
+    rw [ite_eq_right flag, leafReplacementProgram, selected]
   rw [← cast_branch_cutList same leaf.2]
   exact congrArg Branch.cutList (OperationTree.Branch.eq_branchOfCuts (word.target old.1).incidence
     (Definition73RealAssociatedVariables d (word.target old.1).incidence)

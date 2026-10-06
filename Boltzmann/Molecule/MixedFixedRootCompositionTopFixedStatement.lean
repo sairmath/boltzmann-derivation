@@ -101,7 +101,7 @@ theorem measurable_generalCutFixedPhaseFromFree_pair :
     Measurable (fun pair : Definition73FixedPhaseConfiguration d data.incidence ×
         Definition73StarPhaseConfiguration d (Out true).incidence =>
       generalCutFixedPhaseFromFree data wf selection d pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold generalCutFixedPhaseFromFree
   cases generalCutFixedEdgeEquiv wf.linePathWellFormed wf.parentAcyclic selection edge with

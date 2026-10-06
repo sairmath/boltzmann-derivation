@@ -107,7 +107,7 @@ theorem childPrefixFlux_step {d : ℕ}
         epsilon index.val updated parameters := by
   dsimp only
   by_cases inside : (originalOrder).atomAt index ∈ M.data.incidence.descendantsOf child
-  · rw [if_pos inside]
+  · rw [ite_eq_left inside]
     obtain ⟨localIndex, atIndex⟩ :=
       (inheritedSchedule_range M.data M.wellFormed child (originalOrder) index).mpr inside
     change (embedding) localIndex = index at atIndex
@@ -149,7 +149,7 @@ theorem childPrefixFlux_step {d : ℕ}
           (actualBottomOwnerPair (childOrder) (childPorts) localIndex).1 (localDraw point).2.1.2.1)
           (actualBottomOwnerPair (childOrder) (childPorts) localIndex).2 (localDraw point).2.1.2.2)
         (congrArg parameters atIndex)
-  · rw [if_neg inside, one_mul]
+  · rw [ite_eq_right inside, one_mul]
     have missing : ∀ localIndex, ((embedding) localIndex).val ≠ index.val := by
       intro localIndex same
       apply inside

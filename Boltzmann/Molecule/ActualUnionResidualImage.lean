@@ -86,7 +86,7 @@ theorem projectResidual_insertConsumedZero (residual : U) :
     change pairCoordinates d
       (insertConsumedZero hpath presentations first second residual coordinate.val.1).1
         coordinate.val.2 = residual.1 coordinate
-    rw [insert_branch, dif_neg coordinate.property]
+    rw [insert_branch, dite_eq_right coordinate.property]
   · rfl
 
 theorem insertConsumedZero_zero :
@@ -119,15 +119,15 @@ theorem continuous_insertConsumedZero :
   apply Continuous.prodMk
   · apply Continuous.prodMk
     · by_cases member : (atom, false) ∈ marked
-      · simpa only [dif_pos member] using
+      · simpa only [dite_eq_left member] using
           (continuous_const : Continuous (fun _ : U => (0 : PhasePoint d)))
-      · simpa only [dif_neg member, Function.comp_def] using
+      · simpa only [dite_eq_right member, Function.comp_def] using
           ((continuous_apply ⟨(atom, false), member⟩).comp
             (continuous_fst : Continuous (fun residual : U => residual.1)))
     · by_cases member : (atom, true) ∈ marked
-      · simpa only [dif_pos member] using
+      · simpa only [dite_eq_left member] using
           (continuous_const : Continuous (fun _ : U => (0 : PhasePoint d)))
-      · simpa only [dif_neg member, Function.comp_def] using
+      · simpa only [dite_eq_right member, Function.comp_def] using
           ((continuous_apply ⟨(atom, true), member⟩).comp
             (continuous_fst : Continuous (fun residual : U => residual.1)))
   · exact (continuous_apply atom).comp continuous_snd
@@ -141,7 +141,7 @@ private theorem reconstruct_iff_zero
   · intro same coordinate member
     have equal := congrArg (fun current : M.Atom → Definition73LocalPhaseTimeOutput d =>
       pairCoordinates d (current coordinate.1).1 coordinate.2) same
-    rw [insert_branch, dif_pos member] at equal
+    rw [insert_branch, dite_eq_left member] at equal
     exact equal.symm
   · intro zero
     funext atom
@@ -150,9 +150,9 @@ private theorem reconstruct_iff_zero
       funext branch
       rw [insert_branch hpath presentations first second _ (atom, branch)]
       by_cases member : (atom, branch) ∈ marked
-      · rw [dif_pos member]
+      · rw [dite_eq_left member]
         exact (zero (atom, branch) member).symm
-      · rw [dif_neg member]
+      · rw [dite_eq_right member]
         rfl
     · rfl
 

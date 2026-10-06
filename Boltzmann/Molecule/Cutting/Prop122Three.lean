@@ -461,10 +461,10 @@ theorem ToyUpRun.countTwo_eq_zero_of_countThirtyThree_eq_zero (M : RawIncidence)
       rw [toyUpCount_cons] at hnot33 ⊢
       have hhead : ¬ M.PieceIsThirtyThree st.remaining A := by
         intro h
-        rw [if_pos h] at hnot33
+        rw [ite_eq_left h] at hnot33
         omega
       have htail : M.toyUpCount M.PieceIsThirtyThree steps = 0 := by
-        rw [if_neg hhead] at hnot33
+        rw [ite_eq_right hhead] at hnot33
         omega
       have hnot2 : ¬ M.PieceIsTwo st.remaining A := by
         rintro ⟨n, hAeq, hnTwo⟩
@@ -473,7 +473,7 @@ theorem ToyUpRun.countTwo_eq_zero_of_countThirtyThree_eq_zero (M : RawIncidence)
           rw [← M.pieceDegree_singleton hpath hreg, ← hAeq]
           exact hnTwo.1
         exact hno2 n hn hdeg
-      rw [if_neg hnot2, Nat.add_zero]
+      rw [ite_eq_right hnot2, Nat.add_zero]
       exact ih (hstep.upInvariant hinv)
         (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono)
         (M.noDegreeTwo_step hpath hacyclic hreg htop hbottom h104 hconn hstep hinv

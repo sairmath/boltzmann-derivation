@@ -162,7 +162,7 @@ private theorem nativeClass_abs_le_ownMass {parameters : Definition57Parameters}
       (definition537Definition511FParticleCount cls - 1).factorial := by
     rw [NonrootLinePermutation.card, nonrootCount]
   unfold actualCompletePointwiseNativeClass
-  rw [dif_pos supported, dif_pos hasAtom]
+  rw [dite_eq_left supported, dite_eq_left hasAtom]
   exact (average_abs_le
     (fun permutation : NonrootLinePermutation P.1 => actualCompletePointwiseNativeRow M two supported
       permutation hasAtom hd positive tau M.1.wellFormed.parentAcyclic.definition73AtomLinearization
@@ -196,7 +196,7 @@ private theorem coveredClass_eq_native_of_nonleading {d : ℕ} (p : Proposition3
     actualCompletePointwiseCoveredNativeClass p current cls two hd g =
       actualCompletePointwiseNativeClass cls two hd p.epsilon_positive p.tau g := by
   unfold actualCompletePointwiseCoveredNativeClass
-  exact (dif_pos supported).trans ((dif_pos hasAtom).trans (if_neg nonleading))
+  exact (dite_eq_left supported).trans ((dite_eq_left hasAtom).trans (ite_eq_right nonleading))
 
 private theorem selectedMass_of_nonleading {d : ℕ} (p : Proposition325Parameters)
     (current : PositiveCumulantLayerIndex p.L)
@@ -207,7 +207,7 @@ private theorem selectedMass_of_nonleading {d : ℕ} (p : Proposition325Paramete
     selectedMass p current cls g phase =
       ownMass (Quotient.out cls) supported hasAtom p.epsilon p.tau g phase := by
   unfold selectedMass
-  exact (dif_pos supported).trans ((dif_pos hasAtom).trans (if_neg nonleading))
+  exact (dite_eq_left supported).trans ((dite_eq_left hasAtom).trans (ite_eq_right nonleading))
 
 private theorem selectedClass_abs_le {d : ℕ} (p : Proposition325Parameters)
     (current : PositiveCumulantLayerIndex p.L)
@@ -227,13 +227,13 @@ private theorem selectedClass_abs_le {d : ℕ} (p : Proposition325Parameters)
     calc
       _ = ENNReal.ofReal |actualCompletePointwiseNativeClass cls two hd p.epsilon_positive p.tau g phase| :=
         congrArg (fun value : ℝ => ENNReal.ofReal |value|)
-          ((if_pos activeOriginal).trans (congrFun classRead phase))
+          ((ite_eq_left activeOriginal).trans (congrFun classRead phase))
       _ ≤ ownMass (Quotient.out cls) supported hasAtom p.epsilon p.tau g phase :=
         nativeClass_abs_le_ownMass cls two supported hasAtom hd p.epsilon_positive p.tau
           g gMeasurable gIntegrable phase
       _ = selectedMass p current cls g phase := massRead.symm
   · calc
-      _ = 0 := (congrArg (fun value : ℝ => ENNReal.ofReal |value|) (if_neg active)).trans
+      _ = 0 := (congrArg (fun value : ℝ => ENNReal.ofReal |value|) (ite_eq_right active)).trans
         (by simp only [abs_zero, ENNReal.ofReal_zero])
       _ ≤ selectedMass p current cls g phase := bot_le
 
@@ -299,15 +299,15 @@ theorem actualCompletePointwiseCoveredNative_positiveSubleading_le_ownWholeQ
           (Quotient.out cls).1.wellFormed.bondOrientation Finset.univ = 0 ∧
         (Quotient.out cls).1.data.incidence.lineCount < p.Lambda current.1) := nonleading
       have bounded := selectedClass_abs_le p current cls two hd g gMeasurable gIntegrable phase
-      rw [if_pos activePrivate] at bounded
+      rw [ite_eq_left activePrivate] at bounded
       dsimp only [selectedMass] at bounded
-      rw [dif_pos supported, dif_pos hasAtom, if_neg nonleading] at bounded
+      rw [dite_eq_left supported, dite_eq_left hasAtom, ite_eq_right nonleading] at bounded
       dsimp only [ownMass, ownKernel, ownChart, rootData] at bounded
       dsimp only [value, mass]
-      erw [if_pos active, dif_pos supported, dif_pos hasAtom, if_neg literalNonleading]
+      erw [ite_eq_left active, dite_eq_left supported, dite_eq_left hasAtom, ite_eq_right literalNonleading]
       convert bounded using 1; rfl
     · dsimp only [value]
-      rw [if_neg active, abs_zero, ENNReal.ofReal_zero]
+      rw [ite_eq_right active, abs_zero, ENNReal.ofReal_zero]
       exact bot_le
   change ENNReal.ofReal |∑' cls : Definition511T parameters current.1, value cls| ≤
     ∑' cls : Definition511T parameters current.1, mass cls

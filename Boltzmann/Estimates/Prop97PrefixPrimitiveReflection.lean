@@ -196,7 +196,7 @@ theorem q97_prefix_primitive_pair_reflection
     if present : ∃ retained, decode retained = atom then Classical.choose present else parent
   have decodeEncode (atom : source.incidence.Atom) (present : ∃ retained, decode retained = atom) :
       decode (encode atom) = atom := by
-    simp only [encode, dif_pos present]
+    simp only [encode, dite_eq_left present]
     exact Classical.choose_spec present
   have encodeDecode (atom : target.incidence.Atom) : encode (decode atom) = atom := by
     apply decode.injective

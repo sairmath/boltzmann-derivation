@@ -36,8 +36,8 @@ theorem normalizedFullRegularSectorTerm_zero_of_no_anchor
       ⟨fun placement => absent ⟨regularNormalizedAnchor_inSector cls size
         (Definition537PhysicalRegularTailPlacementAnchor.ofFiber placement)
         (definition537Definition511FParticleCount cls - s) le_rfl⟩⟩
-    simp only [normalizedFullRegularSectorTerm, dif_pos size, fullRegularSubsetTailIntegral, tsum_empty, mul_zero]
-  · exact dif_neg size
+    simp only [normalizedFullRegularSectorTerm, dite_eq_left size, fullRegularSubsetTailIntegral, tsum_empty, mul_zero]
+  · exact dite_eq_right size
 
 /-- The entire broad original normalized error carrier has the same
 empty-anchor implication, without an actual-image restriction. -/
@@ -56,8 +56,8 @@ theorem normalizedFullErrorSectorTerm_zero_of_no_anchor
       ⟨fun placement => absent ⟨errorNormalizedAnchor_inSector cls size
         (Definition537PhysicalErrorTailPlacementAnchor.ofFiber placement)
         (definition537Definition511FErrorParticleCount cls - s) le_rfl⟩⟩
-    simp only [normalizedFullErrorSectorTerm, dif_pos size, fullErrorSubsetTailIntegral, tsum_empty, mul_zero]
-  · exact dif_neg size
+    simp only [normalizedFullErrorSectorTerm, dite_eq_left size, fullErrorSubsetTailIntegral, tsum_empty, mul_zero]
+  · exact dite_eq_right size
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -78,14 +78,14 @@ theorem mem_shortTimeWindow_of_layer_times
   have lowerGap := (abs_le.mp close).1
   have upperGap := (abs_le.mp close).2
   by_cases ordered : (layers.atomLayer first).1 < (layers.atomLayer second).1
-  · rw [shortTimeWindow, if_pos ordered]
+  · rw [shortTimeWindow, ite_eq_left ordered]
     have separated := upper_le_lower_of_layer_lt layers tau first second ordered
     exact ⟨by linarith [secondWindow.1], firstWindow.2⟩
   · have differentNat : (layers.atomLayer first).1 ≠ (layers.atomLayer second).1 := by
       intro equal
       exact different (Subtype.ext equal)
     have reversed : (layers.atomLayer second).1 < (layers.atomLayer first).1 := by omega
-    rw [shortTimeWindow, if_neg ordered]
+    rw [shortTimeWindow, ite_eq_right ordered]
     have separated := upper_le_lower_of_layer_lt layers tau second first reversed
     exact ⟨firstWindow.1, by linarith [secondWindow.2]⟩
 

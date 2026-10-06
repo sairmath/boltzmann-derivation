@@ -111,14 +111,14 @@ theorem actualMaskedCoordinate_eq
   by_cases member : coordinate ∈ consumedBranches hpath presentations selection
   · have kind := (consumedBranches_spec hpath presentations selection member).1
     have marked := (mem_actualConsumedMask hpath presentations selection coordinate).mpr member
-    simpa only [member, if_true] using
+    simpa only [member, ite_true] using
       maskedVectorCoordinateProfile_of_marked_overlap
         (actualConsumedMask hpath presentations selection) vectorProfiles
         coordinate.1 coordinate.2 kind marked
         (branchPrintedResidual presentations epsilon state coordinate)
   · have unmarked : coordinate ∉ actualConsumedMask hpath presentations selection :=
       fun marked => member ((mem_actualConsumedMask hpath presentations selection coordinate).mp marked)
-    simpa only [member, if_false] using maskedVectorCoordinateProfile_of_unmarked
+    simpa only [member, ite_false] using maskedVectorCoordinateProfile_of_unmarked
       (actualConsumedMask hpath presentations selection) vectorProfiles
       coordinate.1 coordinate.2 unmarked
       (branchPrintedResidual presentations epsilon state coordinate)
@@ -138,7 +138,7 @@ theorem actualMaskedCoordinate_retains_unconsumed
         (branchPrintedResidual presentations epsilon state coordinate) =
       vectorProfiles coordinate.1 coordinate.2
         (branchPrintedResidual presentations epsilon state coordinate) := by
-  rw [actualMaskedCoordinate_eq, if_neg unconsumed]
+  rw [actualMaskedCoordinate_eq, ite_eq_right unconsumed]
 
 /-- The exact finite-mask equations consume precisely the existing
 original bond diagonal, not all vector residuals of the touched atoms. -/

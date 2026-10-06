@@ -63,10 +63,10 @@ theorem ae_actualPairTerms_eq_ownC :
   intro density
   by_cases regular : actualRealizedPairIsRegular two pair
   · simp only [actualRegularPairTerm, actualOwnCRegularPairTerm, actualErrorPairMajorant,
-      actualOwnCErrorPairMajorant, dif_pos regular, if_pos regular, and_true]
+      actualOwnCErrorPairMajorant, dite_eq_left regular, ite_eq_left regular, and_true]
     exact comparison (retainedActualPenroseWeight hd positive tau split regular) density
   · simp only [actualRegularPairTerm, actualOwnCRegularPairTerm, actualErrorPairMajorant,
-      actualOwnCErrorPairMajorant, dif_neg regular, if_neg regular, true_and]
+      actualOwnCErrorPairMajorant, dite_eq_right regular, ite_eq_right regular, true_and]
     exact comparison (fun initial => paperWeight (retainedCanonicalOneLayer split) (retainedCanonicalBoundary split)
       hd positive parameters.Lambda parameters.Gamma tau.1 initial (retainedCanonicalIndex split))
       (fun initial => |density initial|)

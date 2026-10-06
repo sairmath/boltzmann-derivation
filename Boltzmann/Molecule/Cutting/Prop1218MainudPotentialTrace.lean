@@ -72,7 +72,7 @@ theorem p1218_mainud_lowerTrace_potential_eq_thirtyThree
         have two := M.card_eq_two_of_pieceIsThirtyThree pair
         omega
       simp only [List.countP_append, List.countP_cons, Nat.cast_add,
-        if_neg (show ¬ decide (M.PieceIsThirtyThree S {n}) = true by simpa using notPair)]
+        ite_eq_right (show ¬ decide (M.PieceIsThirtyThree S {n}) = true by simpa using notPair)]
       omega
 
 end Boltzmann.Molecule.RawIncidence

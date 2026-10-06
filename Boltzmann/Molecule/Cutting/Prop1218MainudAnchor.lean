@@ -75,12 +75,12 @@ theorem p1218_mainud_next_anchor
     by_cases hasCandidate : C.Nonempty
     · obtain ⟨n, lowest⟩ := M.exists_isLowestIn acyclic hasCandidate
       refine ⟨n, (Finset.mem_filter.mp lowest.1).1, ?_, ?_⟩
-      · simpa only [if_pos hasCandidate] using lowest
+      · simpa only [ite_eq_left hasCandidate] using lowest
       · intro m member inC
         exact lowest.2 m inC (focus_precedes member)
     · obtain ⟨n, lowest⟩ := M.exists_isLowestIn acyclic nonempty
       refine ⟨n, lowest.1, ?_, ?_⟩
-      · simpa only [if_neg hasCandidate] using lowest
+      · simpa only [ite_eq_right hasCandidate] using lowest
       · intro m _ inC
         exact hasCandidate ⟨m, inC⟩
   obtain ⟨n, member, lowest, avoidCandidates⟩ := choice

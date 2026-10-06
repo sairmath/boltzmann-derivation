@@ -68,7 +68,7 @@ theorem measurable_originalMiddleLift
   have other : Measurable
       (fun state : Definition73AllEdgeRealAssociatedVariables d N =>
         fun _ : ComplementBottomEdge M => state.1 (freePresentation.bottomEdgeAtSlot 1)) :=
-    measurable_pi_lambda _ (fun _ => second)
+    Measurable.of_eval (fun _ => second)
   have seed : Measurable
       (fun state : Definition73AllEdgeRealAssociatedVariables d N =>
         definition73BottomSeed ((bottomSplit d M).symm

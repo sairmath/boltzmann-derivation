@@ -74,20 +74,20 @@ private theorem roots_lower (n : ℕ) (bounded : n ≤ layer.1) :
     (joinedSequence (layer := layer) upper lower nextBound).roots (rootIndex n (bounded.trans (Nat.le_succ _))) =
       (lowerSequence (layer := layer) upper lower).roots (rootIndex n bounded) := by
   change (if h : n ≤ layer.1 then rootsAt (normalizedSections parameters) lower.1 _ else Q) = _
-  exact dif_pos bounded
+  exact dite_eq_left bounded
 
 private theorem piece_lower (n : ℕ) (bounded : n + 1 ≤ layer.1) :
     ((joinedSequence (layer := layer) upper lower nextBound).pieces
       (nextPiece n (bounded.trans (Nat.le_succ _)))).1 =
       ((lowerSequence (layer := layer) upper lower).pieces (nextPiece n bounded)).1 := by
   change (if h : n + 1 ≤ layer.1 then pieceAt (normalizedSections parameters) lower.1 _ else _) = _
-  exact dif_pos bounded
+  exact dite_eq_left bounded
 
 private theorem piece_top :
     ((joinedSequence (layer := layer) upper lower nextBound).pieces (nextPiece layer.1 le_rfl)).1 =
       (normalizedSourceChoiceMarked (layer := layer) upper).molecule.1 := by
   change (if h : layer.1 + 1 ≤ layer.1 then _ else _) = _
-  exact dif_neg (by omega)
+  exact dite_eq_right (by omega)
 
 /-- Fullness of this joined source comes precisely from the actual upper
 piece and the supplied full lower source, with every old piece retained. -/
@@ -99,9 +99,9 @@ theorem joinNormalizedSourceChoice_full
   change (pieceAt (normalizedSections parameters) (show Tree (normalizedSections parameters)
     (layer.1 + 1) Q from ⟨upper, lower.1⟩) piece).data.IsFull
   by_cases bounded : piece.1 ≤ layer.1
-  · simp only [pieceAt, dif_pos bounded]
+  · simp only [pieceAt, dite_eq_left bounded]
     exact lowerFull ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, bounded⟩⟩
-  · simp only [pieceAt, dif_neg bounded]
+  · simp only [pieceAt, dite_eq_right bounded]
     exact upperFull
 
 private theorem marked_heq {caps : Definition57Parameters} {n : ℕ} {firstQ secondQ : Finset ℕ}

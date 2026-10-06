@@ -54,7 +54,7 @@ theorem section14OriginalChildAtSlot_some_iff (M : LabeledMolecule) (root : M.da
       some (M.wellFormed.bondOrientation.childAtom ⟨M.data.incidence.portEdge port, bond⟩) else none) = some child ↔
     M.data.incidence.ParentVia (M.data.incidence.portEdge port) root child
   by_cases bond : M.data.incidence.edgeForm (M.data.incidence.portEdge port) = .bond
-  · rw [dif_pos bond]
+  · rw [dite_eq_left bond]
     constructor
     · intro equal
       have childEqual := Option.some.inj equal
@@ -63,7 +63,7 @@ theorem section14OriginalChildAtSlot_some_iff (M : LabeledMolecule) (root : M.da
         ⟨M.data.incidence.portEdge port, bond⟩).2.2⟩
     · intro via
       exact congrArg some (M.wellFormed.bondOrientation.eq_childAtom_of_parentVia via).symm
-  · rw [dif_neg bond]
+  · rw [dite_eq_right bond]
     constructor
     · intro impossible
       cases impossible

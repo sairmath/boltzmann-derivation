@@ -226,11 +226,11 @@ theorem exists_two_marked_reachable
       have inserted := Finset.card_insert_le a
         (((successors r a).biUnion (reachableAtoms r)) ∩ T)
       have capacity := hbranch a
-      simp only [if_pos marked] at capacity
+      simp only [ite_eq_left marked] at capacity
       omega
     · rw [Finset.insert_inter_of_notMem marked]
       have capacity := hbranch a
-      simp only [if_neg marked] at capacity
+      simp only [ite_eq_right marked] at capacity
       omega
   exact ⟨a, Nat.le_antisymm upper (Finset.mem_filter.mp ha).2⟩
 

@@ -55,7 +55,7 @@ theorem ae_paperWeight_eq_body_mul_orderedContact :
       have noOrder : ¬ Definition57OverlapOrderEvent M times.overlapTime := fun order => ordered ⟨times, order⟩
       rw [read times, paperWeightAtRealization,
         (definition57PropositionIndicator_eq_zero_iff _).mpr noOrder, mul_zero]
-    · exact dif_neg existsTimes
+    · exact dite_eq_right existsTimes
 
 variable {first second : Definition57OneLayerMolecule ell}
   (firstDeletion : AllODeletedCMolecule first.molecule.data)

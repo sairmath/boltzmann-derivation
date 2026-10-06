@@ -67,7 +67,7 @@ theorem intervalCollisionOperator_of_mem (T : ℝ) (f : TimeDependentDensity d)
     (s : ℝ) (hs : s ∈ paperSolutionTimeInterval T) (z : Boltzmann.PhasePoint d) :
     intervalCollisionOperator T f finite s z =
       collisionOperator (f s) z.1 z.2 (finite s hs z) := by
-  simp only [intervalCollisionOperator, dif_pos hs]
+  simp only [intervalCollisionOperator, dite_eq_left hs]
 
 /-- Outside the solution interval only the chosen integration extension is
 zero; no vanishing of a physical collision operator is asserted there. -/
@@ -75,7 +75,7 @@ theorem intervalCollisionOperator_of_not_mem (T : ℝ) (f : TimeDependentDensity
     (finite : IntervalCollisionIntegralsFinite T f)
     (s : ℝ) (hs : s ∉ paperSolutionTimeInterval T) (z : Boltzmann.PhasePoint d) :
     intervalCollisionOperator T f finite s z = 0 := by
-  simp only [intervalCollisionOperator, dif_neg hs]
+  simp only [intervalCollisionOperator, dite_eq_right hs]
 
 /-- The collision term evaluated along the characteristic with base point `w`. -/
 def intervalCharacteristicCollision (T : ℝ) (f : TimeDependentDensity d)

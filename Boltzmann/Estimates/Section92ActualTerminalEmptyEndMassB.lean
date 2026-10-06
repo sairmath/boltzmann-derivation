@@ -165,7 +165,7 @@ theorem measurableSet_emptyBoxEvent {d : ℕ} {M : RawIncidence} (center : M.Edg
     (rX rV : ℝ) : MeasurableSet (emptyBoxEvent center rX rV) := by
   show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
     ∀ edge : M.Edge, ‖(state.1 edge).1 - center edge‖ ≤ rX ∧ ‖(state.1 edge).2‖ ≤ rV}
-  rw [← Set.iInter_setOf]
+  rw [← Set.iInter_ofPred]
   refine MeasurableSet.iInter fun edge => ?_
   refine MeasurableSet.inter ?_ ?_
   · show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
@@ -199,7 +199,7 @@ theorem actualSource_emptyBox_of_isEmpty_atom (data : MoleculeData) (wf : data.W
           data.incidence → ℝ≥0∞) bottom := by
     have member : definition73BottomSeed bottom ∈ emptyBoxEvent center rX rV ↔
         bottom ∈ Set.univ.pi box := by
-      simp only [emptyBoxEvent, Set.mem_setOf_eq, Set.mem_univ_pi, box, Set.mem_prod,
+      simp only [emptyBoxEvent, Set.mem_ofPred_eq, Set.mem_univ_pi, box, Set.mem_prod,
         Metric.mem_closedBall, dist_eq_norm, sub_zero]
       constructor
       · intro inside edge

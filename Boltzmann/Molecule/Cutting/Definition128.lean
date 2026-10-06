@@ -669,13 +669,13 @@ theorem def128_exists_bondAt_of_bondAdjacent (M : RawIncidence)
     refine ⟨bd, (M.def128_mem_bondsAt hbond A a bd).mpr
       ⟨⟨hp ▸ hx, hc ▸ ha⟩, Or.inr hc.symm⟩, ?_⟩
     unfold def128OtherEnd
-    rw [if_neg (by rw [← hp]; exact hne)]
+    rw [ite_eq_right (by rw [← hp]; exact hne)]
     exact hp.symm
   · obtain ⟨bd, hp, hc⟩ := (hbond.parent_iff_exists_bondEdge a x).mp hpar
     refine ⟨bd, (M.def128_mem_bondsAt hbond A a bd).mpr
       ⟨⟨hp ▸ ha, hc ▸ hx⟩, Or.inl hp.symm⟩, ?_⟩
     unfold def128OtherEnd
-    rw [if_pos hp.symm]
+    rw [ite_eq_left hp.symm]
     exact hc.symm
 
 /-- A path of `A` ending at `a` and starting elsewhere reaches `a` through a
@@ -788,9 +788,9 @@ theorem def128_eraseCode_mem (M : RawIncidence)
   classical
   unfold def128EraseCode
   by_cases h : M.def128MeetsDeleted hbond A a c
-  · rw [dif_pos h]
+  · rw [dite_eq_left h]
     exact Finset.mem_disjSum.mpr (Or.inr ⟨_, (Classical.choose_spec h).1, rfl⟩)
-  · rw [dif_neg h]
+  · rw [dite_eq_right h]
     refine Finset.mem_disjSum.mpr (Or.inl ⟨_, ?_, rfl⟩)
     refine Finset.mem_erase.mpr ⟨?_, Finset.mem_univ _⟩
     intro hcon
@@ -813,18 +813,18 @@ theorem def128_eraseCode_injOn (M : RawIncidence)
   unfold def128EraseCode at hEq
   by_cases h : M.def128MeetsDeleted hbond A a c <;>
     by_cases h' : M.def128MeetsDeleted hbond A a c'
-  · rw [dif_pos h, dif_pos h'] at hEq
+  · rw [dite_eq_left h, dite_eq_left h'] at hEq
     have hbd : Classical.choose h = Classical.choose h' := by
       exact Sum.inr_injective hEq
     have h1 := (Classical.choose_spec h).2
     have h2 := (Classical.choose_spec h').2
     rw [hbd] at h1
     exact M.def128_bondComponent_eq_of_compOf_eq (A.erase a) (h1.symm.trans h2)
-  · rw [dif_pos h, dif_neg h'] at hEq
+  · rw [dite_eq_left h, dite_eq_right h'] at hEq
     exact absurd hEq (by simp)
-  · rw [dif_neg h, dif_pos h'] at hEq
+  · rw [dite_eq_right h, dite_eq_left h'] at hEq
     exact absurd hEq (by simp)
-  · rw [dif_neg h, dif_neg h'] at hEq
+  · rw [dite_eq_right h, dite_eq_right h'] at hEq
     have hclass : M.atomBondComponent A
         ⟨(Quotient.out c).1,
           Finset.mem_of_mem_erase (Quotient.out c).2⟩ =
@@ -1559,7 +1559,7 @@ theorem def128_thinIndex_of_notMem {a : M.Atom} (ha : a ∉ T) :
     M.def128ThinIndex hbond hacyclic gamma hrank a = 0 := by
   classical
   unfold def128ThinIndex
-  rw [dif_neg ha]
+  rw [dite_eq_right ha]
 
 /-- Definition 12.8(1): the atoms of a component without a cycle get the
 special index `0`. -/
@@ -1568,7 +1568,7 @@ theorem def128_thinIndex_of_not_cyclic {a : M.Atom} (ha : a ∈ T)
     M.def128ThinIndex hbond hacyclic gamma hrank a = 0 := by
   classical
   unfold def128ThinIndex
-  rw [dif_pos ha, if_neg hcyc]
+  rw [dite_eq_left ha, ite_eq_right hcyc]
 
 /-- Definition 12.8(2): the atoms of a component with a cycle get the index
 that Lemma 12.7 assigns. -/
@@ -1579,7 +1579,7 @@ theorem def128_thinIndex_of_cyclic {a : M.Atom} (ha : a ∈ T)
         (M.atomBondComponent T ⟨a, ha⟩)).index a := by
   classical
   unfold def128ThinIndex
-  rw [dif_pos ha, if_pos hcyc]
+  rw [dite_eq_left ha, ite_eq_left hcyc]
 
 /-- Connected atoms of a component with a cycle are indexed by one and the
 same splitting. -/

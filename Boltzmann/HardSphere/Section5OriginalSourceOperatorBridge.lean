@@ -117,7 +117,7 @@ theorem ae_originalForestCreatedClassOperator_eq_masked
       ae_physicalClassOperators_source_created (N := N) (ell := ell) (s_le_N := s_le_N) hd positive two tau]
       with output outside raw classes
     intro density
-    rw [if_pos ⟨target, targetClass⟩]
+    rw [ite_eq_left ⟨target, targetClass⟩]
     calc
       _ = ∑' initial : {initial // product initial = output},
           physicalSourceWeight hd positive two tau.1 source initial.1 * density initial.1 := by

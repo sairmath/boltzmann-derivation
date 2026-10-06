@@ -156,7 +156,7 @@ theorem originalState_regular_iff_of_diagonal
   have pairs := generalCutOriginalBranchPresentation_phasePairs hp ha selection
     (presentations atom) state.1 diagonal
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq]
+    Set.mem_ofPred_eq]
   simp only [generalCutOriginalBranchPresentationFamily, generalCutOriginalState]
   rw [pairs.1, pairs.2]
   rfl

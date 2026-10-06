@@ -54,11 +54,11 @@ private def actualEvents
   refine ⟨eventTime, collisions, overlaps, ?_, ?_⟩
   · intro atom
     dsimp only [eventTime]
-    rw [dif_pos atom.2]
+    rw [dite_eq_left atom.2]
   · intro atom
     have notC : ¬ M.molecule.data.incidence.atomKind atom.1 = .C := by rw [atom.2]; decide
     dsimp only [eventTime]
-    rw [dif_neg notC]
+    rw [dite_eq_right notC]
 
 private theorem parent_order_of_actual_incidence
     {d : ℕ} {epsilon : ℝ} {tau : ℝ≥0}

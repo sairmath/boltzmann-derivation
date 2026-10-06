@@ -70,7 +70,7 @@ theorem exists_suffix_with_definition73PhasePath_reader_of_atoms_eq_append
             have hstart : times start < query := by
               apply after start
               simp only [List.mem_cons, firstEq, true_or]
-            simp only [definition73PhasePath, if_neg (not_le_of_gt hstart)]
+            simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hstart)]
             apply reader phases times query
             intro atom member
             exact after atom (List.mem_cons_of_mem first member)
@@ -87,10 +87,10 @@ theorem definition73PhasePath_of_gt_all_atoms
   induction walk with
   | @finish incoming top atom serial =>
       have hstart := after atom (by simp only [atoms, List.mem_singleton])
-      simp only [definition73PhasePath, if_neg (not_le_of_gt hstart)]
+      simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hstart)]
   | @step incoming bond top child parent serial parentVia rest ih =>
       have hstart := after child (by simp only [atoms, List.mem_cons, true_or])
-      simp only [definition73PhasePath, if_neg (not_le_of_gt hstart)]
+      simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hstart)]
       apply ih
       intro atom member
       exact after atom (List.mem_cons_of_mem child member)

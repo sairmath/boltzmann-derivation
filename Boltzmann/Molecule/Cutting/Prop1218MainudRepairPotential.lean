@@ -125,7 +125,7 @@ theorem p1218_mainud_repair_step_potential
           state.proper.1 noReverse inside (Finset.insert_nonempty _ _) connected alive
         change M.degreeIn (S \ {a, b, c}) q +
           (if q ∈ M.proposition1218StageTwoOvBoundary S S {a, b, c} then 1 else 0) = M.degreeIn S q at law
-        rw [if_pos hq] at law
+        rw [ite_eq_left hq] at law
         have before := p1218_lower_nearProper_degrees state q (Finset.mem_sdiff.mp alive).1
         have after := p1218_lower_nearProper_degrees next q alive
         omega

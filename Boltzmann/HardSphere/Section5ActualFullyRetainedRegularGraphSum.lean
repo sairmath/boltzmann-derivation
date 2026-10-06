@@ -90,20 +90,20 @@ private theorem filtered_expansion
     exact (selection_gate_iff data Lambda
       (le_trans (by decide : 1 ≤ 2) certificate.two_le_Lambda) G).symm
   by_cases supported : allRetainedGate data Lambda forest.1
-  · rw [if_pos supported]
+  · rw [ite_eq_left supported]
     calc
       _ = ∑ G ∈ penroseFiber E (specification.selected forest) (specification.forbidden forest),
           (-1 : ℝ) ^ G.card * ∏ edge ∈ G, event edge := by
         apply Finset.sum_congr rfl
         intro G belongs
-        exact if_pos ((same G belongs).mpr supported)
+        exact ite_eq_left ((same G belongs).mpr supported)
       _ = _ := sum_penroseFiber_factorization E (specification.selected forest)
         (specification.forbidden forest) (specification.selected_subset forest member)
         (specification.selected_disjoint_forbidden forest member) event
-  · rw [if_neg supported]
+  · rw [ite_eq_right supported]
     apply Finset.sum_eq_zero
     intro G belongs
-    exact if_neg (fun regular => supported ((same G belongs).mp regular))
+    exact ite_eq_right (fun regular => supported ((same G belongs).mp regular))
 
 variable {d N ell s : ℕ} (base : Definition55FullOneLayerCMolecule N ell)
   (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
@@ -148,9 +148,9 @@ theorem actualFullyRetainedRegularForestWeight_sum_eq_graphWeight
   by_cases supported :
       (definition510RootedTruncatedPenroseData base s_le_N).AllRootComponentsSmall Lambda forest.1 ∧
         (definition510RootedTruncatedPenroseData base s_le_N).rootedComponentUnion forest.1 = Finset.univ
-  · simp only [if_pos supported]
+  · simp only [ite_eq_left supported]
     rfl
-  · simp only [if_neg supported, mul_zero]
+  · simp only [ite_eq_right supported, mul_zero]
 
 /-- The same finite raw operator identity, before any choice of density. -/
 theorem actualFullyRetainedRegularForestOperator_sum_eq_graphOperator
@@ -186,9 +186,9 @@ theorem actualFullyRetainedRegularForestOperator_sum_eq_graphOperator
       apply Finset.sum_congr rfl
       intro forest _
       by_cases supported : actualFullyRetainedRegularGraphGate base Lambda s_le_N forest.1
-      · simp only [term, if_pos supported]
+      · simp only [term, ite_eq_left supported]
         rfl
-      · simp only [term, if_neg supported, zero_mul, tsum_zero]
+      · simp only [term, ite_eq_right supported, zero_mul, tsum_zero]
 
 /-- Arbitrary permutations of the original roots preserve the entire
 all-retained regular gate. No order condition on a selected forest is used. -/
@@ -265,7 +265,7 @@ theorem ae_actualFullyRetainedRegularGraphWeight_relabel
   · intro G _
     have gate := actualFullyRetainedRegularGraphGate_relabel_iff base Lambda s_le_N admissible roots rootMap G
     by_cases supported : actualFullyRetainedRegularGraphGate base Lambda s_le_N G
-    · rw [if_pos supported, if_pos (gate.mpr supported)]
+    · rw [ite_eq_left supported, ite_eq_left (gate.mpr supported)]
       change (-1 : ℝ) ^ G.card * _ =
         (-1 : ℝ) ^ (G.map (definition510PossibleOverlapRelabelEquiv admissible base).toEmbedding).card *
           ∏ overlap ∈ G.map (definition510PossibleOverlapRelabelEquiv admissible base).toEmbedding,
@@ -278,7 +278,7 @@ theorem ae_actualFullyRetainedRegularGraphWeight_relabel
       intro overlap _
       exact congrArg definition57PropositionIndicator
         (propext (events 0 ell sigma admissible base overlap tau.1))
-    · rw [if_neg supported, if_neg (mt gate.mp supported)]
+    · rw [ite_eq_right supported, ite_eq_right (mt gate.mp supported)]
 
 /-- One actual output conull set precedes every signed density for the
 all-retained original graph operator. The existing null-image consumer

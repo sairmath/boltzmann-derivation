@@ -32,7 +32,7 @@ theorem Section15MaintrCoreRun.outer_records {M : RawIncidence}
   | nil => rfl
   | @cons S T V op steps step tail ih =>
     have nonempty := step.atoms_nonempty.ne_empty
-    simp only [List.map_cons, List.filter_cons, decide_eq_true nonempty, if_true,
+    simp only [List.map_cons, List.filter_cons, decide_eq_true nonempty, ite_true,
       section15GrowthOriginalRecords]
     rw [← step.remaining_eq, ← ih]
 

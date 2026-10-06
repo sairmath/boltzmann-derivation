@@ -52,7 +52,7 @@ theorem alexanderOriginalTrajectory_spec
     (existsPath : OriginalDynamicsExistsAt ε Z) :
     OriginalHardSphereTrajectory ε Z (alexanderOriginalTrajectory ε Z) := by
   unfold alexanderOriginalTrajectory
-  rw [dif_pos existsPath]
+  rw [dite_eq_left existsPath]
   exact Classical.choose_spec existsPath
 
 /-- Any actual original trajectory equals the chosen one, by the proved
@@ -79,7 +79,7 @@ theorem alexanderOriginalFlow_zero
     alexanderOriginalFlow ε 0 Z = Z := by
   by_cases existsPath : OriginalDynamicsExistsAt ε Z
   · exact (alexanderOriginalTrajectory_spec existsPath).initial
-  · simp only [alexanderOriginalFlow, alexanderOriginalTrajectory, dif_neg existsPath]
+  · simp only [alexanderOriginalFlow, alexanderOriginalTrajectory, dite_eq_right existsPath]
 
 /-- The actual original forward maps satisfy the semigroup law. It follows
 from exact restart and arbitrary-original uniqueness on the certified
@@ -95,7 +95,7 @@ theorem alexanderOriginalFlow_add
     have same := restart.eq_alexanderOriginalTrajectory hε
     exact congrFun same t
   · have stationary (u : ℝ≥0) : alexanderOriginalFlow ε u Z = Z := by
-      simp only [alexanderOriginalFlow, alexanderOriginalTrajectory, dif_neg existsPath]
+      simp only [alexanderOriginalFlow, alexanderOriginalTrajectory, dite_eq_right existsPath]
     rw [stationary (s + t), stationary s, stationary t]
 
 /-- Almost every nonoverlapping initial configuration is in the exact

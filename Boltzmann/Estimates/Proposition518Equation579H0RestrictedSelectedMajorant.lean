@@ -137,7 +137,7 @@ private theorem abs_equation579FixedPenroseMultiplier_le_selected
       simp [penroseEventIndicator, hevent]
   have hallowed_le_one : allowed ≤ 1 := by
     unfold allowed
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro edge _
       by_cases hevent : equation579UnorderedPenroseCloseEvent z epsilon edge <;>
         simp [penroseEventIndicator, hevent]
@@ -270,7 +270,7 @@ theorem abs_equation579H0FilteredAmbientSeriesSum_le_selectedMajorant
       by_cases hH0 :
           (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
-      · simp only [hH0, if_true, abs_mul]
+      · simp only [hH0, ite_true, abs_mul]
         have hH1 := equation579H1_subset_H0_of_h0Candidate_eq H1 H0 F hH0
         rw [equation579AmbientSeriesRealCoefficient_eq_h0Local_mul_outside
           data H H0 H1 hH hH1 z]

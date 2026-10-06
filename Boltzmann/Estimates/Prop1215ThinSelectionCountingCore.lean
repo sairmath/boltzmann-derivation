@@ -535,7 +535,7 @@ theorem q1215Corepartner_spec (sel : q1215ThinUpper data hbond Rf gamma K)
           (q1215CorePartner sel zeta p) := by
   classical
   unfold q1215CorePartner
-  rw [dif_pos h]
+  rw [dite_eq_left h]
   exact h.choose_spec
 
 noncomputable def q1215CoreS3 (sel : q1215ThinUpper data hbond Rf gamma K)

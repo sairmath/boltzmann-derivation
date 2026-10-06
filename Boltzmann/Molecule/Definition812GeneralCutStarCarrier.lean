@@ -159,7 +159,7 @@ theorem originalStarBlockEncode_decode (block : OriginalStarBlocks hpath selecti
   classical
   rcases block with untouched | ⟨⟨edgeClass, classAffected⟩, ⟨⟨edge, isBond⟩, member⟩⟩
   · unfold originalStarBlockDecode originalStarBlockEncode
-    rw [dif_neg untouched.val.property]
+    rw [dite_eq_right untouched.val.property]
   · have classEq : M.maximalOvSegmentOf edge = edgeClass :=
       canonicalOriginalBond_class hpath edgeClass ⟨⟨edge, isBond⟩, member⟩
     have affected : OriginalEdgeAffected hpath selection edge := by
@@ -168,7 +168,7 @@ theorem originalStarBlockEncode_decode (block : OriginalStarBlocks hpath selecti
       exact classAffected
     change originalStarBlockEncode hpath selection
       ⟨edge, (M.mem_starEdges _).mpr (Or.inl isBond)⟩ = _
-    rw [originalStarBlockEncode, dif_pos affected]
+    rw [originalStarBlockEncode, dite_eq_left affected]
     subst edgeClass
     rfl
 

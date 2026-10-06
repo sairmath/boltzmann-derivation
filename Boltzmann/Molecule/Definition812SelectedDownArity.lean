@@ -216,9 +216,9 @@ theorem mem_selectedDownPorts_iff (A : Finset (Fin (q + 1))) (nonempty : A.Nonem
   classical
   by_cases later : (selectedBelow A down.val).Nonempty
   · rw [portEdge_eq_selectedDown_iff_of_later A nonempty down later port]
-    simp only [selectedDownPorts, dif_pos later, Finset.mem_insert, Finset.mem_singleton]
+    simp only [selectedDownPorts, dite_eq_left later, Finset.mem_insert, Finset.mem_singleton]
   · rw [portEdge_eq_selectedDown_iff_of_no_later A nonempty down later port]
-    simp only [selectedDownPorts, dif_neg later, Finset.mem_singleton]
+    simp only [selectedDownPorts, dite_eq_right later, Finset.mem_singleton]
 
 theorem card_selectedDownPorts_of_later (A : Finset (Fin (q + 1))) (down : SelectedDown A)
     (later : (selectedBelow A down.val).Nonempty) : (selectedDownPorts A down).card = 2 := by

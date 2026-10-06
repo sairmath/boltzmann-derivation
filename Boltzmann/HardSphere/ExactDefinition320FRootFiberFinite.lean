@@ -184,7 +184,7 @@ theorem labeledMoleculeEquivalent_of_exactFRepresentativeCode_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line hroot
   have hline := congrFun hlabels' line
-  simp only [dif_pos hroot, Option.some.injEq, Subtype.mk.injEq] at hline
+  simp only [dite_eq_left hroot, Option.some.injEq, Subtype.mk.injEq] at hline
   exact hline.symm
 
 /-! ## Encoding the fixed-root fiber -/

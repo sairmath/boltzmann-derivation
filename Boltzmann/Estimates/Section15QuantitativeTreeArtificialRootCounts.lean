@@ -88,9 +88,9 @@ theorem artificial_isRootLine_iff (line : source.molecule.data.incidence.Line) :
   unfold LayerData.IsRootLine
   rw [artificial_finishLayer]
   by_cases member : line ∈ chosen
-  · rw [if_pos member]
+  · rw [ite_eq_left member]
     exact iff_of_true rfl (Or.inr member)
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     exact ⟨Or.inl, fun h => h.resolve_right member⟩
 
 variable {source chosen}
@@ -105,9 +105,9 @@ theorem artificial_lineOccursAt_iff (chosenTop : ChosenTopLines source chosen)
   intro _
   rw [artificial_finishLayer]
   by_cases member : line ∈ chosen
-  · rw [if_pos member, finishLayer_eq_top_of_chosen chosenTop member]
+  · rw [ite_eq_left member, finishLayer_eq_top_of_chosen chosenTop member]
     exact iff_of_true trivial (AtomLayer.le_upper layer)
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     exact Iff.rfl
 
 theorem artificial_lineCrossesAt_iff (chosenTop : ChosenTopLines source chosen)
@@ -121,14 +121,14 @@ theorem artificial_lineCrossesAt_iff (chosenTop : ChosenTopLines source chosen)
   intro _
   rw [artificial_finishLayer]
   by_cases member : line ∈ chosen
-  · rw [if_pos member, finishLayer_eq_top_of_chosen chosenTop member]
+  · rw [ite_eq_left member, finishLayer_eq_top_of_chosen chosenTop member]
     refine iff_of_true trivial ?_
     change layer.1 < source.molecule.data.layers.bounds.ellHi
     have upper := AtomLayer.le_upper layer
     have distinct : layer.1 ≠ source.molecule.data.layers.bounds.ellHi := fun equal =>
       notTop (Subtype.ext equal)
     omega
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     exact Iff.rfl
 
 theorem artificial_linesOccurringAt (chosenTop : ChosenTopLines source chosen)

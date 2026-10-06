@@ -165,11 +165,11 @@ private theorem coefficient_eq (Q : Finset ℕ) (root : LabelConfiguration d Q) 
   rw [equation570CumulantFamilyOfCorrelation_eq]
   apply congrArg (fun value => (target hd positive f0 finite).coherent.value Q root - value)
   rw [← Finset.sum_erase_add _ _ (Finset.mem_univ (top Q))]
-  simp only [if_true, add_zero]
+  simp only [ite_true, add_zero]
   apply Finset.sum_congr rfl
   intro H member
   have absent : H ≠ top Q := (Finset.mem_erase.mp member).1
-  rw [if_neg absent]
+  rw [ite_eq_right absent]
   rfl
 
 private def permutation {Q R : Finset ℕ}
@@ -224,10 +224,10 @@ private theorem tensor_read {Q R : Finset ℕ}
   by_cases belongs : label.1 ∈ H.1
   · have mapped : (names label).1 ∈ (subsetNames names H).1 :=
       (subsetNames_mem names H label).mpr belongs
-    simp only [if_pos belongs, if_pos mapped]
+    simp only [ite_eq_left belongs, ite_eq_left mapped]
   · have mapped : (names label).1 ∉ (subsetNames names H).1 :=
       (subsetNames_mem names H label).not.mpr belongs
-    simp only [if_neg belongs, if_neg mapped]
+    simp only [ite_eq_right belongs, ite_eq_right mapped]
 
 private theorem term_read {Q R : Finset ℕ}
     (names : {label : ℕ // label ∈ Q} ≃ {label : ℕ // label ∈ R}) (H : Equation570Subset Q)
@@ -261,11 +261,11 @@ private theorem coefficient_natural {Q R : Finset ℕ}
       apply Fintype.sum_equiv (subsetNames names)
       intro H
       by_cases topH : H = top Q
-      · rw [topH, subsetNames_top, if_pos rfl, if_pos rfl]
+      · rw [topH, subsetNames_top, ite_eq_left rfl, ite_eq_left rfl]
       · have notTop : subsetNames names H ≠ top R := by
           intro same
           exact topH ((subsetNames names).injective (same.trans (subsetNames_top names).symm))
-        rw [if_neg topH, if_neg notTop]
+        rw [ite_eq_right topH, ite_eq_right notTop]
         symm
         apply term_read hd positive f0 finite names H
         intro previous
@@ -320,9 +320,9 @@ private theorem coefficient_integrable (Q : Finset ℕ) :
           Integrable (fun root : LabelConfiguration d Q =>
             if H = top Q then 0 else term hd positive f0 finite H root) := by
         by_cases topH : H = top Q
-        · simp only [if_pos topH]
+        · simp only [ite_eq_left topH]
           exact integrable_zero _ _ _
-        · simp only [if_neg topH]
+        · simp only [ite_eq_right topH]
           apply term_integrable hd positive f0 finite H
           apply ih H.1
           exact Finset.ssubset_iff_subset_ne.mpr

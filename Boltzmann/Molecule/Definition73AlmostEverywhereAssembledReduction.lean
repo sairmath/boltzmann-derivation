@@ -68,7 +68,7 @@ theorem ae_definition73ScheduledRegularJointMeasure_assembledGeneralAssociatedRe
   have dimensionPositive : 0 < d := by omega
   have injectiveAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' domainMeasurable, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       schedule.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         hWF.linePathWellFormed presentations dimensionPositive hepsilon data.layers tau
   have regularAE : ∀ᵐ state ∂joint.restrict domain,

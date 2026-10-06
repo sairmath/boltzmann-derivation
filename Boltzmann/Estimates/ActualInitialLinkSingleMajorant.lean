@@ -51,16 +51,16 @@ theorem admissible_initialLink_value_le_single_near_closed
       exact Real.rpow_le_one positive.le small (initialLinkUpsilon_pos d).le
   have restBound :
       (data.incidence.linkFinset.erase link).prod contribution ≤ 1 :=
-    Finset.prod_le_one (fun other _ => nonnegative other)
+    Finset.prod_le_one₀ (fun other _ => nonnegative other)
       (fun other _ => atMostOne other)
   have chosenBound : initialLinks.value z ≤ contribution link := by
     rw [valueEq, ← Finset.mul_prod_erase data.incidence.linkFinset contribution
       (data.incidence.mem_linkFinset link)]
     exact mul_le_of_le_one_right (nonnegative link) restBound
   by_cases near : initialLinkDistance wf labels z link ≤ epsilon
-  · rw [if_pos near]
+  · rw [ite_eq_left near]
     exact chosenBound.trans (atMostOne link)
-  · rw [if_neg near]
+  · rw [ite_eq_right near]
     have chosenEq : contribution link = initialLinkFarFactor d epsilon := by
       rcases allowed link with allowedNear | allowedFar
       · exact (near allowedNear.1).elim

@@ -90,11 +90,11 @@ private theorem zeroComplement_mul_selected {d s : ℕ} (H : PaperLabelSubset s)
     have selectedOne :
         (∏ vertex : {vertex : Equation571InitialVertex (paperParticleLabelSet s) // selected vertex},
           if vertex.1.1 ∈ H.1 then 1 else factor (z vertex.1)) = 1 :=
-      Finset.prod_eq_one (fun vertex _ => if_pos vertex.2)
+      Finset.prod_eq_one (fun vertex _ => ite_eq_left vertex.2)
     rw [selectedOne, one_mul]
     apply Finset.prod_congr rfl
     intro vertex _
-    exact if_neg vertex.2
+    exact ite_eq_right vertex.2
   rw [complementRead, priorRead, mul_comm]
   exact Fintype.prod_subtype_mul_prod_subtype selected
     (fun vertex : Equation571InitialVertex (paperParticleLabelSet s) => factor (z vertex))
@@ -130,7 +130,7 @@ private theorem zeroCoherentDifference_le_nonempty {d s : ℕ} (f0 : OneParticle
   have emptyTerm : zeroCoherentTerm empty (fun phase => (f0 phase).toReal) cumulant z =
       ∏ vertex : Equation571InitialVertex (paperParticleLabelSet s), (f0 (z vertex)).toReal := by
     simp only [zeroCoherentTerm, empty, cumulant.empty_eq_one, zeroComplementTensor,
-      Finset.notMem_empty, if_false, mul_one]
+      Finset.notMem_empty, ite_false, mul_one]
   have difference : actualCoherentTensorDensity s (fun phase => (f0 phase).toReal) cumulant z -
       (∏ vertex : Equation571InitialVertex (paperParticleLabelSet s), (f0 (z vertex)).toReal) =
       ∑ H ∈ (Finset.univ : Finset (PaperLabelSubset s)).erase empty,

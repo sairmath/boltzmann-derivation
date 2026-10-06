@@ -2,7 +2,7 @@ module
 
 public import Boltzmann.Estimates.Section92TruncationMemberFacts
 public import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
-public import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+public import all Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 /-!
 # The four readings of the source facts in the per-leaf (9.81) engine
@@ -49,7 +49,6 @@ namespace Boltzmann.Estimates.Section92TruncationMemberFacts
 open Classical MeasureTheory Boltzmann.Molecule Boltzmann.HardSphere Boltzmann.Kinetic
 open scoped ENNReal BigOperators
 
-open private radius_le_log_power from Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 noncomputable section
 

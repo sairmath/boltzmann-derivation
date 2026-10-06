@@ -41,12 +41,12 @@ private theorem restoreOtherEdges_measurable {d : ℕ} {M : RawIncidence} {atom 
     Measurable (restoreOtherEdges (d := d) p) := by
   unfold restoreOtherEdges
   apply Measurable.prodMk _ measurable_snd
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   by_cases outside : edge ∉ p.outgoingEdgeSupport
-  · simp only [dif_pos outside]
+  · simp only [dite_eq_left outside]
     exact (measurable_pi_apply _).comp measurable_fst
-  · simp only [dif_neg outside]
+  · simp only [dite_eq_right outside]
     exact measurable_const
 
 namespace MoleculeData
@@ -71,7 +71,7 @@ private theorem input_restore_retained (data : MoleculeData)
         simpa only [p.topEdgeAtSlot_zero, ← first] using edge.2
       · apply p.not_isBottomEnd_topEdgeAtSlot path 1
         simpa only [p.topEdgeAtSlot_one, ← second] using edge.2
-    exact dif_pos outside
+    exact dite_eq_left outside
   · rfl
 
 /-- The actual signed input (14.1), including the whole strict time domain,

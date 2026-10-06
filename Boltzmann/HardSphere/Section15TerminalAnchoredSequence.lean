@@ -46,7 +46,7 @@ theorem terminalAnchoredRoots_current (k : PositiveCumulantLayerIndex ell.1) :
     sequence.terminalAnchoredRoots (equation587CurrentRootIndex k) =
       (sequence.terminalAnchoredPiece k).labels.rootLabelSet (sequence.terminalAnchoredPiece k).data.layers := by
   simp only [terminalAnchoredRoots, equation587CurrentRootIndex_value,
-    dif_pos (Finset.mem_Icc.mp k.2).1]
+    dite_eq_left (Finset.mem_Icc.mp k.2).1]
 
 /-- The incoming root family is the SAME finite image already shown to
 have exactly the old selected-line carrier and cardinality. -/

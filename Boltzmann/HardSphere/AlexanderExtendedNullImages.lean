@@ -68,7 +68,7 @@ theorem volume_image_alexanderExtendedInvariantFlow_of_null
     change realization.flowMap T Z ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.flowMap,
       ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using badZ
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using badZ
   · apply Or.inr
     let certificate : ExtendedDynamicsCertificate ε Z := realization.certificate Z exceptional
     obtain ⟨word, domain, value⟩ := certificate.exists_forwardRawWord T

@@ -168,7 +168,7 @@ theorem measurableSet_definition75ClosedScheduleAdjacentTimes
       {times : Definition73RealAtomTimes M |
         definition75ClosedScheduleAdjacentTimes schedule times} := by
   unfold definition75ClosedScheduleAdjacentTimes
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine MeasurableSet.iInter fun index ↦
     MeasurableSet.iInter fun previous ↦ ?_
   by_cases hprevious :
@@ -187,7 +187,7 @@ theorem measurableSet_definition75ClosedScheduleTimeDomain
     MeasurableSet
       (definition75ClosedScheduleTimeDomain schedule layers tau tMin) := by
   unfold definition75ClosedScheduleTimeDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   apply MeasurableSet.inter
   · refine MeasurableSet.iInter fun index ↦ ?_
     exact measurableSet_Icc.preimage

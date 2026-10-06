@@ -68,14 +68,14 @@ theorem zeroExpansion_mem_regularContact_iff
       state.2 atom := by
     change (if h : (deletion.atomEquiv.symm atom).val = deletion.site.atom then 0
       else state.2 (deletion.atomEquiv ⟨(deletion.atomEquiv.symm atom).val, h⟩)) = _
-    rw [dif_neg (deletion.atomEquiv.symm atom).property]
+    rw [dite_eq_right (deletion.atomEquiv.symm atom).property]
     change state.2 (deletion.atomEquiv (deletion.atomEquiv.symm atom)) = _
     rw [Equiv.apply_symm_apply]
   have kind : source.incidence.atomKind (deletion.atomEquiv.symm atom).val =
       target.incidence.atomKind atom := by
     simpa only [Equiv.apply_symm_apply] using
       (deletion.atomKind_map (deletion.atomEquiv.symm atom)).symm
-  simp only [definition73RegularContactStateSet, mem_setOf_eq, incoming, outgoing, time, kind]
+  simp only [definition73RegularContactStateSet, mem_ofPred_eq, incoming, outgoing, time, kind]
   rfl
 
 /-- The literal expansion supplies exactly the two deleted copies and the

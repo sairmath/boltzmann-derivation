@@ -181,7 +181,7 @@ private theorem class_bound (capPositive : 1 ≤ parameters.Lambda)
             ∑ permutation, max (term permutation head) 0 := by
         funext head
         unfold actualErrorClassPropagatedAbsoluteResidual
-        rw [dif_pos present]
+        rw [dite_eq_left present]
         change (if active : anchor.representative.1.data.IsFull then
           ENNReal.ofReal (definition48InverseFactorialReal (definition537Definition511FErrorParticleCount cls - s)) *
             ∑ permutation, ENNReal.ofReal (marginal (base cls anchor active permutation) hd positive tau
@@ -189,7 +189,7 @@ private theorem class_bound (capPositive : 1 ≤ parameters.Lambda)
           else 0).toReal = _
         have coefficientNonnegative : 0 ≤ definition48InverseFactorialReal
             (definition537Definition511FErrorParticleCount cls - s) := ENNReal.toReal_nonneg
-        rw [dif_pos full, ENNReal.toReal_mul, ENNReal.toReal_ofReal coefficientNonnegative,
+        rw [dite_eq_left full, ENNReal.toReal_mul, ENNReal.toReal_ofReal coefficientNonnegative,
           ENNReal.toReal_sum (fun _ _ => ENNReal.ofReal_ne_top)]
         simp only [ENNReal.toReal_ofReal']
         rfl
@@ -208,19 +208,19 @@ private theorem class_bound (capPositive : 1 ≤ parameters.Lambda)
           fun _ => 0 := by
         funext head
         unfold actualErrorClassPropagatedAbsoluteResidual
-        rw [dif_pos present]
+        rw [dite_eq_left present]
         change (if active : anchor.representative.1.data.IsFull then
           ENNReal.ofReal (definition48InverseFactorialReal (definition537Definition511FErrorParticleCount cls - s)) *
             ∑ permutation, ENNReal.ofReal (marginal (base cls anchor active permutation) hd positive tau
               (fun initial => |residual (molecule (base cls anchor active permutation)).data.incidence.lineCount initial|) head)
           else 0).toReal = 0
-        rw [dif_neg full, ENNReal.toReal_zero]
+        rw [dite_eq_right full, ENNReal.toReal_zero]
       rw [read]
       exact ⟨integrable_zero _ _ _, (integral_zero _ _).trans_le nonnegative⟩
   · have read : (fun head => (actualErrorClassPropagatedAbsoluteResidual hd positive tau cls residual head).toReal) =
         fun _ => 0 := by
       funext head
-      rw [actualErrorClassPropagatedAbsoluteResidual, dif_neg present, ENNReal.toReal_zero]
+      rw [actualErrorClassPropagatedAbsoluteResidual, dite_eq_right present, ENNReal.toReal_zero]
     rw [read]
     exact ⟨integrable_zero _ _ _, (integral_zero _ _).trans_le nonnegative⟩
 end Class

@@ -93,7 +93,7 @@ private theorem measurable_expanded {source target : MoleculeData} {d : ℕ}
       fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧
           target.incidence.edgeForm edge = .emptyEnd} => input.1) :=
-    measurable_pi_lambda _ fun _ => measurable_fst
+    Measurable.of_eval fun _ => measurable_fst
   exact (measurable_zeroExpansion deletion).comp
     ((deletedWholeStateEquiv deletion d).measurable.comp
       (measurable_snd.prodMk copies))

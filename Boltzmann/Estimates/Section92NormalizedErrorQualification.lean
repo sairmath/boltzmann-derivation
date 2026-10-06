@@ -90,7 +90,7 @@ theorem clauseDAt_iff_original
     else ∃ previous : AtomLayer original.molecule.data.layers.bounds,
       original.molecule.data.Definition320ClauseDAbove layer previous) ↔ _
   by_cases bottom : layer = original.molecule.data.layers.bounds.bottom
-  · simp only [if_pos bottom]
+  · simp only [ite_eq_left bottom]
     unfold InitialGainSet.Definition320ClauseDBottom
     change (∀ line ∈ original.molecule.data.layers.linesCrossingAt
         original.molecule.data.layers.bounds.bottom,
@@ -105,7 +105,7 @@ theorem clauseDAt_iff_original
         (normalizedSource original lowest forest candidate).gain.LineHasInitialSupport
           (normalizedSource original lowest forest candidate).molecule.wellFormed line) ↔ _
     simp only [lineHasInitialSupport_iff_original]
-  · simp only [if_neg bottom]
+  · simp only [ite_eq_right bottom]
 
 /-- The actual Ferr predicate retains every strictly lower clause and the
 original unique exceptional top component. -/

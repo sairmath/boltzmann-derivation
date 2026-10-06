@@ -222,7 +222,7 @@ theorem exists_step_of_mem_upRunPieces (M : RawIncidence) :
       intro X hX
       obtain ⟨st, A⟩ := e
       by_cases hA : A = ∅
-      · simp only [upRunPieces, hA, if_true] at hX
+      · simp only [upRunPieces, hA, ite_true] at hX
         obtain ⟨st', A', hmem, hA', rfl⟩ := ih hX
         exact ⟨st', A', List.mem_cons_of_mem _ hmem, hA', rfl⟩
       · rw [M.upRunPieces_cons_of_ne st hA] at hX

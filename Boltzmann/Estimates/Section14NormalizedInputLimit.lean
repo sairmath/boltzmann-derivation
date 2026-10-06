@@ -55,7 +55,7 @@ private theorem input_measurable (tau : PositiveLayerWidth) (time : ℝ)
         Definition73RealAtomTimes (B).data.incidence)))
         (measurable_const : Measurable (fun _ : State => time))) using 1
     ext state
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   apply Measurable.ite ((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage
     measurable_snd |>.inter cutoff)

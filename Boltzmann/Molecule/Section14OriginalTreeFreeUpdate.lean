@@ -81,7 +81,7 @@ theorem section14OriginalTree_free_update_chart {d : ℕ}
         (Function.update_of_ne distinct.symm phase base).symm
     · have second : freeLine = owners.2 := owner.resolve_left first
       simp only [show ¬ M.section14OriginalTreeFreeOwner uniqueRoot connected hasAtom allDescendants rhoZero schedule index =
-          (actualBottomOwnerPair schedule presentations index).1 from first, if_false]
+          (actualBottomOwnerPair schedule presentations index).1 from first, ite_false]
       change topAtSlot 0 (base owners.1) phase =
         (Function.update base freeLine phase owners.1, Function.update base freeLine phase owners.2)
       rw [second]

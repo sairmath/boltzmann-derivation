@@ -174,7 +174,7 @@ theorem measure_jointStrictPreimage_definition73LiteralResidual_eq_zero
         history.2 ∈ definition73FixedBottomPrintedStrictStratum
           hpath presentations history.1} := by
     simpa only [definition73FixedBottomPrintedStrictStratum,
-      Set.mem_preimage, Prod.mk.eta, Set.setOf_mem_eq] using
+      Set.mem_preimage, Prod.mk.eta, Set.ofPred_mem_eq] using
       measurableSet_definition73PrintedHistoryStrictStratum (d := d) hpath presentations
   have jointEventMeasurable : MeasurableSet
       {history : Definition73BottomEndPhaseConfiguration d M ×
@@ -206,7 +206,7 @@ theorem measure_jointStrictPreimage_definition73LiteralResidual_eq_zero
           outputs ∈ definition73FixedBottomPrintedStrictStratum hpath presentations bottom ∧
           definition73FixedBottomLiteralPrintedResidual
             hpath presentations epsilon bottom outputs ∈ nullSet} := by
-      simpa only [jointEvent, Set.preimage_setOf_eq] using
+      simpa only [jointEvent, Set.preimage_ofPred_eq] using
         jointEventMeasurable.preimage sectionMeasurable
     have fiberSetEq : Prod.mk bottom ⁻¹' jointEvent =
         {outputs : M.Atom → Definition73LocalPhaseTimeOutput d |

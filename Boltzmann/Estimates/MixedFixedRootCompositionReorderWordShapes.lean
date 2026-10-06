@@ -574,32 +574,32 @@ theorem isolatedWitness_of_mem_refineComponent {M : RawIncidence} (select : Bool
     (isolated : B.tag = .isolated) : IsolatedWitness B := by
   unfold refineComponent at member
   by_cases htwo : X.IsTwo
-  · rw [if_pos htwo, List.mem_singleton] at member
+  · rw [ite_eq_left htwo, List.mem_singleton] at member
     subst member
     exact Tag.noConfusion isolated
-  rw [if_neg htwo] at member
+  rw [ite_eq_right htwo] at member
   by_cases hthree : X.IsThree
-  · rw [if_pos hthree, List.mem_singleton] at member
+  · rw [ite_eq_left hthree, List.mem_singleton] at member
     subst member
     exact Tag.noConfusion isolated
-  rw [if_neg hthree] at member
+  rw [ite_eq_right hthree] at member
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · rw [if_pos hiso, List.mem_singleton] at member
+  · rw [ite_eq_left hiso, List.mem_singleton] at member
     subst member
     rcases hiso with ⟨n, hn, _⟩ | ⟨m, n, different, hatoms, bond, _, _⟩
     · exact Or.inl ⟨n, hn⟩
     · obtain ⟨p, q, pOwner, qOwner, _, _, pSees, qSees⟩ := bond
       exact Or.inr ⟨m, n, p, q, different, hatoms, pOwner, qOwner, pSees, qSees⟩
-  rw [if_neg hiso] at member
+  rw [ite_eq_right hiso] at member
   by_cases hA : X.IsThirtyThreeA
-  · rw [dif_pos hA] at member
+  · rw [dite_eq_left hA] at member
     simp only [List.mem_cons, List.not_mem_nil, or_false] at member
     rcases member with same | same
     · subst same
       exact Tag.noConfusion isolated
     · subst same
       exact Tag.noConfusion isolated
-  · rw [dif_neg hA] at member
+  · rw [dite_eq_right hA] at member
     exact absurd member List.not_mem_nil
 
 theorem isolatedWitness_of_mem_refinePlan {M : RawIncidence} (select : ℕ → Bool)

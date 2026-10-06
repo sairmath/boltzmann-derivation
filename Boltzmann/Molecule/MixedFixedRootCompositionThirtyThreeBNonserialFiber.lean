@@ -278,10 +278,10 @@ theorem fiber_eq_of_restricted_joint (schedule : M.Definition73AtomLinearization
     intro fixed state outside
     by_cases inside : (chart fixed).2 ∈ ball
     · have value : H (fixed, state) = P (stateShift (beta - (chart fixed).2) state) := by
-        simp only [H, Set.indicator, Set.mem_setOf_eq, inside, if_true]
+        simp only [H, Set.indicator, Set.mem_ofPred_eq, inside, ite_true]
       rw [value]
       exact support _ (fun mem => outside ((sepShift _ state).mp mem))
-    · simp only [H, Set.indicator, Set.mem_setOf_eq, inside, if_false]
+    · simp only [H, Set.indicator, Set.mem_ofPred_eq, inside, ite_false]
   have law := joint H hH hHsupport
   -- the source side
   have restrictMeasurable : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d M =>
@@ -310,7 +310,7 @@ theorem fiber_eq_of_restricted_joint (schedule : M.Definition73AtomLinearization
         exact this
       have chartValue : (chart (definition73RestrictFixedPhase d M state.1)).2 = gamma :=
         (chartBottom state.1).trans bottomValue
-      simp only [H, Set.indicator, Set.mem_setOf_eq, chartValue]
+      simp only [H, Set.indicator, Set.mem_ofPred_eq, chartValue]
     rw [lintegral_raw_congr_bottom schedule hpath presentations epsilon _ reads]
     by_cases inside : gamma ∈ ball
     · simp only [Set.indicator_of_mem inside]
@@ -370,7 +370,7 @@ theorem fiber_eq_of_restricted_joint (schedule : M.Definition73AtomLinearization
       have test : (fun state => H (chart.symm pair, state)) =
           fun state => P (stateShift (beta - pair.2) state) := by
         funext state
-        simp only [H, Set.indicator, Set.mem_setOf_eq, chartRead, inside, if_true]
+        simp only [H, Set.indicator, Set.mem_ofPred_eq, chartRead, inside, ite_true]
       rw [test]
       obtain ⟨t, g⟩ := pair
       rw [kernelShift P hP]
@@ -378,7 +378,7 @@ theorem fiber_eq_of_restricted_joint (schedule : M.Definition73AtomLinearization
     · rw [Set.indicator_of_notMem inside]
       have test : (fun state => H (chart.symm pair, state)) = fun _ => 0 := by
         funext state
-        simp only [H, Set.indicator, Set.mem_setOf_eq, chartRead, inside, if_false]
+        simp only [H, Set.indicator, Set.mem_ofPred_eq, chartRead, inside, ite_false]
       rw [test, lintegral_zero]
   have boundaryMeasurable : Measurable (fun pair : PhasePoint d × PhasePoint d =>
       ball.indicator (fun g => ∫⁻ state, P state ∂κ (pair.1 + (beta - g), beta)) pair.2) := by

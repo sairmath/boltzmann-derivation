@@ -95,7 +95,7 @@ theorem definition73TwoLinePhaseMeasurableEquiv_symm_apply {M : RawIncidence} {d
   · by_cases hsecond : line = second
     · subst line
       simpa [hfirst] using congrArg (fun p ↦ p.1.2) readers
-    · simpa only [dif_neg hfirst, dif_neg hsecond] using
+    · simpa only [dite_eq_right hfirst, dite_eq_right hsecond] using
         congrFun (congrArg Prod.snd readers) ⟨line, not_or_intro hfirst hsecond⟩
 
 /-- Ordinary ALL-line phase volume factors into the ordered active

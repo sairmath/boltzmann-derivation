@@ -660,7 +660,7 @@ private theorem stationaryContact_admissible :
   · have hempty :
         velocityDiscontinuityTimes stationaryContactTrajectory = ∅ := by
       ext time
-      simp only [velocityDiscontinuityTimes, Set.mem_setOf_eq,
+      simp only [velocityDiscontinuityTimes, Set.mem_ofPred_eq,
         Set.mem_empty_iff_false, iff_false]
       rintro ⟨particle, hdiscontinuous⟩
       apply hdiscontinuous

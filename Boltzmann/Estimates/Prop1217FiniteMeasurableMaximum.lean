@@ -55,7 +55,7 @@ theorem q1217_finite_maximum_code_measurable {X : Type*} [MeasurableSpace X] {n 
       {state | (code ∈ family ∧ ∀ other ∈ family, score other state ≤ score code state) ∧
         ∀ other : Fin n, (other ∈ family ∧ ∀ next ∈ family, score next state ≤ score other state) → code ≤ other} := by
     ext state
-    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_setOf_eq, q1217FiniteMaximumCode,
+    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_ofPred_eq, q1217FiniteMaximumCode,
       Finset.min'_eq_iff, maxima, Finset.mem_filter]
   rw [description]
   measurability

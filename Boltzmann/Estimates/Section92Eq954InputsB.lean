@@ -152,16 +152,16 @@ theorem count_bounds (mol : M.CutMolecule)
     simp only [hX, Option.map_some, Option.getD_some, Option.some.injEq, exists_eq_left']
     unfold posShape
     rcases hclass i mol[i] hX with good | normal | four
-    · rw [if_pos good]
+    · rw [ite_eq_left good]
       split_ifs <;> omega
     · rcases hnormal _ _ normal with two | three | thirtyThree
-      · rw [if_pos (Or.inl two)]
+      · rw [ite_eq_left (Or.inl two)]
         split_ifs <;> omega
-      · rw [if_pos ⟨three, normal⟩]
+      · rw [ite_eq_left ⟨three, normal⟩]
         omega
-      · rw [if_pos (Or.inr thirtyThree)]
+      · rw [ite_eq_left (Or.inr thirtyThree)]
         split_ifs <;> omega
-    · rw [if_pos four]
+    · rw [ite_eq_left four]
       split_ifs <;> omega
   · rw [← Finset.sum_add_distrib]
     apply Finset.sum_le_sum
@@ -171,21 +171,21 @@ theorem count_bounds (mol : M.CutMolecule)
     simp only [hX, Option.map_some, Option.getD_some, Option.some.injEq, exists_eq_left']
     unfold negShape
     by_cases hneg : mol[i].IsFour ∨ mol[i].IsFortyFour
-    · rw [if_pos hneg]
+    · rw [ite_eq_left hneg]
       rcases hneg with four | fortyFour
-      · rw [if_pos four]
+      · rw [ite_eq_left four]
         split_ifs <;> omega
       · rcases hclass i mol[i] hX with good | normal | four
-        · rw [if_pos good]
+        · rw [ite_eq_left good]
           split_ifs <;> omega
         · exfalso
           rcases hnormal _ _ normal with two | three | thirtyThree
           · exact not_isTwo_of_isFortyFour fortyFour two
           · exact not_isThree_of_isFortyFour fortyFour three
           · exact not_isThirtyThree_of_isFortyFour fortyFour thirtyThree
-        · rw [if_pos four]
+        · rw [ite_eq_left four]
           split_ifs <;> omega
-    · rw [if_neg hneg]
+    · rw [ite_eq_right hneg]
       omega
 
 end Shapes

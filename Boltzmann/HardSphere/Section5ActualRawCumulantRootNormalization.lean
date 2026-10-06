@@ -301,7 +301,7 @@ private theorem ae_orbit_normalization
       exact equal
     filter_upwards [terms] with z equal
     unfold actualMarkedRepresentativeOrbitScalar
-    rw [dif_pos targetSupported, dif_pos supported]
+    rw [dite_eq_left targetSupported, dite_eq_left supported]
     apply congrArg (fun numerator : ℝ => numerator /
       (marked.molecule.1.data.layers.nonrootLineNumber.factorial : ℝ))
     rw [← Equiv.sum_comp (orbitMap marked)]
@@ -311,8 +311,8 @@ private theorem ae_orbit_normalization
   · have targetUnsupported : ¬ ((ranked marked).molecule.1.data.IsFull ∧
         (ranked marked).molecule.1.data.incidence.linkCount = 0) := supported
     exact Filter.Eventually.of_forall (fun _ => by
-      rw [actualMarkedRepresentativeOrbitScalar, dif_neg targetUnsupported,
-        actualMarkedRepresentativeOrbitScalar, dif_neg supported])
+      rw [actualMarkedRepresentativeOrbitScalar, dite_eq_right targetUnsupported,
+        actualMarkedRepresentativeOrbitScalar, dite_eq_right supported])
 
 private abbrev Eligible (caps : Definition57Parameters) (ell : ℕ) (Q : Finset ℕ) :=
   {c : Definition514AnyRootMarkedExactFClass caps ell //

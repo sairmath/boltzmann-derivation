@@ -164,11 +164,11 @@ theorem section15Trans_upper_macro_outputs
     have fields := macro_cast_fields (M := M) unchanged.symm
       (congrArg M.Section15MacroSweepResult unchanged)
       (M.section15MacroSweeps hC S data wf map [])
-    rw [section15MacroSweeps, dif_pos empty]
+    rw [section15MacroSweeps, dite_eq_left empty]
     dsimp only
     erw [fields.1, fields.2]
     exact ⟨by simp [section15MacroSweeps], by simpa only [section15MacroSweeps] using noTwo⟩
-  · rw [section15MacroSweeps, dif_neg empty]
+  · rw [section15MacroSweeps, dite_eq_right empty]
     refine ⟨?_, ?_⟩
     · simpa only [section15MacroSweeps, List.append_nil] using
         M.section15Trans_actual_upper_outputs path acyclic hC top bottom orientation

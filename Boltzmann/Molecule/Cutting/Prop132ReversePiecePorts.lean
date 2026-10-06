@@ -60,7 +60,7 @@ theorem p132_reverse_piece_port_form_equiv
     by_cases intact : M.SegmentIntact S (M.portEdge p)
     · rw [intactFixed p intact]
       simp only [piecePortForm, M.toyReverse_segmentIntact, M.toyReverse_seesAtom,
-        not_true_eq_false, intact, if_false]
+        not_true_eq_false, intact, ite_false]
       split_ifs <;> rfl
     · have broken : ¬ M.SegmentIntact S (M.portEdge (sigma p)) := by
         intro other
@@ -74,7 +74,7 @@ theorem p132_reverse_piece_port_form_equiv
   apply intactFixed
   by_contra broken
   rw [M.piecePortForm_of_broken broken] at bond
-  simp only [portForm, if_neg broken] at bond
+  simp only [portForm, ite_eq_right broken] at bond
   split_ifs at bond
 
 /-- Degrees of every free-cut piece agree at each original atom under

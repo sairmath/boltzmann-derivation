@@ -97,10 +97,10 @@ theorem owner_of_joins {p : data.LayerOAtom X.layer} {x y : data.ExactLayerClust
   rcases joins.2 with ⟨one, two⟩ | ⟨one, two⟩
   · change sideOne data X.wf X.layer p = x at one
     change sideTwo data X.wf X.layer p = y at two
-    rw [one, two, if_neg (by omega)]
+    rw [one, two, ite_eq_right (by omega)]
   · change sideOne data X.wf X.layer p = y at one
     change sideTwo data X.wf X.layer p = x at two
-    rw [one, two, if_pos lt]
+    rw [one, two, ite_eq_left lt]
 
 /-- Both clusters of an O-atom of the component belong to the component. -/
 theorem sides_mem {a : data.incidence.Atom} (aIn : a ∈ X.atoms)

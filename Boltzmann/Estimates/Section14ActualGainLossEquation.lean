@@ -98,8 +98,8 @@ theorem section14ActualTreeSeries_gain_loss_equation (smallTime : 4096 * K * H <
   filter_upwards [integrable.prod_right_ae] with s slice
   rw [integral_prod_symm _ slice]
   by_cases member : s ∈ Set.Ioo 0 time
-  · simp only [Set.indicator_of_mem member, section14ActualGainLossIntegrand, if_pos member]
-  · simp only [Set.indicator_of_notMem member, section14ActualGainLossIntegrand, if_neg member, integral_zero]
+  · simp only [Set.indicator_of_mem member, section14ActualGainLossIntegrand, ite_eq_left member]
+  · simp only [Set.indicator_of_notMem member, section14ActualGainLossIntegrand, ite_eq_right member, integral_zero]
 
 end
 end Boltzmann.Molecule

@@ -46,7 +46,7 @@ theorem rootsAt_terminal {layer : ℕ} {roots : Finset ℕ} (tree : Tree selecto
   | zero => rfl
   | succ layer =>
       change (if lower : layer + 1 ≤ layer then _ else roots) = roots
-      rw [dif_neg (by omega)]
+      rw [dite_eq_right (by omega)]
 
 /-- The actual selected molecule at a specified positive layer. -/
 def pieceAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
@@ -65,11 +65,11 @@ private theorem pieceAt_qualifies :
   | 0, _, _, piece => False.elim (by have bounds := Finset.mem_Icc.mp piece.2; omega)
   | layer + 1, roots, tree, piece => by
       by_cases lower : piece.1 ≤ layer
-      · simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dif_pos lower]
+      · simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dite_eq_left lower]
         exact pieceAt_qualifies tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have top : piece.1 = layer + 1 := by have upper := (Finset.mem_Icc.mp piece.2).2; omega
-        simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dif_neg lower]
+        simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dite_eq_right lower]
         rw [top]
         exact ((selectors (layer + 1) roots).choose tree.1.1).2
 
@@ -84,13 +84,13 @@ private theorem pieceAt_descends :
         have bounds := Finset.mem_Icc.mp piece.2
         omega
       by_cases lower : piece.1 ≤ layer
-      · simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dif_pos lower, dif_pos previousBound]
+      · simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dite_eq_left lower, dite_eq_left previousBound]
         exact pieceAt_descends tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have previousValue : piece.1 - 1 = layer := by
           have bounds := Finset.mem_Icc.mp piece.2
           omega
-        simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dif_neg lower, dif_pos previousBound]
+        simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dite_eq_right lower, dite_eq_left previousBound]
         have index : (⟨piece.1 - 1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, previousBound⟩⟩ : CumulantLayerIndex layer) =
             terminalIndex layer := Subtype.ext previousValue
         rw [index, rootsAt_terminal]
@@ -110,12 +110,12 @@ private theorem forestAt_realizes :
   | 1, _, tree, good, piece, first => by
       have outside : ¬ piece.1 ≤ 0 := by omega
       change tree.2.Realizes (if lower : piece.1 ≤ 0 then _ else _)
-      rw [dif_neg outside]
+      rw [dite_eq_right outside]
       exact good
   | layer + 2, _, tree, good, piece, first => by
       have lower : piece.1 ≤ layer + 1 := by omega
       change (forestAt selectors tree.2).Realizes (if bounded : piece.1 ≤ layer + 1 then _ else _)
-      rw [dif_pos lower]
+      rw [dite_eq_left lower]
       exact forestAt_realizes tree.2 good
         ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩ first
 
@@ -160,9 +160,9 @@ private def deletionAt : {layer : ℕ} → {roots : Finset ℕ} → (tree : Tree
   | 0, _, _, piece => False.elim (by have bounds := Finset.mem_Icc.mp piece.2; omega)
   | layer + 1, roots, tree, piece => by
       by_cases lower : piece.1 ≤ layer
-      · simpa only [pieceAt, dif_pos lower] using
+      · simpa only [pieceAt, dite_eq_left lower] using
           deletionAt tree.2 ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
-      · simpa only [pieceAt, dif_neg lower] using deleted (layer + 1) roots tree.1.1
+      · simpa only [pieceAt, dite_eq_right lower] using deleted (layer + 1) roots tree.1.1
 
 variable (boundaries : ∀ roots (leaf : Equation571InitialForestSummand roots),
   leaf.Edge → InitialLinkBoundaryConvention)
@@ -194,7 +194,7 @@ private def extendPhases {d : ℕ} (roots : Finset ℕ) (phases : LabelConfigura
 private theorem restrict_extend {d : ℕ} (roots : Finset ℕ) (phases : LabelConfiguration d roots) :
     (fun label : {label : ℕ // label ∈ roots} => extendPhases roots phases label.1) = phases := by
   funext label
-  exact dif_pos label.2
+  exact dite_eq_left label.2
 
 private theorem castBack_heq {first second : Type} (same : first = second) (value : second) :
     HEq (Eq.mpr same value) value := by
@@ -258,16 +258,16 @@ private theorem globalPrefix_lower {layer : ℕ} {roots : Finset ℕ}
   | succ n ih =>
       have previousBound : n ≤ layer := by omega
       simp only [globalPrefix, pieceAt, deletionAt, rootsAt, equation587PreviousRootIndex_value,
-        equation587CurrentRootIndex_value, dif_pos bounded]
+        equation587CurrentRootIndex_value, dite_eq_left bounded]
       congr 1
-      · exact dif_pos bounded
+      · exact dite_eq_left bounded
       · exact castBack_heq _ _
-      · exact dif_pos previousBound
-      · exact dif_pos bounded
+      · exact dite_eq_left previousBound
+      · exact dite_eq_left bounded
       · exact proof_irrel_heq _ _
       · exact proof_irrel_heq _ _
-      · exact liftedPrior_heq (dif_pos previousBound) _ _ (ih previousBound)
-      · exact restrictedPhases_heq (dif_pos bounded) phases
+      · exact liftedPrior_heq (dite_eq_left previousBound) _ _ (ih previousBound)
+      · exact restrictedPhases_heq (dite_eq_left bounded) phases
 
 private theorem globalPrefix_full {layer : ℕ} {roots : Finset ℕ}
     (tree : Tree selectors layer roots)
@@ -282,7 +282,7 @@ private theorem globalPrefix_full {layer : ℕ} {roots : Finset ℕ}
       have outside : ¬ layer + 1 ≤ layer := by omega
       have previousEq : rootsAt selectors tree (prefixIndex layer (Nat.le_succ layer)) = previous := by
         change (if lower : layer ≤ layer then rootsAt selectors tree.2 _ else roots) = previous
-        exact (dif_pos le_rfl).trans (rootsAt_terminal selectors tree.2)
+        exact (dite_eq_left le_rfl).trans (rootsAt_terminal selectors tree.2)
       have priorRead (priorPhases : ℕ → PhasePoint d) :
           globalPrefix selectors deleted boundaries tree hd positive tau fA layer (Nat.le_succ layer) priorPhases =
             weight selectors deleted hd positive tau fA boundaries layer previous tree.2
@@ -290,15 +290,15 @@ private theorem globalPrefix_full {layer : ℕ} {roots : Finset ℕ}
         (globalPrefix_lower selectors deleted boundaries tree hd positive tau fA layer le_rfl priorPhases).trans
           (ih tree.2 priorPhases)
       simp only [globalPrefix, weight, pieceAt, deletionAt, rootsAt,
-        equation587PreviousRootIndex_value, equation587CurrentRootIndex_value, dif_neg outside]
+        equation587PreviousRootIndex_value, equation587CurrentRootIndex_value, dite_eq_right outside]
       congr 1
-      · exact dif_neg outside
+      · exact dite_eq_right outside
       · exact castBack_heq _ _
-      · exact dif_neg outside
+      · exact dite_eq_right outside
       · exact proof_irrel_heq _ _
       · exact proof_irrel_heq _ _
       · exact liftedPrior_finite_heq previousEq _ _ priorRead
-      · exact restrictedPhases_heq (dif_neg outside) phases
+      · exact restrictedPhases_heq (dite_eq_right outside) phases
 
 private theorem iterated_eq_global (choice : SourceChoice selectors ell.1 H)
     {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
@@ -322,7 +322,7 @@ private theorem iterated_eq_global (choice : SourceChoice selectors ell.1 H)
           (deletions selectors deleted choice piece) previous (source.roots (equation587CurrentRootIndex piece))
           (source.previousRoot_subset_labelSet piece) (source.piece_rootLabelSet_eq piece)
           hd positive tau (fA ((n : ℝ≥0) * tau.1)) prior (fun label => phases label.1)
-      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, if_false, globalPrefix]
+      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, ite_false, globalPrefix]
       change step priorWeight = step (fun prior =>
         globalPrefix selectors deleted boundaries choice.1 hd positive tau fA n (by omega)
           (extendPhases previous prior))
@@ -353,7 +353,7 @@ theorem weight_readback (choice : SourceChoice selectors ell.1 H)
     funext label
     have belongs : label.1 ∈ H :=
       Eq.mp (congrArg (fun carrier : Finset ℕ => label.1 ∈ carrier) source.terminalRoot_eq) label.2
-    exact dif_pos belongs
+    exact dite_eq_left belongs
   have joined := (iterated_eq_global selectors deleted boundaries choice hd positive tau fA ell.1 le_rfl
     (extendPhases H phases)).trans
       (globalPrefix_full selectors deleted boundaries choice.1 hd positive tau fA (extendPhases H phases))

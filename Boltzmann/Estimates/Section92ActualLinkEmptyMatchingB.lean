@@ -106,7 +106,7 @@ theorem pref_prefRoot {v w : Vertex} (h : G.SameComponent v w) (hw : Pref w) :
   unfold prefRoot prefComponentRoot
   have ex : ∃ w', G.componentOf w' = G.componentOf v ∧ Pref w' :=
     ⟨w, (G.componentOf_eq_iff w v).mpr (Relation.EqvGen.symm _ _ h), hw⟩
-  rw [dif_pos ex]
+  rw [dite_eq_left ex]
   exact (Classical.choose_spec ex).2
 
 /-- One distance-decreasing step toward the preferred root. -/
@@ -472,7 +472,7 @@ def canonicalUnpaidPartners (output : PerLeafCore constants input) (leaf : Leaf 
       (Sym2.other_spec mem).symm
     refine ⟨he, w, ?_, ?_, ?_, ⟨link, ?_⟩, root, empty⟩
     · unfold unpaidPartnerB
-      rw [dif_pos h]
+      rw [dite_eq_left h]
     · intro same
       apply noDiagonal link
       rw [pair, same]
@@ -567,7 +567,7 @@ theorem two_mul_canonicalUnpaid_le_linkedEmptyCount (output : PerLeafCore consta
       have partnerEq : partners.partner e = w.1 := by
         change unpaidPartnerB output leaf e = w.1
         unfold unpaidPartnerB
-        rw [dif_pos h]
+        rw [dite_eq_left h]
       have sameW : (targetLinkGraphB output leaf).SameComponent ⟨e, hb⟩ w :=
         Relation.EqvGen.rel _ _ ⟨link, pair⟩
       have wEmpty : (output.word.target leaf.1).incidence.edgeForm w.1 = .emptyEnd := by

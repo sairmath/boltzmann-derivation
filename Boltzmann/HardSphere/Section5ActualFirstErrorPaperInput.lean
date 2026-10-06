@@ -63,7 +63,7 @@ private theorem initial_allLabels_input (M : LabeledMolecule) {d : ℕ}
   funext initial
   have present (line : M.data.incidence.Line) : M.labels line ∈ M.labels.labelSet :=
     (M.labels.mem_labelSet _).mpr ⟨line, rfl⟩
-  simp only [sourceInput, present, if_true, Finset.prod_const_one, one_mul]
+  simp only [sourceInput, present, ite_true, Finset.prod_const_one, one_mul]
   apply congrArg input
   funext particle
   rw [initialLabelChart_apply]

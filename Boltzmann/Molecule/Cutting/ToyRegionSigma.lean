@@ -314,9 +314,9 @@ theorem toyRegionPorts_handshake (M : RawIncidence)
       obtain ⟨b, _, hbe⟩ := Finset.mem_image.mp hi
       have hcard := hpath.bondOrientation.bondsHaveTwoPorts e (hbe ▸ b.2)
       have hc := Finset.card_le_card hsub
-      simp only [if_pos (show e ∈ I from Finset.mem_image.mpr ⟨b, by assumption, hbe⟩)]
+      simp only [ite_eq_left (show e ∈ I from Finset.mem_image.mpr ⟨b, by assumption, hbe⟩)]
       omega
-    · simp only [if_neg hi, Nat.add_zero]
+    · simp only [ite_eq_right hi, Nat.add_zero]
       apply Finset.card_le_one.mpr
       intro p hp q hq
       by_contra hne

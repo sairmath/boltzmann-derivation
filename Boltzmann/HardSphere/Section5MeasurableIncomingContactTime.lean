@@ -40,7 +40,7 @@ theorem measurableSet_precollisionalPhasePair
     {d : ℕ} {epsilon : ℝ} (positive : 0 < epsilon) :
     MeasurableSet {pair : PhasePoint d × PhasePoint d | Precollisional epsilon pair.1 pair.2} := by
   simp only [precollisional_iff_canonicalNormal positive, PrecollisionalAtNormal,
-    ContactAtNormal, Set.setOf_and]
+    ContactAtNormal, Set.ofPred_and]
   apply MeasurableSet.inter
   · apply MeasurableSet.inter
     · apply measurableSet_eq_fun <;> (try dsimp only [position]) <;> fun_prop

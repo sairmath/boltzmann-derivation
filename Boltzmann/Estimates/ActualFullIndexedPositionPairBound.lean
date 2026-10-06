@@ -372,7 +372,7 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
             ‖(v₁ - v₂) - ⟪v₁ - v₂, (omega : Velocity d)⟫_ℝ •
               (omega : Velocity d)‖ ≤ h / |time|} := by
         intro v₂ member
-        exact ⟨member.1, by simpa only [pairDirection, if_pos cross] using unscale v₂ member⟩
+        exact ⟨member.1, by simpa only [pairDirection, ite_eq_left cross] using unscale v₂ member⟩
       exact ((measure_mono contained).trans
         (Estimates.LinearVelocitySliceCoefficients.volume_perpendicular_velocity_le_linear
           hd2 omega v₁ R (h / |time|) hR width_nonneg width_two)).trans
@@ -383,7 +383,7 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
               |⟪v₁ - v₂, (omega : Velocity d)⟫_ℝ - 0| ≤ h / |time|} := by
           intro v₂ member
           refine ⟨member.1, ?_⟩
-          simpa only [pairDirection, if_neg cross, if_pos normal, norm_smul,
+          simpa only [pairDirection, ite_eq_right cross, ite_eq_left normal, norm_smul,
             Real.norm_eq_abs, HardSphere.CollisionNormal.norm_coe, mul_one, sub_zero]
             using unscale v₂ member
         exact ((measure_mono contained).trans
@@ -393,8 +393,8 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
       · have full_region : region v₁ time omega =
             {v₂ : Velocity d | ‖v₂‖ ≤ R ∧ ‖(0 : Velocity d) + time • (v₁ - v₂)‖ ≤ h} := by
           ext v₂
-          simp only [region, Set.mem_setOf_eq, pairDirection, if_neg cross,
-            if_neg normal, zero_add]
+          simp only [region, Set.mem_ofPred_eq, pairDirection, ite_eq_right cross,
+            ite_eq_right normal, zero_add]
         rw [full_region]
         exact ((HardSphere.PositionTubeVelocitySlices.volume_full_position_tube_le
           v₁ 0 time R h time_ne).trans
@@ -454,7 +454,7 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
           _ = 2 * R := (two_mul R).symm
       have member : v₂ ∈ region v₁ time omega := ⟨speed₂, close⟩
       rw [show box x₁ v₁ time omega v₂ = C by
-        simp only [box, innerBox, if_pos hx, if_pos hv₁, if_pos ht, if_pos member]]
+        simp only [box, innerBox, ite_eq_left hx, ite_eq_left hv₁, ite_eq_left ht, ite_eq_left member]]
       exact (mul_le_mul' (ENNReal.ofReal_le_ofReal flux)
         (ENNReal.ofReal_le_ofReal (bound (input time omega x₁ v₁ v₂)))).trans_eq (mul_comm _ _)
   have velocity_integral (v₁ : Velocity d) (time : ℝ)
@@ -462,13 +462,13 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
       (∫⁻ v₂ : Velocity d, innerBox v₁ time omega v₂ ∂volume) =
         if time ∈ Set.Icc a b then C * volume (region v₁ time omega) else 0 := by
     by_cases ht : time ∈ Set.Icc a b
-    · simp only [innerBox, if_pos ht]
+    · simp only [innerBox, ite_eq_left ht]
       convert lintegral_if_mem_const (volume : Measure (Velocity d))
         (region v₁ time omega) (region_measurable v₁ time omega) C using 1
       apply lintegral_congr
       intro v₂
       split_ifs <;> rfl
-    · simp only [innerBox, if_neg ht, lintegral_zero]
+    · simp only [innerBox, ite_eq_right ht, lintegral_zero]
   have inner_integral_le (v₁ : Velocity d) :
       (∫⁻ time : ℝ, ∫⁻ omega : HardSphere.CollisionNormal d, ∫⁻ v₂ : Velocity d,
         innerBox v₁ time omega v₂ ∂volume ∂HardSphere.collisionSphereMeasure d ∂volume) ≤ K := by
@@ -478,8 +478,8 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
         apply lintegral_congr
         intro time
         by_cases ht : time ∈ Set.Icc a b
-        · simp only [if_pos ht, f]
-        · simp only [if_neg ht, lintegral_zero]
+        · simp only [ite_eq_left ht, f]
+        · simp only [ite_eq_right ht, lintegral_zero]
       _ = ∫⁻ time in Set.Icc a b, f v₁ time := by
         simpa only [Set.indicator_apply] using
           lintegral_indicator (μ := (volume : Measure ℝ)) measurableSet_Icc (f v₁)
@@ -498,10 +498,10 @@ theorem fullRegularAssociated_bound_of_original_indexed_position_pair_support
           if v₁ ∈ Metric.closedBall 0 R then K else 0 else 0 := by
       by_cases hx : x₁ ∈ Metric.closedBall x₀ S
       · by_cases hv : v₁ ∈ Metric.closedBall 0 R
-        · simpa only [box, if_pos hx, if_pos hv] using inner_integral_le v₁
-        · simp only [box, if_pos hx, if_neg hv, lintegral_zero]
+        · simpa only [box, ite_eq_left hx, ite_eq_left hv] using inner_integral_le v₁
+        · simp only [box, ite_eq_left hx, ite_eq_right hv, lintegral_zero]
           exact le_rfl
-      · simp only [box, if_neg hx, lintegral_zero]
+      · simp only [box, ite_eq_right hx, lintegral_zero]
         exact le_rfl
     calc
       _ ≤ ∫⁻ x₁ : Position d, ∫⁻ v₁ : Velocity d,

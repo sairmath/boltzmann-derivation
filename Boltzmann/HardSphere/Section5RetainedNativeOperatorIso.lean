@@ -35,8 +35,8 @@ theorem ae_nativeGeometricRawOperator_iso
             (fun initial => density (iso.configurationEquiv d initial)) output := by
   let P : Configuration d target.incidence.lineCount ≃ᵐ Configuration d source.incidence.lineCount := {
     toEquiv := iso.configurationEquiv d
-    measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-    measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _) }
+    measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+    measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _) }
   have preserving : MeasurePreserving P volume volume := by
     convert volume_measurePreserving_piCongrLeft
       (fun _ : Fin source.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1

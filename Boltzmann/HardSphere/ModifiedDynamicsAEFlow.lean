@@ -66,7 +66,7 @@ theorem flowMap_of_notMem (realization : ModifiedDynamicsAERealization epsilon P
 theorem flowMap_of_mem (realization : ModifiedDynamicsAERealization epsilon Pro)
     (t : ℝ≥0) {z0 : Boltzmann.Configuration d N} (h : z0 ∈ realization.exceptional) :
     realization.flowMap t z0 = z0 := by
-  simp only [flowMap, flowMapWithFallback, dif_neg (not_not.mpr h)]
+  simp only [flowMap, flowMapWithFallback, dite_eq_right (not_not.mpr h)]
 
 /-- Off the null exceptional set the flow map is the selected certified
 trajectory, so it agrees with it almost everywhere. -/
@@ -178,7 +178,7 @@ def ofTotal (realization : ModifiedDynamicsRealization epsilon Pro) :
 theorem ofTotal_flowMap (realization : ModifiedDynamicsRealization epsilon Pro) (t : ℝ≥0) :
     (ofTotal realization).flowMap t = modifiedFlowMap realization t := by
   funext z0
-  simp only [flowMap, flowMapWithFallback, ofTotal, dif_pos (Set.notMem_empty z0)]
+  simp only [flowMap, flowMapWithFallback, ofTotal, dite_eq_left (Set.notMem_empty z0)]
   rfl
 
 theorem ofTotal_mem_preimageSet_iff (realization : ModifiedDynamicsRealization epsilon Pro)

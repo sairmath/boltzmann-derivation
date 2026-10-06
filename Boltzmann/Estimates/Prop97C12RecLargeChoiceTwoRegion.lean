@@ -75,10 +75,10 @@ theorem Setup.mem_atoms_iff {data : MoleculeData} (X : Setup data) {a : data.inc
   refine exists_congr fun h => ?_
   by_cases hc : data.incidence.atomKind a = .C
   · rw [X.ownerOf_C h hc]
-    simp only [atomComponent, dif_pos hc]
+    simp only [atomComponent, dite_eq_left hc]
   · have ho : data.incidence.atomKind a = .O := Setup.kind_O_of_not_C hc
     rw [X.ownerOf_O h ho]
-    simp only [atomComponent, dif_neg hc]
+    simp only [atomComponent, dite_eq_right hc]
     rcases X.owner_eq_side ⟨⟨a, ho⟩, h⟩ with eq | eq
     · rw [eq]
       rfl

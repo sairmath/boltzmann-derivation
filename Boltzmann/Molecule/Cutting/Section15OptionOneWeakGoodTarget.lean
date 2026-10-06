@@ -123,11 +123,11 @@ theorem section15OptionOneWeakGood_target
            (orientation.childAtom bond.val = a ∧ orientation.parentAtom bond.val = b.val)) := by
         by_cases order : rank (orientation.parentAtom bond.val) ≤ rank (orientation.childAtom bond.val)
         · have target : orientation.childAtom bond.val = a := by
-            simpa only [if_pos order] using targetEqual
+            simpa only [ite_eq_left order] using targetEqual
           exact ⟨⟨orientation.parentAtom bond.val, endpoints.1⟩,
             target ▸ distinct, target ▸ order, Or.inr ⟨target, rfl⟩⟩
         · have target : orientation.parentAtom bond.val = a := by
-            simpa only [if_neg order] using targetEqual
+            simpa only [ite_eq_right order] using targetEqual
           exact ⟨⟨orientation.childAtom bond.val, endpoints.2⟩,
             target ▸ Ne.symm distinct, target ▸ (Nat.le_of_lt (Nat.lt_of_not_ge order)),
             Or.inl ⟨target, rfl⟩⟩

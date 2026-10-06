@@ -62,7 +62,7 @@ theorem definition73RegularContactStateSet_pullback_iff (testDiameter : ℝ) :
     simpa only [Equiv.apply_symm_apply] using
       restriction.atomKind_map (restriction.atomEquiv.symm atom)
   rw [← sameSet]
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq]
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq]
   rw [restriction.sourceAtomBranchPresentation_incomingPhasePair targetPresentation state,
     restriction.sourceAtomBranchPresentation_outgoingPhasePair targetPresentation state,
     ← sameKind]; rfl

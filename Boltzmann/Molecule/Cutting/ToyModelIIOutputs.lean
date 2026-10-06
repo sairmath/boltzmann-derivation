@@ -98,11 +98,11 @@ theorem ToyThreeCompRun.atom_count (M : RawIncidence)
       by_cases hc : n ∈ cut
       · have hn := hcut hc
         simp only [hc, hn, Finset.mem_sdiff, not_true_eq_false, and_false,
-          if_true, if_false] at *
+          ite_true, ite_false] at *
         omega
       · by_cases hn : n ∈ st.up.remaining <;>
           simp only [hc, hn, Finset.mem_sdiff, true_and, false_and, not_false_eq_true,
-            if_true, if_false, Nat.add_zero] at * <;> omega
+            ite_true, ite_false, Nat.add_zero] at * <;> omega
 
 /-- A completed upper trace cuts each source atom once and all other atoms zero times. -/
 theorem ToyThreeCompRun.atom_count_complete (M : RawIncidence)

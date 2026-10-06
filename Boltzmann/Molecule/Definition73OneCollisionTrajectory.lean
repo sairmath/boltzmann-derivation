@@ -65,9 +65,9 @@ theorem continuous_trajectoryPosition_definition73OneCollisionTrajectory
   have hjoin : (Kinetic.freeTransport (time : ℝ) before).1 =
       (Kinetic.freeTransport (time : ℝ) after).1 := by
     by_cases hparticle : particle = 0
-    · simpa only [before, after, hparticle, if_true, outgoing] using
+    · simpa only [before, after, hparticle, ite_true, outgoing] using
         (congrArg Prod.fst hgeometry.1).symm
-    · simpa only [before, after, hparticle, if_false, outgoing] using
+    · simpa only [before, after, hparticle, ite_false, outgoing] using
         (congrArg Prod.fst hgeometry.2).symm
   have hposition : trajectoryPosition
       (definition73OneCollisionTrajectory epsilon incoming time) particle =

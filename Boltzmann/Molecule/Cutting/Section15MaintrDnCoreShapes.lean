@@ -58,7 +58,7 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
         rw [M.section15UnreverseAction_refinement]
         exact step.refinement_pairwise
       have localShapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ original inside disjoint
-      rw [if_neg nonempty] at localShapes
+      rw [ite_eq_right nonempty] at localShapes
       change List.Forall₂ _ _
         ((M.section15UnreverseAction op).entries (M.section15MaintrDnOriginalState ⟨S, ∅, ∅⟩)) at localShapes
       rw [M.section15MaintrDn_action_entries] at localShapes
@@ -71,7 +71,7 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
         (M.toyCutStateTransition S stateMap allC wf original.atoms)
       simp only [section15MaintrDnOriginalActions, List.map_cons,
         section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dif_neg nonempty]
+      rw [toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append localPaired later
 
 /-- Reverse control's proved source alternatives are interpreted on the

@@ -77,7 +77,7 @@ theorem edge_eq_of_originalState_eq {data : MoleculeData} {wf : data.WellFormed}
   change (definition73StarFixedPhaseMeasurableEquiv 1 data.incidence (star, fixed)) first =
     (definition73StarFixedPhaseMeasurableEquiv 1 data.incidence (star, fixed)) second at read
   rw [readback] at read
-  simp only [phases, if_pos rfl, if_neg (Ne.symm different)] at read
+  simp only [phases, ite_eq_left rfl, ite_eq_right (Ne.symm different)] at read
   exact distinct read
 
 /-- A terminal fixed coordinate that reads a free coordinate of a terminal reads the same

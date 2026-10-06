@@ -132,7 +132,7 @@ theorem recovered_clock_cap_indicator_eq_free_mul (full : source.IsFull) {d : �
           ‖((recoverOriginalCutPair source wf selection d (state, child)).1 edge).2‖ ≤ L
   · have free := recovered_clock_cap_mem_free source wf selection full tau L state child member
     simp [member, free]
-  · simp only [Set.indicator_apply, Set.mem_setOf_eq, member, if_false, mul_zero]
+  · simp only [Set.indicator_apply, Set.mem_ofPred_eq, member, ite_false, mul_zero]
 
 end
 

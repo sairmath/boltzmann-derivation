@@ -156,7 +156,7 @@ theorem p1218_incidence_no_cycle_at_label {V I : Type*}
           have tailNotNil := SimpleGraph.Walk.not_nil_of_isCycle_cons cyclic
           have lastAdjacent := tail.adj_penultimate tailNotNil
           have avoids : Sum.inr i ∉ tail.dropLast.support := by
-            apply ((SimpleGraph.Walk.concat_isPath_iff lastAdjacent).mp ?_).2
+            apply ((SimpleGraph.Walk.isPath_concat lastAdjacent).mp ?_).2
             simpa only [SimpleGraph.Walk.concat_dropLast] using tailPath
           cases last : tail.penultimate with
           | inr j =>

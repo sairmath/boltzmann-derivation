@@ -83,7 +83,7 @@ theorem actualPreviousResidualOrbitCoefficient_le_card_mul_epsilonWeight
             (parameters.epsilon ^ (-(((d - 1) * P : ℕ) : ℤ))) :=
           mul_le_mul' invBound (ENNReal.ofReal_le_ofReal weightBound)
         _ = W := by simp only [one_mul, W]
-    simp only [actualPreviousResidualOrbitCoefficient, if_neg initial, tsum_fintype]
+    simp only [actualPreviousResidualOrbitCoefficient, ite_eq_right initial, tsum_fintype]
     calc
       _ ≤ ∑ _fiber : alpha, W := Finset.sum_le_sum (fun fiber _ => each fiber)
       _ = (Nat.card alpha : ℝ≥0∞) * W := by

@@ -144,11 +144,11 @@ theorem decoratedCandidate_exactIsFRepresentative
     intro layer
     by_cases bottom : layer = (equation588CandidateMoleculeData source).layers.bounds.bottom
     · unfold InitialGainSet.Definition320ClauseDAt
-      rw [if_pos bottom]
+      rw [ite_eq_left bottom]
       exact candidate_bottom selectors choice
     · have upper := equation588Candidate_definition320ClauseDAt_of_ne_bottom source layer bottom
       simpa only [InitialGainSet.Definition320ClauseDAt, MoleculeData.Definition320ClauseDAt,
-        if_neg bottom] using upper
+        ite_eq_right bottom] using upper
 
 end
 end Boltzmann.HardSphere.Section5InitialGainRecursiveSource

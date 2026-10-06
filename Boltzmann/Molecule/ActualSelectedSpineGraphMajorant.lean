@@ -58,7 +58,7 @@ theorem measurableSet_readbackGraph (mask : Mask spine)
       {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ atom : data.incidence.Atom, state ∈
           (presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd.snd).inter
@@ -124,11 +124,11 @@ theorem exists_graph_majorant_of_source_flux_bound
     by_cases same : (parameterProjection mask d theta, obs) ∈
         readbackGraph mask orientations d presentations epsilon
     · by_cases hb : obs.1 * P obs.2 ≤ H obs.2
-      · simp only [W, Set.indicator_apply, good, Set.mem_setOf_eq, same, hb,
+      · simp only [W, Set.indicator_apply, good, Set.mem_ofPred_eq, same, hb,
           and_self, ite_true]
-      · simp only [W, Set.indicator_apply, good, Set.mem_setOf_eq, same, hb,
+      · simp only [W, Set.indicator_apply, good, Set.mem_ofPred_eq, same, hb,
           and_false, ite_false, ite_true, mul_zero, zero_le]
-    · simp only [W, Set.indicator_apply, good, Set.mem_setOf_eq, same, false_and,
+    · simp only [W, Set.indicator_apply, good, Set.mem_ofPred_eq, same, false_and,
         ite_false, mul_zero, le_refl]
   calc
     _ = ∫⁻ state, W (parameterReader mask orientations d state,

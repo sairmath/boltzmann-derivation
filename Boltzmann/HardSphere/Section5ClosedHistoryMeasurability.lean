@@ -80,7 +80,7 @@ theorem nullMeasurableSet_trajectoryPrefixEquivalent
     by_cases bounded : query.1 ≤ horizon
     · simpa only [bounded, true_implies] using
         nullMeasurableSet_eq_fun (firstMeasurable query.1) (secondMeasurable query.1)
-    · simpa only [bounded, false_implies, Set.setOf_true] using
+    · simpa only [bounded, false_implies, Set.ofPred_true] using
         (MeasurableSet.univ.nullMeasurableSet : NullMeasurableSet (Set.univ : Set X) measure)
   have tested := initialMeasurable.inter (NullMeasurableSet.iInter queryMeasurable)
   apply tested.congr
@@ -89,7 +89,7 @@ theorem nullMeasurableSet_trajectoryPrefixEquivalent
   change initial ∈ ({x | first x 0 = second x 0} ∩
     ⋂ query : queries, {x | query.1 ≤ horizon → first x query.1 = second x query.1}) ↔
     TrajectoryPrefixEquivalent horizon (first initial) (second initial)
-  simp only [Set.mem_inter_iff, Set.mem_setOf_eq, Set.mem_iInter]
+  simp only [Set.mem_inter_iff, Set.mem_ofPred_eq, Set.mem_iInter]
   rw [trajectoryPrefixEquivalent_iff_dense_queries firstGood secondGood queries dense]
   simp only [Subtype.forall]
 

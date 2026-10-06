@@ -80,14 +80,14 @@ def closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision
     | some event => event.1
   left_inv event := by
     by_cases before : event.time < terminal
-    · simp only [dif_pos before]
-    · simp only [dif_neg before]
+    · simp only [dite_eq_left before]
+    · simp only [dite_eq_right before]
       apply Subtype.ext
       exact (le_antisymm event.time_mem_window.2 (le_of_not_gt before)).symm
   right_inv event := by
     cases event with
     | none => simp only [CollisionOccurrenceOn.time, lt_self_iff_false, dite_false]
-    | some event => simp only [dif_pos event.2]
+    | some event => simp only [dite_eq_left event.2]
 
 /-- Every actual strict occurrence is mapped to `some` of itself. -/
 theorem closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_apply_of_lt
@@ -96,7 +96,7 @@ theorem closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_apply_of
     closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision collision event =
       some ⟨event, before⟩ := by
   simp only [closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision,
-    Equiv.coe_fn_mk, dif_pos before]
+    Equiv.coe_fn_mk, dite_eq_left before]
 
 /-- The literal terminal occurrence, regardless of its proof presentation,
 is mapped to the one inserted `none` edge. -/
@@ -106,7 +106,7 @@ theorem closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_apply_of
     closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision collision event = none := by
   have notBefore : ¬ event.time < terminal := by rw [atTerminal]; exact lt_irrefl _
   simp only [closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision,
-    Equiv.coe_fn_mk, dif_neg notBefore]
+    Equiv.coe_fn_mk, dite_eq_right notBefore]
 
 /-- The inverse of the inserted edge is the actual terminal occurrence. -/
 theorem closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_symm_none

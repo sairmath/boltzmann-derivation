@@ -67,7 +67,7 @@ private theorem measurable_equation580PaperCandidateSubsetProduct
               (zTail (equation580TailLabelEquivFin s n tailLabel)))
             (Boltzmann.position
               (restrictPaperConfiguration H1 z retainedLabel)) ≤ epsilon}
-    simp only [Set.setOf_exists]
+    simp only [Set.ofPred_exists]
     exact MeasurableSet.iUnion fun retainedLabel ↦ by
       unfold Boltzmann.position
       measurability

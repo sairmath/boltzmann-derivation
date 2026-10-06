@@ -70,7 +70,7 @@ theorem insert_on {d : ℕ} (piece : PositiveCumulantLayerIndex (ell.1 - 1))
     insert two retained previous included choice piece localInput z (lowerRaw two retained previous included choice piece line).val = localInput line.val := by
   change insertConfiguration (lowerEmbedding two retained previous included choice piece) localInput z
     (lowerEmbedding two retained previous included choice piece line.val) = localInput line.val
-  rw [insertConfiguration, dif_pos ⟨line.val, rfl⟩]
+  rw [insertConfiguration, dite_eq_left ⟨line.val, rfl⟩]
   exact congrArg localInput
     ((Equiv.ofInjective (lowerEmbedding two retained previous included choice piece) (lowerEmbedding two retained previous included choice piece).injective).symm_apply_apply line.val)
 
@@ -190,7 +190,7 @@ theorem historyRead_insert (n : ℕ) (bounded : n ≤ (ell.1 - 1))
   | succ n ih =>
       apply Prod.ext
       · funext line
-        exact dif_neg (lower_nonroot_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) later ordered line)
+        exact dite_eq_right (lower_nonroot_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) later ordered line)
       · exact ih ((Nat.le_succ n).trans bounded) (Nat.lt_trans (Nat.lt_succ_self n) ordered)
 
 theorem rootRead_insert (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1))
@@ -225,14 +225,14 @@ theorem futureFactor_insert (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1))
   apply Finset.prod_congr rfl
   intro later _
   by_cases after : n + 1 < later.1
-  · rw [if_pos after, if_pos after]
+  · rw [ite_eq_left after, ite_eq_left after]
     apply Finset.prod_congr rfl
     intro line _
     have unchanged : insert two retained previous included choice (pieceIndex (ell := ell) n bounded) localInput z (lowerRaw two retained previous included choice later line.1).val =
         z (lowerRaw two retained previous included choice later line.1).val :=
-      dif_neg (lower_birth_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) later after line.1 line.2)
+      dite_eq_right (lower_birth_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) later after line.1 line.2)
     rw [unchanged]
-  · rw [if_neg after, if_neg after]
+  · rw [ite_eq_right after, ite_eq_right after]
 
 theorem futureFactor_step (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1))
     (z : Configuration d (whole two retained previous included choice).incidence.lineCount) :
@@ -246,11 +246,11 @@ theorem futureFactor_step (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1))
     · subst piece
       simp only [pieceIndex, Nat.lt_succ_self, lt_self_iff_false, ↓reduceIte, mul_one]
     · have different : piece.1 ≠ n + 1 := fun eq => same (Subtype.ext eq)
-      rw [if_neg same, one_mul]
+      rw [ite_eq_right same, one_mul]
       have conditions : n < piece.1 ↔ n + 1 < piece.1 := by omega
       by_cases active : n < piece.1
-      · rw [if_pos active, if_pos (conditions.mp active)]
-      · rw [if_neg active, if_neg (fun after => active (conditions.mpr after))]
+      · rw [ite_eq_left active, ite_eq_left (conditions.mp active)]
+      · rw [ite_eq_right active, ite_eq_right (fun after => active (conditions.mpr after))]
   unfold futureFactor
   rw [Finset.prod_congr rfl (fun piece _ => each piece), Finset.prod_mul_distrib]
   simp only [Finset.prod_ite_eq', Finset.mem_univ, ↓reduceIte]
@@ -263,7 +263,7 @@ theorem epsilonPrefix_zero : epsilonPrefix (d := d) two previous choice epsilon 
   apply Finset.prod_eq_one
   intro piece _
   have positivePiece := (Finset.mem_Icc.mp piece.2).1
-  exact if_neg (by omega)
+  exact ite_eq_right (by omega)
 
 theorem epsilonPrefix_step (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1)) :
     epsilonPrefix (d := d) two previous choice epsilon (n + 1) =
@@ -278,11 +278,11 @@ theorem epsilonPrefix_step (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1)) :
     · subst piece
       simp only [pieceIndex, le_refl, Nat.not_succ_le_self, ↓reduceIte, mul_one]
     · have different : piece.1 ≠ n + 1 := fun eq => same (Subtype.ext eq)
-      rw [if_neg same, one_mul]
+      rw [ite_eq_right same, one_mul]
       have conditions : piece.1 ≤ n + 1 ↔ piece.1 ≤ n := by omega
       by_cases active : piece.1 ≤ n + 1
-      · rw [if_pos active, if_pos (conditions.mp active)]
-      · rw [if_neg active, if_neg (fun before => active (conditions.mpr before))]
+      · rw [ite_eq_left active, ite_eq_left (conditions.mp active)]
+      · rw [ite_eq_right active, ite_eq_right (fun before => active (conditions.mpr before))]
   unfold epsilonPrefix
   rw [Finset.prod_congr rfl (fun piece _ => each piece), Finset.prod_mul_distrib]
   simp only [Finset.prod_ite_eq', Finset.mem_univ, ↓reduceIte]
@@ -303,7 +303,7 @@ theorem topBirth_lowerInsert (current : PositiveCumulantLayerIndex (ell.1 - 1))
   have unchanged : insert two retained previous included choice current localInput z
       (topRaw two retained previous included choice line.1).val =
         z (topRaw two retained previous included choice line.1).val :=
-    dif_neg (top_birth_absent two retained previous included choice current line.1 line.2)
+    dite_eq_right (top_birth_absent two retained previous included choice current line.1 line.2)
   rw [unchanged]
 
 def remainingFactor (n : ℕ)
@@ -363,9 +363,9 @@ theorem birthFactor_insert (n : ℕ) (bounded : n + 1 ≤ (ell.1 - 1))
   change (∏ line, value line) = _
   rw [← Fintype.prod_subtype_mul_prod_subtype selected value]
   have selectedOne : (∏ line : {line // selected line}, value line.1) = 1 :=
-    Finset.prod_eq_one (fun line _ => if_pos line.2)
+    Finset.prod_eq_one (fun line _ => ite_eq_left line.2)
   rw [selectedOne, one_mul]
-  exact Finset.prod_congr rfl (fun line _ => if_neg line.2)
+  exact Finset.prod_congr rfl (fun line _ => ite_eq_right line.2)
 
 theorem prefix_read (n : ℕ) (bounded : n ≤ (ell.1 - 1))
     (z : Configuration d (whole two retained previous included choice).incidence.lineCount) :

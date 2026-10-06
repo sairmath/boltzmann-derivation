@@ -269,7 +269,7 @@ theorem exists_fixingDataIn (M : RawIncidence) (hpath : M.LinePathWellFormed)
     omega
   have hnot33 : ¬ (A ⊆ W ∧ M.PieceIsThirtyThree stj.remaining A) := by
     intro h
-    rw [if_pos h] at hcount
+    rw [ite_eq_left h] at hcount
     omega
   have hno2j := hrun₁.noDegreeTwoIn_final M hpath hacyclic hreg htop hbottom h104 hW hinv₀ hmono₀
     hno2₀ hno33₁

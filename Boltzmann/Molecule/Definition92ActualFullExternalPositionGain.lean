@@ -288,7 +288,7 @@ theorem fullRegularAssociated_bound_of_original_external_position_support
           _ ≤ R + R := add_le_add speed₁ speed₂
           _ = 2 * R := (two_mul R).symm
       rw [show box time omega v₁ v₂ x₁ = C by
-        simp only [box, if_pos ht, if_pos hv₁, if_pos hv₂, if_pos hx]]
+        simp only [box, ite_eq_left ht, ite_eq_left hv₁, ite_eq_left hv₂, ite_eq_left hx]]
       calc
         _ ≤ ENNReal.ofReal (2 * R) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

@@ -184,7 +184,7 @@ theorem le_linkMajorant_of_relation {epsilon : ℝ} (positive : 0 < epsilon) (sm
     value ≤ linkMajorant d epsilon separation := by
   rcases relation with ⟨close, rfl⟩ | ⟨_, rfl⟩
   · unfold linkMajorant
-    rw [if_pos (close.trans (epsilon_le_nearThreshold positive small))]
+    rw [ite_eq_left (close.trans (epsilon_le_nearThreshold positive small))]
   · rw [farFactor_eq_farThreshold]
     exact farThreshold_le_linkMajorant positive small separation
 
@@ -200,10 +200,10 @@ private theorem prod_univ_le_prod_subset {ι : Type*} [Fintype ι] (f g : ι →
         (Finset.prod_sdiff (Finset.subset_univ A)).symm
     _ ≤ 1 * ∏ i ∈ A, f i :=
         mul_le_mul_of_nonneg_right
-          (Finset.prod_le_one (fun i _ => nonneg i) (fun i _ => le_one i))
+          (Finset.prod_le_one₀ (fun i _ => nonneg i) (fun i _ => le_one i))
           (Finset.prod_nonneg fun i _ => nonneg i)
     _ = ∏ i ∈ A, f i := one_mul _
-    _ ≤ ∏ i ∈ A, g i := Finset.prod_le_prod (fun i _ => nonneg i) dominated
+    _ ≤ ∏ i ∈ A, g i := Finset.prod_le_prod₀ (fun i _ => nonneg i) dominated
 
 /-- **The link factor of a qualified source is at most the product of the
 majorants of any set of its links**, in both families. The links outside `A`

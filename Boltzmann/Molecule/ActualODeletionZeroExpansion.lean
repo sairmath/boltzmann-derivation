@@ -42,15 +42,15 @@ def zeroExpansion (deletion : ODeletion source target)
 theorem measurable_zeroExpansion (deletion : ODeletion source target) :
     Measurable (zeroExpansion (d := d) deletion) := by
   apply Measurable.prodMk
-  · exact measurable_pi_lambda _ fun edge =>
+  · exact Measurable.of_eval fun edge =>
       (measurable_pi_apply (deletion.edgeMap edge)).comp measurable_fst
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     by_cases h : atom = deletion.site.atom
-    · simpa only [dif_pos h] using
+    · simpa only [dite_eq_left h] using
         (measurable_const : Measurable (fun _ :
           Definition73AllEdgeRealAssociatedVariables d target.incidence => (0 : ℝ)))
-    · simp only [dif_neg h]
+    · simp only [dite_eq_right h]
       fun_prop
 
 /-- Erasing the literal expansion recovers the complete actual target,
@@ -70,7 +70,7 @@ theorem stateTransport_zeroExpansion (deletion : ODeletion source target)
     have retained := (deletion.atomEquiv.symm atom).property
     change (if h : (deletion.atomEquiv.symm atom).val = deletion.site.atom then 0
       else state.2 (deletion.atomEquiv ⟨(deletion.atomEquiv.symm atom).val, h⟩)) = state.2 atom
-    rw [dif_neg retained]
+    rw [dite_eq_right retained]
     change state.2 (deletion.atomEquiv (deletion.atomEquiv.symm atom)) = state.2 atom
     rw [Equiv.apply_symm_apply]
 
@@ -103,8 +103,8 @@ theorem zeroExpansion_stateTransport_of_copies (deletion : ODeletion source targ
       else deletion.definition73RealAtomTimesTransport state.2
         (deletion.atomEquiv ⟨atom, h⟩)) = state.2 atom
     by_cases h : atom = deletion.site.atom
-    · rw [dif_pos h, h, zeroClock]
-    · rw [dif_neg h, deletion.definition73RealAtomTimesTransport_atomEquiv]
+    · rw [dite_eq_left h, h, zeroClock]
+    · rw [dite_eq_right h, deletion.definition73RealAtomTimesTransport_atomEquiv]
 
 /-- The bottom value in the inverse expansion is the corresponding actual
 target bottom value, also for isolated empty lines. -/

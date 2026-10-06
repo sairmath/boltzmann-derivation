@@ -66,7 +66,7 @@ private theorem inverseTest_continuousAt_zero_of_closure_zero_regular
     have continuousInside : ContinuousOn test coordinates.target := by
       apply composed.congr
       intro residual member
-      simp only [test, if_pos member, Function.comp_apply]
+      simp only [test, ite_eq_left member, Function.comp_apply]
       rfl
     exact continuousInside.continuousAt (coordinates.open_target.mem_nhds zeroIn)
   · have compactImage : IsCompact
@@ -84,8 +84,8 @@ private theorem inverseTest_continuousAt_zero_of_closure_zero_regular
       · refine ⟨coordinates.symm residual, ⟨subset_tsupport q ?_,
           subset_closure (coordinates.map_target member)⟩, coordinates.right_inv member⟩
         intro zero
-        exact nonzero (by simp only [test, if_pos member, zero, mul_zero])
-      · exact False.elim (nonzero (by simp only [test, if_neg member]))
+        exact nonzero (by simp only [test, ite_eq_left member, zero, mul_zero])
+      · exact False.elim (nonzero (by simp only [test, ite_eq_right member]))
     apply (continuousAt_const : ContinuousAt (fun _ : E => (0 : ℝ)) 0).congr_of_eventuallyEq
     filter_upwards [compactImage.isClosed.isOpen_compl.mem_nhds noZero] with residual outside
     by_contra nonzero

@@ -44,7 +44,7 @@ private theorem fixedEndRootFamily_current {ell : ℕ}
     fixedEndRootFamily (equation587CurrentRootIndex piece) = Finset.Icc 1 2 := by
   have positive := (Finset.mem_Icc.mp piece.2).1
   simp only [fixedEndRootFamily, equation587CurrentRootIndex_value]
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
 
 /-- A complete exact regular representative sequence, including the first
 piece's actual descent into the empty zero-root set. -/

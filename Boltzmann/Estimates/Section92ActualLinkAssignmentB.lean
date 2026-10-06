@@ -411,7 +411,7 @@ theorem terminalFactor_le_one (a : LinkAssignmentB output leaf select) (positive
     (small : epsilon ≤ 1)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) :
     a.terminalFactor state ≤ 1 :=
-  Finset.prod_le_one' fun l _ => linkFactorB_le_one output leaf positive small l state
+  Finset.prod_le_one fun l _ => linkFactorB_le_one output leaf positive small l state
 
 /-- **At the terminal index the weight times the terminal factor is the
 product of the factors of all links.** -/

@@ -116,7 +116,7 @@ theorem card_atomFreeComponents_le (data : MoleculeData) (wf : data.WellFormed) 
   apply Finset.card_le_card_of_injOn (fun c => Quotient.out c)
   · intro c member
     have atomFree := (Finset.mem_filter.mp member).2
-    simp only [Finset.coe_filter, Set.mem_setOf_eq, RawIncidence.edgeFinset, Finset.mem_univ,
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq, RawIncidence.edgeFinset, Finset.mem_univ,
       true_and]
     by_contra nonempty
     obtain ⟨port, hport⟩ := (data.incidence.edge_ne_emptyEnd_iff_exists_port
@@ -271,7 +271,7 @@ private theorem length_refineComponent_le {M : RawIncidence} (select : Bool) (k 
 private theorem length_refineComponent_three {M : RawIncidence} (select : Bool) (k : ℕ)
     {X : M.CutComponent} (three : X.IsThree) : (refineComponent select k X).length = 1 := by
   unfold refineComponent
-  rw [if_neg (not_two_of_three three), if_pos three]
+  rw [ite_eq_right (not_two_of_three three), ite_eq_left three]
   rfl
 
 /-- One block per selected (`{3}`) component and at most two per other component. -/
@@ -287,8 +287,8 @@ private theorem length_refinePlanFrom_add_le {M : RawIncidence} (select : ℕ �
           (if select (i + 0) = true then 1 else 0) ≤ 2 := by
         rw [Nat.add_zero]
         by_cases flag : select i = true
-        · rw [if_pos flag, length_refineComponent_three _ _ (three 0 X rfl (by simpa using flag))]
-        · rw [if_neg flag]
+        · rw [ite_eq_left flag, length_refineComponent_three _ _ (three 0 X rfl (by simpa using flag))]
+        · rw [ite_eq_right flag]
           exact length_refineComponent_le _ _ X
       have tail := length_refinePlanFrom_add_le select (i + 1) rest (by
         intro j Y hY flagged

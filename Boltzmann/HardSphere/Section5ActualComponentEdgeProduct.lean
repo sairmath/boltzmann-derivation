@@ -65,8 +65,8 @@ theorem ae_actualComponentEdgeWeight_eq_conditionsIndicator :
   filter_upwards [pairs] with initial pairProducts
   by_cases events : ∀ index : Definition55ComponentLabel k,
       actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1 (family.component index) initial
-  · rw [actualComponentEdgeWeight, dif_pos events]
-    simp only [events, if_true, Finset.prod_const_one, one_mul]
+  · rw [actualComponentEdgeWeight, dite_eq_left events]
+    simp only [events, ite_true, Finset.prod_const_one, one_mul]
     have products : (∏ pair : Definition55StrictComponentPair k,
         ∏ firstEdge : (family.component pair.first).data.incidence.Edge,
           ∏ secondEdge : (family.component pair.second).data.incidence.Edge,
@@ -89,12 +89,12 @@ theorem ae_actualComponentEdgeWeight_eq_conditionsIndicator :
       · intro conditions pair
         exact conditions.2 pair.first pair.second pair.2
     by_cases supported : orderedComponentConditions hd positive Lambda Gamma family tau.1 initial
-    · rw [if_pos (equivalent.mpr supported), if_pos supported]
-    · rw [if_neg (mt equivalent.mp supported), if_neg supported]
-  · rw [actualComponentEdgeWeight, dif_neg events]
+    · rw [ite_eq_left (equivalent.mpr supported), ite_eq_left supported]
+    · rw [ite_eq_right (mt equivalent.mp supported), ite_eq_right supported]
+  · rw [actualComponentEdgeWeight, dite_eq_right events]
     have absent : ¬ orderedComponentConditions hd positive Lambda Gamma family tau.1 initial :=
       fun conditions => events conditions.1
-    rw [if_neg absent]
+    rw [ite_eq_right absent]
 
 /-- The actual ambient raw operator is the original geometric product
 operator with the COMPLETE (5.6) edge weight. ONE output conull set works
@@ -137,7 +137,7 @@ theorem ae_actualAmbientOperator_eq_edgeProduct (capPositive : 1 ≤ Lambda) :
         actualComponentEdgeWeight hd positive Lambda Gamma tau family initial.1 * density initial.1) := by
     funext initial
     rw [allGood initial]
-    simp only [Set.indicator_apply, Set.mem_setOf_eq]
+    simp only [Set.indicator_apply, Set.mem_ofPred_eq]
     split_ifs <;> simp only [one_mul, zero_mul]
   intro density
   obtain ⟨firstSum, secondSum, equal⟩ := operators density

@@ -39,7 +39,7 @@ theorem actualPenroseForestWeight_ne_zero_support
   · intro index
     have factor := (Finset.prod_ne_zero_iff.mp components) index (Finset.mem_univ index)
     by_contra absent
-    exact factor (if_neg absent)
+    exact factor (ite_eq_right absent)
   · intro overlap member
     have factor := (Finset.prod_ne_zero_iff.mp selected) overlap member
     by_contra absent

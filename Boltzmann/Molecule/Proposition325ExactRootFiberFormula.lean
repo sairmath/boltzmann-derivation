@@ -305,7 +305,7 @@ private theorem Proposition325L1Finiteness.toExactRootFiber
     have hlegacy :=
       h.equation320TruncationClass ell s hs1 hsA legacyIndex
     unfold proposition325FTruncationClassL1 at hlegacy
-    simp only [dif_pos hroot] at hlegacy
+    simp only [dite_eq_left hroot] at hlegacy
     unfold proposition325ExactFTruncationClassL1
     dsimp only [Proposition325IntegralRealizations.toExactRootFiber]
     change (paperConfigurationL1Norm (fun z ↦

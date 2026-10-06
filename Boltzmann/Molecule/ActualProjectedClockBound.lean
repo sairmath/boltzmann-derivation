@@ -159,7 +159,7 @@ theorem volume_projectedRootDomain_le_descendant_factorial_quotient
         _ ≤ ∏ child ∈ children,
             ENNReal.ofReal ((upper - a) ^ kept child / denominator child *
               ((size child).factorial : ℝ) / ((kept child).factorial : ℝ)) := by
-          apply Finset.prod_le_prod'
+          apply Finset.prod_le_prod
           intro child member
           exact ih _ (childSmaller child member) child rfl a upper interval
         _ = ENNReal.ofReal

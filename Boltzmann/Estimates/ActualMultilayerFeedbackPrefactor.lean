@@ -147,7 +147,7 @@ theorem exists_multilayer_feedback_prefactor
     _ ≤ ∏ layer : AtomLayer data.layers.bounds,
         ((1 + 2 * V) ^ (removed layer).card * coefficient layer *
           Real.exp (c * (1 + 8 * (rho : ℝ)) * boundary layer)) :=
-      Finset.prod_le_prod (fun layer _ => Finset.prod_nonneg fun atom _ => by
+      Finset.prod_le_prod₀ (fun layer _ => Finset.prod_nonneg fun atom _ => by
         dsimp only [incoming]
         positivity) (fun layer _ => perLayer layer)
     _ = (1 + 2 * V) ^ (∑ layer : AtomLayer data.layers.bounds, (removed layer).card) *

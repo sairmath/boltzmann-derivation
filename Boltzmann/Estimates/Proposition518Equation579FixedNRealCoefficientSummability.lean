@@ -82,7 +82,7 @@ private theorem retainedTailCoverageIndicator_le_one
     retainedTailCoverageIndicator retained tail epsilon ≤ 1 := by
   classical
   unfold retainedTailCoverageIndicator
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro p _
     split_ifs <;> simp
   · intro p _

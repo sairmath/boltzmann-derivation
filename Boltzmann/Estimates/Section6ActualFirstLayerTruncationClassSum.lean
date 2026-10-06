@@ -139,7 +139,7 @@ private theorem prefixMass_add {d q : ℕ} (epsilon : ℝ) (f0 : OneParticleProb
       ∫⁻ initial : Configuration d (q + N) in
         {initial | (fun particle => initial (Fin.castAdd N particle)) ∈ event},
         initialSectorDensity epsilon f0 initial := by
-  rw [prefixMass, dif_pos (Nat.le_add_right q N)]
+  rw [prefixMass, dite_eq_left (Nat.le_add_right q N)]
   rfl
 
 private def placementEvent {d N : ℕ} (parameters : Proposition325Parameters)
@@ -188,7 +188,7 @@ private theorem placement_mass_eq_prefixMass
         initialSectorDensity parameters.epsilon f0 initial := by
     rw [configurationRelabelMeasurableEquiv_apply]
     exact permutationInvariant_initialSectorDensity parameters.epsilon f0 permutation initial
-  rw [prefixMass, dif_pos support, ← preimage]
+  rw [prefixMass, dite_eq_left support, ← preimage]
   calc
     _ = ∫⁻ initial : Configuration d N in chart ⁻¹' event,
         initialSectorDensity parameters.epsilon f0 (chart initial) :=

@@ -335,7 +335,7 @@ theorem remainderOf_portForm (M : RawIncidence) (hpath : M.LinePathWellFormed)
     | emptyEnd => exact absurd hform (M.edgeForm_portEdge_ne_emptyEnd hpath p)
   · rw [(remainderOf M S).portForm_of_dead hint]
     unfold RawIncidence.portForm brokenForm
-    simp only [hint, if_false]
+    simp only [hint, ite_false]
 
 /-- **`piecePortForm` is the component reading of a piece of the remainder of
 the whole molecule.**  Regularity excludes an original fixed end on a
@@ -381,7 +381,7 @@ theorem piece_remainderOf_portForm (M : RawIncidence) (hpath : M.LinePathWellFor
         | emptyEnd => exact absurd hform (M.edgeForm_portEdge_ne_emptyEnd hpath p)
   · rw [M.piecePortForm_of_broken hint, ((remainderOf M S).piece A).portForm_of_dead hint]
     unfold RawIncidence.portForm brokenForm
-    simp only [hint, if_false]
+    simp only [hint, ite_false]
 
 end CutComponent
 

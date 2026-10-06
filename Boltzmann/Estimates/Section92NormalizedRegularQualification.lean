@@ -83,7 +83,7 @@ theorem exactIsFRepresentative
     else ∃ previous : AtomLayer original.molecule.data.layers.bounds,
       original.molecule.data.Definition320ClauseDAbove layer previous)
   by_cases bottom : layer = original.molecule.data.layers.bounds.bottom
-  · rw [if_pos bottom] at originalDescent ⊢
+  · rw [ite_eq_left bottom] at originalDescent ⊢
     unfold InitialGainSet.Definition320ClauseDBottom at originalDescent ⊢
     intro line crossing
     rcases originalDescent line crossing with another | connected | supported
@@ -93,7 +93,7 @@ theorem exactIsFRepresentative
         (lineHasInitialSupport_iff_original original lowest forest candidate other).mpr hasSupport, path⟩)
     · exact Or.inr (Or.inr
         ((lineHasInitialSupport_iff_original original lowest forest candidate line).mpr supported))
-  · rw [if_neg bottom] at originalDescent ⊢
+  · rw [ite_eq_right bottom] at originalDescent ⊢
     exact originalDescent
 
 /-- The upper link degree is proved on the same qualified candidate source. -/

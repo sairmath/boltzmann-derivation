@@ -222,7 +222,7 @@ theorem copy_port_top (childless : Childless data site)
   have endpoint := site_ordered_endpoint data wf site childless edgeClass ordered atSite
   rw [owner] at endpoint
   have side := (EdgeFormData.fixedCopy_orientation A nonempty copy).2.2.2
-  rw [if_neg endpoint] at side
+  rw [ite_eq_right endpoint] at side
   exact ⟨original.val, incident, atSite,
     (orderedOriginalBondPortEquiv_side hp segment ordered).trans side⟩
 

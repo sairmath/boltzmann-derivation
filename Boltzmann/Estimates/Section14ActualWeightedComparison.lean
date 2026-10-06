@@ -98,7 +98,7 @@ theorem section14ActualSeries_weighted_difference_bound
       have raw : |A parameters - B parameters| ≤ (4 * C * D) * collisionKernel rootPhase.2 parameters.2.2 parameters.2.1 *
           Real.exp (-(b - c * parameters.1) * ‖rootPhase.2‖ ^ 2) *
           Real.exp (-(b - c * parameters.1) * ‖parameters.2.2‖ ^ 2) := by
-        simpa only [A, B, section14PrescribedGainLossIntegrand, if_pos inside] using unweighted
+        simpa only [A, B, section14PrescribedGainLossIntegrand, ite_eq_left inside] using unweighted
       have etaBase : b0 ≤ b - c * parameters.1 := by
         nlinarith [mul_nonneg cPositive.le (sub_nonneg.mpr inside.2.le)]
       have gaussian : weight * (Real.exp (-(b - c * parameters.1) * ‖rootPhase.2‖ ^ 2) *
@@ -121,9 +121,9 @@ theorem section14ActualSeries_weighted_difference_bound
         _ ≤ ((4 * C * D) * collisionKernel rootPhase.2 parameters.2.2 parameters.2.1) *
             (Real.exp (-(c * (time - parameters.1)) * ‖rootPhase.2‖ ^ 2) * Real.exp (-b0 * ‖parameters.2.2‖ ^ 2)) :=
           mul_le_mul_of_nonneg_left gaussian (mul_nonneg (by positivity) (collisionKernel_nonneg _ _ _))
-        _ = _ := by dsimp only [guard]; rw [if_pos inside]; ring
+        _ = _ := by dsimp only [guard]; rw [ite_eq_left inside]; ring
     · simp only [A, B, weight, guard, section14ActualGainLossIntegrand, section14PrescribedGainLossIntegrand,
-        if_neg inside, sub_self, mul_zero, norm_zero, le_refl]
+        ite_eq_right inside, sub_self, mul_zero, norm_zero, le_refl]
   have majorant := section14_root_timeGaussian_integrable_and_bound b0Positive cPositive member.1 rootPhase.2
   rw [equation]
   calc

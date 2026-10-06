@@ -49,7 +49,7 @@ theorem measurableSet_fullAllEdgeVelocityCap {M : RawIncidence}
   let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
     (d := d) full
   change MeasurableSet {input | ∀ edge : M.Edge, ‖((chart input).1 edge).2‖ ≤ L}
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

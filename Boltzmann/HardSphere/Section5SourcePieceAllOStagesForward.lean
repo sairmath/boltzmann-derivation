@@ -160,7 +160,7 @@ private theorem stage_inputs_of_actual_pieces
       change pieceLayerMap sequence piece (deleted piece) r.lineParticleEquiv (pieceLabels piece)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
       simp only [pieceLayerMap, Equiv.symm_apply_apply]
-      erw [dif_pos occurs]
+      erw [dite_eq_left occurs]
       rw [inputs, selected piece tau.1 le_rfl original, lineName]
       change gamma (tau.1 + ((piece.1 - 1 : ℕ) : ℝ≥0) * tau.1) (r.lineParticleEquiv line) =
         gamma ((frontierIndex data (r.lineParticleEquiv.symm (r.lineParticleEquiv line)) (index.1 + 1) : ℕ) * tau.1)
@@ -171,7 +171,7 @@ private theorem stage_inputs_of_actual_pieces
     · change pieceLayerMap sequence piece (deleted piece) r.lineParticleEquiv (pieceLabels piece)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
       simp only [pieceLayerMap, Equiv.symm_apply_apply]
-      erw [dif_neg occurs]
+      erw [dite_eq_right occurs]
       simp only [state, Equiv.symm_apply_apply, frontierIndex_outside lowest index line occurs]
   have initial : equation593InitialShearMeasurableEquiv r.lineParticleEquiv (tau.1 : ℝ) (gamma 0) = state 0 := by
     funext particle

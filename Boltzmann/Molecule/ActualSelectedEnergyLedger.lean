@@ -115,9 +115,9 @@ theorem exists_selected_slots_and_energy_ledger
     rcases slots t with ⟨hSlot, fSlot, rSlot⟩
     rw [fSlot, hSlot, rSlot 0, rSlot 1]
     by_cases bottom : side t = .bottom
-    · simp only [if_pos bottom]
+    · simp only [ite_eq_left bottom]
       simpa only [add_comm] using localEnergy t
-    · simp only [if_neg bottom]
+    · simp only [ite_eq_right bottom]
       simpa only [add_comm] using (localEnergy t).symm
   calc
     (∑ t : ↥selected, ‖velocity t (F t).1‖ ^ 2) +

@@ -157,7 +157,7 @@ private theorem signed_eq_root_integral {n : ℕ} {M : LabeledMolecule} (tree : 
         input measurable spatial finite tree ih schedule presentations 1 1 direct.1.2.1 parameters.1 childUpper
         (section14BoltzmannBranchPair (M.data.incidence.atomKind R) rootPhase parameters).2
       dsimp only [R] at first second ⊢
-      simp only [direct.2, if_true, if_pos member, first, second]
+      simp only [direct.2, ite_true, ite_eq_left member, first, second]
     · have first := branch_eq_class hd positiveLayers betaPositive largeLayers tau timeBudget previous inRange
         input measurable spatial finite tree ih schedule presentations 0 1 swapped.1.1 parameters.1 childUpper
         (section14BoltzmannBranchPair (M.data.incidence.atomKind R) rootPhase parameters).2
@@ -166,9 +166,9 @@ private theorem signed_eq_root_integral {n : ℕ} {M : LabeledMolecule} (tree : 
         (section14BoltzmannBranchPair (M.data.incidence.atomKind R) rootPhase parameters).1
       dsimp only [R] at first second ⊢
       simp only [swapped.2, show (1 : Fin 2) ≠ 0 by decide,
-        if_false, if_pos member, Prod.swap, first, second]
+        ite_false, ite_eq_left member, Prod.swap, first, second]
       ring
-  · simp only [if_neg member, mul_zero]
+  · simp only [ite_eq_right member, mul_zero]
 
 /-- For an actual first-layer paper tree, every inherited execution order
 and serial-port presentation gives the existing canonical integral.

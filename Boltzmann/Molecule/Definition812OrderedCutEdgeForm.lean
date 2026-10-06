@@ -168,7 +168,7 @@ theorem bond_ports_ordered (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
   refine ⟨bottomPort down.val down.property.2, successorTopPort A down later, ?_,
     bottomPort_ne_successorTopPort A down later, rfl, rfl, down.property.1,
     member.1, member.2, no_selected_between_successor A down later⟩
-  simp only [edgePorts, selectedDownPorts, dif_pos later]
+  simp only [edgePorts, selectedDownPorts, dite_eq_left later]
 
 /-- Fixed copies preserve their actual owner and use its bottom port, except
 at the original bottom endpoint, where only its original top port exists. -/
@@ -218,7 +218,7 @@ theorem terminalSelectedDown_orientation (A : Finset (Fin (q + 1)))
     portSide (bottomPort down.val down.property.2) = .bottom := by
   classical
   refine ⟨(selectedDownForm_free_iff A down).mpr none, ?_, rfl, rfl⟩
-  simp only [edgePorts, selectedDownPorts, dif_neg none]
+  simp only [edgePorts, selectedDownPorts, dite_eq_right none]
 
 end
 

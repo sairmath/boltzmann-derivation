@@ -68,7 +68,7 @@ theorem volume_definition73IndependentLineVelocityDiagonal
     apply Filter.Eventually.of_forall
     intro firstVelocity
     change (volume : Measure (Velocity d)) {secondVelocity | firstVelocity = secondVelocity} = 0
-    simpa only [Set.setOf_eq_eq_singleton'] using
+    simpa only [Set.ofPred_eq_eq_singleton'] using
       (measure_singleton firstVelocity : (volume : Measure (Velocity d)) {firstVelocity} = 0)
   have reader (molecule : RawIncidence) (line : molecule.Line) :
       QuasiMeasurePreserving

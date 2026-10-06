@@ -54,7 +54,7 @@ theorem lintegral_definition73IncomingSpatialTranslation {d : ℕ}
     hF.comp (by fun_prop)
   have h := (measurePreserving_add_right (volume : Measure (Velocity d)) (t • u)).setLIntegral_comp_preimage
     hincoming htranslated
-  simpa only [Set.preimage_setOf_eq, add_sub_cancel_right] using h
+  simpa only [Set.preimage_ofPred_eq, add_sub_cancel_right] using h
 
 /-- Exact spatial incoming coarea at fixed real time. Every radius is
 integrated against ordinary positive-radius volume, and every separation

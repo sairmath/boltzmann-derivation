@@ -246,7 +246,7 @@ theorem native_boundary_profile_le_power
       t ∈ windowF ∧ s ∈ windowG ∧ a ∈ Set.Icc 0 (2 * R) ∧ |a| ≤ 2 * R := by
     have sphereNonzero : (∫⁻ theta, weighted t s a theta ∂sphereMeasure t) ≠ 0 := by
       intro zero
-      exact nonzero (by simp only [densityAt, if_pos radial, zero, mul_zero])
+      exact nonzero (by simp only [densityAt, ite_eq_left radial, zero, mul_zero])
     obtain ⟨theta, thetaNonzero⟩ := exists_nonzero_of_lintegral_ne_zero (sphereMeasure t)
       (weighted t s a) sphereNonzero
     have innerNonzero : H t s a theta ≠ 0 := by
@@ -260,41 +260,41 @@ theorem native_boundary_profile_le_power
       by_contra notPositive
       have negative : a ≤ 0 := (lt_of_not_ge notPositive).le
       exact nonzero (by
-        simp only [densityAt, if_pos radial, flux, max_eq_right negative,
+        simp only [densityAt, ite_eq_left radial, flux, max_eq_right negative,
           ENNReal.ofReal_zero, zero_mul, mul_zero])
     exact ⟨original.1, original.2.1, ⟨positive, (le_abs_self a).trans scalar⟩, scalar⟩
   have pointwise (t s a : ℝ) : cleanAt t s a ≤ g * B * V * S * ENNReal.ofReal (2 * R) := by
     by_cases clockSame : t = s
-    · simp only [cleanAt, if_pos clockSame]
+    · simp only [cleanAt, ite_eq_left clockSame]
       exact bot_le
     by_cases radial : epsilon < ‖zeta t‖
     · by_cases zero : c * densityAt t s a = 0
-      · simp only [cleanAt, if_neg clockSame, zero]
+      · simp only [cleanAt, ite_eq_right clockSame, zero]
         exact bot_le
       · have scalar := (profileSupport t s a clockSame radial zero).2.2.2
         have fluxBound : flux a ≤ ENNReal.ofReal (2 * R) :=
           ENNReal.ofReal_le_ofReal ((max_le (le_abs_self a) (abs_nonneg a)).trans scalar)
-        simp only [cleanAt, if_neg clockSame]
+        simp only [cleanAt, ite_eq_right clockSame]
         calc
           _ = flux a * ((c * (gap t s * height t)) *
               (∫⁻ theta, weighted t s a theta ∂sphereMeasure t)) := by
-            simp only [densityAt, if_pos radial]
+            simp only [densityAt, ite_eq_left radial]
             ac_rfl
           _ ≤ ENNReal.ofReal (2 * R) * ((g * B * V) * S) :=
             mul_le_mul' fluxBound (sphereBound t s a clockSame radial)
           _ = _ := by ac_rfl
-    · simp only [cleanAt, if_neg clockSame, densityAt, if_neg radial, mul_zero]
+    · simp only [cleanAt, ite_eq_right clockSame, densityAt, ite_eq_right radial, mul_zero]
       exact bot_le
   have clockAlphaSupport (t s a : ℝ) (nonzero : cleanAt t s a ≠ 0) :
       t ∈ windowF ∧ s ∈ windowG ∧ a ∈ Set.Icc 0 (2 * R) := by
     by_cases clockSame : t = s
-    · exact False.elim (nonzero (by simp only [cleanAt, if_pos clockSame]))
+    · exact False.elim (nonzero (by simp only [cleanAt, ite_eq_left clockSame]))
     by_cases radial : epsilon < ‖zeta t‖
     · have original := profileSupport t s a clockSame radial (by
-        simpa only [cleanAt, if_neg clockSame] using nonzero)
+        simpa only [cleanAt, ite_eq_right clockSame] using nonzero)
       exact ⟨original.1, original.2.1, original.2.2.1⟩
     · exact False.elim (nonzero (by
-        simp only [cleanAt, if_neg clockSame, densityAt, if_neg radial, mul_zero]))
+        simp only [cleanAt, ite_eq_right clockSame, densityAt, ite_eq_right radial, mul_zero]))
   have alphaVolume : volume (Set.Icc (0 : ℝ) (2 * R)) = ENNReal.ofReal (2 * R) := by
     rw [Real.volume_Icc, sub_zero]
   have cFinite : c ≠ ∞ := ENNReal.ofReal_ne_top
@@ -322,7 +322,7 @@ theorem native_boundary_profile_le_power
       filter_upwards [(volume : Measure ℝ).ae_ne t] with s clockDifferent
       apply lintegral_congr
       intro a
-      simp only [cleanAt, if_neg clockDifferent.symm]
+      simp only [cleanAt, ite_eq_right clockDifferent.symm]
     _ ≤ (((g * B * V * S * ENNReal.ofReal (2 * R)) *
         volume (Set.Icc (0 : ℝ) (2 * R))) * volume windowG) * volume windowF :=
       lintegral_three_le_of_support cleanAt _ windowF windowG (Set.Icc 0 (2 * R))

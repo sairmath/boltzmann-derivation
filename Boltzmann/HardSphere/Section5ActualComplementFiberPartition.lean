@@ -130,8 +130,8 @@ theorem ae_actualRetainedFiber_body_indicator_sum
   have outside (candidate : ActualRetainedFiber two pair) (different : candidate ≠ other) :
       (if actualTopologicalMoleculeEvent hd positive parameters.Lambda parameters.Gamma tau.1
         (discardedCanonicalCMolecule (actualRealizedPairSplit two candidate.1)) initial then (1 : ℝ) else 0) = 0 :=
-    if_neg (fun active => different (unique candidate active))
-  rw [tsum_eq_single other outside, if_pos event]
+    ite_eq_right (fun active => different (unique candidate active))
+  rw [tsum_eq_single other outside, ite_eq_left event]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

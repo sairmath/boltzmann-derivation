@@ -168,7 +168,7 @@ theorem topStep_law (childless : Childless data site) (fixedAreTop : FixedEndsAr
   let leafTop : Definition73AllEdgeRealAssociatedVariables d (OutT) → FixedTopPhase d (OutF) :=
     fun free edge => copiedBoundaryAt data wf S d fixed free ⟨edge.1.1, edge.2⟩
   have hLeafTop : Measurable leafTop :=
-    measurable_pi_lambda _ fun edge =>
+    Measurable.of_eval fun edge =>
       (measurable_pi_apply _).comp (measurable_copiedBoundaryAt data wf S fixed)
   have hRecover : Measurable (fun pair : Definition73AllEdgeRealAssociatedVariables d (OutT) ×
       Definition73AllEdgeRealAssociatedVariables d (OutF) =>
@@ -315,14 +315,14 @@ theorem maximalTopSpine_complete_le (n : ℕ) :
   induction n with
   | zero =>
       intro data wf bound
-      rw [maximalTopSpine, dif_neg (by omega)]
+      rw [maximalTopSpine, dite_eq_right (by omega)]
       change data.incidence.atomCount ≤ 1
       omega
   | succ n ih =>
       intro data wf bound
       rw [maximalTopSpine]
       by_cases large : 2 ≤ data.incidence.atomCount
-      · rw [dif_pos large]
+      · rw [dite_eq_left large]
         exact ih (generalCutOutputData data wf
             (Finset.univ.erase ((canonicalSchedule wf).atomAt ⟨0, by omega⟩)) true)
           (generalCutOutputData_wellFormed data wf
@@ -330,7 +330,7 @@ theorem maximalTopSpine_complete_le (n : ℕ) :
           (by
             have := erase_free_atomCount data wf ((canonicalSchedule wf).atomAt ⟨0, by omega⟩)
             omega)
-      · rw [dif_neg large]
+      · rw [dite_eq_right large]
         change data.incidence.atomCount ≤ 1
         omega
 
@@ -352,7 +352,7 @@ theorem maximalTopSpine_steps_le (n : ℕ) :
       intro data wf bound positive
       rw [maximalTopSpine]
       by_cases large : 2 ≤ data.incidence.atomCount
-      · rw [dif_pos large]
+      · rw [dite_eq_left large]
         have count := erase_free_atomCount data wf ((canonicalSchedule wf).atomAt ⟨0, by omega⟩)
         have next := ih (generalCutOutputData data wf
             (Finset.univ.erase ((canonicalSchedule wf).atomAt ⟨0, by omega⟩)) true)
@@ -361,7 +361,7 @@ theorem maximalTopSpine_steps_le (n : ℕ) :
           (by omega) (by omega)
         change (maximalTopSpine _ _).2.steps + 1 + 1 = _
         omega
-      · rw [dif_neg large]
+      · rw [dite_eq_right large]
         change 0 + 1 = data.incidence.atomCount
         omega
 

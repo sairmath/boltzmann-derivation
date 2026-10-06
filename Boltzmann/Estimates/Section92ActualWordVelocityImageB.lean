@@ -89,7 +89,7 @@ private theorem original_radius_product {source target : MoleculeData} (d : ℕ)
       ∏ edge : ↥target.incidence.endEdges, X (originalEnd trace edge) ^ d :=
     Finset.prod_image (originalEnd_injective trace).injOn
   rw [← product]
-  exact Finset.prod_le_prod_of_subset_of_one_le (Finset.subset_univ image)
+  exact Finset.prod_le_prod_of_subset_of_one_le₀ (Finset.subset_univ image)
     (fun edge _ => pow_nonneg (le_trans zero_le_one (one edge)) d)
     (fun edge _ _ => one_le_pow₀ (one edge))
 

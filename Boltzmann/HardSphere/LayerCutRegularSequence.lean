@@ -51,10 +51,10 @@ theorem layerCutQualifiedPiece_rootDescends
       simp only [equation587PreviousRootIndex_value, equation588ZeroRootIndex_value, one]
     rw [previousZero, layerCutRootFamily_zero, bottom]
     apply (layerCutRootDescendsIntoLabels_initial_iff M).mpr
-    simpa only [MoleculeData.Definition320ClauseDAt, if_pos bottom] using clause
+    simpa only [MoleculeData.Definition320ClauseDAt, ite_eq_left bottom] using clause
   · have previousClause : ∃ previous : AtomLayer M.data.layers.bounds,
         M.data.Definition320ClauseDAbove physical previous := by
-      simpa only [MoleculeData.Definition320ClauseDAt, if_neg bottom] using clause
+      simpa only [MoleculeData.Definition320ClauseDAt, ite_eq_right bottom] using clause
     obtain ⟨previous, above⟩ := previousClause
     let previousIndex := (layerCutPhysicalLayerEquiv parameters ell M representative).symm previous
     have physicalPrevious :

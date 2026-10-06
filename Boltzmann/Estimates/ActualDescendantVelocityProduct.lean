@@ -263,7 +263,7 @@ theorem velocity_product_le_incident_descendant_product_exp
     calc
       _ ≤ ∏ atom : M.Atom, 4 * sigma atom ^ (5 / 6 : ℝ) *
           Real.exp ((sigma atom ^ (-(10 / 9 : ℝ)) * W atom) / 2) :=
-        Finset.prod_le_prod (fun atom _ => factorNonnegative atom) (fun atom _ => factorBound atom)
+        Finset.prod_le_prod₀ (fun atom _ => factorNonnegative atom) (fun atom _ => factorBound atom)
       _ = _ := by
         rw [Finset.prod_mul_distrib, Finset.prod_mul_distrib,
           Real.finsetProd_rpow Finset.univ sigma (fun atom _ => sigmaNonnegative atom),

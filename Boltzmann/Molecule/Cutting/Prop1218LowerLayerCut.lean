@@ -83,7 +83,7 @@ theorem p1218_lowerLayer_nearProper_cut_connected
     have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
       (U := U) state.proper.1 noReverse inside nonempty connected alive
     change M.degreeIn (U.state \ B) q + (if q ∈ Q then 1 else 0) = M.degreeIn U.state q at law
-    rw [if_pos boundary, old, four] at law
+    rw [ite_eq_left boundary, old, four] at law
     exact ⟨four, by omega⟩
   refine ⟨Finset.sdiff_subset.trans state.subset, ?_,
     p1218_ovProper_restrict_carrier state.proper Finset.sdiff_subset, ?_, ?_⟩

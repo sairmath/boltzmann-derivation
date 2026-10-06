@@ -80,7 +80,7 @@ theorem fullRegularRetainedComplementTerm_eq
           (discardedCanonicalCMolecule (actualRealizedPairSplit two
             (fullRegularRetainedPair (s_le_N := s_le_N) two retained))).particleSet
           hd positive parameters.Lambda parameters.Gamma tau.1) density) output := by
-  exact dif_pos (fullRegularRetainedPair_regular (s_le_N := s_le_N) two retained)
+  exact dite_eq_left (fullRegularRetainedPair_regular (s_le_N := s_le_N) two retained)
 
 include preserving in
 /-- The entire full regular summand, including actual complement dynamics,

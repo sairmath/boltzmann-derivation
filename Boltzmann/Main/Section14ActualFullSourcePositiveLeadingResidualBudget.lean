@@ -109,16 +109,16 @@ private theorem selectedClass_bound {parameters : Definition57Parameters} {ell d
     · by_cases leading : Section14ActualLeadingRepresentative earlier
           (Quotient.out cls).1.data.incidence.atomCount
           (actualLeadingFullSourceBoundary (Quotient.out cls) support hasAtom)
-      · simp only [selectedRow, canonicalResidualMass, dif_pos support, dif_pos hasAtom, if_pos leading]
+      · simp only [selectedRow, canonicalResidualMass, dite_eq_left support, dite_eq_left hasAtom, ite_eq_left leading]
         exact (actualFNativePaperClass_residualJoint_readback cls two support hasAtom hd positive tau
           f0 finite (Quotient.out cls).1.wellFormed.parentAcyclic.definition73AtomLinearization
           (Quotient.out cls).1.wellFormed.definition73AtomBranchPresentationFamily
           g gMeasurable gIntegrable s hs).2
-      · simp only [selectedRow, canonicalResidualMass, dif_pos support, dif_pos hasAtom,
-          if_neg leading, integral_zero, sub_self, abs_zero, ENNReal.ofReal_zero, le_refl]
-    · simp only [selectedRow, canonicalResidualMass, dif_pos support, dif_neg hasAtom,
+      · simp only [selectedRow, canonicalResidualMass, dite_eq_left support, dite_eq_left hasAtom,
+          ite_eq_right leading, integral_zero, sub_self, abs_zero, ENNReal.ofReal_zero, le_refl]
+    · simp only [selectedRow, canonicalResidualMass, dite_eq_left support, dite_eq_right hasAtom,
         integral_zero, sub_self, abs_zero, ENNReal.ofReal_zero, le_refl]
-  · simp only [selectedRow, canonicalResidualMass, dif_neg support,
+  · simp only [selectedRow, canonicalResidualMass, dite_eq_right support,
       integral_zero, sub_self, abs_zero, ENNReal.ofReal_zero, le_refl]
 
 private theorem finite_slice_bound {X I : Type*} [MeasurableSpace X] [Fintype I]

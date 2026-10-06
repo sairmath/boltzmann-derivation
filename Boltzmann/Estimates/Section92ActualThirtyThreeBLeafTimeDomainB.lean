@@ -247,7 +247,7 @@ private theorem actual_prefix_original_time_domainB
         ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
           original).2 ∉ definition73RealAssociatedTimeDomain
             source.molecule.data.layers input.tau := outside
-    rw [if_neg outsideInput, mul_zero]
+    rw [ite_eq_right outsideInput, mul_zero]
   have targetDomain : state.2 ∈ definition73RealAssociatedTimeDomain
       (output.word.target leaf.1).layers input.tau := by
     have transported := trace.stateTransport_mem_realTimeDomain input.tau original domain

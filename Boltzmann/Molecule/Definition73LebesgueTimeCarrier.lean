@@ -818,14 +818,14 @@ theorem mem_definition73NonnegativeTimeOrthant_iff
 theorem measurable_definition73AtomTimeCoe (M : RawIncidence) :
     Measurable (definition73AtomTimeCoe M) := by
   unfold definition73AtomTimeCoe
-  exact measurable_pi_lambda _ fun atom ↦
+  exact Measurable.of_eval fun atom ↦
     measurable_coe_nnreal_real.comp (measurable_pi_apply atom)
 
 /-- Coordinatewise `Real.toNNReal` is measurable. -/
 theorem measurable_definition73AtomTimeToNNReal (M : RawIncidence) :
     Measurable (definition73AtomTimeToNNReal M) := by
   unfold definition73AtomTimeToNNReal
-  exact measurable_pi_lambda _ fun atom ↦
+  exact Measurable.of_eval fun atom ↦
     measurable_real_toNNReal.comp (measurable_pi_apply atom)
 
 /-- The finite-dimensional nonnegative orthant is Borel measurable. -/

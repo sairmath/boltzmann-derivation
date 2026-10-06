@@ -170,13 +170,13 @@ private theorem constrained_alternating_sum (Q S B : Finset ℕ)
       have impossible : ¬ (S ⊆ J ∧ Disjoint J B) := by
         rintro ⟨included, separate⟩
         exact compatible (Finset.disjoint_of_subset_left included separate)
-      simp only [if_neg impossible, mul_zero]
+      simp only [ite_eq_right impossible, mul_zero]
     have different : Q \ S ≠ B := by
       intro same
       apply compatible
       rw [← same]
       exact disjoint_sdiff_self_right
-    rw [leftZero, if_neg different, mul_zero]
+    rw [leftZero, ite_eq_right different, mul_zero]
 
 private theorem graph_support_subset {Q : Finset ℕ} (G : Finset (Sym2 (Vertex Q))) :
     initialGraphSupport G ⊆ Q := by
@@ -203,18 +203,18 @@ private theorem graph_indicator_product {Q : Finset ℕ}
     (∏ pair ∈ G, if ∀ vertex ∈ pair, vertex.1 ∈ J then (1 : ℝ) else 0) =
       if initialGraphSupport G ⊆ J then 1 else 0 := by
   by_cases included : initialGraphSupport G ⊆ J
-  · rw [if_pos included]
+  · rw [ite_eq_left included]
     apply Finset.prod_eq_one
     intro pair selected
-    exact if_pos ((graph_support_contained G J).mp included pair selected)
-  · rw [if_neg included]
+    exact ite_eq_left ((graph_support_contained G J).mp included pair selected)
+  · rw [ite_eq_right included]
     have missing : ∃ pair ∈ G, ¬ ∀ vertex ∈ pair, vertex.1 ∈ J := by
       by_contra absent
       apply included
       apply (graph_support_contained G J).mpr
       simpa only [not_exists, not_and, not_not] using absent
     obtain ⟨pair, selected, fails⟩ := missing
-    exact Finset.prod_eq_zero selected (if_neg fails)
+    exact Finset.prod_eq_zero selected (ite_eq_right fails)
 
 private theorem independent_indicator_expansion {Q : Finset ℕ}
     (A : Finset (Sym2 (Vertex Q))) (J : Finset ℕ) :
@@ -227,16 +227,16 @@ private theorem independent_indicator_expansion {Q : Finset ℕ}
       (if ∀ pair ∈ A, ¬ ∀ vertex ∈ pair, vertex.1 ∈ J then (1 : ℝ) else 0) =
         ∏ pair ∈ A, (1 - selected pair) := by
     by_cases separate : ∀ pair ∈ A, ¬ ∀ vertex ∈ pair, vertex.1 ∈ J
-    · rw [if_pos separate]
+    · rw [ite_eq_left separate]
       symm
       apply Finset.prod_eq_one
       intro pair member
-      simp only [selected, if_neg (separate pair member), sub_zero]
-    · rw [if_neg separate]
+      simp only [selected, ite_eq_right (separate pair member), sub_zero]
+    · rw [ite_eq_right separate]
       push Not at separate
       obtain ⟨pair, member, contained⟩ := separate
       symm
-      exact Finset.prod_eq_zero member (by simp only [selected, if_pos contained, sub_self])
+      exact Finset.prod_eq_zero member (by simp only [selected, ite_eq_left contained, sub_self])
   rw [product, Finset.prod_sub]
   simp only [Finset.prod_const_one, mul_one]
   apply Finset.sum_congr rfl
@@ -261,7 +261,7 @@ theorem localSubsetPolynomial_eq_signedFullSupport {Q : Finset ℕ}
       apply Finset.sum_congr rfl
       intro G _
       ring
-    · simp only [separate, false_and, and_false, if_false, mul_zero,
+    · simp only [separate, false_and, and_false, ite_false, mul_zero,
         Finset.sum_const_zero]
   unfold localSubsetPolynomial
   simp_rw [point]
@@ -370,12 +370,12 @@ private theorem subset_indicator_read {d : ℕ} (epsilon : ℝ) (Q : Finset ℕ)
         (∀ pair ∈ actualInitialHeadCloseEdges epsilon Q root,
           ¬ ∀ vertex ∈ pair, vertex.1 ∈ H.1)
     · simp only [nonoverlapIndicator_of_nonoverlap (reordered.mpr ⟨tailAllowed, headsAllowed⟩),
-        nonoverlapIndicator_of_nonoverlap tailAllowed, ENNReal.toReal_one, if_pos headsAllowed, mul_one]
+        nonoverlapIndicator_of_nonoverlap tailAllowed, ENNReal.toReal_one, ite_eq_left headsAllowed, mul_one]
     · have blocked : ¬ Nonoverlap epsilon (appendConfiguration (selectedHead H root) tail) :=
         fun yes => headsAllowed (reordered.mp yes).2
       simp only [nonoverlapIndicator_of_not_nonoverlap blocked,
         nonoverlapIndicator_of_nonoverlap tailAllowed, ENNReal.toReal_zero,
-        ENNReal.toReal_one, if_neg headsAllowed, mul_zero]
+        ENNReal.toReal_one, ite_eq_right headsAllowed, mul_zero]
   · have blocked : ¬ Nonoverlap epsilon (appendConfiguration (selectedHead H root) tail) :=
       fun yes => tailAllowed (reordered.mp yes).1
     simp only [nonoverlapIndicator_of_not_nonoverlap blocked,

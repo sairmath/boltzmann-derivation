@@ -60,7 +60,7 @@ theorem isOpen_blockClockDomain
     {M : RawIncidence} (layers : LayerData M) (tau : PositiveLayerWidth)
     (block : Finset M.Atom) : IsOpen (blockClockDomain layers tau block) := by
   unfold blockClockDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom =>
     isOpen_iInter_of_finite fun _ => ?_).inter ?_
   · exact (isOpen_lt continuous_const (continuous_apply atom)).inter

@@ -42,9 +42,9 @@ private theorem exists_last_schedule
       rank child < rank parent := by
     have childNe : child ≠ site := fun equal => noParent parent (equal ▸ relation)
     by_cases parentEq : parent = site
-    · simp only [rank, if_neg childNe, if_pos parentEq]
+    · simp only [rank, ite_eq_right childNe, ite_eq_left parentEq]
       exact_mod_cast (base.indexOf child).isLt
-    · simp only [rank, if_neg childNe, if_neg parentEq]
+    · simp only [rank, ite_eq_right childNe, ite_eq_right parentEq]
       have indexed : (base.indexOf child).val < (base.indexOf parent).val :=
         base.indexOf_lt_of_parent relation
       exact_mod_cast indexed
@@ -71,7 +71,7 @@ private theorem exists_last_schedule
     change (schedule.indexOf site).val = M.atomCount - 1 at value
     omega
   · have smaller : rank (schedule.atomAt last) < (M.atomCount : ℝ) := by
-      simp only [rank, if_neg atLast]
+      simp only [rank, ite_eq_right atLast]
       exact_mod_cast (base.indexOf (schedule.atomAt last)).isLt
     rw [siteRank] at monotone
     exact False.elim (not_lt_of_ge monotone smaller)
@@ -88,9 +88,9 @@ private theorem exists_first_schedule
       rank child < rank parent := by
     have parentNe : parent ≠ site := fun equal => noChild child (equal ▸ relation)
     by_cases childEq : child = site
-    · simp only [rank, if_pos childEq, if_neg parentNe]
+    · simp only [rank, ite_eq_left childEq, ite_eq_right parentNe]
       positivity
-    · simp only [rank, if_neg childEq, if_neg parentNe]
+    · simp only [rank, ite_eq_right childEq, ite_eq_right parentNe]
       have indexed : ((base.indexOf child).val : ℝ) <
           ((base.indexOf parent).val : ℝ) := by
         have ordered : (base.indexOf child).val < (base.indexOf parent).val :=
@@ -116,7 +116,7 @@ private theorem exists_first_schedule
       rw [← atFirst, schedule.indexOf_atomAt]
     exact ⟨schedule, congrArg Fin.val index⟩
   · have greater : 0 < rank (schedule.atomAt first) := by
-      simp only [rank, if_neg atFirst]
+      simp only [rank, ite_eq_right atFirst]
       positivity
     rw [siteRank] at monotone
     exact False.elim (not_lt_of_ge monotone greater)

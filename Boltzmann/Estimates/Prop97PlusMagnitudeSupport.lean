@@ -78,7 +78,7 @@ theorem support_eq_magnitude (input : SourceInput source d epsilon) (positive : 
         ∀ atom, definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full state ∈
           (input.presentations atom).definition73RegularContactStateSet epsilon} := by
   ext state
-  simp only [SourceInput.support, Set.mem_setOf_eq,
+  simp only [SourceInput.support, Set.mem_ofPred_eq,
     originalPlusMagnitudeENNReal_ne_zero_iff input positive]
 
 end

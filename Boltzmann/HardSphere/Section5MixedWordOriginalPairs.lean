@@ -100,7 +100,7 @@ theorem originalWordOverlapAtom_pair_read
       rw [physicalCollisionWordRawIncidence_port_owner, Equiv.symm_apply_apply]
       cases slot <;>
         simp only [physicalCollisionWordParticipant, originalEventWord_get, event,
-          Equiv.apply_symm_apply, originalEventPair, original, Bool.false_eq_true, if_false, if_true]
+          Equiv.apply_symm_apply, originalEventPair, original, Bool.false_eq_true, ite_false, ite_true]
     · apply incomingEdge_mem_timeCell (wellFormed Word Kinds ell).linePathWellFormed
         (fun current => (times (Events ((physicalCollisionWordAtomEquivIdentity Word).symm current)) : ℝ))
         (fun parent child related => NNReal.coe_lt_coe.mpr

@@ -26,10 +26,10 @@ private theorem up_components {M : RawIncidence} (T : M.proposition1217Tally)
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 /-- The actual free output of an original restricted-layer component
 runs Choice3 with the original physical pair evidence. Its contextual gain,

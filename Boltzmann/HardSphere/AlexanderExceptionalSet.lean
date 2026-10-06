@@ -349,7 +349,7 @@ theorem volume_configurationContactBoundary {d N : ℕ} {epsilon : ℝ}
         {z : Boltzmann.Configuration d N |
           dist (Boltzmann.position (z i)) (Boltzmann.position (z j)) = epsilon} := by
     ext z
-    simp only [configurationContactBoundary, Set.mem_setOf_eq, Set.mem_iUnion]
+    simp only [configurationContactBoundary, Set.mem_ofPred_eq, Set.mem_iUnion]
   rw [hset]
   exact measure_iUnion_null fun i => measure_iUnion_null fun j =>
     Boltzmann.Statistical.configurationContactSet_volume_zero hepsilon i j

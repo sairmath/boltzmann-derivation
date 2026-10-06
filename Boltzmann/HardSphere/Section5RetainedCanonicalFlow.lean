@@ -133,7 +133,7 @@ theorem ae_retainedCanonical_partialProduct_eq_sourceGeometric :
       exact selected (same ▸ (retainedCanonicalClusterIndexEquiv split cluster).2)
     change ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma subsets query initial label =
       foldProduct hd positive tau family query (sourceRetainedComponentIndices split.source).toList initial label
-    rw [ambientComposedPartialFlowMap, dif_neg inactive]
+    rw [ambientComposedPartialFlowMap, dite_eq_right inactive]
     exact (fold_outside hd positive tau family query _ initial index
       (by simpa only [Finset.mem_toList] using selected) label member).symm
 

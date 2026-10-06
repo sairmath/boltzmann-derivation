@@ -120,13 +120,13 @@ def ownerOf (a : data.incidence.Atom) (h : data.layers.atomLayer a = X.layer) :
 theorem ownerOf_C {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer)
     (hc : data.incidence.atomKind a = .C) :
     X.ownerOf a h = data.exactLayerClusterOfCAtom X.wf X.layer ⟨⟨a, hc⟩, h⟩ := by
-  simp only [ownerOf, dif_pos hc]
+  simp only [ownerOf, dite_eq_left hc]
 
 theorem ownerOf_O {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer)
     (ho : data.incidence.atomKind a = .O) :
     X.ownerOf a h = X.owner ⟨⟨a, ho⟩, h⟩ := by
   have hc : ¬ data.incidence.atomKind a = .C := by rw [ho]; decide
-  simp only [ownerOf, dif_neg hc]
+  simp only [ownerOf, dite_eq_right hc]
 
 /-- The owner rank of an atom (zero off the layer). -/
 def ownerRank (a : data.incidence.Atom) : ℕ :=
@@ -134,7 +134,7 @@ def ownerRank (a : data.incidence.Atom) : ℕ :=
 
 theorem ownerRank_of_layer {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer) :
     X.ownerRank a = X.order (X.ownerOf a h) := by
-  simp only [ownerRank, dif_pos h]
+  simp only [ownerRank, dite_eq_left h]
 
 /-- The atoms of the component. -/
 def atoms : Finset data.incidence.Atom :=

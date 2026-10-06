@@ -157,7 +157,7 @@ theorem lintegral_joint_boundary_weight_eq_fixed_boundary_nested
   let bottom := fun (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact measurable_pi_apply firstFixed
   let conditionalFree := freeKernel.comap bottom hBottom

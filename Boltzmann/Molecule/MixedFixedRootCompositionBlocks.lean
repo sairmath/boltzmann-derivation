@@ -415,14 +415,14 @@ theorem refineComponent_atoms {M : RawIncidence} (select : Bool) (source : ℕ)
         (refineComponent select source X).map Block.atoms = [{m}, {n}] := by
   unfold refineComponent
   by_cases htwo : X.IsTwo
-  · left; rw [if_pos htwo]; rfl
-  rw [if_neg htwo]
+  · left; rw [ite_eq_left htwo]; rfl
+  rw [ite_eq_right htwo]
   by_cases hthree : X.IsThree
-  · left; rw [if_pos hthree]; rfl
-  rw [if_neg hthree]
+  · left; rw [ite_eq_left hthree]; rfl
+  rw [ite_eq_right hthree]
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · left; rw [if_pos hiso]; rfl
-  rw [if_neg hiso]
+  · left; rw [ite_eq_left hiso]; rfl
+  rw [ite_eq_right hiso]
   have hA : X.IsThirtyThreeA := by
     rcases shape_cases elementary notB with h | h | h | h
     · exact absurd h htwo
@@ -430,7 +430,7 @@ theorem refineComponent_atoms {M : RawIncidence} (select : Bool) (source : ℕ)
     · exact absurd h hiso
     · exact h
   right
-  rw [dif_pos hA]
+  rw [dite_eq_left hA]
   obtain ⟨hne, hatoms, _⟩ := thirtyThreeA_spec hA
   exact ⟨_, _, hne, hatoms, hA, rfl⟩
 

@@ -344,7 +344,7 @@ theorem ae_abs_actualMarkedRepresentativeOrbitScalar_le_paperStep
     change |actualMarkedRepresentativeOrbitScalar marked qualified two hd positive tau fA cumulant root| ≤
       paperStep marked deleted bounds hd positive tau fA cumulant root
     unfold actualMarkedRepresentativeOrbitScalar
-    rw [dif_pos supported]
+    rw [dite_eq_left supported]
     change |(∑ permutation : NonrootLinePermutation (normal marked).molecule.1,
       signedTerm marked qualified two hd positive tau fA cumulant supported permutation root) /
         (marked.molecule.1.data.layers.nonrootLineNumber.factorial : ℝ)| ≤ _
@@ -362,7 +362,7 @@ theorem ae_abs_actualMarkedRepresentativeOrbitScalar_le_paperStep
       nsmul_eq_mul, mul_comm]
       using total
   · filter_upwards [] with root
-    rw [actualMarkedRepresentativeOrbitScalar, dif_neg supported, abs_zero]
+    rw [actualMarkedRepresentativeOrbitScalar, dite_eq_right supported, abs_zero]
     exact paperStep_nonnegative marked deleted bounds hd positive tau fA cumulant root
 
 include qualified in

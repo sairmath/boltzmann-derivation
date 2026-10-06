@@ -43,7 +43,7 @@ theorem abs_retainedCanonicalSignedWeight_le_one
       possibleOverlapNoninteractionFactor (definition510Equation525PhysicalUnderlyingBase split.source.1)
         hd positive parameters.Lambda parameters.Gamma tau.1 overlap initial| ≤ 1 := by
     rw [Finset.abs_prod]
-    exact Finset.prod_le_one (fun _ _ => abs_nonneg _) (fun overlap _ => each overlap)
+    exact Finset.prod_le_one₀ (fun _ _ => abs_nonneg _) (fun overlap _ => each overlap)
   rw [retainedCanonicalSignedWeight, abs_mul, abs_mul, sign, one_mul, abs_of_nonneg paper.1]
   exact (mul_le_mul paper.2 product (abs_nonneg _) (by norm_num : (0 : ℝ) ≤ 1)).trans_eq (one_mul 1)
 
@@ -93,13 +93,13 @@ theorem integral_abs_fullRegularRetainedComplementTerm_le
       (phaseFiberSumReal (actualSubsetExtendedFlow (discardedCanonicalCMolecule split).particleSet
         hd positive parameters.Lambda parameters.Gamma tau.1) density) output else 0|) ≤ _
   by_cases regular : actualRealizedPairIsRegular two pair
-  · simp only [dif_pos regular]
+  · simp only [dite_eq_left regular]
     have complement := (integrable_integral_actualSubsetOperator (discardedCanonicalCMolecule split).particleSet
       hd positive parameters.Lambda parameters.Gamma (by omega : 1 ≤ parameters.Lambda) tau.1 density inputL1).1
     exact (integral_abs_retainedActualPenroseOperator_le hd positive tau split regular _ complement).trans
       (integral_abs_actualSubsetOperator_le (discardedCanonicalCMolecule split).particleSet
         hd positive parameters.Lambda parameters.Gamma (by omega : 1 ≤ parameters.Lambda) tau.1 density inputL1)
-  · simp only [dif_neg regular, abs_zero, integral_zero]
+  · simp only [dite_eq_right regular, abs_zero, integral_zero]
     exact integral_nonneg (fun _ => abs_nonneg _)
 
 /-- The full error majorant contracts input L1, with its own genuine

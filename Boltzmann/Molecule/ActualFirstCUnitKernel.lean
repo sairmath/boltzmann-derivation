@@ -111,7 +111,7 @@ theorem stepKernel_original_clock_cap_unit_bound
         measurable_snd
     · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
         source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun edge => measurableSet_le
         (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
   let R := fun child : Definition73AllEdgeRealAssociatedVariables d (B) =>

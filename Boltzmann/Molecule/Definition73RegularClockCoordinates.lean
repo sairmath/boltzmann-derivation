@@ -56,9 +56,9 @@ def definition73BottomClockOriginMeasurableEquiv (origin : ℝ) :
         funext edge
         change Kinetic.freeTransport (-origin) (Kinetic.freeTransport origin (bottom edge)) = _
         rw [← Kinetic.freeTransport_add, neg_add_cancel, Kinetic.freeTransport_zero] }
-  measurable_toFun := measurable_pi_lambda _ fun edge ↦
+  measurable_toFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport (-origin)).comp (measurable_pi_apply edge)
-  measurable_invFun := measurable_pi_lambda _ fun edge ↦
+  measurable_invFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport origin).comp (measurable_pi_apply edge)
 
 /-- The simultaneous original-edge and all-real-time clock change. -/

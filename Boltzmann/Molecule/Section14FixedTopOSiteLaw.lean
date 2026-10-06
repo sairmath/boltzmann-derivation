@@ -150,7 +150,7 @@ theorem lintegral_oSiteLeafKernel (kind : data.incidence.atomKind site = .O)
     have kernelEq : oSiteLeafKernel (generalCutOutputData data wf S false) lwf d epsilon =
         pinnedOKernel (generalCutOutputData data wf S false) lwf d epsilon := by
       unfold oSiteLeafKernel
-      rw [if_pos fixedTop]
+      rw [ite_eq_left fixedTop]
     have volumeU : (volume : Measure (ULine data wf site → PhasePoint d)) =
         Measure.dirac (fun line => isEmptyElim line) := by
       rw [volume_pi]
@@ -167,7 +167,7 @@ theorem lintegral_oSiteLeafKernel (kind : data.incidence.atomKind site = .O)
         fixedSideKernel (generalCutOutputData data wf S false) lwf (canonicalFamily lwf) .bottom d
           epsilon := by
       unfold oSiteLeafKernel
-      rw [if_neg fixedTop]
+      rw [ite_eq_right fixedTop]
     rw [kernelEq]
     change ∫⁻ leaf, G leaf ∂retainedFixedBottomKernel (canonicalSchedule lwf) (canonicalFamily lwf) epsilon
       (fun edge : FixedBottomEdge (OutF) => fixedValues ⟨edge.1.val, edge.property⟩) = _

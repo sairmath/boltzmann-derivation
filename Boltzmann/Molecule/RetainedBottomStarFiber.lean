@@ -56,7 +56,7 @@ theorem measurable_fixedBottomToAllFixed (data : MoleculeData)
     (fixedAreBottom : ∀ edge : data.incidence.Edge,
       edge ∈ data.incidence.fixedEndEdges → data.incidence.IsBottomEnd edge) :
     Measurable (fixedBottomToAllFixed (d := d) data fixedAreBottom) :=
-  measurable_pi_lambda _ fun edge =>
+  Measurable.of_eval fun edge =>
     measurable_pi_apply (fixedEdgeAsBottom data fixedAreBottom edge)
 
 /-- Expanding the actual bottom reader gives exactly the complete literal

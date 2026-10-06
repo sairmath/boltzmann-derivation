@@ -48,17 +48,17 @@ theorem measurableSet_section15PhysicalBadWordSource_joint :
     ∃ word : List {pair : M.Line × M.Line // pair.1 ≠ pair.2},
       state.2 ∈ (definition73PhysicalOpenGapCollisionWordBranch he labels 0 state.1 word).source ∧
         ¬ (section15LineWordGraph word).Section15ComponentCaps Lambda Gamma}
-  simp only [Set.setOf_exists]
+  simp only [Set.ofPred_exists]
   apply MeasurableSet.iUnion
   intro word
   by_cases bounded : (section15LineWordGraph word).Section15ComponentCaps Lambda Gamma
-  · simpa only [bounded, not_true_eq_false, and_false, Set.setOf_false] using MeasurableSet.empty
+  · simpa only [bounded, not_true_eq_false, and_false, Set.ofPred_false] using MeasurableSet.empty
   · have lift : Measurable (fun state : ℝ × Configuration d M.lineCount =>
         (((0 : ℝ), state.1), state.2)) :=
       (measurable_const.prodMk measurable_fst).prodMk measurable_snd
     have source := (measurableSet_definition73PhysicalOpenGapCollisionWordBranch_source_joint
       (d := d) he labels word).preimage lift
-    simpa only [Set.preimage_setOf_eq, bounded, not_false_eq_true, and_true] using source
+    simpa only [Set.preimage_ofPred_eq, bounded, not_false_eq_true, and_true] using source
 
 /-- Each fixed original query has a measurable literal bad domain. -/
 theorem measurableSet_section15PhysicalBadWordSource (query : ℝ) :

@@ -111,7 +111,7 @@ theorem p1218_mainud_four_anchor_not_x0
   intro inX0
   have available : (M.proposition1218MainudCandidates origin current).Nonempty :=
     ⟨n, Finset.mem_filter.mpr ⟨anchor, Or.inl (Finset.mem_union_left _ inX0)⟩⟩
-  rw [if_pos available] at lowest
+  rw [ite_eq_left available] at lowest
   have full : M.r106IsFullIn current.state {n} := by
     intro a member
     exact Finset.mem_singleton.mp member ▸ degree
@@ -164,7 +164,7 @@ theorem p1218_mainud_four_candidate_anchor_mem_x1
   have selected : if (M.proposition1218MainudCandidates origin current).Nonempty
       then M.IsLowestIn (M.proposition1218MainudCandidates origin current) n
       else M.IsLowestIn current.upper n := by
-    simpa only [if_pos available] using lowest
+    simpa only [ite_eq_left available] using lowest
   have notX0 := p1218_mainud_four_anchor_not_x0 path acyclic regular noTwo top bottom source lower none
     anchor degree selected
   rcases (Finset.mem_filter.mp lowest.1).2 with labels | three

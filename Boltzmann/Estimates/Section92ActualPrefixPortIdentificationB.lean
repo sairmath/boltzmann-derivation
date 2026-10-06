@@ -165,7 +165,7 @@ theorem sameMaximalOvSegment_of_dead (hpath : M.LinePathWellFormed)
           have rFixed : X.portForm r = .nonemptyEnd .fixed := by
             rw [rForm]
             unfold brokenForm
-            rw [rAt, kind, if_neg (fun h => AtomKind.noConfusion h), side]
+            rw [rAt, kind, ite_eq_right (fun h => AtomKind.noConfusion h), side]
             rfl
           rw [unique r rAt rFixed]
           exact M.sameMaximalOvSegment_refl _
@@ -182,7 +182,7 @@ theorem sameMaximalOvSegment_of_dead (hpath : M.LinePathWellFormed)
           have bFixed : X.portForm b = .nonemptyEnd .fixed := by
             rw [X.portForm_of_dead bDead]
             unfold brokenForm
-            rw [bAt, kind, if_neg (fun h => AtomKind.noConfusion h), bSide]
+            rw [bAt, kind, ite_eq_right (fun h => AtomKind.noConfusion h), bSide]
             rfl
           rw [← unique b bAt bFixed]
           exact same

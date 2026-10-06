@@ -104,7 +104,7 @@ private theorem owner_toOutput_mem_iff {q : ℕ}
   · have ownerEq : owner A nonempty (toOutput A nonempty index) = index.succ := by
       apply Fin.ext
       change (owner A nonempty (toOutput A nonempty index)).val = index.val + 1
-      rw [owner_toOutput_val, if_pos higher]
+      rw [owner_toOutput_val, ite_eq_left higher]
     rw [ownerEq]
     constructor
     · intro selected
@@ -121,7 +121,7 @@ private theorem owner_toOutput_mem_iff {q : ℕ}
   · have ownerEq : owner A nonempty (toOutput A nonempty index) = index.castSucc := by
       apply Fin.ext
       change (owner A nonempty (toOutput A nonempty index)).val = index.val
-      rw [owner_toOutput_val, if_neg higher]
+      rw [owner_toOutput_val, ite_eq_right higher]
     rw [ownerEq]
     constructor
     · exact Or.inr
@@ -483,7 +483,7 @@ private theorem upper_label_eq
         (selectedUpperOutput A nonempty lower.castSucc selected positive)))).val = upper.val
   rw [Equiv.symm_apply_apply]
   by_cases atAnchor : lower.castSucc = anchor A nonempty
-  · rw [selectedUpperOutput, dif_pos atAnchor, fromOutput_topBoundary]
+  · rw [selectedUpperOutput, dite_eq_left atAnchor, fromOutput_topBoundary]
     have atAnchorValue := congrArg Fin.val atAnchor
     change lower.val = (anchor A nonempty).val at atAnchorValue
     rcases upperCase with boundary | chosen
@@ -492,7 +492,7 @@ private theorem upper_label_eq
     · have minimum := anchor_le A nonempty chosen
       change (anchor A nonempty).val ≤ upper.val at minimum
       omega
-  · rw [selectedUpperOutput, dif_neg atAnchor, fromOutput_selectedDown]
+  · rw [selectedUpperOutput, dite_eq_right atAnchor, fromOutput_selectedDown]
     let predecessor := Incidence.selectedPredecessor A nonempty lower.castSucc selected atAnchor
     have predecessorData := Incidence.selectedPredecessor_mem_lt A nonempty
       lower.castSucc selected atAnchor

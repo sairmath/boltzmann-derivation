@@ -119,7 +119,7 @@ theorem modifiedSimultaneousCollisionInitialSet_eq_empty
     (realization : ModifiedDynamicsRealization epsilon Pro) :
     modifiedSimultaneousCollisionInitialSet realization = ∅ := by
   ext z0
-  simp only [modifiedSimultaneousCollisionInitialSet, Set.mem_setOf_eq,
+  simp only [modifiedSimultaneousCollisionInitialSet, Set.mem_ofPred_eq,
     Set.mem_empty_iff_false, iff_false]
   exact not_hasTwoDistinctCollisionsAtSameTime_of_trajectory _
 

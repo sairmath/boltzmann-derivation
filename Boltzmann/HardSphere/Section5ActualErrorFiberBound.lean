@@ -54,13 +54,13 @@ theorem actualRetainedFiber_bodyOperator_sum_le
       have outside (candidate : ActualRetainedFiber two pair) (different : candidate ≠ other) :
           (if actualTopologicalMoleculeEvent hd positive parameters.Lambda parameters.Gamma tau.1
             (discardedCanonicalCMolecule (actualRealizedPairSplit two candidate.1)) initial then |density initial| else 0) = 0 :=
-        if_neg (fun candidateEvent => different
+        ite_eq_right (fun candidateEvent => different
           (actualRetainedFiber_body_unique two pair hd positive tau candidate other initial candidateEvent event))
-      rw [tsum_eq_single other outside, if_pos event]
+      rw [tsum_eq_single other outside, ite_eq_left event]
     · have zero : ∀ other : ActualRetainedFiber two pair,
           (if actualTopologicalMoleculeEvent hd positive parameters.Lambda parameters.Gamma tau.1
             (discardedCanonicalCMolecule (actualRealizedPairSplit two other.1)) initial then |density initial| else 0) = 0 :=
-        fun other => if_neg (fun event => active ⟨other, event⟩)
+        fun other => ite_eq_right (fun event => active ⟨other, event⟩)
       simp only [zero, tsum_zero]
       exact abs_nonneg _
   calc
@@ -114,7 +114,7 @@ theorem ae_actualErrorFiber_majorant_sum_le_retained_complement
     have otherError : ¬ actualRealizedPairIsRegular two other.1 := by
       rw [← actualPairRetainedClass_regular_iff, other.2, actualPairRetainedClass_regular_iff]
       exact error
-    rw [actualOwnCErrorPairMajorant, if_neg otherError]
+    rw [actualOwnCErrorPairMajorant, ite_eq_right otherError]
     have same := (independent other.1 pair other.2
       (actualSubsetBodyOperator (discardedCanonicalCMolecule (actualRealizedPairSplit two other.1))
         hd positive parameters.Lambda parameters.Gamma tau (fun initial => |density initial|))).2

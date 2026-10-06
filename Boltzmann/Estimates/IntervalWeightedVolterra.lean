@@ -44,7 +44,7 @@ def intervalCollisionGain (T : ℝ) (f : TimeDependentDensity d)
 private theorem intervalCollisionGain_of_mem (s : ℝ)
     (hs : s ∈ paperSolutionTimeInterval T) (z : Boltzmann.PhasePoint d) :
     intervalCollisionGain T f s z = collisionGain (f s) z.1 z.2 := by
-  simp only [intervalCollisionGain, if_pos hs]
+  simp only [intervalCollisionGain, ite_eq_left hs]
 
 /-- The actual gain extension is jointly measurable. -/
 theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisionGain
@@ -71,7 +71,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisi
         fun _ ↦ 0 := by
       funext p
       change (if p.1.1 ∈ paperSolutionTimeInterval T then _ else _) = 0
-      exact if_neg p.2
+      exact ite_eq_right p.2
     rw [hz]
     exact measurable_const
 

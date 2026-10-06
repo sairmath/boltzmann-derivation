@@ -879,7 +879,7 @@ theorem definition53EdgeInteractionIndicator_le_naturalOverlapIndicator
   by_cases hnoninteraction :
       Definition53EdgeNoninteraction context firstEdge secondEdge
   · simp only [definition53EdgeInteractionIndicator,
-      definition53NaturalEdgeOverlapIndicator, hnoninteraction, if_true]
+      definition53NaturalEdgeOverlapIndicator, hnoninteraction, ite_true]
     positivity
   · have hinteraction :
         Definition53EdgeInteraction context firstEdge secondEdge :=

@@ -107,7 +107,7 @@ theorem q1217_actual_free_choice_one_descent
   let encode : data.incidence.Atom → F.incidence.Atom := fun a =>
     if h : a ∈ A then atoms.symm ⟨a, by simpa using h⟩ else n
   have decodeEncode (a : data.incidence.Atom) (inside : a ∈ A) : decode (encode a) = a := by
-    simp only [encode, dif_pos inside, decode, Equiv.apply_symm_apply]
+    simp only [encode, dite_eq_left inside, decode, Equiv.apply_symm_apply]
   have encodeDecode (a : F.incidence.Atom) : encode (decode a) = a := by
     apply atoms.injective
     apply Subtype.ext

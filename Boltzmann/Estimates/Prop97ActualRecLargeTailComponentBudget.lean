@@ -68,7 +68,7 @@ private theorem upper_only_positive_fiber_bound
     apply Subtype.ext
     simp only [original, AtomLayer.val_cast]
   by_cases above : one.val < layer.val
-  · rw [if_pos above]
+  · rw [ite_eq_left above]
     have aboveOriginal : one.val < original.val := by
       simpa only [original, AtomLayer.val_cast] using above
     have bound := actual.upperPositive original aboveOriginal k positive
@@ -83,7 +83,7 @@ private theorem upper_only_positive_fiber_bound
     rw [same] at rank
     rw [rank]
     exact_mod_cast bound
-  · rw [if_neg above]
+  · rw [ite_eq_right above]
     have before : original.val ≤ one.val := by
       simp only [original, AtomLayer.val_cast]
       omega
@@ -114,11 +114,11 @@ private theorem upper_only_positive_union_budget
   apply Finset.sum_le_sum
   intro layer _member
   by_cases above : one.val < layer.val
-  · rw [if_pos above]
+  · rw [ite_eq_left above]
     exact N.data.incidence.ascPosThinNumber_le N.wellFormed.bondOrientation R Gamma layer
       (first layer) (firstPositive layer) (fun k positive _ => by
-        simpa only [if_pos above] using fiber layer k positive)
-  · rw [if_neg above, Nat.mul_zero]
+        simpa only [ite_eq_left above] using fiber layer k positive)
+  · rw [ite_eq_right above, Nat.mul_zero]
     have absent : ((Finset.Icc (first layer) (Gamma + 1)).biUnion
         fun k => R.atomsAtThin ⟨layer, k⟩) = ∅ := by
       apply Finset.eq_empty_iff_forall_notMem.mpr
@@ -309,9 +309,9 @@ theorem q97_actual_recLarge_top_interval_component_budget
     intro layer
     simp only [tail_layer_equiv, Equiv.coe_fn_mk, AtomLayer.val_cast]
     by_cases above : one.val < layer.val
-    · simp only [if_pos above]
+    · simp only [ite_eq_left above]
       exact (q1213_actual_prefix_layer_recollisions_eq M N trace layer (forests layer)).symm
-    · simp only [if_neg above]
+    · simp only [ite_eq_right above]
   change N.data.incidence.bondComponentNumber A ≤ _ at bound
   rw [top, q1213_actual_prefix_root_count trace, rankSame] at bound
   simpa only [LayerData.rootLineNumber, Nat.add_assoc] using bound

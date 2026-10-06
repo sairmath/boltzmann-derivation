@@ -229,7 +229,7 @@ theorem reached_free_endpoint_cases
         have below : copy.val.val <
             (bondEdgesHighToLow (canonicalOriginalSegment hp edgeClass.val)).length :=
           affectedOriginalBondCount_positive hp ha selection edgeClass
-        exact facts.2.2.2.trans (if_pos below)
+        exact facts.2.2.2.trans (ite_eq_left below)
       refine ⟨edgeClass, output, copy, port, rfl, facts.1, facts.2.1,
         facts.2.2.1, Or.inl ⟨boundary, equal, rfl, side⟩, ?_⟩
       intro d source
@@ -251,7 +251,7 @@ theorem reached_free_endpoint_cases
         have notBelow : ¬ copy.val.val <
             (bondEdgesHighToLow (canonicalOriginalSegment hp edgeClass.val)).length :=
           Nat.lt_irrefl _
-        exact facts.2.2.2.trans (if_neg notBelow)
+        exact facts.2.2.2.trans (ite_eq_right notBelow)
       refine ⟨edgeClass, output, copy, port, rfl, facts.1, facts.2.1,
         facts.2.2.1, Or.inr ⟨down, equal, maximal, rfl, side⟩, ?_⟩
       intro d source
@@ -295,7 +295,7 @@ theorem singleton_lowest_endpoint_copy_reads_incoming_anchor
       affectedAnchorOutput hp ha selection edgeClass := by
     rcases boundary with ⟨value, positive⟩
     cases value
-    simp only [affectedAnchorOutput, dif_neg noDown]
+    simp only [affectedAnchorOutput, dite_eq_right noDown]
   refine ⟨affectedSelectedIndices_singleton_of_no_down hp ha selection edgeClass noDown, ?_⟩
   intro copy d source
   have freeRead : generalCutPhaseReader hp ha selection d source

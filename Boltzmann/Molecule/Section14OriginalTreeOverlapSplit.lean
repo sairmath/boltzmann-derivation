@@ -52,12 +52,12 @@ theorem section14_original_overlap_count_split (M : LabeledMolecule)
   change M.data.incidence.overlapAtoms.card = _ at cardinal
   rw [Finset.filter_insert, Finset.filter_union] at cardinal
   by_cases overlap : M.data.incidence.atomKind root = .O
-  · rw [if_pos overlap, Finset.card_insert_of_notMem filteredAbsent, Finset.card_union_of_disjoint filteredDisjoint] at cardinal
-    rw [if_pos overlap]
+  · rw [ite_eq_left overlap, Finset.card_insert_of_notMem filteredAbsent, Finset.card_union_of_disjoint filteredDisjoint] at cardinal
+    rw [ite_eq_left overlap]
     dsimp only [first, second] at cardinal
     omega
-  · rw [if_neg overlap, Finset.card_union_of_disjoint filteredDisjoint] at cardinal
-    rw [if_neg overlap, zero_add]
+  · rw [ite_eq_right overlap, Finset.card_union_of_disjoint filteredDisjoint] at cardinal
+    rw [ite_eq_right overlap, zero_add]
     exact cardinal
 
 /-- The coefficient in (14.18) factors into the actual C/O root sign and
@@ -75,8 +75,8 @@ theorem section14_original_overlap_sign_split (M : LabeledMolecule)
         (fun atom => M.data.incidence.atomKind atom = .O)).card) := by
   rw [M.section14_original_overlap_count_split root allDescendants rhoZero presentation, pow_add, pow_add]
   by_cases overlap : M.data.incidence.atomKind root = .O
-  · simp only [if_pos overlap, pow_one]
-  · simp only [if_neg overlap, pow_zero]
+  · simp only [ite_eq_left overlap, pow_one]
+  · simp only [ite_eq_right overlap, pow_zero]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

@@ -50,9 +50,9 @@ theorem p1218_closureBarrier_degree_ge_three
     forest hno hB hBne connected hq
   have minimum : 3 ≤ M.degreeIn (U.state \ B) q := by
     by_cases boundary : q ∈ M.proposition1218StageTwoOvBoundary U.state U.lower B
-    · rw [if_pos boundary, boundaryFour q boundary] at law
+    · rw [ite_eq_left boundary, boundaryFour q boundary] at law
       omega
-    · rw [if_neg boundary] at law
+    · rw [ite_eq_right boundary] at law
       have original := oldThree q (Finset.mem_sdiff.mp hq).1
       omega
   have monotone := M.degreeIn_add_card_newlyFixedPortsAt hpath hreg keep qMin

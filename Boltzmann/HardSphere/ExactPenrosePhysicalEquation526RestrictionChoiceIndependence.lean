@@ -219,7 +219,7 @@ def definition57RerootPhysicalLabeledMoleculeIso
     rw [hlabel]
     by_cases hroot : source.labels line ∈ rootLabels
     · simp [hroot]
-    · simp only [hroot, if_false, FinishLayer.exactCode_physical,
+    · simp only [hroot, ite_false, FinishLayer.exactCode_physical,
         LayerBounds.top]
       exact congrArg some iso.dataIso.ellHi_eq.symm
   · intro link

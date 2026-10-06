@@ -365,10 +365,10 @@ private theorem FiniteEnumeration.sum_ite_eq_subtype
     _ = ∑ x : {x : alpha // predicate x}, value x.1 x.2 := by
       apply Finset.sum_congr_set {x : alpha | predicate x}
       · intro x hx
-        simp only [Set.mem_setOf_eq] at hx
+        simp only [Set.mem_ofPred_eq] at hx
         simp [hx]
       · intro x hx
-        simp only [Set.mem_setOf_eq] at hx
+        simp only [Set.mem_ofPred_eq] at hx
         simp [hx]
     _ = ∑ i : Fin (enumeration.subtype predicate).card,
         value ((enumeration.subtype predicate).equiv i).1
@@ -409,7 +409,7 @@ theorem proposition325FAbsoluteRootSum_eq_toExactRootFiber
       intro i _hi
       by_cases hroot :
           classRootLabelSet ((classes.f ell).equiv i) = H.1
-      · simp only [dif_pos hroot]
+      · simp only [dite_eq_left hroot]
         rw [moleculeClassIntegralRealizationAt_equiv]
       · simp [hroot]
     _ = ∑ i : Fin ((classes.f ell).subtype
@@ -466,7 +466,7 @@ theorem proposition325FErrorAbsoluteRootSum_eq_toExactRootFiber
       intro i _hi
       by_cases hroot : classRootLabelSet ((classes.fError ell).equiv i) =
           paperParticleLabelSet s.1
-      · simp only [dif_pos hroot]
+      · simp only [dite_eq_left hroot]
         rw [moleculeClassIntegralRealizationAt_equiv]
       · simp [hroot]
     _ = ∑ i : Fin ((classes.fError ell).subtype
@@ -533,7 +533,7 @@ theorem proposition325FTruncationErrorL1Sum_eq_toExactRootFiber
       by_cases hroot : classRootLabelSet
           ((classes.fTruncationError ell).equiv i) =
             paperParticleLabelSet s.1
-      · simp only [dif_pos hroot]
+      · simp only [dite_eq_left hroot]
         rw [moleculeClassIntegralRealizationAt_equiv]
       · simp [hroot]
     _ = ∑ i : Fin ((classes.fTruncationError ell).subtype

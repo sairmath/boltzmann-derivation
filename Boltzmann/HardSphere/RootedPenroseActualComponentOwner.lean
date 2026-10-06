@@ -126,7 +126,7 @@ theorem actualGraphComponentOwner_retainedComponent
   unfold actualGraphComponentOwner
   dsimp only
   rw [Equiv.symm_apply_apply]
-  rw [dif_pos (boundary.realization.retainedWithExternalRootsComponentEquivTargetRetainedComponent
+  rw [dite_eq_left (boundary.realization.retainedWithExternalRootsComponentEquivTargetRetainedComponent
     component).2]
   exact congrArg
     (definition514ActualComponentOwner (boundary.retainedOwnerMolecule regular) Hprev)
@@ -171,7 +171,7 @@ theorem actualGraphComponentOwner_eq_none_of_not_retained
         boundary.trace.targetRetainedComponents s_le_N) :
     boundary.actualGraphComponentOwner regular Hprev component = none := by
   classical
-  exact dif_neg notRetained
+  exact dite_eq_right notRetained
 
 /-- Literal endpoint-cluster ownership: decode the SAME retained cluster
 through the restriction and creation trace, not a cardinality equivalence. -/

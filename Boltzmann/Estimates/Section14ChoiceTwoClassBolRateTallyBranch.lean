@@ -193,13 +193,13 @@ theorem tallyGainTerminal_of_near (i : I) (near : branch i = 0) :
     tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i =
       terminalOfOriginalAtom (Tr) (tallyNearCreator wf noEmpty fixedTop regular pkg nearS i) := by
   unfold tallyGainTerminal tallyGainAtom
-  rw [if_pos near]
+  rw [ite_eq_left near]
 
 theorem tallyGainTerminal_of_far (i : I) (far : branch i ≠ 0) :
     tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i =
       terminalOfOriginalAtom (Tr) (tallyFarFirst wf noEmpty fixedTop regular pkg leaves i) := by
   unfold tallyGainTerminal tallyGainAtom
-  rw [if_neg far]
+  rw [ite_eq_right far]
 
 /-- Every gain terminal is a `{3}` leaf. -/
 theorem tallyGainTerminal_threeLeaf (i : I) :

@@ -1631,7 +1631,7 @@ theorem equation588PushoutLineOccurrenceIndex_ordConnected :
       @Equation588PushoutLine parameters ell H
         sequence),
     Set.OrdConnected.{0}
-      (setOf.{0} fun (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) =>
+      (Set.ofPred.{0} fun (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) =>
         Exists.{1}
           fun
             (line :

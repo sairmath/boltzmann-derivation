@@ -104,7 +104,7 @@ theorem linesMeet_comm {epsilon t : ℝ} {z₀ z₁ : PhasePoint d} :
 theorem incomingAt_comm {t : ℝ} {z₀ z₁ : PhasePoint d} :
     IncomingAt t z₀ z₁ ↔ IncomingAt t z₁ z₀ := by
   unfold IncomingAt definition73IncomingTimes
-  simp only [Set.mem_setOf_eq]
+  simp only [Set.mem_ofPred_eq]
   rw [swap_separation t z₀ z₁, swap_velocity z₀ z₁, inner_neg_neg]
 
 theorem outgoingAt_comm {t : ℝ} {z₀ z₁ : PhasePoint d} :

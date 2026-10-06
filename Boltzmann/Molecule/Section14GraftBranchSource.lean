@@ -115,7 +115,7 @@ theorem source_bond (branch : Section14TreeBranchClass) (edge : Edge branch)
         change treeClass.out.1.data.incidence.edgeForm edge = .bond at bond
         rw [fixed] at bond
         cases bond
-      exact (if_neg notIncoming).trans bond
+      exact (ite_eq_right notIncoming).trans bond
 
 /-- Away from the incoming edge, attachment preserves the original form. -/
 theorem source_edgeForm_of_ne_root (branch : Section14TreeBranchClass) (edge : Edge branch)
@@ -123,7 +123,7 @@ theorem source_edgeForm_of_ne_root (branch : Section14TreeBranchClass) (edge : E
     edgeForm branch edge = (source branch).edgeForm (sourceEdgeEquiv branch edge) := by
   cases branch with
   | none => exact False.elim (notIncoming (by cases edge; rfl))
-  | some branch => obtain ⟨n, treeClass⟩ := branch; exact if_neg notIncoming
+  | some branch => obtain ⟨n, treeClass⟩ := branch; exact ite_eq_right notIncoming
 
 end
 end Boltzmann.Molecule.Section14GraftBranch

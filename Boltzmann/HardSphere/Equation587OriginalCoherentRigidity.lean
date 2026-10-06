@@ -38,18 +38,18 @@ private theorem pieceAt_chosen :
       by_cases lower : piece.1 ≤ layer
       · have read : rootsAt selectors tree (equation587CurrentRootIndex piece) =
             rootsAt selectors tree.2 ⟨piece.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩ :=
-          dif_pos lower
+          dite_eq_left lower
         rw [read]
-        simp only [pieceAt, dif_pos lower]
+        simp only [pieceAt, dite_eq_left lower]
         exact pieceAt_chosen tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have top : piece.1 = layer + 1 := by have bound := (Finset.mem_Icc.mp piece.2).2; omega
-        have read : rootsAt selectors tree (equation587CurrentRootIndex piece) = roots := dif_neg lower
+        have read : rootsAt selectors tree (equation587CurrentRootIndex piece) = roots := dite_eq_right lower
         rw [read]
         rcases piece with ⟨value, bounds⟩
         dsimp only at top
         subst value
-        simp only [pieceAt, dif_neg (Nat.not_succ_le_self layer)]
+        simp only [pieceAt, dite_eq_right (Nat.not_succ_le_self layer)]
         exact ⟨tree.1.1, rfl⟩
 
 private theorem piece_labels_fixed {layer : ℕ} {roots : Finset ℕ}

@@ -46,12 +46,12 @@ variable {M : RawIncidence} (site : ODeletionSite M)
     canonicalODeletionEdgeRepresentative site site.first.lower =
       ⟨site.first.lower, site.first_lower_ne_first_upper,
         site.first_lower_ne_second_upper⟩ := by
-  rw [canonicalODeletionEdgeRepresentative, dif_pos site.first.lower_mem_edges]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_left site.first.lower_mem_edges]
 
 @[simp] private theorem first_upper :
     (canonicalODeletionEdgeRepresentative site site.first.upper).1 =
       site.first.lower := by
-  rw [canonicalODeletionEdgeRepresentative, dif_pos site.first.upper_mem_edges]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_left site.first.upper_mem_edges]
 
 @[simp] private theorem second_lower :
     (canonicalODeletionEdgeRepresentative site site.second.lower).1 =
@@ -59,8 +59,8 @@ variable {M : RawIncidence} (site : ODeletionSite M)
   have hnotFirst : site.second.lower ∉ site.first.edges := fun h =>
     (Finset.disjoint_left.mp site.firstEdges_disjoint_secondEdges)
       h site.second.lower_mem_edges
-  rw [canonicalODeletionEdgeRepresentative, dif_neg hnotFirst,
-    dif_pos site.second.lower_mem_edges]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_right hnotFirst,
+    dite_eq_left site.second.lower_mem_edges]
 
 @[simp] private theorem second_upper :
     (canonicalODeletionEdgeRepresentative site site.second.upper).1 =
@@ -68,8 +68,8 @@ variable {M : RawIncidence} (site : ODeletionSite M)
   have hnotFirst : site.second.upper ∉ site.first.edges := fun h =>
     (Finset.disjoint_left.mp site.firstEdges_disjoint_secondEdges)
       h site.second.upper_mem_edges
-  rw [canonicalODeletionEdgeRepresentative, dif_neg hnotFirst,
-    dif_pos site.second.upper_mem_edges]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_right hnotFirst,
+    dite_eq_left site.second.upper_mem_edges]
 
 @[simp] private theorem of_not_upper (edge : M.Edge)
     (hFirst : edge ≠ site.first.upper)
@@ -86,8 +86,8 @@ variable {M : RawIncidence} (site : ODeletionSite M)
     simp [OStrandAt.edges, hFirstLower, hFirst]
   have hnotSecond : edge ∉ site.second.edges := by
     simp [OStrandAt.edges, hSecondLower, hSecond]
-  rw [canonicalODeletionEdgeRepresentative, dif_neg hnotFirst,
-    dif_neg hnotSecond]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_right hnotFirst,
+    dite_eq_right hnotSecond]
 
 private theorem surjective : Function.Surjective
     (canonicalODeletionEdgeRepresentative site) := by
@@ -303,8 +303,8 @@ private theorem representative_lineOfEdge (edge : M.Edge) :
     · rw [canonicalODeletionEdgeRepresentative.second_lower]
     · rw [canonicalODeletionEdgeRepresentative.second_upper]
       exact site.second.serial.2.2
-  · rw [canonicalODeletionEdgeRepresentative, dif_neg hFirst,
-      dif_neg hSecond]
+  · rw [canonicalODeletionEdgeRepresentative, dite_eq_right hFirst,
+      dite_eq_right hSecond]
 
 @[simp] private theorem lineOfEdge_edgeMap (edge : M.Edge) :
     (target site choice).lineOfEdge (canonicalODeletionEdgeMap site edge) =
@@ -346,7 +346,7 @@ private theorem edgeForm_edgeMap_first (edge : M.Edge)
     (target site choice).edgeForm (canonicalODeletionEdgeMap site edge) =
       choice.firstResult := by
   rw [canonicalODeletionEdgeMap, edgeForm_naming]
-  rw [canonicalODeletionEdgeRepresentative, dif_pos hFirst]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_left hFirst]
   simp [OStrandAt.edges]
 
 private theorem edgeForm_edgeMap_second (edge : M.Edge)
@@ -357,12 +357,12 @@ private theorem edgeForm_edgeMap_second (edge : M.Edge)
     (Finset.disjoint_left.mp site.firstEdges_disjoint_secondEdges)
       hFirst hSecond
   rw [canonicalODeletionEdgeMap, edgeForm_naming]
-  rw [canonicalODeletionEdgeRepresentative, dif_neg hNotFirst,
-    dif_pos hSecond]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_right hNotFirst,
+    dite_eq_left hSecond]
   have hLowerNotFirst : site.second.lower ∉ site.first.edges := fun h =>
     (Finset.disjoint_left.mp site.firstEdges_disjoint_secondEdges)
       h site.second.lower_mem_edges
-  rw [if_neg hLowerNotFirst, if_pos site.second.lower_mem_edges]
+  rw [ite_eq_right hLowerNotFirst, ite_eq_left site.second.lower_mem_edges]
 
 private theorem edgeForm_edgeMap_retained (edge : RetainedODeletionEdge site) :
     (target site choice).edgeForm (canonicalODeletionEdgeMap site edge.1) =
@@ -380,8 +380,8 @@ private theorem edgeForm_edgeMap_retained (edge : RetainedODeletionEdge site) :
       simpa [OStrandAt.edges] using h) with h | h <;>
       simp [ODeletionSite.removedEdges, h]
   rw [canonicalODeletionEdgeMap, edgeForm_naming]
-  rw [canonicalODeletionEdgeRepresentative, dif_neg hNotFirst,
-    dif_neg hNotSecond, if_neg hNotFirst, if_neg hNotSecond]
+  rw [canonicalODeletionEdgeRepresentative, dite_eq_right hNotFirst,
+    dite_eq_right hNotSecond, ite_eq_right hNotFirst, ite_eq_right hNotSecond]
 
 /-- The first target replacement is the first quotient class. -/
 private def firstReplacement : (target site choice).Edge :=
@@ -512,8 +512,8 @@ private def survivingEdgeEquiv :
       rcases (show edge.1 = site.second.lower ∨ edge.1 = site.second.upper by
         simpa [OStrandAt.edges] using h) with h | h <;>
         simp [ODeletionSite.removedEdges, h]
-    rw [canonicalODeletionEdgeRepresentative, dif_neg hFirst,
-      dif_neg hSecond]
+    rw [canonicalODeletionEdgeRepresentative, dite_eq_right hFirst,
+      dite_eq_right hSecond]
   right_inv edge := by
     apply Subtype.ext
     change canonicalODeletionEdgeMap site
@@ -559,8 +559,8 @@ private def survivingEdgeEquiv :
           apply Subtype.ext
           rw [hRepLower]
           exact (canonicalODeletionEdgeRepresentative.second_lower site).symm
-    rw [canonicalODeletionEdgeRepresentative, dif_neg hFirst,
-      dif_neg hSecond]
+    rw [canonicalODeletionEdgeRepresentative, dite_eq_right hFirst,
+      dite_eq_right hSecond]
     exact (canonicalODeletionEdgeNaming site).apply_symm_apply edge.1
 
 @[simp] private theorem survivingEdgeEquiv_coe (edge : RetainedODeletionEdge site) :

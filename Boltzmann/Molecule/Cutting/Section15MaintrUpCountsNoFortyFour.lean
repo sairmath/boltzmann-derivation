@@ -65,7 +65,7 @@ theorem Section15MaintrCoreRun.actual_actions_noFortyFour
       have rest := later (data.toyCutMacroExecution wf selection inside).2
         (data.toyCutMacroExecution_wellFormed wf selection inside).2
         (M.toyCutStateTransition S stateMap allC wf op.atoms)
-      rw [List.map_cons, toyCutMainActions, dif_neg nonempty]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right nonempty]
       intro output member
       exact (List.mem_append.mp member).elim (localShape output) (rest output)
 

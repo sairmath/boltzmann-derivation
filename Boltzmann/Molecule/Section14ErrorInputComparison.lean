@@ -40,7 +40,7 @@ theorem section14InputQ_abs_le {source target : MoleculeData}
     change (deletion.definition73RealAssociatedStateTransport state).2 ∈
       definition73RealAssociatedTimeDomain target.layers tau at targetDomain
     unfold MoleculeData.section14InputQ
-    rw [if_pos domain, if_pos targetDomain]
+    rw [ite_eq_left domain, ite_eq_left targetDomain]
     have products :
         (∏ edge : source.incidence.BottomEnd,
           density ((state.1 edge.val).1 +
@@ -66,7 +66,7 @@ theorem section14InputQ_abs_le {source target : MoleculeData}
           (deletion.upperRepresentativePhaseTransport state.1 (deletion.bottomEndEquiv edge).val).2)
       rw [readback, ← deletion.bounds_eq]
     exact (congrArg abs products).le
-  · rw [MoleculeData.section14InputQ, if_neg domain, abs_zero]
+  · rw [MoleculeData.section14InputQ, ite_eq_right domain, abs_zero]
     exact abs_nonneg _
 
 end

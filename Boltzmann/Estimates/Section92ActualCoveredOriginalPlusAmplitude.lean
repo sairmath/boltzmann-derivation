@@ -151,7 +151,7 @@ theorem original_bottom_covered_product_gaussian
           (freeTransport (definition73BottomEndStartTime lowest p.tau edge) (bottom edge))|) ≤
         ∏ edge : data.incidence.BottomEnd,
           ((Bq + 1) * Real.exp (-(2 * beta / 5) * ‖(bottom edge).2‖ ^ 2)) := by
-    apply Finset.prod_le_prod (fun _ _ => abs_nonneg _)
+    apply Finset.prod_le_prod₀ (fun _ _ => abs_nonneg _)
     intro edge _
     have earlier := original_bottom_earlier data lowest ell highest edge
     exact covered_earlier_layer_abs_gaussian p hd two f0 finite beta betaPositive q ell before

@@ -103,7 +103,7 @@ theorem Section15MaintrCoreStep.selective_actual_elementary_noFour_noFortyFour :
       ¬ output.1.incidence.PieceIsFortyFour Finset.univ Finset.univ := by
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
     (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-  rw [if_neg step.atoms_nonempty.ne_empty] at shapes
+  rw [ite_eq_right step.atoms_nonempty.ne_empty] at shapes
   have original := step.refinement_shapes path acyclic allC noTwo top bottom orientation w seedGone noTop
   have forgotten := congrArg Prod.fst (data.toyCutMacroExecutionReaders_forget wf
     (M.toyCutStateSelection S stateMap op.atoms)
@@ -149,7 +149,7 @@ theorem Section15MaintrCoreStep.selective_actual_thirtyThree_count :
       if op.isPairOrGreedy then 1 else 0 := by
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
     (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-  rw [if_neg step.atoms_nonempty.ne_empty] at shapes
+  rw [ite_eq_right step.atoms_nonempty.ne_empty] at shapes
   have count := section15ActualOutputCount_eq_of_forall₂
     (fun R => R.PieceIsThirtyThree Finset.univ Finset.univ)
     (fun entry : UpState M × Finset M.Atom => M.PieceIsThirtyThree entry.1.remaining entry.2)

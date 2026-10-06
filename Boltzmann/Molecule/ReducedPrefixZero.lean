@@ -215,7 +215,7 @@ private theorem local_state_conditions {M : RawIncidence} {d : ℕ}
     simpa only [Filter.eventually_pure,
       RawIncidence.Definition73AtomBranchPresentation.kernelOutputCoordinates,
       RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-      Set.mem_setOf_eq] using support
+      Set.mem_ofPred_eq] using support
 
 /-- A nonzero ACTUAL complete reduced fiber produces a complete reduced
 extension. The witness and its mass originate in the proved local cases,

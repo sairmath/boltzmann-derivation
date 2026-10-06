@@ -52,10 +52,10 @@ theorem matchingRealCandidate_eq_fixedSideRootMask
         (matchingRootSideMask ε M Z t) Z t e k contains]
     by_cases after : oneCollisionTime ε (M.left e) (M.right e) Z < t
     · rw [oneCollisionRealCandidate_eq_outgoing ε (M.left e) (M.right e) Z after]
-      simp only [matchingRootSideMask, after, decide_true, if_true]
+      simp only [matchingRootSideMask, after, decide_true, ite_true]
     · rw [oneCollisionRealCandidate_eq_incoming ε (M.left e) (M.right e) Z
         (le_of_not_gt after)]
-      simp only [matchingRootSideMask, after, decide_false, Bool.false_eq_true, if_false]
+      simp only [matchingRootSideMask, after, decide_false, Bool.false_eq_true, ite_false]
   · rw [matchingRealCandidate_apply_unused ε M Z t k (not_exists.mp hasEdge),
       matchingFixedSideRealBranch_apply_unused ε M
         (matchingRootSideMask ε M Z t) Z t k (not_exists.mp hasEdge)]

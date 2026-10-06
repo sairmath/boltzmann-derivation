@@ -90,9 +90,9 @@ theorem child_anchor_coordinates
     decode (if childFree = childOwners.1 then childOwners.2 else childOwners.1) =
       (if originalFree = originalOwners.1 then originalOwners.2 else originalOwners.1)
   by_cases same : childFree = childOwners.1
-  · simp only [if_pos same, if_pos (condition.mp same)]
+  · simp only [ite_eq_left same, ite_eq_left (condition.mp same)]
     exact ⟨True.intro, second⟩
-  · simp only [if_neg same, if_neg (fun equal => same (condition.mpr equal))]
+  · simp only [ite_eq_right same, ite_eq_right (fun equal => same (condition.mpr equal))]
     exact ⟨True.intro, first⟩
 
 /-- The entire actual angular draw commutes with restriction to the

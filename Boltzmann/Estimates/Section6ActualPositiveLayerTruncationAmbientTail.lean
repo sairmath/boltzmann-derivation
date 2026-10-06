@@ -371,7 +371,7 @@ private theorem actualPriorPlacement_mass_eq_prefixMass
     change ENNReal.ofReal |actualTruncatedInitialSector hd parameters.epsilon_positive
       parameters.Lambda parameters.Gamma parameters.tau.1 i f0 N (chart initial)| = _
     rw [configurationRelabelMeasurableEquiv_apply, same]
-  rw [actualPriorPrefixMass, dif_pos support, ← preimage]
+  rw [actualPriorPrefixMass, dite_eq_left support, ← preimage]
   change (∫⁻ initial in chart ⁻¹' prefixEvent, density initial) =
     ∫⁻ initial in prefixEvent, density initial
   calc
@@ -409,7 +409,7 @@ private theorem actualPriorPrefixMass_add
         {initial | (fun particle => initial (Fin.castAdd N particle)) ∈ event},
         ENNReal.ofReal |actualTruncatedInitialSector hd parameters.epsilon_positive
           parameters.Lambda parameters.Gamma parameters.tau.1 i f0 (q + N) initial| := by
-  rw [actualPriorPrefixMass, dif_pos (Nat.le_add_right q N)]
+  rw [actualPriorPrefixMass, dite_eq_left (Nat.le_add_right q N)]
   rfl
 
 /-- The entire original placement/tail series reads the SAME canonical

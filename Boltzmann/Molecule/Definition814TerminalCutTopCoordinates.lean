@@ -66,7 +66,7 @@ def fixedTopToAllFixed
 theorem measurable_fixedTopToAllFixed
     (fixedAreTop : ∀ edge : data.incidence.Edge, edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge) :
     Measurable (fixedTopToAllFixed (d := d) data fixedAreTop) :=
-  measurable_pi_lambda _ fun edge => measurable_pi_apply (fixedEdgeAsTop data fixedAreTop edge)
+  Measurable.of_eval fun edge => measurable_pi_apply (fixedEdgeAsTop data fixedAreTop edge)
 
 theorem fixedTopToAllFixed_readback
     (fixedAreTop : ∀ edge : data.incidence.Edge, edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge)
@@ -127,7 +127,7 @@ theorem measurable_outputFixedTopFromFree (side : Bool)
     Measurable (fun pair : FixedTopPhase d M ×
       Definition73StarPhaseConfiguration d (Out true) =>
         outputFixedTopFromFree data wellFormed selection side fixedAreTop pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold outputFixedTopFromFree generalCutFixedPhaseFromFree
   cases generalCutFixedEdgeEquiv hp ha selection

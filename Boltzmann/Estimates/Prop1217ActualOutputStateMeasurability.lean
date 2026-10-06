@@ -38,11 +38,11 @@ theorem q1217_actual_output_state_measurable (data : MoleculeData) (wf : data.We
     (selection : Finset data.incidence.Atom) (side : Bool) (d : ℕ) :
     Measurable (q1217ActualOutputState data wf selection side d) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     exact (measurable_pi_apply (generalCutOutputEdgeEquiv data wf selection side edge).val).comp
       ((measurable_generalCutPhaseReader wf.linePathWellFormed wf.parentAcyclic selection d).comp measurable_fst)
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     exact (measurable_pi_apply (generalCutOutputAtomEquiv data wf selection side atom).val).comp measurable_snd
 

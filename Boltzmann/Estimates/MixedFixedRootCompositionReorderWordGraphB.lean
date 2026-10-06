@@ -303,7 +303,7 @@ private theorem leaf_graph_leB (output : PerLeafCore constants input) (leaf : Le
         ((x.1, x.2.1), x.2.2))
       base rearrange
   have hReg : MeasurableSet Reg := by
-    simp only [Reg, Set.setOf_forall]
+    simp only [Reg, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   -- (i) On every target state, the test read at the target readers is the
@@ -328,11 +328,11 @@ private theorem leaf_graph_leB (output : PerLeafCore constants input) (leaf : Le
           rw [← transported]
           exact selectedFluxB_stateTransport output leaf select noTwo sourcePresentations
             original regular
-        simp only [G, if_pos inGraph, flux, le_refl, if_true, mul_one]
+        simp only [G, ite_eq_left inGraph, flux, le_refl, ite_true, mul_one]
       · rw [Set.indicator_of_notMem regular]
         have notGraph : (parameterReaderB spine choices orientations (targetFullCore output leaf) d
             epsilon state, original) ∉ graph := fun member => regular member.1
-        simp only [G, if_neg notGraph, zero_mul]
+        simp only [G, ite_eq_right notGraph, zero_mul]
     · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell]
   -- (ii) The accumulated cross section is dominated by the physical product.
   have bound (theta : AnglesB spine d)
@@ -364,9 +364,9 @@ private theorem leaf_graph_leB (output : PerLeafCore constants input) (leaf : Le
     · rw [Set.indicator_of_mem cell, Set.indicator_of_mem cell]
       simp only [G]
       by_cases le : obs.1 ≤ product original
-      · rw [if_pos le, mul_one]
+      · rw [ite_eq_left le, mul_one]
         exact mul_le_mul' le le_rfl
-      · rw [if_neg le, mul_zero, mul_zero]
+      · rw [ite_eq_right le, mul_zero, mul_zero]
         exact zero_le
     · rw [Set.indicator_of_notMem cell, Set.indicator_of_notMem cell, mul_zero]
   -- (iii) The (9.23) restriction factor is invisible on the regular part of
@@ -505,7 +505,7 @@ theorem wordReorderGraphB (output : PerLeafCore constants input)
     {original | ∀ atom, original ∈
       (sourcePresentations atom).definition73RegularContactStateSet epsilon}
   have hReg : MeasurableSet Reg := by
-    simp only [Reg, Set.setOf_forall]
+    simp only [Reg, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   have regular : (∫⁻ state, Q state

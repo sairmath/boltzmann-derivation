@@ -333,7 +333,7 @@ private theorem recovered_port_event_lintegral_le {d : ℕ}
   by_cases member : recoverOriginalCutPair data wf S d (free, child) ∈
       framePortEvent data wf site port external r radius
   · have atAtom := member
-    simp only [framePortEvent, Set.mem_setOf_eq, read.1, read.2] at atAtom
+    simp only [framePortEvent, Set.mem_ofPred_eq, read.1, read.2] at atAtom
     have primitive : child ∈ primitivePortEvent data wf site atom port r radius
         ((external.map fun pair => free.2 pair.1).getD 0)
         ((external.map fun pair => (free.1 ((Free).incidence.portEdge pair.2)).1).getD 0) :=
@@ -3701,7 +3701,7 @@ private theorem selected_unpaid_speed_le
       exact congrArg (fun r : ℝ => 1 + r)
         (Section92ActualCanonicalOriginalHeadSpeed.actual_free_reader_incoming_relative_norm
           M path (Finset.univ.erase atom) dimension epsilon parent regular site)
-    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le₀ subset
       (fun _ _ => zero_le_one.trans (le_add_of_nonneg_right (norm_nonneg _)))
       (fun _ _ _ => le_add_of_nonneg_right (norm_nonneg _))
 
@@ -4794,7 +4794,7 @@ private theorem actual_node_gaussian_inventory_at_cost
           center radius (by simpa only [liftEq] using boxed) C headInventory
     have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G _ bound
-    simpa only [nodeGaussianCost, dif_pos certificate, selection, step] using transported
+    simpa only [nodeGaussianCost, dite_eq_left certificate, selection, step] using transported
   · rcases selectedO with
       ⟨notKept, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
     let child := Classical.choose certificate
@@ -4817,7 +4817,7 @@ private theorem actual_node_gaussian_inventory_at_cost
         gammaPositive.le C G (by simpa only [liftEq] using supported) headInventory.2
     have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G C bound
-    simpa only [nodeGaussianCost, dif_neg notKept, one_mul] using transported
+    simpa only [nodeGaussianCost, dite_eq_right notKept, one_mul] using transported
   · rcases selectedC with
       ⟨notKept, notSelectedO, certificate, nodeEq, next', head', nextRead, headRead, afterRead⟩
     let site := Classical.choose certificate
@@ -4840,7 +4840,7 @@ private theorem actual_node_gaussian_inventory_at_cost
         gammaPositive.le C G (by simpa only [liftEq] using supported) headInventory.2
     have transported := gaussian_inventory_at_transport remainderEq (nextRead.trans sameNext)
       afterRead.symm gamma G C bound
-    simpa only [nodeGaussianCost, dif_neg notKept, one_mul] using transported
+    simpa only [nodeGaussianCost, dite_eq_right notKept, one_mul] using transported
 
 
 private def actualPrefixGaussianStepCost
@@ -5087,7 +5087,7 @@ private theorem gaussian_inventory_actual_prefix_cost
               (actualPrefixGaussianCost p output leaf no33B Bq gamma alpha Cv index)
                 headInventory nodeRead.2.2.2.2
         rw [actualPrefixGaussianCost_succ]
-        simpa only [actualPrefixGaussianStepCost, dif_pos more, R, exposed, node,
+        simpa only [actualPrefixGaussianStepCost, dite_eq_left more, R, exposed, node,
           a, b, center, radius] using folded
   exact allPrefixes n guard
 

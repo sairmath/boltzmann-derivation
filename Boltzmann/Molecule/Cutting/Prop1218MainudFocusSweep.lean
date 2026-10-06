@@ -138,14 +138,14 @@ theorem p1218_mainud_focus_sweep_exists
           · have degree := p1218_mainud_highest_nonanchor_degree_le_three
               path top bottom baseNoReverse equal highest
             have notFour : M.degreeIn S p ≠ 4 := by omega
-            simp only [if_neg notFour]
+            simp only [ite_eq_right notFour]
             exact Nat.zero_le _
         obtain ⟨Q, qStart, qTrace, qSubset, qProper, qEmpty, qTop, qShapes,
           qFour, qDegrees, qCost, qUpper⟩ :=
           ih (M.proposition1218MainudFocus base n ∩ P.remaining).card (by omega)
             (pSubset.trans inside) pProper pBottom pTop rfl
         have tailCharge : (if n ∈ P.remaining ∧ M.degreeIn P.remaining n = 4 then 1 else 0) = 0 := by
-          simp only [missing, false_and, if_false]
+          simp only [missing, false_and, ite_false]
         rw [tailCharge] at qFour qCost
         let R := P.appendRun Q qStart
         have remaining : R.remaining = Q.remaining := P.appendRun_remaining Q qStart

@@ -162,7 +162,7 @@ theorem section15RootPaddingState_regular_iff {d : ℕ}
       (section15RootPaddingAtomEquiv M ell H noLinks atom) = M.data.incidence.atomKind atom :=
     disjointUnion_atomKind_inl _ _ _
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+    Set.mem_ofPred_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair,
     section15RootPaddingPresentation, reader, section15RootPaddingState_original_time, kind]
 

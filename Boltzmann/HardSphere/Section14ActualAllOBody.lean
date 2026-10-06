@@ -86,7 +86,7 @@ theorem ae_actualAllO_clusterSupportIndicator
       (fun _ event => actualTopologicalMoleculeEvent_of_footnoteEvent hd positive event)
   filter_upwards [ae_all_iff.mpr each] with initial events
   unfold Section5ActualAE.Topological.clusterSupportIndicator
-  exact Finset.prod_eq_one (fun cluster _ => if_pos (events cluster))
+  exact Finset.prod_eq_one (fun cluster _ => ite_eq_left (events cluster))
 
 end
 end Boltzmann.HardSphere.Section14ActualAllOBody

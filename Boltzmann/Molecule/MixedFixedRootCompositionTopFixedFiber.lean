@@ -607,7 +607,7 @@ theorem topFiber (childless : Childless data site) (fixedAreTop : FixedEndsAreTo
         ((fun edge : FixedTopEdge (OutF) =>
           copiedBoundaryAt data wf S d fixed free ⟨edge.1.1, edge.2⟩), otherL)) :=
     (topSplit fixedPath).symm.measurable.comp
-      ((measurable_pi_lambda _ fun edge =>
+      ((Measurable.of_eval fun edge =>
         (measurable_pi_apply _).comp (measurable_copiedBoundaryAt data wf S fixed)).prodMk
         measurable_const)
   have hOuter : Measurable (fun free : Definition73AllEdgeRealAssociatedVariables d (OutT) =>

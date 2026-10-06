@@ -133,7 +133,7 @@ theorem exists_initialLinkForest_majorant
   change (∏ c : graph.Component, ∏ edge : graph.ComponentEdge c, _) ≤
     ∏ pair ∈ (initialLinkComponentReplacement graph family).pairs, contribution pair
   rw [newProduct]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro c _
     exact Finset.prod_nonneg (fun edge _ => (initialLinkDistanceFactor_pos _ positive).le)
   · intro c _

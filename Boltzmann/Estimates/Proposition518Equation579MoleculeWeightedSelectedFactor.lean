@@ -84,7 +84,7 @@ private theorem initialLinkFarFactor_pow_remainingCard_le_remainingProduct
           (bridge.configurationMap z) link := by
   classical
   rw [← Finset.prod_const]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro link _
     exact (initialLinkFarFactor_pos hepsilon).le
   · intro link _

@@ -89,7 +89,7 @@ theorem generalCutOriginalState_regularContact
     hpath hacyclic selection (presentations atom) state.1 diagonal
   have sourceContact := regular atom
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq] at sourceContact ⊢
+    Set.mem_ofPred_eq] at sourceContact ⊢
   simp only [generalCutOriginalBranchPresentationFamily, generalCutOriginalState]
   rw [pairs.1, pairs.2]
   exact sourceContact

@@ -95,7 +95,7 @@ theorem allLineAtomPrefixTraversalAtomMap_of_mem (data : MoleculeData)
     (atom : data.incidence.Atom) (member : atom ∈ selected) :
     data.allLineAtomPrefixTraversalAtomMap selected walk selectedAtoms atom =
       data.allLineAtomPrefixAtomEquivIdentity selected ⟨atom, member⟩ := by
-  simp only [allLineAtomPrefixTraversalAtomMap, dif_pos member]
+  simp only [allLineAtomPrefixTraversalAtomMap, dite_eq_left member]
 
 /-- Total edge naming is exact on the ENTIRE retained original edge carrier. -/
 theorem allLineAtomPrefixTraversalEdgeMap_of_meets (data : MoleculeData)
@@ -106,7 +106,7 @@ theorem allLineAtomPrefixTraversalEdgeMap_of_meets (data : MoleculeData)
     (edge : data.incidence.Edge) (member : EdgeMeetsAtomSubmolecule data selected edge) :
     data.allLineAtomPrefixTraversalEdgeMap selected walk selectedAtoms edge =
       data.allLineAtomPrefixEdgeEquivIdentity selected (.inl ⟨edge, member⟩) := by
-  simp only [allLineAtomPrefixTraversalEdgeMap, dif_pos member]
+  simp only [allLineAtomPrefixTraversalEdgeMap, dite_eq_left member]
 
 /-- An actual original parent bond between selected atoms remains a parent
 bond in the target. The proof derives all-port retention from original

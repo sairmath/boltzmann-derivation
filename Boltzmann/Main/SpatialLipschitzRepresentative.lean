@@ -71,7 +71,7 @@ theorem existsUnique_lipschitzRepresentative_of_ae_pair
         dist (F x) (F y) ≤ (K : ℝ) * (dist x z + dist y z)} := by
       rw [hfull]
       exact mem_univ y
-    simpa only [mem_setOf_eq, dist_self, add_zero] using hybound
+    simpa only [mem_ofPred_eq, dist_self, add_zero] using hybound
   obtain ⟨G, hG, heq⟩ := hLip.extend_real
   have hGF : G =ᵐ[μ] F := hS.mono fun x hx ↦ (heq hx).symm
   refine ⟨G, ⟨hG, hGF⟩, ?_⟩

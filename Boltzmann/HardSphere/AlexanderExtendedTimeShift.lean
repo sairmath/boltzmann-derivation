@@ -138,7 +138,7 @@ theorem AdmissibleTrajectory.timeShift {d N : ℕ} {ε : ℝ} {γ : RawTrajector
     have he : velocityDiscontinuityTimes (alexanderRawTrajectoryTimeShift γ s) =
         (fun u : ℝ≥0 => s + u) ⁻¹' velocityDiscontinuityTimes γ := by
       ext t
-      simp only [velocityDiscontinuityTimes, Set.mem_setOf_eq, Set.mem_preimage,
+      simp only [velocityDiscontinuityTimes, Set.mem_ofPred_eq, Set.mem_preimage,
         VelocityDiscontinuousAt]
       apply exists_congr
       intro i

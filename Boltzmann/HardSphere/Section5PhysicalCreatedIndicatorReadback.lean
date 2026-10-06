@@ -178,7 +178,7 @@ theorem ae_definition510PhysicalCreatedIndicator_originalAllO_readback
       (Definition57ExactCertifiedOverlapOrderEvent truncated
         (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target)
         (definition510Equation525PhysicalCreatedTargetExactAmbientRealization target) z0) = 0
-    simp only [definition57PropositionIndicator, if_neg absent, mul_zero]
+    simp only [definition57PropositionIndicator, ite_eq_right absent, mul_zero]
   obtain ⟨schedule⟩ := order
   have original : definition510PhysicalCreatedCanonicalInputEquiv target d z0 ∈
       definition73PhysicalLabeledReductionTimeSet target.1.data epsilon tau Identity.equivFin
@@ -302,7 +302,7 @@ theorem ae_definition510PhysicalCreatedIndicator_originalUnsigned_fibers
         (Definition57ExactCertifiedOverlapOrderEvent truncated M
           (definition510Equation525PhysicalCreatedTargetExactAmbientRealization target)
           (chart.symm initial)) = 0
-      simp only [definition57PropositionIndicator, if_neg absent, mul_zero]
+      simp only [definition57PropositionIndicator, ite_eq_right absent, mul_zero]
     obtain ⟨schedule⟩ := order
     exact ⟨schedule.reduction⟩
   have good : ∀ᵐ initial : Configuration d target.1.data.incidence.lineCount ∂volume,

@@ -107,7 +107,7 @@ theorem fourCount_upRunPieces_le (M : RawIncidence) (hpath : M.LinePathWellForme
       obtain ⟨st, A⟩ := e
       rw [M.toyUpCount_cons]
       by_cases hA : A = ∅
-      · simp only [upRunPieces, hA, if_true]
+      · simp only [upRunPieces, hA, ite_true]
         omega
       · rw [M.upRunPieces_cons_of_ne st hA]
         unfold GoodnessContext.fourCount at ih ⊢
@@ -115,7 +115,7 @@ theorem fourCount_upRunPieces_le (M : RawIncidence) (hpath : M.LinePathWellForme
         · rw [List.filter_cons_of_pos (by simpa using hf), List.length_cons]
           have hP : M.PieceIsFour st.remaining A :=
             (CutComponent.piece_remainderOf_isFour_iff M hpath hacyclic hreg _ _).mp hf
-          rw [if_pos hP]
+          rw [ite_eq_left hP]
           omega
         · rw [List.filter_cons_of_neg (by simpa using hf)]
           split_ifs <;> omega
@@ -530,7 +530,7 @@ theorem zCount_le_card_acyclicGoodIndices (hpath : data.incidence.LinePathWellFo
       ∃ c ∈ data.links.linkEnds L, p ∈ data.incidence.segmentAtoms c.1 := by
     intro L h
     obtain ⟨hi, X, p, hX, hXp, hpacyc, c, hc, hp⟩ := Classical.choose_spec h
-    have hφL : φ L = Classical.choose h := by simp only [φ, dif_pos h]
+    have hφL : φ L = Classical.choose h := by simp only [φ, dite_eq_left h]
     refine ⟨X, p, ?_, by rw [hφL]; exact hX, hXp, c, hc, hp⟩
     rw [hφL, acyclicGoodIndices, Finset.mem_filter]
     exact ⟨hi, X, hX, p, by rw [hXp]; simp, hpacyc⟩

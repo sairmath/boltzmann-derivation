@@ -129,7 +129,7 @@ theorem capped_sector_unit_indicator_eq {d : ℕ}
     orientations theta presentations event n L
   by_cases onGraph : (parameterProjection selection d theta, state) ∈
       readbackGraph selection choices orientations full d ctx.parameters.epsilon presentations
-  · rw [if_pos onGraph]
+  · rw [ite_eq_left onGraph]
     by_cases inRadius : state ∈ radiusSector
     · rw [Set.indicator_of_mem inRadius]
       by_cases inUnit : chart.symm state ∈ event ∩ fullAllEdgeVelocityCap full d L ∧
@@ -137,13 +137,13 @@ theorem capped_sector_unit_indicator_eq {d : ℕ}
       · have member : state ∈ whole := ⟨onGraph, inRadius.2,
           (by simpa only [timeRead] using inUnit.2), capRead.mp inUnit.1.2,
           inRadius.1, inUnit.1.1⟩
-        rw [if_pos inUnit, Set.indicator_of_mem member]
+        rw [ite_eq_left inUnit, Set.indicator_of_mem member]
       · have outside : state ∉ whole := by
           intro member
           apply inUnit
           exact ⟨⟨member.2.2.2.2.2, capRead.mpr member.2.2.2.1⟩,
             (by simpa only [timeRead] using member.2.2.1)⟩
-        rw [if_neg inUnit, Set.indicator_of_notMem outside]
+        rw [ite_eq_right inUnit, Set.indicator_of_notMem outside]
     · have outside : state ∉ whole := by
         intro member
         exact inRadius ⟨member.2.2.2.2.1, member.2.1⟩
@@ -151,7 +151,7 @@ theorem capped_sector_unit_indicator_eq {d : ℕ}
   · have outside : state ∉ whole := by
       intro member
       exact onGraph member.1
-    rw [if_neg onGraph, Set.indicator_of_notMem outside]
+    rw [ite_eq_right onGraph, Set.indicator_of_notMem outside]
 
 /-- Direct application of C855 to the capped original event, with its unit
 test IDENTIFIED pointwise, not replaced by an assumed source/acceptance law.

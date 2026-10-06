@@ -49,7 +49,7 @@ theorem section15PrescribedWordConsume_eq_some_iff_replay
         intro success
         by_cases gate : MoleculePrescribedGate data labels completed pair
         · rw [section15PrescribedWordConsume_cons,
-            section15PrescribedWordStep, dif_pos gate] at success
+            section15PrescribedWordStep, dite_eq_left gate] at success
           exact .cons pair gate.choose gate.choose_spec.1 gate.choose_spec.2
             (ih _ success)
         · simp [section15PrescribedWordConsume_cons,

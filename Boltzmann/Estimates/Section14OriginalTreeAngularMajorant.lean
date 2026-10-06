@@ -100,7 +100,7 @@ private theorem source_majorant
     intro free
     apply lintegral_congr_ae
     filter_upwards [source free] with state bound
-    exact (if_pos bound).symm
+    exact (ite_eq_left bound).symm
   let realized := fun parameters : Fin M.data.incidence.atomCount → Parameters =>
     M.section14OriginalTreeAngularRealization uniqueRoot connected hasAtom allDescendants rhoZero schedule presentations
       epsilon M.data.incidence.atomCount le_rfl (fun _ => z) parameters
@@ -122,7 +122,7 @@ private theorem source_majorant
       schedule presentations epsilon M.data.incidence.atomCount le_rfl (fun _ => z) parameters
     by_cases member : ((realized parameters).1.1, raw parameters) ∈ good
     · change (realized parameters).2 * (if _ then test (raw parameters) else 0) ≤ _
-      rw [if_pos member]
+      rw [ite_eq_left member]
       have nonnegativeSpeed : 0 ≤ speed (raw parameters) := Finset.prod_nonneg fun _ _ => by positivity
       have product : ENNReal.ofReal (speed (raw parameters)) =
           ∏ atom : (B).data.incidence.Atom,
@@ -148,7 +148,7 @@ private theorem source_majorant
           mul_le_mul_left weight _
         _ = _ := by rw [gaussian, show (raw parameters).2 = _ from clocks]; ac_rfl
     · change (realized parameters).2 * (if _ then test (raw parameters) else 0) ≤ _
-      rw [if_neg member, mul_zero]
+      rw [ite_eq_right member, mul_zero]
       exact zero_le
   calc
     _ = ∫⁻ parameters : Fin M.data.incidence.atomCount → Parameters,

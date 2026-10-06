@@ -188,7 +188,7 @@ theorem retainedFixedTop_angular_gaussian_normal_bound
     · simp only [zero, abs_zero, ENNReal.ofReal_zero, mul_zero]
       exact bot_le
     · have ht := original_support time omega velocity zero
-      simp only [box, if_pos ht]
+      simp only [box, ite_eq_left ht]
       have weighted := original_bound time omega velocity
       have realBound : (-min (⟪anchor.2 - velocity, (omega : Velocity d)⟫_ℝ) 0) *
           |Q (input time omega velocity)| ≤ B * Real.exp (-gamma * ‖velocity‖ ^ 2) := by

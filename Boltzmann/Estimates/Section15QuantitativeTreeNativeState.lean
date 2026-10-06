@@ -126,21 +126,21 @@ theorem cMolecule_piecePortForm_of_ports (hC : M.IsCMolecule)
       ∀ r : M.Port, M.portEdge r = M.portEdge p → M.portAtom r ∈ X :=
     fun X => M.toy_segmentIntact_iff_ports hC X (M.portEdge p)
   by_cases hS : ∃ r : M.Port, M.portEdge r = M.portEdge p ∧ M.portAtom r ∉ S
-  · rw [if_pos hS]
+  · rw [ite_eq_left hS]
     have hbroken : ¬ M.SegmentIntact S (M.portEdge p) := by
       rw [intact]
       obtain ⟨r, hr, hrS⟩ := hS
       exact fun h => hrS (h r hr)
     rw [M.piecePortForm_of_broken hbroken, M.portForm_of_broken_cAtom hbroken (hC _)]
-  · rw [if_neg hS]
+  · rw [ite_eq_right hS]
     have hintS : M.SegmentIntact S (M.portEdge p) := by
       rw [intact]
       intro r hr
       by_contra hrS
       exact hS ⟨r, hr, hrS⟩
     by_cases hB : ∀ r : M.Port, M.portEdge r = M.portEdge p → M.portAtom r ∈ B
-    · rw [if_pos hB, M.piecePortForm_of_inside hintS ((intact B).mpr hB)]
-    · rw [if_neg hB]
+    · rw [ite_eq_left hB, M.piecePortForm_of_inside hintS ((intact B).mpr hB)]
+    · rw [ite_eq_right hB]
       have hnot : ¬ M.SegmentIntact B (M.portEdge p) := fun h => hB ((intact B).mp h)
       apply M.piecePortForm_eq_free hintS hnot
       rintro ⟨t, htB, _, hsees⟩
@@ -318,7 +318,7 @@ def cutFree (hN : N.WellFormed) (hC : N.IsCMolecule) (wf : O.1.WellFormed)
     rw [O.1.toyCutOutput_port_edgeForm wf A true q, R.form_eq q₀,
       cMolecule_piecePortForm hN.linePathWellFormed hC S B hpB,
       cMolecule_piecePortForm hN.linePathWellFormed hC S (R.decodeSet A) hpA]
-    simp only [if_true]
+    simp only [ite_true]
     -- the crossing condition, read on the source ports of the edge
     have hcross : O.1.incidence.ToyCutCrosses A (O.1.incidence.portEdge q₀) ↔
         ∃ r : N.incidence.Port, N.incidence.portEdge r = N.incidence.portEdge (R.portOf q₀) ∧
@@ -331,7 +331,7 @@ def cutFree (hN : N.WellFormed) (hC : N.IsCMolecule) (wf : O.1.WellFormed)
         obtain ⟨r, hr, hrA⟩ := h.mpr hex
         exact ⟨⟨q₀, rfl, hq₀A⟩, r, hr, (R.mem_decodeSet_iff A _).not.mp hrA⟩
     by_cases hc : O.1.incidence.ToyCutCrosses A (O.1.incidence.portEdge q₀)
-    · rw [if_pos hc]
+    · rw [ite_eq_left hc]
       obtain ⟨r, hr, hrB, hrA⟩ := hcross.mp hc
       have hnotS : ¬ ∃ r' : N.incidence.Port,
           N.incidence.portEdge r' = N.incidence.portEdge (R.portOf q₀) ∧
@@ -344,8 +344,8 @@ def cutFree (hN : N.WellFormed) (hC : N.IsCMolecule) (wf : O.1.WellFormed)
       have hnotA : ¬ ∀ r' : N.incidence.Port,
           N.incidence.portEdge r' = N.incidence.portEdge (R.portOf q₀) →
             N.incidence.portAtom r' ∈ R.decodeSet A := fun hall => hrA (hall r hr)
-      rw [if_neg hnotS, if_neg hnotA]
-    · rw [if_neg hc]
+      rw [ite_eq_right hnotS, ite_eq_right hnotA]
+    · rw [ite_eq_right hc]
       have hiff : (∀ r : N.incidence.Port,
             N.incidence.portEdge r = N.incidence.portEdge (R.portOf q₀) →
               N.incidence.portAtom r ∈ B) ↔
@@ -425,7 +425,7 @@ def cutFixed (hN : N.WellFormed) (hC : N.IsCMolecule) (wf : O.1.WellFormed)
       cMolecule_piecePortForm hN.linePathWellFormed hC S B hpB,
       cMolecule_piecePortForm hN.linePathWellFormed hC (S \ R.decodeSet A)
         (B \ R.decodeSet A) hpBA]
-    simp only [Bool.false_eq_true, if_false]
+    simp only [Bool.false_eq_true, ite_false]
     have hcross : O.1.incidence.ToyCutCrosses A (O.1.incidence.portEdge q₀) ↔
         ∃ r : N.incidence.Port, N.incidence.portEdge r = N.incidence.portEdge (R.portOf q₀) ∧
           N.incidence.portAtom r ∈ R.decodeSet A := by
@@ -438,14 +438,14 @@ def cutFixed (hN : N.WellFormed) (hC : N.IsCMolecule) (wf : O.1.WellFormed)
         obtain ⟨r', hr', hr'A⟩ := h.mpr ⟨r, hr, R.decodeSet_subset A hrA, hrA⟩
         exact ⟨⟨r', hr', (R.mem_decodeSet_iff A _).mp hr'A⟩, q₀, rfl, hq₀A⟩
     by_cases hc : O.1.incidence.ToyCutCrosses A (O.1.incidence.portEdge q₀)
-    · rw [if_pos hc]
+    · rw [ite_eq_left hc]
       obtain ⟨r, hr, hrA⟩ := hcross.mp hc
       have hout : ∃ r' : N.incidence.Port,
           N.incidence.portEdge r' = N.incidence.portEdge (R.portOf q₀) ∧
             N.incidence.portAtom r' ∉ S \ R.decodeSet A :=
         ⟨r, hr, fun hrS => (Finset.mem_sdiff.mp hrS).2 hrA⟩
-      rw [if_pos hout]
-    · rw [if_neg hc]
+      rw [ite_eq_left hout]
+    · rw [ite_eq_right hc]
       have hnone : ∀ r : N.incidence.Port,
           N.incidence.portEdge r = N.incidence.portEdge (R.portOf q₀) →
             N.incidence.portAtom r ∉ R.decodeSet A :=

@@ -96,7 +96,7 @@ theorem measurable_definition73PrintedHistoryResidual
       (measurable_pi_apply atom).comp measurable_snd
     exact measurable_printedLocalComposite (M.atomKind atom) epsilon _ _
       (measurable_printedHistoryIncoming hpath presentations atom) houtput
-  exact measurable_fst.prodMk (measurable_pi_lambda _ hlocal)
+  exact measurable_fst.prodMk (Measurable.of_eval hlocal)
 
 /-- The exact strict incoming-time condition at every actual atom, using
 its decoded shared-edge incoming phases and its original stored time. -/
@@ -118,7 +118,7 @@ theorem measurableSet_definition73PrintedHistoryStrictStratum
     (presentations : M.Definition73AtomBranchPresentationFamily) :
     MeasurableSet (definition73PrintedHistoryStrictStratum (d := d) hpath presentations) := by
   unfold definition73PrintedHistoryStrictStratum
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro atom
   have hincoming := measurable_printedHistoryIncoming (d := d) hpath presentations atom

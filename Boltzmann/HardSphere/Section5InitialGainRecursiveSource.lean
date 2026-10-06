@@ -89,7 +89,7 @@ theorem rootsAt_terminal {layer : ℕ} {roots : Finset ℕ} (tree : Tree selecto
   | zero => rfl
   | succ layer =>
       change (if lower : layer + 1 ≤ layer then _ else roots) = roots
-      rw [dif_neg (by omega)]
+      rw [dite_eq_right (by omega)]
 
 /-- The actual selected molecule at a specified positive layer. -/
 def pieceAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
@@ -108,11 +108,11 @@ private theorem pieceAt_qualifies :
   | 0, _, _, piece => False.elim (by have bounds := Finset.mem_Icc.mp piece.2; omega)
   | layer + 1, roots, tree, piece => by
       by_cases lower : piece.1 ≤ layer
-      · simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dif_pos lower]
+      · simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dite_eq_left lower]
         exact pieceAt_qualifies tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have top : piece.1 = layer + 1 := by have upper := (Finset.mem_Icc.mp piece.2).2; omega
-        simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dif_neg lower]
+        simp only [pieceAt, rootsAt, equation587CurrentRootIndex_value, dite_eq_right lower]
         rw [top]
         exact ((selectors (layer + 1) roots).choose tree.1.1).2
 
@@ -127,13 +127,13 @@ private theorem pieceAt_descends :
         have bounds := Finset.mem_Icc.mp piece.2
         omega
       by_cases lower : piece.1 ≤ layer
-      · simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dif_pos lower, dif_pos previousBound]
+      · simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dite_eq_left lower, dite_eq_left previousBound]
         exact pieceAt_descends tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have previousValue : piece.1 - 1 = layer := by
           have bounds := Finset.mem_Icc.mp piece.2
           omega
-        simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dif_neg lower, dif_pos previousBound]
+        simp only [pieceAt, rootsAt, equation587PreviousRootIndex_value, dite_eq_right lower, dite_eq_left previousBound]
         have index : (⟨piece.1 - 1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, previousBound⟩⟩ : CumulantLayerIndex layer) =
             terminalIndex layer := Subtype.ext previousValue
         rw [index, rootsAt_terminal]
@@ -153,12 +153,12 @@ private theorem forestAt_realizes :
   | 1, _, tree, good, piece, first => by
       have outside : ¬ piece.1 ≤ 0 := by omega
       change tree.2.linkForest.Realizes (if lower : piece.1 ≤ 0 then _ else _)
-      rw [dif_neg outside]
+      rw [dite_eq_right outside]
       exact good
   | layer + 2, _, tree, good, piece, first => by
       have lower : piece.1 ≤ layer + 1 := by omega
       change (forestAt selectors tree.2).linkForest.Realizes (if bounded : piece.1 ≤ layer + 1 then _ else _)
-      rw [dif_pos lower]
+      rw [dite_eq_left lower]
       exact forestAt_realizes tree.2 good
         ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩ first
 

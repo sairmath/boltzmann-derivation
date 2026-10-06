@@ -993,14 +993,14 @@ theorem definition320ClauseDAt_withAtomFreeLine (h : M.WellFormed)
   classical
   by_cases hbottom : layer = M.layers.bounds.bottom
   · have hbottom' : layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
-    have hsource : M.Definition320ClauseDBottom h := Eq.mp (if_pos hbottom) hclause
-    exact Eq.mpr (if_pos hbottom')
+    have hsource : M.Definition320ClauseDBottom h := Eq.mp (ite_eq_left hbottom) hclause
+    exact Eq.mpr (ite_eq_left hbottom')
       (definition320ClauseDBottom_withAtomFreeLine M h hunion hlt hsource)
   · have hbottom' : ¬ layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
     have hsource : ∃ previous, M.Definition320ClauseDAbove layer previous :=
-      Eq.mp (if_neg hbottom) hclause
+      Eq.mp (ite_eq_right hbottom) hclause
     obtain ⟨previous, habove⟩ := hsource
-    exact Eq.mpr (if_neg hbottom') ⟨previous,
+    exact Eq.mpr (ite_eq_right hbottom') ⟨previous,
       definition320ClauseDAbove_withAtomFreeLine M hlt layer previous habove⟩
 
 /-! ## Interface for the cluster data

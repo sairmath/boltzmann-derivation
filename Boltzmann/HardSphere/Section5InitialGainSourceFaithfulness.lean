@@ -40,18 +40,18 @@ private theorem pieceAt_chosen :
       by_cases lower : piece.1 ≤ layer
       · have read : rootsAt selectors tree (equation587CurrentRootIndex piece) =
             rootsAt selectors tree.2 ⟨piece.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩ :=
-          dif_pos lower
+          dite_eq_left lower
         rw [read]
-        simp only [pieceAt, dif_pos lower]
+        simp only [pieceAt, dite_eq_left lower]
         exact pieceAt_chosen tree.2
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have top : piece.1 = layer + 1 := by have bound := (Finset.mem_Icc.mp piece.2).2; omega
-        have read : rootsAt selectors tree (equation587CurrentRootIndex piece) = roots := dif_neg lower
+        have read : rootsAt selectors tree (equation587CurrentRootIndex piece) = roots := dite_eq_right lower
         rw [read]
         rcases piece with ⟨value, bounds⟩
         dsimp only at top
         subst value
-        simp only [pieceAt, dif_neg (Nat.not_succ_le_self layer)]
+        simp only [pieceAt, dite_eq_right (Nat.not_succ_le_self layer)]
         exact ⟨tree.1.1, rfl⟩
 
 private theorem piece_labels_fixed {layer : ℕ} {roots : Finset ℕ}
@@ -194,7 +194,7 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
     let top : PositiveCumulantLayerIndex (layer + 1) :=
       ⟨layer + 1, Finset.mem_Icc.mpr ⟨by omega, le_rfl⟩⟩
     have selectedEq : (selector.choose firstChoice.1).1 = (selector.choose secondChoice.1).1 := by
-      simpa only [pieceAt, top, dif_neg (Nat.not_succ_le_self layer)] using pieceEq top
+      simpa only [pieceAt, top, dite_eq_right (Nat.not_succ_le_self layer)] using pieceEq top
     have classEq : firstChoice.1 = secondChoice.1 :=
       (selector.class_choose firstChoice.1).symm.trans
         ((congrArg (definition511FAtRootClass (layerCaps parameters (layer + 1))
@@ -203,7 +203,7 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
     have lowerEq : (choiceLiteralEquiv selector firstChoice).2.1 =
         (choiceLiteralEquiv selector secondChoice).2.1 := by
       have read := rootEq ⟨layer, Finset.mem_Icc.mpr ⟨Nat.zero_le _, by omega⟩⟩
-      simp only [rootsAt, dif_pos (le_refl layer)] at read
+      simp only [rootsAt, dite_eq_left (le_refl layer)] at read
       exact (rootsAt_terminal selectors firstTail).symm.trans
         (read.trans (rootsAt_terminal selectors secondTail))
     have upperEq : firstChoice = secondChoice := by
@@ -227,11 +227,11 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
         · intro index
           have bound := (Finset.mem_Icc.mp index.2).2
           have read := rootEq ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, by omega⟩⟩
-          simpa only [rootsAt, dif_pos bound] using read
+          simpa only [rootsAt, dite_eq_left bound] using read
         · intro piece
           have bounds := Finset.mem_Icc.mp piece.2
           have read := pieceEq ⟨piece.1, Finset.mem_Icc.mpr ⟨bounds.1, by omega⟩⟩
-          simpa only [pieceAt, dif_pos bounds.2] using read
+          simpa only [pieceAt, dite_eq_left bounds.2] using read
     cases tails
     rfl
 

@@ -360,7 +360,7 @@ theorem naturalFamily_delta_payment_originalPlus_joint_clock_volume
         (measurable_definition73FullProofPlusMagnitudeInput full lowest labels tau fA initialLinks)))).indicator hevent
   have hQ : Measurable allEdgeQ := hOriginal.comp chart.symm.measurable
   have hRadius : MeasurableSet radius := by
-    simp only [radius, Set.setOf_forall]
+    simp only [radius, Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     exact measurableSet_le (by fun_prop) measurable_const
@@ -563,7 +563,7 @@ private theorem measurable_dyadic_radius {d : ℕ} (M : RawIncidence)
     (n : ↥M.endEdges → ℕ) :
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ edge : ↥M.endEdges, ‖(state.1 edge.val).2‖ ≤ (2 : ℝ) ^ n edge} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

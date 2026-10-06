@@ -66,10 +66,10 @@ theorem p1218_mainud_focusTrace_crossing_charge
         · have degree := p1218_mainud_highest_nonanchor_degree_le_three path top bottom
             baseNoReverse equal highest
           have notFour : M.degreeIn S p ≠ 4 := by omega
-          simp only [if_neg notFour]
+          simp only [ite_eq_right notFour]
           exact Nat.zero_le _
       have tailCharge : (if n ∈ mid ∧ M.degreeIn mid n = 4 then 1 else 0) = 0 := by
-        simp only [missing, false_and, if_false]
+        simp only [missing, false_and, ite_false]
       rw [tailCharge] at ih
       have cover : ((base.lower ∩ S) \ T).biUnion (M.proposition1218UDConnectionsThrough E) ⊆
           ((base.lower ∩ S) \ mid).biUnion (M.proposition1218UDConnectionsThrough E) ∪

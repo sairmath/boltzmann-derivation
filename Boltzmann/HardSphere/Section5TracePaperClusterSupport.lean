@@ -68,7 +68,7 @@ theorem ActualChronologicalCreation.clusterSupport_eq_one
   rw [creationTrace_clusterSupport_eq_components base created.oneLayer created.trace]
   apply Finset.prod_eq_one
   intro index _
-  exact if_pos ⟨witnesses index⟩
+  exact ite_eq_left ⟨witnesses index⟩
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

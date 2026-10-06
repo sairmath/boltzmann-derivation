@@ -34,7 +34,7 @@ theorem isOpen_setOf_allActiveContactsStrictIncoming
       ⋂ i : Fin N, ⋂ j : Fin N,
         ({Z | ActiveContact ε Z i j} ∩ {Z | 0 ≤ contactNormalVelocityScalar Z i j})ᶜ := by
     ext Z
-    simp only [AllActiveContactsStrictIncoming, mem_setOf_eq, mem_iInter, mem_compl_iff,
+    simp only [AllActiveContactsStrictIncoming, mem_ofPred_eq, mem_iInter, mem_compl_iff,
       mem_inter_iff, not_and, not_le]
   rw [description]
   apply isOpen_iInter_of_finite

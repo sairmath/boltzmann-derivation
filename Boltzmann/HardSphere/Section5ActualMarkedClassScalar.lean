@@ -331,7 +331,7 @@ theorem input_readback (d : ℕ) (fA : PhasePoint d → ℝ)
     by_cases member : marked.molecule.1.labels line ∈ marked.previousLabels
     · have targetMember : presentation.markedNone.molecule.1.labels (lineEquiv line) ∈
           presentation.markedNone.previousLabels := membership.mpr member
-      exact (if_pos member).trans (if_pos targetMember).symm
+      exact (ite_eq_left member).trans (ite_eq_left targetMember).symm
     · have targetAbsent : presentation.markedNone.molecule.1.labels (lineEquiv line) ∉
           presentation.markedNone.previousLabels := fun targetMember => member (membership.mp targetMember)
       have pointReader : (presentation.noneIso.dataIso.configurationEquiv d initial) line.val =
@@ -340,7 +340,7 @@ theorem input_readback (d : ℕ) (fA : PhasePoint d → ℝ)
           initial (lineEquiv line).val
         exact congrArg (fun sourceLine => initial (lineEquiv sourceLine).val)
           (Identity.equivFin.symm_apply_apply line)
-      exact (if_neg member).trans ((congrArg fA pointReader).trans (if_neg targetAbsent).symm)
+      exact (ite_eq_right member).trans ((congrArg fA pointReader).trans (ite_eq_right targetAbsent).symm)
   unfold definition514MarkedEquation542Input
   rw [← product]
   unfold pullbackCumulant

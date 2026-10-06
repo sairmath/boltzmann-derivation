@@ -118,7 +118,7 @@ theorem p1218_lowerLayer_proper_single_nearProper
       have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
         proper.1 noReverse inside (Finset.singleton_nonempty n) connected alive
       change M.degreeIn (U.state \ {n}) q + (if q ∈ Q then 1 else 0) = M.degreeIn U.state q at law
-      rw [if_pos boundary, four] at law
+      rw [ite_eq_left boundary, four] at law
       exact Or.inr ⟨four, by omega⟩
     · exact Or.inl (unchanged alive boundary)
   · intro q r same qChanged rChanged

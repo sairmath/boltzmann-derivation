@@ -51,12 +51,12 @@ private theorem toAE_flowMap {d N : ℕ} {epsilon : ℝ}
   · change (if outside : initial ∉ realization.exceptional then
       (realization.certificate initial outside).trajectory query else initial) =
         realization.extendTrajectory (fun state _ => state) initial query
-    simp only [dif_neg (not_not.mpr bad),
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos bad]
+    simp only [dite_eq_right (not_not.mpr bad),
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left bad]
   · change (if outside : initial ∉ realization.exceptional then
       (realization.certificate initial outside).trajectory query else initial) =
         realization.extendTrajectory (fun state _ => state) initial query
-    rw [dif_pos bad, realization.extendTrajectory_eq_certificate _ bad]
+    rw [dite_eq_left bad, realization.extendTrajectory_eq_certificate _ bad]
 
 private def actualExtended {d N : ℕ} {epsilon : ℝ}
     (hd : 2 ≤ d) (positive : 0 < epsilon) :=

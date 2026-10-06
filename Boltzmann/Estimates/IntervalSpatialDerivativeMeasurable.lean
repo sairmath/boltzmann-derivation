@@ -50,14 +50,14 @@ This equality needs no derivative hypothesis and does not manufacture one. -/
     (z : PhasePoint d) :
     intervalSpatialFDeriv T f s z =
       fderiv ℝ (fun x : Position d => (f s (x, z.2)).toReal) z.1 := by
-  simp only [intervalSpatialFDeriv, if_pos hs]
+  simp only [intervalSpatialFDeriv, ite_eq_left hs]
 
 /-- Outside the admitted interval the extension is zero, regardless of
 whether the original density has a spatial derivative there. -/
 @[simp] theorem intervalSpatialFDeriv_eq_zero
     (T : ℝ) (f : TimeDependentDensity d) {s : ℝ} (hs : s ∉ Icc 0 T)
     (z : PhasePoint d) : intervalSpatialFDeriv T f s z = 0 := by
-  simp only [intervalSpatialFDeriv, if_neg hs]
+  simp only [intervalSpatialFDeriv, ite_eq_right hs]
 
 /-- Genuine admitted spatial differentiability and joint density
 measurability make the canonical zero-extended field globally jointly

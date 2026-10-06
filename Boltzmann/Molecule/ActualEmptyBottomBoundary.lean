@@ -112,7 +112,7 @@ private theorem fixedBottomSeed_reader {M : RawIncidence} {d : ℕ}
   funext edge
   change (if h : M.IsBottomEnd edge.1.1 ∧ edge.1.1 ∈ M.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- At EVERY supplied original fixed-bottom tuple and EVERY actual outer
 STAR/time tuple, the inherited ALL-fixed boundary is precisely the expansion

@@ -165,7 +165,7 @@ theorem ae_actualNative_atomFreeSlice_eq_free
   rw [Finset.sum_eq_single cls.val]
   · have active : ((Quotient.out cls.val).1.data.IsFull ∧ (Quotient.out cls.val).1.data.incidence.linkCount = 0) ∧
         ¬ Nonempty (Quotient.out cls.val).1.data.incidence.Atom := cls.property
-    rw [if_pos active]
+    rw [ite_eq_left active]
     exact same
   · intro other _ different
     by_cases active : atomFree other
@@ -174,7 +174,7 @@ theorem ae_actualNative_atomFreeSlice_eq_free
       exact False.elim (different equal)
     · have inactive : ¬ (((Quotient.out other).1.data.IsFull ∧ (Quotient.out other).1.data.incidence.linkCount = 0) ∧
           ¬ Nonempty (Quotient.out other).1.data.incidence.Atom) := active
-      exact if_neg inactive
+      exact ite_eq_right inactive
   · intro outside
     exact False.elim (outside (Finset.mem_univ cls.val))
 
@@ -227,7 +227,7 @@ private theorem unsupported_zero {parameters : Definition57Parameters} {ell d : 
     (phase : PhasePoint d) : actualSingleRepresentativeOrbitScalar M two hd positive tau g phase = 0 := by
   unfold actualSingleRepresentativeOrbitScalar actualMarkedRepresentativeOrbitScalar
   change (if supported : M.1.data.IsFull ∧ M.1.data.incidence.linkCount = 0 then _ else 0) = 0
-  rw [dif_neg unsupported]
+  rw [dite_eq_right unsupported]
 
 private theorem scalar_decomposition {parameters : Definition57Parameters} {ell d : ℕ}
     (earlier : MoleculeData.Definition320TParameters) (cls : Definition511T parameters ell)
@@ -243,15 +243,15 @@ private theorem scalar_decomposition {parameters : Definition57Parameters} {ell 
       by_cases leading : Section14ActualLeadingRepresentative earlier
           (Quotient.out cls).1.data.incidence.atomCount
           (actualLeadingFullSourceBoundary (Quotient.out cls) support hasAtom)
-      · simp only [leadingSelected, subleadingSelected, dif_pos support, dif_pos hasAtom,
-          if_pos leading, if_neg notFree, add_zero]
-      · simp only [leadingSelected, subleadingSelected, dif_pos support, dif_pos hasAtom,
-          if_neg leading, if_neg notFree, zero_add, add_zero]
+      · simp only [leadingSelected, subleadingSelected, dite_eq_left support, dite_eq_left hasAtom,
+          ite_eq_left leading, ite_eq_right notFree, add_zero]
+      · simp only [leadingSelected, subleadingSelected, dite_eq_left support, dite_eq_left hasAtom,
+          ite_eq_right leading, ite_eq_right notFree, zero_add, add_zero]
     · have active : atomFree cls := ⟨support, hasAtom⟩
-      simp only [leadingSelected, subleadingSelected, dif_pos support, dif_neg hasAtom,
-        if_pos active, zero_add]
+      simp only [leadingSelected, subleadingSelected, dite_eq_left support, dite_eq_right hasAtom,
+        ite_eq_left active, zero_add]
   · have notFree : ¬ atomFree cls := fun active => support active.1
-    simp only [leadingSelected, subleadingSelected, dif_neg support, if_neg notFree, zero_add]
+    simp only [leadingSelected, subleadingSelected, dite_eq_right support, ite_eq_right notFree, zero_add]
     exact unsupported_zero (Quotient.out cls) support two hd positive tau g phase
 
 private theorem ae_native_decomposition {parameters : Definition57Parameters} {ell d : ℕ}
@@ -298,10 +298,10 @@ private theorem ae_native_decomposition {parameters : Definition57Parameters} {e
         by_cases active : atomFree cls
         · have literal : ((Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
               ¬ Nonempty (Quotient.out cls).1.data.incidence.Atom := active
-          rw [if_pos active, if_pos literal]
+          rw [ite_eq_left active, ite_eq_left literal]
         · have literal : ¬ (((Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
               ¬ Nonempty (Quotient.out cls).1.data.incidence.Atom) := active
-          rw [if_neg active, if_neg literal]
+          rw [ite_eq_right active, ite_eq_right literal]
       _ = _ := freeRead
   rw [sameFree]
 

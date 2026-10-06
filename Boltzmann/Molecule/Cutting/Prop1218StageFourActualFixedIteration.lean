@@ -110,9 +110,9 @@ theorem p1218_stageFour_actual_fixed_iteration
       · simp only [List.map_cons, List.sum_cons]
         omega
       · by_cases boundaryUD : data.incidence.proposition1217IsUDConnection U e.val
-        · rw [if_pos boundaryUD] at loss ⊢
+        · rw [ite_eq_left boundaryUD] at loss ⊢
           omega
-        · rw [if_neg boundaryUD] at loss ⊢
+        · rw [ite_eq_right boundaryUD] at loss ⊢
           omega
     · refine ⟨data, wf, U, [], 0, .nil data U, whole, regular, noTwo, ud, noTop, proper, ?_, ?_, ?_, ?_⟩
       · intro A inside full e boundary

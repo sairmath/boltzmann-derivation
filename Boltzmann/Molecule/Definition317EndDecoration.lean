@@ -115,10 +115,10 @@ private def restoreRelative {ambient candidate : MoleculeData}
     change AtomSubmoleculeInducedEdgeForm ambient completed edge.1
       (if (r.edgeEquiv edge).1 ∈ inheritedMarks r then .nonemptyEnd .fixed else _)
     by_cases fixed : ambient.incidence.edgeForm edge.1 = .nonemptyEnd .fixed
-    · rw [if_pos ((mem_inheritedMarks r edge).mpr fixed)]
+    · rw [ite_eq_left ((mem_inheritedMarks r edge).mpr fixed)]
       rw [← fixed]
       exact .inheritedEnd (by rw [fixed]; intro h; cases h) edge.2
-    · rw [if_neg (fun member => fixed ((mem_inheritedMarks r edge).mp member))]
+    · rw [ite_eq_right (fun member => fixed ((mem_inheritedMarks r edge).mp member))]
       apply (congrArg (AtomSubmoleculeInducedEdgeForm ambient completed edge.1) same).mpr
       cases original with
       | internalBond h => exact .internalBond h

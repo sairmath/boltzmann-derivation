@@ -97,7 +97,7 @@ theorem section15CutMainActions_noTwo (M : RawIncidence) (hC : M.IsCMolecule)
       have fold : rest.foldl (fun T op => T \ op.atoms) S =
           (op :: rest).foldl (fun T op => T \ op.atoms) S := by
         simp only [List.foldl_cons, empty, Finset.sdiff_empty]
-      rw [toyCutMainActions, dif_pos empty]
+      rw [toyCutMainActions, dite_eq_left empty]
       have fields := result_cast_fields M fold
         (congrArg M.ToyCutMainResult fold.symm)
         (M.toyCutMainActions hC S data wf stateMap rest)
@@ -110,7 +110,7 @@ theorem section15CutMainActions_noTwo (M : RawIncidence) (hC : M.IsCMolecule)
         (data.toyCutMacroExecution wf A innerCuts).2
         (data.toyCutMacroExecution_wellFormed wf A innerCuts).2
         (M.toyCutStateTransition S stateMap hC wf op.atoms) rest hmacro.2
-      rw [toyCutMainActions, dif_neg empty]
+      rw [toyCutMainActions, dite_eq_right empty]
       refine ⟨?_, ih.2⟩
       intro output member
       rcases List.mem_append.mp member with member | member

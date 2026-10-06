@@ -455,13 +455,13 @@ theorem sum_card_newlyFixedPortsAt_erase (M : RawIncidence)
       if m ∈ M.destroyedAtoms S n then 1 else 0 := by
     intro m hm
     by_cases hdest : m ∈ M.destroyedAtoms S n
-    · rw [if_pos hdest]
+    · rw [ite_eq_left hdest]
       have hle := M.card_newlyFixedPortsAt_erase_le_one hpath hacyclic h104
         (S := S) (b := n) (Finset.mem_erase.mp hm).1
       obtain ⟨q, hq⟩ := M.exists_newlyFixed_of_mem_destroyedAtoms hpath hreg hdest
       have hpos := Finset.card_pos.mpr ⟨q, hq⟩
       omega
-    · rw [if_neg hdest, Finset.card_eq_zero, Finset.eq_empty_iff_forall_notMem]
+    · rw [ite_eq_right hdest, Finset.card_eq_zero, Finset.eq_empty_iff_forall_notMem]
       intro q hq
       apply hdest
       obtain ⟨hint, _, hn⟩ := M.mem_segmentAtoms_of_mem_newlyFixedPortsAt_erase hq
@@ -692,7 +692,7 @@ theorem upStep_sigmaTwo (M : RawIncidence) (hpath : M.LinePathWellFormed)
         omega
       have hsigma := M.sigmaTwo_erase hpath hacyclic hreg h104 hn
       have htwo' : M.PieceIsTwo st.remaining A := ⟨n, hAeq, hnTwo⟩
-      simp only [if_pos htwo', if_neg hnot33, if_neg hnot4]
+      simp only [ite_eq_left htwo', ite_eq_right hnot33, ite_eq_right hnot4]
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · obtain ⟨n, hAeq, hnThree⟩ := hthree
@@ -717,7 +717,7 @@ theorem upStep_sigmaTwo (M : RawIncidence) (hpath : M.LinePathWellFormed)
         subst m
         omega
       have hsigma := M.sigmaTwo_erase hpath hacyclic hreg h104 hn
-      simp only [if_neg hnot2, if_neg hnot33, if_neg hnot4]
+      simp only [ite_eq_right hnot2, ite_eq_right hnot33, ite_eq_right hnot4]
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · obtain ⟨n, hAeq, hnFour⟩ := hfour
@@ -738,7 +738,7 @@ theorem upStep_sigmaTwo (M : RawIncidence) (hpath : M.LinePathWellFormed)
         omega
       have hsigma := M.sigmaTwo_erase hpath hacyclic hreg h104 hn
       have hfour' : M.PieceIsFour st.remaining A := ⟨n, hAeq, hnFour⟩
-      simp only [if_neg hnot2, if_neg hnot33, if_pos hfour']
+      simp only [ite_eq_right hnot2, ite_eq_right hnot33, ite_eq_left hfour']
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · have hcard := M.card_eq_two_of_pieceIsThirtyThree h33A.1
@@ -750,7 +750,7 @@ theorem upStep_sigmaTwo (M : RawIncidence) (hpath : M.LinePathWellFormed)
         intro h
         have := M.card_eq_one_of_pieceIsFour h
         omega
-      simp only [if_neg hnot2, if_pos h33A.1, if_neg hnot4]
+      simp only [ite_eq_right hnot2, ite_eq_left h33A.1, ite_eq_right hnot4]
       have := M.sigmaTwo_sdiff_thirtyThreeA hpath hacyclic hreg h104 hsub h33A
       omega
   · have hAeq : A = ∅ := Finset.not_nonempty_iff_eq_empty.mp hA
@@ -766,7 +766,7 @@ theorem upStep_sigmaTwo (M : RawIncidence) (hpath : M.LinePathWellFormed)
       intro h
       have := M.card_eq_two_of_pieceIsThirtyThree h
       simp [hAeq] at this
-    simp only [if_neg hnot2, if_neg hnot4, if_neg hnot33]
+    simp only [ite_eq_right hnot2, ite_eq_right hnot4, ite_eq_right hnot33]
     simp [hAeq]
 
 /-! ## Conservation along a recorded execution -/
