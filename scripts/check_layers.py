@@ -140,6 +140,21 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualLinkTerminalFourB": 8,
     "Boltzmann.Estimates.Section92ActualLinkTerminalReadingB": 8,
     "Boltzmann.Estimates.Section92ActualLinkUniformInputsB": 8,
+    # {33B} B chain, batch 5 (matched-empty reduction, ledger transfers and witness deficit route, empty
+    # ends of layer-refining deletions, empty-end cut, step and prefix-lift equivariance and factor,
+    # Proposition 9.7 no-O-born export, witness ledger route and terminal statement, Section 9.2 no-O-born
+    # assembly and rate, cell symmetrization): consumes the rank-8 Section 9.2 modules.
+    "Boltzmann.Estimates.Section92ActualCellSymmetrizationB": 8,
+    "Boltzmann.Estimates.Section92ActualEmptyEndFactorB": 8,
+    "Boltzmann.Estimates.Section92ActualEmptyEndLiftB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkLedgerTransfersB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkLedgerWitnessB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B": 8,
+    "Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB": 8,
+    "Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoMatchedEmptyReduction": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssemblyRate": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
