@@ -226,9 +226,16 @@ class Builder:
             seconds = time.monotonic() - start
         text = log.read_text(errors="replace")
         rss = re.search(r"(\d+)\s+maximum resident set size", text)
+        footprint = re.search(r"(\d+)\s+peak memory footprint", text)
+        cpu = re.search(r"([0-9.]+) real\s+([0-9.]+) user\s+([0-9.]+) sys", text)
         severities = [m.group("sev") for m in MESSAGE_RE.finditer(text)]
         ok = code == 0 and olean.exists() and "error" not in severities
         status = "ok" if ok else "fail"
+        kept = None
+        if not ok:  # keep every failing attempt's log for later classification
+            kept = LOGS / "failed" / ("%s.%s.log" % (module, time.strftime("%Y%m%dT%H%M%S")))
+            kept.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(log, kept)
         with self.lock:
             self.status[module] = status
             self.counts[status] += 1
@@ -236,9 +243,11 @@ class Builder:
         self.record({
             "module": module, "status": status, "exit": code, "seconds": round(seconds, 2),
             "max_rss_bytes": int(rss.group(1)) if rss else None, "slot": slot_index,
+            "peak_footprint_bytes": int(footprint.group(1)) if footprint else None,
+            "user_s": float(cpu.group(2)) if cpu else None, "sys_s": float(cpu.group(3)) if cpu else None,
             "src_sha256": sha256_file(source), "input_hash": input_hash,
             "errors": severities.count("error"), "warnings": severities.count("warning"),
-            "log": str(log.relative_to(ROOT)), "toolchain": (ROOT / "lean-toolchain").read_text().strip(),
+            "log": str((kept or log).relative_to(ROOT)), "toolchain": (ROOT / "lean-toolchain").read_text().strip(),
             "flags": " ".join(STRICT + EXTRA_OPTIONS),
         })
         print("[%d/%d] %-4s %6.1fs slot%d %s" % (done, len(self.order), status.upper(), seconds,
