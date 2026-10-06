@@ -22,8 +22,9 @@ imply `CoveredP61ContextualPieceRates d Gamma hd T beta A B0`, with both pieces
 at `2 eps^{theta_ell} / 5`.
 
 The layer bound is the maximum of the heads' layer bounds and
-`⌈T (4 D C)^9⌉ + 1`, which makes the `n`-ratios `D C tau^{1/9}` at most one
-quarter through the horizon `L tau ≤ T`. The threshold after `L` is the minimum
+`⌈T (4 D C)^9⌉ + 1`, which makes the `n`-ratios `D C Delta^{1/9}` at the fixed
+width `Delta = T / L` of the heads at most one quarter (`T ≥ 0` comes from the
+horizon `L tau ≤ T`). The threshold after `L` is the minimum
 of the heads' thresholds, `e^{-1}`, and five thresholds making
 `|log eps|^{M} eps^{s}` small, for the log powers `M` of the heads at that `L`
 and `s = upsilon/(20 Gamma)` or `s = 9 upsilon/20 - theta_0 > 0`. Then:
@@ -113,25 +114,22 @@ private theorem half_pow_le_of_abs_log_lt {epsilon : ℝ} (he : 0 < epsilon) (he
   apply Real.exp_le_exp.mpr
   linarith
 
-/-- The horizon `L tau ≤ T` with `T Cn^9 < L` makes `Cn tau^{1/9} ≤ 1`. -/
-private theorem rpow_ninth_le_one_of_horizon {T Cn : ℝ} (hCn : 0 ≤ Cn) {L : ℕ}
-    (hL : T * Cn ^ 9 < (L : ℝ)) {tau : ℝ} (htau : 0 < tau) (horizon : (L : ℝ) * tau ≤ T) :
-    Cn * tau ^ ((1 : ℝ) / 9) ≤ 1 := by
-  have hT : 0 ≤ T := le_trans (mul_nonneg (Nat.cast_nonneg L) htau.le) horizon
+/-- For `0 ≤ T` and `T Cn^9 < L`, the fixed width `Delta = T / L` satisfies
+`Cn Delta^{1/9} ≤ 1`. -/
+private theorem rpow_ninth_le_one_of_layers {T Cn : ℝ} (hCn : 0 ≤ Cn) (hT : 0 ≤ T) {L : ℕ}
+    (hL : T * Cn ^ 9 < (L : ℝ)) :
+    Cn * (T / (L : ℝ)) ^ ((1 : ℝ) / 9) ≤ 1 := by
   have hC9 : 0 ≤ Cn ^ 9 := pow_nonneg hCn 9
   have hLpos : (0 : ℝ) < L := lt_of_le_of_lt (mul_nonneg hT hC9) hL
-  have key : Cn ^ 9 * tau < 1 := by
-    have h2 : Cn ^ 9 * tau * (L : ℝ) < 1 * (L : ℝ) := by
-      calc Cn ^ 9 * tau * (L : ℝ) = Cn ^ 9 * ((L : ℝ) * tau) := by ring
-        _ ≤ Cn ^ 9 * T := mul_le_mul_of_nonneg_left horizon hC9
-        _ = T * Cn ^ 9 := by ring
-        _ < L := hL
-        _ = 1 * (L : ℝ) := by ring
-    exact lt_of_mul_lt_mul_right h2 hLpos.le
-  have hpow : (Cn * tau ^ ((1 : ℝ) / 9)) ^ 9 = Cn ^ 9 * tau := by
-    rw [mul_pow, ← Real.rpow_natCast (tau ^ ((1 : ℝ) / 9)) 9, ← Real.rpow_mul htau.le]
+  have hDelta : 0 ≤ T / (L : ℝ) := div_nonneg hT hLpos.le
+  have key : Cn ^ 9 * (T / (L : ℝ)) < 1 := by
+    rw [mul_div_assoc', div_lt_one hLpos]
+    linarith
+  have hpow : (Cn * (T / (L : ℝ)) ^ ((1 : ℝ) / 9)) ^ 9 = Cn ^ 9 * (T / (L : ℝ)) := by
+    rw [mul_pow, ← Real.rpow_natCast ((T / (L : ℝ)) ^ ((1 : ℝ) / 9)) 9, ← Real.rpow_mul hDelta]
     norm_num
-  have hnonneg : 0 ≤ Cn * tau ^ ((1 : ℝ) / 9) := mul_nonneg hCn (Real.rpow_nonneg htau.le _)
+  have hnonneg : 0 ≤ Cn * (T / (L : ℝ)) ^ ((1 : ℝ) / 9) :=
+    mul_nonneg hCn (Real.rpow_nonneg hDelta _)
   exact (pow_le_one_iff_of_nonneg hnonneg (n := 9) (by norm_num)).mp (by rw [hpow]; exact key.le)
 
 /-- `exactTAtomBound + 1 ≤ (3 + Gamma) |log eps|^{layerSizeExponent}` at every
@@ -174,18 +172,17 @@ private theorem abs_log_lt_Lambda_add_one (p : Proposition325Parameters)
     exact_mod_cast Nat.succ_le_succ h2
   linarith
 
-/-- The three `n`-ratios are at most one half once `4 D C tau^{1/9} ≤ 1`,
-which the horizon gives for `L > T (4 D C)^9`. -/
-private theorem nRatios_of_horizon {T CS CT CE DS DE : ℝ} (hCS : 0 ≤ CS) (hCT : 0 ≤ CT)
-    (hCE : 0 ≤ CE) (hDS : 0 ≤ DS) (hDE : 0 ≤ DE) {L : ℕ}
-    (hL : T * (4 * (DS + DE) * (CS + CT + CE)) ^ 9 < (L : ℝ)) {tau : ℝ} (htau : 0 < tau)
-    (horizon : (L : ℝ) * tau ≤ T) :
-    DS * (CS * tau ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ ∧ DS * (2 * CT * tau ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ ∧
-      DE * (CE * tau ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ := by
-  have hX := rpow_ninth_le_one_of_horizon
-    (by positivity : 0 ≤ 4 * (DS + DE) * (CS + CT + CE)) hL htau horizon
-  have ht : 0 ≤ tau ^ ((1 : ℝ) / 9) := Real.rpow_nonneg htau.le _
-  have hbig : 0 ≤ (DS + DE) * (CS + CT + CE) := by positivity
+/-- The three `n`-ratios at the fixed width `Delta = T / L` are at most one half
+once `4 D C Delta^{1/9} ≤ 1`, which holds for `0 ≤ T` and `L > T (4 D C)^9`. -/
+private theorem nRatios_of_layers {T CS CT CE DS DE : ℝ} (hCS : 0 ≤ CS) (hCT : 0 ≤ CT)
+    (hCE : 0 ≤ CE) (hDS : 0 ≤ DS) (hDE : 0 ≤ DE) (hT : 0 ≤ T) {L : ℕ}
+    (hL : T * (4 * (DS + DE) * (CS + CT + CE)) ^ 9 < (L : ℝ)) :
+    DS * (CS * (T / (L : ℝ)) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ ∧
+      DS * (2 * CT * (T / (L : ℝ)) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ ∧
+      DE * (CE * (T / (L : ℝ)) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹ := by
+  have hX := rpow_ninth_le_one_of_layers
+    (by positivity : 0 ≤ 4 * (DS + DE) * (CS + CT + CE)) hT hL
+  have ht : 0 ≤ (T / (L : ℝ)) ^ ((1 : ℝ) / 9) := Real.rpow_nonneg (div_nonneg hT (Nat.cast_nonneg L)) _
   have h1 : DS * CS ≤ (DS + DE) * (CS + CT + CE) :=
     mul_le_mul (by linarith) (by linarith) hCS (by linarith)
   have h2 : DS * CT ≤ (DS + DE) * (CS + CT + CE) :=
@@ -195,13 +192,16 @@ private theorem nRatios_of_horizon {T CS CT CE DS DE : ℝ} (hCS : 0 ≤ CS) (hC
   have k1 := mul_le_mul_of_nonneg_right h1 ht
   have k2 := mul_le_mul_of_nonneg_right h2 ht
   have k3 := mul_le_mul_of_nonneg_right h3 ht
-  have kX : (DS + DE) * (CS + CT + CE) * tau ^ ((1 : ℝ) / 9) ≤ 4⁻¹ := by linarith
+  have kX : (DS + DE) * (CS + CT + CE) * (T / (L : ℝ)) ^ ((1 : ℝ) / 9) ≤ 4⁻¹ := by linarith
   refine ⟨?_, ?_, ?_⟩
-  · calc DS * (CS * tau ^ ((1 : ℝ) / 9)) = DS * CS * tau ^ ((1 : ℝ) / 9) := by ring
+  · calc DS * (CS * (T / (L : ℝ)) ^ ((1 : ℝ) / 9))
+        = DS * CS * (T / (L : ℝ)) ^ ((1 : ℝ) / 9) := by ring
       _ ≤ 2⁻¹ := by linarith
-  · calc DS * (2 * CT * tau ^ ((1 : ℝ) / 9)) = 2 * (DS * CT * tau ^ ((1 : ℝ) / 9)) := by ring
+  · calc DS * (2 * CT * (T / (L : ℝ)) ^ ((1 : ℝ) / 9))
+        = 2 * (DS * CT * (T / (L : ℝ)) ^ ((1 : ℝ) / 9)) := by ring
       _ ≤ 2⁻¹ := by linarith
-  · calc DE * (CE * tau ^ ((1 : ℝ) / 9)) = DE * CE * tau ^ ((1 : ℝ) / 9) := by ring
+  · calc DE * (CE * (T / (L : ℝ)) ^ ((1 : ℝ) / 9))
+        = DE * CE * (T / (L : ℝ)) ^ ((1 : ℝ) / 9) := by ring
       _ ≤ 2⁻¹ := by linarith
 
 /-- The `epsilon`-thresholds of the summation, for given log powers: below the
@@ -260,7 +260,7 @@ private theorem residualPiece_of_classRate {d : ℕ} (p : Proposition325Paramete
     (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
     (beta : ℝ) (ell : ℕ) (positive : 1 ≤ ell) (bounded : ell ≤ p.L) (Gamma : ℕ)
     (hGamma : 1 ≤ Gamma) (pGamma : p.Gamma = Gamma) (hdim : 1 ≤ p.scaleDimension)
-    (C K D J : ℝ) (hC : 0 ≤ C) (hD : 0 ≤ D)
+    (width : ℝ) (hwidth : 0 ≤ width) (C K D J : ℝ) (hC : 0 ≤ C) (hD : 0 ≤ D)
     (rate : ∀ errorClass : ExactDefinition320TError
         (p.tParameters ⟨ell, Finset.mem_Icc.mpr ⟨positive, bounded⟩⟩),
       ∃ good : ℕ, 1 ≤ good ∧
@@ -268,7 +268,7 @@ private theorem residualPiece_of_classRate {d : ℕ} (p : Proposition325Paramete
         Kinetic.bolNorm (Boltzmann.layerBeta p.L beta ell)
             (coveredErrorClassMass errorClass p.epsilon p.tau
               (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-          ENNReal.ofReal (coveredClassRate d C K p.epsilon (p.tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d C K p.epsilon width
             ((Quotient.out errorClass).1.data.incidence.atomCount - 1)
             (coveredMoleculeRho (Quotient.out errorClass).1) good))
     (count : ∀ n r : ℕ, Finite (CoveredErrorClassFiber
@@ -276,7 +276,7 @@ private theorem residualPiece_of_classRate {d : ℕ} (p : Proposition325Paramete
       (Nat.card (CoveredErrorClassFiber
         (p.tParameters ⟨ell, Finset.mem_Icc.mpr ⟨positive, bounded⟩⟩) n r) : ℝ) ≤
         D ^ n * |Real.log p.epsilon| ^ (J * (1 + (r : ℝ))))
-    (small : D * (C * (p.tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (small : D * (C * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
     (hexp : p.epsilon ≤ Real.exp (-1))
     (ratio : |Real.log p.epsilon| ^ (J + K) *
       p.epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ))) ≤ 2⁻¹)
@@ -291,7 +291,7 @@ private theorem residualPiece_of_classRate {d : ℕ} (p : Proposition325Paramete
   have sumE := errorClassSum_le (p.tParameters ⟨ell, Finset.mem_Icc.mpr ⟨positive, bounded⟩⟩)
     Gamma hGamma (Boltzmann.layerBeta p.L beta ell) p.epsilon p.tau
     (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1
-    C K D J hC hD he he1 rate count small ratio
+    width hwidth C K D J hC hD he he1 rate count small ratio
   apply coveredResidualPieceBound_of_le
   have hB := exactTAtomBound_add_one_le p hdim ell positive bounded hlam
   rw [pGamma] at hB
@@ -342,7 +342,7 @@ private theorem subleadingPiece_of_classRates {d : ℕ} (p : Proposition325Param
     (two : ∀ ell, 1 ≤ ell → ell ≤ p.L → 2 ≤ p.Lambda ell)
     (f0 : OneParticleProbabilityDensity d) (finite : ∀ phase, f0 phase ≠ ⊤)
     (beta : ℝ) (ell : ℕ) (positive : 1 ≤ ell) (bounded : ell ≤ p.L) (Gamma : ℕ)
-    (hGamma : 1 ≤ Gamma) (hdim : 1 ≤ p.scaleDimension)
+    (hGamma : 1 ≤ Gamma) (hdim : 1 ≤ p.scaleDimension) (width : ℝ) (hwidth : 0 ≤ width)
     (CS KS CT KT D J : ℝ) (hCS : 0 ≤ CS) (hCT : 0 ≤ CT) (hD : 0 ≤ D)
     (rateS : ∀ (cls : Definition511T ⟨p.Lambda ell, p.Gamma⟩ ell)
       (supported : (Quotient.out cls).1.data.IsFull ∧
@@ -354,7 +354,7 @@ private theorem subleadingPiece_of_classRates {d : ℕ} (p : Proposition325Param
             (coveredSubleadingClassMass ⟨p.Lambda ell, p.Gamma⟩ ell cls supported hasAtom
               p.epsilon p.tau
               (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-          ENNReal.ofReal (coveredClassRate d CS KS p.epsilon (p.tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d CS KS p.epsilon width
             (Quotient.out cls).1.data.incidence.atomCount
             (coveredMoleculeRho (Quotient.out cls).1) good))
     (rateT : ∀ (cls : Definition511T ⟨p.Lambda ell, p.Gamma⟩ ell)
@@ -367,13 +367,13 @@ private theorem subleadingPiece_of_classRates {d : ℕ} (p : Proposition325Param
             (coveredSubleadingClassMass ⟨p.Lambda ell, p.Gamma⟩ ell cls supported hasAtom
               p.epsilon p.tau
               (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-          ENNReal.ofReal (coveredClassRate d CT KT p.epsilon (p.tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d CT KT p.epsilon width
             (Quotient.out cls).1.data.incidence.atomCount 0 0))
     (count : ∀ n r : ℕ, Finite (CoveredSubleadingClassFiber ⟨p.Lambda ell, p.Gamma⟩ ell n r) ∧
       (Nat.card (CoveredSubleadingClassFiber ⟨p.Lambda ell, p.Gamma⟩ ell n r) : ℝ) ≤
         D ^ n * |Real.log p.epsilon| ^ (J * (1 + (r : ℝ))))
-    (smallS : D * (CS * (p.tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
-    (smallT : D * (2 * CT * (p.tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (smallS : D * (CS * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (smallT : D * (2 * CT * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
     (ratio : |Real.log p.epsilon| ^ (J + KS) *
       p.epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ))) ≤ 2⁻¹)
     (finS : |Real.log p.epsilon| ^ (J + KS) *
@@ -386,7 +386,7 @@ private theorem subleadingPiece_of_classRates {d : ℕ} (p : Proposition325Param
   have sumS := subleadingClassSum_le (d := d) ⟨p.Lambda ell, p.Gamma⟩ ell Gamma hGamma
     (Boltzmann.layerBeta p.L beta ell) p.epsilon p.tau
     (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1
-    CS KS CT KT D J hCS hCT hD he he1 rateS rateT count smallS smallT ratio
+    width hwidth CS KS CT KT D J hCS hCT hD he he1 rateS rateT count smallS smallT ratio
   apply (coveredSubleadingPieceBound_iff p hd two f0 finite beta ell positive bounded).mpr
   refine sumS.trans ?_
   have hP : 0 ≤ p.epsilon ^ paperThetaZero d := Real.rpow_nonneg he.le _
@@ -513,11 +513,14 @@ theorem coveredP61ContextualPieceRates_of_classRates
     have h3 : ((⌈T * (4 * (DS + DE) * (CS + CT + CE)) ^ 9⌉₊ : ℕ) : ℝ) + 1 ≤ (L.1 : ℝ) := by
       exact_mod_cast hnum1.trans L.2
     linarith
-  obtain ⟨nS, nT, nE⟩ := nRatios_of_horizon hCS.le hCT.le hCE.le hDS.le hDE.le hL1num
-    (p.tau.2 : (0 : ℝ) < (p.tau.1 : ℝ)) horizon
+  have hT : 0 ≤ T :=
+    le_trans (mul_nonneg (Nat.cast_nonneg L.1) (p.tau.2 : (0 : ℝ) < (p.tau.1 : ℝ)).le) horizon
+  have hwidth : 0 ≤ T / (L.1 : ℝ) := div_nonneg hT (Nat.cast_nonneg L.1)
+  obtain ⟨nS, nT, nE⟩ := nRatios_of_layers hCS.le hCT.le hCE.le hDS.le hDE.le hT hL1num
   refine ⟨?_, ?_⟩
   · exact residualPiece_of_classRate p hd two f0 finite beta ell positive bounded Gamma hGamma
-      pGamma hdim CE (KE ⟨L.1, hLE1.trans L.2⟩) DE (JE ⟨L.1, hME1.trans L.2⟩) hCE.le hDE.le
+      pGamma hdim (T / (L.1 : ℝ)) hwidth CE (KE ⟨L.1, hLE1.trans L.2⟩) DE
+      (JE ⟨L.1, hME1.trans L.2⟩) hCE.le hDE.le
       (rateE ⟨L.1, hLE1.trans L.2⟩ p compat pL pGamma
         (small.trans ((min_le_right _ _).trans ((min_le_right _ _).trans (min_le_left _ _))))
         horizon two f0 finite q regular solution standing ell positive bounded before)
@@ -526,7 +529,7 @@ theorem coveredP61ContextualPieceRates_of_classRates
           ((min_le_right _ _).trans (min_le_right _ _))))) ell positive bounded)
       nE hexp ratioE (by rw [hlayer]; exact finE)
   · exact subleadingPiece_of_classRates p hd two f0 finite beta ell positive bounded Gamma hGamma
-      hdim CS (KS ⟨L.1, hLS1.trans L.2⟩) CT (KT ⟨L.1, hLT1.trans L.2⟩) DS
+      hdim (T / (L.1 : ℝ)) hwidth CS (KS ⟨L.1, hLS1.trans L.2⟩) CT (KT ⟨L.1, hLT1.trans L.2⟩) DS
       (JS ⟨L.1, hMS1.trans L.2⟩) hCS.le hCT.le hDS.le
       (rateS ⟨L.1, hLS1.trans L.2⟩ p compat pL pGamma
         (small.trans ((min_le_right _ _).trans ((min_le_left _ _).trans (min_le_left _ _))))

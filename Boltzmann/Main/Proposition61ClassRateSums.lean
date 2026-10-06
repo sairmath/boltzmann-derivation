@@ -26,8 +26,10 @@ heads of `Boltzmann.Main.Proposition61ClassRateHeads`:
 
 Both integer good-count forms give `g ≥ 9/20 + rho/(20 Gamma)`, so the sum over
 `rho` is geometric with ratio `|log eps|^{J+K} eps^{upsilon/(20 Gamma)}`; the sum
-over `n` is geometric with ratio `D C tau^{1/9}`. The hypotheses on these two
-ratios are explicit; the final comparison with `2 eps^{theta_ell} / 5` is made in
+over `n` is geometric with ratio `D C width^{1/9}`, where `width` is the layer
+width of the rates (the heads use `Delta = T / L`; the masses keep the actual
+`tau`). The hypotheses on these two ratios are explicit; the final comparison
+with `2 eps^{theta_ell} / 5` is made in
 `Boltzmann.Main.Proposition61PieceRatesOfClassRates`.
 
 No per-class bound, count or piece-rate is assumed beyond the displayed
@@ -192,32 +194,32 @@ theorem tsum_prod_mul_pow_le {P Y : ℝ≥0∞} (W : ℕ → ℝ≥0∞) (hY : Y
 
 /-! ## The per-key rates -/
 
-/-- The per-key bound `|log eps|^{K(1+r)} (C tau^{1/9})^n eps^{9 upsilon/20}
+/-- The per-key bound `|log eps|^{K(1+r)} (C width^{1/9})^n eps^{9 upsilon/20}
 (eps^{upsilon/(20 Gamma)})^r` of a class with `n` atoms and `rho = r`. -/
-def coveredKeyRate (d Gamma : ℕ) (C K epsilon tau : ℝ) (n r : ℕ) : ℝ :=
-  |Real.log epsilon| ^ (K * (1 + (r : ℝ))) * (C * tau ^ ((1 : ℝ) / 9)) ^ n *
+def coveredKeyRate (d Gamma : ℕ) (C K epsilon width : ℝ) (n r : ℕ) : ℝ :=
+  |Real.log epsilon| ^ (K * (1 + (r : ℝ))) * (C * width ^ ((1 : ℝ) / 9)) ^ n *
     (epsilon ^ (9 * initialLinkUpsilon d / 20) *
       (epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ)))) ^ r)
 
 /-- The per-class rate with an admissible integer good count is at most the
 per-key rate. -/
-theorem coveredClassRate_le_keyRate {d Gamma good r n : ℕ} {C K epsilon tau : ℝ}
-    (hC : 0 ≤ C) (htau : 0 ≤ tau) (he : 0 < epsilon) (he1 : epsilon ≤ 1)
+theorem coveredClassRate_le_keyRate {d Gamma good r n : ℕ} {C K epsilon width : ℝ}
+    (hC : 0 ≤ C) (hwidth : 0 ≤ width) (he : 0 < epsilon) (he1 : epsilon ≤ 1)
     (hGamma : 1 ≤ Gamma) (hgood : 9 * Gamma + r ≤ 20 * Gamma * good) :
-    coveredClassRate d C K epsilon tau n r good ≤ coveredKeyRate d Gamma C K epsilon tau n r := by
+    coveredClassRate d C K epsilon width n r good ≤ coveredKeyRate d Gamma C K epsilon width n r := by
   unfold coveredClassRate coveredKeyRate
   apply mul_le_mul_of_nonneg_left
     (rpow_good_le he he1 (initialLinkUpsilon_pos d).le hGamma hgood)
   exact mul_nonneg (Real.rpow_nonneg (abs_nonneg _) _)
-    (pow_nonneg (mul_nonneg hC (Real.rpow_nonneg htau _)) _)
+    (pow_nonneg (mul_nonneg hC (Real.rpow_nonneg hwidth _)) _)
 
 /-- Count times per-key rate, as a product of a constant, an `n`-power and an
 `r`-power. -/
-theorem count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon tau : ℝ} (m n r : ℕ)
+theorem count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon width : ℝ} (m n r : ℕ)
     (hlam : 0 < |Real.log epsilon|) :
-    D ^ m * |Real.log epsilon| ^ (J * (1 + (r : ℝ))) * coveredKeyRate d Gamma C K epsilon tau n r =
+    D ^ m * |Real.log epsilon| ^ (J * (1 + (r : ℝ))) * coveredKeyRate d Gamma C K epsilon width n r =
       (epsilon ^ (9 * initialLinkUpsilon d / 20) * |Real.log epsilon| ^ (J + K)) *
-        (D ^ m * (C * tau ^ ((1 : ℝ) / 9)) ^ n) *
+        (D ^ m * (C * width ^ ((1 : ℝ) / 9)) ^ n) *
         (|Real.log epsilon| ^ (J + K) *
           epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ)))) ^ r := by
   unfold coveredKeyRate
@@ -225,19 +227,19 @@ theorem count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon tau : ℝ} (m n r : �
   ring
 
 /-- The `ENNReal` form of `count_mul_keyRate`. -/
-theorem ofReal_count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon tau : ℝ} (m n r : ℕ)
-    (hD : 0 ≤ D) (hC : 0 ≤ C) (htau : 0 ≤ tau) (he : 0 < epsilon)
+theorem ofReal_count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon width : ℝ} (m n r : ℕ)
+    (hD : 0 ≤ D) (hC : 0 ≤ C) (hwidth : 0 ≤ width) (he : 0 < epsilon)
     (hlam : 0 < |Real.log epsilon|) :
     ENNReal.ofReal (D ^ m * |Real.log epsilon| ^ (J * (1 + (r : ℝ)))) *
-        ENNReal.ofReal (coveredKeyRate d Gamma C K epsilon tau n r) =
+        ENNReal.ofReal (coveredKeyRate d Gamma C K epsilon width n r) =
       ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) * |Real.log epsilon| ^ (J + K)) *
-        ENNReal.ofReal (D ^ m * (C * tau ^ ((1 : ℝ) / 9)) ^ n) *
+        ENNReal.ofReal (D ^ m * (C * width ^ ((1 : ℝ) / 9)) ^ n) *
         ENNReal.ofReal (|Real.log epsilon| ^ (J + K) *
           epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ)))) ^ r := by
   have hP : 0 ≤ epsilon ^ (9 * initialLinkUpsilon d / 20) * |Real.log epsilon| ^ (J + K) :=
     mul_nonneg (Real.rpow_nonneg he.le _) (Real.rpow_nonneg (abs_nonneg _) _)
-  have hW : 0 ≤ D ^ m * (C * tau ^ ((1 : ℝ) / 9)) ^ n :=
-    mul_nonneg (pow_nonneg hD m) (pow_nonneg (mul_nonneg hC (Real.rpow_nonneg htau _)) n)
+  have hW : 0 ≤ D ^ m * (C * width ^ ((1 : ℝ) / 9)) ^ n :=
+    mul_nonneg (pow_nonneg hD m) (pow_nonneg (mul_nonneg hC (Real.rpow_nonneg hwidth _)) n)
   have hY : 0 ≤ |Real.log epsilon| ^ (J + K) *
       epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ))) :=
     mul_nonneg (Real.rpow_nonneg (abs_nonneg _) _) (Real.rpow_nonneg he.le _)
@@ -246,24 +248,24 @@ theorem ofReal_count_mul_keyRate {d Gamma : ℕ} {D J C K epsilon tau : ℝ} (m 
     ENNReal.ofReal_pow hY]
 
 /-- The `rho = 0` tree-tail rate, for `n ≥ N`, is at most
-`|log eps|^K (2 C tau^{1/9})^n (1/2)^N`. -/
-theorem treeTailRate_le {d : ℕ} {C K epsilon tau : ℝ} (hC : 0 ≤ C) (htau : 0 ≤ tau)
+`|log eps|^K (2 C width^{1/9})^n (1/2)^N`. -/
+theorem treeTailRate_le {d : ℕ} {C K epsilon width : ℝ} (hC : 0 ≤ C) (hwidth : 0 ≤ width)
     {n N : ℕ} (hnN : N ≤ n) :
-    coveredClassRate d C K epsilon tau n 0 0 ≤
-      |Real.log epsilon| ^ K * (2 * C * tau ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ N := by
+    coveredClassRate d C K epsilon width n 0 0 ≤
+      |Real.log epsilon| ^ K * (2 * C * width ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ N := by
   unfold coveredClassRate
   simp only [Nat.cast_zero, add_zero, mul_one, mul_zero, Real.rpow_zero]
-  have split : (C * tau ^ ((1 : ℝ) / 9)) ^ n =
-      (2 * C * tau ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ n := by
+  have split : (C * width ^ ((1 : ℝ) / 9)) ^ n =
+      (2 * C * width ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ n := by
     rw [← mul_pow]
     congr 1
     ring
   rw [split]
-  calc |Real.log epsilon| ^ K * ((2 * C * tau ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ n)
-      ≤ |Real.log epsilon| ^ K * ((2 * C * tau ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ N) := by
+  calc |Real.log epsilon| ^ K * ((2 * C * width ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ n)
+      ≤ |Real.log epsilon| ^ K * ((2 * C * width ^ ((1 : ℝ) / 9)) ^ n * (2⁻¹ : ℝ) ^ N) := by
         apply mul_le_mul_of_nonneg_left _ (Real.rpow_nonneg (abs_nonneg _) _)
         apply mul_le_mul_of_nonneg_left (pow_le_pow_of_le_one (by norm_num) (by norm_num) hnN)
-        exact pow_nonneg (mul_nonneg (mul_nonneg (by norm_num) hC) (Real.rpow_nonneg htau _)) n
+        exact pow_nonneg (mul_nonneg (mul_nonneg (by norm_num) hC) (Real.rpow_nonneg hwidth _)) n
     _ = _ := by ring
 
 /-! ## The literal summand of the sub-leading piece -/
@@ -337,6 +339,7 @@ The tree tail uses `|M|_p = |M| + 1` at `rho = 0`
 (`section14_tree_particle_count`). -/
 theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (ell Gamma : ℕ)
     (hGamma : 1 ≤ Gamma) (beta epsilon : ℝ) (tau : PositiveLayerWidth) (g : PhasePoint d → ℝ)
+    (width : ℝ) (hwidth : 0 ≤ width)
     (CS KS CT KT D J : ℝ) (hCS : 0 ≤ CS) (hCT : 0 ≤ CT) (hD : 0 ≤ D)
     (he : 0 < epsilon) (he1 : epsilon < 1)
     (rateS : ∀ (cls : Definition511T parameters ell)
@@ -347,7 +350,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
       ∃ good : ℕ, 1 ≤ good ∧ coveredMoleculeRho (Quotient.out cls).1 ≤ 10 * Gamma * good ∧
         Kinetic.bolNorm beta
             (coveredSubleadingClassMass parameters ell cls supported hasAtom epsilon tau g) ≤
-          ENNReal.ofReal (coveredClassRate d CS KS epsilon (tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d CS KS epsilon width
             (Quotient.out cls).1.data.incidence.atomCount
             (coveredMoleculeRho (Quotient.out cls).1) good))
     (rateT : ∀ (cls : Definition511T parameters ell)
@@ -358,13 +361,13 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
       parameters.Lambda ≤ (Quotient.out cls).1.data.incidence.lineCount →
         Kinetic.bolNorm beta
             (coveredSubleadingClassMass parameters ell cls supported hasAtom epsilon tau g) ≤
-          ENNReal.ofReal (coveredClassRate d CT KT epsilon (tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d CT KT epsilon width
             (Quotient.out cls).1.data.incidence.atomCount 0 0))
     (count : ∀ n r : ℕ, Finite (CoveredSubleadingClassFiber parameters ell n r) ∧
       (Nat.card (CoveredSubleadingClassFiber parameters ell n r) : ℝ) ≤
         D ^ n * |Real.log epsilon| ^ (J * (1 + (r : ℝ))))
-    (smallS : D * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
-    (smallT : D * (2 * CT * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (smallS : D * (CS * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (smallT : D * (2 * CT * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
     (ratio : |Real.log epsilon| ^ (J + KS) *
       epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ))) ≤ 2⁻¹) :
     Kinetic.bolNorm beta (fun phase => ∑' cls : Definition511T parameters ell,
@@ -374,7 +377,6 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
         ENNReal.ofReal (2 * (|Real.log epsilon| ^ (J + KT) *
           (2⁻¹ : ℝ) ^ (parameters.Lambda - 1))) := by
   have hlam : 0 < |Real.log epsilon| := abs_pos.mpr (Real.log_neg he he1).ne
-  have htau : (0 : ℝ) ≤ (tau.1 : ℝ) := tau.1.2
   let SPred : Definition511T parameters ell → Prop := fun cls =>
     ((Quotient.out cls).1.data.IsFull ∧ (Quotient.out cls).1.data.incidence.linkCount = 0) ∧
       0 < coveredMoleculeRho (Quotient.out cls).1
@@ -387,9 +389,9 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
   let keyT : Definition511T parameters ell → ℕ := fun cls =>
     (Quotient.out cls).1.data.incidence.atomCount
   let FS : ℕ × ℕ → ℝ≥0∞ := fun k =>
-    ENNReal.ofReal (coveredKeyRate d Gamma CS KS epsilon (tau.1 : ℝ) k.1 k.2)
+    ENNReal.ofReal (coveredKeyRate d Gamma CS KS epsilon width k.1 k.2)
   let FT : ℕ → ℝ≥0∞ := fun n =>
-    ENNReal.ofReal (|Real.log epsilon| ^ KT * (2 * CT * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ n *
+    ENNReal.ofReal (|Real.log epsilon| ^ KT * (2 * CT * width ^ ((1 : ℝ) / 9)) ^ n *
       (2⁻¹ : ℝ) ^ (parameters.Lambda - 1))
   let fS : Definition511T parameters ell → ℝ≥0∞ := fun cls =>
     if SPred cls then FS (keyS cls) else 0
@@ -443,21 +445,21 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
         omega
       calc Kinetic.bolNorm beta
             (coveredSubleadingClassMass parameters ell cls hsup hatom epsilon tau g)
-          ≤ ENNReal.ofReal (coveredClassRate d CT KT epsilon (tau.1 : ℝ)
+          ≤ ENNReal.ofReal (coveredClassRate d CT KT epsilon width
               (Quotient.out cls).1.data.incidence.atomCount 0 0) :=
             rateT cls hsup hatom hr hline
-        _ ≤ FT (keyT cls) := ENNReal.ofReal_le_ofReal (treeTailRate_le hCT htau hnN)
+        _ ≤ FT (keyT cls) := ENNReal.ofReal_le_ofReal (treeTailRate_le hCT hwidth hnN)
         _ = fT cls := (if_pos hT).symm
         _ ≤ fS cls + fT cls := le_add_self
     · have hS : SPred cls := ⟨hsup, hr⟩
       obtain ⟨good, hgood, hrg, hbound⟩ := rateS cls hsup hatom hr
       calc Kinetic.bolNorm beta
             (coveredSubleadingClassMass parameters ell cls hsup hatom epsilon tau g)
-          ≤ ENNReal.ofReal (coveredClassRate d CS KS epsilon (tau.1 : ℝ)
+          ≤ ENNReal.ofReal (coveredClassRate d CS KS epsilon width
               (Quotient.out cls).1.data.incidence.atomCount
               (coveredMoleculeRho (Quotient.out cls).1) good) := hbound
         _ ≤ FS (keyS cls) := ENNReal.ofReal_le_ofReal
-            (coveredClassRate_le_keyRate hCS htau he he1.le hGamma
+            (coveredClassRate_le_keyRate hCS hwidth he he1.le hGamma
               (nine_add_le_of_subleading hgood hrg))
         _ = fS cls := (if_pos hS).symm
         _ ≤ fS cls + fT cls := le_self_add
@@ -500,8 +502,8 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
         hcard
   have hP : 0 ≤ epsilon ^ (9 * initialLinkUpsilon d / 20) * |Real.log epsilon| ^ (J + KS) :=
     mul_nonneg (Real.rpow_nonneg he.le _) (Real.rpow_nonneg (abs_nonneg _) _)
-  have hXS : 0 ≤ D * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) :=
-    mul_nonneg hD (mul_nonneg hCS (Real.rpow_nonneg htau _))
+  have hXS : 0 ≤ D * (CS * width ^ ((1 : ℝ) / 9)) :=
+    mul_nonneg hD (mul_nonneg hCS (Real.rpow_nonneg hwidth _))
   have sumS : ∑' k : ℕ × ℕ,
       ENNReal.ofReal (D ^ k.1 * |Real.log epsilon| ^ (J * (1 + (k.2 : ℝ)))) * FS k ≤
       ENNReal.ofReal (4 * (epsilon ^ (9 * initialLinkUpsilon d / 20) *
@@ -510,23 +512,23 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
           ENNReal.ofReal (D ^ k.1 * |Real.log epsilon| ^ (J * (1 + (k.2 : ℝ)))) * FS k
         = ∑' k : ℕ × ℕ, ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + KS)) *
-            ENNReal.ofReal (D ^ k.1 * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ k.1) *
+            ENNReal.ofReal (D ^ k.1 * (CS * width ^ ((1 : ℝ) / 9)) ^ k.1) *
             ENNReal.ofReal (|Real.log epsilon| ^ (J + KS) *
               epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ)))) ^ k.2 := by
           congr 1
           funext k
-          exact ofReal_count_mul_keyRate k.1 k.1 k.2 hD hCS htau he hlam
+          exact ofReal_count_mul_keyRate k.1 k.1 k.2 hD hCS hwidth he hlam
       _ ≤ ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + KS)) *
-            (∑' n : ℕ, ENNReal.ofReal (D ^ n * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ n)) * 2 :=
+            (∑' n : ℕ, ENNReal.ofReal (D ^ n * (CS * width ^ ((1 : ℝ) / 9)) ^ n)) * 2 :=
           tsum_prod_mul_pow_le
-            (fun n => ENNReal.ofReal (D ^ n * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ n))
+            (fun n => ENNReal.ofReal (D ^ n * (CS * width ^ ((1 : ℝ) / 9)) ^ n))
             (ofReal_le_inv_two ratio)
       _ ≤ ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + KS)) * 2 * 2 := by
           gcongr
-          calc ∑' n : ℕ, ENNReal.ofReal (D ^ n * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ n)
-              = ∑' n : ℕ, ENNReal.ofReal (D * (CS * (tau.1 : ℝ) ^ ((1 : ℝ) / 9))) ^ n := by
+          calc ∑' n : ℕ, ENNReal.ofReal (D ^ n * (CS * width ^ ((1 : ℝ) / 9)) ^ n)
+              = ∑' n : ℕ, ENNReal.ofReal (D * (CS * width ^ ((1 : ℝ) / 9))) ^ n := by
                 congr 1
                 funext n
                 rw [← mul_pow, ENNReal.ofReal_pow hXS]
@@ -537,8 +539,8 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
           ring
   have hPT : 0 ≤ |Real.log epsilon| ^ (J + KT) * (2⁻¹ : ℝ) ^ (parameters.Lambda - 1) :=
     mul_nonneg (Real.rpow_nonneg (abs_nonneg _) _) (pow_nonneg (by norm_num) _)
-  have hXT : 0 ≤ D * (2 * CT * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) :=
-    mul_nonneg hD (mul_nonneg (mul_nonneg (by norm_num) hCT) (Real.rpow_nonneg htau _))
+  have hXT : 0 ≤ D * (2 * CT * width ^ ((1 : ℝ) / 9)) :=
+    mul_nonneg hD (mul_nonneg (mul_nonneg (by norm_num) hCT) (Real.rpow_nonneg hwidth _))
   have sumT : ∑' n : ℕ,
       ENNReal.ofReal (D ^ n * |Real.log epsilon| ^ (J * (1 + ((0 : ℕ) : ℝ)))) * FT n ≤
       ENNReal.ofReal (2 * (|Real.log epsilon| ^ (J + KT) *
@@ -547,7 +549,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
           ENNReal.ofReal (D ^ n * |Real.log epsilon| ^ (J * (1 + ((0 : ℕ) : ℝ)))) * FT n
         = ∑' n : ℕ, ENNReal.ofReal (|Real.log epsilon| ^ (J + KT) *
               (2⁻¹ : ℝ) ^ (parameters.Lambda - 1)) *
-            ENNReal.ofReal (D * (2 * CT * (tau.1 : ℝ) ^ ((1 : ℝ) / 9))) ^ n := by
+            ENNReal.ofReal (D * (2 * CT * width ^ ((1 : ℝ) / 9))) ^ n := by
           congr 1
           funext n
           rw [← ENNReal.ofReal_mul
@@ -557,7 +559,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
           rw [Nat.cast_zero, add_zero, mul_one, Real.rpow_add hlam]
           ring
       _ = ENNReal.ofReal (|Real.log epsilon| ^ (J + KT) * (2⁻¹ : ℝ) ^ (parameters.Lambda - 1)) *
-            ∑' n : ℕ, ENNReal.ofReal (D * (2 * CT * (tau.1 : ℝ) ^ ((1 : ℝ) / 9))) ^ n :=
+            ∑' n : ℕ, ENNReal.ofReal (D * (2 * CT * width ^ ((1 : ℝ) / 9))) ^ n :=
           ENNReal.tsum_mul_left
       _ ≤ ENNReal.ofReal (|Real.log epsilon| ^ (J + KT) *
             (2⁻¹ : ℝ) ^ (parameters.Lambda - 1)) * 2 := by
@@ -582,18 +584,19 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
 class sum is at most `(1 + 2D) 2 eps^{9 upsilon/20} |log eps|^{J+K}`. -/
 theorem errorClassSum_le {d : ℕ} (earlier : MoleculeData.Definition320TParameters) (Gamma : ℕ)
     (hGamma : 1 ≤ Gamma) (beta epsilon : ℝ) (tau : PositiveLayerWidth) (g : PhasePoint d → ℝ)
+    (width : ℝ) (hwidth : 0 ≤ width)
     (C K D J : ℝ) (hC : 0 ≤ C) (hD : 0 ≤ D) (he : 0 < epsilon) (he1 : epsilon < 1)
     (rate : ∀ errorClass : ExactDefinition320TError earlier,
       ∃ good : ℕ, 1 ≤ good ∧
         coveredMoleculeRho (Quotient.out errorClass).1 ≤ 10 * Gamma * good + 1 ∧
         Kinetic.bolNorm beta (coveredErrorClassMass errorClass epsilon tau g) ≤
-          ENNReal.ofReal (coveredClassRate d C K epsilon (tau.1 : ℝ)
+          ENNReal.ofReal (coveredClassRate d C K epsilon width
             ((Quotient.out errorClass).1.data.incidence.atomCount - 1)
             (coveredMoleculeRho (Quotient.out errorClass).1) good))
     (count : ∀ n r : ℕ, Finite (CoveredErrorClassFiber earlier n r) ∧
       (Nat.card (CoveredErrorClassFiber earlier n r) : ℝ) ≤
         D ^ n * |Real.log epsilon| ^ (J * (1 + (r : ℝ))))
-    (small : D * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
+    (small : D * (C * width ^ ((1 : ℝ) / 9)) ≤ 2⁻¹)
     (ratio : |Real.log epsilon| ^ (J + K) *
       epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ))) ≤ 2⁻¹) :
     Kinetic.bolNorm beta (fun phase => ∑' errorClass : ExactDefinition320TError earlier,
@@ -601,12 +604,11 @@ theorem errorClassSum_le {d : ℕ} (earlier : MoleculeData.Definition320TParamet
       ENNReal.ofReal ((1 + 2 * D) * (2 * (epsilon ^ (9 * initialLinkUpsilon d / 20) *
         |Real.log epsilon| ^ (J + K)))) := by
   have hlam : 0 < |Real.log epsilon| := abs_pos.mpr (Real.log_neg he he1).ne
-  have htau : (0 : ℝ) ≤ (tau.1 : ℝ) := tau.1.2
   let key : ExactDefinition320TError earlier → ℕ × ℕ := fun errorClass =>
     ((Quotient.out errorClass).1.data.incidence.atomCount,
       coveredMoleculeRho (Quotient.out errorClass).1)
   let F : ℕ × ℕ → ℝ≥0∞ := fun k =>
-    ENNReal.ofReal (coveredKeyRate d Gamma C K epsilon (tau.1 : ℝ) (k.1 - 1) k.2)
+    ENNReal.ofReal (coveredKeyRate d Gamma C K epsilon width (k.1 - 1) k.2)
   have group : ∑' errorClass : ExactDefinition320TError earlier,
       Kinetic.bolNorm beta (coveredErrorClassMass errorClass epsilon tau g) ≤
       ∑' k : ℕ × ℕ, ENNReal.ofReal (D ^ k.1 * |Real.log epsilon| ^ (J * (1 + (k.2 : ℝ)))) * F k := by
@@ -616,7 +618,7 @@ theorem errorClassSum_le {d : ℕ} (earlier : MoleculeData.Definition320TParamet
     · intro errorClass _
       obtain ⟨good, hgood, hrg, hbound⟩ := rate errorClass
       exact hbound.trans (ENNReal.ofReal_le_ofReal
-        (coveredClassRate_le_keyRate hC htau he he1.le hGamma
+        (coveredClassRate_le_keyRate hC hwidth he he1.le hGamma
           (nine_add_le_of_error hGamma hgood hrg)))
     · intro k
       obtain ⟨hfin, hcard⟩ := count k.1 k.2
@@ -632,15 +634,15 @@ theorem errorClassSum_le {d : ℕ} (earlier : MoleculeData.Definition320TParamet
         hcard
   have hP : 0 ≤ epsilon ^ (9 * initialLinkUpsilon d / 20) * |Real.log epsilon| ^ (J + K) :=
     mul_nonneg (Real.rpow_nonneg he.le _) (Real.rpow_nonneg (abs_nonneg _) _)
-  have hX : 0 ≤ D * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) :=
-    mul_nonneg hD (mul_nonneg hC (Real.rpow_nonneg htau _))
-  have sumN : ∑' n : ℕ, ENNReal.ofReal (D ^ n * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (n - 1)) ≤
+  have hX : 0 ≤ D * (C * width ^ ((1 : ℝ) / 9)) :=
+    mul_nonneg hD (mul_nonneg hC (Real.rpow_nonneg hwidth _))
+  have sumN : ∑' n : ℕ, ENNReal.ofReal (D ^ n * (C * width ^ ((1 : ℝ) / 9)) ^ (n - 1)) ≤
       ENNReal.ofReal (1 + 2 * D) := by
     rw [tsum_eq_zero_add' ENNReal.summable]
-    calc ENNReal.ofReal (D ^ 0 * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (0 - 1)) +
-          ∑' m : ℕ, ENNReal.ofReal (D ^ (m + 1) * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (m + 1 - 1))
+    calc ENNReal.ofReal (D ^ 0 * (C * width ^ ((1 : ℝ) / 9)) ^ (0 - 1)) +
+          ∑' m : ℕ, ENNReal.ofReal (D ^ (m + 1) * (C * width ^ ((1 : ℝ) / 9)) ^ (m + 1 - 1))
         = 1 + ENNReal.ofReal D *
-            ∑' m : ℕ, ENNReal.ofReal (D * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9))) ^ m := by
+            ∑' m : ℕ, ENNReal.ofReal (D * (C * width ^ ((1 : ℝ) / 9))) ^ m := by
           congr 1
           · simp
           · rw [← ENNReal.tsum_mul_left]
@@ -665,17 +667,17 @@ theorem errorClassSum_le {d : ℕ} (earlier : MoleculeData.Definition320TParamet
           ENNReal.ofReal (D ^ k.1 * |Real.log epsilon| ^ (J * (1 + (k.2 : ℝ)))) * F k := group
     _ = ∑' k : ℕ × ℕ, ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + K)) *
-            ENNReal.ofReal (D ^ k.1 * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (k.1 - 1)) *
+            ENNReal.ofReal (D ^ k.1 * (C * width ^ ((1 : ℝ) / 9)) ^ (k.1 - 1)) *
             ENNReal.ofReal (|Real.log epsilon| ^ (J + K) *
               epsilon ^ (initialLinkUpsilon d / (20 * (Gamma : ℝ)))) ^ k.2 := by
         congr 1
         funext k
-        exact ofReal_count_mul_keyRate k.1 (k.1 - 1) k.2 hD hC htau he hlam
+        exact ofReal_count_mul_keyRate k.1 (k.1 - 1) k.2 hD hC hwidth he hlam
     _ ≤ ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + K)) *
-            (∑' n : ℕ, ENNReal.ofReal (D ^ n * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (n - 1))) * 2 :=
+            (∑' n : ℕ, ENNReal.ofReal (D ^ n * (C * width ^ ((1 : ℝ) / 9)) ^ (n - 1))) * 2 :=
         tsum_prod_mul_pow_le
-          (fun n => ENNReal.ofReal (D ^ n * (C * (tau.1 : ℝ) ^ ((1 : ℝ) / 9)) ^ (n - 1)))
+          (fun n => ENNReal.ofReal (D ^ n * (C * width ^ ((1 : ℝ) / 9)) ^ (n - 1)))
           (ofReal_le_inv_two ratio)
     _ ≤ ENNReal.ofReal (epsilon ^ (9 * initialLinkUpsilon d / 20) *
               |Real.log epsilon| ^ (J + K)) * ENNReal.ofReal (1 + 2 * D) * 2 := by

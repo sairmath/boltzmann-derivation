@@ -29,8 +29,9 @@ chart, and the covered factor `g` at layer `ell - 1`.
   `errorOwnRootWholeQClassSum_eq_tsum_coveredErrorClassMass` is the definitional
   identity.
 * `coveredMoleculeRho`: Definition 3.13's `rho` of the whole atom set, as a
-  natural number. `coveredClassRate d C K eps tau n rho g` is the rate
-  `|log eps|^{K(1+rho)} (C tau^{1/9})^n eps^{upsilon g}`.
+  natural number. `coveredClassRate d C K eps width n rho g` is the rate
+  `|log eps|^{K(1+rho)} (C width^{1/9})^n eps^{upsilon g}`; the heads take the
+  fixed layer width `Delta = T / L`.
 * Three rate heads, each a Bol^{beta_ell} bound of one class mass as a function
   of the root phase (a supremum over every phase, not an a.e. bound):
   - `CoveredSubleadingClassRate`: `rho > 0` `T` classes, with an INTEGER good
@@ -62,6 +63,13 @@ strict induction hypothesis `ActualCoveredProposition61Before` at `ell`.
   head is stated in that form.
 * Counting: Definition 7.1's `rho` of a one-root class contains the root
   crossing `s_ell = 1`, so the count uses `|log eps|^{K(1+r)}`.
+* Fixed width: the rates use `Delta = T / L` in place of the actual layer width
+  `tau`. The horizon only bounds `tau` from above (`tau ≤ Delta`), while the
+  threshold `epsilon1 L` is chosen before `tau`; the time-clock estimate pays the
+  omitted atoms at a scale `≥ 1/width`, which is affordable at width `Delta` but
+  not for `tau ≪ |log eps|^{-C}`. As in the fixed-`Delta` payment of the
+  Section 9.2 closure, the per-class bound is therefore stated at width `Delta`;
+  the summation only needs `D C Delta^{1/9} ≤ 1/4`, which holds for `L` large.
 
 ## Nonclaims
 
@@ -152,10 +160,10 @@ theorem coveredMoleculeRho_eq_zero_iff (M : LabeledMolecule) :
   rw [← coveredMoleculeRho_cast M]
   exact_mod_cast Iff.rfl
 
-/-- The per-class rate `|log eps|^{K(1+rho)} (C tau^{1/9})^n eps^{upsilon g}`
+/-- The per-class rate `|log eps|^{K(1+rho)} (C width^{1/9})^n eps^{upsilon g}`
 with the integer good count `g`. -/
-def coveredClassRate (d : ℕ) (C K epsilon tau : ℝ) (n rho good : ℕ) : ℝ :=
-  |Real.log epsilon| ^ (K * (1 + (rho : ℝ))) * (C * tau ^ ((1 : ℝ) / 9)) ^ n *
+def coveredClassRate (d : ℕ) (C K epsilon width : ℝ) (n rho good : ℕ) : ℝ :=
+  |Real.log epsilon| ^ (K * (1 + (rho : ℝ))) * (C * width ^ ((1 : ℝ) / 9)) ^ n *
     epsilon ^ (initialLinkUpsilon d * (good : ℝ))
 
 /-! ## The per-class rate heads -/
@@ -165,8 +173,9 @@ hypotheses of `CoveredP61ContextualPieceRates`, every supported positive-atom
 class of `Definition511T ⟨Lambda_ell, Gamma⟩ ell` with `rho > 0` has an integer
 good count `g ≥ 1` with `rho ≤ 10 Gamma g` such that the Bol^{beta_ell} norm of
 its own-root mass, as a function of the root phase, is at most
-`|log eps|^{K(1+rho)} (C tau^{1/9})^n eps^{upsilon g}`. The constant `C` is
-chosen before `L1`; `K` and the threshold depend on `L`. -/
+`|log eps|^{K(1+rho)} (C Delta^{1/9})^n eps^{upsilon g}` with the fixed layer
+width `Delta = T / L`. The constant `C` is chosen before `L1`; `K` and the
+threshold depend on `L`. -/
 def CoveredSubleadingClassRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∃ L1 : ℕ, 1 ≤ L1 ∧ ∃ K : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 ≤ K L) ∧
   ∃ epsilon1 : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 < epsilon1 L) ∧
@@ -192,15 +201,15 @@ def CoveredSubleadingClassRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ
                 (coveredSubleadingClassMass ⟨p.Lambda ell, p.Gamma⟩ ell cls supported hasAtom
                   p.epsilon p.tau
                   (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (p.tau.1 : ℝ)
+                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (T / (L.1 : ℝ))
                   (Quotient.out cls).1.data.incidence.atomCount
                   (coveredMoleculeRho (Quotient.out cls).1) good)
 
 /-- **The `rho = 0` tree tail.** Under the same contextual hypotheses, every
 supported positive-atom class of `Definition511T ⟨Lambda_ell, Gamma⟩ ell` with
 `rho = 0` and `Lambda_ell ≤ |M|_p` (the complement of the leading trees) has
-own-root mass of Bol^{beta_ell} norm at most `|log eps|^K (C tau^{1/9})^n`
-(the rate `coveredClassRate` with `rho = 0` and `g = 0`). -/
+own-root mass of Bol^{beta_ell} norm at most `|log eps|^K (C Delta^{1/9})^n`
+with `Delta = T / L` (the rate `coveredClassRate` with `rho = 0` and `g = 0`). -/
 def CoveredTreeTailRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∃ L1 : ℕ, 1 ≤ L1 ∧ ∃ K : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 ≤ K L) ∧
   ∃ epsilon1 : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 < epsilon1 L) ∧
@@ -226,15 +235,16 @@ def CoveredTreeTailRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Pro
                 (coveredSubleadingClassMass ⟨p.Lambda ell, p.Gamma⟩ ell cls supported hasAtom
                   p.epsilon p.tau
                   (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (p.tau.1 : ℝ)
+                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (T / (L.1 : ℝ))
                   (Quotient.out cls).1.data.incidence.atomCount 0 0)
 
 /-- **(14.28) for the `T^err` classes.** Under the same contextual hypotheses,
 every class of `ExactDefinition320TError (tParameters ell)` has an integer good
 count `g ≥ 1` with `rho ≤ 10 Gamma g + 1` such that the Bol^{beta_ell} norm of
 its own-root mass is at most
-`|log eps|^{K(1+rho)} (C tau^{1/9})^{n-1} eps^{upsilon g}`; here `n` and `rho`
-are the error representative's own, one more than its source's. -/
+`|log eps|^{K(1+rho)} (C Delta^{1/9})^{n-1} eps^{upsilon g}` with
+`Delta = T / L`; here `n` and `rho` are the error representative's own, one more
+than its source's. -/
 def CoveredErrorClassRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∃ L1 : ℕ, 1 ≤ L1 ∧ ∃ K : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 ≤ K L) ∧
   ∃ epsilon1 : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 < epsilon1 L) ∧
@@ -257,7 +267,7 @@ def CoveredErrorClassRate (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : P
               Kinetic.bolNorm (Boltzmann.layerBeta p.L beta ell)
                 (coveredErrorClassMass errorClass p.epsilon p.tau
                   (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite (ell - 1)).1) ≤
-                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (p.tau.1 : ℝ)
+                ENNReal.ofReal (coveredClassRate d C (K L) p.epsilon (T / (L.1 : ℝ))
                   ((Quotient.out errorClass).1.data.incidence.atomCount - 1)
                   (coveredMoleculeRho (Quotient.out errorClass).1) good)
 
