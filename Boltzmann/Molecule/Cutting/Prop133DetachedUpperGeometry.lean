@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
-import Boltzmann.Molecule.Cutting.SegmentSaturation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
+public import Boltzmann.Molecule.Cutting.SegmentSaturation
 
 /-!
 # The original detached full upper components in Proposition 13.3
@@ -9,6 +11,8 @@ layer is closed under every ambient bond and maximal ov-segment. The
 source-selected union of precisely these components is therefore isolated,
 without a whole-state or all-C assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

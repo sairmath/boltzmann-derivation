@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryProduct
-import Boltzmann.HardSphere.Section5InitialGainStructuralGeometricMajorant
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryProduct
+public import Boltzmann.HardSphere.Section5InitialGainStructuralGeometricMajorant
 
 /-!
 # The actual exceptional PAPER row reaches its same decorated whole Q
@@ -9,6 +11,8 @@ joint history. Its proven piece chart and the existing structural nonroot
 chart give the same operator integral. The structural majorant then keeps
 the full initial forest and its single gain factor on the original roots.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

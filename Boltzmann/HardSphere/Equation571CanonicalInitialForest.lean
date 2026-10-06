@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # Canonical initial forest from the complete actual initial-link graph
@@ -21,6 +23,8 @@ Its construction retains the displayed lowest-layer and actual bottom-
 forest hypotheses. It asserts no arbitrary-H0 existence or source-quotient
 compatibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

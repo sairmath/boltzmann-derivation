@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # The bond adjacency that survives a cut
@@ -62,6 +64,8 @@ set are conventions of this development, following `Cut.lean`; the printed text
 speaks of the molecules `M1`, `M2` produced by Definition 8.3 and not of a
 relation on atoms of `M`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

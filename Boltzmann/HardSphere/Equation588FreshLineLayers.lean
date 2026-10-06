@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
 
 /-!
 # Exact fresh candidate lifespans and literal root labels
@@ -20,6 +22,8 @@ label equality additionally supplies the original full inherited-label
 kernel, since the original labeled candidate must genuinely be defined.
 Arbitrary non-root labels and general source-class choices are not fixed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

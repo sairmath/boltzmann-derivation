@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledOverlapContinuity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledOverlapContinuity
 
 /-!
 # Genuine physical overlaps of the actual assembled trajectory
@@ -25,6 +27,8 @@ labels and all empty lines remain. This is not a maximal-segment
 equivalence, global admissibility, an associated topological reduction,
 prescribed dynamics, a physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

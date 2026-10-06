@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
 
 /-!
 # Actual port and original-edge readers for consecutive cuts
@@ -9,6 +11,8 @@ second cut. A second output is never replaced by a second cut of the whole
 first output. Original edge projections retain the precise edge copies at
 both stages; no old/new line equivalence or cardinality matching is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

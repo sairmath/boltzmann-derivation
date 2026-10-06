@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
+module
+
+public import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
 
 /-!
 # Full chronological native operators across retained presentations
@@ -8,6 +10,8 @@ the actual cross-ambient native identity preserve the complete unsigned
 paper weight. Genuine native raw-operator covariance then retains every
 predecessor of the full error majorant, on its original broad carrier.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

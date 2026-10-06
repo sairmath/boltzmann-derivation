@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
-import Boltzmann.HardSphere.Definition514OrderedComponentTransportComposition
-import Boltzmann.HardSphere.Definition514ArbitraryInputAssociatedFiberProduct
-import Boltzmann.HardSphere.Definition514CompleteComponentReplacement
+module
+
+public import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
+public import Boltzmann.HardSphere.Definition514OrderedComponentTransportComposition
+public import Boltzmann.HardSphere.Definition514ArbitraryInputAssociatedFiberProduct
+public import Boltzmann.HardSphere.Definition514CompleteComponentReplacement
 
 /-!
 # Actual ambient associated transport is the ordered component composition
@@ -20,6 +22,8 @@ assumption is introduced. This is an associated-transport identity, not the
 Penrose equation (5.59): the truncated and AL-prime multipliers and their
 physical realization still require their own exact bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

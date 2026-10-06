@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
 
 /-!
 # Original two-fixed-top half-axis gain
@@ -23,6 +25,8 @@ The native joint sphere/velocity cap bound is used once, with no additional
 sphere factor. No source, contact, profile measurability or L1 premise is
 assumed, and no unrestricted Delta or every mixed-fixed fiber is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

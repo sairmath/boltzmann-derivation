@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Literal free continuation of an incoming-valued history
@@ -20,6 +22,8 @@ Global admissibility of the continuation, maximal-piece reconstruction,
 the prescribed reduction oracle, and any change to Footnote 6's layer bands
 are deliberately not claimed here. This is not a constructed governing flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

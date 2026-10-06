@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
 
 /-!
 # Exact coverage of an unfilled actual sparse witness cell
@@ -9,6 +11,8 @@ maximizing classifier therefore counts exactly min(k, actual goodCount).
 Below capacity its fixed code covers every good step throughout its cell.
 No rho budget, stopping estimate, or complete operation word is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

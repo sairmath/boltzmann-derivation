@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftTreeMembership
+module
+
+public import Boltzmann.Molecule.Section14GraftTreeMembership
 
 /-! # Proposition 14.4: the graft's intrinsic root presentation is its original branch order -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedSpineParameterObservation
-import Boltzmann.Molecule.ActualSelectedSpineDensityMajorant
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineParameterObservation
+public import Boltzmann.Molecule.ActualSelectedSpineDensityMajorant
 
 /-!
 # Keep the actual selected parameter graph when removing densities
@@ -16,6 +18,8 @@ It does not supply the remaining canonical same-side F-slot identification,
 terminal classification or local native operator estimates.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

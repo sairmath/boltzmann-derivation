@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
 
 /-!
 # Termwise integration of the canonical-`H0` `f^A(0)` cumulant majorant
@@ -47,6 +49,8 @@ combinatorial power bound is constructed.  The module proves neither equation
 zero-time correlation bound, or an epsilon threshold or rate from the paper
 data, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

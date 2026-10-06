@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 
 /-!
 # Original gain witnesses on the actual free output
@@ -12,6 +14,8 @@ its decoded atoms. Cut-created ends receive no mark, and original EMPTY
 marks retain the published free-side convention. The gain factor remains
 the existing exact free/fixed partition, with no second payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

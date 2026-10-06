@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.Ring
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Ring
 
 /-!
 # The potential `σ = #bo/fr − 3|M|` of Proposition 12.2(3), with O-atoms
@@ -43,6 +45,8 @@ The run-level statements reuse the recorded execution carrier `ToyUpRun` and
 the count `toyUpCount` of `ToyUp`, which are generic over `RawIncidence`.
 Nothing here assumes the absence of O-atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

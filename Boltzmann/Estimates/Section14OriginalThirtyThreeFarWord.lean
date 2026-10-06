@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalThirtyThreeEndGaussian
+module
+
+public import Boltzmann.Estimates.Section14OriginalThirtyThreeEndGaussian
 
 /-!
 # Actual far33A factors multiply in the original terminal order
@@ -10,6 +12,8 @@ selected actual33A terminal at every inherited copied boundary.
 Consumer: the far33A factor word used in14.28/P6.1/Theorem1.
 The physical mixed fixed-child source identification is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

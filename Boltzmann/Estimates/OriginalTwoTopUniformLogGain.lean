@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSignedCasesGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
-import Boltzmann.Estimates.OriginalTwoTopUniformLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSignedCasesGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
+public import Boltzmann.Estimates.OriginalTwoTopUniformLogCoefficient
 
 /-!
 # Original two-top actual-source uniform logarithmic gain
@@ -21,6 +23,8 @@ epsilon normalization is unchanged. Pointwise abs(Q)<=1 is retained;
 this is not an ambient essential-norm trace, arbitrary orientation,
 physical Delta realization or full Proposition9.3/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

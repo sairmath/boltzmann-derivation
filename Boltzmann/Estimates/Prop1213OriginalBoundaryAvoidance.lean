@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
-import Boltzmann.Estimates.Prop1213ActualTerminalAvoidance
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
+public import Boltzmann.Estimates.Prop1213ActualTerminalAvoidance
 
 /-!
 # Actual terminal avoidance from H0 or a positive crossing boundary
@@ -9,6 +11,8 @@ this follows from the stored initial-link endpoint law at physical layer
 one, even for empty lines. The SAME actual rootless-component inventory
 then pays terminal thin avoidance, including the H0 to M1 case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

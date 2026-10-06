@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedRawBottomFiberProduct
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedRawBottomFiberProduct
 
 /-!
 # Exact strict time windows on the actual bottom-fiber product
@@ -20,6 +22,8 @@ Schedules and genuine presentations remain independent, the diameter is
 arbitrary real, and the layer width is any positive layer width. There is
 no integrability, dynamics, flow, fixed-end or extra flux-weight claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

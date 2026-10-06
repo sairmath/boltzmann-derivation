@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
-import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakActual
-import Boltzmann.Molecule.Cutting.Section15WeakCountMonotonicity
-import Boltzmann.Molecule.Cutting.Section15NativeCountTransport
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
-import Mathlib.Data.Fintype.Fin
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
+public import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakActual
+public import Boltzmann.Molecule.Cutting.Section15WeakCountMonotonicity
+public import Boltzmann.Molecule.Cutting.Section15NativeCountTransport
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
+public import Mathlib.Data.Fintype.Fin
 
 /-!
 # Actual native good/bad counts for both Option 1 directions
@@ -16,6 +18,8 @@ only sufficient for complete Good. All residuals remain present. Native
 qualification, no-empty ends and the bad bound are derived from source
 native connectedness, full/NoTwo, and the actual normalized execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

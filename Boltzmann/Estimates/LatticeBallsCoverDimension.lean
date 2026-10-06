@@ -1,5 +1,7 @@
-import Mathlib.Algebra.Order.Round
-import Boltzmann.Estimates.BolToL1
+module
+
+public import Mathlib.Algebra.Order.Round
+public import Boltzmann.Estimates.BolToL1
 
 /-!
 # Author-corrected all-dimensional lattice coverage
@@ -12,6 +14,8 @@ The previous unit-ball obstruction is retained below only for explicitly
 named legacy unit-radius definitions. It does not describe the corrected
 `bolNorm` or its covering premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

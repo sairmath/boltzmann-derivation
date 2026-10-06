@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section15ConstructedPrescribedSelection
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+module
+
+public import Boltzmann.Molecule.Section15ConstructedPrescribedSelection
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
 
 /-!
 # The constructed finite selector on every genuine mixed O-deletion source
@@ -20,6 +22,8 @@ constructs such deletions. This result does not equate distinct governing
 properties, identify the legacy Definition-3.17 oracle, establish global
 flow measurability, or resolve the printed (7.8) input sign.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

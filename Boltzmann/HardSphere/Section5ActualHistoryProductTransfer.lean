@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualProductTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualProductTransferIntegral
 
 /-!
 # Actual transfer with frozen history parameters
@@ -9,6 +11,8 @@ not merely L1 for individual sections. Finite raw-fiber composition extends
 this to the original disjoint cluster product. No geometric measurability
 or recursive source identification is assumed or asserted here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

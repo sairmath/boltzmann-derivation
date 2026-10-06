@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOriginalFiniteWordRealization
-import Boltzmann.HardSphere.AlexanderFiniteChronologyRecognition
-import Boltzmann.HardSphere.AlexanderOriginalFlowNullity
-import Boltzmann.HardSphere.AlexanderNonoverlapSupport
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFiniteWordRealization
+public import Boltzmann.HardSphere.AlexanderFiniteChronologyRecognition
+public import Boltzmann.HardSphere.AlexanderOriginalFlowNullity
+public import Boltzmann.HardSphere.AlexanderNonoverlapSupport
 
 /-!
 # A genuine open finite-window domain from nonempty physical words
@@ -30,6 +32,8 @@ is NOT the full ordinary collision-quotient finite-window theorem, an
 all-real invariant/residual domain, or a replacement for the missing
 collision-boundary and matching-event charts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

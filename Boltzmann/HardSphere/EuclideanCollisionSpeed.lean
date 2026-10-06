@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
+module
+
+public import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
 
 /-!
 # Speed of the genuine full Euclidean collision update
@@ -22,6 +24,8 @@ strict-incidence assumption. Zero-time collisions are not excluded.
 This module does not prove whole-trajectory speed conservation, introduce
 unit-speed time normalization, or assert a billiard or BFK collision bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

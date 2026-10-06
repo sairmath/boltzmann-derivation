@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyMeasurability
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyMeasurability
 
 /-!
 # A measurable physical branch partition for the concrete truncated flow
@@ -8,6 +10,8 @@ null hull of the actual exceptional set. Branch equality is then pointwise
 for the SAME raw flow, retaining its fixed stationary exceptional fallback.
 The source sets are measurable, not incorrectly claimed to remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

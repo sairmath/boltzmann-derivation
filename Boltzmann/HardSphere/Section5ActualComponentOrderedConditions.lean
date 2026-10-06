@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualComponentFlow
-import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentFlow
+public import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
 
 /-!
 # The original strict component-pair convention
@@ -9,6 +11,8 @@ slots, including its exceptional extension. This proves the equivalence
 between both orientations and the paper's strict one-based `j < j'` pairs
 without another exceptional set or a supplied symmetry assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

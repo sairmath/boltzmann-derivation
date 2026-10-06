@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LocalKernelShift
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Section14LocalKernelShift
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # The actual live-line laws under a common root phase translation
@@ -9,6 +11,8 @@ including every spectator particle and unchanged signed clocks. The reverse
 step uses the original atom kind. This supplies the recursion step for the
 fixed-root localization required before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

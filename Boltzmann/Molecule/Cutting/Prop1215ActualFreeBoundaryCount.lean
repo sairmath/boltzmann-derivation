@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
 
 /-!
 # Exact boundary bond counts in the actual convex free band
@@ -9,6 +11,8 @@ its image under that embedding is exactly the original bond. Restricting
 the embedding gives a bijection of the two boundary-bond finsets. Bond
 multiplicities and original identities are retained, including parallel bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

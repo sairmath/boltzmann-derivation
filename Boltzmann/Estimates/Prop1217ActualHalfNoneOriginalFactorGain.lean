@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneFactorGain
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneFactorGain
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 
 /-!
 # Actual joint factor gain at the original full pre-deletion density
@@ -10,6 +12,8 @@ transport the SAME actual tally's cutting-times-link-factor estimate to
 rho(original)/C11. The statement remains a pointwise factor estimate on
 the actual cut output, not a pure-good count or an integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

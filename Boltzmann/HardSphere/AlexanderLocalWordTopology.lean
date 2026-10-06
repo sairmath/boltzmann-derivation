@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.Topology.Compactness.SigmaCompact
-import Mathlib.Topology.Compactness.LocallyCompact
-import Mathlib.Topology.ContinuousOn
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.Topology.Compactness.SigmaCompact
+public import Mathlib.Topology.Compactness.LocallyCompact
+public import Mathlib.Topology.ContinuousOn
 
 /-!
 # Topology of the exact local rational-word exceptional carriers
@@ -13,6 +15,8 @@ The locally compact second-countable source ensures sigma-compactness of
 each open subtype, while Hausdorffness of the target makes compact pieces
 closed. These hypotheses are needed for the local pullback argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

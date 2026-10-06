@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeLowerComplete
-import Boltzmann.Molecule.Cutting.Prop133UpperFreeUp
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeLowerComplete
+public import Boltzmann.Molecule.Cutting.Prop133UpperFreeUp
 
 /-!
 # Complete original free-upper UP and component DOWN gain
@@ -10,6 +12,8 @@ component, costs at most the original upper full-component number in Four,
 and contains no 33B or 44. Apply Reduction 1 to this exact list using the
 original physical splitting data D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

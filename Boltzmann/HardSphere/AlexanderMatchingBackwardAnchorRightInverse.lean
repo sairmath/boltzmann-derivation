@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
-import Boltzmann.HardSphere.AlexanderOneCollisionRootNonnegative
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+public import Boltzmann.HardSphere.AlexanderOneCollisionRootNonnegative
 
 /-!
 # Actual quotient reconstruction from the literal backward anchor
@@ -28,6 +30,8 @@ is the explicit open-domain test needed to form its ordinary candidate.
 It is not an assumed inverse identity, realization certificate or global
 existence premise. No quotient image openness is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

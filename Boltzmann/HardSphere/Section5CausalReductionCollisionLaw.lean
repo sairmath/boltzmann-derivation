@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5ReductionFiniteHistory
-import Boltzmann.HardSphere.Section5CausalReplayGoverning
+module
+
+public import Boltzmann.Molecule.Section5ReductionFiniteHistory
+public import Boltzmann.HardSphere.Section5CausalReplayGoverning
 
 /-!
 # The actual C-reduction collision law without a separate regularity premise
@@ -12,6 +14,8 @@ This identifies the total finite-replay rule on every such query without
 an additional regularity, replay-success, or selector-coherence premise.
 It is not flow existence or the converse Footnote-6 geometric construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

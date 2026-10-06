@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeCounts
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeCounts
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
 
 /-!
 # Constructed TRANSUP native counts and original weighted gain
@@ -17,6 +19,8 @@ one ordered nonprimitive combined cell. This is a qualified TRANS branch,
 not unrestricted Proposition 15.1, a finite-cell budget, or a claim that
 every source molecule admits the required physical history realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

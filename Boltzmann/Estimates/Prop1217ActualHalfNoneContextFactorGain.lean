@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
-import Boltzmann.Estimates.Prop1217ActualOriginalSparseContextCounts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
+public import Boltzmann.Estimates.Prop1217ActualOriginalSparseContextCounts
 
 /-!
 # Original full-rho factor gain with actual Definition9.4 counts
@@ -11,6 +13,8 @@ component counts dominate the sparse gain, so the source-produced full
 pre-O rho gain holds with these actual analytic counts. Reduction1 is
 still an explicit physical premise; this is not yet the complete integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

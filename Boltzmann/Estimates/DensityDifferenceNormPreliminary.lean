@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BolNormTimeSpatialRegularity
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.BolNormTimeSpatialRegularity
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Actual two-density difference norms: time regularity and finite preliminaries
@@ -25,6 +27,8 @@ half-singular time integrability. No difference equation, assumed norm
 finiteness or time measurability, velocity regularity, joint-density
 measurability, or outside-time hypothesis is used. Zero target time is kept.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

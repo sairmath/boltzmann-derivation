@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualInternalCopyRoute
-import Boltzmann.Molecule.Definition814AllCSegmentSingleton
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Molecule.ActualInternalCopyRoute
+public import Boltzmann.Molecule.Definition814AllCSegmentSingleton
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
 
 /-!
 # The first actual cut's fixed bottom inputs are internal O copies
@@ -17,6 +19,8 @@ No all-C restriction is used. This file proves geometry, not a conditional
 measure identity or chapter closure. In particular it does not replace a
 volume integral by a pointwise contact readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

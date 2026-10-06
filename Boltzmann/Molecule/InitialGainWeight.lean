@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainDecoration
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.Molecule.InitialGainDecoration
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Complete initial weight with isolated-vertex gains
@@ -9,6 +11,8 @@ of the old pair-distance factors. The gain is stored in the physical source
 decoration. The complete weight and actual equation-(3.13) input below retain
 the original fA, times and coordinates. Empty gains recover the old input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

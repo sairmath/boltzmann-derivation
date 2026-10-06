@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
-import Boltzmann.Molecule.ActualSplittingOperationTree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
+public import Boltzmann.Molecule.ActualSplittingOperationTree
 
 /-!
 # Measurable fixed-port cells for the actual final ThirtyThreeA components
@@ -16,6 +18,8 @@ the same layer. This inference uses the actual profile, not the negation
 of a uniform far condition on an arbitrary support. The profile has at most
 4^atoms cases, proved from Sound and the actual component list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

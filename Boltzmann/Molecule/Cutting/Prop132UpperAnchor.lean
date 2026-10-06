@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 
 /-!
 # The original 2CONNUP upper anchor and frozen focus
@@ -9,6 +11,8 @@ Definition 13.1(3) prefers precisely the current degree-three upper atoms.
 All other atoms of the selected live upper descendant focus have degree
 four. The source canonical geometry supplies the degree range internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

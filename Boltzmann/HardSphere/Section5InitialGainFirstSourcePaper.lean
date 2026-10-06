@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5InitialGainFirstPaperExpansion
-import Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection
-import Boltzmann.HardSphere.Section5InitialGainMarkedPaperNaturality
-import Boltzmann.HardSphere.Section5InitialGainAttachmentPaper
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFirstPaperExpansion
+public import Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection
+public import Boltzmann.HardSphere.Section5InitialGainMarkedPaperNaturality
+public import Boltzmann.HardSphere.Section5InitialGainAttachmentPaper
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # The actual first corrected PAPER source sum
@@ -14,6 +16,8 @@ row with its actual normalized recursive source. The faithful source map
 then enlarges the sum with coefficient one. The final startup estimate
 uses the genuine initial cumulant bound, with no forest-bound premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

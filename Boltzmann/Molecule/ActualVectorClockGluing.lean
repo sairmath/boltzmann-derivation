@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Exact original vector-copy and signed-clock gluing
@@ -17,6 +19,8 @@ radial/contact source identification or a singular-profile limit. The
 source-facing profile factors are a separate application.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

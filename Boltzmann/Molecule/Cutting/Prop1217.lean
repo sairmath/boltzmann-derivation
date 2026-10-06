@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop124
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.MonoDown
-import Boltzmann.Molecule.Cutting.Prop123
+module
+
+public import Boltzmann.Molecule.Cutting.Prop124
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.MonoDown
+public import Boltzmann.Molecule.Cutting.Prop123
 
 /-!
 # Definition 12.16, Proposition 12.17, and the reduction to Proposition 12.18
@@ -177,6 +179,8 @@ Option 1 do; a `proposition1217Tally` exhausts the molecule.  The paper's
 `#good`, `#{4}`, `#{33B}` and `#{44}` are then the numbers of steps whose piece
 has the corresponding property.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ThinActualWholeGain
-import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
-import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1218ThinActualWholeGain
+public import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
+public import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
 
 /-!
 # Actual nonweak completion with its genuine history
@@ -11,6 +13,8 @@ whole molecule. Starting with empty bookkeeping and attaching the actual
 constructed order preserves all goodness and the gain coefficient after
 the inner/outer Four charges. The physical variables and links are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

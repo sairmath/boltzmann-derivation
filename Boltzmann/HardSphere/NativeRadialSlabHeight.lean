@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativeSphereExactHeightLaw
+module
+
+public import Boltzmann.HardSphere.NativeSphereExactHeightLaw
 
 /-!
 # The full radial slab test in native sphere-height coordinates
@@ -11,6 +13,8 @@ coordinate is r*a and the rescaled position is a^(-1)*n. Only the open
 height interval is used. This does not evaluate an almost-everywhere
 conditional law at a prescribed height, and makes no source assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

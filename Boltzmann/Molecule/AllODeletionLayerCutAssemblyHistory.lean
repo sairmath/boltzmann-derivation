@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionLayerCutDecoration
-import Boltzmann.Molecule.LayerCutAssociatedHistory
-import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
+module
+
+public import Boltzmann.Molecule.AllODeletionLayerCutDecoration
+public import Boltzmann.Molecule.LayerCutAssociatedHistory
+public import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
 
 /-!
 # Actual native-layer history before and after complete O deletion
@@ -12,6 +14,8 @@ prove their equality on every original occurring line. No trajectory
 alignment, C-only source, fullness, particle omission or target state is
 assumed. Both closed endpoints and original empty lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

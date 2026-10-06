@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TwistStateIntegral
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Section14TwistStateIntegral
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Equation (14.1) and its actual local C/O cancellation
@@ -17,6 +19,8 @@ of the two signed integrals and cancellation after multiplying by the
 actual overlap signs. This is the local factor step in Proposition 14.2;
 it is not yet its full molecule integral or quotient-class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

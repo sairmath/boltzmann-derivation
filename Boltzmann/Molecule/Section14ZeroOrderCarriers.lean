@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # The actual zero-order leading molecule has exactly one physical line
@@ -10,6 +12,8 @@ carrier is empty. The original edge/atom/line identity also gives one edge
 and one maximal ov-segment. These are the literal carriers needed to prove
 the physical free input term in (14.6), not an added empty-tree convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

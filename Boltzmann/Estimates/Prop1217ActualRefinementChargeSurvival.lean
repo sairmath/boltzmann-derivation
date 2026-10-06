@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
-import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
+public import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
 
 /-!
 # Actual refinement retains every near-edge charge
@@ -11,6 +13,8 @@ construction therefore retains the charge count, alongside its actual
 finished condition, elementary inventory, Four count and old good credits.
 This does not identify the old raw bad count with the final bad family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

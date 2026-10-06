@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualPriorCoordinateCausality
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPriorCoordinateCausality
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Measurable original prior parameters from the actual terminal prefix
@@ -10,6 +12,8 @@ filled with zero only in this coordinate evaluation; prefix causality proves
 that they are never read. No zero measure or off-support contact is used.
 Genuine contact reads the original ordered port phases from this state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
-import Boltzmann.Molecule.Cutting.RunDecomposition
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
+public import Boltzmann.Molecule.Cutting.RunDecomposition
 
 /-!
 # Exact selected visibility under the actual free cut
@@ -9,6 +11,8 @@ Its parent paths reflect to strict original paths. These two proved facts
 preserve visibility in both directions, including at O ports and inherited
 ends, without replacing a contracted bond by an original one-step bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

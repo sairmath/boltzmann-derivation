@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SingleCollisionFixedEnd
-import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
+module
+
+public import Boltzmann.HardSphere.SingleCollisionFixedEnd
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
 
 /-!
 # An exact regular sequence with a genuinely consumed fixed endpoint
@@ -20,6 +22,8 @@ Source: Definitions 3.1--3.3, pages 25--27; Definition 5.7, pages 40--42;
 Definition 5.14 and Remark 5.15, pages 49--50; (5.87)--(5.88), pages 57--58;
 and the ordinary submolecule rule Definition 8.1(3), pages 67--68.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

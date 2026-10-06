@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateParentAcyclic
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateParentAcyclic
 
 /-!
 # Equation (5.88) candidate layer and lifespan compatibility
@@ -14,6 +16,8 @@ condition pointwise through the explicit atom, port, occurrence/index, and
 pushout-line equivalences.  It makes no all-line lifespan, parent acyclicity,
 initial-link, molecule, or equation-(5.88) claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

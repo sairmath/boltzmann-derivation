@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PrescribedRawTransferIntegral
-import Boltzmann.HardSphere.Section5PrescribedReplayRawTransfer
-import Boltzmann.HardSphere.ModifiedAERawFiberSelectionIndependence
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedRawTransferIntegral
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawTransfer
+public import Boltzmann.HardSphere.ModifiedAERawFiberSelectionIndependence
 
 /-!
 # The constructed prescribed and existing replay literal output fibers agree
@@ -16,6 +18,8 @@ existing Chapter-5 supported integral results to be reused. Arbitrary
 exceptional fallbacks, uniform output nullity over all times, a new support
 identity or the geometric Definition-3.17 oracle are not asserted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

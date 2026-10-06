@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # The literal initial shear in equation (5.93) and its input factors
@@ -15,6 +17,8 @@ link factor is exactly Q from (3.13); the equivalent inverse-input identity
 is also proved. Arbitrary admissible boundary witnesses are not identified.
 No flow composition, integrability, quotient or weighted (5.88) is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Root witnesses in the native disjoint union
@@ -10,6 +12,8 @@ line. Original line ownership and root status transport pointwise along the
 native line injections. Consequently root witnesses in both inputs give root
 witnesses in every exact component of the labeled union.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

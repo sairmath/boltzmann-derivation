@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
 
 /-!
 # Arbitrary-root and first-layer regular-F bridge
@@ -24,6 +26,8 @@ theorems prove that any same-molecule intersection forces both terminal layer
 indices to be `1`; no multi-layer quotient equivalence, enumeration, or
 integral formula is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

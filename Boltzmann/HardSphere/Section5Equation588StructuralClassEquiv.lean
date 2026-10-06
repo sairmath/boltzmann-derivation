@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation588ConsumedFreeIndex
-import Boltzmann.Molecule.Section5LayerCutNaturality
+module
+
+public import Boltzmann.HardSphere.Section5Equation588ConsumedFreeIndex
+public import Boltzmann.Molecule.Section5LayerCutNaturality
 
 /-!
 # Actual native cut/glue equivalence on coherent reversible source classes
@@ -14,6 +16,8 @@ root fiber, without defining the source quotient through the forward map.
 This is STRUCTURAL only: weighted source-domain identification, multiplicities,
 initial-forest factors and the (5.90)--(5.94) transports remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

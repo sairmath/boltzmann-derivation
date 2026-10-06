@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
-import Boltzmann.Estimates.Section92ActualLinkWeighted975AssemblyB
-import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
+public import Boltzmann.Estimates.Section92ActualLinkWeighted975AssemblyB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
 
 /-!
 # The link-weighted word sector of a leaf and the per-leaf (9.81) bound
@@ -39,6 +41,8 @@ initial-link factor (3.9) (p. 33) and the remark before (9.78) (p. 89).
 
 No node or terminal transfer and no link assignment is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

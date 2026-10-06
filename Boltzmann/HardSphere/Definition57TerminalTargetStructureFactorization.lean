@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57TerminalSummandPrimitiveStructure
-import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructureAmbientAdapter
+module
+
+public import Boltzmann.HardSphere.Definition57TerminalSummandPrimitiveStructure
+public import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructureAmbientAdapter
 
 /-!
 # Factored primitive structure at the recursive terminal target
@@ -10,6 +12,8 @@ isomorphism.  The transport is deliberately stored as two exact stages, not
 as an unproved direct composite.  The remaining target-cluster image and
 source-deletion map laws are isolated as explicit propositions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

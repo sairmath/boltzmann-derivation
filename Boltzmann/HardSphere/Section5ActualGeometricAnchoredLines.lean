@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Original mixed histories determine all anchored candidate line prefixes
@@ -10,6 +12,8 @@ Every candidate's selected atom set on a line occupied in an earlier layer
 is exactly that reader's original completed set on the entire line at the
 query, including the candidate's clipped final layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

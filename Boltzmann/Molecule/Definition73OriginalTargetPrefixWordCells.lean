@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordState
-import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordState
+public import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
 
 /-!
 # Exact cells and assembly of the original target's actual strict word
@@ -29,6 +31,8 @@ bound is added. The equality does not execute a query-time collision or
 identify the original unrestricted future, and is not a prescribed
 reduction, shortened-layer, initial-link or semantic-oracle theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

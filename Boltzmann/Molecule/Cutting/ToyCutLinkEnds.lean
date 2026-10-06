@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutRawArity
-import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRawArity
+public import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
 
 /-!
 # Original ends retained by the complete cut
@@ -10,6 +12,8 @@ The maps below retain the original bottom/top end identities through the
 subsequent serial-component relining. Empty ends are included and retain
 their unique free-side copy. No old/new particle-line bijection is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

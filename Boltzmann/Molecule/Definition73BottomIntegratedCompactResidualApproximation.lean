@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Boltzmann.Molecule.Definition73CompactBottomIntegralBound
-import Boltzmann.Molecule.Definition73OrdinaryFiberIntegralMeasurable
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Boltzmann.Molecule.Definition73CompactBottomIntegralBound
+public import Boltzmann.Molecule.Definition73OrdinaryFiberIntegralMeasurable
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # The genuine residual approximation after ordinary bottom integration
@@ -28,6 +30,8 @@ noncompact observables, arbitrary fixed ends or the whole Proposition 7.5.
 The original product volumes, full output dimension and single printed flux
 are unchanged, including empty atom carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualEffectiveCutEndpoints
-import Boltzmann.Estimates.Prop1217ActualHalfSupportEntry
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+module
+
+public import Boltzmann.Estimates.Prop1217ActualEffectiveCutEndpoints
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportEntry
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
 
 /-!
 # Reached original bottom ends survive in the actual free output
@@ -12,6 +14,8 @@ and read its literal original identity, edge form and physical phase.
 The actual absent-lower band is descendant closed by the same refinement's
 parent order. No native endpoint alignment or survival witness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathLocalPieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLocalPieces
 
 /-!
 # The original empty upper lines of the local path piece
@@ -9,6 +11,8 @@ so its line label is within the original core interval. In particular the
 two displayed continuation lines have no upper atom. Their inequality is
 witnessed by their retained labels, not by a line-count argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

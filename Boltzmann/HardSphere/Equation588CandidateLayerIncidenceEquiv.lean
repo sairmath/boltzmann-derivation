@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerComponentEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerComponentEquiv
 
 /-!
 # Exact layer incidence for the equation-(5.88) candidate
@@ -13,6 +15,8 @@ recovers its dependent piece tag from its atom, and reflects its line owner
 through fixed-piece injectivity.  The explicit layer-atom and component
 bridges then transport both line connectivity and component intersection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

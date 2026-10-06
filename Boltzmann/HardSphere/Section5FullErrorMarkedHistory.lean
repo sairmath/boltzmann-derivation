@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedInputMajorant
-import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedInputMajorant
+public import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
 
 /-!
 # Actual error marked kernels with their complete lower history
@@ -11,6 +13,8 @@ bounds and indexing. Finite physical fibers commute the same joint prior
 through the actual operator. No regular qualification of the error terminal,
 conditional output L1 or target recurrence is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

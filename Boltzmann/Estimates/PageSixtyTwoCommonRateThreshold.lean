@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
-import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
-import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
-import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
-import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+public import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
+public import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
+public import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 
 /-!
 # A common bounded-width threshold for the page-62 rate allocation
@@ -30,6 +32,8 @@ obtain such contexts, choose the other paper parameters or the four allocation
 rates, prove `tau = t_fin / L`, cover the zero-time case, or supply a context
 family and one threshold uniform in every time and every later paper input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

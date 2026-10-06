@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # A genuine initial maximal piece for every raw particle trajectory
@@ -26,6 +28,8 @@ continuity, positive horizon, molecular alignment, physical event or
 history oracle is used. This is a carrier existence theorem, not a claim
 that an arbitrarily represented molecular bottom piece contains zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

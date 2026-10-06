@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.OriginalNonserialCCJointDomainSupport
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.OriginalNonserialCCJointDomainSupport
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Exact separated-domain restriction of the original nonserial joint weight
@@ -23,6 +25,8 @@ parameter/shared-velocity carrier. No measurability, unit bound or finite
 mass of Q is required. No density formula or physical prescribed-fiber
 claim is made, and the native dimension-two sphere carriers are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

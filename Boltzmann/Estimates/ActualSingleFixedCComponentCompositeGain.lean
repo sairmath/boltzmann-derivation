@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
-import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
+public import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
 
 /-!
 # Actual whole-{3} C components: original composite-event gain
@@ -37,6 +39,8 @@ is used. Unselected components, including isolated empty edges, remain.
 This is not an O-case, arbitrary Borel trace, physical Delta identity,
 fixed-fiber profile convergence or full Proposition9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

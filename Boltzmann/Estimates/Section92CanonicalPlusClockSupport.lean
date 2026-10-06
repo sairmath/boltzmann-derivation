@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Definition73Equation78PlusInput
+module
+
+public import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
 
 /-!
 # Original PLUS clock support before the canonical C estimate
@@ -18,6 +20,8 @@ restricted to a fixed fiber, and no unrelated native kernel is chosen.
 These support producers do not provide the weighted amplitude, the later
 word's mark/refinement dispatch, or the whole integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

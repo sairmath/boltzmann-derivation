@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalRhoReduction
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalRhoReduction
 
 /-!
 # Construct the user-approved half-rho boundary threshold
@@ -10,6 +12,8 @@ most 3/2, hence failure of every half-rho candidate contradicts (7.1).
 Choose the maximum of this actual finite candidate set. No candidate
 or selector is supplied as an input, and zero rho is kept explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

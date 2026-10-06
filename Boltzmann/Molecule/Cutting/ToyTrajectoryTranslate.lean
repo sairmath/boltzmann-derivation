@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Spatial translation of the original raw trajectory
@@ -8,6 +10,8 @@ velocity paths, one-sided collision law, free flight, local admissibility,
 and configuration non-overlap. Only positions are changed. No molecule
 reduction, support, or new event predicate is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

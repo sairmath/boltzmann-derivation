@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

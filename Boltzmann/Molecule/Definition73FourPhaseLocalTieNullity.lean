@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LocalContactTimeNullity
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Mathlib.Probability.Kernel.Composition.Lemmas
+module
+
+public import Boltzmann.Molecule.Definition73LocalContactTimeNullity
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Mathlib.Probability.Kernel.Composition.Lemmas
 
 /-!
 # Actual four-phase reference coordinates and two local equal-time nullity
@@ -26,6 +28,8 @@ Positive dimension and radius are only needed for the local time-nullity
 theorems. No actual history independence, prefix representation, whole
 associated-measure nullity, strict sector or physical indicator is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

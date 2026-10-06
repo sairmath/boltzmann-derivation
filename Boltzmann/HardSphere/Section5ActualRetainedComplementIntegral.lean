@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalComplementMass
-import Boltzmann.HardSphere.Section5RetainedPenroseMarginal
-import Boltzmann.HardSphere.Section5FullRegularComplementNormalization
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalComplementMass
+public import Boltzmann.HardSphere.Section5RetainedPenroseMarginal
+public import Boltzmann.HardSphere.Section5FullRegularComplementNormalization
 
 /-!
 # Removing actual complementary T from the complete retained term
@@ -9,6 +11,8 @@ Combine exact complementary conditional mass with the retained Penrose
 marginal theorem. Native geometric forward null images remove every bad
 marginal predecessor. All original factors and raw fibers are retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

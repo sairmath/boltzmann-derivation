@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition516Equation567LabelAllocationCount
-import Boltzmann.HardSphere.Proposition516Equation567MultinomialCancellation
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation567LabelAllocationCount
+public import Boltzmann.HardSphere.Proposition516Equation567MultinomialCancellation
 
 /-!
 # Actual label-allocation cancellation in equation (5.67)
@@ -16,6 +18,8 @@ does not identify allocations with decompositions of Definition-5.7
 molecules, prove the relabeling covariance in (5.65)--(5.66), or exchange the
 paper's infinite sums.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

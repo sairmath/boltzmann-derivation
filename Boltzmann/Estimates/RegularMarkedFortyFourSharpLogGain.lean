@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.RegularMarkedFortyFourStrongCloseDispatch
-import Boltzmann.Molecule.OriginalSharpCompactExtension
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Estimates.RegularMarkedFortyFourStrongCloseDispatch
+public import Boltzmann.Molecule.OriginalSharpCompactExtension
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Closed strong-degeneracy selection with the same sharp input norm
@@ -28,6 +30,8 @@ complementary-branch gain, physical Delta identification, arbitrary Borel
 base extension, or claim of the whole Proposition9.3.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

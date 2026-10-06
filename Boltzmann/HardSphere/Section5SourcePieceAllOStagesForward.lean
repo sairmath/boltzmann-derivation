@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
 
 /-!
 # Actual whole-trajectory readers at source-piece prefix inputs
@@ -8,6 +10,8 @@ original line. At a piece's complete occurring carrier the clipped clock
 is exactly that piece's fixed physical layer start. One original-initial
 conull set precedes all original whole reductions and all source pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperHistory
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperHistory
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # The corrected actual full-source PAPER sum
@@ -14,6 +16,8 @@ The successor estimate needs the preceding estimate only below the actual
 previous-layer cap, derived from the original source particle bound. The
 next raw cumulant and the normalized upper quotient choices are unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

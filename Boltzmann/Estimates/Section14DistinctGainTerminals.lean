@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14TallyThreeTerminal
-import Boltzmann.Estimates.Section14TallyPairTerminal
-import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
-import Boltzmann.Molecule.Section14FirstPairWitness
+module
+
+public import Boltzmann.Estimates.Section14TallyThreeTerminal
+public import Boltzmann.Estimates.Section14TallyPairTerminal
+public import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
+public import Boltzmann.Molecule.Section14FirstPairWitness
 
 /-!
 # Different physical blocks give different actual gain terminals
@@ -11,6 +13,8 @@ recorded 33A pair. Each actual terminal's atom fiber is contained in that
 same selected row. The SAME tally's disjoint rows across blocks therefore
 make the selected terminal family injective, retaining the cluster count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

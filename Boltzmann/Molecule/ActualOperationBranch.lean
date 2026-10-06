@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationGraft
-import Boltzmann.Molecule.ActualSplittingOperationTree
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.ActualTreeConsumedMasks
+module
+
+public import Boltzmann.Molecule.ActualOperationGraft
+public import Boltzmann.Molecule.ActualSplittingOperationTree
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.ActualTreeConsumedMasks
 
 /-!
 # legal operation-tree branches as actual cut trees
@@ -28,6 +30,8 @@ actual `CutTree` produces the actual tree of the branch.
    before the graft together with the mask consumed by the new cut, lifted
    through the exact leaf decoders.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
-import Boltzmann.Molecule.Definition73ScheduledFixedRawBridge
-import Mathlib.MeasureTheory.MeasurableSpace.Prod
-import Mathlib.MeasureTheory.Measure.Map
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
+public import Boltzmann.Molecule.Definition73ScheduledFixedRawBridge
+public import Mathlib.MeasureTheory.MeasurableSpace.Prod
+public import Mathlib.MeasureTheory.Measure.Map
 
 /-!
 # Definition 7.3: seed independence on the actual fixed-state carrier
@@ -23,6 +25,8 @@ and all bottom-end phases, including empty ends, remain explicit. There is
 no Markov, finite-mass, chronology, schedule-independence, global associated
 measure, or complete Definition 7.3/Proposition 7.5 conclusion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

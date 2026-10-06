@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Integrability of the tensor input `f^A ⊗ E_H` of equation (5.42)
@@ -16,6 +18,8 @@ when `f^A` and `E_H` are; Fubini gives integrability of the input.  With
 CYCLE 341 this discharges the tensor-input hypothesis of the (5.42)
 integrability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

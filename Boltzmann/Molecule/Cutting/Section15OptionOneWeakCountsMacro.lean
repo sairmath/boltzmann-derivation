@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCountsActual
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
-import Boltzmann.Molecule.Cutting.Section15Select2MacroForest
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCountsActual
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroForest
 
 /-!
 # Option 1: original-base rank and exception bounds for the actual free macro
@@ -12,6 +14,8 @@ cut ranks are decoded by the already constructed original-atom equivalence;
 the bound uses the literal original induced multigraph rank of `A`.
 No physical-goodness or output-profile assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

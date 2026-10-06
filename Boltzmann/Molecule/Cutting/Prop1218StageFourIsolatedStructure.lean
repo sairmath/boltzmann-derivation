@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
 
 /-!
 # Structural invariants on the actual isolated free remainder
@@ -10,6 +12,8 @@ its oriented endpoints. Source forests restrict along these exact maps.
 Together with unchanged visibility and degrees this preserves the full UD
 partition, no-top condition and lower ov-properness on the actual output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

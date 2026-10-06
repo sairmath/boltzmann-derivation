@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Exact link-family recovery for the actual finite component assembly
@@ -18,6 +20,8 @@ supplied. This does not yet assert canonical-part internality of the links,
 coverage for arbitrary original marked molecules, or outer decoder
 injectivity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

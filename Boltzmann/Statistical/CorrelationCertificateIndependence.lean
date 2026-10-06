@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.OriginalCorrelationFinite
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Statistical.OriginalCorrelationFinite
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # Original-flow correlation certificate independence
@@ -21,6 +23,8 @@ comparison densities. The guarded finite-error predicate is transported as
 an iff, with its finiteness conditions retained. No rate estimate, Boltzmann
 solution assumption, or new original-flow existence assertion is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

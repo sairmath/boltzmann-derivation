@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
 
 /-!
 # The actual whole-domain finite-time partial shift
@@ -14,6 +16,8 @@ All source points have literal original witnesses, including those
 outside the global invariant carrier. The stationary-complement global
 representative is not used as their physical evaluation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

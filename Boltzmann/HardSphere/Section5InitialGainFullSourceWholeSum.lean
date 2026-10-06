@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourceTarget
-import Boltzmann.HardSphere.Section5InitialGainFullSourceGeometricHistoryIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceTarget
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceGeometricHistoryIntegral
 
 /-!
 # The actual corrected PAPER sum in its finite whole-class image
@@ -10,6 +12,8 @@ decorated native whole already used in the history estimate. Reindexing
 this finite image has coefficient one; no weight is defined outside it,
 and no geometric isomorphism invariance or target coverage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

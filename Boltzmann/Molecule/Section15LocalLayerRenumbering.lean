@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Exact local-layer renumbering for the Section 15 source
@@ -13,6 +15,8 @@ This supplies the previously missing carrier-level local-clock operation.
 It does not change the prescribed first-band convention, create a global
 history oracle, or identify a selectively prescribed trajectory with E.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRetainedImage
-import Boltzmann.HardSphere.Section5ActualErrorFiberBound
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedImage
+public import Boltzmann.HardSphere.Section5ActualErrorFiberBound
 
 /-!
 # Actual retained-only expansion after complete complement collapse
@@ -10,6 +12,8 @@ the error fibers are bounded by that same operator after absolute value.
 The original error term and its coefficient are preserved. The outer image
 is explicit: no unsupported claim of broad retained-carrier coverage is made.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

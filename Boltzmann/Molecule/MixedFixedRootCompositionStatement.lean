@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedSelectedSource
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedSource
 
 /-!
 # Every-fixed-root mixed C/O cut composition: statement
@@ -34,6 +36,8 @@ statement for sources with fixed roots (Section 14.3, Stage B), any cut tree
 that is not a co-spine, the reconstruction of a co-spine from a legal
 operation word, or any quantitative bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

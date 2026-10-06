@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceIsomorphism
 
 /-!
 # Extensional physical source quotient for equation (5.25)
@@ -37,6 +39,8 @@ belong to the raw labeled stage of Proposition 5.10, not to the later
 Definition-3.3 quotient that preserves only intrinsic root labels.  No
 unconditional injectivity or equation-(5.25) bijection is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

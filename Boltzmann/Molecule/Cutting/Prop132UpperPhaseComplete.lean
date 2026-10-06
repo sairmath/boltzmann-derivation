@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
 
 /-!
 # One complete original 2CONNUP upper phase
@@ -8,6 +10,8 @@ first prescribed cut and the constructed frozen-focus tail form one
 original Run. Exhaustion restores canonical boundary geometry for cleanup;
 the only possible Four is the anchor and each actual pair is 33A.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

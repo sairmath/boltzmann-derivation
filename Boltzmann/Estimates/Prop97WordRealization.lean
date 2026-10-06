@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Molecule.ActualTerminalEmptyBudget
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Molecule.ActualTerminalEmptyBudget
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # The same I2 word, actual cut tree and complete EMPTY terminals
@@ -11,6 +13,8 @@ dependent sum of the two actual branch counts. An EMPTY terminal retains
 its real edge and zero-atom geometry; it is never replaced by an atom.
 The EMPTY integral consumer remains with the shared analysis worker.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

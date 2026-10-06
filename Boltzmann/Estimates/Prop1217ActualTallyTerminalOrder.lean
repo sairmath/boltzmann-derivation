@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
-import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
+public import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # Original tally chronology is the actual terminal chronology
@@ -10,6 +12,8 @@ spine. Disjoint original selected sets retain their order under its literal
 atom partition and actual terminal enumeration. Empty components remain in
 the enumeration; no independent ordering certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

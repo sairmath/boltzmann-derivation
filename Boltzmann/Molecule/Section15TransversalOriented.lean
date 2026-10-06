@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15TransversalValence
+module
+
+public import Boltzmann.Molecule.Section15TransversalValence
 
 /-!
 # Section 15: oriented closure stages
@@ -8,6 +10,8 @@ Proposition 15.4 (2). All oriented stages retain original bond identities.
 The side-valence argument ensures that every child or parent of an activated
 atom is already in the corresponding oriented stage or in the original base.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

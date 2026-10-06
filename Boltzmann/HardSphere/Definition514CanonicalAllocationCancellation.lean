@@ -1,4 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

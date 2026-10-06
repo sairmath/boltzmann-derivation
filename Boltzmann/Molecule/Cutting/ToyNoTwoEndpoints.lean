@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # No two ov-segments from original bond endpoint injectivity
@@ -14,6 +16,8 @@ This is a conditional structural implication. It does not construct the
 endpoint injectivity premise, prove general Proposition 10.4, or provide a
 physical state. No atom, edge, segment, or graph carrier is redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

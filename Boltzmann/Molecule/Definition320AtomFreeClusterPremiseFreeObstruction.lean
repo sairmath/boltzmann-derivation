@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummandAuxiliaryClusters
+module
+
+public import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummandAuxiliaryClusters
 
 /-!
 # Atom-free Definition-3.20 transport without a cluster-data premise
@@ -38,6 +40,8 @@ crossing line sets and the four representative clauses; and equation (3.17),
 printed page 34, uses the literal condition `r(M) = H` on each regular-`F`
 root fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

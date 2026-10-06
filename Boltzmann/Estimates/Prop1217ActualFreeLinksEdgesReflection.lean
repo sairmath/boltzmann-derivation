@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Actual free links retain their literal original port meaning
@@ -12,6 +14,8 @@ same-segment connectivity reflects to the original classes of the literal
 ports, including affected classes. No physical initial-link reader or
 goodness certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

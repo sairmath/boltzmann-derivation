@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
+module
+
+public import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
 
 /-!
 # The original physical overlap order inside one rooted component
@@ -9,6 +11,8 @@ not all labels in the base C-molecule. The original possible-overlap map
 is retained, including its orientation swap away from those components.
 The comparison reads the original four-coordinate physical key.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

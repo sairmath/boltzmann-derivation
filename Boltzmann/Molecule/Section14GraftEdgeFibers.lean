@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftRootTraversal
+module
+
+public import Boltzmann.Molecule.Section14GraftRootTraversal
 
 /-! # Proposition 14.4: exact original particle-edge fibers in the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

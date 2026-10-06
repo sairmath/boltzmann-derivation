@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
 
 /-!
 # Actual free-build frames for original C-three readback
@@ -14,6 +16,8 @@ chronological earlier atoms and original ports remain attached to that run.
 The required canonical fixed-port and same-tree phase consumers are built
 on these literal frames; other component types keep their own dispatch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

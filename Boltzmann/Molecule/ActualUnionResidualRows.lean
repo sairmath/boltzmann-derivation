@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.ActualMaskCausalReadback
-import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.ActualMaskCausalReadback
+public import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Actual union-mask scheduled residual rows and radial factors
@@ -27,6 +29,8 @@ still has its one scalar and one radial factor. Empty products remain one.
 No printed off-contact flux identification, step/global measure induction,
 source disintegration, radial transport or profile limit is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

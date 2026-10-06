@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualDeletedFreePhaseReadback
-import Boltzmann.Molecule.ActualDeletedComplementSource
-import Boltzmann.Molecule.ActualDeletedRegularExtensions
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreePhaseReadback
+public import Boltzmann.Molecule.ActualDeletedComplementSource
+public import Boltzmann.Molecule.ActualDeletedRegularExtensions
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # Actual complement-source free-state readback
@@ -17,6 +19,8 @@ assumed. Every genuine extra tuple is allowed, with one own-source AE set
 working simultaneously for all extra tuples. The zero-extra APIs remain
 available for the mixed-{2} consumer. This does not normalize any source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

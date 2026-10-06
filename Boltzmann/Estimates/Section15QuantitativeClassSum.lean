@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeCountGrouping
-import Boltzmann.Estimates.Section15QuantitativeSum
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountGrouping
+public import Boltzmann.Estimates.Section15QuantitativeSum
 
 /-!
 # One layer of the Proposition 6.3 class sum, from the count and a class rate
@@ -30,6 +32,8 @@ scalar summation is proved below.  This is not Proposition 6.3: the layer sum
 of (3.20), the error term, the particle-large branch and the rate itself are
 separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

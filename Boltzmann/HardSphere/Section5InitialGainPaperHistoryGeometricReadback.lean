@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperHistory
-import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperHistory
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
 
 /-!
 # The corrected PAPER history and its same-coordinate geometric bound
@@ -10,6 +12,8 @@ history carrier; its null-image and weighted-fiber proofs are reused.
 The initial gain is introduced once at index zero. Genuine PAPER L1 supplies
 the final positive-integral comparison without geometric L1 assumptions.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainPaperHistoryGeometricReadback

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Remark105
+module
+
+public import Boltzmann.Molecule.Cutting.Remark105
 
 /-!
 # A particle line crosses a thin boundary through at most one bond
@@ -9,6 +11,8 @@ second along the actual parent chain. Original thin order contradicts
 their being on opposite sides of the same boundary. This proves bond
 identity from line identity without a boundary-injectivity certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

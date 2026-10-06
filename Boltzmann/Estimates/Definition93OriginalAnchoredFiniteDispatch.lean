@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Definition93OriginalAllBottomSignedReorientation
-import Boltzmann.Estimates.Definition93OriginalOpposedOCSignedReorientation
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
-import Boltzmann.Estimates.OrientedOriginalSignedRadonNikodymEitherGain
-import Boltzmann.Estimates.OriginalTwoTopSignedRadonNikodymGain
-import Boltzmann.Estimates.OriginalTwoTopSerialSignedRadonNikodymGain
-import Boltzmann.Estimates.OriginalTwoTopOSignedRadonNikodymGain
-import Boltzmann.Estimates.IncomingOMixedSignedRadonNikodymGain
-import Boltzmann.Estimates.Definition93IncomingOMixedOSignedReorientation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+module
+
+public import Boltzmann.Estimates.Definition93OriginalAllBottomSignedReorientation
+public import Boltzmann.Estimates.Definition93OriginalOpposedOCSignedReorientation
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+public import Boltzmann.Estimates.OrientedOriginalSignedRadonNikodymEitherGain
+public import Boltzmann.Estimates.OriginalTwoTopSignedRadonNikodymGain
+public import Boltzmann.Estimates.OriginalTwoTopSerialSignedRadonNikodymGain
+public import Boltzmann.Estimates.OriginalTwoTopOSignedRadonNikodymGain
+public import Boltzmann.Estimates.IncomingOMixedSignedRadonNikodymGain
+public import Boltzmann.Estimates.Definition93IncomingOMixedOSignedReorientation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
 
 /-!
 # Finite dispatch for an anchored original {33A} boundary
@@ -35,6 +37,8 @@ flag retagging, global reversal, every-physical-fiber claim or ambient
 essential-input restriction. The explicit anchored geometry is not yet
 eliminated from this endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

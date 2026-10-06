@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Transport the actual O-deletion chain through free end retagging
@@ -10,6 +12,8 @@ cases. Bottom and top ends are transported by their literal edge maps,
 and every actual unordered initial-link endpoint pair commutes. No new
 deletion-existence premise or fixed-end splice case is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

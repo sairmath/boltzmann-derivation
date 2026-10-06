@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14SurfaceSignedLimit
+module
+
+public import Boltzmann.Molecule.Section14SurfaceSignedLimit
 
 /-! # Section 14: measurability of the original signed surface source at every diameter -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

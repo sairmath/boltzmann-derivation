@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEdgePiece
-import Boltzmann.HardSphere.AlexanderIncomingTimeSlots
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgePiece
+public import Boltzmann.HardSphere.AlexanderIncomingTimeSlots
 
 /-!
 # Actual incoming intervals lie in the constructed named-edge pieces
@@ -11,6 +13,8 @@ share the actual initial time. Thus the selected edge map contains the real
 initial, consecutive and final intervals, including every incoming endpoint.
 No new realization certificate or exhaustion premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

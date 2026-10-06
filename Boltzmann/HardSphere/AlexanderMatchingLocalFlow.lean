@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.AlexanderMatchingFreeTimeShift
-import Boltzmann.HardSphere.AlexanderMatchingSmoothAtlas
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
-import Boltzmann.HardSphere.AlexanderInvariantQuotientLocalMatching
-import Mathlib.Geometry.Manifold.ContMDiff.Atlas
-import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingFreeTimeShift
+public import Boltzmann.HardSphere.AlexanderMatchingSmoothAtlas
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientLocalMatching
+public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
+public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-!
 # Actual local chart-conjugated free-time flow
@@ -22,6 +24,8 @@ carrier; no global realization is assumed for every ordinary representative.
 Volume preservation and openness of the full finite-window existence domain
 are separate conclusions not asserted in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

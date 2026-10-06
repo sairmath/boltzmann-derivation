@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
 
 /-!
 # Forward uniqueness among literal local original trajectories
@@ -18,6 +20,8 @@ agreement extends it. This proves equality on the entire closed forward
 interval, including a possible incoming collision value at its right
 endpoint. No global extension or finite collision count is involved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

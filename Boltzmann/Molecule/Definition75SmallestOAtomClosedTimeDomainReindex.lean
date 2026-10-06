@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ClosedScheduleTimeDomain
-import Boltzmann.Molecule.Definition75SmallestOAtomTimeReindex
+module
+
+public import Boltzmann.Molecule.Definition75ClosedScheduleTimeDomain
+public import Boltzmann.Molecule.Definition75SmallestOAtomTimeReindex
 
 /-!
 # Proposition 7.5: closed time-domain reindexing after the smallest O deletion
@@ -21,6 +23,8 @@ No cardinality equality is used as a coordinate identification. This file
 does not replace closed endpoints by strict ones, transport phase variables
 or trajectory indicators, prove equation (7.15), or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

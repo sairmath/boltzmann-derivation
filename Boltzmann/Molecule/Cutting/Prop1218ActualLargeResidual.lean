@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
-import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+public import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 
 /-!
 # Actual large-branch producer consumed at the original Option 1 residual
@@ -13,6 +15,8 @@ The original source, constant, small-lower and physical goodness premises
 remain explicit. Other source branches and their physical realization are
 not proved by this application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

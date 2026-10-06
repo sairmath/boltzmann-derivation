@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 
 /-!
 # Literal marked coordinates under relabeling of the same molecule data
@@ -9,6 +11,8 @@ maps here follow those lines. The complete original marked input and
 mixed nonroot integral commute pointwise with those actual maps, retaining
 the same supplied deletion and canonical physical configuration chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

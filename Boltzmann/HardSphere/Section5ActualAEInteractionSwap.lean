@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
-import Boltzmann.HardSphere.Section5TopologicalInteractions
-import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
+module
+
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
+public import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 
 /-!
 # Slot symmetry of the actual Definition 5.3 interaction
@@ -12,6 +14,8 @@ the proved actual raw Boolean invariance transfers its truncation branch.
 The body and stronger events share the contact and raw-gate comparison.
 These identities hold pointwise, including exceptional selected inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

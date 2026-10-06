@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MaxwellianDensity
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
 
 /-!
 # Finite spatially weighted mass from the essential Maxwellian bound
@@ -11,6 +13,8 @@ The essential velocity bound is integrated only after supplying a genuine
 integrable spatial weight. The unweighted spatial volume is not declared
 finite, and no unweighted mass propagation or solution theorem is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Strict-contact evaluation of the actual anchored G source
@@ -24,6 +26,8 @@ an every-original-mixed-fixed-fiber identity. No dimension or epsilon
 positivity is needed for these conditional local laws. The explicit
 no-empty geometry is retained to supply G's existing bottom-pair chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

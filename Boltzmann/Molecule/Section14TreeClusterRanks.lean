@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.ActualExactClusterRankSum
-import Boltzmann.Molecule.ActualSkeletonRawRankBound
+module
+
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.ActualExactClusterRankSum
+public import Boltzmann.Molecule.ActualSkeletonRawRankBound
 
 /-!
 # Definition 14.1: every exact cluster of a single-layer tree has rank zero
@@ -11,6 +13,8 @@ number forces every summand to vanish. The argument includes mixed C/O
 trees and collision-free clusters, and does not assume a cluster budget or
 a full/all-C molecule. The sole atom layer is derived from its bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

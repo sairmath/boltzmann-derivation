@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyBottomSource
-import Boltzmann.Molecule.ActualBottomCJointNativeSource
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
+module
+
+public import Boltzmann.Molecule.ActualEmptyBottomSource
+public import Boltzmann.Molecule.ActualBottomCJointNativeSource
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
 
 /-!
 # Actual bottom-C original consumers of an empty fixed-child refinement
@@ -17,6 +19,8 @@ all outer free/empty components, complete original Q, free observation,
 signed clocks, literal event and original epsilon factor remain unchanged.
 This is an empty-refinement consumer, not arbitrary bottom-tree closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition83GeneralCutLayers
-import Boltzmann.Molecule.Cutting.ToyCutLinkData
-import Boltzmann.Molecule.Core
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutLayers
+public import Boltzmann.Molecule.Cutting.ToyCutLinkData
+public import Boltzmann.Molecule.Core
 
 /-!
 # Actual layered and linked general-cut molecule
@@ -16,6 +18,8 @@ certificate is a premise. This whole molecule has not yet been identified
 with a disjoint union of separately linked free/fixed outputs; component
 selection and all prescribed-variable/operator bridges remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

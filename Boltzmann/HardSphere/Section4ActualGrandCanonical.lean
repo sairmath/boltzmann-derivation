@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4ActualPositiveIteration
-import Boltzmann.HardSphere.Section4OriginalInitialL1
-import Boltzmann.HardSphere.AlexanderExtendedOriginalSignedAgreement
+module
+
+public import Boltzmann.HardSphere.Section4ActualPositiveIteration
+public import Boltzmann.HardSphere.Section4OriginalInitialL1
+public import Boltzmann.HardSphere.AlexanderExtendedOriginalSignedAgreement
 
 /-!
 # Actual grand-canonical tails and the Chapter 4 decomposition
@@ -12,6 +14,8 @@ transport contraction. Fubini and Tonelli give tail integrability and
 absolute series convergence on the correct retained-configuration conull
 set. No convergence premise or legacy semantic sector record is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

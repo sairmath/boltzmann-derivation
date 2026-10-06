@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
 
 /-!
 # Actual error forest domination on retained/discarded fibers
@@ -8,6 +10,8 @@ regimes. AL-prime is bounded by one even when its error-regime factors are
 not retained-local. The actual finite geometric fibers therefore give the
 printed domination without a false locality assertion for error AL-prime.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

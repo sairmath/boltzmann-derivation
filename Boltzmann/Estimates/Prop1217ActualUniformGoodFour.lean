@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualUniformGoodThree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformGoodThree
 
 /-!
 # A uniform actual four-witness satisfies Definition 9.4
@@ -7,6 +9,8 @@ The witness names the same original ports on the whole support cell.
 The original prior free/bond port is proved to lie in this tally's actual
 earlier component list; links are read from the supplied physical data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

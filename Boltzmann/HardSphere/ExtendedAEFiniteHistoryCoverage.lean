@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
-import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
-import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+public import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
+public import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
 
 /-!
 # Genuine finite-word coverage with only AE-selected E-trajectories
@@ -23,6 +25,8 @@ This is a one-way branch coverage result conditional on the source
 Alexander input, not an existence proof for that input, measurable flow,
 branch converse/partition, separation or integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

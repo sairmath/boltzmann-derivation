@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
 
 /-!
 # Exact strict timed collision words of actual component projections
@@ -28,6 +30,8 @@ independently evaluated reduction oracle, semantic restriction closure,
 or a prescribed-flow factorization. The exact shared chronological-list
 proof now lives with the general-prescription extension.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

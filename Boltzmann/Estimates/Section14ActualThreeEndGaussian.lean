@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualThreeAngularNormal
-import Boltzmann.Molecule.Section14RegularRelativeSpeed
+module
+
+public import Boltzmann.Estimates.Section14ActualThreeAngularNormal
+public import Boltzmann.Molecule.Section14RegularRelativeSpeed
 
 /-!
 # Actual normal Three consumes the allocated signed-end Gaussian
@@ -13,6 +15,8 @@ with width beta/8, independent of L. This consumes the pointwise weight
 allocated in fixed1185 on the route (14.29) to (14.28)/P6.1. It does not
 identify the whole copied mixed-source word with the physical source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

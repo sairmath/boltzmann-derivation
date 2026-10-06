@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedNativeRootTransport
-import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
+module
+
+public import Boltzmann.Molecule.ActualNestedNativeRootTransport
+public import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
 
 /-!
 # Actual nested root-coordinate local profiles converge to the original source
@@ -18,6 +20,8 @@ This gives an actual signed/L1 consumer of the whole-root vector law,
 not the remaining independent full FX bond-space kernel or the physical
 operator endpoint. No independent weak child limits are exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

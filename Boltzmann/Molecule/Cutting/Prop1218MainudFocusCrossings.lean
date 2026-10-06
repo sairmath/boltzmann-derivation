@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCycleCrossings
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCycleCrossings
 
 /-!
 # Same-focus crossing charge with the original single anchor exception
@@ -8,6 +10,8 @@ degree at most three, and after the first cycle the anchor is absent.
 Thus the local crossing charges sum with at most twice the one original
 degree-four anchor exception, on the same chronological execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

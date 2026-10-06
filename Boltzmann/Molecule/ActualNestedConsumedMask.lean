@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Original-coordinate masks for a cut followed by its free-child cut
@@ -11,6 +13,8 @@ by the first cut contribute only coordinates already in the first mask.
 This is geometric mask transport, not a composition of singular measures.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

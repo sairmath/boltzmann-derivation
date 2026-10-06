@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainAttachmentEdges
-import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainAttachmentEdges
+public import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
 
 /-!
 # The original ordered PAPER factor after initial-link attachment
@@ -9,6 +11,8 @@ Their constructed BODY witnesses keep the same maximal pieces, and hence
 the same closed-window contacts and original truncation test. The original
 O clocks and ordering are transported without changing the native flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

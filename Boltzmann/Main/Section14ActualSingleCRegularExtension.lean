@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Section14PhysicalInputNormalization
-import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
-import Boltzmann.Estimates.Section14ActualFNativePaperStep
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Section14PhysicalInputNormalization
+public import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
+public import Boltzmann.Estimates.Section14ActualFNativePaperStep
 
 /-!
 # The original single-C regular extension at its physical root
@@ -21,6 +23,8 @@ The canonical presentation may place the root in either slot. No retained
 fiber equality, physical-flow equality, density qualification or exceptional
 fixed slice is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

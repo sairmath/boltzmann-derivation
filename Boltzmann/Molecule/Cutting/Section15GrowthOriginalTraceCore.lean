@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
 
 /-!
 # Original records of the literal unsplit growth executor
@@ -10,6 +12,8 @@ original survivor set before each action. The positionwise shape relation
 uses the unchanged actual output list. No elementary shape, physical
 goodness, positive degree, or final shape count is a construction premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

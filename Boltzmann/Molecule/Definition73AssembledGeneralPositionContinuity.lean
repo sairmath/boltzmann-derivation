@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
 
 /-!
 # Actual assembled position continuity for regular C/O data
@@ -25,6 +27,8 @@ premise. This position statement does not claim collision/overlap geometry,
 full admissibility, maximal-piece equivalence, an associated reduction,
 a prescribed-flow indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # Every actual fixed-side copied STAR has its literal O simple pair
@@ -11,6 +13,8 @@ have equal values at the moment of creation. The original labels, selection
 and complete output carriers are unchanged. No global regularity or output
 pairing hypothesis is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

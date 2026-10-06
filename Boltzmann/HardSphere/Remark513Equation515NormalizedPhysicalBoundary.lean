@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
-import Boltzmann.HardSphere.Remark513Equation532Definition511
+module
+
+public import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
 
 /-!
 # Normalized physical equation-(5.15) boundary
@@ -20,6 +22,8 @@ the operator between selected normalized charts.
 No recurrence theorem is changed here, and no covariance is asserted for
 arbitrary one-layer molecules outside the exact regular domain.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

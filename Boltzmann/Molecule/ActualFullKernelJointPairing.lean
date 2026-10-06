@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFullKernelSignedTransport
-import Boltzmann.Molecule.ActualNestedNativeRootTransport
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualFullKernelSignedTransport
+public import Boltzmann.Molecule.ActualNestedNativeRootTransport
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Full ordered FF/FX/first-fixed pairing on the original joint source
@@ -19,6 +21,8 @@ assumed. Empty coordinate groups and d = 0 are retained. Particular profile
 applications must discharge the explicit original Integrable test premise.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

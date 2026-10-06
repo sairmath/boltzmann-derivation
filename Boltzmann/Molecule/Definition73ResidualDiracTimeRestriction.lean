@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracConditionalIntegral
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracConditionalIntegral
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Exact all-atom time restrictions of the residual-Dirac comparison
@@ -26,6 +28,8 @@ are allowed by the measurable-equivalence lower-integral theorem. There
 is no ambient endpoint or tie-null substitution, all-schedule partition,
 physical indicator identification, or full associated-operator claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

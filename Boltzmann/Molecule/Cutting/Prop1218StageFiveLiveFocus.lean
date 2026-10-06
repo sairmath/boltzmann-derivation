@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelectionSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelectionSource
 
 /-!
 # The actual live descendant focus of a Stage 5 region
@@ -8,6 +10,8 @@ region. The focus follows only surviving bonds in the whole current state.
 Every other focus atom has degree four, giving the initial local fixed-end
 conditions without identifying live paths with ambient descendant paths.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

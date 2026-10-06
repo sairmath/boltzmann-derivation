@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseNoInitialLinkPreservation
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenroseNoInitialLinkPreservation
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Physical raw carrier for equation (5.25)
@@ -29,6 +31,8 @@ physical particle label.  This file defines only the raw source, the raw
 created representative, and the created quotient class.  It does not put a
 setoid on source presentations and asserts no injectivity or bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

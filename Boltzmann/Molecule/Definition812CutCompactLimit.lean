@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
-import Boltzmann.Molecule.Definition812CutLocalFactors
-import Boltzmann.Molecule.Definition812CutOrderedRealIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
+public import Boltzmann.Molecule.Definition812CutLocalFactors
+public import Boltzmann.Molecule.Definition812CutOrderedRealIntegral
 
 /-!
 # Constructed local residual profiles and compact ordered cut limits
@@ -24,6 +26,8 @@ regular measure with unrestricted Delta. Arbitrary fixed-end singular
 composition, general O-segment surgery and discontinuous physical/whole-D
 tests remain outside this result. See docs/CUT_COMPACT_LIMIT_C544.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

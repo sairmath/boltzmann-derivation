@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualFortyFourRegularityFreeTransfersB
-import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Estimates.Section92ActualFortyFourRegularityFreeTransfersB
+public import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # The regularity-free `{44}` certificate of a B-fold piece, from Definition 9.4(3d)
@@ -42,6 +44,8 @@ of `Section92ActualFortyFourRegularityFreeTransfersB`:
 
 No regularity after fixing is used or produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutInternalBottom
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInternalBottom
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
 
 /-!
 # Actual first-cut history coordinates retaining all original clocks
@@ -13,6 +15,8 @@ ordered phase pairs and signed times at the SAME numerical index.
 This is the concrete H(phi,k) coordinate map for the original 14.28
 backward source exchange; a reverse-step source equality is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

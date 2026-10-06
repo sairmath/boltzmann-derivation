@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
 
 /-!
 # Actual UP on the remaining upper carrier with the original Four budget
@@ -8,6 +10,8 @@ no C-top fixed end. Construct its actual complete general C/O UP trace and
 tally. The existing global full-component injection charges its Four cuts
 to the original upper full-component counter, even after earlier cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

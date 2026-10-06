@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFourTwoBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFourTwoBound
 
 /-!
 # The same complete MAINUD tally counts every actual 33 as good
@@ -9,6 +11,8 @@ one complete producer and preserve the same P, L, T and all their trace
 and potential facts. The resulting crossing bound keeps its separately
 proved sharper coefficients four and two.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

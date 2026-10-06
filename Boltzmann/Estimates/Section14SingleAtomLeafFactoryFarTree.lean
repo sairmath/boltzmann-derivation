@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
-import Boltzmann.Molecule.ActualTerminalClassReflection
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
+public import Boltzmann.Molecule.ActualTerminalClassReflection
 
 /-!
 # The far `{33A}` pair bound on a sided spine, at the tree level (node B5r, H1)
@@ -32,6 +34,8 @@ step integrals of the local factors are the leaf integrals almost surely
 and `section14_(pinned_)two_leaf_contact_bound` apply. The smallness condition depends only on
 `d` and the clock bound `T`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

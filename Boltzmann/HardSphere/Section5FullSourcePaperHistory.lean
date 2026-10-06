@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
-import Boltzmann.HardSphere.Section5LiteralInitialForestIntegrable
-import Boltzmann.HardSphere.Section5FullSourceDeletion
-import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+public import Boltzmann.HardSphere.Section5LiteralInitialForestIntegrable
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
+public import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The genuine paper history of each original full regular source
@@ -22,6 +24,8 @@ at almost every literal root. This is not the unweighted geometric
 fullSourceWeight. Comparison with the structural geometric operator product
 and its whole-molecule positive majorant remains a separate readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.SlotForestShapeCounting
+module
+
+public import Boltzmann.Combinatorics.SlotForestShapeCounting
 
 /-!
 # Count complete decorated shapes together with both ends of every extra bond
@@ -9,6 +11,8 @@ own shape. The word carrier has exactly (k*n)^(2*R) elements. Combining it
 with the complete decorated shape preserves the original two-endpoint cost.
 This is a finite ambient code count; molecule reconstruction is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

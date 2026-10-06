@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # The global F-class enumeration obstruction in Proposition 3.25
@@ -31,6 +33,8 @@ Paper map: Definition 3.3 and Definition 3.20 specify the quotient and its
 representatives; equation (3.17), printed page 34, uses the fixed condition
 `r(M) = H` that motivates the corrected fiber boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

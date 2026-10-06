@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualPhysicalCutoff
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPhysicalCutoff
 
 /-!
 # Actual selected thin layers belong to the original refinement range
@@ -9,6 +11,8 @@ same ell1, while any selected lower thin layer lies below its upper thin
 layer. Thus both physical layers are in the actual originally chosen range.
 No chosen-membership certificate or extra refinement above ell1 is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

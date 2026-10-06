@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # The matching of the linked empty ends and the canonical unpaid ends
@@ -49,6 +51,8 @@ every matched end (the empty–empty links at the terminal, the empty–partner
 links at the partner's node or the terminal piece) is the analytic transfer of
 the per-leaf route.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

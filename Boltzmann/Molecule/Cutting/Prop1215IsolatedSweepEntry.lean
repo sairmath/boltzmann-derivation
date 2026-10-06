@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThinLowerSweepGuard
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThinLowerSweepGuard
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # The actual inner sweep constructs the isolated DOWN entry guard
@@ -11,6 +13,8 @@ band, has no degree-two atom and supplies the isolated DOWN side guard.
 This module records the actual degree-two trace, not an elementary tally
 or a cost certificate for that trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

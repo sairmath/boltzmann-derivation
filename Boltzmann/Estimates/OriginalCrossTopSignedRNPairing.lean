@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalCrossTopActualSignedRNBound
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OriginalCrossTopActualSignedRNBound
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # The actual original cross-top signed RN pairing on native boundary L1
@@ -24,6 +26,8 @@ applied, and no auxiliary-presentation or source-law premise is supplied.
 No physical prescribed fiber, arbitrary ambient-AE restriction or
 unrestricted Delta law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

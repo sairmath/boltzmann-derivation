@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
-import Boltzmann.Molecule.ActualOneFixedOPresentation
-import Boltzmann.Molecule.ActualAnchoredOAngularSource
+module
+
+public import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
+public import Boltzmann.Molecule.ActualAnchoredOAngularSource
 
 /-!
 # Actual whole-{3} copy: the original source contains its native O operator
@@ -23,6 +25,8 @@ This inserts one actual terminal native O operator with its coupled rest.
 It is not a product of independent terminal kernels or full P8.18.
 Ignored uncompiled prototype; ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

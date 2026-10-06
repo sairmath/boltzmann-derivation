@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
 
 /-!
 # The first lower cut in Definition 13.12(8)
@@ -10,6 +12,8 @@ that atom leaves only degrees three and four. Its new marks are precisely
 the old boundary, and each actual surviving component contains at most
 one such new mark. These are source-derived local facts for Lemma 13.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

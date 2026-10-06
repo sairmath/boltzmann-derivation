@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
-import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
+public import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Actual PAPER histories in the original full target-class sum
@@ -13,6 +15,8 @@ representative is verified to belong to that original target class, with
 the same literal root set. Nonfull original target classes contribute zero.
 The older unweighted nested-source summation identity is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

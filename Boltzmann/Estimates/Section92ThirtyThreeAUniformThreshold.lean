@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ThirtyThreeAOriginalObservable
+module
+
+public import Boltzmann.Estimates.Section92ThirtyThreeAOriginalObservable
 
 /-!
 # A fixed numerical threshold for the original good 33A consumer
@@ -10,6 +12,8 @@ Apply that threshold to the same original nonnegative Q and native source;
 neither the strict clock domain nor the physical reader is changed.
 This only supplies the local good 33A threshold, not a full legal-word rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

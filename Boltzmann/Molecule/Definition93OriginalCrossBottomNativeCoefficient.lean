@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCaseTwoNativeWeightGain
-import Mathlib.Data.ENNReal.Inv
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCaseTwoNativeWeightGain
+public import Mathlib.Data.ENNReal.Inv
 
 /-!
 # The exact original cross-bottom native coefficient
@@ -18,6 +20,8 @@ remain explicit here and must later come from the SAME original test's
 support. No source, profile, finite-mass or transformed-support law is
 assumed, and this scalar bridge does not itself assert an integral gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourOSerialIncomingStrongCloseGain
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourOSerialIncomingStrongCloseGain
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # All selected-end orientations of a weak-good `{44}`, without regularity
@@ -46,6 +48,8 @@ independence restores the SAME signed Q, source, clocks and normalization.
 Raw source L1 and the full coefficient are derived. No regularity, far/time-gap
 case, source law, supplied source L1 or physical Delta identification is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

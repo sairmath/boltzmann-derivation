@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Zero-extended normalized-tail post-L1 adapters
@@ -16,6 +18,8 @@ legacy sector majorant and are never inferred from normalization or absence
 of links.  No positivity, orbit coverage, or final equation-(5.39) consumer
 closure is asserted here.
 -/
+
+@[expose] public section
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule

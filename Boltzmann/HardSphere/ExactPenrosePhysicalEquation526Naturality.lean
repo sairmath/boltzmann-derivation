@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ComponentRestrictionNaturality
-import Boltzmann.HardSphere.RootedPenroseRetainedNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Criteria
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
+public import Boltzmann.HardSphere.RootedPenroseRetainedNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Criteria
 
 /-!
 # Physical naturality of the canonical equation-(5.26) split
@@ -19,6 +21,8 @@ the forward choice-independence condition for fixed `N`, `ell`, `s`, and
 physical parameters.  No reverse recombination faithfulness or pair
 coverage statement is made here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

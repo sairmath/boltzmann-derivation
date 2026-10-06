@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Actual incoming events in a topological reduction
@@ -15,6 +17,8 @@ explicit terminal-collision-freedom hypothesis rules out the closed endpoint.
 These are edge-carrier statements, not a line/particle graph isomorphism or
 an identification of source recollision numbers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

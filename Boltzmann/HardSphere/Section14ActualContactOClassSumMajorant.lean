@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section14ActualContactOInsertionPreimage
-import Boltzmann.HardSphere.Section14ActualRootWholeQJointIso
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.Remark513OrbitAverage
-import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import Boltzmann.HardSphere.Section14ActualContactOInsertionPreimage
+public import Boltzmann.HardSphere.Section14ActualRootWholeQJointIso
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.Remark513OrbitAverage
+public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # The concrete qualified-contact class sum
@@ -28,6 +30,8 @@ counted. All masses may be infinite.
 This is a bound for the concrete contact sum. It supplies no ordered-contact,
 AL-prime or residual coverage, and no logarithmic parameter estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

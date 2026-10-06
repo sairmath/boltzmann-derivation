@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
 
 /-!
 # Exact Galilean covariance and fixed-tuple readback of the nonserial kernel
@@ -30,6 +32,8 @@ every offset:
 
 No source law, density identity, fiber law or estimate is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

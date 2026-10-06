@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountFiber
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountFiber
 
 /-!
 # Section 15 count, step S5: grouping a class sum by `(|M|, ρ', κ)`
@@ -19,6 +21,8 @@ invariance of any integral, or value outside the indexed classes is used.
 Nonclaims: this is not Proposition 6.3, not equation (3.20), not an
 integral estimate, and FRONT's carrier is neither used nor asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

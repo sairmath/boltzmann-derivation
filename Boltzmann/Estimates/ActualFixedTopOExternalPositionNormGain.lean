@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The original O external-position event and SAME sharp input norm
@@ -25,6 +27,8 @@ No numerical B, source law, source L1 or ambient-AE singular trace is
 assumed. This is not the selected input's norm, an excluded-edge gain,
 arbitrary Borel own-norm extension, profile law or whole P9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

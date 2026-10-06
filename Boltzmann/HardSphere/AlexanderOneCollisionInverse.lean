@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollision
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollision
 
 /-!
 # Time reversal of the actual one-collision branch
@@ -7,6 +9,8 @@ The inverse reverses all velocities, applies the same positive-time branch,
 and reverses all velocities again. The contact time of the reversed output
 is proved to be `t - tau` from its actual contact and strict incoming laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

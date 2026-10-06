@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Binary exact component bounds for the inverse of equation (5.61)
@@ -15,6 +17,8 @@ The cluster cap is transported through the actual canonical restrictions
 recovering each summand, and through their complete deleted-cluster fibers.
 In particular empty ends and C-free components are not discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

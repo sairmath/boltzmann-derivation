@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
-import Boltzmann.Molecule.Cutting.Prop1218WeakSeedGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
+public import Boltzmann.Molecule.Cutting.Prop1218WeakSeedGoodness
 
 /-!
 # Actual SELECT and cleanup after the supplied same Stage 1 execution
@@ -9,6 +11,8 @@ only on the supplied Stage 1 run and retained-source facts. Exposing this
 core lets both Stage 2 branches share exactly one original R/V. No new
 Stage 1 execution or alternate retained molecule is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

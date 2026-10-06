@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
-import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
-import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
-import Boltzmann.Estimates.OutgoingMixedCrudeSourceBound
+module
 
-import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
-import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
-import Boltzmann.Estimates.IncomingMixedCrudeSourceBound
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
+public import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+public import Boltzmann.Estimates.OutgoingMixedCrudeSourceBound
+
+public import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
+public import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
+public import Boltzmann.Estimates.IncomingMixedCrudeSourceBound
 
 /-!
 # The SAME actual mixed 33A source has normal and good bounds
@@ -17,6 +19,8 @@ bound and the good estimate to that SAME source before choosing tests.
 No additional event or smallness is used for the normal bound.
 Consumer: selected/unselected actual 33A factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

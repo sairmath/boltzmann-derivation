@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
 
 /-!
 # Empty initial history and the generated history of the completed tally
@@ -10,6 +12,8 @@ actual completed tally cannot destroy it. This permits the non-weak
 algorithm to choose its tally before its faithful final history is known,
 without reading fabricated prior components from arbitrary input history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

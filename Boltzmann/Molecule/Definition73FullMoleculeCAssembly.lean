@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
-import Boltzmann.Molecule.ODeletionCanonicalConsequences
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
+public import Boltzmann.Molecule.ODeletionCanonicalConsequences
 
 /-!
 # Genuine C-molecule assemblies for full regular source molecules
@@ -26,6 +28,8 @@ actual C-assembly existence/coherence results, NOT prescribed dynamics,
 a shortened-prefix oracle, exceptional-set removal, a singular-measure
 identity or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop129ActualLineGraphConnections
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.Estimates.Prop129ActualLineGraphConnections
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # The literal line graph of an actual closed-prefix restriction
@@ -14,6 +16,8 @@ the literal atom naming and the identity on original particle lines.
 This restriction is a proof carrier only; no physical molecule, history,
 layer interval or source budget is replaced in the final region reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

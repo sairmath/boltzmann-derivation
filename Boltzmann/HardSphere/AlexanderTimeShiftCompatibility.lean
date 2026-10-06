@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BareExtendedCertificateRestart
-import Boltzmann.HardSphere.AlexanderExtendedTimeShift
+module
+
+public import Boltzmann.HardSphere.BareExtendedCertificateRestart
+public import Boltzmann.HardSphere.AlexanderExtendedTimeShift
 
 /-!
 # Exact compatibility of the two literal trajectory translations
@@ -10,6 +12,8 @@ nonnegative time, including the incoming value at the restart endpoint.
 No regularity, collision exclusion, or almost-everywhere replacement is
 needed for this representation bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

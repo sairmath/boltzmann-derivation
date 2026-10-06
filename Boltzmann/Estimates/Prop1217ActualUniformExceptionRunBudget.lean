@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
-import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
+public import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
 
 /-!
 # SAME original family Runs on a whole physical cell
@@ -20,6 +22,8 @@ consumer reads the NEW corrected bad indices on its native cell and the
 literal original-state preimage of that cell. Empty original supports
 remain an explicit branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

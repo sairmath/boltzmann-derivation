@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop123Components
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop123Components
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

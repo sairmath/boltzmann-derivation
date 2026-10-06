@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ZeroCollisionFormula
+module
+
+public import Boltzmann.Molecule.Section14ZeroCollisionFormula
 
 /-!
 # Equation (14.20): change of variables in the actual local integral
@@ -8,6 +10,8 @@ positive-flux coordinates. The whole test, including its physical clock
 restriction and both child inputs, is retained. The measure is the existing
 unnormalized signed-time/sphere/velocity product; no kernel is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

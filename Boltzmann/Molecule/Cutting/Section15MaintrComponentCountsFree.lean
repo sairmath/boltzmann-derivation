@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsSeed
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
-import Boltzmann.Molecule.Cutting.Section15TransFinalSweep
-import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsSeed
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
+public import Boltzmann.Molecule.Cutting.Section15TransFinalSweep
+public import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
 
 /-!
 # Section 15: original seed witnesses on the actual selected free output
@@ -12,6 +14,8 @@ complete molecules. Both are decoded through their constructed original
 atom/port/bond maps. The seed connectivity and degrees below are transported
 through those maps; no output correspondence is a hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

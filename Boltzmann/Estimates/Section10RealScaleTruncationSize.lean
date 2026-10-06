@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RealScaleTruncationSource
-import Boltzmann.Molecule.Section15ExactTruncationLayerCount
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleTruncationSource
+public import Boltzmann.Molecule.Section15ExactTruncationLayerCount
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Original truncation-error raw sizes and rho at the original real scales
@@ -12,6 +14,8 @@ Lower layers reuse existing complete C/O carrier estimates. No rounded
 strict trigger, extra top cluster bound or quantitative counting premise is
 introduced. The SAME sizeExponent(d,L) and original epsilon suffice.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

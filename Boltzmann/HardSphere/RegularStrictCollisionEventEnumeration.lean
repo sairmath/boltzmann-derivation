@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The chronological identities of actual strictly-past collision events
@@ -21,6 +23,8 @@ This is an event representation, not a collision-word realization, a
 governing-rule test, a measurable choice of event codes or an AE assertion.
 No exclusion of the terminal collision or extra pair alignment is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

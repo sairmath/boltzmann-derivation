@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop132TwoConnections
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132TwoConnections
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # The fixed original connection set and actual 2CONNUP upper cut
@@ -11,6 +13,8 @@ lower degree-three atom between the displayed endpoints on that segment.
 Step (4) searches this fixed union, but tests survival, degree and
 ov-adjacency in the current whole state. Every resulting pair is 33A.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

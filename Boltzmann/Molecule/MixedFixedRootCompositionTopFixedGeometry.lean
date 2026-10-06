@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
-import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+public import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Geometry of a childless single-atom fixed cut
@@ -23,6 +25,8 @@ Proved here, from the actual ordered cut incidence:
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

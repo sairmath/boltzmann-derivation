@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.InitialSpatialTranslationBound
-import Boltzmann.Kinetic.CollisionSpatialIncrement
+module
+
+public import Boltzmann.Estimates.InitialSpatialTranslationBound
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
 
 /-!
 # The original initial all-velocity spatial-essential increment
@@ -17,6 +19,8 @@ as a hypothesis, not asserted in arbitrary dimension. No new pointwise gradient
 bound, velocity continuity, evolved spatial regularity, propagated norm, or
 desired translation modulus is assumed. Finiteness precedes real conversion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

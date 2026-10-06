@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveMacroShapes
-import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveMacroShapes
+public import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
 
 /-!
 # Actual complete binary outputs of the nonprimitive pair refinement
@@ -11,6 +13,8 @@ outer remainder is retained by the existing macro executor. Shapes are
 transported from original port forms, not counted from a supplied list.
 This module does not yet assert native weak-goodness of the first output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

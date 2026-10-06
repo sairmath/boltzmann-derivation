@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
 
 /-!
 # Coherent maps between original source choices preserve all piece labels
@@ -10,6 +12,8 @@ Working backwards through its actual interface squares and using rigidity
 of the SAME original representative section derives every other label law.
 There is no extra hypothesis fixing intermediate roots or previous subsets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

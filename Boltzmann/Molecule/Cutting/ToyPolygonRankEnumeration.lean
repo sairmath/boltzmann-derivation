@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
-import Mathlib.Logic.Equiv.Fin.Rotate
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Explicit original-label enumeration for each polygon group
@@ -11,6 +13,8 @@ sorting. Its later identification with `Tuple.sort` requires the actual
 height and velocity inequalities. No equivalence is selected from matching
 cardinalities, and no physical rank assertion is made in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

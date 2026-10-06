@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+module
+
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
 
 /-!
 # The retained original link in the SAME native component joint integral
@@ -10,6 +12,8 @@ is used directly for that test. No event factorization, finite mass,
 component distinctness, earlier order or quantitative gain is assumed.
 This scratch consumer is uncompiled until ROOT records a strict receipt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
-import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
-import Boltzmann.Main.ReservedWeightFreeTransport
-import Boltzmann.Estimates.ENNHalfSingularConversion
+module
+
+public import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
+public import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
+public import Boltzmann.Main.ReservedWeightFreeTransport
+public import Boltzmann.Estimates.ENNHalfSingularConversion
 
 /-!
 # Actual-source reserved-weight spatial-essential Volterra comparison
@@ -26,6 +28,8 @@ ordinary Bol-norm identification, gradient propagation, or full (A.5).
 No evolution inequality, norm finiteness, time integrability, or evolved
 spatial/velocity regularity is supplied as a source premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

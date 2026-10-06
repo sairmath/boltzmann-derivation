@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutRegularSequence
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
-import Boltzmann.Molecule.LayerOccurrenceQuotient
+module
+
+public import Boltzmann.HardSphere.LayerCutRegularSequence
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
+public import Boltzmann.Molecule.LayerOccurrenceQuotient
 
 /-!
 # Actual cut-sequence tagged lines are the original layer occurrences
@@ -15,6 +17,8 @@ assumed or concluded by this carrier equivalence alone.
 Source: Definitions 3.1 and 3.18, pages 25--26 and 31, and the actual
 layer merge in (5.87)--(5.88), pages 57--58, of locked arXiv:2408.07818v3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

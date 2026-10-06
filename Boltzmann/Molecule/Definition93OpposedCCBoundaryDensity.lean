@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCBoundaryWeightedTest
-import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCBoundaryWeightedTest
+public import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The original opposed C/C weighted native boundary density
@@ -23,6 +25,8 @@ alignment or source-law premise is assumed. Indicator reduction is valid
 also for infinite weights. RN equality is only AE under native ALL-fixed
 volume, not an every-prescribed-physical-fiber or unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

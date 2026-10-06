@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeGainSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeGainSource
 
 /-!
 # A single source execution retaining the Stage 1 singleton evidence
@@ -14,6 +16,8 @@ initial run is prepended to a complete cutting. It does not identify this
 existential witness with a separately produced witness, and does not
 assert the Reduction 1 goodness convention from a piece shape alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

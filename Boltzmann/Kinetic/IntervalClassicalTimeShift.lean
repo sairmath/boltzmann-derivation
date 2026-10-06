@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
 
 /-!
 # Exact time translation of the finite interval-classical solution
@@ -15,6 +17,8 @@ law. The actual within-interval chain rule transports its derivative
 along r -> S+r. No sign assumption on R is necessary; empty negative
 carriers and the zero singleton retain their exact initial equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

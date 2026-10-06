@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
-import Boltzmann.Molecule.ActualTerminalNormalization
-import Boltzmann.Molecule.ActualTerminalOrderedSource
+module
+
+public import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
+public import Boltzmann.Molecule.ActualTerminalNormalization
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
 
 /-!
 # The actual native prefix equals the literal normalized terminal pairing
@@ -23,6 +25,8 @@ This is the finite positive-profile distributional pairing bridge. It does
 not identify the ordered factors with canonical singular contact kernels,
 take inner contact limits, or claim complete Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

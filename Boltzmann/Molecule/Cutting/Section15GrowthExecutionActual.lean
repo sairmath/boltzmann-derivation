@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionPlan
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionPlan
 
 /-!
 # The literal actual growth/cleanup execution
@@ -9,6 +11,8 @@ The next phase consumes the preceding actual remainder and incidence map;
 there is no surrogate molecule or restart on a newly free working carrier.
 The qualified two-sided cleanup order remains explicit in the plan.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperLowerCycle
-import Boltzmann.Molecule.Cutting.Prop1218MainudSets
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperLowerCycle
+public import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 
 /-!
 # Why interleaved lower cuts preserve MAINUD's upper MONO regions
@@ -10,6 +12,8 @@ must therefore occur at one of those fixed labels. An upper region avoiding
 these labels keeps its no-bottom condition. The original no-reverse UD
 condition likewise protects the no-top condition on any upper region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

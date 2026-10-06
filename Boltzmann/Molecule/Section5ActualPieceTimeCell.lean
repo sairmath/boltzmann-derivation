@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+module
+
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
 
 /-!
 # Exact actual piece carriers in the original closed window
@@ -9,6 +11,8 @@ by the actual maximal pieces at the same physical particle, then uniqueness
 of the original segment cell. No extension past the horizon is asserted.
 The finite original time inequalities also give joint measurability.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

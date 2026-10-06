@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
 
 /-!
 # The literal inner sweep consists of elementary two-pieces
@@ -10,6 +12,8 @@ its no-bottom-fixed guard by actual thin order. Together these cover the
 three-part band, so each chosen degree-two singleton is a genuine {2}.
 Replay the same recorded cuts as an original chronological elementary run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

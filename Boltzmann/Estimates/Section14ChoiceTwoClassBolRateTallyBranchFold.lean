@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranchFar
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranchFar
 
 /-!
 # The reverse integration of a branch of a tally spine (node B5, generic)
@@ -16,6 +18,8 @@ clock test, by `C * gainValue^{|I|} * mass^{|three|} * volume(domain)`: it is
 single-atom leaf factories, the near statement at the single blocks of the
 near gains and the far statement at the pair blocks of the far gains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

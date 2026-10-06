@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualContactORegularState
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Section14InputTwist
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
+module
+
+public import Boltzmann.Molecule.ActualContactORegularState
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Section14InputTwist
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
 
 /-!
 # The actual qualified-contact contribution is below its O extension
@@ -21,6 +23,8 @@ coverage, physical BODY implication or residual estimate is assumed.
 The BODY/ordered/AL-prime coverage and finite creation-preimage count needed
 for (5.85) remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

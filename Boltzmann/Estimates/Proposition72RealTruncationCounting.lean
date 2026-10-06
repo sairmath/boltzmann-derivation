@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationZeroClassEncoding
-import Boltzmann.Estimates.Proposition72RealRegularCounting
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationZeroClassEncoding
+public import Boltzmann.Estimates.Proposition72RealRegularCounting
 
 /-!
 # Proposition 7.2 counting for the original real truncation family
@@ -10,6 +12,8 @@ single profile, allowing a nonempty exceptional top. All original size
 and rho budgets are derived from the unchanged real source, and the same
 universal atom constant and dimension/layer/root exponent are retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

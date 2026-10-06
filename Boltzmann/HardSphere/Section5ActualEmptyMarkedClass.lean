@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Section5EmptyCComplement
-import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
+module
+
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Section5EmptyCComplement
+public import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
 
 /-!
 # The original marked class carrier at empty roots
@@ -12,6 +14,8 @@ contains exactly the original empty marked class. This is the structural
 input for the empty-cumulant readback; it does not replace the raw sum by
 a normalized definition or assert its integral value.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Actual terminal components in free-before-fixed order
@@ -18,6 +20,8 @@ Each terminal reads the canonical singleton-component restriction of its
 literal leaf data. No atom-based index, connectivity or fullness premise,
 new abstract tree, source identity or singular measure claim is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

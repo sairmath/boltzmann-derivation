@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Author-corrected initial gain decoration
@@ -10,6 +12,8 @@ This extension preserves the old molecule and its dynamics. The decoration
 is part of the new source identity, and its isomorphisms transport every mark.
 It does not assert an initial cumulant estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
-import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
+public import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
 
 /-!
 # Actual cutting gain together with its original far-link payment
@@ -10,6 +12,8 @@ actual reached initial-link product supplies the far part of the gain,
 giving a genuine pointwise product estimate. This does not identify a
 weighted far gain with the pure-good inequality (12.11).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

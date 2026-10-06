@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualLeafRunWord
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafRunWord
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # Read complete same-leaf tallies into the actual physical word
@@ -11,6 +13,8 @@ genuinely empty optional remainder. The physical context and classifier
 cell still come from the same old leaf. No terminal classification or
 gain estimate is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

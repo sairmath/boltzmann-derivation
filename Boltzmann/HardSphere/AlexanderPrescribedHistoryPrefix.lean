@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedHistoryGate
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedHistoryGate
 
 /-!
 # Constructing every actual prefix parse for the concrete history rule
@@ -13,6 +15,8 @@ parsed actual word at EVERY incoming observation, including zero. This
 is for the concrete oracle-free parse rule; equality with the printed
 layered reduction rule remains a distinct, unproved semantic comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

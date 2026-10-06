@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualComponentAllAtomShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentAllAtomShapes
 
 /-!
 # Classify every actual component of an allowed native leaf
@@ -8,6 +10,8 @@ atom. In a paired leaf, its actual bond forces retention of both atoms.
 Consequently every complete component is atom-empty or has the allowed
 whole shape. No component is discarded or assumed to contain atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

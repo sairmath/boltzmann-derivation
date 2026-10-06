@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
-import Boltzmann.Molecule.OriginalPieceGeometricContact
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
+public import Boltzmann.Molecule.OriginalPieceGeometricContact
 
 /-!
 # Original supported-piece histories in arbitrary original particle charts
@@ -12,6 +14,8 @@ No selected-certificate or additional exceptional-set construction is used.
 The physical reader remains an explicit intermediate input, to be supplied
 by the existing original supported-history theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
-import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
-import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
+public import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
+public import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
 
 /-!
 # Complete error-majorant output integrability from input L1
@@ -11,6 +13,8 @@ multiplier, and its actual geometric transfer has joint L1 output on BODY.
 The unchanged complementary T transfer acts on the original absolute input.
 No membership in an actual creation image is required for these error terms.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

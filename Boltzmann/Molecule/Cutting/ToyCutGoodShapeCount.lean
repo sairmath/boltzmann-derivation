@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # Actual good-output counts equal the printed ThirtyThree shape count
@@ -10,6 +12,8 @@ filter. Forgetting those readers recovers the actual output list in order.
 The proof compares each predicate before counting; it does not infer a
 pointwise fact from the equality of two total counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition93DistinctLayerShortTime
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition93DistinctLayerShortTime
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
 
 /-!
 # Distinct original layers give either actual C-output source gain
@@ -30,6 +32,8 @@ native mixed-fixed cut (9.26) is still required for the full two-atom
 statement; no physical/essential-supremum or full Proposition 9.3 claim
 is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

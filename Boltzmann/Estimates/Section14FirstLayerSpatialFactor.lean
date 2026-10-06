@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
-import Boltzmann.Estimates.Section14ScaledInputBol
+module
+
+public import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
+public import Boltzmann.Estimates.Section14ScaledInputBol
 
 /-!
 # Proposition 14.4: spatial coefficient independent of the layer count
@@ -9,6 +11,8 @@ At the Gaussian velocity scale, tau/sqrt(beta/(40 L)) is uniformly bounded
 by sqrt(40 T^2/beta), because L tau <= T. The exact spatial dyadic sum
 therefore has an exponential-in-atom-count bound depending only on d,T,beta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

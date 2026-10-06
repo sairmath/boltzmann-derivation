@@ -1,7 +1,9 @@
-import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
-import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.MeasureTheory.Function.JacobianOneDim
+module
+
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 /-!
 # Exact native scalar substitution from sphere slope to height
@@ -22,6 +24,8 @@ needed here. In particular, measurable tests with infinite integral and
 dimension two are included. The scalar identity holds for every natural
 d; it makes no sphere, prescribed-height trace or collision-source claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

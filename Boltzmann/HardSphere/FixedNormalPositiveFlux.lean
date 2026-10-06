@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
 
 /-!
 # Fixed-normal positive-flux disintegration with the same velocity test
@@ -16,6 +18,8 @@ restricted to a hyperplane. No finite transverse integral, source-fiber
 identity, varying-normal measurability, or positive-dimension premise is
 assumed. All nonnegative tests may take the value infinity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

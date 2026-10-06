@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedOriginalTrajectory
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedOriginalTrajectory
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # Actual E/O trajectory agreement on one original-domain AE set
@@ -24,6 +26,8 @@ There is no ExtendedContactRegularity premise, strengthened Alexander field,
 uncountable null-set union, transport-fiber operator identity, pointwise
 legacy D_N agreement, new flow-measurability result or full part-(2) package.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

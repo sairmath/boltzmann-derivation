@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.HardSphere.TruncatedDynamics
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.TruncatedDynamics
 
 /-!
 # A constructed prescribed source on the ORIGINAL canonical trajectory
@@ -17,6 +19,8 @@ Regularity, the positive grid equality and terminal noncollision remain
 pointwise qualifiers. No AE statement is specialized, no reduction or label
 agreement is assumed, and no nongrid or terminal-collision extension is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

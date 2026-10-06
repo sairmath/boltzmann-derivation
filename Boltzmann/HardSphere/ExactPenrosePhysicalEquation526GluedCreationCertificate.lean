@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluingComponents
-import Boltzmann.HardSphere.RootedPenroseCreationDeletion
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluingComponents
+public import Boltzmann.HardSphere.RootedPenroseCreationDeletion
 
 /-!
 # Explicit creation certificate for the equation-(5.26) glued candidate
@@ -26,6 +28,8 @@ These fields construct a genuine `Definition510CreationTrace`, hence the
 existing equation-(5.25) created predicate.  No existence of any field is
 asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

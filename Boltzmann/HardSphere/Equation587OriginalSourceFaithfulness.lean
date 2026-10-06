@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalCoherentRigidity
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalCoherentRigidity
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 
 /-!
 # Faithfulness of the original dependent class/subset/forest choices
@@ -10,6 +12,8 @@ choice. Coherent piece maps therefore imply literal source equality. This
 uses rooted rigidity and uniqueness of the original realizing leaf forest;
 no quotient by the forward glued map is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

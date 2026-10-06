@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualEffectivePieceCapacity
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualEffectivePieceCapacity
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
 
 /-!
 # Derive finite fibers for actual effective-pair good steps
@@ -9,6 +11,8 @@ Different reached OWN identities have different native endpoint pairs;
 the proved elementary-piece capacity bounds each fiber by eight. No fiber
 bound, injection into good steps, or final counting inequality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

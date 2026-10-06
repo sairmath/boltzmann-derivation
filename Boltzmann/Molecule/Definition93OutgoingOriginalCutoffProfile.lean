@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
-import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
+public import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # Literal equality-cutoff profile for the outgoing original source
@@ -24,6 +26,8 @@ a singular measure. Every original fixed tuple, ordered phase and signed
 clock remains in the lift and original Q. No whole original-source L1,
 analytic gain, normalization, physical indicator or P9.3 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

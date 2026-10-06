@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalCutNativeTopFiber
-import Boltzmann.Molecule.Definition814TerminalFreeNativeBackwardLaw
-import Boltzmann.Molecule.Definition814TerminalNativeCutKernel
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutNativeTopFiber
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeBackwardLaw
+public import Boltzmann.Molecule.Definition814TerminalNativeCutKernel
 
 /-!
 # Native measure composition for a terminal singleton all-C cut
@@ -21,6 +23,8 @@ Empty complementary carriers, empty fixed histories and signed clocks remain.
 This is the terminal singleton all-C backward regular-fiber result, not
 general Proposition 8.14, unrestricted Delta, or the printed epsilon scaling.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

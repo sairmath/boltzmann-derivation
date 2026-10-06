@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordFullAssemblyB
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Estimates.Section6InitialGainSourceSize
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordFullAssemblyB
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
 
 /-!
 # A crude a priori bound for the velocity tail of the covered PLUS payload
@@ -79,6 +81,8 @@ at least half of it plus one. No capped-sector, (9.75), (9.81) or word-rate stat
 comparison of the cap's `|log ε|` powers in the leaf sum with the paper's budget, and no
 producer of FullAssemblyB's sector constants are given here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

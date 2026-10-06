@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixLiveDomination
-import Boltzmann.Molecule.Definition73RegularPrefixDirac
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixLiveDomination
+public import Boltzmann.Molecule.Definition73RegularPrefixDirac
 
 /-!
 # Uniform null avoidance for two independent genuine growing prefixes
@@ -23,6 +25,8 @@ intersection, Markov normalization, physical trajectory, contact-nullity
 or independent-subset/union-flow identity is asserted. The physical
 initial-coordinate and actual edge-piece adapters are separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

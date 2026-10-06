@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
-import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
+public import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # The actual singleton-lowest endpoint and its regular pinned-chain measure
@@ -18,6 +20,8 @@ update, not a proof of fixed-fiber preservation or global shared-coordinate
 assembly. The C anchor is the actual scattered top output, never identified
 with an external raw bottom phase. No unrestricted Delta identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

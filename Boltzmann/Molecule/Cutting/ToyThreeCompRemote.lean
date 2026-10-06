@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompCharge
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompCharge
 
 /-!
 # Section 11: remote marked components survive until their child is cut
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, printed page 117, Figure 36.
 The actual forest attachment theorem identifies the unique boundary parent
 and child of each marked component disjoint from the selected region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

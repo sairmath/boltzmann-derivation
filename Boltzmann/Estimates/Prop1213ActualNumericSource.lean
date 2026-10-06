@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 
 /-!
 # One actual source supplies the printed upper-component numerical bound
@@ -11,6 +13,8 @@ splitting is paid by the actual original deletion budget. No target
 Clause (1b), final count certificate or separately chosen view is assumed.
 Selector existence and original Option 1 geometry remain separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

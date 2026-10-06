@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualExtraBondCoordinates
-import Boltzmann.Combinatorics.DecoratedForestExtraBondCounting
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualExtraBondCoordinates
+public import Boltzmann.Combinatorics.DecoratedForestExtraBondCounting
 
 /-!
 # Actual decorated layer forests together with every extra bond
@@ -10,6 +12,8 @@ same shape's genuine-node/local-port coordinates. The complete ambient
 carrier has the proved product bound. Reconstruction of all original
 port-to-edge and line data is not inferred from this count alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

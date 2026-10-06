@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfUpper
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfUpper
 
 /-!
 # Execute the original lower stopping rules after the half-rho selection
@@ -9,6 +11,8 @@ stop is layerOne=1, not layerBelow=the lowest physical layer. Otherwise
 perform the original smallness test at (1,0), whose thin count is one,
 and maximize the remaining finite threshold candidates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

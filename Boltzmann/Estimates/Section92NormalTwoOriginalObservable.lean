@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
 
 /-!
 # The normal Two branch for the same original nonnegative observable
@@ -15,6 +17,8 @@ This proves the local Two consumer needed by (9.78). It does not replace
 the still necessary full legal-word source/reader alignment with terminal
 shape assumptions, or transfer an ambient AE estimate to a native fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

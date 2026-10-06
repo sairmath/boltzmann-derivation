@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
 
 /-!
 # The actual backward-anchor tests and values respect collision gluing
@@ -21,6 +23,8 @@ This module does not assert that any anchor belongs to a forward chronology
 domain, nor does it assert a quotient homeomorphism or a physical trajectory
 reconstruction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

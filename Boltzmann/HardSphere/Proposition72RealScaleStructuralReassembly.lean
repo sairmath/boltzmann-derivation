@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
-import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
+module
+
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+public import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
 
 /-!
 # Existing complete cut/reassembly applied to the original real source
@@ -14,6 +16,8 @@ The auxiliary epsilon and caps serve only to call the structural API. All
 quantitative Proposition 7.2 bounds must continue using the original real
 scales, original molecule size and original rho.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

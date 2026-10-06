@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Topology.Maps.Proper.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Topology.Maps.Proper.Basic
 
 /-!
 # Simultaneous contacts of actual linear particle trajectories
@@ -13,6 +15,8 @@ then reduces a simultaneous-contact section to a finite union of contact
 spheres.  The existential real-time set is measurable because it is a
 countable union of projections with a compact time coordinate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

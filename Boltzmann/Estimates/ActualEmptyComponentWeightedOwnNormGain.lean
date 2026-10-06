@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
-import Boltzmann.Estimates.ActualEmptyWeightedLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+module
+
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
+public import Boltzmann.Estimates.ActualEmptyWeightedLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 /-!
 # An actual empty component: weighted gain with its original own norm
@@ -34,6 +36,8 @@ no analogous assertion for singular collision sources is made. Other
 source components remain untouched, and no physical Delta identification
 or complete Proposition9.2 claim is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

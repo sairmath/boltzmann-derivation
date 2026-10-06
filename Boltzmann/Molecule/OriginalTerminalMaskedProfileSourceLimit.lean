@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalTerminalRegularSourceLimit
-import Boltzmann.Molecule.ActualTerminalProductProfile
+module
+
+public import Boltzmann.Molecule.OriginalTerminalRegularSourceLimit
+public import Boltzmann.Molecule.ActualTerminalProductProfile
 
 /-!
 # Actual tree-masked local profiles target the original regular joint source
@@ -23,6 +25,8 @@ or continuity premise, independent fixed-end conditional measure, omitted
 empty component, unsigned clock replacement or rough-test limit is added.
 Associated-epsilon normalization and full P8.18 domination are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

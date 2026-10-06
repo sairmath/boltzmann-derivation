@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5MarkedActualIntrinsicForest
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
-import Boltzmann.HardSphere.Definition514ProjectedCarrierPrimitives
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualIntrinsicForest
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
+public import Boltzmann.HardSphere.Definition514ProjectedCarrierPrimitives
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # The actual AL-prime multiplier in the connected single-O native row
@@ -20,6 +22,8 @@ These are the actual factors needed by the signed single-O native source.
 The explicit connectivity condition also applies to the residual slot: an
 atom count of one alone does not discard its possible empty spectators.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

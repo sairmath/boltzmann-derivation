@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
-import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
+module
+
+public import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
+public import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 
 /-!
 # Original paper-box Borel splitting with the literal epsilon factor
@@ -18,6 +20,8 @@ fiber formula, physical-cell support theorem, unrestricted Delta law or
 native singular cut-composition identity. In particular it does not
 identify the joint source with independent fixed-phase volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

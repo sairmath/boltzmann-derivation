@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnLowerStep
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnLowerStep
 
 /-!
 # Model III: actual lower runs have degree-three cuts after their first cut
@@ -7,6 +9,8 @@ The phase order and lower-tree invariant are propagated through the existing
 execution relation. A nonempty removed lower set forces every subsequent
 cut lower atom to lie on its boundary and thus to have degree three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

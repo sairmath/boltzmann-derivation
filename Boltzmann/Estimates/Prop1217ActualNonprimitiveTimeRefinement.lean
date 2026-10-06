@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonprimitiveComponentRefinement
-import Boltzmann.Molecule.Cutting.Lemma126Tree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonprimitiveComponentRefinement
+public import Boltzmann.Molecule.Cutting.Lemma126Tree
 
 /-!
 # The two actual time subcases on the recorded tally
@@ -13,6 +15,8 @@ the support is intersected with the original two time cells.
 This does not assert preservation of all later live-port witnesses or a
 global factor bound for the refined list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

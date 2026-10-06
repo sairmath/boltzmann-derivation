@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
 
 /-!
 # Reverse fiber inclusion for the rooted and truncated Penrose map
@@ -9,6 +11,8 @@ clauses (1) and (4) reconstruct the rooted components, clause (2)
 reconstructs their breadth-first layers, and clause (3) reconstructs the
 least parent edge chosen for every non-root cluster.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

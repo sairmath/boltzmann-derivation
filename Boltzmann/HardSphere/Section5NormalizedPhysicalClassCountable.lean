@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalNormalizedPartition
-import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalNormalizedPartition
+public import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
 
 /-!
 # Countability of the original fixed-marking physical classes
@@ -9,6 +11,8 @@ single-layer labeled molecule. Taking its countable union over the five
 natural bounds allows a common conull set for ALL original classes.
 No new molecule encoding or equivalence relation is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

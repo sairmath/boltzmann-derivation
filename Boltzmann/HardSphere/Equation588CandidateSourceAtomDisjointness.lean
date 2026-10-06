@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
 
 /-!
 # Equation (5.88): candidate source-atom disjointness
@@ -12,6 +14,8 @@ These are atom-side domain facts only.  This module proves no edge
 disjointness, global edge- or atom-fiber coverage, `LineEndWellFormed`,
 `LinePathWellFormed`, layer data, molecule package, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

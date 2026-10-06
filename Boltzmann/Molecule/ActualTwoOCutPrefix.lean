@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualEarlierOTopPort
-import Boltzmann.Molecule.ActualOperationGraft
+module
+
+public import Boltzmann.Molecule.ActualEarlierOTopPort
+public import Boltzmann.Molecule.ActualOperationGraft
 
 /-!
 # The literal two-O prefix and its earlier original live port
@@ -10,6 +12,8 @@ two legal cutAt operations, not supplied as a correspondence hypothesis.
 The second fixed singleton precedes the first in this actual two-cut list.
 No claim about subsequent terminal refinements or fixed-three counts is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

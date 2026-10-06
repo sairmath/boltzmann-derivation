@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletionClockRecombination
-import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
+module
+
+public import Boltzmann.Molecule.ActualDeletionClockRecombination
+public import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
 
 /-!
 # The same feedback prefactor for velocities and whole original clocks
@@ -30,6 +32,8 @@ or a physical operator/error identification. Empty edges and all original
 atom labels are preserved by the existing split-line construction.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

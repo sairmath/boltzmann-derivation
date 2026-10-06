@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseBound
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
-import Boltzmann.Estimates.StrongCloseNormalizedVolume
+module
+
+public import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseBound
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+public import Boltzmann.Estimates.StrongCloseNormalizedVolume
 
 /-!
 # The printed strong-close gain on the actual incoming-mixed C/O whole-{44} source
@@ -20,6 +22,8 @@ incoming-mixed C/O orientation of the actual regular joint source, not all possi
 orientations, physical Delta or the complete Proposition9.3/Section6.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerComplementGeometry
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerComplementGeometry
+
+@[expose] public section
 
 /- SOURCE-only fragment. The accepted public inventory exporter is its sole
 additional declaration dependency; no Lean validation is claimed here.

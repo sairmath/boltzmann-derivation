@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterJoinOrder
+module
+
+public import Boltzmann.Molecule.Section14ClusterJoinOrder
 
 /-!
 # The actual Choice 2 atom pieces, with one joining O-atom each
@@ -9,6 +11,8 @@ clusters. These pieces partition the original atoms. The first cluster
 has no assigned O-atom and every other cluster has exactly its unique
 joining O-atom. Empty clusters remain in the indexing set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

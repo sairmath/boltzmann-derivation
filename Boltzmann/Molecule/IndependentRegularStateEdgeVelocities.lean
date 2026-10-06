@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
-import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
+public import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
 
 /-!
 # Independent original-edge velocities differ at almost every bottom pair
@@ -27,6 +29,8 @@ claimed. Empty and atom-free lines remain in the original carriers.
 Source: Definitions 3.1, 5.1(3), 5.3 and 7.3, Remark 7.4(1), and the local
 calculation (7.15) of the locked arXiv:2408.07818v3 paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

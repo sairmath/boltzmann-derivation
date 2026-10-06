@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14ActualLeadingFamily
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.HardSphere.Section4ActualCapAgreement
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
+module
+
+public import Boltzmann.Molecule.Section14ActualLeadingFamily
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.HardSphere.Section4ActualCapAgreement
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
 
 /-!
 # Original all-mixed collision caps of the actual leading family
@@ -16,6 +18,8 @@ This produces the actual original component caps for the subsequent
 O-prefix gate consumer. No joint cap, gate, collision embedding or residual
 coverage is assumed or supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

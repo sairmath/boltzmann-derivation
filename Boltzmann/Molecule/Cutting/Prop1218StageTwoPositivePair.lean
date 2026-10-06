@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionSigma
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNoPair
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionSigma
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNoPair
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
 
 /-!
 # A positive actual pair count in every original region cycle
@@ -18,6 +20,8 @@ All counts belong to the already recorded J = I followed by Q. The original
 single-component suffix D and the source runs are retained. This proves
 positivity, not the remaining aggregate linear bound on good components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

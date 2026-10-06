@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorSourceOrbitBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorSourceOrbitBridge
 
 /-!
 # Canonical physical actual-error bridge consumers after equation (5.38)
@@ -22,6 +24,8 @@ This module does not construct the Tonelli assembly, its physical
 majorants, any paper-root realized-support or `FullFlow` data, or global
 summability of the dependent orbit over all error classes.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

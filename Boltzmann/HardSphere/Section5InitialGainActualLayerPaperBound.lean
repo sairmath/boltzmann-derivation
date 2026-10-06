@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainFirstSourcePaper
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperRecurrence
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFirstSourcePaper
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperRecurrence
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
 
 /-!
 # The corrected PAPER bound for every actual constructed layer
@@ -10,6 +12,8 @@ successor estimate then applies to the unchanged constructed coherent
 cumulants, using their measurable factor representatives and proved L1.
 The induction only requests the preceding cumulant below its actual cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

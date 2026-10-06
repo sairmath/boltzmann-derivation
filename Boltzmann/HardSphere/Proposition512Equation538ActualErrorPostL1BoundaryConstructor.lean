@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
-import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorHasSum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
+public import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorHasSum
 
 /-!
 # Constructing the actual-error post-L1 boundary
@@ -31,6 +33,8 @@ local sector's Definition-1.6(7) estimate remains an explicit conditional
 boundary here; the next strict source-coherence module must derive it from the
 physical complement-collapse boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

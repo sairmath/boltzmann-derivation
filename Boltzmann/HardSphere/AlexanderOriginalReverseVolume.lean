@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalVolumeTransport
-import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalVolumeTransport
+public import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
 
 /-!
 # Volume of the explicit reversed endpoint
@@ -10,6 +12,8 @@ for the explicit reversed endpoint. Its inverse interpretation is only
 almost everywhere here; actual inverse maps on the invariant carrier are
 constructed separately by injectivity and arbitrarily long actual past.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14OriginalTreeClassReconstruction
-import Boltzmann.Combinatorics.PlaneTreeCounting
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeClassReconstruction
+public import Boltzmann.Combinatorics.PlaneTreeCounting
 
 /-! # Proposition 14.4: an actual recursive code for the original tree classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

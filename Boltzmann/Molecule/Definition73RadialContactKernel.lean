@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Mathlib.Probability.Kernel.Composition.Prod
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Mathlib.Probability.Kernel.Composition.Prod
+public import Mathlib.Probability.Kernel.WithDensity
 
 /-!
 # Definition 7.3: the actual radius-parametrized radial contact kernel
@@ -22,6 +24,8 @@ silently extended to the nonpositive-radius branches.
 This module constructs no time-pullback identification, grazing correction,
 global associated Delta measure, or full Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

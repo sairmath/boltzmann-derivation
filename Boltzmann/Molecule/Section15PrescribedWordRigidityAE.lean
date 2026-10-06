@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PrescribedWordRigidity
-import Boltzmann.Molecule.Section15CausalWordRigidityAE
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedWordRigidity
+public import Boltzmann.Molecule.Section15CausalWordRigidityAE
 
 /-!
 # One existing common initial null set supplies prescribed-word rigidity
@@ -12,6 +14,8 @@ the new prescribed pointwise rigidity for all labels, actual certificates,
 regular queries and candidate words. No time-indexed exceptional union,
 cap-rule identification or additional contact-genericity input is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

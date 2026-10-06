@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Inserting one literal edge into a finite undirected multigraph
@@ -8,6 +10,8 @@ O-creation.  Existing edge identities are retained under `some`; `none` is
 the new edge.  The construction does not discard loops or identify parallel
 edges.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

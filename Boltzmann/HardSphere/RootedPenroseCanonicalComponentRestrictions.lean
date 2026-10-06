@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseNoInitialLinkPreservation
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
+module
+
+public import Boltzmann.HardSphere.ExactPenroseNoInitialLinkPreservation
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
 
 /-!
 # Canonical retained and discarded component restrictions
@@ -24,6 +26,8 @@ This module remains local to one supplied schedule and creation trace: it
 neither compares different traces nor constructs the global equation-(5.26)
 bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

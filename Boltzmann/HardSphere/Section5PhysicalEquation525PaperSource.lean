@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedPaperUnsignedBound
-import Boltzmann.HardSphere.RootedPenroseCreationClassification
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedPaperUnsignedBound
+public import Boltzmann.HardSphere.RootedPenroseCreationClassification
 
 /-!
 # The actual paper source with its original forest sign and AL(F) multiplier
@@ -15,6 +17,8 @@ so the complete signed source has the corresponding original unsigned bound.
 This is a raw physical source-term theorem. It does not construct a legacy
 all-input total prescribed-flow realization or reindex the source class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

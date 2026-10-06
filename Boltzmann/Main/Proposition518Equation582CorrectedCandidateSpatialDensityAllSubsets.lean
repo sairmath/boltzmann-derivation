@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580EmptyCandidate
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580EmptyCandidate
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityThreshold
 
 /-!
 # All-dimensional corrected candidate threshold for every retained subset
@@ -44,6 +46,8 @@ factor, cumulant, sign, cancellation, tensor-representation, or
 pointwise-to-correlation bridge.  Consequently it does not prove Proposition
 5.18, the zero-time correlation bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

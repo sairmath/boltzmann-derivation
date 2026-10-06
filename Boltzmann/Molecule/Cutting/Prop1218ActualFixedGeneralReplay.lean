@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPairClassification
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
 
 /-!
 # Replay an arbitrary non-44 tally of the actual retained output
@@ -8,6 +10,8 @@ Preserve the given chronological list, exact Four and all-ThirtyThree
 counts. Original ThirtyThreeB pieces trace back to the same native B,
 allowing their lower location to be recovered without excluding them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

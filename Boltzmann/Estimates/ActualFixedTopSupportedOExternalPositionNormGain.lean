@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopOExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOExternalPositionNormGain
 
 /-!
 # Original O external-position-supported sharp input and its SAME own norm
@@ -23,6 +25,8 @@ premise is added. This is the continuous compact sharp-input subclass,
 not an excluded-edge estimate, all (9.14) alternatives, arbitrary
 physical Q, an unrestricted Delta/profile law or full P9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OriginalTreeTopSpeedGaussian
-import Boltzmann.Estimates.Section14OriginalTreeNormalizedAngular
-import Boltzmann.Estimates.Section14AngularGaussianClock
-import Boltzmann.Molecule.Section14OriginalTreeAngularFlux
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeTopSpeedGaussian
+public import Boltzmann.Estimates.Section14OriginalTreeNormalizedAngular
+public import Boltzmann.Estimates.Section14AngularGaussianClock
+public import Boltzmann.Molecule.Section14OriginalTreeAngularFlux
 
 /-!
 # Section 14: actual normalized tree integral Gaussian and whole-clock bound
@@ -14,6 +16,8 @@ Gaussian integration then retains the ORIGINAL whole time volume and its
 same proved prefactor. No division by flux or weighted-to-unweighted AE
 step is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

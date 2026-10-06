@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
 
 /-!
 # A history-local truncation gate constructed from actual collisions
@@ -15,6 +17,8 @@ these computed components with a layered C-molecule remains a separate
 geometric theorem. In particular this definition does not inhabit the refuted
 zero-layer oracle or assert equality with the printed atom-count variant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
+module
+
+public import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
 
 /-!
 # Reusable exact terminal raw-kernel chart integral
@@ -10,6 +12,8 @@ retained. This exposes the genuine raw backward kernel integral through
 that already constructed chart, without any local contact law, atom-kind,
 positive radius/dimension, or caller-supplied measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

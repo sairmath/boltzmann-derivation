@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonHeight
-import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonHeight
+public import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
 
 /-!
 # Heights of the explicit original polygon pairs
@@ -9,6 +11,8 @@ original labels. Their angle identities retain the second label's actual
 modular wrap. The resulting height and velocity difference are evaluated
 on the existing affine crossing, without a physical rank assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

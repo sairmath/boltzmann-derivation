@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
 
 /-!
 # Actual anchored profile factors on the original vector-copy source
@@ -22,6 +24,8 @@ the full native operator identity remain separate. Empty carriers and
 all original fixed/free labels are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

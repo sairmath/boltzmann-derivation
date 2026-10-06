@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.FrozenGainLossStability
+module
+
+public import Boltzmann.Estimates.FrozenGainLossStability
 
 /-!
 # Exact retained-tail comparison of two physical derivative formulas
@@ -24,6 +26,8 @@ the actual physical coefficient instantiation remain separate tasks.
 No current-density differentiability, C1, velocity regularity, derivative
 Cauchy convergence, ordinary Bol norm or limit equation is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ErrorMarkedPositivePermutationAverage
-import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
+module
+
+public import Boltzmann.HardSphere.Section5ErrorMarkedPositivePermutationAverage
+public import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
 
 /-!
 # Actual error marked positive rows in the same physical root coordinates
@@ -16,6 +18,8 @@ the existing errorAnchorFullSectorClass_native reader (and by the original
 aligned orbit transport when changing the normalized anchor). No residual
 term is transported or averaged by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

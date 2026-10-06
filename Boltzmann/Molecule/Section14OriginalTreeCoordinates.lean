@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14DescendantTreeGeometry
-import Boltzmann.Molecule.Section14TreeFreeTopCoordinates
-import Boltzmann.Molecule.Section14CanonicalPresentations
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeGeometry
+public import Boltzmann.Molecule.Section14TreeFreeTopCoordinates
+public import Boltzmann.Molecule.Section14CanonicalPresentations
 
 /-!
 # Equation (14.7) on the original Section 14 tree
@@ -11,6 +13,8 @@ tree supply the forest, the unique fixed top and the required particle
 count internally. The codomain is the existing complementary-top carrier
 of the actually decorated original molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

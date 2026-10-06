@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualFixedTopSignedReadback
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+module
+
+public import Boltzmann.Main.Section14ActualFixedTopSignedReadback
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
 
 /-!
 # Signed regular readback on the original full-F joint source
@@ -14,6 +16,8 @@ Consumer: subtract this signed regular pairing from the actual masked-joint
 readback on the same original source, retaining the explicit residual in
 (3.16) and (5.85). Each original permutation slot is read separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

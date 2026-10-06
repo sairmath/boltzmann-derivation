@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
-import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
 
 /-!
 # Original-label disjointness within one polygon group
@@ -10,6 +12,8 @@ original label in common. Combining this pointwise fact with the existing
 original pair coverage shows that two pairs sharing an original label
 either are the same unordered pair or belong to different groups.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

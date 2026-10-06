@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
-import Boltzmann.HardSphere.Section5RetainedBaseAllowedPrime
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
+public import Boltzmann.HardSphere.Section5RetainedBaseAllowedPrime
 
 /-!
 # Actual AL-prime factors computed inside the retained C-base
@@ -9,6 +11,8 @@ reductions and original raw edges. The actual restriction theorem identifies
 it with the original physical factor. Recomputed local AL-prime then supplies
 the entire original multiplier, without any discarded component data.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

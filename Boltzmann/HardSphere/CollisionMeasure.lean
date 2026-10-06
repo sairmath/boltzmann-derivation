@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Contact
+module
+
+public import Boltzmann.HardSphere.Contact
 
 /-!
 # Measure preservation of the hard-sphere collision map
@@ -8,6 +10,8 @@ This file upgrades the fixed-normal collision involution to a linear isometry on
 product and the ordinary product then transports the volume-preservation result back
 to the velocity pair used in the collision formula.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

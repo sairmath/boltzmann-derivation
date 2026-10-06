@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RegularizedFiniteCompacts
-import Boltzmann.Estimates.Section14NativeLocalizedInput
+module
+
+public import Boltzmann.Molecule.Section14RegularizedFiniteCompacts
+public import Boltzmann.Estimates.Section14NativeLocalizedInput
 
 /-!
 # The actual localized Section 14 native tests are integrable
@@ -12,6 +14,8 @@ Thus the SAME measurable qCase, including its indicators, has a genuine
 signed integral and finite absolute lower integral. No terminal composition
 or epsilon gain estimate is assumed. Consumer: (14.28), P6.1/Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

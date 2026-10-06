@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudTripleCrossingCharge
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudTripleCrossingCharge
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNormalization
 
 /-!
 # Original crossing charge of each actual lower repair macro
@@ -10,6 +12,8 @@ meets at most four by accounting for both internal adjacencies. The same
 literal macro contains exactly one 33 piece, proved in its actual states.
 This local charge does not settle the original global five/one ledger.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

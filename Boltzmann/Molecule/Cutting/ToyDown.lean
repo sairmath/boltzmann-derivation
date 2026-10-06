@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyDownTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
 
 /-!
 # Definition 11.10 and Proposition 11.12 for DOWN
@@ -9,6 +11,8 @@ data.  It uses exactly the same atom identities, cuts and degree counts.
 The preceding transport modules prove all required source hypotheses and
 the equality of the actual elementary shapes on those original identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

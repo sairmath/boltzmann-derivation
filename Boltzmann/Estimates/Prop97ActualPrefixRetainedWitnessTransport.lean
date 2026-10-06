@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97PrefixPrimitiveReflection
-import Boltzmann.Estimates.Prop97PrefixRawStrongGeometry
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+module
+
+public import Boltzmann.Estimates.Prop97PrefixPrimitiveReflection
+public import Boltzmann.Estimates.Prop97PrefixRawStrongGeometry
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
 
 /-!
 # Witness geometry at the same actually retained owners
@@ -12,6 +14,8 @@ port has a target lift exactly when its original owner has a target lift.
 The forward raw strong geometry keeps the same selected ports. These facts
 do not assert that an arbitrary original owner survives a chosen refinement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Explicit finite thresholds for the toy weighted estimate
@@ -13,6 +15,8 @@ sufficient choices, not thresholds stated verbatim in the paper.
 No molecule, count, or upsilon constant is defined in this file. These
 implications do not supply the structural bound of Proposition 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

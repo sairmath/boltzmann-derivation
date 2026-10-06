@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativeClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeClassification
 
 /-!
 # Literal provenance through complete actual cut executions
@@ -9,6 +11,8 @@ The complete outputs and retained final remainder remain in their original
 order and on their original carriers. No support, native-component shape,
 goodness, or initial-link factorization is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

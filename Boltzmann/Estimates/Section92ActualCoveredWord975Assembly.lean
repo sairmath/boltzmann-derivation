@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegral
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegral
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
 
 /-!
 # The (9.75) word-rate assembly on the capped sector
@@ -19,6 +21,8 @@ the word count (9.54) are the documented predecessors of the uncapped
 whole-`Q` rate. No uncapped sector, no {33B} word and no (9.53) rate is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

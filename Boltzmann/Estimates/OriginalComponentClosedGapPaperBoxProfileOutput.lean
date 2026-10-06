@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalComponentClosedGapSharpNormProfileOutput
-import Boltzmann.Molecule.OriginalSharpCompactExtension
+module
+
+public import Boltzmann.Estimates.OriginalComponentClosedGapSharpNormProfileOutput
+public import Boltzmann.Molecule.OriginalSharpCompactExtension
 
 /-!
 # Original closed-gap paper-box profile output
@@ -26,6 +28,8 @@ arbitrary Borel extension, physical Delta identity, individual fixed-fiber
 profile limit, algorithmic cell selection or whole Proposition9.3 claim
 is made. Other components, including isolated empty edges, are untouched.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

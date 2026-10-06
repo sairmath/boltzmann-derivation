@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Original weak velocity events and the six literal local pairs
@@ -16,6 +18,8 @@ No collision support, measure identity, algorithmic selection or estimate
 is inferred from it. Canonical-exponent specialization requires the
 existing splitting data's scale and velocity readers to match exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualLayerRecollisionBudget
+module
+
+public import Boltzmann.Estimates.ActualLayerRecollisionBudget
 
 /-!
 # The original physical layer's actual cyclic-cluster count
@@ -13,6 +15,8 @@ This is the numerical input to the actual prefix deletion-count argument,
 not that prefix argument itself. No forest, fullness, or target budget
 is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

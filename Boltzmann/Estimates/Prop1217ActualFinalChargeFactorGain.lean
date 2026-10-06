@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneChargeDensity
-import Boltzmann.Estimates.Prop1217ActualNearChargedTally
-import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
-import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneChargeDensity
+public import Boltzmann.Estimates.Prop1217ActualNearChargedTally
+public import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
+public import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
 
 /-!
 # Original half-none charge and one gain factor on the SAME final branch
@@ -18,6 +20,8 @@ the final unabsorbed factor and the C12-small to C11 absorption. These are
 scalar consumers of the completed uniform branch, not an integral bound
 for the whole original physical test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

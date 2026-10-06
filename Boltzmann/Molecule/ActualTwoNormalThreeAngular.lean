@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
 
 /-!
 # Two actual normal-three angular extractions
@@ -11,6 +13,8 @@ variables outside the actual remaining free-source operator. No source,
 independence, unit-mass, integrability or remaining-operator oracle is assumed.
 This is not arbitrary-terminal coverage or the later supremum estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

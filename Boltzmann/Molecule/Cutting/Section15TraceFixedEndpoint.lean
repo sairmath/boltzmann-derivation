@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
 
 /-!
 # Exact saved fixed endpoint of original cut records
@@ -12,6 +14,8 @@ comparison with actual main actions retains the complete dependent reader
 pair and filters only genuine empty bookkeeping actions. This is an
 identity of actual endpoints, not merely equality of remaining atom sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

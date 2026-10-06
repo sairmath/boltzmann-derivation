@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
-import Boltzmann.Kinetic.StandingBound
+module
+
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+public import Boltzmann.Kinetic.StandingBound
 
 /-!
 # A summable lattice envelope for the same Covered source
@@ -12,6 +14,8 @@ cancels its negative Gaussian without converting the envelope to a real
 number. This source-end result supplies the original bottom lattice
 weights; it does not assert any cut-fiber AE statement or integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

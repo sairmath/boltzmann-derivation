@@ -1,7 +1,9 @@
-import Boltzmann.Main.ActualClassicalGradientRepresentative
-import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
-import Boltzmann.Main.FullHorizonSpatialDifferentiability
-import Boltzmann.Estimates.GenuineTimeJointSpatialGradient
+module
+
+public import Boltzmann.Main.ActualClassicalGradientRepresentative
+public import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
+public import Boltzmann.Main.FullHorizonSpatialDifferentiability
+public import Boltzmann.Estimates.GenuineTimeJointSpatialGradient
 
 /-!
 # Full-horizon genuine spatial regularity of the original-source representative
@@ -27,6 +29,8 @@ continuity, evolving norm or differentiability premise is added. No original
 exceptional values are identified pointwise, and this does not assert the
 differentiated equation, general solution-class equivalence or complete (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

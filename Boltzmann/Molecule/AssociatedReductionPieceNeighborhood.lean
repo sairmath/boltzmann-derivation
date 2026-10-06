@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Mathlib.Topology.Order.T5
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Mathlib.Topology.Order.T5
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Original C-reduction pieces have neighborhoods away from atom clocks
@@ -12,6 +14,8 @@ free transport on this open interval. Global maximality absorbs that same
 interval into the original represented piece, supplying both side germs.
 No extension of trajectory equality beyond the original window is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

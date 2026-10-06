@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PhysicalComponentBounds
-import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
-import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalComponentBounds
+public import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
+public import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
 
 /-!
 # Construct the bounded full C-base after replacing the complement
@@ -12,6 +14,8 @@ an inhabitant of the ORIGINAL equation-(5.25) bounded physical base carrier.
 All original labels, component caps and the no-initial-link condition are
 proved for the constructed union; none is a certificate about its output.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalRawDichotomy
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedWeakSeedReplay
-import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalRawDichotomy
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedWeakSeedReplay
+public import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
 
 /-!
 # Original terminal bounds on the actual retained source and original D
@@ -16,6 +18,8 @@ original D. Every preprocessing Four is charged to the source layers.
 The small branch has the original five/one and rho/35 bounds from this
 same execution, without a native splitting datum or extra source budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

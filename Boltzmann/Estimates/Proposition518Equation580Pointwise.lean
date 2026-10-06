@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 
 /-!
 # Candidate subset sum and pointwise boundary for equation (5.80)
@@ -35,6 +37,8 @@ density tensor; reindex the subset sum by its cardinality; or prove
 interpretation remains conservative and does not resolve equation (5.73)'s
 `z` versus spatial-position notation ambiguity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

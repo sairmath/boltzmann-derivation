@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryBoundary
 
 /-!
 # Entry routes from an actual connection to another crossing line
@@ -9,6 +11,8 @@ crossing line's actual upper atom supplies an edge-avoiding continuation.
 Upper atom incidence remains an explicit input; occurrence across a layer
 boundary alone is not used as a substitute.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

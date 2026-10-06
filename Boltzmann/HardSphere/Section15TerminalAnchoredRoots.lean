@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredCandidate
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredCandidate
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
 
 /-!
 # Exact original roots of the actual terminal-anchored splice
@@ -14,6 +16,8 @@ This discharges the exact root-label obligation of the constructed labeled
 splice. The complete multi-layer truncation predicate and its physical
 integral majorant are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

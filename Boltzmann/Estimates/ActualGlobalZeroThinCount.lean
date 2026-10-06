@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualZeroThinCount
-import Boltzmann.Estimates.ActualGlobalThinAssembly
-import Boltzmann.Estimates.ActualCompletedZeroPreservation
+module
+
+public import Boltzmann.Estimates.ActualZeroThinCount
+public import Boltzmann.Estimates.ActualGlobalThinAssembly
+public import Boltzmann.Estimates.ActualCompletedZeroPreservation
 
 /-!
 # Original zero-thin counts on the SAME actual globally refined molecule
@@ -19,6 +21,8 @@ in C2660ActualZeroThinCount.proposed.lean.txt. The old API is retained there;
 the original injection proof is not copied into a competing module here.
 Original zero-root incidence and the remaining P12.9 claims are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.ConfigurationAppendMeasure
+module
+
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
 
 /-!
 # Tonelli for a series of tail integrals
@@ -13,6 +15,8 @@ that the weighted tail integrals converge absolutely at almost every `z`.
 This file proves that for an arbitrary sequence of integrable
 `(s+n)`-particle functions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

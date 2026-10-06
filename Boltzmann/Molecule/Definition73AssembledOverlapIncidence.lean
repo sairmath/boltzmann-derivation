@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedEvents
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedEvents
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Exact original incidence of the constructed overlap pair
@@ -23,6 +25,8 @@ overlaps of other pairs at the same time are not excluded. Temporal side
 approach and the general maximal-segment/piece equivalence remain separate;
 this is not a full associated reduction or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

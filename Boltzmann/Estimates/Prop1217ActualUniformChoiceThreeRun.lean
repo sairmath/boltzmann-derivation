@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
 
 /-!
 # Choice3 on one entire original physical cell
@@ -10,6 +12,8 @@ whole image. Run the existing arbitrary-support Choice3 algorithm and
 replay its SAME tally on the original component. The completed selected
 layer provides the original Gamma loss for this literal Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

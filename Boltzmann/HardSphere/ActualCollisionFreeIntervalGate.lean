@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
 
 /-!
 # Actual E collision-free intervals produce the genuine all-pair gap gate
@@ -23,6 +25,8 @@ No separation, finite-count, associated-reduction or Alexander input is
 used. These are the interval components of a later finite-history word
 constructor, not a complete word construction or converse realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

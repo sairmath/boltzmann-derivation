@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+module
+
+public import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 
 /-!
 # Exact uniqueness of one O-deletion target at a fixed O-atom
@@ -13,6 +15,8 @@ This settles the same-atom critical pair. It does not assert that an
 arbitrary target admits a complete deletion sequence, nor does it settle
 critical pairs at distinct, possibly overlapping sites.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

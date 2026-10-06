@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesPairs
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesPairs
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Original locations of the MAINTRUP core's thirty-three B pieces
@@ -13,6 +15,8 @@ only be a greedy base refinement. Its original atoms therefore belong to
 `A \\ extraMarks`. No physical goodness, output correspondence or final
 count is assumed. The extra marks are not yet identified with physical Y1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

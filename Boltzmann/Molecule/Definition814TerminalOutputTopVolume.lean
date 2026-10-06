@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
+module
+
+public import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
 
 /-!
 # Native top volume on the actual terminal cut outputs
@@ -14,6 +16,8 @@ This concerns native top volume only, not a singular contact/source measure
 or the full cut-measure identity. No original fixed-top-only condition is
 needed for this native complementary-coordinate result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

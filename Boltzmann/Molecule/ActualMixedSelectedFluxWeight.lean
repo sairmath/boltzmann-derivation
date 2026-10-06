@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # Actual selected incoming-flux products on the mixed C/O free spine
@@ -20,6 +22,8 @@ dimension-positivity, radius-positivity, all-C, source-equality or angular-AE
 premise, and no density division, kernel-mass normalization or mixed-trace
 construction. This does not extend Selection to arbitrary cut trees.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

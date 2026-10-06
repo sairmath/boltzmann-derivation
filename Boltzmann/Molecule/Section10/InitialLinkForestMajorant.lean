@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkTreeMajorant
-import Boltzmann.Molecule.Section10.InitialLinkComponentAssembly
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkTreeMajorant
+public import Boltzmann.Molecule.Section10.InitialLinkComponentAssembly
 
 /-!
 # Proposition 10.1 on the entire original initial-link forest
@@ -18,6 +20,8 @@ result derives that condition from any fixed logarithmic support bound.
 No endpoint-preserving equivalence between old and new edge carriers, target
 normalization, or Proposition 7.2 counting assertion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

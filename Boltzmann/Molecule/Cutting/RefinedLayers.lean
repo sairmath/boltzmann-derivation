@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Layering
-import Boltzmann.Molecule.Recollision
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Molecule.Recollision
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Section 12.2-12.3: layer intervals, layer refining, and thin layers
@@ -39,6 +41,8 @@ have), Proposition 12.9(1)-(2), the component counts of Proposition 12.9(3)-(4),
 Proposition 12.9(6)-(8), and the cutting-sequence conclusions of Lemma 12.6 and
 Proposition 12.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledFiniteCandidateSourceCriterion
+module
+
+public import Boltzmann.Molecule.Definition73AssembledFiniteCandidateSourceCriterion
 
 /-!
 # The exact assembled governing-source criterion in a shifted clock
@@ -30,6 +32,8 @@ prefixes, retaining their incoming endpoint values. Terminal outgoing
 germs, closed event graphs, measurability, and Proposition 7.5 closure
 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

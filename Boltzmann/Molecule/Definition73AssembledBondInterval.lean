@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.Definition73LineTraversalEventReaders
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.Definition73LineTraversalEventReaders
 
 /-!
 # Literal free flight on each original parent bond
@@ -21,6 +23,8 @@ assumed. Real event times are not clamped; the physical query is nonnegative.
 This is the complete bond-interval reader, not a maximality proof, segment
 equivalence, topological reduction or Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

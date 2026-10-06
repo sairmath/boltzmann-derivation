@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualClauseEight
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+module
+
+public import Boltzmann.Estimates.Prop129ActualClauseEight
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
 
 /-!
 # Actual initial-link coverage of the retained absent-lower lines
@@ -11,6 +13,8 @@ would persist into the same strict-lower region and violate retention.
 The actual Clause 8 count therefore bounds missing support by 2R. No
 claim that the selected line itself carries an initial link is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

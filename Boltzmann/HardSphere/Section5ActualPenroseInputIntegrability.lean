@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
-import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
+public import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
 
 /-!
 # Actual complete Penrose input multipliers are integrable
@@ -10,6 +12,8 @@ measurable. This gives every original finite AL/AL-prime product and the
 complete signed retained input weight, without assuming input measurability.
 No output-transfer integrability is asserted in this module.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514RegularExtensionBottomEvents
-import Boltzmann.HardSphere.Definition514AssociatedBottomVolume
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514RegularExtensionBottomEvents
+public import Boltzmann.HardSphere.Definition514AssociatedBottomVolume
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Actual regular bottom events: ordinary-volume product and signed integrals
@@ -18,6 +20,8 @@ total time order or supplied component-compatibility hypothesis is added.
 Signed product integrability is derived from the actual local event L1
 conditions, not from stronger full-phase-space L1 assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

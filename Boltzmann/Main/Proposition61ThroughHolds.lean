@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition61ThroughOfPieceBound
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRatePiece
+module
+
+public import Boltzmann.Main.Proposition61ThroughOfPieceBound
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRatePiece
 
 /-!
 # The covered Proposition 6.1 holds
@@ -31,6 +33,8 @@ threshold fixed after the layer count and the horizon `L tau ≤ T`.
 
 No Proposition 6.3 producer is proved here, so Theorem 1 is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

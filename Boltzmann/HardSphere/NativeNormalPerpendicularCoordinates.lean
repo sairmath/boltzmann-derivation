@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.ProdL2
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Native scalar and perpendicular coordinates at an actual unit normal
@@ -20,6 +22,8 @@ the original velocity and both recovered coordinates. No frame choice,
 measurable normal-family hypothesis, positive-dimension assumption or
 collision-source/coarea identity is supplied or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

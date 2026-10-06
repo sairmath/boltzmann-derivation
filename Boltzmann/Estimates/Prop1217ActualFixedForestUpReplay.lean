@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualUpForestSegmentTally
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedRunReplay
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpForestSegmentTally
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedRunReplay
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
 
 /-!
 # The actual retained fixed forest runs UP and decodes on its original source
@@ -11,6 +13,8 @@ Its forest and no-top condition are derived from that original carrier.
 One UP trace supplies the complete native tally and first-segment shapes;
 literal replay yields the original complete tally with unchanged Four cost.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

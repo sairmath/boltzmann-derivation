@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootFirstRecordedDown
+module
+
+public import Boltzmann.Molecule.Section14RootFirstRecordedDown
 
 /-!
 # The first pair has the actual root piece in its earlier three-piece prefix
@@ -8,6 +10,8 @@ the root singleton, so every still-initial fixed port at the pair is at an
 atom different from the root. This is the premise already proved to supply
 a free reference in the earlier root piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

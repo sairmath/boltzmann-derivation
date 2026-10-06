@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Prescribed-port obstruction in arbitrary sequence cut recovery
@@ -17,6 +19,8 @@ explicit hypothesis, not an asserted qualified example. The obstruction
 concerns only isomorphisms with the prescribed port map, not all possible
 isomorphisms or a quotient-level inverse for (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

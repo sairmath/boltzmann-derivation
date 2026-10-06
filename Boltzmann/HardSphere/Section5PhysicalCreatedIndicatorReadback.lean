@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
 
 /-!
 # Actual source-indicator readback on the original AllO replay
@@ -20,6 +22,8 @@ supplied CertifiedMoleculePrescribedDynamics with this replay, remove the
 remaining cluster/joined-pair factors, or construct the physical source
 boundary. Those are separate from the support implication proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

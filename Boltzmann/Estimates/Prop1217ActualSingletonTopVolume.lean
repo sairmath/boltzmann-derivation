@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFrontierSourceVolume
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFrontierSourceVolume
 
 /-!
 # Exact native top-pair volume for every actual singleton terminal
@@ -10,6 +12,8 @@ is removed: the chart concerns this complete atom-bearing terminal only.
 Both C and O use the same literal top edges, without reversing clocks,
 retagging fixed endpoints or assuming a source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

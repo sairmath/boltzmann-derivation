@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
-import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+public import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
 
 /-!
 # All initial links of an arbitrary candidate's actual selected cut
@@ -15,6 +17,8 @@ Source: Definition 3.1(3), page 26; Definition 5.7, pages 40--42;
 the full construction (5.87)--(5.88), pages 57--58; and the ordinary
 submolecule of Definition 8.1(3), pages 67--68 of the locked paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

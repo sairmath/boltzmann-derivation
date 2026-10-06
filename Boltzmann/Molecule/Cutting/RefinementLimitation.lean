@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213Bounds
-import Boltzmann.Molecule.Cutting.Prop1215Counting
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213Bounds
+public import Boltzmann.Molecule.Cutting.Prop1215Counting
 
 /-!
 # The refinement limitation, kernel-checked
@@ -154,6 +156,8 @@ is a general fact about molecules except `refLimitNoLineBridge` and
 `M : RawIncidence` and say so; everything else is about the single
 counterexample molecule `refLimitCX`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

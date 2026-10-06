@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualNumericCompleteSource
-import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
-import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
+module
+
+public import Boltzmann.Estimates.Prop1218ActualNumericCompleteSource
+public import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
+public import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
 
 /-!
 # The same actual source completes the whole current molecule with original D
@@ -12,6 +14,8 @@ transport and two derived Four costs give total loss 40 C5^-1 rhoThird.
 All source and inner chronological contracts are retained. The original
 remaining alternative, selector, geometry and constants remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

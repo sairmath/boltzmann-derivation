@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
-import Boltzmann.Estimates.Section15QuantitativeCountGrouping
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
+public import Boltzmann.Estimates.Section15QuantitativeCountGrouping
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
 
 /-!
 # Section 15: FRONT's full whole classes are counted truncation classes
@@ -74,6 +76,8 @@ Locked source: arXiv:2408.07818v3.
 * FRONT's literal full class type is kept (it is not restricted to attained
   sources), and no finiteness, count, rate or estimate premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

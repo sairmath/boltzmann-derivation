@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualRecSmallSelectedCommonOutput
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
-import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
-import Boltzmann.Estimates.Prop97C12RhoReduction
-import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecSmallSelectedCommonOutput
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+public import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
+public import Boltzmann.Estimates.Prop97C12RhoReduction
+public import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
 
 /-!
 # Reduction 1 up to Case B of Proposition 12.11
@@ -37,6 +39,8 @@ hypothesis (every `{33A}` piece good) is used.
 Case B of Proposition 12.11 is not proved here; Reduction 1 is closed only
 when `C12RecLargeCaseBProducer` is produced for the same constants.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

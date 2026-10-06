@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The actual strict word's literal original-prefix state
@@ -30,6 +32,8 @@ and the strict query cutoff remain. This packet does not yet identify the
 word assembly with a trajectory, construct a prescribed reduction, erase
 initial links, assert RawIncidenceIso or identify the governing oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

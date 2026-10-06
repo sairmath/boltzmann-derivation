@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
 
 /-!
 # Almost-everywhere actual associated reduction of whole-domain regular data
@@ -25,6 +27,8 @@ All original carriers and end statuses remain. This is not identification
 with prescribed governing dynamics, a physical-indicator equality or
 the complete source Proposition 7.5. No full-molecule hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FiniteAssemblyStructuralClosure
-import Boltzmann.HardSphere.Definition514AllocatedRetainedResidual
-import Boltzmann.HardSphere.Definition514AssembledSingleRootTransport
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyStructuralClosure
+public import Boltzmann.HardSphere.Definition514AllocatedRetainedResidual
+public import Boltzmann.HardSphere.Definition514AssembledSingleRootTransport
 
 /-!
 # Literal discarded-root labels of the actual finite assembly
@@ -19,6 +21,8 @@ surrogate.  Empty root sets, empty retained slots and arbitrary recorded
 component orders remain included.  Component-class and marked residual
 recovery are separate conclusions, not asserted by this label equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

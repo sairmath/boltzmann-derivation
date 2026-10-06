@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
-import Boltzmann.Molecule.ActualTopCJointNativeSource
-import Boltzmann.Molecule.ActualBottomCJointNativeSource
+module
+
+public import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
+public import Boltzmann.Molecule.ActualTopCJointNativeSource
+public import Boltzmann.Molecule.ActualBottomCJointNativeSource
 
 /-!
 # The kept normal-C step in an actual mixed selected word
@@ -17,6 +19,8 @@ matching, support, unit mass or continuation measurability is assumed.
 This step serves the kept-C constructor of finite mixed selection; it is
 not itself a complete selection sequence or a claim of (9.66) closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

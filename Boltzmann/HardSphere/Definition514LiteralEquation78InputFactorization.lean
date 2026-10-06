@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedBottomDensityProduct
-import Boltzmann.HardSphere.Definition514AssociatedInitialLinkFactorProduct
-import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedBottomDensityProduct
+public import Boltzmann.HardSphere.Definition514AssociatedInitialLinkFactorProduct
+public import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
 
 /-!
 # The actual literal equation-(7.8) input across Definition-5.14 parts
@@ -29,6 +31,8 @@ The printed MINUS shift is unchanged and no plus-sign identification,
 physical prescription-indicator identity, unrestricted Delta statement or
 Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

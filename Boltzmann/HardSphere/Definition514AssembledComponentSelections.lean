@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssembledResidualSelection
-import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledResidualSelection
+public import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # Exact canonical component selections of the actual finite assembly
@@ -16,6 +18,8 @@ inclusions, including a genuine line preimage of the actual root. No
 nonemptiness is assumed for the residual, no cardinality is substituted
 for a carrier equality, and no initial-link coverage is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

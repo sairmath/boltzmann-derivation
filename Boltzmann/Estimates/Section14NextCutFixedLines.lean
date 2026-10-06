@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutFixedLines
-import Boltzmann.Estimates.Section14FirstCutFrozenLines
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFixedLines
+public import Boltzmann.Estimates.Section14FirstCutFrozenLines
 
 /-!
 # ALL-fixed line injection in the actual continued remainder
@@ -12,6 +14,8 @@ avoids the frozen BOTTOM. Internal O copies retain their own free TOP.
 This is the next native ALL-fixed chart's necessary finite prerequisite
 for the continued physical14.28/P6.1/Theorem1 source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

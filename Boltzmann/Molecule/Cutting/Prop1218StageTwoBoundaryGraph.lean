@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Forest paths for the full ov-boundary
@@ -17,6 +19,8 @@ layer.  Passing to its simple graph is only a proved consequence of that
 source premise.  No forest assumption on the whole UD state, no all-C
 assumption, and no detached-incidence identification is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

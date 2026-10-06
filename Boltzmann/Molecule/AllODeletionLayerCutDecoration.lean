@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionCurrentLayerLines
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.AllODeletionCurrentLayerLines
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Original lines, roots and links of temporal cuts through all-O deletion
@@ -14,6 +16,8 @@ These are the decoration readers required beside the physical C-incidence
 comparison. They do not assert that a temporal cut commutes with deletion
 as a molecule-data isomorphism, since the atom/edge comparison is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Actual outgoing trajectory readers satisfy the C serial rule
@@ -14,6 +16,8 @@ presentation consequently satisfies the literal Definition 7.3 serial output.
 These are forward representation results; no trajectory existence, physical
 support nonemptiness, or quantitative goodness bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

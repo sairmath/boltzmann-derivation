@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation534UpperDefinition511
+module
+
+public import Boltzmann.HardSphere.Remark513Equation534UpperDefinition511
 
 /-!
 # Summability equivalence for the upper equation-(5.34) orbit
@@ -14,6 +16,8 @@ This removes any need to assume quotient finiteness merely to pass between
 the two equation-(5.34) presentations.  It does not prove analytic
 summability of the outer class series itself.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

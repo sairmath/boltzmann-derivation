@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Estimates.NormalPositionLogCoefficient
-import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
+module
+
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Estimates.NormalPositionLogCoefficient
+public import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
 
 /-!
 # Uniform logarithmic coefficient for the three position-pair slices
@@ -22,6 +24,8 @@ of the full constant, twice the normal constant and the perpendicular
 constant. Cv remains an arbitrary real number. This file proves only a
 numeric coefficient inequality, with no source, test or L1 premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

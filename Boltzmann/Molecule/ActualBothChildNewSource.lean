@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualBothChildNewClass
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+module
+
+public import Boltzmann.Molecule.ActualBothChildNewClass
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
 
 /-!
 # The genuine original chain is the actual child chain on either side
@@ -18,6 +20,8 @@ chain, not an invented first-free anchor or an added native root.
 This is the newly affected class step of the whole ordered union-source
 disintegration, not yet the finite class-family/untouched volume product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

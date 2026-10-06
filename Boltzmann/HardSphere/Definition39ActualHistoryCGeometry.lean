@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+module
+
+public import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
 
 /-!
 # Actual C-reduction existence on every positive history window
@@ -18,6 +20,8 @@ No ambient molecule embedding, replay acceptance or molecule-data
 uniqueness is assumed or concluded. The zero query is the separate empty
 strict-history branch of Definition317GeometricPrefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

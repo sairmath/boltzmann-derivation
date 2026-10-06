@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The actual one-fixed C-output source with the relative-speed constant
@@ -27,6 +29,8 @@ ambient-AE transfer, source law, integrability or fixed-speed premise is
 introduced. Mixed-fixed cut (9.26), essential bounds, unrestricted Delta
 and full Proposition 9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

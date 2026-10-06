@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.LayerCutEdgeForms
-import Boltzmann.Molecule.Section15RootPadding
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.LayerCutEdgeForms
+public import Boltzmann.Molecule.Section15RootPadding
 
 /-!
 # Section 15 trees: incidence matches with the top molecule `N₂`
@@ -39,6 +41,8 @@ Particle lines and initial links are not compared anywhere.
 Nonclaims: no provenance, readback or class is constructed here, and nothing
 about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

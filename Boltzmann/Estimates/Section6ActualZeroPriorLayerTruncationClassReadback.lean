@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFirstLayerTruncationClassSum
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstLayerTruncationClassSum
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 
 /-!
 The original zero-prior first-bad source enters the SAME qualified
@@ -13,6 +15,8 @@ Forgetting a genuine gain-preserving iso gives the original class equality,
 so the map is injective without a new source-fiber hypothesis. No original
 initial law, physical tau, root epsilon or factorial is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

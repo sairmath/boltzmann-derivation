@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # Physical retained and complementary carriers for equation (5.17)
@@ -17,6 +19,8 @@ fiber-sum operator denoted by `S_[N]\p(M)^(Lambda,Gamma)` in (5.17).
 Universal summability is an explicit input to the linear-operator wrapper;
 it is not inferred from the finite particle carrier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

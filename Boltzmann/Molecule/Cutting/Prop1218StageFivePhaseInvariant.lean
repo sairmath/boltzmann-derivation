@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
 
 /-!
 # Geometry of a frozen Stage 5 upper focus
@@ -8,6 +10,8 @@ surviving children and the two local fixed-end conditions. The actual first
 cut produces it. The initial live focus remains frozen while its surviving
 part shrinks; its original paths bound every later highest degree by three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

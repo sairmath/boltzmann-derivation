@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualMultilayerLocalCapPrefactor
-import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
-import Boltzmann.Estimates.ActualGaussianVelocityScaling
-import Boltzmann.Estimates.ActualCrossingRhoBudget
-import Boltzmann.Estimates.ActualLayerRecollisionBudget
+module
+
+public import Boltzmann.Estimates.ActualMultilayerLocalCapPrefactor
+public import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
+public import Boltzmann.Estimates.ActualGaussianVelocityScaling
+public import Boltzmann.Estimates.ActualCrossingRhoBudget
+public import Boltzmann.Estimates.ActualLayerRecollisionBudget
 
 /-!
 # Original rho and gamma with only local component-size clock inputs
@@ -30,6 +32,8 @@ assumed. Original empty ends and components remain present.
 The crossing factor still records the exact number of physical layers.
 Logarithmic scalar comparisons and final printed (9.85) are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

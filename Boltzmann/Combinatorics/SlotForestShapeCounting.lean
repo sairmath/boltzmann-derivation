@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
-import Boltzmann.Combinatorics.PlaneForestCounting
+module
+
+public import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
+public import Boltzmann.Combinatorics.PlaneForestCounting
 
 /-!
 # Finite slot-forest shapes with decorations on every genuine vertex
@@ -10,6 +12,8 @@ genuine vertices across its slot trees. Its node carrier consists of the
 exact root/path pairs. Arbitrary finite decorations on these genuine
 nodes retain a uniform exponential count, by the existing plane encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

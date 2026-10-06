@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
-import Boltzmann.Molecule.ActualCutNativeCopyFactor
+module
+
+public import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
+public import Boltzmann.Molecule.ActualCutNativeCopyFactor
 
 /-!
 # A born copy product uses each pair's own terminal fixed boundary
@@ -13,6 +15,8 @@ the own terminal fixed values for every complete input tuple. This does not
 claim that all non-owner classes arise at the current root cut, nor identify
 the remaining contact/radial factors or unrestricted native operators.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

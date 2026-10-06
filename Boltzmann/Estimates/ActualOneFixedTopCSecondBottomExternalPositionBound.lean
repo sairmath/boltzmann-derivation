@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
 
 /-!
 # Original C second-bottom external-position tubes at an actual fixed top
@@ -31,6 +33,8 @@ This is the C second-bottom external-position native bound, not an
 O-atom assertion, an all-alternative estimate, arbitrary source law,
 input L1/finite-source premise, own-norm/profile law or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

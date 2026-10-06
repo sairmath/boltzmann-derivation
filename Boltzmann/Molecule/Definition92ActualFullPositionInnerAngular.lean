@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
 
 /-!
 # Original full-source angular slices with the first position innermost
@@ -13,6 +15,8 @@ fixed-end retagging, physical indicator or ambient singular-AE transport
 is introduced. This identity includes infinite integrals; position-volume
 gain estimates are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestPathDomain
-import Boltzmann.Combinatorics.PlaneForestCounting
+module
+
+public import Boltzmann.Combinatorics.RankedForestPathDomain
+public import Boltzmann.Combinatorics.PlaneForestCounting
 
 /-!
 # Actual ranked forests produce a bounded exponential-size plane shape
@@ -11,6 +13,8 @@ slots as plane leaves. There are exactly (k+1)*|Vertex| plane nodes and at
 most k children per node. Thus the existing counted plane-forest carrier
 applies with no supplied realization or node-count hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalInteractions
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
 
 /-!
 # Actual edge interactions under complete physical presentation changes
@@ -15,6 +17,8 @@ including the false interaction event off component support. The body and
 stronger event share the piece/contact/raw-gate comparison; each event keeps
 its own constructed witness transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

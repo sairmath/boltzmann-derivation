@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
 
 /-!
 # Every stored exact cluster reconstruction has its actual canonical carrier
@@ -21,6 +23,8 @@ The source molecule and deletion are fixed throughout. This does not compare
 deletions of different source molecules, commute deletion with component
 restriction, transfer a physical indicator, or prove equation (5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

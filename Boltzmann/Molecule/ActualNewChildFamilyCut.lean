@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualBothChildFamilySource
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualBothChildFamilySource
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Actual new-child chain family: selected outer / translated-copy inner
@@ -10,6 +12,8 @@ translated complement fibers. Their established normalizations prove the
 ordered SAME-Q law on this subfamily's own native roots, without taking a
 marginal of an infinite larger product. No contact or whole-tree law follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

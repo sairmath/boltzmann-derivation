@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ComponentRun
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.Cutting.ComponentRun
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Boltzmann.Molecule.Cutting.Prop122Four
 
 /-!
 # Pieces cut inside an acyclic component, and the first cut on a segment
@@ -20,6 +22,8 @@ cut inside `W`: every piece inside `W` is a single atom of degree 3 or 4.
 The first step cutting an atom of a maximal ov-segment finds that segment
 intact, so the port of the cut atom along it is a free end of the piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73CollisionSurfaceOutputReversal
-import Boltzmann.HardSphere.CollisionMeasure
+module
+
+public import Boltzmann.Molecule.Definition73CollisionSurfaceOutputReversal
+public import Boltzmann.HardSphere.CollisionMeasure
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
-import Boltzmann.Molecule.Cutting.ToyLayerChainCoverage
-import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCoverage
+public import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
 
 /-!
 # Fixed-scale numerical caps for the literal chain diagnostic
@@ -15,6 +17,8 @@ the paper's real recurrence must retain its terminal floor convention;
 the integer-log specialization below avoids rounding a real value before
 taking powers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Mathlib.Topology.Order.OrderClosed
+module
+
+public import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Mathlib.Topology.Order.OrderClosed
 
 /-!
 # Unwindowed event-time exclusion and the boundary of the original domain
@@ -20,6 +22,8 @@ particular no domain-restricted tie theorem is used to discard the domain
 boundary. The whole-{33A} unwindowed tie/null-frontier application remains
 separate, as do physical Delta and prescribed-fiber identifications.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

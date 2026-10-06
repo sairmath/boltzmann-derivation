@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFinitePrefixIntegral
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixIntegral
 
 /-!
 # Joint measurability of the actual attached native polar prefix
@@ -14,6 +16,8 @@ integral, not source matching or independence assumptions. An actual finite
 retained carrier enters by the existing measurable `updateFinset` map before
 these maps; no outside angular completion or default normal is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

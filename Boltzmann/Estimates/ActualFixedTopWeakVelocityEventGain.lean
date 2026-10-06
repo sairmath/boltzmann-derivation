@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.ActualWeakVelocityUnionGain
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Boltzmann.Molecule.ActualOCompositeWeakEvent
-import Boltzmann.Estimates.ActualOneFixedTopRelativeVelocityLogGain
-import Boltzmann.Estimates.ActualOneFixedTopSerialVelocityLogGain
-import Boltzmann.Estimates.ActualOneFixedTopCrossVelocityLogGain
-import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
-import Boltzmann.Estimates.ActualOneFixedTopSecondSerialVelocityLogGain
-import Boltzmann.Estimates.ActualOneFixedTopSecondCrossVelocityLogGain
-import Boltzmann.Estimates.ActualOneFixedTopRemainingVelocityLogGain
+module
+
+public import Boltzmann.Estimates.ActualWeakVelocityUnionGain
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Boltzmann.Molecule.ActualOCompositeWeakEvent
+public import Boltzmann.Estimates.ActualOneFixedTopRelativeVelocityLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopSerialVelocityLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopCrossVelocityLogGain
+public import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
+public import Boltzmann.Estimates.ActualOneFixedTopSecondSerialVelocityLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopSecondCrossVelocityLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopRemainingVelocityLogGain
 
 /-!
 # Original weak-velocity events on every actual fixed-top source
@@ -39,6 +41,8 @@ fixed-speed, contact/source law, ambient-AE trace or own-norm premise
 is supplied. These are literal velocity-event estimates, not the whole
 composite (9.14), profile/fiber laws, unrestricted Delta or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyDownTransport
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
 
 /-!
 # Original component identities under the DOWN control reversal
@@ -9,6 +11,8 @@ The induced quotient equivalence fixes every underlying atom. Consequently
 it preserves each component's atom carrier and its pointwise degree-four
 condition. This does not reverse the actual cutting output molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

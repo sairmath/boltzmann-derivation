@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PartialDynamics
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.PartialDynamics
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Measure-preserving subset configuration coordinates
@@ -17,6 +19,8 @@ subset, so no additional measure-factorization boundary is required.
 Nothing in this file asserts a dynamical compatibility, a Fubini theorem for
 an infinite operator series, or any molecule-label reindexing.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

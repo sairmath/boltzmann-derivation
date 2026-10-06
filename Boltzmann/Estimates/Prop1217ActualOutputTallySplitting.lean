@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualMeasurableTallyChoice
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualMeasurableTallyChoice
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
 
 /-!
 # Actual cut-tally selection on the original physical integration domain
@@ -10,6 +12,8 @@ state-data commutation transports maximality back to the original source
 physical variables. The selected object is always an actual complete
 tally with its original starting set and its own generated history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
-import Boltzmann.Molecule.Definition73ForwardKernelTransport
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
+public import Boltzmann.Molecule.Definition73ForwardKernelTransport
 
 /-!
 # Actual atom kernels in exact output-history coordinates
@@ -23,6 +25,8 @@ comes from the actual local kernel, not normalization. No unit-mass law,
 physical indicator, history-product factorization or global Delta assertion
 is supplied by this coordinate representation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

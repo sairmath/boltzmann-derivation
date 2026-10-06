@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderExtendedOneChronology
-import Boltzmann.HardSphere.AlexanderOneCollisionVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderExtendedOneChronology
+public import Boltzmann.HardSphere.AlexanderOneCollisionVolume
 
 /-!
 # Open chronology domains for the computed truncation rule
@@ -15,6 +17,8 @@ Only the actual local analytic domains and maps are treated here. Recognition
 of the complete history-dependent flow and its conull cover are separate;
 openness of branch domains alone is not called global measurable selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

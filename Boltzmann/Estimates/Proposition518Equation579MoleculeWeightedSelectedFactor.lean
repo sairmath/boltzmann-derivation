@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
 
 /-!
 # A weighted selected factor inside the complete molecule initial-link factor
@@ -47,6 +49,8 @@ Proposition 5.18 estimate, integral or summability statement, zero-time
 correlation bound, or Theorem 1 conclusion is proved.  Empty selected and
 remaining carriers are retained whenever the explicit premises permit them.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

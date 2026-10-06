@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneOriginalRun
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCleanupRun
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLoss
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneOriginalRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCleanupRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLoss
 
 /-!
 # Cleanup and loss for the same actual SELECT-family replay
@@ -11,6 +13,8 @@ same native Four counters. The original good-connection loss estimate
 applies to its exact SELECT remainder, and cleanup preserves those good
 connections through the final UD partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

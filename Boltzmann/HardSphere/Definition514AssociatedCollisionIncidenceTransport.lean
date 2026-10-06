@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedEventOrderGluing
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedEventOrderGluing
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 
 /-!
 # Associated collision-incidence transport for Definition 5.14
@@ -10,6 +12,8 @@ selected particle and event time are preserved exactly.  Local collision
 participation is lifted with only ambient admissibility on the event's time
 window; no C-molecule prescription or empty overlap carrier is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

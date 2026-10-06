@@ -1,14 +1,16 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Molecule.ActualPartialDeletionJointDomination
-import Boltzmann.Molecule.ActualOffLayerAuxiliary
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Boltzmann.Molecule.Cutting.Prop122Four
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Molecule.ActualPartialDeletionJointDomination
+public import Boltzmann.Molecule.ActualOffLayerAuxiliary
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Boltzmann.Molecule.Cutting.Prop122Four
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # Refinement inputs on the actual original-leaf free image
@@ -23,6 +25,8 @@ free target F has segment-constant phases and monotone times on precisely
 the image of the original full-chart leaf support, with no supplied source
 law, phase equality, target forest or time-order premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

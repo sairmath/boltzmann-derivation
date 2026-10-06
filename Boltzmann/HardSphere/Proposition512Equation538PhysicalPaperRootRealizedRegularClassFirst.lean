@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
-import Boltzmann.HardSphere.Proposition512Equation538TailShift
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
+public import Boltzmann.HardSphere.Proposition512Equation538TailShift
 
 /-!
 # Support-aware class-first regular series for equation (5.38)
@@ -19,6 +21,8 @@ equivalence.
 No broad integrated covariance boundary, unrealized-placement coverage,
 full-flow bridge, or equation-(5.6) identification is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

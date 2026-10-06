@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBranchesCarrier
-import Boltzmann.Estimates.Section15SuppliedClassRateRemovalIdentity
-import Boltzmann.Estimates.Section15SuppliedClassRateLOne
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBranchesCarrier
+public import Boltzmann.Estimates.Section15SuppliedClassRateRemovalIdentity
+public import Boltzmann.Estimates.Section15SuppliedClassRateLOne
 
 /-!
 # Section 15 supplied class rate: one Proposition 10.1 candidate at the class rate
@@ -25,6 +27,8 @@ by the page-178 class rate with the common constants:
 
 Nonclaims: the class sum over candidates and the final constants are not chosen here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

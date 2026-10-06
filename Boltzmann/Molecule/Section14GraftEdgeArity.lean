@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftPortGeometry
+module
+
+public import Boltzmann.Molecule.Section14GraftPortGeometry
 
 /-! # Proposition 14.4: original bond orientation and end arities of the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

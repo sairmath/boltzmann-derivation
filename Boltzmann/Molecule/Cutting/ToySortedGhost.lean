@@ -1,5 +1,7 @@
-import Mathlib.Data.Fin.Tuple.Sort
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Data.Real.Basic
 
 /-!
 # Canonical sorting of the original affine ghost labels
@@ -12,6 +14,8 @@ equivalence from equal cardinalities. The negative velocity chooses the
 incoming order at an affine crossing. These are finite sorting statements,
 with no assertion of trajectory existence or temporal continuity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

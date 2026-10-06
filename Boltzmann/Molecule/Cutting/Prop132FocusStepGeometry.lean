@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
 
 /-!
 # Replaying the actual geometry at every original focus step
@@ -8,6 +10,8 @@ actually recorded in a trace. After the anchor, the existing cut
 preservation theorem propagates local geometry to every recorded whole
 state, retaining literal upper and lower carrier restrictions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Actual singleton-component carrier partition
@@ -15,6 +17,8 @@ in the index; no connectivity or nonemptiness assumption is imposed.
 These are finite-carrier equivalences, not a linked disjoint-union,
 profile-kernel factorization, or native singular composition assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5GeometricSupportedStages
-import Boltzmann.HardSphere.Section5GeometricSourceNullImages
-import Boltzmann.HardSphere.Section5SourcePieceAllOStagesForward
-import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSupportedStages
+public import Boltzmann.HardSphere.Section5GeometricSourceNullImages
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStagesForward
+public import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
 
 /-!
 # Original physical history readback on actual geometric piece supports
@@ -12,6 +14,8 @@ trajectory at its ORIGINAL shifted time, including both layer endpoints.
 The T1/pieces/T2 composition recovers the whole physical endpoint on these
 simultaneous supports. No selected global geometric support is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

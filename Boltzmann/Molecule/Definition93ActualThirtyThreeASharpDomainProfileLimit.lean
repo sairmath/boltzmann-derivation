@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
-import Boltzmann.Molecule.Definition73NonfullSharpDomainCutoffLimits
-import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
-import Boltzmann.Molecule.Definition93ActualThirtyThreeANonfullTimeBoundary
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+module
+
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainCutoffLimits
+public import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeANonfullTimeBoundary
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
 
 /-!
 # The original sharp-D joint profile limit for actual whole33A
@@ -21,6 +23,8 @@ This result keeps the nonnegative continuous compact test and original
 nonnegative compact unit-mass profile scope. It does not identify an
 arbitrary physical indicator, noncompact test or every prescribed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

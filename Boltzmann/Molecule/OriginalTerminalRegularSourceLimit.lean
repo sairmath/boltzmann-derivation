@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalTerminalProfileLimit
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.OriginalTerminalProfileLimit
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Actual complete-tree profiles target the original regular joint source
@@ -20,6 +22,8 @@ dimension and epsilon and the compact native unit-mass profile keep their
 existing scope. This does not assert rough-test convergence, physical
 acceptance, every-fixed classical kernels or full P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.SymmetricDensity
+module
+
+public import Boltzmann.Statistical.SymmetricDensity
 
 /-!
 # Null contact boundaries in finite hard-sphere configurations
@@ -14,6 +16,8 @@ only an almost-everywhere representation bridge and do not select a value for
 the overlapping equality branches in equation (5.72), repair the pointwise
 identity used near equation (5.76), or prove Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

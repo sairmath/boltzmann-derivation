@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ThreePortExclusions
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
-import Boltzmann.Estimates.Section14CThreePositionGain
+module
+
+public import Boltzmann.Molecule.Section14ThreePortExclusions
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+public import Boltzmann.Estimates.Section14CThreePositionGain
 
 /-!
 # Actual C Three port witnesses give the paper's epsilon gain
@@ -10,6 +12,8 @@ as in Section 14's recorded near case. The literal port-to-edge laws supply
 the native factory's exact admissibility conditions. The gain uses the
 paper's fixed upsilon and the SAME original reassembled observable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutRootConditions
-import Boltzmann.Molecule.LayerCutClusterRecollision
-import Boltzmann.Molecule.LayerCutAuxiliaryGraph
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+module
+
+public import Boltzmann.HardSphere.LayerCutRootConditions
+public import Boltzmann.Molecule.LayerCutClusterRecollision
+public import Boltzmann.Molecule.LayerCutAuxiliaryGraph
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
 
 /-!
 # Source-exact regular representatives have qualifying actual layer cuts
@@ -20,6 +22,8 @@ unconditional source representative nor progressing, reverse reassembly,
 quotient descent, finite fibers or the full equation (5.88). It does not
 identify the older and newer Definition-3.20 F predicates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

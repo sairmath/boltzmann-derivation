@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # The actual line graph of a single complete-component restriction
@@ -17,6 +19,8 @@ decode to original particle lines and edges decode to original atom IDs.
 This module needs no C-only premise and makes no history, oracle or physical
 trajectory claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

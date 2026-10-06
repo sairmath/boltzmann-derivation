@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalUnsignedIntegralNaturality
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.HardSphere.Section5OriginalUnsignedIntegralNaturality
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Definitions 3.22--3.23 on the actual AllO replay
@@ -23,6 +25,8 @@ Naturality includes equivalence of the actual section integrability domains
 on ONE root conull set before ALL density and boundary choices; it does not
 assert integrability at every fixed root or provide total certified dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

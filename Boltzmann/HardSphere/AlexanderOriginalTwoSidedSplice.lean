@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalReversePrefixFreeMotion
-import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalReversePrefixFreeMotion
+public import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
 
 /-!
 # Actual reversed-prefix and forward-future splicing
@@ -15,6 +17,8 @@ The construction makes no existence or regularity assumption about the
 new initial state, and has no no-simultaneity premise. A zero-length
 prefix is treated separately and gives the supplied future itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133NativeManyLower
-import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
-import Boltzmann.Molecule.Cutting.Prop133UnifiedPowerThreshold
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativeManyLower
+public import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
+public import Boltzmann.Molecule.Cutting.Prop133UnifiedPowerThreshold
 
 /-!
 # Original Proposition 13.3 on an actual native molecule
@@ -11,6 +13,8 @@ constructs the connection half split; Part 2 constructs its actual detached
 upper UP preprocessing and 2CONNDN. Both use the same original hundredth
 powers and a single already established dimension-dependent cTwo size.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

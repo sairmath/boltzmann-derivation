@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Exact all-edge regular-state transport under incidence isomorphism
@@ -14,6 +16,8 @@ The associated-integral conclusions are regular-only and integrate all
 bottom ends. No unrestricted Delta, physical-prescription or full
 Proposition 7.5 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15FiniteHistoryGate
+module
+
+public import Boltzmann.HardSphere.Section15FiniteHistoryGate
 
 /-!
 # A total causal governing property from the actual finite collision history
@@ -26,6 +28,8 @@ It does not alter the existing dynamics definitions, identify the original
 Definition-4.8 error, or prove (3.20). Those consumer and exceptional-set
 obligations remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

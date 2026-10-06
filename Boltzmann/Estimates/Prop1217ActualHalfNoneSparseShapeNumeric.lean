@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNumeric
-import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseNumeric
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNumeric
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseNumeric
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
 
 /-!
 # Sparse density on the SAME actual permitted cutting
@@ -10,6 +12,8 @@ cutting with its retained two/three/four/pair-A shapes. The SAME tally
 provides the geometric shape contract, original Four budget and uniform
 sparse good/far density, before all physical data and OWN candidates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

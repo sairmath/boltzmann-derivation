@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
 
 /-!
 # Global regular physical tail-orbit assembly for equation (5.39)
@@ -18,6 +20,8 @@ No equation-(5.34) class-term rewriting is used: each orbit index occurs
 exactly once in the flattened dependent sum.  This module treats only the
 regular branch and makes no signed-error, upper-error, or actual-error claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

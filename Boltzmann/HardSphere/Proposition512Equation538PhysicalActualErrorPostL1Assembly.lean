@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorMajorant
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
 
 /-!
 # Strict physical assembly of the equation-(5.38) actual-error boundary
@@ -26,6 +28,8 @@ equation-(5.6)/termwise data, the support-injectivity and retained-lift bridge,
 the normalized realization chart, fixed-tail integrability, and the non-root
 integral--series interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

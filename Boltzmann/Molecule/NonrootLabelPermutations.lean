@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition320
-import Mathlib.Algebra.Group.Subgroup.Defs
-import Mathlib.Data.Fintype.Perm
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Mathlib.Algebra.Group.Subgroup.Defs
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Finite non-root label permutations
@@ -24,6 +26,8 @@ Definition-3.3 quotient or proves the averaging assertion in Remark 5.13:
 automorphisms of the underlying molecule can identify representatives in a
 quotient fiber.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

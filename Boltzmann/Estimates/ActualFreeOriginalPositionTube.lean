@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOriginalClockHorizon
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Estimates.ActualOriginalClockHorizon
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Necessary actual free-output boxes with original lattice centers
@@ -20,6 +22,8 @@ by a named child event nor identifies original bottoms with free bottoms.
 No kernel assumption, ambient almost-everywhere transfer, spatial support
 premise, finite trace, tail estimate or global sector coverage is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

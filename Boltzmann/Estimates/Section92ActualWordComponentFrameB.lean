@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual component frame on the extended co-spine
@@ -20,6 +22,8 @@ Nonclaims: no estimate, no measure statement and no new kernel. The Three
 frame head, atom range and fixed-slot readers of the original module are not
 mirrored here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

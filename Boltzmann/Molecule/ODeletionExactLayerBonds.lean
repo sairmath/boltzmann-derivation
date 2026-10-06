@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionExactLayerOvSegments
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerOvSegments
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # The actual physical-layer C-skeleton bond carrier after O-deletion
@@ -16,6 +18,8 @@ of loops. No fullness, forest, positive-rank or nonempty-component premise
 is imposed. Exact cluster fibers, their rank invariance, refinement counts
 and thin layers are subsequent consumers, not conclusions of this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

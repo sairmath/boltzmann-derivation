@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantNativeCoordinates
-import Boltzmann.Molecule.Section14AngularSurfaceForm
+module
+
+public import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+public import Boltzmann.Molecule.Section14AngularSurfaceForm
 
 /-!
 # Proposition 14.4: actual child angular draw agrees with the original
@@ -8,6 +10,8 @@ The inherited kind and owner data determine the very same anchored slot.
 The full native surface draw, including both outputs, time and flux, then
 agrees pointwise for every background, parameter triple and diameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
 
 /-!
 # Exact all-edge form loss and retained fixed-boundary marks
@@ -23,6 +25,8 @@ is an exact local data-recovery statement, not a decorated quotient
 correspondence, the asymmetric Definition-8.3 cut, a physical-support claim,
 or a weighted equation-(5.88) identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

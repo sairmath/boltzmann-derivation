@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+module
+
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 
 /-!
 # Quantitative counting of literal initial-forest summands
@@ -22,6 +24,8 @@ The resulting bound is |H0|^|H0|. It includes H0 empty, using 0^0 = 1,
 without asserting that every nonempty H0 admits a full-support forest.
 This is the initial-link factor of Proposition 7.2, not Proposition 7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

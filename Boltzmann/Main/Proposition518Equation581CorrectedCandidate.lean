@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
-import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
+public import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 
 /-!
 # Corrected local-factor bound for the equation-(5.80) candidate
@@ -42,6 +44,8 @@ the Boltzmann--Grad activity, cancel the partition function, connect to the
 factorial tail in (5.82), construct a Penrose or cumulant factor, prove
 Proposition 5.18, or establish a zero-time correlation rate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

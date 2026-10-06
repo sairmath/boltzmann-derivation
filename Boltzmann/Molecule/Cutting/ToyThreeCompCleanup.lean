@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
 
 /-!
 # Section 11: finite cleanup of the one-mark components
@@ -8,6 +10,8 @@ Whole-component paths and actual port degrees identify the retained carrier.
 The cleanup executes the one-mark UP sweep repeatedly, with strictly fewer
 remaining atoms at each repetition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

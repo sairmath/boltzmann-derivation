@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
-import Boltzmann.HardSphere.Section5InitialGainForestWeight
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
+public import Boltzmann.HardSphere.Section5InitialGainForestWeight
 
 /-!
 # The actual corrected initial input under source relabeling
@@ -9,6 +11,8 @@ every original edge. Isolated vertices move under that same map, so its
 epsilon gain is unchanged. Each original edge keeps its own boundary
 convention. This is the input reader for the actual first PAPER step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

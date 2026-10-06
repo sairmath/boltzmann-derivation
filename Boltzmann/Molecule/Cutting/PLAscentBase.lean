@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.Prop129Transfer
-import Boltzmann.Molecule.Cutting.ForestUnion
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.Prop129Transfer
+public import Boltzmann.Molecule.Cutting.ForestUnion
 
 /-!
 # The counting vocabulary of the (PL) ascent
@@ -63,6 +65,8 @@ remains a named hypothesis wherever it is used, as the paper's own
 justification for it -- that a particle line cannot leave and re-enter a
 layer interval -- is not formalized in this development.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

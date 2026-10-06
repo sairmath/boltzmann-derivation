@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
 
 /-!
 # Genuine changing-carrier suffix and exact prefix factorization
@@ -23,6 +25,8 @@ recursion. Attaching this suffix to a backward-prefix joint law, identifying
 the global physical source and unrestricted Delta, and cut gluing remain
 separate subsequent steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

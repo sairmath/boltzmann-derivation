@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveUpTree
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveClassification
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountTrace
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveSpineCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveUpTree
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveClassification
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountTrace
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveSpineCounts
 
 /-!
 # Construct the actual selective MAINTRUP native inventory and counts
@@ -15,6 +17,8 @@ rank/mark/seed budget. All component-empty residuals remain in the tree.
 Source fullness, NoTwo, native connectedness and attachment are explicit;
 this does not silently claim unrestricted Proposition 15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

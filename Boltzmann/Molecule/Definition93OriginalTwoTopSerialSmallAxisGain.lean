@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialReflectedSmallAxis
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialReflectedSmallAxis
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original serial-bond two-fixed-top small-axis flux gain
@@ -35,6 +37,8 @@ speed bound, global time-domain reversal, retained-bottom retagging or physical-
 is supplied. This is one concrete original regular-source branch, not a
 claim of unrestricted Delta or complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

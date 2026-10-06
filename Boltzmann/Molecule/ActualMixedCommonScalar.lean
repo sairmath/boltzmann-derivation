@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+module
+
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
 
 /-!
 # Extract the same finite common prefactor from the actual mixed word
@@ -11,6 +13,8 @@ selected restores and epsilon factors retain their original positions.
 The actual graph-test corollary prepares B times the projected-clock volume
 for the existing simultaneous bound; it never divides by B or a density.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

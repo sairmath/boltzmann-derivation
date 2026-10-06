@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+module
+
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
 
 /-!
 # Coherent literal-label freshening before equation (5.88)
@@ -33,6 +35,8 @@ kernel is concluded.
 This file still does not replace matched ends, insert bonds, construct the
 merged incidence or lifespan data, or prove equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

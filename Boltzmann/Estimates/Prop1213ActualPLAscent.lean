@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualAscentContext
+module
+
+public import Boltzmann.Estimates.Prop1213ActualAscentContext
 
 /-!
 # The PL ascent on the same actual O-deletion target
@@ -8,6 +10,8 @@ existing recursion proves the ascent. Its exceptional inventory is bounded
 by the disjoint actual root defects and actual positive-fiber counts, with
 the original coefficient (2 Gamma + 4) R. No target Clause (1b) is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionSurfaceSliceIntegral
-import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
-import Mathlib.MeasureTheory.Group.LIntegral
+module
+
+public import Boltzmann.Molecule.Definition73CollisionSurfaceSliceIntegral
+public import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
+public import Mathlib.MeasureTheory.Group.LIntegral
 
 /-!
 # Joint fixed-top surface reversal and exact reversed contact-time mass
@@ -26,6 +28,8 @@ law into an outgoing-volume conditional kernel. In particular, there is
 no restriction of a deterministic output law to a prescribed singleton,
 no arbitrary-fixed-end operator, and no unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

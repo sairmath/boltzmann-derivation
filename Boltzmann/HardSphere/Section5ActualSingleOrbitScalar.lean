@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSingleClassScalar
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
+module
+
+public import Boltzmann.HardSphere.Section5ActualSingleClassScalar
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
 
 /-!
 # The complete actual single orbit on the original T class
@@ -11,6 +13,8 @@ then supplies every nonroot permutation, its original factorial denominator,
 and its unsupported zero branch. Its existing termwise AE reindexing supplies
 representative independence on the genuine one-phase volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

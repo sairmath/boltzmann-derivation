@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation561CompleteFiberOrder
-import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
-import Boltzmann.HardSphere.Definition514AssembledNormalizedSingleRecovery
+module
+
+public import Boltzmann.HardSphere.Section5Equation561CompleteFiberOrder
+public import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
+public import Boltzmann.HardSphere.Definition514AssembledNormalizedSingleRecovery
 
 /-!
 # The actual globally ordered single-root orbit map in (5.62)--(5.64)
@@ -12,6 +14,8 @@ discarded ambient root r. It is deliberately NOT called a fixed-root (5.15)
 relabeling. Its exact global line-order certificate is the combinatorial
 input needed for the genuine root-moving Penrose selection argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1213InitialGainActualSource
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
-import Boltzmann.Estimates.Prop1213OriginalHalfLower
-import Boltzmann.Estimates.Prop1218ActualRealizedEntry
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Molecule.InitialGainErrorRepresentative
+module
+
+public import Boltzmann.Estimates.Prop1213InitialGainActualSource
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
+public import Boltzmann.Estimates.Prop1213OriginalHalfLower
+public import Boltzmann.Estimates.Prop1218ActualRealizedEntry
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
 
 /-!
 # Genuine bounded-error selected physical source
@@ -19,6 +21,8 @@ This is the source needed by the genuine bounded-error Choice13 consumer
 and the later same-T/tree factor estimates. It does not consume an error
 integral or change the original epsilon loss and Lambda-minus-one count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

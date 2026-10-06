@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.TheoremOneMassNormalization
+module
+
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.TheoremOneMassNormalization
 
 /-!
 # Section 15: the `L¹` norm of `f^A` at an earlier layer and its powers
@@ -46,6 +48,8 @@ No dimension-compatibility, `Γ + 2 ≤ |log ε|` or spatial density hypothesis
 is used. Nothing about Proposition 6.1, 6.3, the removal identity or the class
 rate is asserted; the strict input `Before ℓ` is a hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSpineParameterReader
-import Boltzmann.Molecule.ActualNormalThreeIncomingPair
-import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineParameterReader
+public import Boltzmann.Molecule.ActualNormalThreeIncomingPair
+public import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
 
 /-!
 # The SAME selected partner slot on arbitrary original regular states
@@ -19,6 +21,8 @@ All dimensions, real radii, original clocks and spectator empty components
 are retained. No source-AE, new matching, inverse-restoration or positivity
 premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

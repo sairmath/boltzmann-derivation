@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5InitialGainStructuralGluing
-import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
-import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
-import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainStructuralGluing
+public import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
+public import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
+public import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 
 /-!
 # Actual error-terminal splice and complete error qualification
@@ -31,6 +33,8 @@ no target clause is supplied. Physical support, integral inequalities and
 equality of the bounded and full error families are not asserted. The
 engine is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

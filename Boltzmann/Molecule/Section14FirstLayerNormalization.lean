@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14PhysicalInputNormalization
-import Boltzmann.Molecule.Section14PhysicalPrefactor
+module
+
+public import Boltzmann.Molecule.Section14PhysicalInputNormalization
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
 
 /-!
 # The actual single-layer molecule after the clock change in Section 14
@@ -11,6 +13,8 @@ domain and signed input (14.1) then become the first-layer domain and input
 under the existing all-edge clock equivalence. This is the literal source
 normalization needed before using the first-layer estimates in (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

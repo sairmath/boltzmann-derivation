@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Cutting.UDMolecule
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.PLExceptions
-import Boltzmann.Molecule.Cutting.Proposition122
-import Boltzmann.Molecule.Cutting.Proposition122Down
-import Boltzmann.Molecule.Cutting.Prop122DownOne
-import Boltzmann.Molecule.Cutting.Definition128
+module
+
+public import Boltzmann.Molecule.Cutting.UDMolecule
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.PLExceptions
+public import Boltzmann.Molecule.Cutting.Proposition122
+public import Boltzmann.Molecule.Cutting.Proposition122Down
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
+public import Boltzmann.Molecule.Cutting.Definition128
 
 /-!
 # Proposition 12.15(1) and (2)
@@ -357,6 +359,8 @@ is a tree", is PROVED, by
   `O1215DownInput` legitimate for the later pieces.
 * Proposition 12.15(3) is untouched; it is stated in `UDMolecule.lean`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

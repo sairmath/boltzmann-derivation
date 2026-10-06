@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section92ActualOriginalNormalThreeNumericalReadback
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Section14RegularRelativeSpeed
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+module
+
+public import Boltzmann.Estimates.Section92ActualOriginalNormalThreeNumericalReadback
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Section14RegularRelativeSpeed
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # The original normal-three single-step Gaussian inventory
@@ -16,6 +18,8 @@ The existing normalized angular laws pay exactly one partner Gaussian
 and the full sphere at the same gamma. HUB supplies the subsequent fold
 of the actual prefix current; no whole-word rate is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

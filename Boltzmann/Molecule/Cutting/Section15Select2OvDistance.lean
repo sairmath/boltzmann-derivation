@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2ProperPaths
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2ProperPaths
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # SELECT2 distances on the actual all-C working molecule
@@ -15,6 +17,8 @@ produces the literal edge-preserving SELECT2 path. The simple graph is used
 only for this shortest-connection simplification: it does not replace the
 multigraph or its cycle rank, nor does it erase parallel-edge excursions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

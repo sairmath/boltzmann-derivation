@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FixedEndMarkEndpoints
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exact associated-integral normalization when free ends are fixed
@@ -15,6 +17,8 @@ This proves the exact scalar change on the EXISTING marked raw object.
 It does not identify its conditional singular source, supply Fubini or
 derive a {44} gain. Original atom/edge identities and empty ends remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

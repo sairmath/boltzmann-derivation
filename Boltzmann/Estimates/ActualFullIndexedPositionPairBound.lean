@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92AngularPositionPairConstraints
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
-import Boltzmann.Estimates.LinearVelocitySliceCoefficients
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92AngularPositionPairConstraints
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
+public import Boltzmann.Estimates.LinearVelocitySliceCoefficients
 
 /-!
 # Every legal original full-source position pair
@@ -29,6 +31,8 @@ not assert ambient-AE transfer, other fixed orientations, unrestricted
 Delta, or complete Proposition 9.2. Dimension at least two is retained
 for the perpendicular linear-width estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

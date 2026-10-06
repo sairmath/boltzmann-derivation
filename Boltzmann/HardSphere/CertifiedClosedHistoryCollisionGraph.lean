@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # Closed collision graphs of same-rule certified histories
@@ -24,6 +26,8 @@ witnesses, construct an oracle, change its gate, or prove measurability.
 No terminal exclusion, positivity of the endpoint, finite collision bound
 or equality of collision counts is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
 
 /-!
 # Paper-root physical actual-error post-L1 assembly
@@ -14,6 +16,8 @@ series.
 This module retains the older support-injective physical bridge.  The
 support-injectivity-free Tonelli assembly is provided separately.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

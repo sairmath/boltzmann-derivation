@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSecondUnionChainProduct
-import Boltzmann.Molecule.ActualNestedUntouchedVolume
+module
+
+public import Boltzmann.Molecule.ActualSecondUnionChainProduct
+public import Boltzmann.Molecule.ActualNestedUntouchedVolume
 
 /-!
 # Actual nested output readers under the original union root partition
@@ -21,6 +23,8 @@ This file proves readers and their measurability only. The whole ordered
 source integral and the canonical child copy-fiber identification are
 separate statements, not consequences of support or equal dimensions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

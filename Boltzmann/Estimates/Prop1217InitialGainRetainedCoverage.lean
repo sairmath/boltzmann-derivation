@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129InitialGainClauseEight
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+module
+
+public import Boltzmann.Estimates.Prop129InitialGainClauseEight
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
 
 /-!
 # Actual retained-line coverage by original link-or-gain support
@@ -9,6 +11,8 @@ thresholds. A none boundary already selects initial-link lines; they remain
 valid support. At a positive boundary use the corrected source's actual
 mixed Clause 8 producer, not the old link-only Exact F predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocess
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocess
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
 
 /-!
 # Exact original lower closure for MAINTRDN control
@@ -10,6 +12,8 @@ the same original distinct bonds and atoms. Only parent/child orientation
 changes. The proper-state transport below is purely combinatorial and
 does not construct or substitute a reversed complete molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

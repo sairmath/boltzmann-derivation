@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
-import Boltzmann.HardSphere.ExtendedCollisionJointTimeVolume
-import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
-import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
+public import Boltzmann.HardSphere.ExtendedCollisionJointTimeVolume
+public import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
+public import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Product-null actual E collisions at the observation endpoint
@@ -20,6 +22,8 @@ counts agree for the product measure on observation time and initial state.
 No initial-state null set is asserted to exclude collisions at every time.
 The observation time zero is included throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

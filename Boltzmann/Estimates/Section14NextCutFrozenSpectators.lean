@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14NextCutFreeNativeInput
+module
+
+public import Boltzmann.Estimates.Section14NextCutFreeNativeInput
 
 /-!
 # Actual frozen BOTTOM lines remain omitted by the next free step
@@ -9,6 +11,8 @@ Line extension therefore reads the SAME supplied fixed phase pointwise,
 including arbitrary native free steps. This supplies the standard native
 remainder chart needed by physical14.28/P6.1/Theorem1 source gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

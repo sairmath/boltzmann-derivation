@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalRerooting
-import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalRerooting
+public import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
 
 /-!
 # Exact original creation traces under fixed physical rerooting
@@ -9,6 +11,8 @@ site, edge map, original overlap tag and schedule is retained. This is the
 structural link from the constructed all-root representative to the paper's
 fixed external root set, without summing over root markings.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

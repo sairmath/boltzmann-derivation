@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
-import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+public import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
 
 /-!
 # Finite lower PAPER priors at the actual exceptional endpoint
@@ -11,6 +13,8 @@ lower estimate through the existing forward-null-image theorem. Finite
 fibers and genuine input L1 then give the original root integral inequality,
 before any replacement by a geometric operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ExtraBondPortIncidence
+module
+
+public import Boltzmann.HardSphere.Proposition72ExtraBondPortIncidence
 
 /-!
 # Every original internal layer bond recovered from the actual complete code
@@ -10,6 +12,8 @@ of all original internal bonds, with exact two-way port incidence and both
 physical side ports preserved. No global molecule reconstruction or
 cross-layer matching claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

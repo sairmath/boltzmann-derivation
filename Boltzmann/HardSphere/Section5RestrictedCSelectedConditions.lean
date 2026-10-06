@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RestrictedCComponentConditions
-import Boltzmann.HardSphere.Section5SelectedPossibleOverlapProduct
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedCComponentConditions
+public import Boltzmann.HardSphere.Section5SelectedPossibleOverlapProduct
 
 /-!
 # Selected original conditions are the restricted C event
@@ -8,6 +10,8 @@ The exact existing restriction equivalence reindexes both component and
 pair conditions. No extra selected component, pair, or multiplicity is
 introduced when using the original canonical family.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
 
 /-!
 # Exceptional-shape exclusions on the extracted original growth records
@@ -11,6 +13,8 @@ supplied to the complete-plan theorem. Full original carrier, NoTwo and
 the qualified two-sided cleanup scope are unchanged. No physical Good
 predicate is inferred from an A shape.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

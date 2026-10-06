@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualTSubleadingFluxAmplitude
-import Boltzmann.Estimates.Section14SingleRootTerminalGaussian
+module
+
+public import Boltzmann.Estimates.Section14ActualTSubleadingFluxAmplitude
+public import Boltzmann.Estimates.Section14SingleRootTerminalGaussian
 
 /-!
 # Original exact-T speed absorption at the complete copied terminal tuple
@@ -12,6 +14,8 @@ gamma = beta/(100000 L), and the complete terminal signed-Gaussian
 product with weight beta/8. The original time budget stays intact. This is the amplitude that removes existing angular fluxes;
 it is not multiplied into the physical integral as another flux.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

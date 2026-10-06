@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOConditionalRest
-import Boltzmann.Estimates.Prop1217ActualIntermediateOOutput
-import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOConditionalRest
+public import Boltzmann.Estimates.Prop1217ActualIntermediateOOutput
+public import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 
 /-!
 # Native O insertion is the actual conditional original source
@@ -15,6 +17,8 @@ This supplies a source law for the existing one-fixed native O insertion.
 It does not replace the remaining correlated complement by an independent
 fixed-tail native law, or assert the global estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Mathlib.Combinatorics.SimpleGraph.Metric
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Sym.Sym2
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Sym.Sym2
 
 /-!
 # Finite undirected multigraph circuit rank
@@ -23,6 +25,8 @@ once, while every component has exactly one root.  Thus loops and redundant
 parallel edges make the predicate fail without first collapsing them to a
 simple graph.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

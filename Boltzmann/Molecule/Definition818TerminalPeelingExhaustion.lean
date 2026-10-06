@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
+module
+
+public import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
 
 /-!
 # Exhaustion of the actual terminal-peeling remainder
@@ -20,6 +22,8 @@ This is exhaustion for the constructed terminal-peeling sequence only,
 not arbitrary selected-set cutting or all of Proposition 8.18. The count
 theorem itself needs neither all-C nor a fixed-end orientation hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

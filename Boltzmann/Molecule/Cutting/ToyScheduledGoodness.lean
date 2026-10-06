@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerScheduleTimes
-import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerScheduleTimes
+public import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 
 /-!
 # A separated original reader from the existing atom schedule
@@ -11,6 +13,8 @@ an open neighborhood. The original Q splitting interfaces can then be used
 on those sets. These reader coordinates do not assert collision equations,
 membership in Delta support, or a nonzero molecular operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

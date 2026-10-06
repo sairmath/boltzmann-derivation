@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutAfterPartner
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutAfterPartner
 
 /-!
 # The singleton terminal growth phase
@@ -10,6 +12,8 @@ cut singly. Its degree-three property and actual complete output type are
 proved from the full original carrier and the genuine unique prefix bond.
 This adapter does not assume an exterior atom outside the terminal base.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

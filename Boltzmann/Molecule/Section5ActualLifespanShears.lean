@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
-import Boltzmann.Molecule.Equation593InitialInputShear
-import Boltzmann.Molecule.Equation593NonrootShear
+module
+
+public import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+public import Boltzmann.Molecule.Equation593InitialInputShear
+public import Boltzmann.Molecule.Equation593NonrootShear
 
 /-!
 # Actual trajectory phases before birth and after the last physical layer
@@ -19,6 +21,8 @@ a finish boundary, where the incoming-value convention would matter.
 There is no chosen layer-flow equality, supplied free-flight premise, new
 trajectory or claim of the middle flow composition in (5.94).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

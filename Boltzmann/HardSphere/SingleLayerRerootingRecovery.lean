@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SingleLayerRerooting
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.SingleLayerRerooting
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Recovery boundary for single-layer rerooting
@@ -14,6 +16,8 @@ The final section names the additional condition under which the existing
 root-label set is the full physical label set.  This condition is kept as an
 explicit hypothesis; no source carrier is asserted to satisfy it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

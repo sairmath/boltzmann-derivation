@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section122
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
 
 /-!
 # The cycle input of Lemma 12.7
@@ -83,6 +85,8 @@ NOT FORMALIZED HERE: nothing of the printed page 136 passage; the only gap
 is the distinctness clause `n1 != n2` discussed above, which is false as
 printed and is replaced by the distinctness of the two bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

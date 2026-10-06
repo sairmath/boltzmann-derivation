@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Main
-import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
+module
+
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 
 /-!
 # Exact-root-fiber main-estimate context boundary
@@ -40,6 +42,8 @@ returned below requires the corresponding legacy payload or formula proof.
 It constructs no existence inhabitant and proves no Proposition 5.18 result,
 analytic rate, or Theorem 1 statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

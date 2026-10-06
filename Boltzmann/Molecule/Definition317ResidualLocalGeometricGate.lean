@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317CandidateLocalGeometricGate
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
-import Boltzmann.Molecule.Section5LayerCutActualPast
+module
+
+public import Boltzmann.Molecule.Definition317CandidateLocalGeometricGate
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+public import Boltzmann.Molecule.Section5LayerCutActualPast
 
 /-!
 # An actual initial-past residual constructs the genuine local gate
@@ -19,6 +21,8 @@ exclusion or history alignment is assumed. This is the actual C-reader
 case of the geometric residual; original mixed source-piece transport
 and reverse gluing remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

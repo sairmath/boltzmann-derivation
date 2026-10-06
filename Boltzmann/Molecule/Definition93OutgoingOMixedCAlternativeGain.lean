@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
-import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
-import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+public import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Original mixed-fixed C-output slice gain under the literal alternative
@@ -27,6 +29,8 @@ remain unchanged. No endpoint-speed, profile-L1, source-law or ambient-AE
 premise is added. Global fixed-volume L1, every-physical-mixed-fiber equality,
 unrestricted Delta and general Proposition 9.3 are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

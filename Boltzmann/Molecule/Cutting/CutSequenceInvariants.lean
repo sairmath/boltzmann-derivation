@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop122FourTree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
 
 /-!
 # Invariants of cutting sequences on the whole molecule
@@ -17,6 +19,8 @@ current molecule satisfy three structural properties used by Lemma 12.6:
   segment is broken on the fixed side only, and the fixed side is the
   remainder, listed after the piece cut as free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFirstErrorZero
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
-import Boltzmann.HardSphere.Section5InitialGainActualFamily
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstErrorZero
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
+public import Boltzmann.HardSphere.Section5InitialGainActualFamily
 
 /-!
 # Fixed numerical payment width for the actual Step-2 residual
@@ -22,6 +24,8 @@ Its positive-sector first-error estimate at Delta remains the upstream
 analysis obligation. This file neither proves that estimate nor changes
 the original physical evolution or asserts a uniform-time Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

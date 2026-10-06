@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedPrimitiveGain
-import Boltzmann.Molecule.Cutting.Section15NativeSupportRestriction
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedPrimitiveGain
+public import Boltzmann.Molecule.Cutting.Section15NativeSupportRestriction
 
 /-!
 # The same actual primitive sequence on every smaller physical support
@@ -11,6 +13,8 @@ its intersection with the actual physical support. No parent-time order
 on the whole unrestricted profile cell is asserted or used. All exact
 readers, native components, initial links and cut-tree leaves are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
-import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+public import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Original regular source as the actual general-cut compact limit
@@ -23,6 +25,8 @@ original source and compact continuous real Q. It is not an exchange of
 limits with the inner integral, a native mixed-fixed-end singular operator
 composition, unrestricted Delta, or all of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

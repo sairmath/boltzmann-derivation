@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
 
 /-!
 # Actual weak seeds on the retained Stage 1 output
@@ -20,6 +22,8 @@ This does not execute SELECT or prove its properness, segment charge or
 later-stage conclusion. The original weak-small case is not inferred from
 Reduction 2, and ambient-small is not substituted for restricted-small.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

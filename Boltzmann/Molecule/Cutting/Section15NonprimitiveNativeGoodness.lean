@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveActualReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveActualReaders
 
 /-!
 # Actual same-source good-three output in nonprimitive refinement
@@ -12,6 +14,8 @@ The near-time wrapper derives the earlier atom from the original chain
 and chronological trace. Global support realization and trace assembly
 remain separate source obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

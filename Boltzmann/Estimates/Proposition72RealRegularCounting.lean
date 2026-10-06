@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72ProfileUnionPowerBound
-import Boltzmann.Estimates.Proposition72RealScaleClassEncoding
-import Boltzmann.Estimates.Proposition72ZeroBudget
+module
+
+public import Boltzmann.Estimates.Proposition72ProfileUnionPowerBound
+public import Boltzmann.Estimates.Proposition72RealScaleClassEncoding
+public import Boltzmann.Estimates.Proposition72ZeroBudget
 
 /-!
 # Original real regular-F fixed-size/rho counting bound
@@ -12,6 +14,8 @@ without added hypotheses. The atom exponential constant is universal;
 the logarithmic exponent depends only on dimension, layer count and the
 displayed root-label exponent. The other three families are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

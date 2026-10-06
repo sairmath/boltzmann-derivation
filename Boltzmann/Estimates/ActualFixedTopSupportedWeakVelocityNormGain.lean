@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopWeakVelocityNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopWeakVelocityNormGain
 
 /-!
 # Supported original fixed-top velocity tests use their SAME sharp own norm
@@ -27,6 +29,8 @@ threshold dependence are unchanged. This is the velocity-supported
 continuous compact sharp-input subclass, not all alternatives of (9.14),
 arbitrary measurable physical Q, unrestricted Delta or full P9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

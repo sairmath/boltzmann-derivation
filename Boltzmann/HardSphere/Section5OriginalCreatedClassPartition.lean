@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalForestClassDisjoint
+module
+
+public import Boltzmann.HardSphere.Section5OriginalForestClassDisjoint
 
 /-!
 # The original base-class masks form a disjoint partition
@@ -7,6 +9,8 @@ All-O reconstruction identifies the original base class from any created
 class that admits a trace. Together with literal forest uniqueness, this
 gives coefficient one and a summable original-base-class series.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

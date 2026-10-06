@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Typed readback of the extended prefix transition
@@ -13,6 +15,8 @@ SAME head current, for the same-current numerical fold.
 
 Nonclaims: no estimate and no new operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

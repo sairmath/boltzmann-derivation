@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.CollisionRealIntegral
+module
+
+public import Boltzmann.Kinetic.CollisionRealIntegral
 
 /-!
 # Exact differences of two actual physical collision operators
@@ -21,6 +23,8 @@ extended absolute-majorant integral may be infinite. This does not
 construct Picard iterates, prove convergence or upgrade spatial-AE
 derivative witnesses to every point.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

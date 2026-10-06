@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
-import Boltzmann.Molecule.Definition818NormalizedActualProfileCutTree
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
+public import Boltzmann.Molecule.Definition818NormalizedActualProfileCutTree
 
 /-!
 # Actual cut-tree leaves refined into all their complete components
@@ -19,6 +21,8 @@ the complete cut algorithm with the original source profile measure.
 This does not claim native singular composition, general C/O source
 identity, leafwise convergence, physical Q limits or Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

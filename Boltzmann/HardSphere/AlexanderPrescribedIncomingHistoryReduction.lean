@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderIncomingContinuationCertificate
-import Boltzmann.HardSphere.AlexanderPrescribedObservationView
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationCertificate
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationView
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
 
 /-!
 # Prescribed reduction of the ENTIRE incoming history at its own endpoint
@@ -14,6 +16,8 @@ All positive bands, including their exact lower boundaries, are covered
 with the original duration. No first-band zero-layer oracle, uniqueness of
 source layer/link choices or printed governing-rule equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

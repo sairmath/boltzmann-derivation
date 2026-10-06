@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualForestBlockEnergyTransport
-import Boltzmann.Molecule.ActualForestBlockClockTransport
-import Boltzmann.Molecule.ActualForestBlockLinePath
-import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
-import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
+module
+
+public import Boltzmann.Estimates.ActualForestBlockEnergyTransport
+public import Boltzmann.Molecule.ActualForestBlockClockTransport
+public import Boltzmann.Molecule.ActualForestBlockLinePath
+public import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
+public import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
 
 /-!
 # The Gaussian product on an actual named selected block
@@ -40,6 +42,8 @@ target WellFormed, source law, analytic product bound, clock-volume or
 log-loss formula, or assertion of the complete forest Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

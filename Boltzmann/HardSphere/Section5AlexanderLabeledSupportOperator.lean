@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
-import Boltzmann.HardSphere.ClusterExpansion
+module
+
+public import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+public import Boltzmann.HardSphere.ClusterExpansion
 
 /-!
 # Canonical replay operator on the same labeled source support
@@ -17,6 +19,8 @@ This is a labeled-support comparison at the exact associated duration.
 It identifies neither bare support nor the replay trajectory's own support,
 and does not validate the prescribed Footnote-6 oracle or prove full (5.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Strict original layer times from the existing acyclic atom schedule
@@ -10,6 +12,8 @@ physical layer blocks constructs an actual tuple in the original time
 domain (7.5), with uniform gap tau/(atomCount+1). No new atom order, layer
 carrier, physical trajectory, or collision-supported reader is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

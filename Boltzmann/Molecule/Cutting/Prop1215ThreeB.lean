@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Prop1213Bounds
-import Boltzmann.Molecule.Cutting.BondCountBridge
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Prop1213Bounds
+public import Boltzmann.Molecule.Cutting.BondCountBridge
 
 /-!
 # Proposition 12.15(3b): the two counting sentences
@@ -106,6 +108,8 @@ not derive.  None of them is a count.
 Proposition 12.15(3c) itself is stated in `UDMolecule.lean` as
 `UDConnectionBound` and is not touched in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathLayer
-import Boltzmann.Molecule.Cutting.ToyPathForest
-import Boltzmann.Molecule.Cutting.ToyPathExactF
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLayer
+public import Boltzmann.Molecule.Cutting.ToyPathForest
+public import Boltzmann.Molecule.Cutting.ToyPathExactF
 
 /-!
 # Exact single-layer F representatives on the original path
@@ -12,6 +14,8 @@ The previously proved original bond forest gives the remaining exact
 Definition-5.7 clauses, with the original total-line cap kept explicit.
 Neither layer positivity nor that numerical cap is inferred from syntax.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

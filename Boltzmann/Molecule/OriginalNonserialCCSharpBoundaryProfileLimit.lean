@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalNonserialCCSharpDomainProfileLimit
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCSharpDomainProfileLimit
 
 /-!
 # Original sharp-time profile pairing with all fixed ends retained
@@ -17,6 +19,8 @@ The local profiles are nonnegative, compact and unit mass at one common
 real scale. This does not establish an arbitrary discontinuous physical
 input limit or an unrestricted Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

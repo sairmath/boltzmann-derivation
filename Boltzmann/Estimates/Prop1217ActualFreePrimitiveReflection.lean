@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Primitive pairs reflect to the original parent-convex free-cut source
@@ -10,6 +12,8 @@ parent-convex selected band and maps to the very same free output. Thus
 its native primitive pair is a primitive pair of the immediate original
 source. This is not yet transport through an O-deletion prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
-import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
 
 /-!
 # The two unmatched original labels of an odd polygon group
@@ -9,6 +11,8 @@ are named by their literal indices. Their angle identities and exclusion
 from every actual same-parity pair are pointwise statements on the original
 `Fin (2*m+2)` carrier. No physical rank or perturbation stability is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

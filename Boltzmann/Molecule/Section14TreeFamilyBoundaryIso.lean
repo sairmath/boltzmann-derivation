@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14RootBoundaryTreeFamily
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryTreeFamily
 
 /-! # Definition 14.1: the prescribed root convention keeps an existing paper tree class -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

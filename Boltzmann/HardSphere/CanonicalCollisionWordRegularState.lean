@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # The actual collision word has a genuine regular-contact state
@@ -23,6 +25,8 @@ zero is included when strictly before the query; a collision at the query
 is not executed. No unrestricted-future assembled equality, associated
 domain layer condition, maximal-piece bijection or reduction is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

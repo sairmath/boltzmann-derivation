@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LocalClockMoleculeRebase
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73LocalClockMoleculeRebase
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Exact whole-domain bridge for the genuine local-clock molecule
@@ -20,6 +22,8 @@ negative times. Real ellLo - 1 is used even if ellLo is zero.
 No probability measure, input density, trajectory reduction, prescribed
 oracle or zero-layer interpretation is changed or identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 
 /-!
 # Particle-local outgoing free flight with the incoming endpoint
@@ -16,6 +18,8 @@ derive that limit from the same certificate. There is no supplied affine
 reader, global collision-free hypothesis, finite-event assumption,
 maximal-piece identity or history-to-molecule conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

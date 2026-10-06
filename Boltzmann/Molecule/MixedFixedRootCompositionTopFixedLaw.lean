@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedFiber
 
 /-!
 # The fixed-top composition law (Stage B)
@@ -26,6 +28,8 @@ top ends, and the Section 14 root convention (printed p. 169).
 Not claimed: any signed, `L¹`, positive/negative, forest/class or
 orbit statement, any estimate, or any fixed-bottom/two-sided law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

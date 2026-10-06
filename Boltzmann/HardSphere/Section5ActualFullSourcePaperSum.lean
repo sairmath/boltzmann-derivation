@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRawCumulantPaperSum
-import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
+module
+
+public import Boltzmann.HardSphere.Section5ActualRawCumulantPaperSum
+public import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
 
 /-!
 # The complete lower PAPER source sum enters the next actual class row
@@ -11,6 +13,8 @@ existing marked-prior AE theorem, and finite actual fibers distribute the
 whole source sum through the next original PAPER operator. Nonfull next
 choices retain weight zero. No geometric integral is used as a real prior.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

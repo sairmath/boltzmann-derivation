@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 
 /-!
 # Goodness from actual outgoing velocity pairs
@@ -15,6 +17,8 @@ only the finite original time pairs and same-atom top-port pairs. This is
 an open set of readers, with no assertion of collision compatibility or
 existence of physical support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

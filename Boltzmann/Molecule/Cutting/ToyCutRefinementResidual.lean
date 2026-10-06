@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # Two residual restrictions on their original identities
@@ -10,6 +12,8 @@ inverses for atoms and ports. An outer fixed boundary stays fixed even
 when the inner relative segment is intact. No path certificate for the
 raw prototype, particle-line equivalence, or link decomposition is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # Same original class through every actual terminal embedding
@@ -11,6 +13,8 @@ component restriction. Prove its phase reading and class reflection, then
 identify it with the existing terminalOriginalEdge. No unrelated reader or
 new alignment hypothesis is given to the downstream consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

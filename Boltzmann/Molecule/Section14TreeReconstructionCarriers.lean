@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14RootBranchIsoFromClass
+module
+
+public import Boltzmann.Molecule.Section14RootBranchIsoFromClass
 
 /-! # Proposition 14.4: glue the original root and two branch carrier maps -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

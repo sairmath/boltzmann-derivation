@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
-import Boltzmann.Molecule.Cutting.Prop132UpperCut
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
+public import Boltzmann.Molecule.Cutting.Prop132UpperCut
 
 /-!
 # Actual 2CONNUP focus geometry and the two deletions of a pair
@@ -10,6 +12,8 @@ upper singleton preserves these conditions. A subsequent lower degree-two
 cut preserves them as well, by applying the degree-two lemma to the union
 of the two no-bottom regions. No all-C or lower-proper assumption is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

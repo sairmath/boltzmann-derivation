@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonGroupDisjoint
-import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonGroupDisjoint
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
 
 /-!
 # No third original label at a specified polygon pair crossing
@@ -11,6 +13,8 @@ chronological group order and same-group original-label disjointness then
 force it to be the original pair. No absence of triple intersections is
 assumed, and simultaneous disjoint pairs are still allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

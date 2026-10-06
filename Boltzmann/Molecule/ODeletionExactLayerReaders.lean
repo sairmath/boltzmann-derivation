@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact physical-layer line and cluster readers through one actual O-deletion
@@ -14,6 +16,8 @@ Complete layer components can split. Their correspondence with the original
 auxiliary graph after erasing the deleted O-edge is not asserted here; nor is
 cluster recollision preservation, a chosen refinement site or thin layering.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

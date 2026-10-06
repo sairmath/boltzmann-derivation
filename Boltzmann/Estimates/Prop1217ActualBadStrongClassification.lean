@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualPairAfterFixing
-import Boltzmann.Molecule.Cutting.GainBranches
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairAfterFixing
+public import Boltzmann.Molecule.Cutting.GainBranches
 
 /-!
 # Actual bad33A produces the original strong-degeneracy predicate
@@ -9,6 +11,8 @@ restriction. The free ports and erased-atom after-fixing shape are proved,
 not supplied as strong-degeneracy premises. The result is the original
 GainBranches.definition124 predicate, used by Proposition12.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

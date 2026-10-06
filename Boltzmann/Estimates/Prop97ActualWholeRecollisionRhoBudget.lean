@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
-import Boltzmann.Estimates.ActualCrossLayerBondCount
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
+public import Boltzmann.Estimates.ActualCrossLayerBondCount
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # The original whole bond rank is paid by the original bare rho
@@ -13,6 +15,8 @@ or the complement of exactly one layer forest. No source-family budget or
 target graph condition is supplied. Empty lines introduce no bond edges;
 the zero-atom case uses the same finite carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

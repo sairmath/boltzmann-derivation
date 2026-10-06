@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalConsumedMask
-import Boltzmann.Molecule.ActualMaskHistoryPacking
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.ActualTerminalConsumedMask
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Actual whole-tree source recovery in the original causal schedule
@@ -16,6 +18,8 @@ This is the actual reader identity needed before transferring the original
 common-profile limit to the completed tree source. It is not a volume law,
 profile limit, physical acceptance claim or full P8.18 endpoint by itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

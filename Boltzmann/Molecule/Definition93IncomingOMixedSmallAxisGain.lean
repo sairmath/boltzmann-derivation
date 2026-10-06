@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedReflectedSmallAxis
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedReflectedSmallAxis
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original incoming mixed small-axis gain, with literal slot coefficients
@@ -34,6 +36,8 @@ source law, profile measurability, alignment, AE, L1, selected output-speed
 or individual fixed-speed bound is supplied. No original-domain reversal,
 retained-TOP retagging or physical conditional-fiber identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

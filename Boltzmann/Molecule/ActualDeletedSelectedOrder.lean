@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalOJointStep
-import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
-import Boltzmann.Molecule.Definition73ODeletionParentOrder
-import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
+module
+
+public import Boltzmann.Molecule.ActualNormalOJointStep
+public import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
+public import Boltzmann.Molecule.Definition73ODeletionParentOrder
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
 
 /-!
 # Actual retained atom order on each maximal class after deletion
@@ -15,6 +17,8 @@ This is the consecutive-selected input for the nonempty free-port fiber
 comparison; no cut-edge, anchor, owner or source-measure equality is assumed.
 Empty classes remain in the carriers and require no nonempty hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

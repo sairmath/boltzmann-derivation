@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # The literal Definition-7.3 prefactor across actual full components
@@ -22,6 +24,8 @@ empty ends and empty parts are unchanged. No zero/negative-epsilon product
 law, measure identity, integral factorization, Delta identification or
 physical-indicator equality is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

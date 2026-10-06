@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
+module
+
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
 
 /-!
 # Native volume of an affine velocity tube with a nonunit axis
@@ -20,6 +22,8 @@ zero radii are retained. Dimension one gives no transverse volume gain.
 This is only an affine velocity-volume bound, not a bound on angular
 sphere measure, a two-atom source law, or Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

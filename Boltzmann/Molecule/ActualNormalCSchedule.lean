@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCCarriers
-import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
+module
+
+public import Boltzmann.Molecule.ActualNormalCCarriers
+public import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
 
 /-!
 # An actual extremal schedule for a co-singleton normal-three C cut
@@ -14,6 +16,8 @@ The result applies to every fixed port of THIS output, so a caller can keep
 its already chosen fixed-first presentation. No pendant, ordering or source
 correspondence premise is added. This is not yet a C source insertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

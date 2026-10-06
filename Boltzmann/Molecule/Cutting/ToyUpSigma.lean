@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyUpCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpCount
 
 /-!
 # The edge potential in the proof of Proposition 11.12(3)
@@ -10,6 +12,8 @@ ends are excluded because Section 11 assumes none.  In a C-molecule every
 broken original bond gives a fixed end on the remaining side, so the live
 original edges are exactly the bonds and free ends of the remaining state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

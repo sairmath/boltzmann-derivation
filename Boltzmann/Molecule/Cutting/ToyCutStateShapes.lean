@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # Original current-state shapes through an actual state correspondence
@@ -11,6 +13,8 @@ and nested refinement theorem identify their shapes with the original
 predicates on `T,C`. This also covers an internal surviving state within
 `S`. No target shape, path certificate, or output count is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

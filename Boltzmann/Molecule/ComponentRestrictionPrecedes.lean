@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Parent paths under restriction to complete molecule components
@@ -12,6 +14,8 @@ The convention is unchanged: `Precedes lower upper` is a nonempty parent
 path from `upper` to `lower`.  These statements concern incidence only, not
 clock comparisons, certified overlap order, or dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

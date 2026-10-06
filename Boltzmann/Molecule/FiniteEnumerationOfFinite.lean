@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Enumerations from finiteness
@@ -16,6 +18,8 @@ soon as one admissible representative has a nonempty root-label set, so no
 enumeration of it exists at all -- see
 `Proposition325GlobalFClassEnumerationObstruction`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

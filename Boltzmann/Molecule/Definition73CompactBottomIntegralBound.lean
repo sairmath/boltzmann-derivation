@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 /-!
 # A common bottom-integrable bound for the actual ordinary approximants
@@ -20,6 +22,8 @@ No measurability of a nonlinear pullback is assumed, and no joint
 integrability or limit interchange is inferred from this integral bound.
 All dimensions, original carriers and empty-atom cases remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
 
 /-!
 # Equation (5.59) as a consequence of Definition 5.7(2b)
@@ -32,6 +34,8 @@ not discharge their realization for an actual Lean operator family.  Nothing her
 (5.15), supplies the input separability for a particular physical integrand,
 or proves (5.58), (5.60), (5.61) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

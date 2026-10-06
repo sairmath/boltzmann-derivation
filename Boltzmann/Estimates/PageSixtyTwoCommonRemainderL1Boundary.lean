@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwo
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwo
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # Representation-neutral page-62 remainder boundary
@@ -14,6 +16,8 @@ The source context, original remainder, epsilon exponent and Gaussian
 weight are unchanged. The downstream mass estimate retains the AE solution
 finiteness and measurability hypotheses of the existing implementation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

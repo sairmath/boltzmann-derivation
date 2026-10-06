@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FiniteEnumerationOfFinite
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.Molecule.FiniteEnumerationOfFinite
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # An enumeration of the exact Definition-3.20 `T` quotient
@@ -22,6 +24,8 @@ no retained `C`-atom -- the defect `ExactDefinition320` was written to
 repair.  No comparison between the two carriers exists in this development,
 and none is assumed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

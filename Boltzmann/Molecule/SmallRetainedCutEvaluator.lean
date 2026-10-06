@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SingletonNativeCutStep
-import Boltzmann.Molecule.SmallCutGeometry
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
+module
+
+public import Boltzmann.Molecule.SingletonNativeCutStep
+public import Boltzmann.Molecule.SmallCutGeometry
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
 
 /-!
 # A retained-source evaluator on the existing small actual cut tree
@@ -16,6 +18,8 @@ Continuation measurability is derived from the fixed-child induction hypothesis
 and its own s-finite retained kernel. No source or measurability premise is added.
 This does not yet identify a whole-leaf law with the complete-component word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

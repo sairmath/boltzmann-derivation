@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92TruncationMemberPrefactor
-import Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberPrefactor
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
 
 /-!
 # The outer integral and the (9.75) assembly on the source facts
@@ -36,6 +38,8 @@ The private helpers of `Section92ActualLinkWitnessDeficit2B` are reached with
 
 No per-leaf (9.81) bound and no leaf-sum input is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

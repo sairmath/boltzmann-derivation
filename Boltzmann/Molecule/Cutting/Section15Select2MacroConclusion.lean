@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroForest
-import Boltzmann.Molecule.Cutting.ToyCutNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroForest
+public import Boltzmann.Molecule.Cutting.ToyCutNoTwo
 
 /-!
 # Section 15: SELECT2 on the actual free macro with original bounds
@@ -17,6 +19,8 @@ segments premise is explicit and is transported through the genuine free
 cut output. This file does not assert Proposition 15.10 or supply its
 unproved global good/bad counts or missing final-core input conditions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

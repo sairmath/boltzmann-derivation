@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14ActualLeadingRegularSum
-import Boltzmann.Estimates.Section14PaperOrderCutoff
+module
+
+public import Boltzmann.Estimates.Section14ActualLeadingRegularSum
+public import Boltzmann.Estimates.Section14PaperOrderCutoff
 
 /-! # The literal real cutoff for the whole leading regular class sum -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

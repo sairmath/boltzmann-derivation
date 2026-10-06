@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OneCollisionTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionTrajectory
 
 /-!
 # Global admissibility of the actual one-collision trajectory
@@ -18,6 +20,8 @@ This constructs a two-particle trajectory, not a prescribed governing flow,
 a maximal-piece/topological reduction, a physical indicator or an
 exceptional-set theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

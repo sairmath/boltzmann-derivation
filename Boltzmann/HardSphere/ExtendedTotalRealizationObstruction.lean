@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # An obstruction to universally certified E-realizations
@@ -25,6 +27,8 @@ is changed. This disproves that implementation totality requirement, NOT
 the paper's almost-everywhere existence assertion. It supplies no claim
 against existence or uniqueness away from exceptional configurations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # Proposition 12.2(2) on a disconnected molecule
@@ -17,6 +19,8 @@ surviving set is then a union of untouched components; the component of the
 atom being cut is never untouched again.  Hence each component yields at most
 one `{4}` molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

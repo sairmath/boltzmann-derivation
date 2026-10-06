@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
-import Boltzmann.HardSphere.Proposition45
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+public import Boltzmann.HardSphere.Proposition45
 
 /-!
 # Flow maps and fiber sums for almost-everywhere realizations
@@ -33,6 +35,8 @@ carrier.  The restatement itself touches the shared Section-4 modules and is
 not made here.  Freezing the flow on the exceptional null set is a choice of
 representative; it changes no integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

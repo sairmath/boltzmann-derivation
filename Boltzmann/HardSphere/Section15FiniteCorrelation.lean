@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15SectorFinalTime
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.HardSphere.Section15SectorFinalTime
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Finite literal correlation tails of the actual signed final-time error
@@ -12,6 +14,8 @@ grand-canonical dynamics structure. Fubini derives all needed marginal
 integrability. Subtraction of the genuine density tails is identified AE,
 not pointwise. Only finite particle sums are asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGain
-import Boltzmann.Molecule.Cutting.ToyDownTransport
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGain
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
 
 /-!
 # General C/O direction reversal for original 2CONNDN
@@ -9,6 +11,8 @@ identity. At a broken O serial pair, the canonical fixed/free placement
 exchanges sides. A proved port involution exchanges precisely those pairs,
 so the actual whole-state degrees are unchanged without an all-C premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

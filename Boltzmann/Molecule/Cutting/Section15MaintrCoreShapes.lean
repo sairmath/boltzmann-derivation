@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesInvariant
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesInvariant
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
 
 /-!
 # Literal refinement shapes of the MAINTRUP central core
@@ -12,6 +14,8 @@ thirty-three pair. Upper pairs are not split. The actual triple operation
 retains its ordered three-singleton then thirty-three pair. No pair is
 identified with physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

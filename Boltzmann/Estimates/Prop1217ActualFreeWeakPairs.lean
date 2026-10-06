@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
 
 /-!
 # Exact weak-pair witnesses on actual free outputs
@@ -7,6 +9,8 @@ Whole-state ov-parenthood is reflected by the literal output decoder.
 Together with the unchanged atom clocks and scale this preserves the
 original Definition 12.16 pair predicate in both directions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

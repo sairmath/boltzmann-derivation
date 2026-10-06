@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Mathlib.MeasureTheory.Group.LIntegral
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Mathlib.MeasureTheory.Group.LIntegral
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The actual cross-bottom incidence integral in first-boundary position
@@ -20,6 +22,8 @@ used only to extract a finite scalar; no finite-test or finite-integral
 premise is needed. No source or prescribed-boundary conditional law is
 assumed or concluded by this ordinary change-of-variables identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutNativePhysicalIntegral
-import Boltzmann.Estimates.Section14CanonicalNextCutNativeSource
-import Boltzmann.Estimates.Section14PhysicalFixedChildCutWord
+module
+
+public import Boltzmann.Estimates.Section14FirstCutNativePhysicalIntegral
+public import Boltzmann.Estimates.Section14CanonicalNextCutNativeSource
+public import Boltzmann.Estimates.Section14PhysicalFixedChildCutWord
 
 /-!
 # Original weighted mixed Q in the actual first native source
@@ -11,6 +13,8 @@ native source. The original Gaussian, V, speed cutoff, signed layer
 domain and full recovered test remain inside the integral. This is the
 physical14.28/P6.1/Theorem1 consumer of that source, for a selected last C.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

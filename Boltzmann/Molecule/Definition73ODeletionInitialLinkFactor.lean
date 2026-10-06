@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
 
 /-!
 # Exact initial-link factor transport under actual O-deletion
@@ -22,6 +24,8 @@ Empty carriers, shared endpoints, all real epsilon and all dimensions
 are retained. No regularity, fullness, physical trajectory or integral
 comparison is asserted in this coordinate/factor module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

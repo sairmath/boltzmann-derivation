@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Early-layer readback for arbitrary relative geometric prefix events
@@ -10,6 +12,8 @@ layer. Exact inherited layers and the corrected query endpoint also give
 equality in the final layer. Its time window remains the original partial
 window; the arbitrary event bijection need not fix ambient atom identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

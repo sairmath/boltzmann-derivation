@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: the gain-dominant small-root branch
@@ -14,6 +16,8 @@ end. Twins of the private execution and Output and of
 (the private helpers are opened from the original module) and the trace
 conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd` added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

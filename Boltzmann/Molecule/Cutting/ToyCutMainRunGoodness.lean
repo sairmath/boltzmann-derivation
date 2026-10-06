@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Definition 9.4 along the same actual macro-first run
@@ -13,6 +15,8 @@ position with the original legal run. The induction preserves original
 atom layers and port variables in the saved outer fixed remainder. No
 output support or goodness condition is assumed at a later state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
 
 /-!
 # Exact ordered integral over every actual component of a leaf
@@ -16,6 +18,8 @@ This is within one ordinary-profile leaf. Across tree leaves the existing
 dependent free-before-fixed composition must be retained, as in Definition818ActualComponentRefinedCutTree.
 No native singular identity, physical Q limit or global closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

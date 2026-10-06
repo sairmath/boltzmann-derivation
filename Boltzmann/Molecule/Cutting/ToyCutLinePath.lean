@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
-import Boltzmann.Molecule.LineTraversalTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+public import Boltzmann.Molecule.LineTraversalTransport
 
 /-!
 # Complete paths on the actual serial-component carrier
@@ -12,6 +14,8 @@ original acyclic parent relation suffice to build complete paths. No
 ownership-fiber path or endpoint uniqueness is assumed. The result uses
 the actual edge quotient of `ToyCutLineCarrier`, retaining empty edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

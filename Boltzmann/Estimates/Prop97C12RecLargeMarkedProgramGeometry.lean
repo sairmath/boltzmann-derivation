@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeCyclicSeeds
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeCyclicSeeds
 
 /-!
 # Original layers of the actual Case B marked union
@@ -13,6 +15,8 @@ For a subsequently produced full-J family, pair membership in this same
 marked union makes its low part lie exactly at `one`; the other part lies
 strictly above it. This lemma supplies the geometric bound for that split.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

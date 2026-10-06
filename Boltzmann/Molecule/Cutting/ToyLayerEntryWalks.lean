@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
 
 /-!
 # Actual first entry along a path without repeated vertices
@@ -7,6 +9,8 @@ Deleting repeated vertices is used only to select a path. Every step is then
 given an original bond identity. Its first departure from the middle region
 has a continuation avoiding that very entry bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

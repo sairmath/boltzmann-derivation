@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
 
 /-!
 # Direct Step-3 consumers of the page-62 remainder `L1` boundary
@@ -16,6 +18,8 @@ not prove it in dimensions where the integer-centered Euclidean unit balls in
 premise, perform the final epsilon absorption, close Step 5, or establish the
 full page-62 final assembly.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

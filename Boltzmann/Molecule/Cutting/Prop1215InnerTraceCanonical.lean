@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215FullOneBondAttachment
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215FullOneBondAttachment
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
 
 /-!
 # Source forests give a canonical UD partition on the actual trace terminal
@@ -10,6 +12,8 @@ Together with the three source forests, the two exact traces' bookkeeping
 and MONO laws prove every canonical UD clause on their terminal partition.
 No terminal forest, terminal attachment or legacy reachability is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

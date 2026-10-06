@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeFormRecovery
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeFormRecovery
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 
 /-!
 # Exact raw-incidence restoration from retained fixed-boundary marks
@@ -22,6 +24,8 @@ not be unique because marking an already-fixed edge changes nothing.
 This raw-level bridge does not include layers, initial-link endpoints,
 labels, trajectories, physical support, a quotient inverse or weighted (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

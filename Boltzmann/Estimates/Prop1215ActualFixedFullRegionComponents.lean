@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoRetainedBoundary
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoRetainedBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Exact components of a full retained region
@@ -8,6 +10,8 @@ Fullness makes the source region's ordinary paths surviving paths. The
 literal atom equivalence therefore gives a genuine component equivalence
 and exact component member readers in the actual fixed output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

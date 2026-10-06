@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorTailMarginal
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorTailMarginal
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
 
 /-!
 # The actual-error post-L1 series after equation (5.38)
@@ -32,6 +34,8 @@ subtype outside that normalized no-link support.  This is bookkeeping needed
 by the total equation-(5.33) output-family type; it is not a covariance or a
 physical vanishing theorem for unsupported representatives.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationStaged
-import Boltzmann.Molecule.ActualSingletonClockReadback
+module
+
+public import Boltzmann.Molecule.ActualOperationStaged
+public import Boltzmann.Molecule.ActualSingletonClockReadback
 
 /-!
 # reading a later-stage splitting back through the deletions
@@ -26,6 +28,8 @@ of the zero expansion is the identity (`stateTransport_zeroExpansion`).
 No event descent is assumed; the indicator is carried through the block
 integral as a constant factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

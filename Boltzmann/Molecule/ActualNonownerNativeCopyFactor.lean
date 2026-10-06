@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualLaterStarCreatedPair
-import Boltzmann.Molecule.ActualDeepCopiedClassRoot
-import Boltzmann.Molecule.ActualTerminalStarBlocks
+module
+
+public import Boltzmann.Molecule.ActualLaterStarCreatedPair
+public import Boltzmann.Molecule.ActualDeepCopiedClassRoot
+public import Boltzmann.Molecule.ActualTerminalStarBlocks
 
 /-!
 # Actual nonowner bonds use their own native terminal fixed boundaries
@@ -18,6 +20,8 @@ Original nonbond FREE/empty STARs are not added to the copy carrier. No
 native contact/kernel law, global coverage premise, or P8.18 closure is
 asserted. Ignored draft; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

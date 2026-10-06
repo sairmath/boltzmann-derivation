@@ -1,5 +1,7 @@
-import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateContract
-import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
+module
+
+public import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateContract
+public import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
 
 /-!
 # The covered I1 producer head with the standing bound (D1)
@@ -20,6 +22,8 @@ main `13f77d88c`), which is the solution the T1 assembly instantiates.
 The legacy native head and the route-A covered head are unchanged and
 remain alongside. No constructor of this contract is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

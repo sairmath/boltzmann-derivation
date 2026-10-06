@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStages
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStages
 
 /-!
 # Common original-initial conull sets for genuine geometric stages
@@ -9,6 +11,8 @@ piece-input properties on one original-initial conull set. In particular
 all actual mixed reductions at these inputs have the proved regular
 contacts, strict time domain and injective original atom clocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
 
 /-!
 # The selected counts of an actual word leaf
@@ -25,6 +27,8 @@ own run-output classification:
 
 No estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

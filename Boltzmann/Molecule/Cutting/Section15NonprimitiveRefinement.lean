@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveChain
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
-import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveChain
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
+public import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
 
 /-!
 # Section 15: chronological, original-piece nonprimitive refinement
@@ -16,6 +18,8 @@ must be supplied by the actual chosen executor, and its time order by
 physical support. Complete heterogeneous output-reader transport and
 native good/normal/bad counting are not claimed by this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

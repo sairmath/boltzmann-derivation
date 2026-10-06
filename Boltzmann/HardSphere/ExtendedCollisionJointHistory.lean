@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
-import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
-import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
+public import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
+public import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Exact truncation of actual E collision histories
@@ -13,6 +15,8 @@ precisely an initial segment of the same trajectory's later history.
 Both the event time and the original unordered physical particle pair
 agree at every retained rank. No collision-word selection is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

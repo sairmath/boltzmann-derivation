@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # A time-window bound for the actual original one-fixed-bottom source
@@ -22,6 +24,8 @@ source identity, support-volume or conditional disintegration premise.
 No logarithmic corollary, ambient essential-supremum transfer, unrestricted
 Delta, other case of (9.14), or complete Proposition 9.2 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

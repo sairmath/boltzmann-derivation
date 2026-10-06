@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCutFreeRouteReadback
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.GeneralCutOverlapCopyTransport
+module
+
+public import Boltzmann.Molecule.ActualCutFreeRouteReadback
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.GeneralCutOverlapCopyTransport
 
 /-!
 # Actual global free-origin readback on the overlap-copy locus
@@ -21,6 +23,8 @@ supplied global readback law is assumed. This is the explicit O-copy locus,
 not arbitrary associated variables or a complete bare Proposition 9.9 or
 physical Q/Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

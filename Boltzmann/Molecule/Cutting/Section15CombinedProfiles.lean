@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongSplitting
-import Boltzmann.Molecule.Cutting.Section15WeakProfileRestriction
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongSplitting
+public import Boltzmann.Molecule.Cutting.Section15WeakProfileRestriction
 
 /-!
 # One finite strong/weak partition of the original input
@@ -14,6 +16,8 @@ input function, on both its all-edge and original integrated carriers.
 This controls this explicit splitting family only; it is not a claim that
 the final cutting sequence and all its good/bad bounds have been assembled.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

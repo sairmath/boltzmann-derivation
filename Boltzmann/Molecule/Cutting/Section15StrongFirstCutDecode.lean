@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongFixedMaps
-import Boltzmann.Molecule.Cutting.ToyCutInitialFreeMap
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongFixedMaps
+public import Boltzmann.Molecule.Cutting.ToyCutInitialFreeMap
 
 /-!
 # Original atom identities in the same first-free-output map
@@ -10,6 +12,8 @@ real-valued coordinate function recovers the literal native atom decoder.
 This is an identity of finite original carriers, not an assumption about
 physical support or a cardinality-selected bijection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

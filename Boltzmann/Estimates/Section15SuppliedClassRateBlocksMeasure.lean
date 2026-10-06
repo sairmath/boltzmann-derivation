@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBlocksCarrier
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBlocksCarrier
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
 
 /-!
 # Native canonical full-leaf measure on a block partition of the components
@@ -19,6 +21,8 @@ original epsilon factor is distributed once over the blocks.
 No factorization, source matching, nonzero mass or finite continuation is
 assumed. This is a joint measure identity only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

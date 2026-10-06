@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # Every-position Duhamel equality at every velocity
@@ -23,6 +25,8 @@ is constructed, and no original exceptional values, candidate differential
 equation, outside-time dynamics, or ordinary norm propagation are asserted.
 The target includes both endpoints and the zero-horizon case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

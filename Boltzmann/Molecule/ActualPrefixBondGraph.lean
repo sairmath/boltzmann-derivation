@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # The actual all-line prefix retains precisely the induced original bonds
@@ -13,6 +15,8 @@ bond graph, using the original retained atom and bond identities. Parallel
 bonds are preserved. Synthetic empty edges cannot be bonds. No component
 rank inference from a global sum is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

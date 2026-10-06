@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Root-fixed permutations between physical tail subsets
@@ -28,6 +30,8 @@ same-component relation.  It also does not assert that a Penrose operator
 term, molecule term, or equation-(5.32) integral is covariant under this
 permutation, and it does not collapse the subset sum in equation (5.37).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

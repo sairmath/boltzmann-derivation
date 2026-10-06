@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
-import Boltzmann.Molecule.Cutting.ToyModelIIUpper
-import Boltzmann.Molecule.Cutting.ToyMainTermination
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllIteration
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
+public import Boltzmann.Molecule.Cutting.ToyModelIIUpper
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllIteration
 
 /-!
 # Model II accounting for supplied actual phase runs
@@ -12,6 +14,8 @@ incidence, and the upper outputs on their actual original remaining states.
 Counts and original-atom coverage are combined without choosing substitute
 executions or inferring pointwise facts from an aggregate identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

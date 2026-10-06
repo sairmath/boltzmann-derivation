@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
-import Boltzmann.Molecule.ActualPartialDeletionJointDomination
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
+public import Boltzmann.Molecule.ActualPartialDeletionJointDomination
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The strict time domain (7.5) at the leaf of every `{33B}` node of the actual prefix
@@ -55,6 +57,8 @@ lift; the prefix guard is the one of `actualPrefixB`. The node equation of
 a `{33B}` head is not needed, so the leaf statement holds for every
 selection and makes no claim about which node the prefix exposes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

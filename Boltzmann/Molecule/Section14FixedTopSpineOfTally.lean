@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # The sided spine of a recorded complete cutting (node B4)
@@ -30,6 +32,8 @@ actual cut tree:
 
 No law and no estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

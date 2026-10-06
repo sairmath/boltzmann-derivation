@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Actual O-deletion comparison on the original full-real regular carrier
@@ -28,6 +30,8 @@ existing regular-only measures on original full-real coordinates, not the
 unrestricted Delta, arbitrary fixed-end operators or full Proposition 8.13.
 No physical acceptance or grazing/endpoint theorem is added as a conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

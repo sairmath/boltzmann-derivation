@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualComplementFamilySelection
-import Boltzmann.Molecule.ActualCommonPresentationResidual
-import Boltzmann.Molecule.ActualOrderedNativeElimination
-import Boltzmann.Molecule.ActualOrderedComplementZero
+module
+
+public import Boltzmann.Molecule.ActualComplementFamilySelection
+public import Boltzmann.Molecule.ActualCommonPresentationResidual
+public import Boltzmann.Molecule.ActualOrderedNativeElimination
+public import Boltzmann.Molecule.ActualOrderedComplementZero
 
 /-!
 # Actual simultaneous complementary zero and every selected native O output
@@ -30,6 +32,8 @@ certify a full operation list.
 Empty selections and all untouched/empty-component coordinates are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PrescribedFlowMeasurable
-import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedFlowMeasurable
+public import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
 
 /-!
 # The actual prescribed raw-fiber transfer has the existing integral laws
@@ -15,6 +17,8 @@ is L1-contractive. This does not identify geometric molecular support,
 prove the original Proposition-7.5 formula or assert an error smallness
 factor. Arbitrary exceptional fallbacks are not substituted into raw fibers.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

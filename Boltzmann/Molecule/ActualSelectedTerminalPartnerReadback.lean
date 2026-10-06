@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSelectedParameterCoordinates
-import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
-import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+module
+
+public import Boltzmann.Molecule.ActualSelectedParameterCoordinates
+public import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
+public import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
 
 /-!
 # Finite SAME-factory terminal partner readback
@@ -17,6 +19,8 @@ The selected head uses C2346 with the SAME IncomingWitness. All original
 dimensions, radii, clocks and empty terminal components are retained.
 No source-AE, new graph, measure identity or Y support is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

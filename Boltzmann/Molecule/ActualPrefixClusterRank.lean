@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualLayerRefinementPrefix
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
-import Boltzmann.Molecule.ODeletionExactLayerClusterRank
+module
+
+public import Boltzmann.Molecule.ActualLayerRefinementPrefix
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+public import Boltzmann.Molecule.ODeletionExactLayerClusterRank
 
 /-!
 # Original exact-cluster ranks through an actual refining prefix
@@ -18,6 +20,8 @@ successful trace, component correspondence or all-C target. Complete
 components may split. Deletion-count bounds, unaffected-component laws,
 component-rank assembly and thin layers are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

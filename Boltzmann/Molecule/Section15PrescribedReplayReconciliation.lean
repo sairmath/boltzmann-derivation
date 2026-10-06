@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
-import Boltzmann.HardSphere.Section5CausalReplayGoverning
+module
+
+public import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
+public import Boltzmann.HardSphere.Section5CausalReplayGoverning
 
 /-!
 # Identify the two existing finite prescribed-history implementations
@@ -17,6 +19,8 @@ rule with the separate geometric Definition-3.17 oracle or change that
 oracle's layer convention. No new dynamics, word acceptance, finite-history
 existence or relative-reduction premise is supplied.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

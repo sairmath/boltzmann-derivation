@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedSectorB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedSectorB
 
 /-!
 # The global once-gain ledger of the good empty ends
@@ -65,6 +67,8 @@ has the deficit exponent and does not match `CappedLeafSumInput`; its absorption
 is `Section92ActualLinkDeficitAbsorptionB`, the deficit input
 `Section92ActualLinkDeficitInputB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

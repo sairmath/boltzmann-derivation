@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
 
 /-!
 # Native affine incidence scaling with the same joint test
@@ -17,6 +19,8 @@ through its explicit inverse inside the same complete joint test. Lower
 integrals may be infinite. No source law, conditioned measure, ambient
 hyperplane restriction, or fixed-boundary identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

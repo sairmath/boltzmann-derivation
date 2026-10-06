@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
 
 /-!
 # Normalized one-step laws of the existing co-singleton leaf kinds
@@ -22,6 +24,8 @@ hypotheses: `normal_step_source`, `same_side_step_source`,
 Not claimed: the law for the two new kinds (C `{2}`, isolated leaf), which
 are separate producers, or any statement about a whole co-spine.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

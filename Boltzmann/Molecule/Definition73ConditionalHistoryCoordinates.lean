@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
 
 /-!
 # Exact conditional integration and atom-output history coordinates
@@ -21,6 +23,8 @@ identity is specialized to a fixed bottom fiber, and no volume preservation,
 singular measure identity, chronological restriction, physical realization,
 or global Delta product is asserted here. No schedule is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

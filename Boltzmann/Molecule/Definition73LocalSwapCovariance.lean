@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+module
+
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

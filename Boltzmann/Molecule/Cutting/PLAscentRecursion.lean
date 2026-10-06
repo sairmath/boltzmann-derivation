@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.PLAscentBase
+module
+
+public import Boltzmann.Molecule.Cutting.PLAscentBase
 
 /-!
 # The post-refining (PL) ascent, run as a recursion over the layers
@@ -152,6 +154,8 @@ as the printed auxiliary set `extra`; and `M~_(zD:zU) \ Y` is reached from
    `C.rline C.hi` is whatever the caller supplies as the top level, and the
    printed `|H|` is `(C.rline C.hi).card`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

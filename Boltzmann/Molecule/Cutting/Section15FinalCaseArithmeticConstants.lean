@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Exact numerical constants in the last cases of Proposition 15.1
@@ -9,6 +11,8 @@ T=(30d)^(30d), D=(60d)^(60d), and the existing Definition1.6 exponent
 upsilon=3^(-d-1). No molecule, physical history, classification, or count
 bound is an input or output. This file does not close Proposition15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

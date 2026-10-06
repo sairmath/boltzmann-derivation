@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndSource
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndSource
 
 /-!
 # The actual single-empty-end source is its original ambient volume
@@ -12,6 +14,8 @@ empty time volume and the exact existing full-real chart. This is not an
 ambient AE transport for a singular collision source, nor a general claim
 about all molecules or arbitrary source distributions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

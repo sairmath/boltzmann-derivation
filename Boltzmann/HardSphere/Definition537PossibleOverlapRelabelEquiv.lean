@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
+module
+
+public import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
 
 /-!
 # The Penrose possible-overlap carrier under an ambient relabeling
@@ -22,6 +24,8 @@ after this file is the transport of the tagged creation chain along the same
 orientation swap, which is the genuinely Penrose-specific part of the
 obligation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

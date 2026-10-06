@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedFoldB
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedFoldB
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
 
 /-!
 # The (9.75) payment keeping the initial-link majorants
@@ -49,6 +51,8 @@ No outer (selected-angle) integral or lattice sum of the weighted test, no
 assignment of links to nodes and no near-event mass is proved here; no (9.78)
 product or Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

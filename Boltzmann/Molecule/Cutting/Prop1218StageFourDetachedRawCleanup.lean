@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedLower
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedLower
 
 /-!
 # The phase-independent actual detached-lower cleanup
@@ -8,6 +10,8 @@ retained geometry without phase-data hypotheses. Its full/good budgets and
 Definition 13.12 connectivity follow from the actual isolated cut. Physical
 weak-degeneracy preservation is a separate corollary of this one execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

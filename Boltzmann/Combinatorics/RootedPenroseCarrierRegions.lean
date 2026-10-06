@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierDistance
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierDistance
 
 /-!
 # Exact operated regions under ordered carrier renaming
@@ -12,6 +14,8 @@ All roots are retained by a root order isomorphism. This is not a locality
 claim for deletion of roots or components and does not prove forbidden-set,
 AL-prime, or physical multiplier transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

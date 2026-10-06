@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section15ComponentQualification
-import Boltzmann.Molecule.Section15ComponentBoundary
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.HardSphere.Section15MolecularCollisionBound
+module
+
+public import Boltzmann.Molecule.Section15ComponentQualification
+public import Boltzmann.Molecule.Section15ComponentBoundary
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.HardSphere.Section15MolecularCollisionBound
 
 /-!
 # The actual component history embedded in the original prescribed history
@@ -18,6 +20,8 @@ This is an embedded history, not a new reduction of the entire spectator-
 padded trajectory, not a top-layer restriction and not an E-certificate for
 a projected subsystem. No boundary status or time coordinate is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

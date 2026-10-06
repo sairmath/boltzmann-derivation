@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ActualFNativePaperStep
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.ActualSingleORetainedIntegral
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Estimates.Section14ActualFNativePaperStep
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.ActualSingleORetainedIntegral
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The original single-O native paper row at every physical root
@@ -17,6 +19,8 @@ predicate is read with the root first, using simultaneous negation of the
 relative vectors at the same event time. No presentation family is changed.
 This is the necessary single-O paper-row consumer for the native I3 bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreCounts
-import Boltzmann.Molecule.Cutting.Section15TransProposition156
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreCounts
+public import Boltzmann.Molecule.Cutting.Section15TransProposition156
 
 /-!
 # Source-derived actual MAINTRDN core shape alternatives
@@ -12,6 +14,8 @@ thirty-three B, and its actual forty-four count is zero. These original
 atom-shape alternatives do not by themselves assert physical goodness
 or identify native atomless components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

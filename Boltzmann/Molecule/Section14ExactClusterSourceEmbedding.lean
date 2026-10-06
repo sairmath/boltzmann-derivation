@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
-import Boltzmann.Molecule.ActualFeedbackClusterAlignment
+module
+
+public import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
+public import Boltzmann.Molecule.ActualFeedbackClusterAlignment
 
 /-!
 # The original exact cyclic cluster supplies its literal graph for Choice 2
@@ -9,6 +11,8 @@ using the established single-layer decoder. Keep the exact graph's bond
 identities. Physical NoTwo makes its endpoint map injective, and every
 edge is an original C-skeleton adjacency on the selected cluster piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

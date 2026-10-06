@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualPrefixLineGraph
-import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
+module
+
+public import Boltzmann.Estimates.Prop129ActualPrefixLineGraph
+public import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
 
 /-!
 # Literal bonds of the actual all-line atom restriction
@@ -10,6 +12,8 @@ target bond graph through the same finite naming maps. This is valid for
 any selected atom set, without a descendant-closure or path premise.
 Parallel bonds retain separate identities. No physical source is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

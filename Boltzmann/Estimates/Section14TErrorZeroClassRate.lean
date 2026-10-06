@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopNoTwoZero
+module
+
+public import Boltzmann.Molecule.Section14FixedTopNoTwoZero
 
 /-!
 # The single-root class mass of Section 14.3 (node B6b, literal objects)
@@ -20,6 +22,8 @@ A NoTwo violation has zero single-root class mass at every root phase
 
 No rate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

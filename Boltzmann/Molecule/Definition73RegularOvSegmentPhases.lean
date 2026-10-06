@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Original regular edge phases are constant on maximal ov-segments
@@ -22,6 +24,8 @@ nonnegative-time, C-only, supplied phase-alignment or actual-reduction
 premise. This does not construct a trajectory piece, identify a maximal
 piece carrier, or assert a physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

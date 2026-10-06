@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
-import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
-import Boltzmann.Statistical.TheoremOneInitialRegularity
-import Boltzmann.Main.ConcreteModel
+module
+
+public import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
+public import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
+public import Boltzmann.Main.ConcreteModel
 
 /-!
 # Actual-source every-point Duhamel and exact initial equality
@@ -25,6 +27,8 @@ normalized datum. No representative equation, initial equality, target
 time L1, or ordinary norm is a premise. Existence of the specified family
 is separate and must be supplied by an actual source construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

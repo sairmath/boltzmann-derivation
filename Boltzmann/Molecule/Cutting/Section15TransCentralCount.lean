@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15TransCentralActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 
 /-!
 # Proposition 15.6 central counts on actual complete outputs
@@ -9,6 +11,8 @@ returned by the implementation. The source half and integer recollision
 number are unchanged. The terminal sweeps are handled separately, and
 physical goodness is not inferred from the A-type incidence shape.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

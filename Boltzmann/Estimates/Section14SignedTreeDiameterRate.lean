@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeClassPositiveInput
-import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
+module
+
+public import Boltzmann.Estimates.Section14TreeClassPositiveInput
+public import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
 
 /-! # P14.5: the diameter rate retains the actual original overlap sign -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

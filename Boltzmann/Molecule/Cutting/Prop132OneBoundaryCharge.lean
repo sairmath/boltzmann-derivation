@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132InitialChargeableBound
-import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132InitialChargeableBound
+public import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
 
 /-!
 # The original M1 and P1 terms from the same complete upper loop
@@ -9,6 +11,8 @@ are both intact and chargeable. The same-run loss accounting bounds their
 number. Source M1 label injectivity and the original auxiliary forest
 boundary count then give the first two terms of the original charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

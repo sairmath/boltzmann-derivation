@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.InitialGainRepresentative
+module
+
+public import Boltzmann.Molecule.InitialGainRepresentative
 
 /-!
 # The actual truncation class with the original initial gains
@@ -11,6 +13,8 @@ forest, top bounds and raw-line lifespan condition remain unchanged.
 This predicate is consumed by the actual positive-layer truncation splice;
 an empty gain recovers the existing exact truncation predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

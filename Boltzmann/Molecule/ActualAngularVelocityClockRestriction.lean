@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAnchoredOAngularSource
-import Boltzmann.Molecule.ActualGroupedRootPrefix
+module
+
+public import Boltzmann.Molecule.ActualAnchoredOAngularSource
+public import Boltzmann.Molecule.ActualGroupedRootPrefix
 
 /-!
 # Joint velocity and original-clock restriction in the actual O angular law
@@ -11,6 +13,8 @@ actual consumer uses the literal projected original time domain, not a
 fixed-other-time fiber or an independent layer interval. This helper still
 receives source support; the actual clock/image consumer must discharge it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracTimeRestriction
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeRestriction
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
 
 /-!
 # Exact residual-Dirac mass of an all-atom time event
@@ -28,6 +30,8 @@ ends including empty ends and the empty atom case, and do not identify
 regular extensions with physical trajectories or the molecule indicator.
 No normalization, endpoint deletion or grazing-null assertion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

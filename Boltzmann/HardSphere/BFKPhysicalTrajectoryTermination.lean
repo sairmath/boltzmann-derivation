@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
-import Boltzmann.HardSphere.BFKCollisionBound
-import Mathlib.Order.WellFounded
-import Mathlib.Logic.Relation
+module
+
+public import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
+public import Boltzmann.HardSphere.BFKCollisionBound
+public import Mathlib.Order.WellFounded
+public import Mathlib.Logic.Relation
 
 /-!
 # Termination of actual finite hard-sphere collision extension
@@ -18,6 +20,8 @@ future strictly incoming contact. Grazing contact is not silently excluded:
 every remaining pre-collisional contact has zero coefficient and its actual
 hard-sphere pair update is the identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

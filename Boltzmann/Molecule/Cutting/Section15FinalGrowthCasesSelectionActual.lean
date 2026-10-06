@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelection
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelection
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
 
 /-!
 # Constructed long execution or selected first-crossing case on one E history
@@ -16,6 +18,8 @@ work, not an external axiom. The pointwise subsystem BFK input is explicit.
 The long margin concerns shapes, not physical good/bad classes. The short
 branch is selection only, not an executor-goodness or subcase-count result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

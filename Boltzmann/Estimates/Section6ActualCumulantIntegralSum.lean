@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
-import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
 
 /-!
 # The actual cumulant integral bounded by its finite whole-Q image
@@ -11,6 +13,8 @@ measurability of the geometric root functions nor an assumed molecular rate.
 The actual coherent cumulant, measurable factor, gain, cutoffs and uniform
 epsilon threshold are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

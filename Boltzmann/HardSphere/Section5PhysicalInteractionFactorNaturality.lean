@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
-import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+public import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
 # Actual interaction-factor naturality for equation (5.25)
@@ -13,6 +15,8 @@ Remark 3.9's proved witness independence compares the independently selected
 interaction contexts. Both local fields of the old AL-factor boundary are
 therefore theorems; created-core dynamics remain a separate boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

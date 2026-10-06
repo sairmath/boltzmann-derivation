@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SerialTwoContactOutput
-import Boltzmann.Molecule.Definition73SerialOutputProfileMeasurable
-import Boltzmann.Molecule.Definition73SerialOutputInnerTonelli
+module
+
+public import Boltzmann.Molecule.Definition73SerialTwoContactOutput
+public import Boltzmann.Molecule.Definition73SerialOutputProfileMeasurable
+public import Boltzmann.Molecule.Definition73SerialOutputInnerTonelli
 
 /-!
 # Original serial output coordinates with both clocks first
@@ -21,6 +23,8 @@ mass, integrability or prescribed-boundary premise is supplied. Neither
 signed clock nor the original time domain is reversed, and no remaining
 compact-profile limit is exchanged with these integrals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

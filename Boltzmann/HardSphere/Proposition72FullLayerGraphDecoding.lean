@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72FullLayerBondTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72FullLayerBondTransport
 
 /-!
 # The complete original layer multigraph decoded from the actual code
@@ -9,6 +11,8 @@ both original physical side ports. This gives an actual multigraph
 isomorphism with every original bond identity retained. It does not yet
 reconstruct cross-layer edges, whole particle lines or initial links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

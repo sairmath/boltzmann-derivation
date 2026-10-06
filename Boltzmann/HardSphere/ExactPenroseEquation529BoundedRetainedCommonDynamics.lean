@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedAllowedPrimeFactors
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceCanonicalBoundedConstructors
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedAllowedPrimeFactors
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceCanonicalBoundedConstructors
 
 /-!
 # Common dynamics for bounded retained equation-(5.29) factors
@@ -32,6 +34,8 @@ the additional semantic coverage needed on normalized exact-`F`
 representatives.  No inhabitant of that predicate, no all-molecule coverage,
 and no cross-sector equality is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

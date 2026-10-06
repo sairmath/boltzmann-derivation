@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PointwiseNondegenerateSerialSupport
-import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
+module
+
+public import Boltzmann.Molecule.PointwiseNondegenerateSerialSupport
+public import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
 
 /-!
 # Original complete-component signed output on a nondegenerate cell
@@ -25,6 +27,8 @@ premise is supplied; the pointwise cell invariant remains explicit.  There
 is no assertion that an algorithm selects such cells, no replacement by
 legacy existential goodness, and no prescribed physical-fiber/profile law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

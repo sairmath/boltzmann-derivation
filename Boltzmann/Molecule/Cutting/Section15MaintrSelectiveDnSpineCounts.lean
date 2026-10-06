@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnSpineShapes
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnSpineShapes
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
 
 /-!
 # The unchanged DN spine retains the original Four budget
@@ -13,6 +15,8 @@ proved exact identities. The resulting integer lower bound is the
 original seed/mark/recollision budget with unchanged constants.
 No output count or original proposition conclusion is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

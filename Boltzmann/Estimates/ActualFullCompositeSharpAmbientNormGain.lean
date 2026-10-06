@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
-import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
+module
+
+public import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
+public import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
 
 /-!
 # The full three-way weak event with the same sharp input's own norm
@@ -21,6 +23,8 @@ zero-norm case uses the same pointwise theorem without division. This is
 the continuous-compact sharp subclass, not arbitrary measurable input,
 an unrestricted Delta identification or complete Proposition9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

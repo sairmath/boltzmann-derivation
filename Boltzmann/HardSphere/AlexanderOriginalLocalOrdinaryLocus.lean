@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Nongrazing contacts from literal local original laws
@@ -19,6 +21,8 @@ bound, or pair-selection certificate is assumed. Nonzero does not yet
 assert the strict incoming sign: that sign will require a separately
 proved local free-flight interval and the local nonoverlap law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

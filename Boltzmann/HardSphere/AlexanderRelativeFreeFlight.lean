@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
 
 /-!
 # Actual free flight on windows with an absolute starting clock
@@ -8,6 +10,8 @@ law. They do not restart a governing rule or discard the collision history.
 The left endpoint is free; an event at the incoming right endpoint is allowed.
 The one-event formula keeps the actual oriented normal and both open gaps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

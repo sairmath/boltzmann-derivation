@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
-import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
+module
+
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+public import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
 
 /-!
 # The no-O-born trace export of a Proposition 9.7 Output: base
@@ -27,6 +29,8 @@ namespace `Proposition97Qualified.NoOBorn`:
 
 Nonclaims: no producer is restated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

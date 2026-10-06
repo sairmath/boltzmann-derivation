@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # Constructing the common positive-time family shell
@@ -33,6 +35,8 @@ initial-density equality, original-flow match, exact-root-fiber payload, any
 of the six reduced analytic fields, `f 0 = f0`, zero boundary, Formulae or
 enumeration package, Proposition 5.18, `B0`, or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

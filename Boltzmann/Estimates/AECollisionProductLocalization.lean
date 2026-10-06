@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.AEWeightedCollisionTransport
-import Boltzmann.Estimates.CollisionProductLocalization
+module
+
+public import Boltzmann.Estimates.AEWeightedCollisionTransport
+public import Boltzmann.Estimates.CollisionProductLocalization
 
 /-!
 # Actual gain and loss localization from the essential weighted bound
@@ -21,6 +23,8 @@ No pointwise upgrade, finite Bol-norm, time integrability, or continuity is
 assumed or derived. The Euclidean covering premise and the weight ordering,
 decrease rate and positive time gap remain explicit. This is not (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

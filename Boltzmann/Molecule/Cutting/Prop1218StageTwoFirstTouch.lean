@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
 
 /-!
 # Actual region actions and the first cut meeting a whole segment
@@ -12,6 +14,8 @@ First touch is defined on every atom of the specified set, including all
 intermediate O atoms of a maximal segment. The chronological decomposition
 uses the original partial Run and creates no replacement execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

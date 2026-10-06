@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ODeletionRawAfterFix
-import Boltzmann.Estimates.Prop1218ActualPrefixPortReader
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
+module
+
+public import Boltzmann.Estimates.Prop97ODeletionRawAfterFix
+public import Boltzmann.Estimates.Prop1218ActualPrefixPortReader
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
 
 /-!
 # Raw strong-pair structure on the same actual deletion prefix
@@ -11,6 +13,8 @@ predicate on the original univ.erase ambient. Fullness supplies regularity
 at each actual intermediate molecule. Physical phase bounds remain a
 separate consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
-import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource
 
 /-!
 # The mixed geometric whole is bounded by its original full PLUS mass
@@ -26,6 +28,8 @@ extra geometric past-residual gate is not assumed absent for an arbitrary
 full mixed molecule. Neither an all-C hypothesis, flow measurability, an
 integral law, a target identity nor a quantitative rate is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

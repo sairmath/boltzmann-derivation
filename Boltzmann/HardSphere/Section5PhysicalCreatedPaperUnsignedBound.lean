@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedPaperFibers
-import Boltzmann.HardSphere.Definition529PaperInputMajorants
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedPaperFibers
+public import Boltzmann.HardSphere.Definition529PaperInputMajorants
 
 /-!
 # The original unsigned bound for the literal paper cluster-product source
@@ -10,6 +12,8 @@ so its source block is bounded by the original unsigned mixed operator on the
 absolute density. No full-union certified order or universal summability is
 used, and one output AE set works for every real density.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

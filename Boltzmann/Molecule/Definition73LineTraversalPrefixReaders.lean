@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
 
 /-!
 # Exact original phase paths stopped after a strict-past atom prefix
@@ -22,6 +24,8 @@ needed. This is an original-line structural path construction, not an
 all-line molecule, a layer completion, an oracle equality or a proof of
 prescribed dynamics. Empty retained prefixes remain a separate case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
 
 /-!
 # Exact internal and cross-part initial-link products
@@ -20,6 +22,8 @@ agree, does not turn the far value epsilon^upsilon into a Boolean, and does
 not assert that the cross-part factor is one or that a physical observable
 has already been factored.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

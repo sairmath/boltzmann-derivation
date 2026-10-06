@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+module
+
+public import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
 
 /-!
 # Pointwise prerequisites for reverse cut-port edge recovery
@@ -11,6 +13,8 @@ retains its actual atom layer. No reverse kernel or target edge equivalence
 is assumed. Source: Definition 3.1, printed pages 25--27, and the literal
 layer merge (5.87)--(5.88), printed pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

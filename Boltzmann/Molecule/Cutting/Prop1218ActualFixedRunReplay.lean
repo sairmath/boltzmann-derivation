@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
 
 /-!
 # Decode an actual retained partial run on the original current state
@@ -10,6 +12,8 @@ Four count is unchanged, and all Two/Three/Four/33A shapes are preserved.
 This allows subsequent actual Option 1 blocks to compose chronologically
 without manufacturing a complete tail merely to transport a prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

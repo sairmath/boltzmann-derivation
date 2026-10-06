@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop122Three
-import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
-import Boltzmann.Molecule.Cutting.Prop1217InitialGainLedger
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122Three
+public import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
+public import Boltzmann.Molecule.Cutting.Prop1217InitialGainLedger
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Original gain capacity on the same complete physical tally
@@ -14,6 +16,8 @@ to its actual singleton, pair, or original EMPTY identity. Two and 33A retain
 their literal costs. This does not bound the whole rank or fixed-side gains,
 and does not assert the final corrected-rho inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

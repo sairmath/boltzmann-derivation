@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73IntermediateAnchorKernel
-import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
+module
+
+public import Boltzmann.Molecule.Definition73IntermediateAnchorKernel
+public import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
 
 /-!
 # Disintegration at any literal original edge phase
@@ -20,6 +22,8 @@ This is one-edge disintegration, not independence of several selected edges,
 not a normalized conditional probability, not an arbitrary originally-fixed
 fiber formula, and not the global free/fixed cut identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

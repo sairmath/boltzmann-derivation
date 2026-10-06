@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Data.List.NodupEquivFin
+module
+
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Original high-to-low bond coordinates on an oriented ov-segment
@@ -16,6 +18,8 @@ statements. For a maximal acyclic segment, two distinct actual incident atoms
 force a nonempty bond carrier by the existing exact path count. This does
 not define the general O-cut or the assignments of Definition 8.12(3).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
 
 /-!
 # The genuine one-sided non-full sweep branch
@@ -14,6 +16,8 @@ Proposition 12.2(4) has further hypotheses and a physical splitting proof.
 The result does not discard the retained final remainder or identify
 atom shapes with native component counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

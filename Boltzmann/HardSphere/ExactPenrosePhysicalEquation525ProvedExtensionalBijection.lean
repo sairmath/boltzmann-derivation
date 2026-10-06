@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalForestCoherence
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherenceNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalForestCoherence
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherenceNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
 
 /-!
 # Proved extensional bijection in physical equation (5.25)
@@ -12,6 +14,8 @@ physical isomorphism of two created targets.  The induced physical base
 isomorphism therefore carries the first selected Penrose forest to the
 second, closing the exact extensional reconstruction and bijection boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

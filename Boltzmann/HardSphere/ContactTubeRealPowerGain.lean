@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AffineTubeLogCoefficient
+module
+
+public import Boltzmann.HardSphere.AffineTubeLogCoefficient
 
 /-!
 # The exact real-power gain in the large-axis contact-tube branch
@@ -19,6 +21,8 @@ The tube radius itself need not be positive or at most one. The outer
 ENNReal factor is arbitrary, including zero and infinity. No source-law,
 integrability or global Proposition 9.3 claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

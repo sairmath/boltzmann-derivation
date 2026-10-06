@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OutgoingOriginalOLogGain
-import Boltzmann.Estimates.OutgoingOriginalODistinctLayerLogGain
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalOLogGain
+public import Boltzmann.Estimates.OutgoingOriginalODistinctLayerLogGain
 
 /-!
 # Finite bounded original O tests under either paper support alternative
@@ -26,6 +28,8 @@ epsilon factor is untouched, and there is no extra source-identity, L1,
 endpoint-speed or ambient essential-norm premise. Other orientations,
 physical Delta and complete Proposition 9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

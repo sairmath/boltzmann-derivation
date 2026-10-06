@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
 
 /-!
 # The actual dual TRANSUP central sweep
@@ -8,6 +10,8 @@ The source's analogous algorithm is transported through the existing
 literal direction reversal. Original atoms and original bonds are retained;
 the upper partner set becomes exactly the source lower two-connection set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

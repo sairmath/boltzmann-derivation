@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessActual
 
 /-!
 # Same-run weak goodness through the actual MAINTRUP core
@@ -10,6 +12,8 @@ states. The initial port-reader and layer identities remain explicit
 structural hypotheses, not physical goodness hypotheses. No reader for
 the complete preceding source prefix is silently supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MaskedOverlapResidualTransport
+module
+
+public import Boltzmann.Molecule.MaskedOverlapResidualTransport
 
 /-!
 # Complementary O residual transport on genuine joint events
@@ -18,6 +20,8 @@ is an ordinary reduced-coordinate restriction of C1825's proved measure law,
 not restriction of an ambient determinant identity to a singular zero slice.
 No global causal-history or hybrid-source transport is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

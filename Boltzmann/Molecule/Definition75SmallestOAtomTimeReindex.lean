@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomInheritedSchedule
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomInheritedSchedule
 
 /-!
 # Proposition 7.5: real-time reindexing after the smallest O-atom deletion
@@ -18,6 +20,8 @@ construct or identify a collision-atom deletion, transport a chronological
 or layered time domain, compare phase variables or trajectory indicators,
 prove equations (7.13)/(7.15), or prove Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

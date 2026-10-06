@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
-import Boltzmann.Molecule.Definition814OriginalVectorMeasure
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
+public import Boltzmann.Molecule.Definition814OriginalVectorMeasure
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # Actual affected-class free-chain / fixed-copy disintegration
@@ -20,6 +22,8 @@ original phase volume. No collision/contact kernel is normalized here.
 Original fixed-end inputs are outside this bond-only carrier and untouched.
 This is not the contact/radial product or complete Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

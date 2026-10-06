@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Definition-3.3 covariance of the upper equation-(5.32) term
@@ -21,6 +23,8 @@ relation of Definition 5.11.
 No family of realizations, inhabitant of the naturality law, quotient descent,
 or outer error-class sum is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ExactForestOvChainEnds
-import Boltzmann.Estimates.Prop1217ActualHistorySound
-import Boltzmann.Molecule.Cutting.Lemma126Tree
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
-import Boltzmann.Molecule.ActualGeneralFreeFullness
+module
+
+public import Boltzmann.Estimates.Prop1217ExactForestOvChainEnds
+public import Boltzmann.Estimates.Prop1217ActualHistorySound
+public import Boltzmann.Molecule.Cutting.Lemma126Tree
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
 
 /-!
 # The actual history admits the missing cross-O Lemma12.6 branch
@@ -13,6 +15,8 @@ forests, including on the same free output. The remaining original proof,
 its two time cells and its exact singleton cut are retained verbatim apart
 from those parent/ov-parent substitutions. No all-good or budget input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

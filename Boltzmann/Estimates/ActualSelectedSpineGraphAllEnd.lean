@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualSelectedSpineGraphGaussian
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineGraphGaussian
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # All-original-end Gaussian with the same actual readback graph
@@ -18,6 +20,8 @@ kernels and the exact selected surface scalar all remain unchanged.
 No source/energy/support premise, angular AE transfer, normal recovery,
 mixed-C coverage or T/Y volume/gain completion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

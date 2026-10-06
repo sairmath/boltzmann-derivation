@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.LayerCutLabeling
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.LayerCutLabeling
 
 /-!
 # Actual labeled temporal cut molecules
@@ -13,6 +15,8 @@ No representative qualification, root-count bound, cluster condition,
 forest, progressing predicate, quotient descent or reverse reassembly
 is asserted by this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

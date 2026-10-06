@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72TruncationCodeRealization
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationCodeRealization
 
 /-!
 # Equality of actual truncation profiled readers recovers original classes
@@ -8,6 +10,8 @@ Equality of two actual readers supplies a common full realization and
 therefore the complete original labeled isomorphism, hence equality in
 the original predicate's own representative quotient.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

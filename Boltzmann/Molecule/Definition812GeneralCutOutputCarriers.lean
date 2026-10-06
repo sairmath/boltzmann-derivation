@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exact summed carriers of the two actual general-cut outputs
@@ -19,6 +21,8 @@ remain only in the whole cut. In particular no linked disjoint-union,
 fixed-phase prescription, SAME-Q, singular-measure or operator identity is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ActualThreeAngularNormal
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14ActualThreeAngularNormal
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual original q receives the normal Three angular estimate
@@ -12,6 +14,8 @@ then gives the SAME original q at every inherited tuple. Consumer: the
 normal Three factors after original P9.8 absorption in (14.28)/P6.1.
 No whole-source law or final Gaussian allocation is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

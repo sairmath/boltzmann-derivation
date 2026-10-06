@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerPaths
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerPaths
 
 /-!
 # Root-line transport through the actual selected layer interval
@@ -10,6 +12,8 @@ through a layer without meeting any atom; in that case it is retained until
 a later genuine connection is needed. All generated bond paths stay in the
 selected atom carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

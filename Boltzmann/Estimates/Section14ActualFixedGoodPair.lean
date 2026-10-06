@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ActualFixedThreePhase
-import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.Section14ActualFixedThreePhase
+public import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Original good 33A pieces remain good in the actual fixed output
@@ -12,6 +14,8 @@ original good witnesses. All four Definition 9.4(3b) alternatives survive,
 including the literal signed clocks and inherited atom layers.
 This is the fixed-step consumer needed for Section 14 good-count transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
-import Boltzmann.HardSphere.Section5InitialForestRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
+public import Boltzmann.HardSphere.Section5InitialForestRelabeling
 
 /-!
 # Complete original source weight under actual terminal anchoring
@@ -10,6 +12,8 @@ all previous integrals are transported along the proved boundary maps.
 At the terminal original H the complete nested terms agree pointwise.
 This does not identify original source classes or evaluate their fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

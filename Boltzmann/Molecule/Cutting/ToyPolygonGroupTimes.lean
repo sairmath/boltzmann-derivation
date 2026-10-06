@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonWindow
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindow
 
 /-!
 # Strict chronological order and layer location of the four polygon times
@@ -8,6 +10,8 @@ Their strict order and their positions relative to zero, tau and twice tau
 are proved for each finite group index. No native atom order, perturbed
 rank preservation or molecule reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTopCNativeAngular
-import Boltzmann.Molecule.ActualTopCNativeSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.ActualNormalThreeNormalization
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeAngular
+public import Boltzmann.Molecule.ActualTopCNativeSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
 
 /-!
 # Literal actual Q_M indicator through the native top-C cut
@@ -15,6 +17,8 @@ normal-three scalar identity supplies the original/free normalization.
 This is the top-C actual application needed for (9.65)--(9.66), not yet the
 arbitrary finite mixed sequence or the executed-remainder estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

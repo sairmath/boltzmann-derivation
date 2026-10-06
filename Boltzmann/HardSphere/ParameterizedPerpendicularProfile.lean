@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePerpendicularProfile
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularProfile
 
 /-!
 # Passive parameters in the actual native perpendicular profile
@@ -17,6 +19,8 @@ reference fiber. No measurable-family, finite-profile, source-law or
 conditional-measure premise is added. Dimension zero is handled by its
 empty normal domain, without choosing a nonexistent reference normal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

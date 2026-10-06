@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNoDownEndpointAnchor
-import Boltzmann.Molecule.Definition814SingletonRegularEndpoint
+module
+
+public import Boltzmann.Molecule.ActualNoDownEndpointAnchor
+public import Boltzmann.Molecule.Definition814SingletonRegularEndpoint
 
 /-!
 # Actual no-down cut parameters in the genuine regular endpoint law
@@ -23,6 +25,8 @@ flux, for arbitrary dimension, epsilon and source. This is a local source
 consumer for the endpoint-completed general-cut parameters, not complete
 P8.14 composition or an identification of C TOP with raw BOTTOM phases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

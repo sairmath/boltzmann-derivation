@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 
 /-!
 # Actual unordered collision uniqueness in primitive chronology blocks
@@ -12,6 +14,8 @@ block membership then constructs a local original with that property.
 Incoming local uniqueness transports it to ANY original on the same closed
 block window, retaining zero durations and both endpoint observations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

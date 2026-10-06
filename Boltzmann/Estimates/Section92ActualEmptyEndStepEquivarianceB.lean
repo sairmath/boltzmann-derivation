@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualNormalCStepAngular
-import Boltzmann.Molecule.ActualComplementPartnerReadback
-import Boltzmann.Molecule.ActualNormalCFreeReadback
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Boltzmann.Molecule.ActualTopCPostFirstLive
+module
+
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualNormalCStepAngular
+public import Boltzmann.Molecule.ActualComplementPartnerReadback
+public import Boltzmann.Molecule.ActualNormalCFreeReadback
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Boltzmann.Molecule.ActualTopCPostFirstLive
 
 /-!
 # The co-spine steps copy the empty-end coordinates (B chain)
@@ -67,6 +69,8 @@ an empty end, the flux and the restored partner phase would read a substituted
 coordinate and the statements would fail. Only the coordinates are treated:
 no measure, source or bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

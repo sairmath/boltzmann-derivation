@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
 
 /-!
 # The link-weighted dispatch of the extended fold
@@ -72,6 +74,8 @@ the Definition 9.4 ports is not proved here). The canonical assignment
 (`canonicalLinkAssignmentB`) needs that no source link is read at two link
 nodes (`LinkReadOnceB`): one link factor pays one `ε^υ`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

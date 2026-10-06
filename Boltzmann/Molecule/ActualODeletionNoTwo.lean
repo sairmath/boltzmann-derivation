@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.Cutting.CutSingle
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.Cutting.CutSingle
 
 /-!
 # NoTwo survives the SAME actual O-deletion prefix
@@ -17,6 +19,8 @@ fullness, target-F, selected-layer, forest or successful-cutting premise
 is added. This supplies the actual target NoTwo input of the upper-forest
 marked-cut consumer; cyclic seeds and PL/counting endpoints are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

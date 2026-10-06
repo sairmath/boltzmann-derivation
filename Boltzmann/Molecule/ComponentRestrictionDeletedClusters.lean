@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.ComponentRestriction
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.ODeletionCSkeleton
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.ComponentRestriction
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.ODeletionCSkeleton
 
 /-!
 # Deleted clusters under restriction to complete molecule components
@@ -17,6 +19,8 @@ parallel O-atoms, loop O-atoms, and clusters represented only by an empty end
 are retained.  A carrier-exact multigraph isomorphism identifies this graph
 with the deleted-cluster graph of the standalone target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

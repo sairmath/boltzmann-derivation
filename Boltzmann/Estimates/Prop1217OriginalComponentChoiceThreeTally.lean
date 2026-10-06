@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Prop1217SourceChoiceThreeActualFree
-import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
-import Boltzmann.Estimates.Prop1217ActualFreePhysicalSegmentConstant
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+module
+
+public import Boltzmann.Estimates.Prop1217SourceChoiceThreeActualFree
+public import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
+public import Boltzmann.Estimates.Prop1217ActualFreePhysicalSegmentConstant
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativePartnerOutputPositiveFlux
-import Boltzmann.Molecule.Definition73NativePartnerOutputJoint
-import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
+module
+
+public import Boltzmann.HardSphere.NativePartnerOutputPositiveFlux
+public import Boltzmann.Molecule.Definition73NativePartnerOutputJoint
+public import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
 
 /-!
 # The actual contact surface in partner-output normal/perpendicular coordinates
@@ -20,6 +22,8 @@ derived before reordering. No finite test, L1, source or conditional
 fiber premise is added. This is not the subsequent zero-offset equator
 reciprocity, the two-contact Jacobian estimate or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

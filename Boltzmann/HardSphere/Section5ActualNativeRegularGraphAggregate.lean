@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFullyRetainedRegularGraphSum
-import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
-import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
-import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullyRetainedRegularGraphSum
+public import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
+public import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
+public import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
 
 /-!
 # The native original regular class aggregate
@@ -11,6 +13,8 @@ so its complement is empty. The same restriction is read on every original
 creation trace as the proved all-retained graph gate. No current cumulant
 symmetry or target class identity is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

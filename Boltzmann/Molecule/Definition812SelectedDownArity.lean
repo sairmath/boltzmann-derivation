@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812OrderedCutIncidence
+module
+
+public import Boltzmann.Molecule.Definition812OrderedCutIncidence
 
 /-!
 # Constructed arity of selected downward edges
@@ -9,6 +11,8 @@ The complete preimage is proved from the constructed incidence map; neither
 an arity certificate nor a claimed successor is assumed. These are local
 ordered-model edge forms, not a global standalone molecule construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

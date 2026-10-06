@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
-import Boltzmann.Estimates.GaussianCollisionMajorant
+module
+
+public import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
+public import Boltzmann.Estimates.GaussianCollisionMajorant
 
 /-!
 # A uniform Gaussian reserve bound for the actual gain majorant
@@ -14,6 +16,8 @@ is an analytic bound for the actual majorant, not an assumed source
 pointwise Gaussian bound, density evolution estimate, finite ordinary
 Bol norm, or replacement of a spatial essential supremum by a supremum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

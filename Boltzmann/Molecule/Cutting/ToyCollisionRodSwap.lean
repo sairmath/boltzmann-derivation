@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularContactKernel
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactKernel
 
 /-!
 # Actual serial collision at an affine crossing with fixed rank offsets
@@ -11,6 +13,8 @@ The virtual positions, normal, incoming sign, and contact kernel are all
 the original Definition 7.3 objects. This is one local collision identity;
 it does not assert a globally consistent molecule reader or support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

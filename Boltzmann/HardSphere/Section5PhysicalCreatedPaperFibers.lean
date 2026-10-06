@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedPaperReadback
-import Boltzmann.HardSphere.Section5PhysicalClusterProductNullImage
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedPaperReadback
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductNullImage
 
 /-!
 # Original unsigned raw fibers of the actual paper cluster-product source
@@ -12,6 +14,8 @@ Finite original replay predecessors then give the fiber comparison on one
 output conull set for ALL real densities. The original full physical carrier,
 actual product endpoint and existing total PAPER multiplier are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

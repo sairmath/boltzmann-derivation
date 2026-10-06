@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
 
 /-!
 # Native goodness on a smaller common physical support
@@ -10,6 +12,8 @@ three or A-pair can become good. The good-or-normal partition is therefore
 re-established with the complete good predicates. Bad has no support
 argument and is literally unchanged on the same qualified inventory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

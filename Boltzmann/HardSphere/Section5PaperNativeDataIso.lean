@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
-import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
+public import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # Actual native PAPER weights under molecule data isomorphism
@@ -16,6 +18,8 @@ good complementary slice. The admissible root block is empty, so no root
 label is incorrectly required to stay fixed. All BODY factors and the
 original chronological O-contact event remain present.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalHybridProfileLimit
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.OriginalHybridProfileLimit
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Original hybrid profiles converge to the actual regular joint source
@@ -24,6 +26,8 @@ No new determinant or approximation argument is needed; no physical-
 indicator test or full mixed-fixed Proposition 8.14 operator is identified.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualInitialLinkCompensation
-import Boltzmann.Estimates.ActualBottomSectorTrace
-import Boltzmann.Estimates.ActualCappedSectorConsumer
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.ActualInitialLinkCompensation
+public import Boltzmann.Estimates.ActualBottomSectorTrace
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The original initial-link factor stays inside the actual native trace
@@ -15,6 +17,8 @@ initial-link weight remains inside the SAME graph/event/clock trace.
 No link factorization, physical realization, tail bound or native sharp
 terminal estimate is assumed. UNCOMPILED ROOT draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

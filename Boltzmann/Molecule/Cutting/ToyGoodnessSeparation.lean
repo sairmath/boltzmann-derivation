@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
 
 /-!
 # Original-coordinate separation suffices for toy goodness
@@ -10,6 +12,8 @@ edge-velocity readers over a supplied nonempty support. The fixed ends of
 piece geometry. No output-goodness premise, empty-support construction,
 physical trajectory, or physical support realization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

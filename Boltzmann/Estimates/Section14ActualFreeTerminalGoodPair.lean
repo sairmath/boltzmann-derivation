@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ActualFreeGoodPair
-import Boltzmann.Estimates.Section14ActualComponentGoodPair
-import Boltzmann.Molecule.ActualNestedParameterizedStates
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Estimates.Section14ActualFreeGoodPair
+public import Boltzmann.Estimates.Section14ActualComponentGoodPair
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # The selected original good 33A piece reaches its actual tree terminal
@@ -11,6 +13,8 @@ The existing first-free-state and component gluing identities identify
 that composite reader with terminalState of the SAME cut tree, including
 its original fixed parameters. Any actual fixed continuation is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

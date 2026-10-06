@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OriginalLayerContactVelocityGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalLayerContactVelocityGain
 
 /-!
 # Original-layer constants in the small-axis, small-speed contact branch
@@ -24,6 +26,8 @@ first output for C only, or the second output. No O first-output volume
 gain, source integral, time-bound assumption, endpoint-proximity premise,
 first-contact premise, mixed-fixed cutting law or full P9.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

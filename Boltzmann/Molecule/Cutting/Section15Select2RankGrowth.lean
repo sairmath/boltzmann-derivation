@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2Connected
-import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2Connected
+public import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
 
 /-!
 # Section 15: a fresh same-component excursion gains a genuine cycle
@@ -11,6 +13,8 @@ paths. Its component projection and literal cardinalities force rank gain;
 the ambient induced multigraph may have further edges, which cannot reduce
 rank by the edge-identity-preserving embedding theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

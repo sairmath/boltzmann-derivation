@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition83GeneralCutRaw
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutRaw
 
 /-!
 # Derived global edge fibers and arities of the raw general cut
@@ -15,6 +17,8 @@ edge-incidence certificates only. No connected line fibers, acyclicity,
 layers, complete output molecule, or singular-operator equality is claimed.
 In particular, the new incidence is not the nonfixed-edge phase-label map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

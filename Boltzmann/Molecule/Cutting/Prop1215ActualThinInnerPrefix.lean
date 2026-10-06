@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
-import Boltzmann.Molecule.Cutting.Prop1215ActualInnerPrefix
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
+public import Boltzmann.Molecule.Cutting.Prop1215ActualInnerPrefix
 
 /-!
 # Actual native inner prefix with costs paid by the original thin source
@@ -11,6 +13,8 @@ both native geometry and native Four charges discharged by literal source
 readers. The returned native prefix retains the exact chronological list;
 its outside and isolated costs are bounded by the original N regions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

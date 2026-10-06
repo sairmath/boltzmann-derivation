@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualNativeRegularGraphAggregate
-import Boltzmann.HardSphere.Section5ActualRegularClassRootSymmetry
+module
+
+public import Boltzmann.HardSphere.Section5ActualNativeRegularGraphAggregate
+public import Boltzmann.HardSphere.Section5ActualRegularClassRootSymmetry
 
 /-!
 # Native regular class marginals at the original particle count
@@ -9,6 +11,8 @@ sector are kept. The existing tail-placement equivalence and factorial
 normalization preserve that count. Genuine input integrability supplies
 all tail-section integrability; no output L1 assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

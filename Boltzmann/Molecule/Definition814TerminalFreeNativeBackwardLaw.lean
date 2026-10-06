@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
 
 /-!
 # The actual free native step law is its independently recursive full law
@@ -15,6 +17,8 @@ There is no fixed-complement argument, reference tuple, positivity witness,
 all-C, fixed-ends-are-top, support or source-composition premise. Arbitrary
 real epsilon, arbitrary dimension and every empty spectator are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

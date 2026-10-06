@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
-import Boltzmann.Molecule.ActualTerminalCutClass
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
+public import Boltzmann.Molecule.ActualTerminalCutClass
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # Literal selected terminal components of the actual O free spine
@@ -15,6 +17,8 @@ This supplies the actual selected terminal finset, its cardinal and exact
 atom decoder for the simultaneous velocity-image consumer. It is geometry
 on the existing O Mask, not arbitrary C-tree coverage or a source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Data.Setoid.Basic
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Data.Setoid.Basic
 
 /-!
 # Physical particle ownership of the lines in a topological reduction
@@ -15,6 +17,8 @@ is exactly the particles carried by the represented global maximal pieces,
 including the endpoint germs in the existing reduction convention. Neither
 injectivity nor existence of a maximal piece for every particle is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.EuclideanCollisionSpeed
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.EuclideanCollisionSpeed
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 
 /-!
 # Full Euclidean speed along an actual finite modified history
@@ -28,6 +30,8 @@ Positive initial speed is then derived when an actual collision occurs
 within the same horizon. No claim about nonregular infinite histories
 or time normalization is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

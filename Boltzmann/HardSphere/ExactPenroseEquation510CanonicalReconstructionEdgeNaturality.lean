@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalClusterDocking
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525DeletionNormalForm
-import Boltzmann.Molecule.EdgeOrder
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalClusterDocking
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525DeletionNormalForm
+public import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # Canonical reconstruction deleted-edge naturality
@@ -18,6 +20,8 @@ restriction naming.  Combining that exact factorization with terminal-edge
 uniqueness proves naturality of reconstructed deleted edges.  No edge
 coherence field or additional mathematical premise is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

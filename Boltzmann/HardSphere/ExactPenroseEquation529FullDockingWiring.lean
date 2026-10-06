@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PairDocking
-import Boltzmann.HardSphere.ExactPenroseEquation529PermutedWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PairDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation529PermutedWiring
 
 /-!
 # Equation (5.15) from the four-input permuted boundary
@@ -11,6 +13,8 @@ factorized realization states equation (5.15) for the assembled
 artificial Penrose operator directly from those four inputs together
 with the flow-map conjugacy and the `AL'(F)` naturality.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

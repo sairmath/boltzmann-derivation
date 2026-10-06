@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OrientedActualOriginalLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Native ALL-fixed essential bound for the actual signed nested source
@@ -23,6 +25,8 @@ the original fixed carrier. It does not identify an every-input original
 mixed-fixed fiber, a physical Delta or I_M operator, or an ambient-AE test
 restriction. The supplied test bound and original support are pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

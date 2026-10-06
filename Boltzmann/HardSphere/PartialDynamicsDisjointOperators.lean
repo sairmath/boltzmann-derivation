@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ClusterExpansion
-import Boltzmann.HardSphere.PartialDynamicsDisjoint
-import Boltzmann.HardSphere.PenroseOperatorRegrouping
+module
+
+public import Boltzmann.HardSphere.ClusterExpansion
+public import Boltzmann.HardSphere.PartialDynamicsDisjoint
+public import Boltzmann.HardSphere.PenroseOperatorRegrouping
 
 /-!
 # Fiber-sum operators for disjoint partial dynamics
@@ -26,6 +28,8 @@ The final specialization combines this theorem with the already proved
 coordinate commutation of extended partial flows on disjoint particle
 subsets.  No fiber finiteness or summability is inferred from disjointness.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

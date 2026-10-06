@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
+module
+
+public import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
 
 /-!
 # The same whole physical composition has its numerical outer Four budget
@@ -11,6 +13,8 @@ Retain its exact physical decoding, chronological lists, all original-D
 outer Four count by the actual source estimates, hence whole Four is at
 most the supplied band's Four plus 20 C5^-1 rhoThird.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

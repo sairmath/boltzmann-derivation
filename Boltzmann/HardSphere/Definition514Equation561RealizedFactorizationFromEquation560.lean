@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
-import Boltzmann.HardSphere.Definition514Equation561OrbitConstantCompatibility
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
+public import Boltzmann.HardSphere.Definition514Equation561OrbitConstantCompatibility
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
 
 /-!
 # Equations (5.59)-(5.61) from component factorization and data covariance
@@ -29,6 +31,8 @@ instances of (5.15), which are stronger than the printed order-preserving
 statement. This file does not prove them for the actual Penrose operator;
 its product and orbit conclusions must retain that qualification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

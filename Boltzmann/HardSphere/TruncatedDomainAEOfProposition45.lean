@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedDomainAE
-import Boltzmann.HardSphere.Proposition45
+module
+
+public import Boltzmann.HardSphere.TruncatedDomainAE
+public import Boltzmann.HardSphere.Proposition45
 
 /-!
 # The repaired Section-4.3 records from Proposition 4.5
@@ -21,6 +23,8 @@ Definition-4.8 sector record are constructed outright.
 This is the inhabitation half of "actual dynamics data".  Not claimed:
 Proposition 4.5 itself, which is the Appendix-A input, and Proposition 4.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

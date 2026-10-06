@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 
 /-!
 # Upper-component budget for actual UD-boundary operations
@@ -10,6 +12,8 @@ upper layer crosses the removed subset, so at least one whole upper
 component disappears. This strict potential telescopes on the already
 constructed actual trace and bounds its UD-boundary counter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

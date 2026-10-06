@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
-import Boltzmann.Molecule.Cutting.ToyPathRootDescent
-import Boltzmann.Molecule.Cutting.ToyPathDisjointDescent
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
-import Boltzmann.Molecule.Cutting.ToyPathLocalPiecesExactF
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
+public import Boltzmann.Molecule.Cutting.ToyPathRootDescent
+public import Boltzmann.Molecule.Cutting.ToyPathDisjointDescent
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
+public import Boltzmann.Molecule.Cutting.ToyPathLocalPiecesExactF
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
 
 /-!
 # The original two-piece path sequence
@@ -13,6 +15,8 @@ is empty at 0, all original labels at 1, and the core root together with
 the two empty-tail labels at 2. The pieces and adjacent matching use the
 existing exact representative-sequence construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

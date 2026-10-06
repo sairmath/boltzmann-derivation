@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCounts
 
 /-!
 # MAINTRDN original base-component deletion budget
@@ -8,6 +10,8 @@ Original bond deletion and exact rank monotonicity bound the surviving
 base components using the same executed selected union. These are bond
 components of the base, not native output good/bad component counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

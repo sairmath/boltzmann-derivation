@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.HistoryFreeContinuation
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.HistoryFreeContinuation
 
 /-!
 # The actual assembly after all its recorded events
@@ -15,6 +17,8 @@ The result does not assume target history equality, regular contacts,
 event injectivity or a topological reduction. It concerns the existing
 assembled path on its actual normalized particle labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeASupportedPointwiseGain
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeASupportedPointwiseGain
 
 /-!
 # The same Section 14 input receives the native 33A gain
@@ -11,6 +13,8 @@ Every-input fixed readback identifies its integral with the original input
 reassembled at the actual causal terminal boundary. This is a local native
 integral statement; it does not identify the complete ancestor measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # Lemma 12.6 as an operation tree with two sub-cases
@@ -15,6 +17,8 @@ already good for the restricted support, and is otherwise cut at the atom
 (Definition 9.4(3a)(i)) and the remainder is a `{2}` molecule (normal by
 Definition 9.4(1)).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
-import Boltzmann.Molecule.Cutting.ToyModelIIComplete
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+public import Boltzmann.Molecule.Cutting.ToyModelIIComplete
 
 /-!
 # Equation (11.9) with the literal goodness count
@@ -9,6 +11,8 @@ Their order and distinct carriers are unchanged. The lower support is read
 on the actual free-piece coordinates. All of the quantitative gain comes
 from the upper phase, so no additional lower goodness premise is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

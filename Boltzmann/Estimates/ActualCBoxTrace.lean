@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # One actual FIRST/LAST C step retains the pullback of CURRENT spatial boxes
@@ -23,6 +25,8 @@ or LAST local clock/cap unit bound applies to the SAME CGeometry.
 Only the exact local scalar is proved finite. The next native trace may be
 infinite; no child event equality or sharp whole-word estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

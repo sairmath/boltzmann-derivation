@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualClusterEnergyFrontier
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Estimates.FourThirdGaussianAbsorption
-import Mathlib.Analysis.MeanInequalitiesPow
+module
+
+public import Boltzmann.Estimates.ActualClusterEnergyFrontier
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Estimates.FourThirdGaussianAbsorption
+public import Mathlib.Analysis.MeanInequalitiesPow
 
 /-!
 # Actual cluster feedback energy, with explicit fourth-third constants
@@ -29,6 +31,8 @@ For an actual layer incidence the bottom sum is its ORIGINAL layer bottom
 sum, not newly created ends of a feedback-deleted molecule.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

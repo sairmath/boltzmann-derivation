@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
 
 /-!
 # Cutting-state transport to a union of whole components
@@ -7,6 +9,8 @@ Removing other whole components preserves the selected atoms' port forms.
 The proof examines each port and its actual cut-neighbor witness; no
 pointwise assertion is recovered from a total degree equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

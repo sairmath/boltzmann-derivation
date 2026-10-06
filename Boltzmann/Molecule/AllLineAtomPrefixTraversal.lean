@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
-import Boltzmann.Molecule.LineTraversalTransport
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+public import Boltzmann.Molecule.LineTraversalTransport
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Actual original walks in the all-line raw atom prefix
@@ -30,6 +32,8 @@ the original bottom end and exact retained edge fiber. No target end,
 line-path, layer, link, realization or complete well-formedness certificate
 is assumed here. No history oracle or prescribed dynamics is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

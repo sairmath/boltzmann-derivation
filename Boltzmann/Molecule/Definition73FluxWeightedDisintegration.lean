@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RadialIncomingDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73RadialIncomingDisintegration
 
 /-!
 # Definition 7.3: fixed-radius incoming disintegration with the printed flux
@@ -19,6 +21,8 @@ Measurable nonnegative observables may have infinite integrals. Arbitrary
 measurable real time windows retain their literal endpoints. This constructs
 no global associated Delta product, physical indicator or full Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

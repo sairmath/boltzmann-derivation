@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Statistical.ContactBoundary
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Statistical.ContactBoundary
 
 /-!
 # Arbitrary admissible initial-link values
@@ -11,6 +13,8 @@ configuration-volume AE equality, not singular associated-measure equality.
 Locked source: arXiv:2408.07818v3. See docs/INITIAL_FACTOR_CHOICE_C537.md
 for the exact premises, source mapping, frozen inventory and verification record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
 
 /-!
 # Section 15 tree, file 12: the core clauses (R5-core, A3-core)
@@ -20,6 +22,8 @@ pages 31–32) and the proof of Proposition 6.3 (printed page 178).
 
 Nonclaims: no Proposition 9.7 output is produced or assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

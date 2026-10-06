@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualOriginalPhysicalSource
-import Boltzmann.Estimates.Prop1218ActualRealizedEntry
+module
+
+public import Boltzmann.Estimates.Prop1218ActualOriginalPhysicalSource
+public import Boltzmann.Estimates.Prop1218ActualRealizedEntry
 
 /-!
 # Realized original entry for the same whole-equation source
@@ -11,6 +13,8 @@ original-D whole-equation handler. Original/target NoTwo and target regular
 contact are derived. Original-D identification with the realization, source
 geometry and the outstanding branch conditions remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

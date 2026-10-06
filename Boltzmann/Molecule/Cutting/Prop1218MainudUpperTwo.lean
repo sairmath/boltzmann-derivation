@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperDegree
 
 /-!
 # The genuine upper degree-two singleton in MAINUD
@@ -8,6 +10,8 @@ of a degree-two upper atom. Its removal leaves all lower degrees unchanged
 and cannot spoil lower properness. Its singleton has the actual Two shape,
 so it contributes neither Four nor 33 and needs no lower repair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

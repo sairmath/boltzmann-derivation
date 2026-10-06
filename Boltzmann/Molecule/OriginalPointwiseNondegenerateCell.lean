@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # The literal original pointwise nondegenerate event
@@ -19,6 +21,8 @@ bond. No initial links, cut order or other history are constructed or
 changed. This is one event/representation bridge, not an algorithmic
 selection, support-wide goodness, null-frontier or profile theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

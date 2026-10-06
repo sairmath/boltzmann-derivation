@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
-import Boltzmann.Estimates.Prop1217ActualFixedBondShapes
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
+public import Boltzmann.Estimates.Prop1217ActualFixedBondShapes
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # Later live geometry on one actual historical fixed spine
@@ -13,6 +15,8 @@ atom map. These are geometric conclusions, without a successful current
 shape or source-law premise. The later mask is needed for the erased-atom
 test distinguishing ThirtyThreeA and ThirtyThreeB.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualGainMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGainMeasurability
 
 /-!
 # A deterministic measurable choice from a finite scored family
@@ -8,6 +10,8 @@ family. Finiteness proves existence, comparisons of measurable scores
 prove cell measurability, and the selected score dominates every member.
 This supplies the selection mechanism for the fixed actual tally family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

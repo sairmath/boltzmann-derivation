@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRegularSourceCoupledPlacementBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRegularSourceCoupledPlacementBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
 
 /-!
 # Regular source endpoint on one equation-(5.39) orbit fiber
@@ -21,6 +23,8 @@ and the root factor `epsilon^(s(d-1))` occurs exactly once.  No placement
 constancy, signed-error, actual-error, upper-error, outer-class, or complete
 equation-(5.39) claim is made.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

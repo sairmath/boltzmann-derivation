@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularSplitCanonicalBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDeletedEdgeBridge
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularSplitCanonicalBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDeletedEdgeBridge
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Original allowed-prime pairs on the actual physical split
@@ -19,6 +21,8 @@ the separate Case-1 hypothesis belongs to the original forest. Arbitrary
 certified stored cluster reconstructions are retained. This module does not
 construct interaction contexts or a full equation-(5.29) boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

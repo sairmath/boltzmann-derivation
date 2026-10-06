@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
 
 /-!
 # Original hundredth powers pay the connection-containing half of 13.3
@@ -8,6 +10,8 @@ absorb the Reduction 2 upper full cost. The explicit lower threshold on
 cThree is only a sufficient size for the original dimension-dependent
 constant; no final output or gain inequality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

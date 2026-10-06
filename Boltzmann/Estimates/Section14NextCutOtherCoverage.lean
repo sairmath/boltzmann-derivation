@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14NextCutInheritedOther
+module
+
+public import Boltzmann.Estimates.Section14NextCutInheritedOther
 
 /-!
 # Actual coverage of the continued ALL-fixed Other coordinates
@@ -9,6 +11,8 @@ fixed owner: the inherited fixed BOTTOM survives and its literal true TOP
 decoder would pin that line. These are the two coverage facts required by
 the physical14.28/P6.1/Theorem1 scalar-one complementary-volume chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

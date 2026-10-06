@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
+module
+
+public import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
 
 /-!
 # The restricted, Gamma-indexed named covered Proposition 6.1 producer
@@ -44,6 +46,8 @@ The contextual piece-rates are not proved here, so neither head is produced
 outright. The published heads and every other module are unchanged; this
 module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

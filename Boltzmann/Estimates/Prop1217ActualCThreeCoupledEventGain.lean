@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNativeRestRealTest
-import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeRestRealTest
+public import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
 
 /-!
 # Genuine C Three event gain for complete coupled original/native tests
@@ -16,6 +18,8 @@ are external parameters of this estimate, not yet produced from physical
 strict-earlier terminal data. No canonical fixed-tail or global closure
 is inferred, and every other original component remains in the rest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

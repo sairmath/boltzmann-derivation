@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfacePositions
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfacePositions
 
 /-!
 # Proposition 14.4: the original zero-radius input product
@@ -7,6 +9,8 @@ The proved finite-tree diameter bound gives the zero-radius limit at every
 original bottom end. The original input product converges assuming only
 spatial continuity of its factors; all velocities are unchanged exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

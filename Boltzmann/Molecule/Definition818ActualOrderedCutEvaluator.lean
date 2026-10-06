@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualComponentRefinedCutTree
-import Boltzmann.Molecule.Definition818ActualComponentOrderedLeafIntegral
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentRefinedCutTree
+public import Boltzmann.Molecule.Definition818ActualComponentOrderedLeafIntegral
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
 
 /-!
 # Direct ordered evaluation of an actual cut tree
@@ -25,6 +27,8 @@ corollary remains all-C. There is no flattened independent product over
 all tree terminals, no interchange of dependent child operators, and no
 native singular/general C-O/physical-Q/Proposition 8.18 closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedCarrierGluing
 
 /-!
 # Exact atom-carrier gluing for Definition 5.14
@@ -15,6 +17,8 @@ component realizations.  These are the source carriers needed to glue an
 `AssociatedAtomEventCorrespondence`; no event-occurrence equivalence,
 reduction certificate, equation (5.59), or Proposition 5.16 is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

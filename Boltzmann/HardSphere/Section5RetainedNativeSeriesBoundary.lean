@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RetainedNativeContraction
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
-import Boltzmann.HardSphere.Section5ActualMarginalContraction
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Section5RetainedNativeContraction
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
+public import Boltzmann.HardSphere.Section5ActualMarginalContraction
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # Original inner native series has a genuine L1 boundary
@@ -11,6 +13,8 @@ Native complete-operator contraction gives the integrated norm series
 before any nonroot integration, for both signed regular and full error
 terms. No convergence of already integrated output rows is used backwards.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

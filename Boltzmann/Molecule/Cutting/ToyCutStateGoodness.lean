@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutReaderReline
-import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutReaderReline
+public import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
 
 /-!
 # Goodness at the actual current cut state
@@ -12,6 +14,8 @@ relining and nested-refinement theorems identify goodness on the entire image
 of that source support. This is a local equivalence, not a complete execution
 or a new goodness assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

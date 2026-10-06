@@ -1,7 +1,9 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Parameter measurability of the literal Bol norm under explicit local regularity
@@ -25,6 +27,8 @@ This is an optional representation/regularity bridge, not a universal
 source route: the initial spatial-gradient bound alone gives no velocity
 lower semicontinuity, so the premise need not hold even initially.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

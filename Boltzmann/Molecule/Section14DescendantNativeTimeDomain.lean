@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14DescendantSignedClocks
-import Boltzmann.Molecule.Section14DescendantLayers
+module
+
+public import Boltzmann.Molecule.Section14DescendantSignedClocks
+public import Boltzmann.Molecule.Section14DescendantLayers
 
 /-! # Proposition 14.4: actual independent child native integral time domain -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

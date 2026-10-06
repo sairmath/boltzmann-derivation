@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # The integral--series interchange boundary for equation (5.38)
@@ -20,6 +22,8 @@ This is a generic real-valued theorem on a sigma-finite measured space.  No
 claim is made here that the physical terms in equation (5.17), or the
 reindexed terms in equation (5.38), satisfy this boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

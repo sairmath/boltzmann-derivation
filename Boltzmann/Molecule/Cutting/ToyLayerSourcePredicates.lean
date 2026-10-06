@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLineCycle
-import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
 
 /-!
 # Definition 11.23 uses the original Definition 3.19 predicates
@@ -10,6 +12,8 @@ Both directions preserve the original crossing membership, atom set,
 particle lines and actual component witnesses. No line-route or upper-atom
 coverage hypothesis is added. This does not prove a cross-bond count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

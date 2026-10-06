@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Line-coherent normal forms for certified O-deletion
@@ -28,6 +30,8 @@ but it does not manufacture the still-missing local port/line/layer/link
 diamond for O-surgery and does not assert deletion existence for an arbitrary
 molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 
 /-!
 # Upper two-connection exclusion on the actual retained molecule
@@ -9,6 +11,8 @@ bottom ports decode to distinct original bottom ports, hence distinct lines
 at the same atom. Live lower witnesses therefore reflect to the original
 current-state two-connection predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

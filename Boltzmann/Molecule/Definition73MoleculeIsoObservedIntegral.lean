@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralAE
+module
+
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralAE
 
 /-!
 # Observed regular literal integrals under actual carrier isomorphism
@@ -12,6 +14,8 @@ measure. Real equality retains source product L1 and derives target L1 first.
 No physical-indicator correspondence, fixed-end cutting, unrestricted Delta
 or full Proposition 7.5 is asserted. See docs/OBSERVED_LITERAL_INPUT_C538.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

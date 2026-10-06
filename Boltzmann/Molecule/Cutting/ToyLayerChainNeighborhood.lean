@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainInput
-import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainInput
+public import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 
 /-!
 # An open-cell splitting of the chain's literal equation-(7.8) input
@@ -15,6 +17,8 @@ The geometric cell is open; its intersection with the support of a merely
 measurable density need not be open. No positive collision-measure mass,
 regular collision state, or goodness of the complementary branch is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

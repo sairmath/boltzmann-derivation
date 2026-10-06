@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualFixedFullRegionComponents
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
+module
+
+public import Boltzmann.Estimates.Prop1215ActualFixedFullRegionComponents
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
 
 /-!
 # Exact current free-decision counts under actual materialization
@@ -9,6 +11,8 @@ region does not have cardinality one. Literal component equivalences and
 boundary-bond bijections preserve this count in full fixed regions and
 in convex free selections. No G equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

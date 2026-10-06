@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorUDGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLowerAlternative
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorUDGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLowerAlternative
 
 /-!
 # Original UD connections survive the same actual cleanup
@@ -10,6 +12,8 @@ The cleanup's actual lower-component alternative makes every surviving UD
 connection good in the current state. Thus the original good-UD source
 count cannot decrease; no equality of old and post-cut paths is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

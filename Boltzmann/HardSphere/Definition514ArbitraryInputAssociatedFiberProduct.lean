@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ArbitraryInputFlowFiberReindex
-import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ArbitraryInputFlowFiberReindex
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
 
 /-!
 # One exact signed component-fiber sum for arbitrary ambient inputs
@@ -23,6 +25,8 @@ of the arbitrary input, extra indicator-factorization premise, ordered
 operator-composition equality, Penrose identity, or Proposition 5.16 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKHardSphereReflection
+module
+
+public import Boltzmann.HardSphere.BFKHardSphereReflection
 
 /-!
 # Why zero-deflection contact tags cannot be counted as BFK collisions
@@ -15,6 +17,8 @@ essential; it does not refute the proved bound on actual reflections.
 With two particles there is only one distinct unordered pair, so no
 simultaneous distinct-pair event is hidden in the construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

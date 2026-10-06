@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCounts
 
 /-!
 # Actual native classification for both Option 1 directions
@@ -13,6 +15,8 @@ the other component positions are Good or Normal on any chosen support.
 This is the explicit full/native-connected/NoTwo branch, not the whole
 of Proposition 15.10 or a finite partition of all source data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

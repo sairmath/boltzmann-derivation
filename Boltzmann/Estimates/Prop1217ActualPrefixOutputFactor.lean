@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalFactor
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalFactor
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
 
 /-!
 # Original link factors through the same actual O-prefix and cut output
@@ -12,6 +14,8 @@ therefore the factor of its SAME pre-deletion raw Link identity, with the
 same explicit original boundary choice. There is no new physical source
 or assumption that every crossing link belongs to a standalone output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

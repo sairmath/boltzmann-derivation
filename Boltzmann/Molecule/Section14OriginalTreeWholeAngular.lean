@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularFubini
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularFubini
 
 /-!
 # Section 14: the whole finite original-tree angular source identity
@@ -8,6 +10,8 @@ successor equation. The angular law is the ordinary finite product of
 native time/full-sphere/velocity measures; the deterministic reconstruction
 retains the complete original top, history, signed clocks and all fluxes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

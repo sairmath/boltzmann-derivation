@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
 
 /-!
 # Sigma-finiteness of the actual regular joint associated measure
@@ -18,6 +20,8 @@ This does not replace the singular state measure by all-state Lebesgue
 volume, identify the full paper Delta distribution, impose a time window,
 or construct an arbitrary fixed-end associated integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
-import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
+module
+
+public import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
+public import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
 
 /-!
 # Actual whole33A gain with the original sharp input's ambient norm
@@ -22,6 +24,8 @@ This proves the continuous-compact sharp-input subclass, not arbitrary
 measurable representatives, other physical indicators, noncompact inputs,
 physical Delta, every fixed fiber, or full P9.3/P9.7/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

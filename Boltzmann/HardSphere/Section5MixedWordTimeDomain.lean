@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MixedWordRegularState
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordRegularState
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
 
 /-!
 # Original absolute time domain of the constructed mixed word
@@ -9,6 +11,8 @@ window. Adding the SAME original clock origin gives the paper's whole real
 domain, and the original physical-word parent relation respects that order.
 No substitute layer convention or additional time-order assumption is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

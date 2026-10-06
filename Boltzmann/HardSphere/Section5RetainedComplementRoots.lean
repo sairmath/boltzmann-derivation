@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedComplementCBase
+module
+
+public import Boltzmann.HardSphere.Section5RetainedComplementCBase
 
 /-!
 # The complementary C-base adds no external Penrose roots
@@ -7,6 +9,8 @@ Every label in [s] already occurs in the retained C-region. Exact
 complementary physical labels therefore put every ambient external root
 in the left summand of the newly constructed full C-base.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

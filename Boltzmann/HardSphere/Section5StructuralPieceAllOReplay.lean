@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5StructuralPieceAllOParent
-import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.LayerCutRawAtomOnLine
+module
+
+public import Boltzmann.HardSphere.Section5StructuralPieceAllOParent
+public import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.LayerCutRawAtomOnLine
 
 /-!
 # Actual selected AllO flow of each structural source piece
@@ -13,6 +15,8 @@ genuine whole and piece deletion sequences. The proved original C-parent
 correspondence supplies the causal order; actual line incidence supplies
 the physical particle pairs. No full molecular isomorphism is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

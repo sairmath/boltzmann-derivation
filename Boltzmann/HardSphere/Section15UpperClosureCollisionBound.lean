@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15MolecularCollisionBound
-import Boltzmann.Molecule.Section15ClosureOrderConvex
-import Boltzmann.Molecule.Section15UpperClosureBoundary
+module
+
+public import Boltzmann.HardSphere.Section15MolecularCollisionBound
+public import Boltzmann.Molecule.Section15ClosureOrderConvex
+public import Boltzmann.Molecule.Section15UpperClosureBoundary
 
 /-!
 # Section 15: the actual upper closure satisfies the collision-bound input
@@ -18,6 +20,8 @@ The independent pointwise subsystem BFK input and same-trajectory E
 certificate remain explicit. No source-support realization or AE-to-pointwise
 specialization is inferred from the graph argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

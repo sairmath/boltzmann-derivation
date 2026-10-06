@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
-import Boltzmann.Molecule.LayerCutAtomComponents
+module
+
+public import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
+public import Boltzmann.Molecule.LayerCutAtomComponents
 
 /-!
 # Actual temporal-layer projected clock product
@@ -25,6 +27,8 @@ its retained empty particle lines. No forest, recollision, source-kernel,
 clock-volume estimate, or general Proposition9.8 closure is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

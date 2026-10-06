@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
-import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
-import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
+module
+
+public import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
+public import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
+public import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
 
 /-!
 # Original ALprime failures produce qualified extra contacts
@@ -16,6 +18,8 @@ old clock. Original maximal pieces then supply the original two edges,
 their cells, strict upper endpoints and strict incoming radius condition.
 No old interaction, truncation guard or trajectory matching is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

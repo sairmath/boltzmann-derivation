@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialWeightedGain
-import Boltzmann.Estimates.IntervalWeightedMass
-import Boltzmann.Estimates.IntervalDuhamelAE
+module
+
+public import Boltzmann.Estimates.SpatialWeightedGain
+public import Boltzmann.Estimates.IntervalWeightedMass
+public import Boltzmann.Estimates.IntervalDuhamelAE
 
 /-!
 # Actual spatially weighted Volterra estimate
@@ -16,6 +18,8 @@ Source context: locked arXiv:2408.07818v3, complete pages 5--7 and 188--189,
 including the actual collision normalization and Duhamel formula (A.6).
 This is an implementation localization dependency, not the full (A.5).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

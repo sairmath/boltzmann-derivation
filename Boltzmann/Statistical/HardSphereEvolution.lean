@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalFlow
-import Boltzmann.Statistical.Correlation
+module
+
+public import Boltzmann.HardSphere.OriginalFlow
+public import Boltzmann.Statistical.Correlation
 
 /-!
 # Statistical evolution under the original hard-sphere flow
@@ -14,6 +16,8 @@ exceptional set `Z`.
 The coefficient `1/N!` remains outside the density.  It enters only through
 `originalRegularSectorMeasure` and the existing ambient `sectorMeasure`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

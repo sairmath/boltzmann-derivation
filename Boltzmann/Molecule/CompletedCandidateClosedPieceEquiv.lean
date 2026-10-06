@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ClosedHistoryMaximalPieceEquiv
-import Boltzmann.Molecule.CompletedCandidateTerminalPieces
+module
+
+public import Boltzmann.Molecule.ClosedHistoryMaximalPieceEquiv
+public import Boltzmann.Molecule.CompletedCandidateTerminalPieces
 
 /-!
 # All genuine candidate segments correspond to original observed pieces
@@ -16,6 +18,8 @@ are preserved. Original terminal outgoing pieces touching only in closure
 are not inserted into an incoming-history candidate. No original molecular
 atom/edge identity, source-piece restriction or geometric gate is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PrintedLocalChangeVariables
-import Boltzmann.Molecule.Definition73PrintedResidualDirac
-import Mathlib.MeasureTheory.Group.MeasurableEquiv
+module
+
+public import Boltzmann.Molecule.Definition73PrintedLocalChangeVariables
+public import Boltzmann.Molecule.Definition73PrintedResidualDirac
+public import Mathlib.MeasureTheory.Group.MeasurableEquiv
 
 /-!
 # Original full local change of variables in literal residual coordinates
@@ -18,6 +20,8 @@ and empty strata remain. Radial flux, rather than printed flux off contact,
 weights the one original clock. No global causal source law is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Choosing a later anchor in the surviving source region
@@ -14,6 +16,8 @@ The current partition is restricted by original atom identities. No new
 canonical state, upper degree bound, detached molecule, or selected output
 certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

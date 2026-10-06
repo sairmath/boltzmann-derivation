@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SubleadingInputGain
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+module
+
+public import Boltzmann.Estimates.Section14SubleadingInputGain
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
 
 /-!
 # The original input gain on the actual regularized Section 14 source
@@ -10,6 +12,8 @@ factors and all original bottom/top energy sums remain exactly the original
 ones, read by literal recovery; no Gaussian is assigned to extra split ends.
 This is the actual input to the subsequent localization and cutting bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

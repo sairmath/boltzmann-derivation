@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainRunGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
-import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainRunGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
 
 /-!
 # Good actual Model I plus outputs and the original quantitative bound
@@ -13,6 +15,8 @@ bound keeps the original coefficient and induced component penalty. Positive
 rho is explicit, delta remains the original model parameter, and all conclusions
 use the same chosen complete run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

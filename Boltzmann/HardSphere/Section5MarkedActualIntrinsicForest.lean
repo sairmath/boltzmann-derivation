@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualTerminal
-import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualTerminal
+public import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
 
 /-!
 # The actual marked forest is read from the same component's own O atoms
@@ -9,6 +11,8 @@ The independently constructed physical forest is identified with the actual
 marked component's own complete-deletion pairs. This is the intrinsic
 AL-prime identification required by the original local marked operator.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

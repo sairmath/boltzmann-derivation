@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OriginalTreeRetainedAngular
-import Boltzmann.Estimates.Section14OriginalTreeNormalization
-import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeRetainedAngular
+public import Boltzmann.Estimates.Section14OriginalTreeNormalization
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
 
 /-!
 # Section 14: normalized retained angular formula with the original whole D
@@ -10,6 +12,8 @@ surface factors. An arbitrary measurable ORIGINAL joint clock domain is
 then read literally through the signed angular clock map. There is no
 replacement by independent time intervals or source normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

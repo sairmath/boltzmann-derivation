@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainder
-import Boltzmann.Molecule.Cutting.ToyCutUpActual
-import Boltzmann.Molecule.Cutting.Section15ResidualSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainder
+public import Boltzmann.Molecule.Cutting.ToyCutUpActual
+public import Boltzmann.Molecule.Cutting.Section15ResidualSweep
 
 /-!
 # Literal actual execution after a primitive strongly degenerate first cut
@@ -13,6 +15,8 @@ assumed: the fixed first cut has none. The first FREE pair can retain
 original empty ends, and is deliberately not covered by the later-output
 native-component assertion below. Fullness and NoTwo remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

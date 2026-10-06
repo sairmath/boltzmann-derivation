@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TwistWholeRawComposition
-import Boltzmann.Molecule.Section14InputTwist
+module
+
+public import Boltzmann.Molecule.Section14TwistWholeRawComposition
+public import Boltzmann.Molecule.Section14InputTwist
 
 /-!
 # The actual (14.1) input cancels on the whole finite raw composition
@@ -15,6 +17,8 @@ supply its identification with the physical fixed-root integral, the
 pointwise conditional root law, or the original quotient-class summation.
 No convergence of an outer initial-volume integral is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

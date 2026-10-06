@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCPhaseSplit
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+module
+
+public import Boltzmann.Molecule.ActualNormalCPhaseSplit
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
 
 /-!
 # Actual last-C transition after the complete free-prefix source
@@ -22,6 +24,8 @@ have to be identified before recognizing the retained-bottom local source.
 No source/cut alignment or fixed-reader equation is assumed here. The
 already proved local C source/angular laws are not redeveloped.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

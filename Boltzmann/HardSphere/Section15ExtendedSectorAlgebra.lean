@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15SectorTransport
+module
+
+public import Boltzmann.HardSphere.Section15SectorTransport
 
 /-!
 # Genuine E sector transport respects AE densities and is AE linear
@@ -10,6 +12,8 @@ AE absolute convergence of the literal E fibers. No old Definition-4.3
 context, total realization, integral-law premise or pointwise upgrade of
 an AE identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
-import Boltzmann.Molecule.ActualSplitDeletionForest
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
+public import Boltzmann.Molecule.ActualSplitDeletionForest
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # Literal bond identities of the actual marked-union free cut
@@ -15,6 +17,8 @@ graphs.  Circuit rank and cyclic components can then be transported without
 discarding parallel bonds.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

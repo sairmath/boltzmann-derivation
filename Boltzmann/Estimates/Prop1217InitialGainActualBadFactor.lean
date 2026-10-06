@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
-import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
+public import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
 
 /-!
 # Original actual factor with its unabsorbed bad-33A loss
@@ -12,6 +14,8 @@ No bad-count bound or all-good convention is assumed. Removing the final
 explicit loss still requires the real nonprimitive refinement and original
 primitive strongly-degenerate exception budget; those are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

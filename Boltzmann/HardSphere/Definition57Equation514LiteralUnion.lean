@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57OneLayerDisjointUnionRealization
+module
+
+public import Boltzmann.HardSphere.Definition57OneLayerDisjointUnionRealization
 
 /-!
 # Equation (5.14) at the literal coproduct, and the grouping law of (5.59)
@@ -43,6 +45,8 @@ family itself, proves (5.12), (5.13) or (5.15), converts the operator identity
 into a pointwise product of component factors, or proves (5.58), (5.60) or
 Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalCSourceReadback
+module
+
+public import Boltzmann.Molecule.ActualNormalCSourceReadback
 
 /-!
 # Literal first-site tail coordinates for the actual normal-C free child
@@ -14,6 +16,8 @@ consumer for the top-fixed C orientation of (9.65)--(9.66). No source law,
 history reconstruction, angular identity or generic reversal framework is
 claimed. Physical clocks and all actual empty components are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

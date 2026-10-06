@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Paying the actual sparse classifier and its free continuation
@@ -16,6 +18,8 @@ record.  The atom-empty source has a genuine one-case classifier.  This
 pays one sparse/free/profile stage, not an entire operation word, an E
 pre-split, a gain lower bound, or an analytic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

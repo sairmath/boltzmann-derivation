@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualExactClusterRankSum
-import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
-import Boltzmann.Molecule.ActualSkeletonRawRankBound
-import Boltzmann.Molecule.LayerCutClusterRecollision
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Molecule.ActualExactClusterRankSum
+public import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
+public import Boltzmann.Molecule.ActualSkeletonRawRankBound
+public import Boltzmann.Molecule.LayerCutClusterRecollision
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # The actual original layer and Definition7.1 deletion budget
@@ -23,6 +25,8 @@ The last consumer applies to the deletion sets actually constructed in
 C1729/C1736; it retains their exact proved cluster-sum premise.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

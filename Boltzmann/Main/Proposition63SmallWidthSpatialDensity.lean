@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
-import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
+module
+
+public import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
+public import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
 
 /-!
 # The spatial density supply of the Proposition 6.3 context head
@@ -35,6 +37,8 @@ gives the spatial density bound with the constant
 No bound on the whole-class PLUS masses or on the residual masses is proved
 here, so (6.5) is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

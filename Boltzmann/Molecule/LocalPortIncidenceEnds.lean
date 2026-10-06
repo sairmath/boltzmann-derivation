@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineEquivOfLocalPortIncidence
+module
+
+public import Boltzmann.Molecule.LineEquivOfLocalPortIncidence
 
 /-!
 # Original line-end recovery from the local incidence decoder
@@ -9,6 +11,8 @@ equivalence and original unique-end certificates then identify the precise
 original bottom and top edges of every recovered line. This includes empty
 lines, whose same original edge is both ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

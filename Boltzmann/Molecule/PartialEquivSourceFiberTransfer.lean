@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
-import Mathlib.Topology.Algebra.InfiniteSum.Basic
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
+public import Mathlib.Topology.Algebra.InfiniteSum.Basic
+public import Mathlib.Topology.Algebra.Ring.Real
 
 /-!
 # Exact source-fiber transfer for a genuine partial equivalence
@@ -17,6 +19,8 @@ partial inverse. No global injectivity of the totalized map, finite or
 summable combined flow fiber, measurable partition, or integral law is
 assumed or inferred here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

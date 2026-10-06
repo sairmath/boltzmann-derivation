@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutTaggedOccurrences
-import Boltzmann.HardSphere.Equation588AtomFreeRunBoundary
-import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
+module
+
+public import Boltzmann.HardSphere.LayerCutTaggedOccurrences
+public import Boltzmann.HardSphere.Equation588AtomFreeRunBoundary
+public import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
 
 /-!
 # Actual empty cut occurrences and original layer atom incidence
@@ -16,6 +18,8 @@ and the empty-run compression preceding (5.88), pages 57--58. This is the
 exact emptiness boundary needed to recover original compression edges;
 no shared-edge identity, edge equivalence or reassembly is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

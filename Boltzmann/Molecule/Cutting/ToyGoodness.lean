@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The uniform goodness assumption used by the toy algorithms
@@ -15,6 +17,8 @@ quantifying over the support restriction. Restricting the support preserves
 goodness with the same witnesses. Counting good outputs below is justified
 at each individual entry, before taking a list count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingIntervalTransition
-import Boltzmann.HardSphere.AlexanderSmoothPartialTransition
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingIntervalTransition
+public import Boltzmann.HardSphere.AlexanderSmoothPartialTransition
 
 /-!
 # Actual open transitions near every local original observation time
@@ -17,6 +19,8 @@ It is the local block used by finite real-time subdivision of a compact
 interval. No global original extension or quotient-orbit continuity is
 needed for that pure time-cover argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

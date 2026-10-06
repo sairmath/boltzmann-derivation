@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
 
 /-!
 # Refined co-spine blocks with `{33B}` blocks, III: one extended node per block
@@ -31,6 +33,8 @@ The `{33B}` node needs the target's `NoTwoOvSegments` (a `{33B}` pair with two
 parallel bonds has no two-sided leaf geometry). No analytic statement is made
 in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

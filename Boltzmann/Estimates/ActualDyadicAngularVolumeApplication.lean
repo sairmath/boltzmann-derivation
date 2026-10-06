@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualDyadicAngularVolume
-import Boltzmann.Estimates.ActualDyadicAngularSupremum
+module
+
+public import Boltzmann.Estimates.ActualDyadicAngularVolume
+public import Boltzmann.Estimates.ActualDyadicAngularSupremum
 
 /-!
 # Applying the actual dyadic velocity and projected-clock volumes
@@ -18,6 +20,8 @@ No dyadic polynomial absorption or end-count shortcut is used.
 This is the actual singleton-O volume application before (9.77), not
 P9.9/P8.18/P6.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

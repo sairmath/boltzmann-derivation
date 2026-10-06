@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 
 /-!
 # Integrable spatial mass-localization weights
@@ -19,6 +21,8 @@ and obeys an exact exponential translation bound for every a >= 0.
 The latter follows from the triangle/product inequality and log(1+t) <= t;
 there is no assumed translation estimate, decay coefficient, or mass bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

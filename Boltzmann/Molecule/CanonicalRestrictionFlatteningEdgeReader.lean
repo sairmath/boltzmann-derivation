@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
+module
+
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
 
 /-!
 # Literal edge and bottom-end readers for the existing flattening isomorphism
@@ -14,6 +16,8 @@ These are carrier statements for arbitrary complete-component selections,
 including empty selections and atom-free lines. They introduce no label,
 deletion-coherence, or dynamics premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

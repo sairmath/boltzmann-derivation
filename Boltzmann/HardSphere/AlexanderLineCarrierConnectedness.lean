@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Connectedness of finite actual piece-closure covers
@@ -17,6 +19,8 @@ closure gluing. It is only a topological helper: the physical collision and
 noncollision laws must still discharge that gluing premise. In particular,
 local closed-window admissibility alone is not asserted to suffice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

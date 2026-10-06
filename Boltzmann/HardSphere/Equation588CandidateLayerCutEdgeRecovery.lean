@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEmptyEdges
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEmptyEdges
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Complete edge-carrier recovery at one selected candidate layer
@@ -17,6 +19,8 @@ fixed/free status: a consumed fixed end is an independent unresolved issue
 for the ordinary cut rule. No full cut isomorphism or source quotient
 descent is inferred from these carrier and ownership results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

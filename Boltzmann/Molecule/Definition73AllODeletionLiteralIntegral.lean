@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
-import Boltzmann.Molecule.Definition73ODeletionFullRegularDomination
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+public import Boltzmann.Molecule.Definition73ODeletionFullRegularDomination
 
 /-!
 # Actual all-O literal-input event, L1 and lower-integral comparison
@@ -17,6 +19,8 @@ regularity follow from source data; target choices are not aligned by fiat.
 This remains the regular-only all-bottom theory, not unrestricted Delta,
 arbitrary fixed-end operators, physical acceptance or full Proposition 8.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

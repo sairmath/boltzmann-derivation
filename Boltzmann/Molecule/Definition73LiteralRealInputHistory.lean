@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original literal real-time input in exact history coordinates
@@ -26,6 +28,8 @@ No positivity of epsilon, physical realization, plus-sign compatibility,
 new input function, integral identity, prefactor or endpoint replacement
 is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

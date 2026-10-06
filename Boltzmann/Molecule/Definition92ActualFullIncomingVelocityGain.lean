@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original full-source incoming relative-velocity gain
@@ -22,6 +24,8 @@ then gives genuine unscaled-source integrability before the signed bound.
 This is a finite original-source bound, not a logarithmic coefficient-one
 estimate, unrestricted Delta, or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

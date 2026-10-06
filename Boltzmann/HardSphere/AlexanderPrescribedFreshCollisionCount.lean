@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
-import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
+module
+
+public import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
+public import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
 
 /-!
 # Appending one fresh atom to a genuinely represented collision prefix
@@ -20,6 +22,8 @@ topological reduction, select a governing atom, or assert any transition
 law for an oracle-selected history view. All old reduction and induced
 submolecule hypotheses remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

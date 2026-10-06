@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalIteration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalIteration
 
 /-!
 # Initial full-upper budget for the same actual Stage 4 execution
@@ -8,6 +10,8 @@ A UD-boundary operation removes one such identity; an isolated operation
 creates none, even when its removed atoms are not full. The resulting
 potential uses exactly the full-component number in the original Reduction 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

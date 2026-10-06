@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ReplayedFirstPairGood
-import Boltzmann.Molecule.Section14UniqueThreeFirstPair
+module
+
+public import Boltzmann.Molecule.Section14ReplayedFirstPairGood
+public import Boltzmann.Molecule.Section14UniqueThreeFirstPair
 
 /-!
 # A complete one-three native block produces original replay goodness
@@ -9,6 +11,8 @@ unique initial degree-three atom is already removed, so every atom of
 the pair had degree four at the block's start. The original replay
 therefore has both fixed-end creators and both good subcases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

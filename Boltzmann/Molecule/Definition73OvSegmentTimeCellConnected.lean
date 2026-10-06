@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OvSegmentTimeCells
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCells
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # Order-connected cells of the original maximal ov-segments
@@ -25,6 +27,8 @@ are negative. No nonemptiness, horizon intersection, phase equality,
 regular-contact, time-injectivity, trajectory-piece or maximal-piece
 premise is supplied. This is not an associated reduction or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

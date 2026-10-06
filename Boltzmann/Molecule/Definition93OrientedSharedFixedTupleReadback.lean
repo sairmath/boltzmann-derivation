@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
 
 /-!
 # Literal shared fixed tuple for the oriented two-atom cut
@@ -22,6 +24,8 @@ all-C, fullness, or absence-of-empty-edges premise is used.
 
 Strict verification and exact source transport are recorded in the source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

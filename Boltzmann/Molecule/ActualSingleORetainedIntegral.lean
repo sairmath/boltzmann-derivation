@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSingleOInputReadback
-import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualSingleOInputReadback
+public import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # The genuine signed single-O retained input integral
@@ -15,6 +17,8 @@ and the bound by the two absolute input factors. Only then is signed
 composition-product integration used. The original O sign belongs to the
 physical consumer and is not inserted into this nonnegative kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

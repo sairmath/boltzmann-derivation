@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
-import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
-import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
+public import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
+public import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
 
 /-!
 # Faithfulness of the complete corrected source
@@ -12,6 +14,8 @@ retained explicitly: its ordinary pairs then determine the corrected forest,
 including all isolated vertices. This reader is consumed by decorated whole
 source recovery, which must supply that full initial support identity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

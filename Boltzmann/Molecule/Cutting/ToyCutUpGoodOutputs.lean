@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpGoodness
-import Boltzmann.Molecule.Cutting.ToyCutUpShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutUpShapes
 
 /-!
 # Good actual UP outputs with the original exact counter
@@ -10,6 +12,8 @@ uniform goodness is applied to each legal cut before counting. Every actual
 output uses the literal composed reader image of the one original support.
 No new run, cut executor, or output-goodness assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

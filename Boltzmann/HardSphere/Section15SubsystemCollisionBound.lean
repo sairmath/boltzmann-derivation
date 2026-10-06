@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15ActualCollisionHistory
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.Molecule.Section15CollisionBounds
+module
+
+public import Boltzmann.HardSphere.Section15ActualCollisionHistory
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.Molecule.Section15CollisionBounds
 
 /-!
 # The original G bound for an actual isolated collision history
@@ -23,6 +25,8 @@ The final bound is a history theorem, not a declaration that the molecular
 Proposition 15.2 is closed: the molecular bottom-edge injection and the
 appropriate actual E-history realization remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

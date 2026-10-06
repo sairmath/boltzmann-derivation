@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # Original selected-line count and actual Y geometry
@@ -9,6 +11,8 @@ set discharge the Remark 10.5 input to the original S3 count. The actual Y
 also supplies middle-component closure, unique selected-line incidence and
 capture of S3. All sets and rhoThird are those of the original selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

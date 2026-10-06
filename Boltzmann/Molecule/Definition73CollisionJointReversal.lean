@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionJointSurfaceReversal
-import Boltzmann.Molecule.Definition73RegularContactPositionSurface
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointSurfaceReversal
+public import Boltzmann.Molecule.Definition73RegularContactPositionSurface
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # Exact joint reversal of the genuine regular C contact law
@@ -24,6 +26,8 @@ The positive dimension and radius are the unchanged hypotheses of the
 existing surface disintegration. No O reversal, arbitrary-fixed-end global
 operator, unrestricted Delta product, or Proposition 8.14 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

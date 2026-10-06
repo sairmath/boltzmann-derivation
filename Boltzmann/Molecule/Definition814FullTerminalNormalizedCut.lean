@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
-import Boltzmann.Molecule.Definition73FullRetainedTopSource
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
+public import Boltzmann.Molecule.Definition73FullRetainedTopSource
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Existing full-source normalized functional and its actual terminal cut
@@ -18,6 +20,8 @@ bottom phase, real clock, zero fiber or epsilon exponent is discarded.
 This is a regular-only terminal all-C identity, not unrestricted Delta or
 general Proposition 8.14, and it does not assume the desired source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

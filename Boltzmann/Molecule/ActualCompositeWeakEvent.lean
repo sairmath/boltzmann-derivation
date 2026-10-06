@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # The original one-contact composite weak event
@@ -16,6 +18,8 @@ The later gain is C-only. For an O atom the printed serial exclusions
 would be necessary; no O gain is asserted by these event definitions.
 No source, support, integrability or boundary-nullity premise is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Produce canonical actual singleton-component shapes
@@ -11,6 +13,8 @@ components, especially isolated empty edges, stay in the original data;
 no no-empty condition or all-C assumption is used. The canonical native
 shape is exactly the input required by the actual component analytic APIs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
-import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
+public import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
 
 /-!
 # The endpoint regularity needed for genuine time reversal
@@ -11,6 +13,8 @@ the proved actual contact-free gaps, not an assumed reversal certificate.
 Particlewise free flight is retained even when a different particle pair
 collides at the same time; no global no-simultaneity premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

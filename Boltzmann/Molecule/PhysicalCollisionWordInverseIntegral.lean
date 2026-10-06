@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Integral.IntegrableOn
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Physical inverse-word volume and exact inverse-indicator integrals
@@ -20,6 +22,8 @@ These identities supply analytic control of individual physical branches,
 not a disjoint selected-flow partition, source-rule compatibility, or a
 global associated or raw PAPER L1 transport law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

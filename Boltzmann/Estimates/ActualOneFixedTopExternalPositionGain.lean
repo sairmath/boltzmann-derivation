@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
-import Boltzmann.Estimates.LinearVelocitySliceCoefficients
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
+public import Boltzmann.Estimates.LinearVelocitySliceCoefficients
 
 /-!
 # Original second-top position tubes on the actual retained-top source
@@ -34,6 +36,8 @@ input L1, finite-source or ambient-AE trace is assumed. This is the single
 top1 near-position branch for BOTH C/O, not all legal pairs, near/far
 assembly, an own-norm/logarithmic corollary, or full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

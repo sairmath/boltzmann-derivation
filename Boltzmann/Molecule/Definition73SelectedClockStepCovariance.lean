@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
 
 /-!
 # Finite restored-clock covariance of the actual and reduced next steps
@@ -22,6 +24,8 @@ There is no independence, contact support, kind, positive-radius, positive-
 dimension, unit-mass or compatibility premise. This is finite one-step
 covariance, not a selected clock-block law or a cut composition identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

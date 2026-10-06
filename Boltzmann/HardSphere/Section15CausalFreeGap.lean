@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalCollisionCaps
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
+module
+
+public import Boltzmann.HardSphere.Section15CausalCollisionCaps
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
 
 /-!
 # Enabled physical pairs have no unlisted contact in an actual causal gap
@@ -26,6 +28,8 @@ inferred from bare admissibility or specialized from an AE theorem.
 No global realization, old layered oracle or physical error identity is
 assumed or constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

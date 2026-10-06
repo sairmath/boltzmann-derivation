@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 
 /-!
 # The fixed polylogarithmic form of the Proposition-5.18 initial cap
@@ -31,6 +33,8 @@ Definition 1.6, construct a compatible parameter block, prove a finite set has
 cardinality at most `A_0`, prove Proposition 5.18, or prove or silently repair
 the inequality printed as equation (5.81).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

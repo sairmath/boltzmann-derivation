@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+module
+
+public import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
 
 /-!
 # The equation-(5.37) subset normalization as a Definition-5.7(2c) relabeling
@@ -29,6 +31,8 @@ at the relevant Penrose realization, the placement and discarded-complement
 fiber correspondences, and the measure-preserving coordinate change.  None of
 those is supplied here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

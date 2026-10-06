@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
-import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
 
 /-!
 # Joined-pair docking for the permuted coherence boundary
@@ -23,6 +25,8 @@ the source interaction event at the pulled-back configuration transports
 to the target event by composing the inverse relabel transport of the
 interaction context with its isomorphism transport.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

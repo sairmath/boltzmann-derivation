@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalBolUncoveredPositiveMass
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Estimates.OriginalBolUncoveredPositiveMass
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Historical unit-radius example: a real-valued positive-mass function invisible to the original Bol norm
@@ -24,6 +26,8 @@ This is a counterexample to mass detection by the printed Euclidean-ball
 norm in dimensions at least five. It is not asserted to satisfy all other
 source hypotheses, and no refutation of Theorem 1 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualWeakVelocityUnionGain
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Estimates.ActualWeakVelocityUnionGain
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # Actual gain for the original pointwise weak-velocity event
@@ -20,6 +22,8 @@ maximum of the three real logarithmic exponents remain those of C1453.
 No component geometry, algorithmic choice, uniform close pair, ambient
 essential-norm trace, profile convergence or full-paper claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

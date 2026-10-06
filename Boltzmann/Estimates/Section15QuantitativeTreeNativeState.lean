@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Section 15 trees: native cut outputs are piece states of their source
@@ -39,6 +41,8 @@ on the ports of one edge (`cMolecule_piecePortForm`).
 Nonclaims: no legacy component, word, classification or count is touched
 here; nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

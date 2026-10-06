@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeOwner
-import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
-import Boltzmann.HardSphere.Equation588OrderedAdjacentSourceTraversalSplice
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeOwner
+public import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentSourceTraversalSplice
 
 /-!
 # Equation (5.88): attached nonempty source segments and ordered raw fold
@@ -22,6 +24,8 @@ owner-fiber inclusion for the chosen individual segments, but does not prove
 nodup or exact raw edge-fiber coverage for the complete fold,
 `LinePathWellFormed`, layer or molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

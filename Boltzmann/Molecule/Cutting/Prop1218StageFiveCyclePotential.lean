@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveOldMarksSurvival
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarkedComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveOldMarksSurvival
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarkedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
 
 /-!
 # The actual upper cycle marked and potential estimates
@@ -12,6 +14,8 @@ boundary atoms, all of actual degree three. The old quotient cover and the
 proved insertion bound give (13.11). Combining it with the exact ordinary
 component balance cancels the boundary count and gives the potential bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

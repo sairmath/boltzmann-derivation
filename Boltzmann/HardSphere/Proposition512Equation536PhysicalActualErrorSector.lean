@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
 
 /-!
 # Strict physical source coherence for a local actual-error sector
@@ -18,6 +20,8 @@ composition.  In particular, the `O1` estimate is still an explicit
 boundary; it is not derived in this file.  No independent pair-operator
 family, retained operator, or substitute complement fiber is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

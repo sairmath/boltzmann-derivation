@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SelectedClockStepCovariance
-import Boltzmann.Molecule.Definition73OverlapClockKernel
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockStepCovariance
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Tonelli for an old selected-clock block and the actual next source step
@@ -23,6 +25,8 @@ dimension hypothesis occurs. The old block may have zero or infinite mass;
 its explicit s-finiteness justifies Tonelli. This local successor identity
 does not itself identify a finite clock-block source or cut composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

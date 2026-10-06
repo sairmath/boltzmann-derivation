@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
 
 /-!
 # No forty-four output in the actual completed MAINTRUP core
@@ -10,6 +12,8 @@ then instantiated at the proved componentwise source prefix. No local
 shape, current fixed-end invariant, or output classification is assumed
 by the final source wrapper. Physical thirty-three goodness is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

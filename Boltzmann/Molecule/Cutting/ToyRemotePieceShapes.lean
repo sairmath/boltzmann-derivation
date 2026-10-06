@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyRemotePieceForms
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRemotePieceForms
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # Existing elementary shapes after remote deletions
@@ -9,6 +11,8 @@ proof compares each state with the same actual refinement piece through
 its original port maps. The remote-deletion lemma preserves the entire
 port form, including fixed ends, before any shape predicate is transported.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15InitialCutChoice
+module
+
+public import Boltzmann.Molecule.Cutting.Section15InitialCutChoice
 
 /-!
 # Singleton types after the activation partner has been removed
@@ -10,6 +12,8 @@ recorded insertion. Every singleton in the growth phase is genuinely {3},
 including those after the distinguished partner was cut. Fullness and the
 standard NoTwo input remain explicit; no physical goodness is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

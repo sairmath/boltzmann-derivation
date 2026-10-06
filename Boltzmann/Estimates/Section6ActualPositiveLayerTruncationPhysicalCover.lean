@@ -1,16 +1,18 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
-import Boltzmann.HardSphere.Section15FirstBadTruncationTopClause
-import Boltzmann.Molecule.Section15ExactTruncationLayerCount
-import Boltzmann.Molecule.Section15RootPaddingFull
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.HardSphere.Section15PhysicalBadWordIdentity
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
+public import Boltzmann.HardSphere.Section15FirstBadTruncationTopClause
+public import Boltzmann.Molecule.Section15ExactTruncationLayerCount
+public import Boltzmann.Molecule.Section15RootPaddingFull
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.HardSphere.Section15PhysicalBadWordIdentity
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # The actual positive bad source in its finite qualified top classes
@@ -33,6 +35,8 @@ the existing first-layer author draft and reused without changing their
 mathematics. This module does not assert the complete whole-class image,
 a source marginal law, numerical rate, or a multilevel FTrc qualification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

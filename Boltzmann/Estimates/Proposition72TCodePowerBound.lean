@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72TCompleteCode
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.Proposition72TCompleteCode
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Whole finite T code logarithmic-power bound
@@ -9,6 +11,8 @@ counted. The original source has rho=1+R, so its exact extra-edge index is
 rho-1. The zero-atom case is included without replacing 0^0 or assuming
 an atom exists. The universal forest constant is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

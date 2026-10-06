@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedClockVectorAtomKernel
-import Boltzmann.Molecule.Definition73DescendantKernelRecursion
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.FixedClockVectorAtomKernel
+public import Boltzmann.Molecule.Definition73DescendantKernelRecursion
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Literal finite vector-Dirac composition as one deterministic execution
@@ -18,6 +20,8 @@ The C normal still depends on the current incoming phases and time; it
 is neither fixed in advance nor asserted unit. No global Delta or
 physical Q identification follows from this finite vector construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # The actual empty first-layer PAPER source
@@ -13,6 +15,8 @@ sum statement needed for startup: the full source sum is at least one.
 No uniqueness of the complete source carrier or nonempty-root startup
 estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

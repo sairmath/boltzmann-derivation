@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Parent
-import Mathlib.Combinatorics.SimpleGraph.Metric
+module
+
+public import Boltzmann.Molecule.Parent
+public import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Bond components and recollision number
@@ -14,6 +16,8 @@ nonnegativity theorem below identifies it canonically with a natural number
 after proving the finite-multigraph inequality; no truncated natural
 subtraction is used in the definition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

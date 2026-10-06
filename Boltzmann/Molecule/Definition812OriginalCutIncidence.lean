@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812OriginalPortBridge
-import Boltzmann.Molecule.Definition812OriginalBondOutput
+module
+
+public import Boltzmann.Molecule.Definition812OriginalPortBridge
+public import Boltzmann.Molecule.Definition812OriginalBondOutput
 
 /-!
 # Ordered cut incidence on literal original bond ports
@@ -18,6 +20,8 @@ The original O factors and chain measure bridge are still needed to compare
 their phase assignments. Inherited-end ports and global molecule assembly
 also remain outside this bond-associated block.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

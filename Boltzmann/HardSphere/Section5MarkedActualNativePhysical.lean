@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MarkedActualAllowedNaturality
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualAllowedNaturality
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
 
 /-!
 # Complete actual marked native operators under physical isomorphism
@@ -16,6 +18,8 @@ native raw-operator covariance and forward null-image theorem. The output
 conull set precedes all input densities. This is the physical presentation
 bridge for the actual marked terms in the class reassembly.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

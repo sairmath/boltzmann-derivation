@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Topology.DiscreteSubset
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Topology.DiscreteSubset
 
 /-!
 # Literal nonnegative-time translation of a bare trajectory
@@ -14,6 +16,8 @@ velocity discontinuities is proved only at positive translated times.  The
 admissibility theorem excludes a collision at the restart endpoint explicitly;
 it makes no finite-history, separation, realization, or uniqueness assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

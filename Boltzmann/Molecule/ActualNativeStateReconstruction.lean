@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeOContactFactor
-import Boltzmann.Molecule.ActualGroupedRootPrefix
+module
+
+public import Boltzmann.Molecule.ActualNativeOContactFactor
+public import Boltzmann.Molecule.ActualGroupedRootPrefix
 
 /-!
 # The actual restored whole source reads the SAME native contact state
@@ -11,6 +13,8 @@ including the unique fixed edge and the literal original atom clock.
 All other original clocks and all later copied dependencies are retained.
 This is a pointwise geometric identity, not a new source-measure equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

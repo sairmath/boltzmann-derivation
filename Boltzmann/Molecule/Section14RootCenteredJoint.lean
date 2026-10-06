@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootCenteredPairings
+module
+
+public import Boltzmann.Molecule.Section14RootCenteredPairings
 
 /-!
 # Removing the root bump from the original joint pairings
@@ -8,6 +10,8 @@ phase volume. The same unit-mass root bump evaluates both original joint
 pairings at the prescribed root. No almost-everywhere boundary value is
 chosen. This supplies the joint-to-fixed-root step before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

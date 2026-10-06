@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
-import Boltzmann.Molecule.Cutting.Prop1215CurrentOneAttachmentMark
+module
+
+public import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentOneAttachmentMark
 
 /-!
 # One surviving actual lower attachment produces a degree-three mark
@@ -11,6 +13,8 @@ classified it into the original upper part. Actual survivor-degree equality
 and endpoint/terminal invariants therefore force a degree-three atom.
 No segment-zone geometry or assumed component nonfullness is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

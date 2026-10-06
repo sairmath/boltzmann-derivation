@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812CutOutputPartition
+module
+
+public import Boltzmann.Molecule.Definition812CutOutputPartition
 
 /-!
 # Exact ordinary-cut integration carriers and variable volumes
@@ -18,6 +20,8 @@ volume is not the singular contact distribution. No full operator Fubini,
 whole-time-domain factorization, physical acceptance or Proposition 8.14
 closure is asserted. See docs/CUT_INTEGRATION_CARRIERS_C540.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

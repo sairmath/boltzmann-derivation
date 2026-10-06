@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
-import Boltzmann.Molecule.Section14OriginalBranchLines
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+public import Boltzmann.Molecule.Section14OriginalBranchLines
 
 /-!
 # Proposition 14.4: original particle lines untouched by a prefix
@@ -8,6 +10,8 @@ The existing surface reconstruction preserves the bottom phase of any
 line outside all visited owner pairs. In particular, a missing root child
 is exactly the unchanged one-particle leaf before the root step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

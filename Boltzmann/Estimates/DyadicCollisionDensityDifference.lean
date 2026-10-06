@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
-import Boltzmann.Estimates.BolCollisionLocalization
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+module
+
+public import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
+public import Boltzmann.Estimates.BolCollisionLocalization
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # Dyadic localization of the difference of two physical collision operators
@@ -30,6 +32,8 @@ spatial differentiability or complete (A.5). The literal covering premise
 and strictly positive time gap remain explicit; all extended bounds may
 be infinite.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
 
 /-!
 # Paper-root support along the actual-error orbit
@@ -10,6 +12,8 @@ realized range.  The theorem below therefore consumes the explicit support
 family again at the concrete representative and tail count.  It is an
 accessor, not a covariance theorem for realized support.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

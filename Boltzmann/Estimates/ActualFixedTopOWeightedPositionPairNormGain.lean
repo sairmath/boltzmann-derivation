@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopOWeightedPositionPairGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOWeightedPositionPairGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The original O-legal weighted position pair and SAME sharp-input own norm
@@ -26,6 +28,8 @@ source-L1/finite-mass/source-law or singular ambient-AE trace premise
 is supplied. This is not the weighted input's own norm, a profile or
 physical-operator identity, an excluded serial case or full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

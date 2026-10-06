@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12RecLargeOwnerInterval
-import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
-import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeOwnerInterval
+public import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
+public import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
 
 /-!
 # The `J_up` replacement of Case B (cc, P12.11 / P12.5)
@@ -26,6 +28,8 @@ read on the prefix.  Every component of the complete tally is classified.
 
 Nonclaims: no Word, leaf or final payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

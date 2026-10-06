@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
 
 /-!
 # Four-piece counts can be read on actual cut outputs
@@ -8,6 +10,8 @@ free/fixed atom and port equivalences and edge embeddings. The second
 operation acts only on the actual first fixed remainder, retaining its
 fixed ends and the original chronological state `Aᶜ, B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
-import Boltzmann.Molecule.Definition73OverlapOutgoingNonsingularity
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
+public import Boltzmann.Molecule.Definition73OverlapOutgoingNonsingularity
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Definition 7.3: propagation of actual outgoing-phase absolute continuity
@@ -24,6 +26,8 @@ Neither theorem proves that a particular history/prefix law satisfies the
 input hypothesis, nor substitutes ordinary time volume for a contact fiber,
 nor establishes physical grazing or same-component time-tie nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

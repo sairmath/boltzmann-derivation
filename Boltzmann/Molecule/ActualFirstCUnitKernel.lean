@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual FIRST-C kept kernel on the original clock/cap unit test
@@ -19,6 +21,8 @@ velocity norms. The bound keeps the single child epsilon factor,
 unnormalized sphere mass, one velocity-ball volume and exactly one original
 layer width. It is not an all-word gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

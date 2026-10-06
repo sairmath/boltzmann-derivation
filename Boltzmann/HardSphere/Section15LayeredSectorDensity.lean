@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15SectorTransport
+module
+
+public import Boltzmann.HardSphere.Section15SectorTransport
 
 /-!
 # Actual ordered sector densities and their single-layer physical error
@@ -16,6 +18,8 @@ and physical bad-input-mass estimate are derived. No factorial is inserted
 in the sector density, and no correlation, semigroup telescope or (3.20)
 molecular majorant is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

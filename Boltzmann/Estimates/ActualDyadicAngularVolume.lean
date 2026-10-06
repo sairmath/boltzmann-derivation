@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualDyadicAngularSupremum
+module
+
+public import Boltzmann.Estimates.ActualDyadicAngularSupremum
 
 /-!
 # Actual dyadic angular volume times complete-continuation supremum
@@ -17,6 +19,8 @@ needed. All possibly zero/infinite factors stay in ENNReal.
 This is the single angular volume-sup step toward (9.74), not an estimate
 of the remaining complete continuation or full P9.9/P6.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

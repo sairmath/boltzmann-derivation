@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentRawIncidenceReaders
-import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentRawIncidenceReaders
+public import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
 
 /-!
 # Raw incidence gluing with explicit original-link coverage
@@ -23,6 +25,8 @@ The result is a RawIncidenceIso, not yet a MoleculeDataIso: global layers and
 the unordered link-endpoint law are separate fields to be proved later.
 No outer decoder injectivity or operator factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

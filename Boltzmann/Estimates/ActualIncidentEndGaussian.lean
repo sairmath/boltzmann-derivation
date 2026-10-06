@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 
 /-!
 # Gaussian absorption on the original incident ends
@@ -16,6 +18,8 @@ literal local energy conservation are used; no momentum, forest, layer,
 velocity cutoff or supplied boundary-energy estimate is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

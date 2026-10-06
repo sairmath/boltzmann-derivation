@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualFreeChoiceOneDescent
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeChoiceOneDescent
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
 
 /-!
 # Choice1 produces an actual original-Definition9.4 tally
@@ -12,6 +14,8 @@ The first literal free pair is good44; the produced UP continuation has
 no Four on this actual connected component. All tally counters refer to
 one original input and one real cut history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

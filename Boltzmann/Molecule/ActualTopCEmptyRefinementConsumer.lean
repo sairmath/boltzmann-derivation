@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyFixedSource
-import Boltzmann.Molecule.ActualTopCFixedRefinement
-import Boltzmann.Molecule.ActualTopCJointNativeSource
-import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedSource
+public import Boltzmann.Molecule.ActualTopCFixedRefinement
+public import Boltzmann.Molecule.ActualTopCJointNativeSource
+public import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 
 /-!
 # Genuine original consumers of an empty refinement of the top-C fixed child
@@ -17,6 +19,8 @@ test, literal real-time zero extension, event, initial links and original
 associated epsilon factor remain. No source matching, event descent, mass
 normalization, arbitrary fixed tree or new kernel definition is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

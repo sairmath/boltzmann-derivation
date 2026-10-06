@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Original incoming mixed-O boundary density
@@ -25,6 +27,8 @@ finiteness nor L1 is assumed. No fixed flag is retagged, no original signed
 clock or raw-state argument is changed, and no epsilon factor is inserted.
 This is not an every-physical-fiber or unrestricted Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

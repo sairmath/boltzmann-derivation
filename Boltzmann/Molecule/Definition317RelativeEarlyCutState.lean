@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317RelativeEarlyCutIncidence
-import Boltzmann.Molecule.Definition317RelativeInitialBottomPhases
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEarlyCutIncidence
+public import Boltzmann.Molecule.Definition317RelativeInitialBottomPhases
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
 
 /-!
 # All-edge local state readback through actual early-cut incidence maps
@@ -11,6 +13,8 @@ empty edges. Empty edges read the actual original bottom initial phases.
 All actual atom clocks, kinds, ports, sides, forms and full physical owners
 remain in the same conclusion. No initial-link or layer isomorphism is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

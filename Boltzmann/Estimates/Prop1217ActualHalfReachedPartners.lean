@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
-import Boltzmann.Estimates.Prop1217ActualUnreachedInitialLines
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+public import Boltzmann.Estimates.Prop1217ActualUnreachedInitialLines
 
 /-!
 # Count actual supported charges whose partner reaches the cut band
@@ -12,6 +14,8 @@ This is a reached-pair count, not yet a count of distinct good cut pieces;
 the original initial-link exception bound and native effective-link/good
 step compatibility remain to be supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AngularDraw
-import Boltzmann.Molecule.Section14OriginalTreeFreeAngular
+module
+
+public import Boltzmann.Molecule.Section14AngularDraw
+public import Boltzmann.Molecule.Section14OriginalTreeFreeAngular
 
 /-!
 # Section 14: actual original-tree angular draw and its native source
@@ -8,6 +10,8 @@ The original tree determines the kind, anchored slot and anchor owner of
 the already established angular tuple. The same complete actual backward
 prefix identity is recorded with that tuple; no kernel is defined here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

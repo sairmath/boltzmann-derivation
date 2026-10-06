@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveSplitting
-import Boltzmann.Molecule.Cutting.Section15GrowthCutElementaryActual
-import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveSplitting
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutElementaryActual
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
 
 /-!
 # Exact three/two shapes in the actual nonprimitive binary refinement
@@ -12,6 +14,8 @@ is not used as an inner input and no final extra free cut is inserted.
 The original-state port maps prove shape transport; phase/time goodness
 is handled separately through common-source readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

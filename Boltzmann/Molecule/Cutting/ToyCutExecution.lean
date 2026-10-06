@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
 
 /-!
 # Executing ordered cuts on complete actual remainders
@@ -12,6 +14,8 @@ This file constructs the actual execution and its complete well-formed
 outputs. Shape and goodness comparisons with the original Toy records are
 separate obligations; list-length conservation alone does not prove them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

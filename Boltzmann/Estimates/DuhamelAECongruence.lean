@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionAECongruence
-import Boltzmann.Estimates.IntervalDuhamelAE
+module
+
+public import Boltzmann.Estimates.CollisionAECongruence
+public import Boltzmann.Estimates.IntervalDuhamelAE
 
 /-!
 # Actual Duhamel transport under an a.e.-equal measurable representative
@@ -17,6 +19,8 @@ time. No equation or desired Duhamel identity is assumed for the
 candidate, and no common exceptional set for every target is asserted.
 This is not an every-point classical/mild solution equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

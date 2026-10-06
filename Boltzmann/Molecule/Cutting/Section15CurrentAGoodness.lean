@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
-import Boltzmann.Molecule.Cutting.ToyCutOperationGoodness
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutOperationGoodness
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
 
 /-!
 # The actual free output of an originally good A-pair
@@ -13,6 +15,8 @@ out the B alternative. No replacement reader, independent support, or
 output goodness certificate is postulated. State reader and layer laws
 remain explicit local integration requirements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

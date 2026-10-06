@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14AllNormalOriginalInput
-import Boltzmann.Estimates.Section14NormalProjectedClockWord
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+module
+
+public import Boltzmann.Estimates.Section14AllNormalOriginalInput
+public import Boltzmann.Estimates.Section14NormalProjectedClockWord
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
 
 /-!
 # The original supported mixed input consumes its original clock volume
@@ -14,6 +16,8 @@ to the original M before its clock budget is consumed.
 Consumer: the normal branch of14.28/P6.1. Physical-source identification
 and mixed33A boundary Gaussian payment remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

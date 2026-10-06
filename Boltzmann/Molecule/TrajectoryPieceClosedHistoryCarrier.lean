@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Exact maximal-piece carriers inside a shared closed history
@@ -9,6 +11,8 @@ piece's restricted carrier can be united with the other global piece:
 the shared value aligns the affine laws, and maximality absorbs the union.
 Neither global carrier is truncated or asserted equal outside the history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

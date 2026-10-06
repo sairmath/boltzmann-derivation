@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Raw one-collision formulas under reversal and unordered-pair symmetry
@@ -14,6 +16,8 @@ contact, sign, nonoverlap, root-time, horizon, or branch-domain premise, and
 remain algebraically valid at zero roots and degenerate raw data.  They do
 not assert that the raw branch realizes a physical trajectory there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

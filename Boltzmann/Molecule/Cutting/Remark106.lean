@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.FourCount
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.FourCount
 
 /-!
 # Remark 10.6: a full component of `M\A` was already a component of `M`
@@ -53,6 +55,8 @@ parenthetical form is `r106_exists_fixedPort_of_componentOfAtomIn_ne`: a
 component of the new state that is not a component of the old one carries at
 least one fixed port.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

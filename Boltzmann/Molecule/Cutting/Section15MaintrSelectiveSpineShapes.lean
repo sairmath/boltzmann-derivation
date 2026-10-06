@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryActual
 
 /-!
 # The unchanged actual UP prefix and terminal spine
@@ -12,6 +14,8 @@ full tree. Original source shape theorems classify its emitted leaves;
 native connectedness and real atomless residuals derive empty components.
 No output classification or counting conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

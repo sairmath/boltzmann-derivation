@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalMatching
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalMatching
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
 
 /-!
 # Actual outgoing states in the genuine ordinary collision-gluing class
@@ -16,6 +18,8 @@ incoming state: each active ordered phase pair is identified by the genuine
 reflection involution, while every inactive label is unchanged. Equality is
 proved label by label, not inferred from the size of a collision carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

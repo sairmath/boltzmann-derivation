@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CreationTraceOriginalPairs
-import Boltzmann.HardSphere.Section5ClockedIncidenceComparison
+module
+
+public import Boltzmann.HardSphere.Section5CreationTraceOriginalPairs
+public import Boltzmann.HardSphere.Section5ClockedIncidenceComparison
 
 /-!
 # Physical uniqueness of original ordered creation traces
@@ -8,6 +10,8 @@ Traces over the same original C base and selected overlaps have identical
 mixed atom catalogues, physical pairs and clocks. The established finite
 incidence reconstruction then yields a physical molecule isomorphism.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

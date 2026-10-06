@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
+module
+
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
 
 /-!
 # Exact contact weight of the original selected O clock block
@@ -10,6 +12,8 @@ incoming pair admits strict incoming contact. Empty selections retain
 unit mass; failed contacts retain zero mass. This is regular-contact
 existence, not a physical chronology or prescribed-history indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

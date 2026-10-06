@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation517SourceTailReindexing
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation517SourceTailReindexing
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
 
 /-!
 # The physical equation-(5.17) source inside equation (5.36)
@@ -16,6 +18,8 @@ split an integral of a sum, collapse a factorial, normalize a representative,
 or invoke orbit covariance.  Consequently it introduces no new analytic
 boundary and preserves the unique ambient factor `1 / n!` verbatim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

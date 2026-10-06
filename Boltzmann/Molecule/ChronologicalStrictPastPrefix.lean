@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
+module
+
+public import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
 
 /-!
 # An exact scheduled prefix for the strict past of an arbitrary real query
@@ -22,6 +24,8 @@ physical query-time phase still requires the actual frontier time-cell
 reader; this file does not replace a left-continuous endpoint by an outgoing
 top-edge phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

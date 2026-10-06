@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStructure
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStructure
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 
 /-!
 # Actual good-connection retention through terminal upper cleanup
@@ -20,6 +22,8 @@ No post-cut canonical, lower no-bottom, survival or numerical retention
 certificate is assumed. SELECT loss and the later source wrapper remain
 separate from this producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

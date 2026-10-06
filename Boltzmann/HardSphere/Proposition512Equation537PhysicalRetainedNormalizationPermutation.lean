@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
 
 /-!
 # Normalizing physical labels of strict retained classes
@@ -24,6 +26,8 @@ particular no `Definition57OrderPreservingNonrootRelabeling`, is built here,
 and no molecule, Penrose operator, density, or integrand covariance is
 asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

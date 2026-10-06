@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
 
 /-!
 # Actual intermediate marked source step under terminal anchoring
@@ -12,6 +14,8 @@ through those lines, and its full mixed source step agrees pointwise with
 the original step under the resulting joint-prior and root-coordinate maps.
 This does not yet reindex the complete source-class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

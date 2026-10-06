@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutAuxiliaryGraph
-import Boltzmann.Molecule.LayerCutClusterRecollision
+module
+
+public import Boltzmann.Molecule.LayerCutAuxiliaryGraph
+public import Boltzmann.Molecule.LayerCutClusterRecollision
 
 /-!
 # Original layer hypotheses for the actual feedback construction
@@ -22,6 +24,8 @@ branch presentations, assert velocity transport, assemble clocks across
 layers, or conclude full Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

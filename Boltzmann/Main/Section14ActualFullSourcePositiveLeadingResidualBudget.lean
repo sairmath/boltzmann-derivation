@@ -1,4 +1,6 @@
-import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
 
 /-!
 # The positive leading slice's genuine residual budget
@@ -15,6 +17,8 @@ Its genuine contact/error-class bound pays the original error whole-Q sum.
 All original permutation slots and their printed factorial are retained.
 This is the positive leading slice only, before any rate or Bol budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

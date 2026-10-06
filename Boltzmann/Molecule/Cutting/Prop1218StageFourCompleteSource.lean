@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # The same source-generated Stage 4 execution and detached cleanup
@@ -10,6 +12,8 @@ satisfies Definition 13.12(i)--(ii), (13.20), the original full-upper bound,
 and absence of lower weak degeneracies under its prescribed physical data.
 Both stages' native tally costs are charged to initial component budgets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

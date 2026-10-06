@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Literal original input under finite actual mixed normal extraction
@@ -14,6 +16,8 @@ dimension, radius, labels, density and event are specified.
 This is the actual mixed normal-prefix application, not extraction of
 arbitrarily separated normal terminals or full equation (9.66).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

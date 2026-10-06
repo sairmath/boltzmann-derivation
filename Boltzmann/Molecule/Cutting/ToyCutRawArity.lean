@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutRaw
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRaw
 
 /-! # Exact edge fibers and arities of the complete cut -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfBoundaryChoice
-import Boltzmann.Estimates.Prop1213OriginalBoundaryAvoidance
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfBoundaryChoice
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryAvoidance
 
 /-!
 # Propagate the half-rho repair through actual terminal avoidance
@@ -10,6 +12,8 @@ Combining the printed 2R+s envelope with rho <= 2 C7^b rhoPrime gives
 the corrected coefficient 4/C10, which is explicitly absorbed by the
 original large-constant hierarchy. No terminal count is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingReductionEvents
-import Boltzmann.HardSphere.AlexanderReductionLineBijection
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingReductionEvents
+public import Boltzmann.HardSphere.AlexanderReductionLineBijection
 
 /-!
 # The source collision graph and the actual incoming collision graph
@@ -19,6 +21,8 @@ not identify distinct events.
 The consequences concern the line/collision graph's Euler excess. They do
 not identify this quantity with the source bond-based recollision number.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
-import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
-import Boltzmann.Molecule.IteratedSignedLowerDecomposition
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
+public import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
+public import Boltzmann.Molecule.IteratedSignedLowerDecomposition
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Signed original mixed-boundary RN gain for either outgoing C slot
@@ -31,6 +33,8 @@ real Cstar and p=(d+1)*max 0 Cstar. This is an output essential-supremum
 bound on native ALL-fixed volume, not an every-physical-fiber identity,
 ambient-AE restriction, unrestricted Delta or complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.IsolatedOSimplePairOrientation
+module
+
+public import Boltzmann.Molecule.IsolatedOSimplePairOrientation
 
 /-!
 # The printed normalization survives the simple-pair convention
@@ -11,6 +13,8 @@ fullness or source-measure hypothesis. In particular the actual mixed-O
 source correspondence does not lose a normalization factor.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

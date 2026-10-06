@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativeProvenance
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeProvenance
 
 /-!
 # The literal free-before-fixed cut tree
@@ -9,6 +11,8 @@ both children. Leaf order is recursively free before fixed. This is not
 wall-clock scheduling order. The complete final fixed remainder remains
 the last leaf, even when a later theorem proves its component carrier empty.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

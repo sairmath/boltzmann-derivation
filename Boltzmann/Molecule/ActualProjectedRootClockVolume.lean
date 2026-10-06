@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualRootClockFubini
-import Boltzmann.Molecule.ActualProjectedRootClockSections
+module
+
+public import Boltzmann.Molecule.ActualRootClockFubini
+public import Boltzmann.Molecule.ActualProjectedRootClockSections
 
 /-!
 # Actual projected root-clock volume recurrences
@@ -24,6 +26,8 @@ leaves, unary branches and arbitrary finite child families are included.
 No factorial estimate or final projected-volume bound is claimed here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ThreeBottomAngularNormal
-import Boltzmann.Estimates.Section14ThreeTopAngularNormal
-import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
-import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
+module
+
+public import Boltzmann.Estimates.Section14ThreeBottomAngularNormal
+public import Boltzmann.Estimates.Section14ThreeTopAngularNormal
+public import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
+public import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
 
 /-!
 # Actual Three native factory retains the event-free angular Gaussian bound
@@ -14,6 +16,8 @@ sphere/Gaussian mass and amplitude. No epsilon threshold or logarithmic
 factor is added. Consumer: normal Three after original P9.8 absorption in
 (14.28)/P6.1. Whole mixed fixed-spine identification remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

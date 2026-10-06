@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
-import Boltzmann.Molecule.AllLineAtomPrefixLinePhaseReader
-import Boltzmann.Molecule.Definition73StrictPastLinePrefix
-import Boltzmann.Molecule.AllLineAtomPrefixEmptyLinePhase
-import Boltzmann.Molecule.HistoryFreeContinuation
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePhaseReader
+public import Boltzmann.Molecule.Definition73StrictPastLinePrefix
+public import Boltzmann.Molecule.AllLineAtomPrefixEmptyLinePhase
+public import Boltzmann.Molecule.HistoryFreeContinuation
 
 /-!
 # The actual all-line prefix is the original history's free continuation
@@ -31,6 +33,8 @@ actual trajectory identity, not a full MoleculeData layer/link completion,
 Footnote 6's shortened layer bands, an associated reduction, a governing
 history oracle, or a prescribed-dynamics/physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

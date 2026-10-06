@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # The actual E-collision pair is the original atom's represented pair
@@ -25,6 +27,8 @@ does not identify an outgoing frontier with the incoming event value,
 construct or compare E/O dynamics, prove separation, or establish a
 converse governed-word realization or measurable branch partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

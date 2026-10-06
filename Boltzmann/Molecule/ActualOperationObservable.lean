@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOperationFinal
+module
+
+public import Boltzmann.Molecule.ActualOperationFinal
 
 /-!
 # Exact restored observables and current cutting-stage restrictions
@@ -16,6 +18,8 @@ The full-state chart preserves signed clocks, copied fixed parameters and
 empty-edge phases. Refining an atom-free leaf leaves the source-side joint
 measure unchanged; no phase measure is replaced by unit mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

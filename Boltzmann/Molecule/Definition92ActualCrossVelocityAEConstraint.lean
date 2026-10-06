@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
+module
+
+public import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
 
 /-!
 # An actual-source-AE C cross-velocity constraint retains the original bound
@@ -23,6 +25,8 @@ radius, epsilon normalization, time interval and sphere factor is retained.
 No source identity, volume estimate, L1 or physical two-atom cutting law is
 assumed. This is not a closure of Proposition 9.3 or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

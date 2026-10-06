@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
 
 /-!
 # Concatenate the two actual physical cut branches on their original input
@@ -8,6 +10,8 @@ tally. Their literal decoded lists form one original complete tally, with
 exact additive Four cost, no 44, and at least all the free branch's actual
 33 pieces. This is composition of the same outputs, not another producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

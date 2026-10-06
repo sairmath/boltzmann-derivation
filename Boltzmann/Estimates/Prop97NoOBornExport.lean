@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97NoOBornExportLargeRoot
-import Boltzmann.Estimates.Prop97NoOBornExportGainDominant
-import Boltzmann.Estimates.Prop97NoOBornExportRecSmall
-import Boltzmann.Estimates.Prop97NoOBornExportCaseA
-import Boltzmann.Estimates.Prop97NoOBornExportCaseB
+module
+
+public import Boltzmann.Estimates.Prop97NoOBornExportLargeRoot
+public import Boltzmann.Estimates.Prop97NoOBornExportGainDominant
+public import Boltzmann.Estimates.Prop97NoOBornExportRecSmall
+public import Boltzmann.Estimates.Prop97NoOBornExportCaseA
+public import Boltzmann.Estimates.Prop97NoOBornExportCaseB
 
 /-!
 # Proposition 9.7 with the lower no-weak export and no O-born empty end
@@ -31,6 +33,8 @@ small-root range (`c12_small_root_export`) and of the regular family
 changed: each twin has the proof of its original, with the twins of the
 branch producers in place of the producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

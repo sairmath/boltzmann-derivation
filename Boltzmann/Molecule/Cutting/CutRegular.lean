@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Lemma 8.5: regularity is preserved by cutting
@@ -21,6 +23,8 @@ that the cut destroys, the two serial ports of an O-atom receive the simple
 pair of Definition 8.3(2b), and on a segment the cut leaves alone the original
 regularity of `M` is inherited verbatim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

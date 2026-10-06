@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
-import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
+public import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
 
 /-! # Equations (14.18)--(14.22): an integrable diameter-independent majorant on the original angular source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

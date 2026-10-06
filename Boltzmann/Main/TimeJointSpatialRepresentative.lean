@@ -1,7 +1,9 @@
-import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
-import Boltzmann.Estimates.CommonParameterSpatialRepresentative
-import Boltzmann.Estimates.ClippedMaxwellianRepresentative
-import Boltzmann.Main.TheoremOneMassNormalization
+module
+
+public import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
+public import Boltzmann.Estimates.CommonParameterSpatialRepresentative
+public import Boltzmann.Estimates.ClippedMaxwellianRepresentative
+public import Boltzmann.Main.TheoremOneMassNormalization
 
 /-!
 # A jointly measurable candidate preserving every physical time slice
@@ -27,6 +29,8 @@ original exceptional point values, assert characteristic derivatives for
 the candidate, extend dynamics outside [0,T], or propagate an ordinary
 Bol norm. No candidate equation or new evolved regularity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

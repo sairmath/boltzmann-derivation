@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalHistoryWeightedTransfer
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalHistoryWeightedTransfer
 
 /-!
 # A genuine weighted history-integral interchange
@@ -9,6 +11,8 @@ law removes every bad section from each raw output fiber. Joint output L1
 comes from the preceding actual weighted transfer theorem, not from an
 extra conditional-integrability hypothesis.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPairChartComparison
-import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualPairChartComparison
+public import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
 
 /-!
 # Composed pair histories across actual ambient coordinate charts
@@ -9,6 +11,8 @@ particles. Once the two actual component histories are identified, their
 literal composed union histories and raw truncation Boolean use this SAME
 coordinate equivalence, independently of ambient particle counts.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

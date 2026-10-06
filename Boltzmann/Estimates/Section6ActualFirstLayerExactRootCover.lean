@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
-import Boltzmann.Molecule.Section15ExactTruncationRootFinite
-import Boltzmann.Molecule.Section15RootPaddingFull
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
+public import Boltzmann.Molecule.Section15ExactTruncationRootFinite
+public import Boltzmann.Molecule.Section15RootPaddingFull
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # The actual first bad source in its finite exact-root classes
@@ -21,6 +23,8 @@ are produced from the original root-padded word; they are not source-law
 premises. No Definition-5.11 identification, source marginal, class rate,
 geometric-flow equality, or legacy realization is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

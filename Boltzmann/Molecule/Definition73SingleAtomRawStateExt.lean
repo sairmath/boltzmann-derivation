@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
 
 /-!
 # Exact raw-state recovery on one-atom molecules, with empty spectators
@@ -14,6 +16,8 @@ This is a coordinate tool for Proposition 8.14's independently constructed
 free source. Its one-atom premise must be instantiated with the proved
 actual output count, never assumed for a general cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

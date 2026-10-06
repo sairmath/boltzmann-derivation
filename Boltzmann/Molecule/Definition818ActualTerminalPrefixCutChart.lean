@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Literal free/fixed block charts for actual earlier-terminal prefixes
@@ -13,6 +15,8 @@ case its anchor is reconstructed from the same supplied complete free
 tuple. No independent boundary, atom-only index, omitted empty component,
 measure law, probability normalization, or integration interchange is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

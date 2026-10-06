@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
-import Boltzmann.Molecule.ActualUnionResidualImage
+module
+
+public import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
+public import Boltzmann.Molecule.ActualUnionResidualImage
 
 /-!
 # Literal local profiles on the original union-complement carrier
@@ -27,6 +29,8 @@ printed flux appears exactly once per atom. This is the representation
 step feeding the already proved original union common-profile limit,
 not a new source law, conditional fixed-bottom law or nested disintegration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

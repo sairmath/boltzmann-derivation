@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
 
 /-!
 # Literal inverse expansion of one actual O deletion with a reference clock
@@ -14,6 +16,8 @@ time. No regularity, source law, time ordering, fullness or normalization is
 inferred. The genuine deleted radial/flux law must subsequently be restored
 by the existing clock-block theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

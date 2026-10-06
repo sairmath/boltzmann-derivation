@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
+module
+
+public import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
 
 /-!
 # Uniqueness against arbitrary certified modified trajectories
@@ -13,6 +15,8 @@ it past both actual collisions and disabled ordinary contacts.
 The nongrazing reference property is explicit here. Its almost-everywhere
 construction belongs to the separate finite-history exceptional-set proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

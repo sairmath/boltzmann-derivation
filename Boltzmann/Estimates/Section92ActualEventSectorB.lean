@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualEventFoldB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventFoldB
 
 /-!
 # The extended word sector for any per-node cost
@@ -47,6 +49,8 @@ is `(π / γ₀) ^ (d / 2) · |log ε| ^ (Cv · d)`.
 Nonclaims: no node transfer is produced here (in particular no event transfer
 of the (9.78) gains, and no `{33B}` node mass); no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

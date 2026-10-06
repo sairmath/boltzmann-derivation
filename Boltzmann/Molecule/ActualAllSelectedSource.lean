@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualAllSelectedState
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.ActualAllSelectedState
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Actual all-selected free source equals the whole original source
@@ -11,6 +13,8 @@ kernel transport, and the same finite bottom reindexing preserves volume.
 The joint integral retains arbitrary complete observables and all clocks,
 fixed/empty ends and C/O atoms, without a source or link-isomorphism premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalGaussianLimitRate
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianLimitRate
 
 /-!
 # The actual measurable Gaussian limit is a physical frozen-step fixed point
@@ -20,6 +22,8 @@ This is a fixed-point result for the literal physical positive step.
 It does not yet assert a mild or classical Boltzmann equation, derivative
 convergence, an ordinary Bol bound, or equality with an existing solution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

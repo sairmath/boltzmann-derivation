@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalSubsetNormalizationCertificate
+module
+
+public import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalSubsetNormalizationCertificate
 
 /-!
 # The normalization action is a Definition-5.7(2c) relabeling
@@ -25,6 +27,8 @@ This is a bridge between two existing objects.  It proves no covariance of any
 source operator, and the pointwise covariance hypothesis of the equation-(5.37)
 reduction is untouched.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

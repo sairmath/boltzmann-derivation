@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Data.ENNReal.Inv
+module
+
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Data.ENNReal.Inv
 
 /-!
 # Literal Case 3 weight absorption at the original paper exponent
@@ -21,6 +23,8 @@ rounded, and no arbitrary weight or error bound is supplied. This is a
 scalar statement, not a source, integral or physical fixed-fiber law.
 The separate residual-Jacobian factor 2 is not absorbed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

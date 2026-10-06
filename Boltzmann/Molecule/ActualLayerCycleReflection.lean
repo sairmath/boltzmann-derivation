@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.ExactCycleSkeletonBlocks
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Molecule.Section10.ExactCycleSkeletonBlocks
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Original layer cycles meet a C-skeleton forest deletion
@@ -24,6 +26,8 @@ not asserted here; one-bond loops are separately excluded by original parent
 acyclicity in `exactLayerBondCycle_singleton_impossible`.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

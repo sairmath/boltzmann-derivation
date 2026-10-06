@@ -1,13 +1,15 @@
-import Boltzmann.Molecule.Cutting.Section15ResidualSweep
-import Boltzmann.Molecule.Section10.FixedCutToyAdapter
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Molecule.Cutting.OvOrder
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ResidualSweep
+public import Boltzmann.Molecule.Section10.FixedCutToyAdapter
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Molecule.Cutting.OvOrder
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Section 15 trees: the standalone top molecule `N₂`
@@ -54,6 +56,8 @@ realization; the core-to-`N₂` isomorphism is not constructed here;
 Proposition 15.1 is not applied; no native/legacy correspondence beyond this
 first cut is proved; nothing about Proposition 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

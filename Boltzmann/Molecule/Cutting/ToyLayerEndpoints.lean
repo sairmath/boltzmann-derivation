@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyForestEndpoints
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Molecule.Layering
+module
+
+public import Boltzmann.Molecule.Cutting.ToyForestEndpoints
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Molecule.Layering
 
 /-!
 # Actual bond endpoint uniqueness from layer forests and crossing bonds
@@ -12,6 +14,8 @@ ParentVia witnesses. Layer monotonicity excludes reversing such a pair.
 This constructs injectivity of the complete unordered endpoint map; the
 global graph need not be a forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

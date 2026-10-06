@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.HardSphere.Section5InitialGainErrorSourceFaithfulness
-import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+module
+
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.HardSphere.Section5InitialGainErrorSourceFaithfulness
+public import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
 
 /-!
 # The actual corrected error sources inject with coefficient one
@@ -14,6 +16,8 @@ class, and the gain-preserving fixed-terminal recovery then determines
 the entire previous set and prefix. No quotient representative is assigned
 a coordinate weight here, and no target estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

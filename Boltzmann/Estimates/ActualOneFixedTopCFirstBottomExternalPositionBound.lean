@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
 
 /-!
 # Original C first-bottom external-position gain at an actual fixed top
@@ -34,6 +36,8 @@ No separate fixed-speed, finite-source, L1, source-identity or ambient-AE
 premise is introduced. No O serial gain, arbitrary measurable own-norm,
 profile/physical-operator identity or full Proposition9.2 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

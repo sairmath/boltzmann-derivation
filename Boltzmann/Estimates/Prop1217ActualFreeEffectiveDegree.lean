@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
 
 /-!
 # Degree of the actual internal effective pairs on the free output
@@ -9,6 +11,8 @@ embed into the already bounded whole-cut incident pairs, giving degree
 at most two at every actual free bottom. No degree property of arbitrary
 raw initial links is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

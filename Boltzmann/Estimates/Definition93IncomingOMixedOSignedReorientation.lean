@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Definition93OutgoingOMixedOSignedRadonNikodymGain
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Definition93OutgoingOMixedOSignedRadonNikodymGain
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Original incoming mixed O/O signed RN gain by presentation choice
@@ -24,6 +26,8 @@ two differently constructed conditional sources at every fixed tuple.
 No new angular formula, source law, physical Delta identity, ambient-AE
 input restriction or exhaustive 33A orientation theorem is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

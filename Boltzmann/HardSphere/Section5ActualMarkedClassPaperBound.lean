@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativePaperBound
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitIntegrable
-import Boltzmann.HardSphere.Section5PaperNativeDataIso
-import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativePaperBound
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitIntegrable
+public import Boltzmann.HardSphere.Section5PaperNativeDataIso
+public import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
 
 /-!
 # The original marked class average is bounded by its native PAPER step
@@ -19,6 +21,8 @@ genuine native nonroot comparison. The conclusion is the weighted
 `markedPaperStepKernel` used by the full-source PAPER history, rather than
 the unweighted geometric source recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

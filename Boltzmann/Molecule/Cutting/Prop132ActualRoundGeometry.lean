@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop132FocusTerminalGeometry
-import Boltzmann.Molecule.Cutting.Prop132UpperRound
-import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
-import Boltzmann.Molecule.Cutting.Prop132CleanupRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132FocusTerminalGeometry
+public import Boltzmann.Molecule.Cutting.Prop132UpperRound
+public import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
+public import Boltzmann.Molecule.Cutting.Prop132CleanupRetention
 
 /-!
 # Canonical geometry and unchanged labels through the same recorded round
@@ -10,6 +12,8 @@ The completed focus and its literal degree-two cleanup restore canonical
 geometry at the round's recorded endpoint. Original intact crossing
 labels are unchanged throughout the cleanup, including M1 and M2 labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualTerminalOrderedExecution
-import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalOrderedExecution
+public import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
 
 /-!
 # Every actual leaf update is the printed ordered component integral
@@ -14,6 +16,8 @@ No component is removed and no test is factored. This is an exact local
 ordinary-kernel statement; it does not assume independent laws across a
 cut or assert a singular Delta limit. Ordinary-profile formalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

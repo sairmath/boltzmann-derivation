@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
 
 /-!
 # The actual selected-flux observation through a finite native spine
@@ -11,6 +13,8 @@ not an assumed trace-matching variable. The selected surface scalar stays
 outside throughout. No normalization, fixed-angular AE assertion, or
 identification with the final printed B_N presentation is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

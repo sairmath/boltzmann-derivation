@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 
 /-!
 # Literal external roots of an actual component restriction
@@ -23,6 +25,8 @@ canonical restriction. Empty selections, rootless selections, and multiple
 roots in one component require no extra hypotheses. No selected-forest,
 AL-prime, intrinsic-rerooting, multiplier, or operator result is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

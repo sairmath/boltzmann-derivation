@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15SuppliedClassRate
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRate
 
 /-!
 # One layer of the (6.5) class sum over the supplied classes, with slack
@@ -40,6 +42,8 @@ the class sum with any target exponent below `2υ/5`, and fixes the slack expone
 The per-class rate is a hypothesis here; it is not proved.  No residual mass, no
 Proposition 6.3 and no (6.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

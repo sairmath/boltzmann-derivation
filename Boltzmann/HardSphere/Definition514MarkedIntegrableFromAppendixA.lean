@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainL1
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainL1
 
 /-!
 # The (5.42) integrability premise from the Appendix-A Liouville decomposition
@@ -19,6 +21,8 @@ associated transports, exactly as the Section-4 chain records it for the
 extended dynamics, and discharges the `L^1` premise of the (5.42)
 integrability endpoints with it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

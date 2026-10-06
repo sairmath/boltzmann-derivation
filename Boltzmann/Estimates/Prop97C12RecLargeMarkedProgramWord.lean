@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 # Install the same actual Case B original run into its frame Word
@@ -17,6 +19,8 @@ This consumer proves neither profile ownership, classification, numerical
 gain payment nor a successful Proposition 9.7 Output. A subsequent actual
 consumer retains the selected T alongside this P and its actual readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

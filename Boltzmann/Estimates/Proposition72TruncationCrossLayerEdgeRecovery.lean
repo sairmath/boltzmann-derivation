@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72ActualLayerGapPorts
-import Boltzmann.Estimates.Proposition72TruncationEmptyEdgeRecovery
-import Boltzmann.HardSphere.LayerCutOriginalBondCompression
+module
+
+public import Boltzmann.Estimates.Proposition72ActualLayerGapPorts
+public import Boltzmann.Estimates.Proposition72TruncationEmptyEdgeRecovery
+public import Boltzmann.HardSphere.LayerCutOriginalBondCompression
 
 /-!
 # Original cross-layer bonds survive the truncation code decoder
@@ -10,6 +12,8 @@ intermediate line atom by the existing complete path theorem. Exact atom,
 layer and owner recovery transports that exclusion. The proved actual gap
 boundary theorem then identifies the two target port edges as one bond.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

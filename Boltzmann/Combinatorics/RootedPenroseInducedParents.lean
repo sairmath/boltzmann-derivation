@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseComponentMetric
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseComponentMetric
 
 /-!
 # Literal parent and discovery choices under closed Penrose restriction
@@ -17,6 +19,8 @@ hypothesis is introduced. Disconnected retained unions are allowed.
 These are parent/discovery identities, not a selection commutation result,
 a Case 2 truncation claim, or an AL' / operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14OriginalTreeParameterSplit
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeParameterSplit
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Proposition 14.4: actual native scheduled parameters in root/child coordinates
@@ -9,6 +11,8 @@ The existing atom split is composed with the actual original schedule.
 The resulting chart acts on the literal finite parameter family used by
 the original surface integral, with exact inverse readers and native law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

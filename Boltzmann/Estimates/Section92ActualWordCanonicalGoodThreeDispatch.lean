@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThree
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThree
 
 /-!
 # The original unselected C-three at the SAME word-spine head
@@ -12,6 +14,8 @@ canonical C kernel. No independently chosen tree or native kernel is used.
 This only identifies the root head; remaining heads and whole rates are
 separate necessary producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

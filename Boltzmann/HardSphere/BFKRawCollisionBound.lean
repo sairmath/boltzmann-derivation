@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
-import Boltzmann.HardSphere.BFKCollisionBound
-import Boltzmann.HardSphere.BFKCollisionSet
+module
+
+public import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
+public import Boltzmann.HardSphere.BFKCollisionBound
+public import Boltzmann.HardSphere.BFKCollisionSet
 
 /-!
 # BFK bounds for the existing raw-trajectory API
@@ -11,6 +13,8 @@ bound gives a finite global collision set for a trajectory regular on all
 finite horizons. Local finiteness remains explicit, as supplied by the
 regular-dynamics input; no collision-count estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

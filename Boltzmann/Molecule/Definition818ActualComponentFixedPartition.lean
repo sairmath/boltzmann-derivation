@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
 
 /-!
 # Literal fixed-edge partition of the actual complete components
@@ -13,6 +15,8 @@ therefore recovers that SAME original fixed edge and supplied parameter.
 No fullness, orientation, nonempty-component or source-law premise is used.
 This is only the leaf carrier partition, not a cut-tree provenance theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

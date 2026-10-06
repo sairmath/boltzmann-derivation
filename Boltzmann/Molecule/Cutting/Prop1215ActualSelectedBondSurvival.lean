@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceBondSurvival
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceBondSurvival
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # The same actual selected bond family survives the given inner cleanup
@@ -12,6 +14,8 @@ segment. The given cleanup's upper retention and exact port forms then
 preserve that same segment and both endpoints. No new run is generated.
 Membership of the child in the final UD lower part is a further obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

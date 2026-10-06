@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Zero original rho forces empty original atom and line carriers
@@ -8,6 +10,8 @@ At rho zero, clause B excludes every occurring line. The established
 all-line lifespan cover excludes every original line, and atomic valence
 then excludes every original atom. No positivity assumption is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

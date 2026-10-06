@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
-import Boltzmann.Molecule.Definition814TerminalFreeTopSplit
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
+public import Boltzmann.Molecule.Definition814TerminalFreeTopSplit
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
 
 /-!
 # The actual native free-step decoder has no fixed-complement parameter
@@ -22,6 +24,8 @@ All-C is needed only for the actual original/output top-split comparison,
 not for the decoder or its measurability. No fixed-ends-are-top, support,
 positivity, fullness or source-measure premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

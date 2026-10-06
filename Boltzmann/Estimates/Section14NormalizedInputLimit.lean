@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SignedNormalizedSurface
-import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
+module
+
+public import Boltzmann.Estimates.Section14SignedNormalizedSurface
+public import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
 
 /-! # Section 14: the actual normalized retained input tends to the zero-tree integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

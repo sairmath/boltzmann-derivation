@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalMaskedRadialFactor
+module
+
+public import Boltzmann.Molecule.OriginalMaskedRadialFactor
 
 /-!
 # The original remainder after a finite set of radial/flux extractions
@@ -16,6 +18,8 @@ infinite. The actual finite native-prefix consumer uses the successor
 identity after its genuine next original atom is shown not yet extracted.
 No source, contact, profile-limit or operator-composition law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Fixed-query null images of all bare finite E histories
@@ -22,6 +24,8 @@ histories, while bad states remain in the original null input set under
 identity. No arbitrary-fallback null-image claim or common output-null
 set over all times is made. No integral law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

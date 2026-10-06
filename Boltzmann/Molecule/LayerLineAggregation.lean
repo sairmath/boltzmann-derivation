@@ -1,5 +1,7 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Boltzmann.Molecule.Layering
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Boltzmann.Molecule.Layering
 
 /-!
 # Aggregating per-layer line counts
@@ -14,6 +16,8 @@ and then occur in no layer at all.  The bound below therefore carries an
 explicit atom-free term.  That term is not controlled by clause (1a), and
 nothing here controls it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

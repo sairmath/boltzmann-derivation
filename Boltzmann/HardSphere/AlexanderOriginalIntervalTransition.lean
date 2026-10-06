@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalQuotientContinuity
-import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
-import Mathlib.Topology.OpenPartialHomeomorph.Composition
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalQuotientContinuity
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 
 /-!
 # Literal original witnesses for actual open interval transitions
@@ -20,6 +22,8 @@ phase-level gluing theorem constructs the composed original. Physical
 applications must construct this predicate from the actual matching maps;
 it is not a replacement premise in a finite-window existence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedReductionNextEventMatching
-import Boltzmann.Molecule.ActualOpenGapTerminalWord
-import Boltzmann.HardSphere.ExtendedReductionFirstEventMatching
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionNextEventMatching
+public import Boltzmann.Molecule.ActualOpenGapTerminalWord
+public import Boltzmann.HardSphere.ExtendedReductionFirstEventMatching
 
 /-!
 # Whole-word length and output rigidity for an actual E-reduction
@@ -27,6 +29,8 @@ bound, desired state alignment, genericity beyond the displayed conditions,
 converse E-realization, global selected-flow existence, measurability or
 disjoint branch partition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

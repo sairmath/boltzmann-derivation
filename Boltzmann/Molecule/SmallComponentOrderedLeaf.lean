@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.SoleComponentRetainedSource
-import Boltzmann.Molecule.SoleComponentFixedBoundary
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+module
+
+public import Boltzmann.Molecule.SoleComponentRetainedSource
+public import Boltzmann.Molecule.SoleComponentFixedBoundary
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
 
 /-!
 # The genuine retained zero/one complete-component ordered leaf integral
@@ -18,6 +20,8 @@ The one case uses the literal sole-component source and its own-law STAR
 inverse. No sigma-finiteness or finite-mass assumption is imposed on an
 image measure. This is a leaf identity, not mixed-cut/tree chronology.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

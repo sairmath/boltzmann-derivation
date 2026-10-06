@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Actual assembled velocity discontinuities have finite event support
@@ -19,6 +21,8 @@ the particlewise free-flight and continuity results. It does not prove that
 every recorded event is realized, the collision law, full admissibility,
 topological reduction, physical-indicator equality or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

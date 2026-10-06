@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
 
 /-!
 # The actual emitted free molecule retains the current-state correspondence
@@ -11,6 +13,8 @@ broken segment has just its one retained port, so it cannot become free
 again when the selected piece contains that port. No path certificate of
 the raw current-state prototype is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFlowComplementIndependence
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFlowComplementIndependence
 
 /-!
 # Exact projection of the ambient flow to one component
@@ -13,6 +15,8 @@ The semantic reduction-restriction premise remains explicit.  The result is
 one-component flow covariance at the same input; it is not yet a simultaneous
 product-flow or fiber-product theorem, equation (5.59), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

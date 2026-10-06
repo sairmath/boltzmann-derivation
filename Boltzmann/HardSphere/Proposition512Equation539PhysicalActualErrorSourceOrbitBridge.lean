@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PhysicalActualErrorOrbitAssembly
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PhysicalActualErrorOrbitAssembly
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
 
 /-!
 # Actual equation-(5.17) source endpoint on one equation-(5.39) orbit fiber
@@ -21,6 +23,8 @@ nor identifies that error with the signed exact-error Penrose auxiliary or
 the unsigned equation-(5.32) upper term.  The upper term remains only the
 separate domination mechanism used to prove summability.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

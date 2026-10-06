@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
-import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
+public import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
 
 /-!
 # Exact retained geometric product coordinates
@@ -9,6 +11,8 @@ bijection. The first coordinate is exactly the molecule's physical input;
 the second is its untouched original complement. The true geometric
 update is conjugate to its own native flow times this identity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

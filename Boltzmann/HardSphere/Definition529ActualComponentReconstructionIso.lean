@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedClusterIdentification
-import Boltzmann.HardSphere.Definition529ActualComponentClusterTransport
-import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedClusterIdentification
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterTransport
+public import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
 
 /-!
 # Full actual component reconstruction comparison
@@ -19,6 +21,8 @@ Every original particle label is consequently preserved, including labels
 of non-root and atom-free lines. No prescribed-flow, reduction-indicator,
 certified-order, or equation-(5.59) identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

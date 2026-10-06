@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Original consumed bond equations at every compressed coordinate
@@ -20,6 +22,8 @@ including coordinates of zero source fibers. There is no source, contact,
 fullness, acyclicity, positivity or dimension premise. No independent cut
 law, singular-measure comparison or fixed-end composition is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Same-test integration in the original two-clock residual coordinates
@@ -16,6 +18,8 @@ This is an ordinary volume identity, including natural dimension zero
 and signed clocks. It does not evaluate a singular conditional measure at
 residual zero or establish the opposed C/C source disintegration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

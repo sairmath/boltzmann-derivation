@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14CanonicalZeroInput
+module
+
+public import Boltzmann.Estimates.Section14CanonicalZeroInput
 
 /-! # Proposition 14.4: the actual signed zero-tree integral on the original tree quotient -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

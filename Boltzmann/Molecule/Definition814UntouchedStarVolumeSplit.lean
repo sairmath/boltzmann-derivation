@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native volume splitting on the actual untouched original star edges
@@ -18,6 +20,8 @@ need no separate nonemptiness premise. Original fixed-end parameters are
 not in this integrated carrier. No contact/radial measure or full source
 law is identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

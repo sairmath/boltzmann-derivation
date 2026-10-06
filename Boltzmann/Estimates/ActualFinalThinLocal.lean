@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualCompletedLayerCaps
-import Boltzmann.Estimates.ActualPrefixTotalRankBudget
-import Boltzmann.Molecule.ActualThinComponentOwner
-import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
+module
+
+public import Boltzmann.Estimates.ActualCompletedLayerCaps
+public import Boltzmann.Estimates.ActualPrefixTotalRankBudget
+public import Boltzmann.Molecule.ActualThinComponentOwner
+public import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
 
 /-!
 # Actual local thin indices on the SAME completed finite-layer target
@@ -24,6 +26,8 @@ Original zero component counts, root and line exceptions,
 global thin ordering and the error top-layer scope remain
 separate. No ambient-survivor deletion or `def128Reaches` is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

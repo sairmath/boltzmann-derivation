@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
 
 /-!
 # The ledger input with the canonical deficit
@@ -29,6 +31,8 @@ root per atom-free initial-link tree, `Section92ActualLinkEmptyMatchingB`).
 
 No transfer is produced, and the deficit leaf-sum head is not stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

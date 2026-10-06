@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+module
+
+public import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
 
 /-!
 # One actual same-side-two step retains CURRENT spatial boxes
@@ -14,6 +16,8 @@ and the whole inherited clock/cap test. No ambient-AE transfer is used.
 The original full-real event is arbitrary and is enlarged on the right.
 Neither a finite continuation nor a whole-word/sharp estimate is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
 
 /-!
 # The actual first perpendicular fiber and second output parameters
@@ -14,6 +16,8 @@ velocity power remain in the SAME test. Joint measurability is derived
 from the actual decoded profile; possibly infinite values are allowed.
 No every-fixed boundary law or exchange of compact limits is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

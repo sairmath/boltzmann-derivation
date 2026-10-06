@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 
 /-!
 # The copied first bottom is the actual free top anchor on its own source
@@ -19,6 +21,8 @@ carriers. Empty components are untouched. This is the missing density
 alignment for the native one-fixed-bottom angular kernel, not an arbitrary
 fixed-fiber theorem or a replacement source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

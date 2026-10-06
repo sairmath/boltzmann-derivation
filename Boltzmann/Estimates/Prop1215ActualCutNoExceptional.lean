@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 
 /-!
 # Compose the same actual cut tallies without exceptional pieces
@@ -8,6 +10,8 @@ The existing literal free-first composition has exact additive Four cost.
 The reflection of original 33B pieces to native 33B pieces proves that
 this same composition retains their absence on both actual branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFourBound
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFourBound
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention
 
 /-!
 # Stage 3: the bounded SELECT Run followed by actual upper cleanup
@@ -10,6 +12,8 @@ Their chronological concatenation keeps the Four bound and original piece
 shapes. Its actual terminal partition is a UD molecule with proper lower
 layer and retains the good connections present immediately after SELECT.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

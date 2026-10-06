@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentCrossBottomGeometry
-import Boltzmann.Estimates.OriginalCrossBottomSignedRNPairing
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentCrossBottomGeometry
+public import Boltzmann.Estimates.OriginalCrossBottomSignedRNPairing
 
 /-!
 # Original complete-component Case 2 signed boundary output
@@ -25,6 +27,8 @@ orientation, a physical prescribed fiber, or an unrestricted Delta law.
 The imported pairing proof reuses the existing generic pairing lemma;
 this file adds no further analytic premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure
 
 /-!
 # Automatic positive/signed compatibility for the strict equation-(5.39) closure
@@ -10,6 +12,8 @@ strict finite-upper-class paper-root closure to that canonical family, so no
 separate compatibility witness remains.  The two strict source bridges and
 the upper integrability family are unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

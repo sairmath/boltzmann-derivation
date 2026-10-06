@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeRootPresentation
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+module
+
+public import Boltzmann.Molecule.Section14TreeRootPresentation
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
 
 /-! # Proposition 14.4: intrinsic ordered root ports respect original molecule isomorphisms -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

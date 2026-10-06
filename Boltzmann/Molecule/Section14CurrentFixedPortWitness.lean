@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Actual fixed-branch ports retain the Section 14 witness variables
@@ -10,6 +12,8 @@ compares those pairs. Its extracted pair law, fixed-port monotonicity and
 unchanged later deletion events give witnesses with the same original
 atom and maximal ov-segment after every actual later deletion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

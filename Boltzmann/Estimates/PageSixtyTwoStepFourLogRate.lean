@@ -1,9 +1,11 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
-import Boltzmann.Estimates.PageSixtyTwoTerminalRate
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
+public import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Legacy page-62 Step-4 endpoint after common scalar-owner migration
@@ -41,6 +43,8 @@ allocation, combined threshold, Formulae package, high-dimensional remainder
 estimate, Proposition 5.18 result, uniform-time statement, or Theorem 1
 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

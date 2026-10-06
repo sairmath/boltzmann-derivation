@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Empty-edge preservation by the actual general-cut phase-label equivalence
@@ -13,6 +15,8 @@ This does not assert full edge-form preservation: an original bond may
 label a new free end. It supplies no incidence commutation, fixed-origin
 classification, source-measure identity or extra hypothesis on the molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

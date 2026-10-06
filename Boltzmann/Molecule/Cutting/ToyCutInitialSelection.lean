@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutInitialState
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutInitialState
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
 
 /-!
 # Original selections at the actual initial state
@@ -8,6 +10,8 @@ The existing initial atom map selects exactly the supplied original atom
 set. This identity specializes the public free and fixed state maps to a
 literal first cut, without replacing their incidence maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

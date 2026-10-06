@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ContractiveLinearFactorization
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Estimates.ContractiveLinearFactorization
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Finite injective energy cancellation
@@ -20,6 +22,8 @@ assumed. The route, its readback and the ledger remain explicit premises.
 This file does not construct the actual cutting-tree route, manufacture
 its source alignment, or assert the full Proposition9.9 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

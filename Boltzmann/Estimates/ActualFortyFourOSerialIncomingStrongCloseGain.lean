@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFortyFourOSerialTwoTopStrongCloseGain
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Estimates.ActualFortyFourOSerialTwoTopStrongCloseGain
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # The serial incoming O/O whole-{44} strong-close gain
@@ -28,6 +30,8 @@ coefficient.
 No regularity, conditional-source identity, supplied L1 or far/time-gap case
 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualHistoryPhysicalWordChoice
-import Boltzmann.Molecule.Section15PrescribedWordRigidityAE
-import Boltzmann.HardSphere.Section15PrescribedSelectedWordCoverage
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.ActualHistoryPhysicalWordChoice
+public import Boltzmann.Molecule.Section15PrescribedWordRigidityAE
+public import Boltzmann.HardSphere.Section15PrescribedSelectedWordCoverage
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Actual prescribed flow measurability from the existing bounded word catalogue
@@ -18,6 +20,8 @@ flow-measurability premise remains. This concerns the computed prescribed
 rule; original geometric Definition-3.17 identification, the physical
 indicator, printed (7.8) and a global volume/integral law remain separate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

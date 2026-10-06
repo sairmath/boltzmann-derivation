@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderBackwardWordExistence
-import Boltzmann.HardSphere.AlexanderExtendedSemigroup
-import Mathlib.Data.Set.Finite.List
+module
+
+public import Boltzmann.HardSphere.AlexanderBackwardWordExistence
+public import Boltzmann.HardSphere.AlexanderExtendedSemigroup
+public import Mathlib.Data.Set.Finite.List
 
 /-!
 # Finite fibers from bounded actual reverse collision words
@@ -16,6 +18,8 @@ target, including its explicit stationary exceptional fallback. This is
 a statement about that exact representative, not a transfer of pointwise
 fiber information across an almost-everywhere equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

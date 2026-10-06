@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ScheduledFrontierIndexCut
-import Boltzmann.Molecule.ChronologicalStrictPastPrefix
-import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+module
+
+public import Boltzmann.Molecule.ScheduledFrontierIndexCut
+public import Boltzmann.Molecule.ChronologicalStrictPastPrefix
+public import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
 
 /-!
 # Genuine finite collision reachability at every actual closed-window query
@@ -27,6 +29,8 @@ does not yet transfer an arbitrary physical initial null set through the
 reduction-dependent particle labeling, or claim unrestricted selected-flow
 coverage, a prescribed-flow identity, or an integral-preservation law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

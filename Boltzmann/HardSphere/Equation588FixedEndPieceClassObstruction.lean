@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutLayersLabels
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.Equation588FixedEndQualifiedCounterexample
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutLayersLabels
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.Equation588FixedEndQualifiedCounterexample
 
 /-!
 # Fixed-end loss separates the actual Definition-5.11 piece classes
@@ -25,6 +27,8 @@ Source: complete Definitions 3.1--3.3, pages 25--27; Definition 5.7,
 pages 40--42; the actual Definition-5.11 quotient, pages 47--48;
 (5.87)--(5.88), pages 57--58; and ordinary Definition 8.1(3), pages 67--68.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

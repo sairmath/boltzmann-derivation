@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Uniform volume of a translated normal-velocity slab
@@ -21,6 +23,8 @@ AE restriction to a singular fiber. It does NOT bound the collision flux
 by delta: a shifted slab does not imply that bound. Original speed support,
 signed-time decomposition and an actual-source integral proof remain needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

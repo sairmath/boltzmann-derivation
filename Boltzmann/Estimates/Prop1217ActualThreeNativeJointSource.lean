@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualSingletonConditionalCompatibility
-import Boltzmann.Molecule.ActualThreeNativeOConsumer
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSingletonConditionalCompatibility
+public import Boltzmann.Molecule.ActualThreeNativeOConsumer
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # The actual Three native O operator preserves the original terminal joint law
@@ -17,6 +19,8 @@ by the existing actual whole-Three copy construction. The original past
 and full suffix remain in wholeSourceRest, with their actual mass. This
 is one terminal's joint source identity, not an independent fixed-tail law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

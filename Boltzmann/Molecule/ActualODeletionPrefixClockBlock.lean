@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionClockBlock
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualODeletionClockBlock
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Exact clock restoration after an actual finite O-deletion prefix
@@ -20,6 +22,8 @@ one-deletion integral equality, with no per-step source or mass premise.
 This is the deletion-prefix part of the actual regular-source operation
 chain, not a complete cutting/splitting sequence or unrestricted Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

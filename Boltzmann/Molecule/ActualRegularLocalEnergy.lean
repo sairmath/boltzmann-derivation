@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # Literal local energy conservation on the actual regular source
@@ -24,6 +26,8 @@ physical Delta. The descendant telescope and global Proposition 9.8 bound
 are separate consumers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

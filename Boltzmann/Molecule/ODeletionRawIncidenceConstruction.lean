@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionAtSiteExistence
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteExistence
 
 /-!
 # Canonical raw-incidence construction for one O-deletion site
@@ -7,6 +9,8 @@ This candidate production module exposes only the auditable raw-surgery result
 and its constructor from splice admissibility.  Canonical representatives,
 finite namings, and proof helpers remain implementation-private.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

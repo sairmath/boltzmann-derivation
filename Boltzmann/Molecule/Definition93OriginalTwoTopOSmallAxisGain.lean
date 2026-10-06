@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original two-fixed-top O small-axis gain
@@ -25,6 +27,8 @@ F.top1 has a speed bound; no extra fixed speed, profile measurability,
 contact, source law, L1 or ambient-AE transfer is assumed.
 This is not unrestricted Delta or complete Proposition 9.3/Section 6.
 -/
+
+@[expose] public section
 
 
 set_option autoImplicit false

@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneFreeTransport
-import Boltzmann.Estimates.WeightedLatticeLocalization
+module
+
+public import Boltzmann.Main.TheoremOneFreeTransport
+public import Boltzmann.Estimates.WeightedLatticeLocalization
 
 /-!
 # A reserved source weight and the genuine weighted free term
@@ -23,6 +25,8 @@ supplies the same finite, scale-uniform source-dependent coefficient.
 No evolved-density norm, desired Volterra bound, or ordinary norm
 finiteness of the solution is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

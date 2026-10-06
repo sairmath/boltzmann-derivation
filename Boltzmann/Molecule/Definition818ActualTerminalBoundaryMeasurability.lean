@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
 
 /-!
 # Joint measurability of the actual terminal fixed tuples
@@ -13,6 +15,8 @@ actual inverse child chart; its actual anchored fixed tuple is then used.
 No new reader, independent boundary, measurable-source hypothesis, or
 applied measure is introduced. Isolated empty-edge components remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

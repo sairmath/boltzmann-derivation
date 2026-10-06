@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarOuter
+module
+
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarOuter
 
 /-!
 # The far `{33A}` pair bound on sided leaves (node B5r, H1)
@@ -23,6 +25,8 @@ The `{2}` step is at most the indicator of its contact support (`..._two_leaf_co
 the `{3}` step against that indicator pays the tube bound (`section14_far_pair_outer_bound`, with
 exponent `+ 3`; one more logarithm absorbs nothing and gives the requested `+ 4`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

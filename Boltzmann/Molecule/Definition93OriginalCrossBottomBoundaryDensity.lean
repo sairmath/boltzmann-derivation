@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryWeightedTest
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryWeightedTest
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The original cross-bottom weighted native boundary density
@@ -21,6 +23,8 @@ Native profile measurability and base sigma-finiteness are derived.
 The RN conclusion is only almost everywhere under native ALL-fixed
 volume, not an every-prescribed-physical-fiber or unrestricted Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

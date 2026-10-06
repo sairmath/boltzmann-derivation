@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92NormalizedRegularReadback
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Section92OriginalPlusNoTwo
+module
+
+public import Boltzmann.Estimates.Section92NormalizedRegularReadback
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Section92OriginalPlusNoTwo
 
 /-!
 # The actual normalized regular source enters the qualified I2 input
@@ -13,6 +15,8 @@ used in the original associated-measure majorant, with the original gain
 scalar occurring once. No standard admissible proxy or fiber-null premise
 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

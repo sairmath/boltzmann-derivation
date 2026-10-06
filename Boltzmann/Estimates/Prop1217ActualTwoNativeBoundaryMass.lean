@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
-import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
+public import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Actual two-fixed native kernels at correlated regular boundaries
@@ -15,6 +17,8 @@ In particular its pointwise mass theorem is available at boundaries read
 from an ancestor, with no restriction of an ambient almost-everywhere law.
 This does not identify the remaining fixed subtree's native source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

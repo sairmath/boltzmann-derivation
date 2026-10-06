@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Equation (5.32) on Definition-5.11 classes
@@ -21,6 +23,8 @@ normalized physical chart `j |-> j - 1`.  It also does not construct the
 integrability family or density covariance, prove outer summability, or
 assert the complete equation-(5.34) identity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

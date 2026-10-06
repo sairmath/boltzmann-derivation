@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
-import Boltzmann.Molecule.Cutting.Section15TransUpActual
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
+public import Boltzmann.Molecule.Cutting.Section15TransUpActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # MAINTRDN central control replay on original complete molecules
@@ -13,6 +15,8 @@ No reversed molecule, output support, or cardinality-equivalent substitute
 is constructed. This module is the central replay interface, not the
 complete componentwise prefix or the quantitative Proposition 15.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

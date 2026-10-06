@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudTraceSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudTraceSelection
 
 /-!
 # Every 33B of the complete actual MAINUD upper loop lies in lower
@@ -9,6 +11,8 @@ the same recorded focus sweep preserves them and classifies its mixed
 pairs as 33A. Induction over the outer execution retains these facts on
 exactly its next upper/lower partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

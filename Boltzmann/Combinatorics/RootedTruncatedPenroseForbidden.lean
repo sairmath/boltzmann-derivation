@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseForest
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseForest
 
 /-!
 # Disjointness of the rooted Penrose forbidden set
@@ -8,6 +10,8 @@ the selected forest `F` as forbidden.  This file proves that fact directly
 from literal multigraph connectivity and graph distance.  Consequently
 `F ∩ FB(F) = empty` for either printed forbidden-set regime.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

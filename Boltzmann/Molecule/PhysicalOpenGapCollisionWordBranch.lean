@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
-import Boltzmann.HardSphere.ExtendedReductionOpenGapCollisionWord
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapCollisionWord
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
 
 /-!
 # Actual open-gap collision branches in original physical coordinates
@@ -26,6 +28,8 @@ atom count. This proves only actual-reduction coverage. The open-gap gate
 does not characterize endpoint or grazing behavior, construct an E-flow,
 prove branch disjointness, or make a selected physical flow measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

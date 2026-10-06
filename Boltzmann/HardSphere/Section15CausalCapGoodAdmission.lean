@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15ComponentCapsConverse
-import Boltzmann.HardSphere.Section15CanonicalExtendedWord
-import Boltzmann.Molecule.Section15ExtendedCausalWordAdmission
-import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
+module
+
+public import Boltzmann.HardSphere.Section15ComponentCapsConverse
+public import Boltzmann.HardSphere.Section15CanonicalExtendedWord
+public import Boltzmann.Molecule.Section15ExtendedCausalWordAdmission
+public import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
 
 /-!
 # The same actual E word is causally admitted on the cap-good region
@@ -19,6 +21,8 @@ pointwise admission result. A terminal collision is not executed in the
 strict word. Physical comparison with a supplied T certificate is a
 separate AE-rigidity consequence. No realization or (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

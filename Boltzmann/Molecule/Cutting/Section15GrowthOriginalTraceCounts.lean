@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
-import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
 
 /-!
 # Positive elementary original growth records and exact shape counts
@@ -13,6 +15,8 @@ Full original carrier and structural NoTwo remain explicit. The A count
 is a shape count, not physical Good; mixed cleanup retains its qualified
 two-sided order. Subsequent source-cell repair is a separate construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

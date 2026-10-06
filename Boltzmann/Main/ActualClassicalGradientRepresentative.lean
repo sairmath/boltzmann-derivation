@@ -1,6 +1,8 @@
-import Boltzmann.Main.ActualPointwiseAllVelocityBolRepresentative
-import Boltzmann.Estimates.SameRepresentativeClassical
-import Boltzmann.Estimates.TimeJointSpatialGradient
+module
+
+public import Boltzmann.Main.ActualPointwiseAllVelocityBolRepresentative
+public import Boltzmann.Estimates.SameRepresentativeClassical
+public import Boltzmann.Estimates.TimeJointSpatialGradient
 
 /-!
 # One actual classical representative with a time-joint spatial gradient field
@@ -31,6 +33,8 @@ common uncountable spatial event is used. This does not assert everywhere
 spatial differentiability, a finite gradient Bol norm, the differentiated
 equation, general weak/classical equivalence, or complete (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosureWitness
-import Boltzmann.Estimates.Section92ActualCellSymmetrizationB
-import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosureWitness
+public import Boltzmann.Estimates.Section92ActualCellSymmetrizationB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly
 
 /-!
 # The sector input on the Outputs without O-born empty ends, through the cell symmetrization
@@ -39,6 +41,8 @@ increase, and the leaf scalar decreases in the good count once
 The restricted witness input (equivalently the terminal theorem
 `MatchedEmptyTerminalWTargetB`) is not produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

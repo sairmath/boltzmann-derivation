@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
+module
+
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
 
 /-!
 # Piece-birth decomposition in equation (5.89)
@@ -24,6 +26,8 @@ construct a `RawIncidence`, glue edge or port carriers, turn interfaces into
 bonds, construct the merged Definition-3.20 molecule, or prove equation
 (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

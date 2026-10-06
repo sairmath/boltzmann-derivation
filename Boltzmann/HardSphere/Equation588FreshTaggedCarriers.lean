@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateLayerData
+module
+
+public import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateLayerData
 
 /-!
 # Exact freshening bridges for tagged and implemented candidate carriers
@@ -18,6 +20,8 @@ whole-carrier maps and exact atom layer are then proved.
 The required-label kernel is explicit. This module does not yet provide
 an edge-slot equivalence, full molecule isomorphism, or quotient equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

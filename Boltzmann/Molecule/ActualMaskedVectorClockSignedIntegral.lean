@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMaskedVectorClockIntegral
-import Boltzmann.Molecule.ActualVectorClockSignedGluing
+module
+
+public import Boltzmann.Molecule.ActualMaskedVectorClockIntegral
+public import Boltzmann.Molecule.ActualVectorClockSignedGluing
 
 /-!
 # Signed masked-profile integration on the actual vector/clock source
@@ -20,6 +22,8 @@ Every original radial profile and printed flux remains once, including
 empty carriers. This theorem does not integrate an independent fixed
 volume or assert a radial limit or unrestricted physical operator law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

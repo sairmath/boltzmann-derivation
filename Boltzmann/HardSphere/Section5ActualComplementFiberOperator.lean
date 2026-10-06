@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualComplementFiberPartition
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+module
+
+public import Boltzmann.HardSphere.Section5ActualComplementFiberPartition
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
 
 /-!
 # Actual equation-(5.30) complement-fiber operator collapse
@@ -10,6 +12,8 @@ fibers are finite. Actual forward null images put the entire partition on
 one output conull set before every signed density, yielding exactly the
 complementary truncated dynamics with coefficient one.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

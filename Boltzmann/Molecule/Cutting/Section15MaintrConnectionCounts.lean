@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
-import Boltzmann.Molecule.Cutting.ToyCrossBounds
-import Boltzmann.Molecule.Section15UpperClosureBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
+public import Boltzmann.Molecule.Cutting.ToyCrossBounds
+public import Boltzmann.Molecule.Section15UpperClosureBoundary
 
 /-!
 # Original connection identities remaining after MAINTR preprocessing
@@ -13,6 +15,8 @@ therefore lose at most twice the number of removed atoms. The source
 `10^4` relaxation uses the already proved literal componentwise SELECT2
 size and preprocessing cleanup bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

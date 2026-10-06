@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ODeletionPairPortGeometry
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.Prop97ODeletionPairPortGeometry
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # Literal raw after-fixing reflection through one actual O deletion
@@ -10,6 +12,8 @@ equivalence. Both side conditions use that same fixed-port set with the
 same selected port inserted. The original ambient still includes the
 deleted O atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
-import Boltzmann.Molecule.Cutting.ToyChildBound
-import Boltzmann.Molecule.Cutting.ToyMainMono
-import Boltzmann.Molecule.Cutting.ToyProper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
+public import Boltzmann.Molecule.Cutting.ToyChildBound
+public import Boltzmann.Molecule.Cutting.ToyMainMono
+public import Boltzmann.Molecule.Cutting.ToyProper
 
 /-!
 # Model III: upper atoms removed in pairs have no other surviving child
@@ -12,6 +14,8 @@ by the lower phase cannot change any other surviving lower atom or create
 a top fixed end at a surviving upper atom. This is the local mechanism behind
 the DOWN comparison in Proposition 11.22.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

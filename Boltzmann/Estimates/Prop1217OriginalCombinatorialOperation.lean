@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217HalfSomeOriginalOperation
-import Boltzmann.Estimates.Prop1217HalfNoneOriginalOperation
+module
+
+public import Boltzmann.Estimates.Prop1217HalfSomeOriginalOperation
+public import Boltzmann.Estimates.Prop1217HalfNoneOriginalOperation
 
 /-!
 # The original combinatorial operation in both lower-choice branches
@@ -13,6 +15,8 @@ printed original full-rho/C11 gain and all33 pieces are physically good.
 Uniform original constants supply the shifted numerical input internally.
 This is the core combinatorial operation; no integral extension is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Actual component ownership under the restriction line decoder
@@ -12,6 +14,8 @@ The original source and target well-formedness certificates and the supplied
 line equivalence are retained. No atom incidence, nonempty selection, or
 cardinality-based identification is assumed; atom-free lines are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

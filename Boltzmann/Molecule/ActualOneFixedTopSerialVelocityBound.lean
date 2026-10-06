@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original serial-velocity gain at an actual fixed top
@@ -28,6 +30,8 @@ tuple. There is no fixed-speed, source-finiteness, L1, readback, source-law
 or ambient-AE restriction premise. Other pairs, own norms, unrestricted
 Delta and full Proposition9.2/Section6 closure remain outside this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Recollision
-import Mathlib.SetTheory.Cardinal.Finite
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Real.Basic
+module
+
+public import Boltzmann.Molecule.Recollision
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Real.Basic
 
 /-!
 # The post-refining (PL) argument with exceptions
@@ -121,6 +123,8 @@ input is supplied by the caller from Remark 10.5.
    restriction to components containing some `X_j` is put back by the caller
    (`Proposition1211.p1211ComponentNumber`).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

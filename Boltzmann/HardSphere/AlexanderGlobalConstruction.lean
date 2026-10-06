@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderRegularAppend
-import Boltzmann.HardSphere.AlexanderInitialSeed
-import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPointwise
-import Boltzmann.HardSphere.BFKRawCollisionBound
+module
+
+public import Boltzmann.HardSphere.AlexanderRegularAppend
+public import Boltzmann.HardSphere.AlexanderInitialSeed
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPointwise
+public import Boltzmann.HardSphere.BFKRawCollisionBound
 
 /-!
 # Actual global modified trajectories outside the explicit null set
@@ -16,6 +18,8 @@ nongrazing, needed to compare the result with arbitrary other certificates.
 No governing-rule measurability, collision-count bound, trajectory
 realization or existence premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

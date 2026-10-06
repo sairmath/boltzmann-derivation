@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeRootCarriers
-import Boltzmann.Molecule.Section14DescendantCrossingBond
+module
+
+public import Boltzmann.Molecule.Section14TreeRootCarriers
+public import Boltzmann.Molecule.Section14DescendantCrossingBond
 
 /-! # Proposition 14.4: the actual child representative and its original cut edge -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

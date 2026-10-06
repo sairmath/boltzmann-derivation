@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodB
 
 /-!
 # Original-D 33B goodness along the same actual free tally replay
@@ -8,6 +10,8 @@ Extract its physical Good33B witness and transport its two end ports,
 velocity separation and atom clocks by the actual reader. The supplied
 tally and replay are unchanged, and the conclusion uses the original D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

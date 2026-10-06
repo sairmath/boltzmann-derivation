@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedPenroseTensorCarrier
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedPenroseTensorCarrier
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier
 
 /-!
 # Concrete tensor magnitude consumer with an actual molecule initial-link factor
@@ -52,6 +54,8 @@ cumulant; or prove Proposition 5.18, a zero-time correlation rate, a Main
 endpoint, or Theorem 1.  Empty carriers, dimension zero, and particle number
 zero remain included whenever the explicit premises allow them.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 
 /-!
 # Actual free DOWN pieces give original chronological runs and source costs
@@ -8,6 +10,8 @@ trace, and decode its exact tally to the original molecule. The unchanged
 Four count is paid by original carrier components. All original pieces are
 Two/Three/Four/33A, including the original intermediate erase for each pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

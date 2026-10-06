@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseCreationTrace
-import Boltzmann.Molecule.ODeletionSameAtomTargetIso
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationTrace
+public import Boltzmann.Molecule.ODeletionSameAtomTargetIso
 
 /-!
 # Recover the original tagged creation trace from actual surgeries
@@ -12,6 +14,8 @@ and no repetition then construct the original overlap schedule and trace.
 No second quotient, counting multiplicity or additional schedule index is
 introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

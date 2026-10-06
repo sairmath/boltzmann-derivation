@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ClusterChronology
-import Boltzmann.Molecule.Section14CyclicClusterBudget
-import Boltzmann.Molecule.ActualFeedbackClusterAlignment
+module
+
+public import Boltzmann.Molecule.Section14ClusterChronology
+public import Boltzmann.Molecule.Section14CyclicClusterBudget
+public import Boltzmann.Molecule.ActualFeedbackClusterAlignment
 
 /-!
 # Distinct original cyclic clusters occupy distinct Choice 2 ranks
@@ -10,6 +12,8 @@ zero. The existing exact/raw owner alignment and rooted rank injectivity
 place those positive clusters at distinct positions in the actual block
 chronology. This indexes the good contributions without counting any twice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

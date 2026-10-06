@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
-import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
 
 /-!
 # The actual complementary vector-coordinate volume chart
@@ -19,6 +21,8 @@ measure identification is NOT assumed or asserted here. In particular this
 file does not restrict ambient volume to a singular diagonal, identify the
 full hybrid source, or prove a radial-profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

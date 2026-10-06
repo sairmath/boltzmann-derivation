@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualResidualSliceApproximation
-import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Molecule.ActualResidualSliceApproximation
+public import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Joint integrability and bottom-integrated complementary residual approximation
@@ -28,6 +30,8 @@ Empty atom and complementary vector carriers are retained. Positive dimension
 and epsilon remain the actual approximation hypotheses.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

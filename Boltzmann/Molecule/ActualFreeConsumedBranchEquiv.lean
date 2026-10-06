@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
 
 /-!
 # Literal inherited consumed rows in the actual free output
@@ -10,6 +12,8 @@ decoder. We do not apply another consumed mask to the child. Its selected
 internal original neighbors keep their original Bool. The endpoint square
 uses the actual selected-predecessor incidence, including the top boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

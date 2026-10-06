@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopCrossVelocityBound
-import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopCrossVelocityBound
+public import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
 
 /-!
 # Actual fixed-top second cross-velocity source bound
@@ -18,6 +20,8 @@ C-only restriction remain. No extra contact, readback, source-law, L1,
 finite-mass or ambient-AE trace premise is introduced. No O serial gain,
 unrestricted Delta or full Proposition9.2/Section6 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

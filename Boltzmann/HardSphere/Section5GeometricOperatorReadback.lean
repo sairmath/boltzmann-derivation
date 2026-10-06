@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricPieceOperators
+module
+
+public import Boltzmann.HardSphere.Section5GeometricPieceOperators
 
 /-!
 # Read the full-coordinate geometric piece operator in original coordinates
@@ -7,6 +9,8 @@ The complete raw fiber is equivalent to the existing original piece
 fiber with every complementary coordinate fixed to the actual output.
 The exact input density and geometric support survive that equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514TopologicalReductionCertificateSplit
+module
+
+public import Boltzmann.HardSphere.Definition514TopologicalReductionCertificateSplit
 
 /-!
 # Remove the selected-local-flow representation from the reduction split
@@ -21,6 +23,8 @@ flow with the projection.  The projected certificate restriction and gluing
 interfaces remain unconstructed.  No equation (5.59), equation (5.60), or
 Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

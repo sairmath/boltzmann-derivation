@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleTruncationSource
-import Boltzmann.HardSphere.Proposition72BoundedLayerCode
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleTruncationSource
+public import Boltzmann.HardSphere.Proposition72BoundedLayerCode
 
 /-!
 # Actual truncation cuts enter the existing complete finite layer code
@@ -10,6 +12,8 @@ there: every induced empty line is an original root. No top clause B or D
 is assumed. The existing bounded presentation reader, atom/rank transport,
 complete incidence decoder and empty-edge bijection are reused unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

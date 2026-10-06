@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualAESourceGeometricOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualAESourceGeometricOperator
 
 /-!
 # Original unsigned geometric bound for the complete actual source
@@ -11,6 +13,8 @@ output conull set before all real densities, with no analytic domain premise.
 The body-event consumer uses the same proved norm-domination argument; its
 literal event factors are evaluated directly. All earlier statements remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

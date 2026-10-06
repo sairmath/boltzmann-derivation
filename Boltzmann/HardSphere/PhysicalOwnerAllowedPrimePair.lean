@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeIndexEquiv
-import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
-import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeIndexEquiv
+public import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
+public import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
 
 /-!
 # Actual retained potential pairs of physical owner-local AL-prime indices
@@ -23,6 +25,8 @@ trace, independently supplied local pair, interaction context, local flow,
 or complete local equation-(5.29) boundary is assumed or constructed.
 The existing full physical split/retained-boundary link remains explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

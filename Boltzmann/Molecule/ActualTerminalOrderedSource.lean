@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalRootGrouping
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+module
+
+public import Boltzmann.Molecule.ActualTerminalRootGrouping
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
 
 /-!
 # Whole original chain source in actual terminal order, with every signed clock
@@ -17,6 +19,8 @@ This is the whole-source Tonelli step. Identifying the terminal selected
 chains and earlier-root copies with the paper's native terminal operators,
 and their common remaining-profile limit, are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

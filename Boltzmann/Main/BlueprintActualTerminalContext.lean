@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintTheoremOneContract
-import Boltzmann.Molecule.Proposition325ParameterConstruction
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+module
+
+public import Boltzmann.Main.BlueprintTheoremOneContract
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 
 /-!
 # Actual positive-time parameter contexts from fixed scales
@@ -17,6 +19,8 @@ No initial law, native bound, class-integral rate or terminal producer is
 assumed or produced. The fixed numerical upper width does not change the
 physical width and is not used to infer an error estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

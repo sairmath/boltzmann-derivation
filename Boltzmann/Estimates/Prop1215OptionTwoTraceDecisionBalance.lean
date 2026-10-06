@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoDecisionDecrement
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoDecisionDecrement
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
 
 /-!
 # The exact decision balance along a genuine component trace
@@ -8,6 +10,8 @@ Every recorded step preserves the needed local geometry and removes
 exactly its own free-decision cost. Consequently the trace cost is the
 initial count minus the count on its same actual terminal partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

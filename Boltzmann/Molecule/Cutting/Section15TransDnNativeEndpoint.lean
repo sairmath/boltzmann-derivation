@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceIdentity
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceIdentity
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
 
 /-!
 # Exact saved reader for repaired TRANSDN continuation
@@ -9,6 +11,8 @@ the structured reader on the SAME central replay's actual fixed remainder.
 The final identity includes both the actual molecule and its reader.
 No terminal tree or final native count is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

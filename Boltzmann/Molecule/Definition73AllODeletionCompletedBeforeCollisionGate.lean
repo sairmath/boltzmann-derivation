@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
 
 /-!
 # Actual all-O-deleted completed-before gate on original physical particles
@@ -28,6 +30,8 @@ Whole D is not a total chronological order. Empty target atom carriers and
 atom-free lines are retained. This does not prove the complete physical
 indicator recursion or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

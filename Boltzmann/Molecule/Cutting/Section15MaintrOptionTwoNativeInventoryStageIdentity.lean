@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoCoreReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoCoreReaders
 
 /-!
 # Exact saved reader pairs at the actual Option 2 stage boundaries
@@ -8,6 +10,8 @@ Source: Definition 15.9 Option 2(1)--(4). Every identity includes the
 original-source coordinate function. The dual component stage uses its
 proved identical fixed trace, never a choice of a same-data reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14OriginalTreeIntegralRecurrence
-import Boltzmann.Molecule.Section14ZeroCollisionIntegral
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeIntegralRecurrence
+public import Boltzmann.Molecule.Section14ZeroCollisionIntegral
 
 /-! # Equation (14.20): the actual original tree in physical root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

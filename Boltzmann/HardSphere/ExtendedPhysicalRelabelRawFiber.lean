@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+module
+
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
 
 /-!
 # Conjugacy on literal raw fibers from two null-image laws
@@ -9,6 +11,8 @@ map and its conjugate. Both forward null-image laws discard the images
 of every exceptional original input. The resulting equivalence retains
 the exact relabeling of each original point in both directions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

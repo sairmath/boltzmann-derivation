@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
-import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
-import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
-import Boltzmann.Molecule.Section15NativeConnectivity
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
+public import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
+public import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
+public import Boltzmann.Molecule.Section15NativeConnectivity
 
 /-!
 # Complete native Option 1 inventory in actual cut order
@@ -15,6 +17,8 @@ Option 1 theorems then give one native component for emitted outputs,
 whereas the separately retained residuals have no native component.
 Fullness and NoTwo remain explicit source inputs, not external axioms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

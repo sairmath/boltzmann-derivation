@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
-import Boltzmann.Molecule.ODeletionGlobalConfluence
+module
+
+public import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
 
 /-!
 # Comparing an independent restricted deletion with the global restriction
@@ -20,6 +22,8 @@ compatibility is assumed. Both complete chains are actual supplied or
 constructed witnesses. This does not identify any prescribed flow,
 collision oracle, or truncated-flow order factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

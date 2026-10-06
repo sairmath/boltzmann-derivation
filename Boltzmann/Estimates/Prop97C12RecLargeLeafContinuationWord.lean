@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
-import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
+public import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 # Continue or replace each leaf on its own physical cell (cc, P12.11)
@@ -24,6 +26,8 @@ kept, and the leaf count does not change.
 
 Nonclaims: no classification, gain or payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

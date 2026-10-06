@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition322MixedEndDecoration
-import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
+module
+
+public import Boltzmann.HardSphere.Definition322MixedEndDecoration
+public import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
 
 /-!
 # Actual mixed source steps and complete end-retagged source evaluation
@@ -11,6 +13,8 @@ chains and pieces are freely retagged together. Actual cut/source step
 naturality also holds for mixed pieces under their original inherited
 physical labels; no source class or multiplicity is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

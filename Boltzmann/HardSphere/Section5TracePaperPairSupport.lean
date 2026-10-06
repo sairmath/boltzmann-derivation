@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TracePaperEdgeReadback
-import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
+module
+
+public import Boltzmann.HardSphere.Section5TracePaperEdgeReadback
+public import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
 
 /-!
 # Actual timed interactions at the creation-trace paper boundary
@@ -8,6 +10,8 @@ Canonical reconstruction uses exactly the original component restrictions.
 The edge readers below retain both complete edge pieces while identifying
 their molecule and original edge together.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

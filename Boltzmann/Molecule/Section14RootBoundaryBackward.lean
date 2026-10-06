@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
+module
+
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
 
 /-!
 # The actual root-boundary decoration leaves the backward fiber unchanged
@@ -11,6 +13,8 @@ ports, contact equations, clocks and literal top readers agree. Native
 Dirac/zero alternatives therefore identify the two fibers without a
 volume-exceptional input or a new associated measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

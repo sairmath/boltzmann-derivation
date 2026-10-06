@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133NativeOriginal
-import Boltzmann.Molecule.Cutting.Prop133PreprocessedPairGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativeOriginal
+public import Boltzmann.Molecule.Cutting.Prop133PreprocessedPairGain
 
 /-!
 # Original Proposition 13.3 as same-tally raw 33A gain
@@ -9,6 +11,8 @@ splitting data. The original source counts and printed power hierarchy pay
 the raw 33A count of the resulting complete tally. This permits evaluating
 the original physical D only after literal native-to-original replay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.HardSphere.CanonicalPositiveBandLiteralLabels
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.HardSphere.CanonicalPositiveBandLiteralLabels
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
 
 /-!
 # A physical C-reduction of every actual subset path almost everywhere
@@ -16,6 +18,8 @@ has all lines continuing to the original layer's root boundary.
 Only existence is proved here. Uniqueness on the older, wider decorated
 molecule carrier and the (5.2) sum are not asserted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

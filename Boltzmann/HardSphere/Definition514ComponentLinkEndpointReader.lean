@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
 
 /-!
 # Exact initial-link endpoint readers for canonical component families
@@ -16,6 +18,8 @@ particle-line ends are preserved. No original link is assumed to lie in
 some component slot: the link-family reader uses only the internal-link
 subtype, and asserts no ambient isomorphism or outer decoder injectivity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

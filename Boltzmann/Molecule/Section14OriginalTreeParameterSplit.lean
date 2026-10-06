@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14OriginalBinarySplit
-import Boltzmann.Molecule.Section14ZeroCollisionFormula
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Section14OriginalBinarySplit
+public import Boltzmann.Molecule.Section14ZeroCollisionFormula
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Proposition 14.4: original root/child angular product coordinates
@@ -12,6 +14,8 @@ equivalences then separate exactly one native root angular triple and the
 two complete child parameter families. Missing children have the native
 empty-product measure. The arbitrary whole source test is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

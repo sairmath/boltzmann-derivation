@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Literal raw prefixes retaining every original particle line
@@ -32,6 +34,8 @@ layers. No completed-before/history-oracle identification, prescribed
 trajectory, complete MoleculeData well-formedness or Proposition 7.5 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

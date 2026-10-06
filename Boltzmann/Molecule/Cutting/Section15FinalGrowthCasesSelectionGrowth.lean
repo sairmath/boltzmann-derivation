@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSource
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSource
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
 
 /-!
 # The long-chain branch produces a genuine complete growth execution
@@ -15,6 +17,8 @@ the proved upper-lowest/lower-highest existential order. The final scalar
 margin counts actual {33A} and {4} SHAPES; it is not a good/bad or native
 classification theorem, and does not prove physical goodness or subcase bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

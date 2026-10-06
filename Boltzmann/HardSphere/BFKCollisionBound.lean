@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKFiniteCollisionBound
-import Boltzmann.HardSphere.BFKTrajectoryNormalization
-import Boltzmann.HardSphere.BFKCollisionNumerics
+module
+
+public import Boltzmann.HardSphere.BFKFiniteCollisionBound
+public import Boltzmann.HardSphere.BFKTrajectoryNormalization
+public import Boltzmann.HardSphere.BFKCollisionNumerics
 
 /-!
 # The BFK bound for actual finite Euclidean hard-sphere paths
@@ -17,6 +19,8 @@ such reflections, including sequences whose positive flight times approach
 a finite limiting time. It does not by itself construct a trajectory from
 initial data or identify an arbitrary raw path with this representation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

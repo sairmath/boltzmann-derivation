@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
-import Boltzmann.Molecule.Cutting.Section15TransActual
-import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+public import Boltzmann.Molecule.Cutting.Section15TransActual
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
 
 /-!
 # Exact actual central TRANS output correspondence and counts
@@ -12,6 +14,8 @@ no output. Thus source piece counts count the constructed complete output
 molecules, not merely abstract cuts with an equal final atom cardinality.
 The A-type shape is not identified with physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

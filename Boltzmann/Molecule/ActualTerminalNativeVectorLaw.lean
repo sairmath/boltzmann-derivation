@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalStarBlocks
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualTerminalStarBlocks
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Independent vector factors at one actual terminal
@@ -20,6 +22,8 @@ components and dimension zero remain. Identification with terminal canonical
 contact kernels, actual copied fixed incidence, radial factors and the common
 joint profile limit are separate from this vector-source theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

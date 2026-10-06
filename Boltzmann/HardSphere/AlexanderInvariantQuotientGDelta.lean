@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowGlobalOriginal
-import Boltzmann.HardSphere.AlexanderQuotientMeasure
-import Mathlib.Topology.GDelta.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowGlobalOriginal
+public import Boltzmann.HardSphere.AlexanderQuotientMeasure
+public import Mathlib.Topology.GDelta.Basic
 
 /-!
 # The exact invariant quotient carrier is the full window intersection
@@ -17,6 +19,8 @@ free subset, is exactly a countable intersection of the proved open
 finite-window domains. Its G-delta and Borel properties are now derived;
 they were not inferred earlier from mere residuality or conullness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

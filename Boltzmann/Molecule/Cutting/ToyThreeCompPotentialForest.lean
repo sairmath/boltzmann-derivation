@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCount
-import Boltzmann.Molecule.Cutting.ToyForestCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCount
+public import Boltzmann.Molecule.Cutting.ToyForestCount
 
 /-!
 # Model II: cancellation of untouched forest components
@@ -8,6 +10,8 @@ The boundary map is used only on affected components. Whole untouched
 components cancel in the component difference, including when the current
 molecule is a forest with several components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualMixedGraphSupportRestriction
-import Boltzmann.Molecule.ActualMixedClockPartnerVolume
+module
+
+public import Boltzmann.Estimates.ActualMixedGraphSupportRestriction
+public import Boltzmann.Molecule.ActualMixedClockPartnerVolume
 
 /-!
 # Actual literal mixed graph: domain volume times the complete-word supremum
@@ -15,6 +17,8 @@ assumed. All current native kernels, epsilon factors, literal Q, graph,
 radius indicator, B and arbitrary compensation remain INSIDE complete J.
 No supremum is moved through a native operator or an outer normal integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

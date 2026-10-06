@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+module
+
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
 
 /-!
 # Point 2: localization at every original bottom input
@@ -11,6 +13,8 @@ coefficient sum is exactly the product of the original input Bol norms.
 The measurable majorants keep the full original time domain and velocity
 cutoff. No estimate of the output or of an operation subcase is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidence
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidence
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Total naming extensions restricted to actual retained identities
@@ -9,6 +11,8 @@ atoms and edges it is exactly the existing carrier equivalence and is
 injective there. Every edge of a retained-atom traversal has a retained
 port witness, so no fallback value represents a missing traversal object.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

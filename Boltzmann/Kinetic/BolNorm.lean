@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # The `Bol_beta` norm of equation (1.15)
@@ -27,6 +29,8 @@ triangle inequality, no completeness, and no relation to the `L^infinity`
 Maxwellian bound of (1.16) is claimed.  Those are separate statements and the
 plan lists them separately.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

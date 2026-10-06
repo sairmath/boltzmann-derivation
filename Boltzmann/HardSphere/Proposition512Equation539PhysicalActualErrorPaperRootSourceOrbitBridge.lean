@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
 
 /-!
 # Support-aware paper-root actual source-to-orbit bridge
@@ -16,6 +18,8 @@ explicit.
 The target is the actual equation-(5.17) orbit.  It is neither the signed
 Penrose error nor the unsigned equation-(5.32) upper orbit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

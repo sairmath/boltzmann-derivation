@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
-import Boltzmann.Estimates.Section92ActualWordReadbackB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
+public import Boltzmann.Estimates.Section92ActualWordReadbackB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The weighted Covered source on the same actual extended word graph
@@ -26,6 +28,8 @@ amplitude for the actual extended primitive, not a line-count payment, a
 whole word rate, or a new source measure identity. No `NoThirtyThreeB` is
 assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

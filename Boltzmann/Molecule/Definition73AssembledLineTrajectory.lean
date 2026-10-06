@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual line-by-line assembly on normalized particle labels
@@ -21,6 +23,8 @@ the latter is derived from the whole strict domain and actual lifespan law.
 No local-clock shift, literal-minus input replacement, layer reindexing,
 admissibility, reduction certificate or physical-indicator equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

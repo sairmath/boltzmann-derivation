@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
-import Boltzmann.Molecule.Cutting.Definition94PairRemainderBridge
+module
+
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
+public import Boltzmann.Molecule.Cutting.Definition94PairRemainderBridge
 
 /-!
 # Actual raw pair ports and the same component Good44 clause
@@ -10,6 +12,8 @@ input is a field of the genuine pair certificate: actual pair shape,
 owned free ends, raw auxiliary-cut shape, and the two inequalities on the
 same context.  The Good44 conclusion is derived, not an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

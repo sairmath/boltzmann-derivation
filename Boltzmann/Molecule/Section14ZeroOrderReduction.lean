@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ZeroOrderDynamics
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderDynamics
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
 
 /-!
 # The actual prescribed zero-order trajectory reduces to the original molecule
@@ -10,6 +12,8 @@ empty edge, so the assembly equals the proved one-particle prescribed
 free trajectory at every time. This supplies the original physical
 reduction indicator; no reduction or indicator identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

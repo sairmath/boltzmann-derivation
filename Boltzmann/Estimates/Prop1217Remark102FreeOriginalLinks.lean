@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217Remark102FreeReplayCount
-import Boltzmann.Molecule.ActualCutClassReflection
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102FreeReplayCount
+public import Boltzmann.Molecule.ActualCutClassReflection
 
 /-!
 # Native OWN links are the original OWN links at literal source ports
@@ -9,6 +11,8 @@ the actual general cut. Reached bottom ends retain their original identity.
 The native internal replacement pairs therefore read the original OWN
 relation. No source-link hypothesis or change to D.initialLink is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

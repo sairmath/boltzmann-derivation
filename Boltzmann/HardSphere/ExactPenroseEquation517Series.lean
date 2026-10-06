@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation526RegularError
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation526RegularError
 
 /-!
 # Exact operator-series algebra toward equation (5.17)
@@ -24,6 +26,8 @@ operator terms across their composite equivalence remain explicit inputs.
 In particular, no theorem below is named or documented as the complete
 physical equation (5.17).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

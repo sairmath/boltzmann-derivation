@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Contact
+module
+
+public import Boltzmann.HardSphere.Contact
 
 /-!
 # Collision-glued hard-sphere phase spaces
@@ -20,6 +22,8 @@ Neither quotient is yet equipped with a smooth-manifold structure.  In
 particular, this file does not turn the left-continuous representative of the
 flow on `D_N` into an ambient diffeomorphism.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

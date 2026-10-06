@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationCodeRealization
-import Boltzmann.Molecule.InitialGainDecoration
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationCodeRealization
+public import Boltzmann.Molecule.InitialGainDecoration
 
 /-!
 # Exact initial-gain coordinates on the existing complete molecule code
@@ -9,6 +11,8 @@ An additional exact-cardinality subset of its first line carrier records
 the actual gain ends. The existing original-molecule decoder transports
 these coordinates, so equality also recovers the gain decoration.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

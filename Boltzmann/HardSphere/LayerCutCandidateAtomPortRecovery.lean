@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+module
+
+public import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
 
 /-!
 # Actual candidate atoms and ports recover original identities and fields
@@ -14,6 +16,8 @@ Source: Definition 3.1, printed pages 25--27, Definition 3.18 on page 31,
 and the layer merge (5.87)--(5.88), pages 57--58. Every original atom and
 port is retained; equality of counts is not used to replace an incidence map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

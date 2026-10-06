@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317CandidateSourceHistory
-import Boltzmann.Molecule.Definition317CandidateSourcePrescribed
-import Boltzmann.Molecule.Definition317CandidateSourceLineReadback
-import Boltzmann.Molecule.CompletedPrescribedCountTransport
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceHistory
+public import Boltzmann.Molecule.Definition317CandidateSourcePrescribed
+public import Boltzmann.Molecule.Definition317CandidateSourceLineReadback
+public import Boltzmann.Molecule.CompletedPrescribedCountTransport
 
 /-!
 # A genuine local relative candidate on the original source history
@@ -17,6 +19,8 @@ layer start and with the ORIGINAL width tau. Every relative-witness field
 is constructed. No local candidate, desired history equality, geometric
 support implication or whole-to-piece gate equivalence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyClockAE
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyClockAE
 
 /-!
 # Literal strict-time cuts before the candidate's final clipped layer
@@ -9,6 +11,8 @@ relative candidate and from the actual whole reduction. The equality is
 deduced from eventwise early identity. It neither changes the candidate's
 last window nor extends identity to its final or higher ambient layers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

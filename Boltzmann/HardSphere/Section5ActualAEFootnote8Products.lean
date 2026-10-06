@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PenroseFootnote8Order
-import Boltzmann.HardSphere.Section5ActualAEAllowedRelabel
+module
+
+public import Boltzmann.HardSphere.Section5PenroseFootnote8Order
+public import Boltzmann.HardSphere.Section5ActualAEAllowedRelabel
 
 /-!
 # Actual regular Penrose products from the original Footnote-8 relabeling
@@ -14,6 +16,8 @@ The shared INITIAL conull set precedes every trace, realization, molecule
 presentation and Footnote-8 relabeling. No condition on an output preimage
 is deduced from this initial-domain result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

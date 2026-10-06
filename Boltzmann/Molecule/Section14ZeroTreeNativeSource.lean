@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14ZeroTreeSourceFactorization
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeSourceFactorization
 
 /-! # Proposition 14.4: the actual source in separated native coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

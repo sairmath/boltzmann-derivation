@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215OptionTwoFreeRemainder
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoFreeRemainder
 
 /-!
 # Geometry of the next component on the changing Option 2 carrier
@@ -8,6 +10,8 @@ partition. Both it and its complement are parent-convex. Its forest and
 fullness are inherited from the remaining lower set. The current printed
 one-bond test to upper gives its unique actual incoming boundary bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

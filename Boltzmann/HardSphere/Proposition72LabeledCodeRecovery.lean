@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72CutCodeCompatibility
-import Boltzmann.HardSphere.Proposition72RootLabelCoordinates
-import Boltzmann.HardSphere.Equation588TerminalRootLabelNaturality
+module
+
+public import Boltzmann.HardSphere.Proposition72CutCodeCompatibility
+public import Boltzmann.HardSphere.Proposition72RootLabelCoordinates
+public import Boltzmann.HardSphere.Equation588TerminalRootLabelNaturality
 
 /-!
 # Actual code equality recovers the original root-labeled molecule class
@@ -11,6 +13,8 @@ Definition-3.3 label law. The existing source-derived cut kernels and full
 physical source reassembly are reused. Intermediate root labels and all
 non-root labels remain unrecorded and are never assumed preserved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

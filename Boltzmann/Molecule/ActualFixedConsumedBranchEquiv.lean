@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualCutCreatedSimplePair
-import Boltzmann.Molecule.ActualCutNativeCopyFactor
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+module
+
+public import Boltzmann.Molecule.ActualCutCreatedSimplePair
+public import Boltzmann.Molecule.ActualCutNativeCopyFactor
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
 
 /-!
 # Actual fixed-side consumed O branches of one cut
@@ -13,6 +15,8 @@ It retains the real output allocation and every inherited/empty coordinate.
 The subsequent child-branch geometry uses genuine transported presentation
 families, not an alignment input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

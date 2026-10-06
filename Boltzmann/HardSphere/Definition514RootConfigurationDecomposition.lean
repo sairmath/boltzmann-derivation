@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
 
 /-!
 # Root-coordinate decomposition for Definition 5.14
@@ -14,6 +16,8 @@ This is a coordinate decomposition only.  It neither asserts that the
 Penrose integrand is component-local nor factors an operator or integral,
 and it does not prove (5.58), (5.61), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

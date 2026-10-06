@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
 
 /-!
 # A 2CONNUP pair breaks relevant segments only through its upper atom
@@ -10,6 +12,8 @@ inside an active upper focus, where global upper no-top is unavailable.
 After the upper half of a pair is removed, its lower partner has degree
 two, so the partner cannot break any additional upper-crossing segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

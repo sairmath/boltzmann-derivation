@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Definition 7.3 fixed-parameter phase fiber
@@ -14,6 +16,8 @@ No measure on the fixed block is integrated here.  In particular, no ambient
 product-volume or subtype-volume preservation statement is asserted for the
 fixed slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

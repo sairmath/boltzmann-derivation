@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedSelectedSpine
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedSpine
 
 /-!
 # Actual source equality for selected C/O nodes between kept native steps
@@ -11,6 +13,8 @@ to actual fixed children, and cancels only the selected normal-three surface
 factor. Geometric choices and the SAME O incoming witnesses precede every
 analytic parameter. No step source equality is a public premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

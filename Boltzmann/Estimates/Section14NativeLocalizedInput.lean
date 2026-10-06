@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14AllEdgeLocalizedInput
-import Boltzmann.Molecule.Section14RootSegmentLocalizedInput
+module
+
+public import Boltzmann.Estimates.Section14AllEdgeLocalizedInput
+public import Boltzmann.Molecule.Section14RootSegmentLocalizedInput
 
 /-!
 # Actual native tests for the Section 14 localized pieces
@@ -11,6 +13,8 @@ resulting measurable test has global native position/velocity support and
 keeps the original strict clock domain through recovery. Its normalized
 native integral is the same actual density at every observation phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

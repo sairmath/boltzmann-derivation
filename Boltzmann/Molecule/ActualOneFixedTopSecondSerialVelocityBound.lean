@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopSerialVelocityBound
-import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSerialVelocityBound
+public import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
 
 /-!
 # Actual fixed-top second serial-velocity source bound
@@ -19,6 +21,8 @@ No assumed source law, pair identity, finite mass, L1 or fixed-speed
 premise is added. This does not prove the excluded O serial pair,
 unrestricted Delta, other pairs, or full P9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

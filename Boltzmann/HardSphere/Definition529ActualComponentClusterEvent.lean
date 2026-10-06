@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Actual local and original reconstructed cluster events
@@ -20,6 +22,8 @@ Only individual corresponding cluster factors are compared. This does not
 identify pair-interaction factors, the certified overlap-order factor, an
 independently prescribed component flow, or the full operator in (5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
 
 /-!
 # Joint measurability of the actual weighted inverse test and its zero slice
@@ -15,6 +17,8 @@ complementary-residual pullback is therefore jointly measurable, including
 empty carriers. No ambient AE assertion is restricted to the zero slice.
 This prerequisite makes no measure transport, limit or physical Q claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

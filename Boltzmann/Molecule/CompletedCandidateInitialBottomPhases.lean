@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
 
 /-!
 # Actual initial bottom phases of completed prescribed C-candidates
@@ -12,6 +14,8 @@ first-layer convention. Its virtual phase is therefore the actual initial
 phase of that line's named physical particle. No bottom-at-zero premise or
 new associated reduction with a substituted horizon is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

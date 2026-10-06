@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ExactTGaussianClock
-import Boltzmann.Estimates.Section14SubleadingGammaAbsorption
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Section14TreeClassEmbedding
+module
+
+public import Boltzmann.Estimates.Section14ExactTGaussianClock
+public import Boltzmann.Estimates.Section14SubleadingGammaAbsorption
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
 
 /-!
 # Original exact-T input receives the P9.8 flux absorption
@@ -19,6 +21,8 @@ existing angular fluxes, not an additional flux inserted into the original
 already weighted integral. Consumer: original-q allocation in (14.28)/P6.1.
 No cut-source law, terminal factor allocation or final estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

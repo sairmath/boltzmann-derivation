@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
-import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+public import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
 
 /-!
 # Actual local flow volume on its genuine source and target
@@ -17,6 +19,8 @@ volume certificate, trajectory extension or carrier-preimage premise is
 accepted by the physical conclusion. The displayed time stays inside the
 actual positive centered matching horizon, including its endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

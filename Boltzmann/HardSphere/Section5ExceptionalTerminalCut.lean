@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5StructuralPieceReplay
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+module
+
+public import Boltzmann.HardSphere.Section5StructuralPieceReplay
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
 
 /-!
 # The complete original cut for full exceptional-terminal sources
@@ -18,6 +20,8 @@ same structural splice used by an actual error terminal, without requiring
 terminal regularity or terminal root descent. Its consumer is the forward
 geometric support proof needed for the original Chapter-5 error bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

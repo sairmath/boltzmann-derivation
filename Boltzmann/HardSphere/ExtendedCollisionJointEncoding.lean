@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
 
 /-!
 # Measurable truncation and decoding of collision-event sequences
@@ -8,6 +10,8 @@ collision events.  They impose no measurable choice of a collision word.
 An optional event is retained precisely when its time is strictly before the
 observation time.  The integer decoder reads the first absent event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

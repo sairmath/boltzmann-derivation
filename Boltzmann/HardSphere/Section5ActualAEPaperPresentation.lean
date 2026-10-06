@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
-import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
+public import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
 
 /-!
 # Complete actual paper weight under physical presentation changes
@@ -10,6 +12,8 @@ The existing actual time-choice theorem then compares all three original
 paper factors on one physical-input conull set. No first-contact convention,
 order certificate or support restriction is added to the original weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

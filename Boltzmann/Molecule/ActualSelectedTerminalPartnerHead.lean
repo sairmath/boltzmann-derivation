@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedOriginalPartnerSlot
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Molecule.ActualSelectedOriginalPartnerSlot
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # The SAME original-selected partner at its actual fixed-leaf terminal
@@ -16,6 +18,8 @@ the fixed slot0 premise from H's type. It has no partner/F alignment, restored
 state, source-AE, positivity or component-connectivity premise. All empty
 spectators remain in the fixed leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

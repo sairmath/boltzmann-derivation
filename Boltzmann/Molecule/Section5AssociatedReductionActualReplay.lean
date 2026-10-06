@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5AssociatedReductionReplay
+module
+
+public import Boltzmann.Molecule.Section5AssociatedReductionReplay
 
 /-!
 # Genuine C-reductions replay their actual chronological histories
@@ -14,6 +16,8 @@ This is the real-reduction-to-replay direction with its reduction-induced
 physical chart. It does not assert existence of an arbitrary reduction,
 the converse geometric classification, or the Footnote-6 carrier convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14AllBottomLocalization
-import Boltzmann.Molecule.Section14MixedInputProduct
-import Boltzmann.Estimates.Section14SubleadingInputGain
+module
+
+public import Boltzmann.Estimates.Section14AllBottomLocalization
+public import Boltzmann.Molecule.Section14MixedInputProduct
+public import Boltzmann.Estimates.Section14SubleadingInputGain
 
 /-!
 # The actual mixed input supplies Point 2's local pieces and epsilon gain
@@ -11,6 +13,8 @@ layer remainder bound. Their finite product pays epsilon^(theta |V|);
 every piece retains the two original Maxwellian exponents, the strict
 clock domain, every original bottom factor and the velocity cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

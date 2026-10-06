@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition63ProducerSuppliedClassRate
-import Boltzmann.Estimates.Section15SuppliedClassRateProof
+module
+
+public import Boltzmann.Main.Proposition63ProducerSuppliedClassRate
+public import Boltzmann.Estimates.Section15SuppliedClassRateProof
 
 /-!
 # Theorem 1 from the Section 15 supplied-class rate
@@ -14,6 +16,8 @@ reduces Theorem 1 (at `Γ = section15GammaThreshold d`) to the per-class rate
 `Section15SuppliedClassRateProof.section15SuppliedClassRate_holds`. Their composition is
 Theorem 1 for every dimension `d ≥ 2`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

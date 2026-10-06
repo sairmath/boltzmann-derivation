@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossing
 
 /-!
 # Original good crossings: actual lost segments and two-mark representatives
@@ -10,6 +12,8 @@ port argument preserves the original edge identity and makes the chosen
 representatives injective. Bounding the actual lost-segment set along the
 upper algorithm is a separate obligation, not a numerical premise here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

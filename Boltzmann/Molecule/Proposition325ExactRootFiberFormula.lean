@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+module
+
+public import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 
 /-!
 # Exact-root-fiber formulas for Proposition 3.25
@@ -24,6 +26,8 @@ exact existence statement is only a proposition: no unconditional inhabitant
 is constructed.  This file proves no Proposition 5.18 result, analytic
 estimate, rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

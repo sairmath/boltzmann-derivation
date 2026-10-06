@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
-import Boltzmann.Molecule.Definition73ClockBlockSuccessor
-import Boltzmann.Molecule.Definition73ClockBlockAppendObservable
+module
+
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
+public import Boltzmann.Molecule.Definition73ClockBlockSuccessor
+public import Boltzmann.Molecule.Definition73ClockBlockAppendObservable
 
 /-!
 # Exact original-source reconstruction from the finite deferred clock block
@@ -24,6 +26,8 @@ retain all original chronology and window indicators. This result keeps
 the genuine correlated history/bottom source and does not identify its
 phase marginal with native volume or close general Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

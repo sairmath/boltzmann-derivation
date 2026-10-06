@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.ActualRootClockDomain
-import Mathlib.MeasureTheory.Integral.Marginal
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.ActualRootClockDomain
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-!
 # Actual root-coordinate clock Fubini
@@ -21,6 +23,8 @@ No binary branching, integrability, precomputed volume, source kernel,
 projected-volume estimate or final descendant-factor formula is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # Genuine time translation of extended hard-sphere certificates
@@ -8,6 +10,8 @@ essential to recover a collision at the new endpoint from its right-hand
 velocity jump. The governing rule is the constant-true Definition 4.1 rule;
 no restart invariance is claimed for arbitrary history-dependent rules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

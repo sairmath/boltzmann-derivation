@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Uniform transfer from original bottom volume to physical initial coordinates
@@ -25,6 +27,8 @@ selection is needed. No trajectory or associated reduction is assumed.
 This is a genuine reference-coordinate theorem, not a prescribed-flow
 identity, a printed input-sign correction or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

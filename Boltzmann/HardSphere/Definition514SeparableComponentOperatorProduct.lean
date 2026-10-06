@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514LocalizedOperatorFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514LocalizedOperatorFactorization
 
 /-!
 # Actual lifted linear operators on separable component inputs
@@ -16,6 +18,8 @@ residual factor is kept even for an empty residual configuration. These
 theorems identify no local operator with a physical flow or Penrose operator;
 the actual carrier-exact equation-(5.14)/(5.59) law remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

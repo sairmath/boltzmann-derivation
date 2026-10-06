@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Definitions 8.9, 8.10, 8.11 and 8.16: operation sequences on components
@@ -54,6 +56,8 @@ molecule obtained after all deletions.  This module therefore covers the
 cutting-and-splitting part of an operation sequence; it makes no claim about
 Definition 8.1 or Definition 8.12.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

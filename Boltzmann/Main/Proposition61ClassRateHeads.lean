@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition61CoveredClosureOfPieceRates
+module
+
+public import Boltzmann.Main.Proposition61CoveredClosureOfPieceRates
 
 /-!
 # The per-class (14.28) rate heads of the covered Proposition 6.1
@@ -77,6 +79,8 @@ No rate, count or piece bound is proved here. The heads are open producer
 obligations (nodes B2, B3, B5, B6 of the closure plan); their summation into
 `CoveredP61ContextualPieceRates` is a separate module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.IntervalComponentUnions
-import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
+module
+
+public import Boltzmann.Molecule.Section10.IntervalComponentUnions
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
 
 /-!
 # Remark 10.5: actual connections and equality alternatives
@@ -11,6 +13,8 @@ an empty particle line is equal to itself but does not intersect an atom set.
 The composition lemma for distinct output lines removes the equality branch
 explicitly, as required in the descent/ascent proof of Proposition 10.4(9).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

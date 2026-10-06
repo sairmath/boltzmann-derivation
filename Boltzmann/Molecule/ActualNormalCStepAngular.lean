@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
+module
+
+public import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
 
 /-!
 # Actual normal-C angular step for dependent mixed selection
@@ -9,6 +11,8 @@ and one flux read the current free state. This small dispatch serves the
 selected-C constructor between genuinely kept native operators; it does
 not repeat the one-atom angular or source proofs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomFixedReadback
+module
+
+public import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomFixedReadback
 
 /-!
 # Original mixed-fixed readers on the actual native incidence fiber
@@ -13,6 +15,8 @@ signed clock values are unchanged. No new fixed flag, label, fullness,
 alignment or measure premise is introduced. This is a pointwise reader,
 not a conditional-measure or physical associated-integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

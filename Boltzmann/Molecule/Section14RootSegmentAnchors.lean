@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentPhases
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentPhases
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # The original fixed root supplies every new fixed parameter in Point 4
@@ -13,6 +15,8 @@ no restriction of an unrelated almost-everywhere statement. The output
 contact equations are also literal consequences of the same-port map.
 These support/anchor statements do not by themselves equate the kernels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.Definition73LineTraversalEventReaders
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.Definition73LineTraversalEventReaders
 
 /-!
 # Actual assembled trajectory readers at every molecular event
@@ -20,6 +22,8 @@ presentation pairs and their distinct particle labels are derived from
 the same original line-path certificate. No physical-indicator or
 Proposition 7.5 equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

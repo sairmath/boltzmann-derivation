@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Actual inverse coordinates for the literal simultaneous residual
@@ -31,6 +33,8 @@ unrestricted critical-fiber completion, physical indicator or Proposition
 7.5 integral identity. In particular it does not infer singular nullity
 from ambient nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

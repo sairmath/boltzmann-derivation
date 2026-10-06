@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
-import Boltzmann.Molecule.Definition75SmallestOAtomRetainedKernelTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
+public import Boltzmann.Molecule.Definition75SmallestOAtomRetainedKernelTransport
 
 /-!
 # Proposition 7.5: original-source retained local kernels
@@ -21,6 +23,8 @@ an O-deletion of the retagged source. No state-update kernel, product of
 singular kernels, physical indicator recursion, strict-endpoint replacement
 or complete identity (7.13)--(7.16) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

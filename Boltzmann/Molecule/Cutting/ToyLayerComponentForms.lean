@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 
 /-!
 # Original port forms of the actual native lower component free piece
@@ -13,6 +15,8 @@ fixed ends are preserved; only new boundary ends are free.
 This is an initial piece identity, not transport of a post-cleanup state
 or of an entire recorded DOWN trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

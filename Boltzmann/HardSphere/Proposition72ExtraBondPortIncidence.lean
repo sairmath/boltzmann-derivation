@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ExtraCodePortTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72ExtraCodePortTransport
 
 /-!
 # Exact original extra-edge incidence from the complete actual layer code
@@ -9,6 +11,8 @@ The two side-port readbacks cover every original port on each such bond.
 Original side arity and the produced port equivalence prove the reverse
 incidence implication. Parallel edges retain their separate identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

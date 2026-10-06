@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Root descent into a particle-line set
@@ -13,6 +15,8 @@ through `M` below is `LinesConnectedVia` with the complete atom set of `M`.
 Equality is retained as a separate alternative because an empty particle
 line need not intersect an atom but still belongs to its own component.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

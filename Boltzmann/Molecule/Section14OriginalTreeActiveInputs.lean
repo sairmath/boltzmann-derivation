@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
 
 /-!
 # Section 14: the active original free inputs of an actual backward prefix
@@ -8,6 +10,8 @@ These are deterministic coordinate assignments, not a new integral or
 kernel. Injectivity gives literal readers. The original frontier theorem
 shows that current owner writes commute with every earlier insertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

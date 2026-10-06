@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
 
 /-!
 # Section 14: actual original free-top angular integration
@@ -7,6 +9,8 @@ This applies the exact two-slot formula to the free line selected by the
 original tree. Every background live tuple and the complete actual past
 are retained. No caller supplies a chart alignment or source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

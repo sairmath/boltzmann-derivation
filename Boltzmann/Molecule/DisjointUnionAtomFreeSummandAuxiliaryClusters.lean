@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummandLayerClusters
+module
+
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummandLayerClusters
 
 /-!
 # Auxiliary layer-cluster graph under the atom-free coproduct
@@ -32,6 +34,8 @@ the auxiliary cluster-graph forest condition.  The subtype edge carriers,
 selected `Sym2` endpoints, and finite multigraph isomorphism are explicit
 derived Lean representations of those paper objects.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

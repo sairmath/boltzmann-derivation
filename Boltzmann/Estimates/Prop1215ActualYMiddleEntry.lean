@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213YComponents
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YComponents
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # The actual Definition 12.13 Y is free after the middle-outside cut
@@ -10,6 +12,8 @@ component. Since the literal Y selects whole middle components, the outside
 cut misses every segment incident to Y. Fullness supplies the initial
 no-fixed-port property; no segment-zone geometry is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

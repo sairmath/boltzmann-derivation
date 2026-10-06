@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseMolecule
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.HardSphere.RootedPenroseMolecule
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # A Definition-5.3 realization of equation (5.27)
@@ -22,6 +24,8 @@ The component-extraction predicate remains an explicit parameter.  Thus the
 results below do not claim that the still-unconstructed carrier extraction
 from the base molecule exists unconditionally.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

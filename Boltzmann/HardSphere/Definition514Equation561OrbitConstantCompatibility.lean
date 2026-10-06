@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedDataIsoOrbitConstancy
-import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitRootRestriction
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoOrbitConstancy
+public import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitRootRestriction
 
 /-!
 # The equation-(5.61) Penrose premise, reduced to one factorization identity
@@ -25,6 +27,8 @@ which is the equation-(5.60) factorization read on the realized components.
 This file performs that reduction, and reads the constructed endpoint and the
 (5.59)-(5.60) product formula off it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

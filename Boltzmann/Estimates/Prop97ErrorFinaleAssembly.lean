@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ErrorFinaleRelaxedUP
+module
+
+public import Boltzmann.Estimates.Prop97ErrorFinaleRelaxedUP
 
 /-!
 # The `F^err` finale: conditional assembly of the normalized-error I2
@@ -23,6 +25,8 @@ Nonclaims: the generic small-root target `SmallRootProducer` is a premise,
 not a result; no Proposition 9.7 for the regular family, no HUB majorant and
 no Section 9.2 rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

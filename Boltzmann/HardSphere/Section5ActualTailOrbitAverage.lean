@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSubsetFactorialNormalization
-import Boltzmann.HardSphere.Section5RegularPlacementFaithfulness
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetFactorialNormalization
+public import Boltzmann.HardSphere.Section5RegularPlacementFaithfulness
 
 /-!
 # Actual equation-(5.37) coefficients with the full orbit average
@@ -9,6 +11,8 @@ placement exactly once. Faithfulness is now proved in both regimes. Combine
 this exact numerator with actual integrated subset covariance and retain
 the original inverse factorial; no raw Penrose term is declared constant.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

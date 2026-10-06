@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14AllEdgeLocalizedInput
-import Boltzmann.Estimates.Section14AllVelocityLocalization
+module
+
+public import Boltzmann.Estimates.Section14AllEdgeLocalizedInput
+public import Boltzmann.Estimates.Section14AllVelocityLocalization
 
 /-!
 # Unrestricted mixed-input localization with actual all-edge spatial support
@@ -11,6 +13,8 @@ keeps the complete norm decomposition and original epsilon coefficient
 budget exactly. This supplies the actual support for the Section 14.3
 terminal and cut-subcase estimates without adding a support hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

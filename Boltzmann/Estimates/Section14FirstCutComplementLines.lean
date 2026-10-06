@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutFixedLines
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFixedLines
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
 
 /-!
 # Literal complementary lines of the actual first mixed remainder
@@ -12,6 +14,8 @@ therefore supply no extra independent phase. The actual free output's
 complement is also inherited. Empty original lines remain in its free side.
 These exact maps feed the native volume chart for the original 14.28 cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

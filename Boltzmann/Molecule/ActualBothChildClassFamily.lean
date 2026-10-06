@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualBothChildNewSource
+module
+
+public import Boltzmann.Molecule.ActualBothChildNewSource
 
 /-!
 # Actual newly affected class families on either output
@@ -11,6 +13,8 @@ No family alignment or source identity is supplied as an assumption.
 This finite carrier step serves the whole SAME-Q source consumer; it is not
 itself a contact measure, profile limit or complete operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

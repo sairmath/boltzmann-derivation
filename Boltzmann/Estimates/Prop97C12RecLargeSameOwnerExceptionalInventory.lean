@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeCutProfiles
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeCutProfiles
 
 /-!
 # Exceptional inventory of the same Case B owner output
@@ -8,6 +10,8 @@ Transport the two zero exceptional counters of the supplied selected marked
 tally through its original general-free carrier map. The retained origins
 of the same refinement output then exclude both exceptional shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

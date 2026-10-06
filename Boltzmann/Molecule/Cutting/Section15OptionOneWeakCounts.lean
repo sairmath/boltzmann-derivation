@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronology
-import Boltzmann.Molecule.Cutting.Section15TransSigmaState
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronology
+public import Boltzmann.Molecule.Cutting.Section15TransSigmaState
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
 
 /-!
 # Option 1: actual UP exceptional-atom accounting
@@ -12,6 +14,8 @@ The exact identity is derived from sigma conservation and original bond
 rank, not supplied as a numerical hypothesis. Physical goodness is not
 asserted here. The full, connected working-carrier hypotheses are explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

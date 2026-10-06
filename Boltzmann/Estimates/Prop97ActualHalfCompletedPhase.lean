@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97ActualFixedTallySparseStopping
-import Boltzmann.Estimates.Prop97ActualHalfFixedContinuation
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Molecule.Cutting.Prop122FourTree
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualFixedTallySparseStoppingSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFixedTallySparseStopping
+public import Boltzmann.Estimates.Prop97ActualHalfFixedContinuation
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualFixedTallySparseStoppingSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # Complete the same actual half-band free phase
@@ -17,6 +19,8 @@ UP continuation on the same band's fixed complement. Every continuation
 starts after the final refined free prefix. The original support cells,
 free cut history and case count are unchanged, including empty carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

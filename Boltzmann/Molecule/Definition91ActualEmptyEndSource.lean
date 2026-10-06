@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Original single-empty-end source and its literal normalization
@@ -13,6 +15,8 @@ No event time, flux, sphere, support bound, or extra source-law premise is
 inserted. All real epsilon and natural dimensions retain the existing
 totalized integer-power convention. The source remains regular-only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

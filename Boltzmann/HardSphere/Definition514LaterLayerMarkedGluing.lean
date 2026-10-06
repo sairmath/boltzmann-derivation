@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFamilyMarkedIsoGluing
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFamilyMarkedIsoGluing
 
 /-!
 # Marked component gluing away from physical layer one
@@ -17,6 +19,8 @@ This result does not cover layer one. It neither removes the initial-link
 boundary for arbitrary marked exact-F objects nor establishes unrestricted
 outer decoder injectivity or the paper's factorization identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

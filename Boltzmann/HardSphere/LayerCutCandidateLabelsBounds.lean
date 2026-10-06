@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
-import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
+module
+
+public import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
+public import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
 
 /-!
 # Exact bounds and inherited labels of the actual reassembled candidate
@@ -14,6 +16,8 @@ Source: Definitions 3.1 and 3.20, printed pages 25--27 and 31--32, and
 the literal labeled merge (5.87)--(5.88), pages 57--58. These two fields
 do not assert an edge recovery, complete labeled isomorphism or class inverse.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

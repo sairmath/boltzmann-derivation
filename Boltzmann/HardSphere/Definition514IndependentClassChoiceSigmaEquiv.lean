@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
-import Mathlib.Topology.Algebra.InfiniteSum.Basic
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+public import Mathlib.Topology.Algebra.InfiniteSum.Basic
 
 /-!
 # The literal independent class-choice carrier as a dependent sigma
@@ -18,6 +20,8 @@ The final identity only reindexes one totalized real tsum along this
 equivalence. It neither regroups nested tsums nor asserts summability,
 class-weight factorization, or the full equation (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

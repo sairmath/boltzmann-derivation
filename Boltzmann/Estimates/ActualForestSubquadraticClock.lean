@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualForestSubquadraticProduct
-import Boltzmann.Estimates.ActualForestCommonClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualForestSubquadraticProduct
+public import Boltzmann.Estimates.ActualForestCommonClockPrefactor
 
 /-!
 # One original forest prefactor before Gaussian absorption
@@ -14,6 +16,8 @@ recollision and layer steps, rather than absorbed into an early Gaussian.
 All original empty ends are retained. General recollisions and layers remain.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

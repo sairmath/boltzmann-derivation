@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolNormTimeSpatialRegularity
-import Boltzmann.Estimates.WeightedLatticeLocalization
-import Boltzmann.Kinetic.CollisionSpatialIncrement
+module
+
+public import Boltzmann.Estimates.BolNormTimeSpatialRegularity
+public import Boltzmann.Estimates.WeightedLatticeLocalization
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
 
 /-!
 # Time regularity of the literal ordinary spatial-increment Bol norm
@@ -24,6 +26,8 @@ even if their values are infinite. Real `toReal` measurability alone is not
 a finiteness assertion; static increment-norm finiteness is separate.
 No gradient Bol-norm bound or propagation estimate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

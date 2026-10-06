@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14RestoreLeadingLayer
+module
+
+public import Boltzmann.Molecule.Section14RestoreLeadingLayer
 
 /-! # The original leading quotient is unchanged by the paper's layer normalization -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

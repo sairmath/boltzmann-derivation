@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
-import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
-import Boltzmann.Molecule.AllLineAtomPrefixClassification
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
+public import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
+public import Boltzmann.Molecule.AllLineAtomPrefixClassification
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
 
 /-!
 # Actual relative prefix geometry retaining original end statuses
@@ -18,6 +20,8 @@ is proved inactive from the same original atoms' strict time windows and
 the query's upper endpoint. The original clock shift applies to phases and times.
 No fullness or consumed-free-end assumption is imposed on the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

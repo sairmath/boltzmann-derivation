@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.RootedPenroseRegimeUnique
-import Boltzmann.Combinatorics.RootedPenroseCarrierAllowed
-import Boltzmann.Combinatorics.RootedPenroseCarrierForest
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseRegimeUnique
+public import Boltzmann.Combinatorics.RootedPenroseCarrierAllowed
+public import Boltzmann.Combinatorics.RootedPenroseCarrierForest
 
 /-!
 # Independently chosen selection-forest regimes and AL-prime carriers
@@ -17,6 +19,8 @@ independently chosen regimes. Every literal edge is preserved by the same
 ordered edge map. This is full-carrier renaming, NOT Case-2 deletion locality,
 and it does not prove physical factor or operator naturality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5InitialGainGeometricHistoryProduct
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainGeometricHistoryProduct
 
 /-!
 # Actual corrected history and native nonroot volume coordinates
@@ -10,6 +12,8 @@ The terminal chart reads the actual terminal H without changing labels.
 These coordinate readers feed the full regular and appended error PAPER
 majorants; no new dynamics or geometric integral interchange is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

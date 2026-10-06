@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RetainedAmbientAllowedIso
-import Boltzmann.HardSphere.Section5RetainedAmbientPenroseWeight
-import Boltzmann.HardSphere.Section5CanonicalOwnedPhysical
-import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
+module
+
+public import Boltzmann.HardSphere.Section5RetainedAmbientAllowedIso
+public import Boltzmann.HardSphere.Section5RetainedAmbientPenroseWeight
+public import Boltzmann.HardSphere.Section5CanonicalOwnedPhysical
+public import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
 
 /-!
 # Complete native weights for independent retained sector presentations
@@ -11,6 +13,8 @@ existing canonical physical event transport and the intrinsic full AL-prime
 map. The actual cross-ambient theorem then returns to the two original
 native weights. Every signed, chronological and allowed factor remains.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

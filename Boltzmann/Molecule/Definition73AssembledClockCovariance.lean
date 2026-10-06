@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Exact clock covariance of the actual assembled trajectory
@@ -25,6 +27,8 @@ of that half-line is claimed. No layer or whole-domain invariance, bottom
 weight invariance, literal-minus/proof-plus input identification, measure,
 physical-indicator or topological-reduction statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

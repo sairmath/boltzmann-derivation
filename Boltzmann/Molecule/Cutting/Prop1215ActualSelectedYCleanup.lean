@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinOriginalGCleanup
-import Boltzmann.Molecule.Cutting.Prop1213YForest
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinOriginalGCleanup
+public import Boltzmann.Molecule.Cutting.Prop1213YForest
 
 /-!
 # The actual Proposition 12.13 Y enters the same canonical cleanup
@@ -10,6 +12,8 @@ source, actual free band, generated prefix/cleanup, canonicality, all
 original component budgets and original G. No Y-forest certificate is an
 input; its original geometry and attachment clauses remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

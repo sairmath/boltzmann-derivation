@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
-import Boltzmann.HardSphere.Section5ActualOverlapMeasurability
-import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
+module
+
+public import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
+public import Boltzmann.HardSphere.Section5ActualOverlapMeasurability
+public import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
 
 /-!
 # Measurability of the original actual truncated and positive interactions
@@ -9,6 +11,8 @@ The original non-strict contact reader tests the SAME composed-prefix
 truncation Boolean at its actual contact. The original no-overlap/truncated
 disjunction and its positive complement are retained without modification.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

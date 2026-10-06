@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14InputDerivativeEnvelope
-import Boltzmann.Molecule.Section14SurfaceSignedLimit
+module
+
+public import Boltzmann.Estimates.Section14InputDerivativeEnvelope
+public import Boltzmann.Molecule.Section14SurfaceSignedLimit
 
 /-! # P14.5: quantitative difference of the actual original surface inputs -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

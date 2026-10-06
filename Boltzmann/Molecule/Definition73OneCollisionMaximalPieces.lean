@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionTrajectory
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionTrajectory
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Exact maximal pieces of the constructed one-collision trajectory
@@ -22,6 +24,8 @@ retains the outgoing carrier through its closure. No maximal-existence,
 cardinality, admissibility, phase-alignment or jump hypothesis is supplied.
 This does not yet construct a molecule or a prescribed-dynamics certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

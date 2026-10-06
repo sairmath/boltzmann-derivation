@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualReverseBranchEnergy
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualReverseBranchEnergy
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
 
 /-!
 # The original ancestor Gaussian velocity product
@@ -29,6 +31,8 @@ assumes local energy but not momentum, so its energy-only upside-down
 estimate is NOT supplied by this theorem.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
 
 /-!
 # Exact selected-pair locality of the actual collision formulas
@@ -20,6 +22,8 @@ is no root-domain, horizon, nonoverlap, contact, distinctness, incoming
 sign or trajectory-realization premise. The existing literal functions
 are used without replacement extensions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

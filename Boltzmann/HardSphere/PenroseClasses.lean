@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Equivalence classes from Definition 5.11
@@ -18,6 +20,8 @@ and the cluster forest.  This file records the exact parameter agreement and
 representative equivalence needed for that identification.  It does not
 replace either predicate by an unjustified alias.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.PostCutAdjacency
-import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+module
+
+public import Boltzmann.Molecule.Cutting.PostCutAdjacency
+public import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 
 /-!
 # Section 13: good UD connections through surviving bonds
@@ -17,6 +19,8 @@ The old predicate and consumers are unchanged. The equivalence below is a
 proved bridge, not an input certificate. It closes the component-semantics
 gap for the degree regime used in the preceding retention theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

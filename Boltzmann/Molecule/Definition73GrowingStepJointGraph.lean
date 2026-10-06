@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # The actual one-step law retains its entire growing history
@@ -17,6 +19,8 @@ singular prefix and assumes no prefix support, marginal, Markov property
 or physical realization. All real epsilon, dimensions and empty carriers
 are retained wherever the supplied actual atom index exists.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

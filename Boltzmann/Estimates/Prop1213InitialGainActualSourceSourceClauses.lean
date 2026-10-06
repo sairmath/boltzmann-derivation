@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.Estimates.Prop1213ActualZeroFiber
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Estimates.Prop1213InitialGainActualSource
+module
+
+public import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.Estimates.Prop1213ActualZeroFiber
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Estimates.Prop1213InitialGainActualSource
 
 /-!
 # Actual selected prefix and canonical thin fibers from layer caps
@@ -13,6 +15,8 @@ once, choose its canonical local indices once, and retain both original
 and current positive-fiber budgets. The corrected regular entry point
 projects its own source facts into that same natural algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

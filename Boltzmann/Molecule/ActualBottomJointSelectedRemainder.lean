@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualBottomCNormalizedJointContinuation
-import Boltzmann.Molecule.NormalizedSelectedPairingTonelli
-import Boltzmann.Molecule.ActualSelectedSpineIncomingNormalization
-import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
+module
+
+public import Boltzmann.Molecule.ActualBottomCNormalizedJointContinuation
+public import Boltzmann.Molecule.NormalizedSelectedPairingTonelli
+public import Boltzmann.Molecule.ActualSelectedSpineIncomingNormalization
+public import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
 
 /-!
 # Actual C-LAST joint source through the SAME selected O remainder
@@ -19,6 +21,8 @@ s-finite update kernels. No source, support, boundary matching, finite mass
 or supplied continuation-measurability premise occurs. This is the C844
 one-C/fixed-tree plus selected-free-O splice, not general mixed/P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

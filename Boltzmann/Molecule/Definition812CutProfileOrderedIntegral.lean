@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812CutLocalFactors
-import Boltzmann.Molecule.Definition812CutOrderedIntegral
+module
+
+public import Boltzmann.Molecule.Definition812CutLocalFactors
+public import Boltzmann.Molecule.Definition812CutOrderedIntegral
 
 /-!
 # Literal local factors on the actual cut outputs
@@ -20,6 +22,8 @@ The ordinary profiles are not singular Delta, and an arbitrary global
 profile is not asserted to factor. Unit-mass/profile-scaling and limiting
 operator bridges are separate. See docs/CUT_LOCAL_FACTORS_C543.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
-import Boltzmann.Molecule.ActualMixedNormalFirstDomination
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+public import Boltzmann.Molecule.ActualMixedNormalFirstDomination
 
 /-!
 # Keep the actual parameter graph when fixing normals first
@@ -11,6 +13,8 @@ Only independent angular variables move: no native kernel or supremum does.
 This is the fixed-normal integral consumer needed for the existing Y bound.
 It does not supply terminal F identification or a new velocity-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

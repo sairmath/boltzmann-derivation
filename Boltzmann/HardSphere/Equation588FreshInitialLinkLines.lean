@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588FreshTaggedCarriers
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588FreshTaggedCarriers
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
 
 /-!
 # Complete initial-link line-pair transport after freshening
@@ -14,6 +16,8 @@ every full unordered initial-link line pair, without using labels, forest
 support equality, or a cardinality argument. The required-label kernel is
 the only freshening premise here; original inherited labels are not needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutExactQuotients
+module
+
+public import Boltzmann.Molecule.LayerCutExactQuotients
 
 /-!
 # Actual C-atom carriers and exact cluster owners of the temporal cut
@@ -10,6 +12,8 @@ ports is assumed.  Restriction to each complete exact cluster then gives
 the literal C-atom vertex equivalence, including empty vertex fibers.
 No skeleton-edge, graph, recollision or representative claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

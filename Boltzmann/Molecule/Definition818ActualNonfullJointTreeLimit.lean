@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualChronologicalMeasure
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+module
+
+public import Boltzmann.Molecule.Definition818ActualChronologicalMeasure
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
 
 /-!
 # Nonfull joint compact limits for actual normalized complete-component trees
@@ -28,6 +30,8 @@ remain explicit. General C/O composition, physical Q, unrestricted Delta,
 whole-domain removal, deletion/splitting and full Proposition 8.18 are
 not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

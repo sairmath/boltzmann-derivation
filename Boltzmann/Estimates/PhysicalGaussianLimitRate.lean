@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalGaussianDensityLimit
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDensityLimit
 
 /-!
 # Weighted geometric error to the actual measurable density limit
@@ -17,6 +19,8 @@ is retained too. No desired error or contraction bound is assumed, and no
 derivative convergence, fixed-point equation, ordinary Bol norm, or
 identification with another solution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

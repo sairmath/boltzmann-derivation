@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
-import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
+public import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
 
 /-!
 # Actual mixed source-step transport for original recursive choices
@@ -9,6 +11,8 @@ label correspondences of the recursive source map. The joint prior remains
 an arbitrary complete function, and one output conull set covers all such
 priors and one-particle factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

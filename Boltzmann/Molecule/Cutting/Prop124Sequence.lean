@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop124Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop124Run
 
 /-!
 # Proposition 12.2(4) over a chosen sequence of steps of UP
@@ -72,6 +74,8 @@ The printed proof does not verify the Proposition 9.2(1) condition, and
 nothing in the execution supplies it, so it stays a hypothesis, exactly as in
 `prop124Run_cover_and_good`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

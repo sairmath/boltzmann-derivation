@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536SourceSplit
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536SourceSplit
 
 /-!
 # Paper-root realized regular source in equation (5.37)
@@ -16,6 +18,8 @@ equivalence and the concrete fixed-tail source equality never introduce an
 unsupported broad retained class.  No integration, factorization, covariance,
 orbit averaging, or factorial collapse is performed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

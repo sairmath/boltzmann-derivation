@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49Support
+module
+
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49Support
 
 /-!
 # E-only equation (4.9) from actual finite histories and support (1.7)
@@ -19,6 +21,8 @@ uses the EXISTING semigroupData theorem: certificate time shift is proved,
 and uniqueness/forward invariance are the explicit external Alexander
 certificate fields. No semigroup or operator conclusion is a new axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

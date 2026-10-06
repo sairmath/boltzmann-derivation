@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderGrazingBadSet
+module
+
+public import Boltzmann.HardSphere.AlexanderGrazingBadSet
 
 /-!
 # Nullity of actual equal-velocity particle diagonals
@@ -10,6 +12,8 @@ The resulting common full-measure set has pairwise distinct velocities.
 This is a fixed-configuration statement, not an assertion at every real
 time along a physical trajectory. Zero dimension is explicitly excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

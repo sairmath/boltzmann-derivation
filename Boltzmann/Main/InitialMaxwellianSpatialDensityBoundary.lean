@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Initial spatial-density boundary from the paper Maxwellian bound
@@ -22,6 +24,8 @@ Maxwellian bound, or identify `A` with another amplitude.  It constructs no
 context, family, cumulant representation, legacy payload, or correlation
 estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

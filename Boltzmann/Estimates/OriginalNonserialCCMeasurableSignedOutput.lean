@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCLogNativeDensity
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCLogNativeDensity
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # Explicit signed output for original measurable nonserial tests
@@ -24,6 +26,8 @@ convergence, prescribed physical-fiber law or arbitrary ambient-AE trace.
 The actual exponent RawIncidence.upsilon d and all original support
 conditions and signed clocks remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

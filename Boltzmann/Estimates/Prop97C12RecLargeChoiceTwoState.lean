@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoOrder
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoLine
-import Boltzmann.Molecule.Cutting.AtomPorts
-import Boltzmann.Molecule.Cutting.RunDecomposition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoOrder
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoLine
+public import Boltzmann.Molecule.Cutting.AtomPorts
+public import Boltzmann.Molecule.Cutting.RunDecomposition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Choice 2 on one layer component: pieces, states and degrees (cc, P12.11)
@@ -33,6 +35,8 @@ C-atom of that cluster, or, for an empty end, its own joining O-atom).
 
 Nonclaims: no cut, run, good, Four or count statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeCanonicalRetainedInput
-import Boltzmann.Estimates.Section14NormalizedInputLimit
+module
+
+public import Boltzmann.Molecule.Section14TreeCanonicalRetainedInput
+public import Boltzmann.Estimates.Section14NormalizedInputLimit
 
 /-! # Proposition 14.4: canonical original zero-tree inputs are representative independent -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

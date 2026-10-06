@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
-import Boltzmann.Molecule.ActualTerminalResidualImage
+module
+
+public import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
+public import Boltzmann.Molecule.ActualTerminalResidualImage
 
 /-!
 # Literal local profiles on the actual complete-tree complement
@@ -22,6 +24,8 @@ epsilon, every original signed clock and the original printed flux once.
 This is the tensor-profile producer for the actual whole-tree common
 profile limit, not terminal canonical-law identification or P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition57ParticleCountBound
-import Boltzmann.HardSphere.Section5ResidualClassRawBounds
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition57ParticleCountBound
+public import Boltzmann.HardSphere.Section5ResidualClassRawBounds
 
 /-!
 # Counting the actual residual support without initial links
@@ -19,6 +21,8 @@ bound. This counts the anchor-supported classes, including their possible
 nonfull zero branches. It does not count all Definition-5.11 classes, and it
 does not yet replace a sum over all classes by its supported restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,19 +1,21 @@
-import Boltzmann.HardSphere.Section14ActualOriginalClusterCaps
-import Boltzmann.HardSphere.Section14ActualSubsetEndpointContactExclusion
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.Section5ActualBodyMeasurability
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Section5ActualGeometricPrefix
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
-import Boltzmann.HardSphere.Section5GeometricComponentProduct
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
-import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
-import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
+module
+
+public import Boltzmann.HardSphere.Section14ActualOriginalClusterCaps
+public import Boltzmann.HardSphere.Section14ActualSubsetEndpointContactExclusion
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.Section5ActualBodyMeasurability
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Section5ActualGeometricPrefix
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+public import Boltzmann.HardSphere.Section5GeometricComponentProduct
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
+public import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
+public import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
 
 /-!
 # An original BODY failure produces an extra physical precollision
@@ -38,6 +40,8 @@ grazing precontacts are retained. This is the source predecessor for the
 extra-O residual in (5.85), not an O-insertion qualification producer or the
 completed residual estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

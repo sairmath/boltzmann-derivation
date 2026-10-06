@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Exact raw-edge ancestry for the existing restricted deletion comparison
@@ -21,6 +23,8 @@ The edge map remains the actual generally noninjective complete-deletion map.
 No inverse raw-edge map, extra coherence hypothesis, prescribed-flow identity,
 or truncated-flow compatibility is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

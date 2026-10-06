@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OriginalTreeActiveTopChart
-import Boltzmann.Estimates.Section14OriginalTreeGaussianReduction
-import Boltzmann.Molecule.Section14OriginalTreeWholeAngular
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeActiveTopChart
+public import Boltzmann.Estimates.Section14OriginalTreeGaussianReduction
+public import Boltzmann.Molecule.Section14OriginalTreeWholeAngular
 
 /-!
 # Section 14: angular formula for the actual original retained source
@@ -10,6 +12,8 @@ existing terminal history chart reconstructs every raw edge and time.
 Consequently the whole angular identity is an identity of the existing
 fixed-root retained kernel, preserving any measurable full-state test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

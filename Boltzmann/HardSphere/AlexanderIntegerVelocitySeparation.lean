@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderVelocityDiagonal
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderVelocityDiagonal
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
 
 /-!
 # Actual velocity separation at every integer observation
@@ -11,6 +13,8 @@ then transfers this property to every actual real-time trajectory through
 almost every physical initial state. No statement for ALL real times or
 certification of the stationary fallback is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

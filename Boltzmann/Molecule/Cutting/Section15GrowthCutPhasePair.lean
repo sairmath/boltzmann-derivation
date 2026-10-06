@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseDegree
 
 /-!
 # Forced original-identity pair in the ordered growth phase
@@ -10,6 +12,8 @@ initial degree loss, while its two actual final activation bonds would
 force degree at most two if it survived. Thus a real recorded pair occurs.
 No terminal removal or pair count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

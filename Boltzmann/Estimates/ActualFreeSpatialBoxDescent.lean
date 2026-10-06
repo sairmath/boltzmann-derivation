@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFreeOriginalPositionTube
+module
+
+public import Boltzmann.Estimates.ActualFreeOriginalPositionTube
 
 /-!
 # Pointwise descent of actual edgewise spatial boxes
@@ -17,6 +19,8 @@ actual originalFreeEdge map; it does not replace a transported box by a
 child bottom-cell sector. The first physical sector-to-box producer remains
 C2487. No finite mass, kernel law, trace or whole-word claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

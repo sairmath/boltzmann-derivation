@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWord
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWord
 
 /-!
 # A matched causal head is the same actual event up to orientation
@@ -17,6 +19,8 @@ It derives a strict affine contact exclusion by uniqueness of actual full
 right limits. Finiteness does not discharge that boundary condition.
 These are local pointwise steps, not a whole rigidity or AE theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

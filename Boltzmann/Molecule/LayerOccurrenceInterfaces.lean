@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact interfaces between adjacent occurrence layers
@@ -11,6 +13,8 @@ nonempty-lifespan condition, representative predicate, or kernel is used.
 The existing top-layer crossing/root predicate bridge also gives an exact
 raw-identity-preserving carrier equivalence.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definitions 3.1 and 3.18--3.20, printed pages 25--27 and

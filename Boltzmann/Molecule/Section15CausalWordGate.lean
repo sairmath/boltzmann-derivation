@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalOpenGapGate
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+module
+
+public import Boltzmann.Molecule.Section15CausalOpenGapGate
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
 
 /-!
 # Measurable collision words with the original causal truncation decisions
@@ -20,6 +22,8 @@ These branches are NOT claimed to form a physical flow partition. Actual
 certificate coverage, absence of endpoint degeneracies, word rigidity and
 the identification with the error in (3.20) remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

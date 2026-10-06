@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualSelectedSpineVelocityImage
-import Boltzmann.Molecule.ActualSelectedTerminalPartnerReadback
-import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineVelocityImage
+public import Boltzmann.Molecule.ActualSelectedTerminalPartnerReadback
+public import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
 
 /-!
 # The actual selected parameter partners lie in the SAME factory image
@@ -16,6 +18,8 @@ flattened vectors. There is no Y-support premise, new graph, source-AE
 transfer, new deweighting, product-volume theorem or general-C extension.
 In particular Y is not allowed to depend on theta's times or velocities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

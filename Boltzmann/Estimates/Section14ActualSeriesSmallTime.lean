@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualSeriesPrescribedIdentity
+module
+
+public import Boltzmann.Estimates.Section14ActualSeriesPrescribedIdentity
 
 /-! # Explicit square-root layer budget for the actual Section 14 series -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

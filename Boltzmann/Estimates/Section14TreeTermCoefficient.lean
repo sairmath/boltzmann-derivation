@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14ActualTreeSeries
-import Boltzmann.Estimates.Section14TreeBranchClassInput
-import Boltzmann.Molecule.Section14TreeOrderSplitSum
+module
+
+public import Boltzmann.Estimates.Section14ActualTreeSeries
+public import Boltzmann.Estimates.Section14TreeBranchClassInput
+public import Boltzmann.Molecule.Section14TreeOrderSplitSum
 
 /-! # Proposition 14.4: actual order-zero input and positive tree coefficients -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

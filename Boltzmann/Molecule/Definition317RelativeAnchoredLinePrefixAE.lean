@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
 
 /-!
 # Simultaneous actual prefix identities on every earlier-anchored line
@@ -7,6 +9,8 @@ One original physical-input conull set precedes all actual C-reductions,
 admissible paths, queries, relative candidates and earlier line anchors.
 The full terminal-query selected set is literal on each such original line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMixedParameterCoordinates
-import Boltzmann.Molecule.ActualSelectedCTerminalReadback
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterCoordinates
+public import Boltzmann.Molecule.ActualSelectedCTerminalReadback
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
 
 /-!
 # SAME factory F and collision normal at every mixed selected terminal
@@ -17,6 +19,8 @@ only slot equations are the genuine terminal factory H/F equations. F and
 SAME-normal reflection are conclusions on arbitrary original regular states.
 No source identity, angular AE transfer, Y construction or coverage premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

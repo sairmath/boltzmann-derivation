@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerTraversalIntervals
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
+module
+
+public import Boltzmann.Molecule.LayerTraversalIntervals
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
 
 /-!
 # Definition 10.3: literal interval carriers
@@ -10,6 +12,8 @@ physical layer; the bond graph remains the existing induced graph on those
 atoms. Open and closed endpoints agree with the existing Section 11 carriers.
 Order-connected layer sets include absent layers and empty intervals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

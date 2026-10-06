@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
-import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
+module
+
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
+public import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
 
 /-!
 # Complete the actual non-weak boundary branch from original counts
@@ -12,6 +14,8 @@ physical weak-count transport. No native remaining alternative is an
 input. Original Reduction 1 remains explicitly the standing reduction;
 its source derivation and the absent-lower case are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

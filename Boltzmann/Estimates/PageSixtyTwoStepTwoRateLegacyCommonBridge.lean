@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
-import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 
 /-!
 # Legacy-to-common page-62 Step-2 rate bridge
@@ -45,6 +47,8 @@ Theorem 1.  Its three lexical imports are the direct owners of the common
 Step-2 rate API, legacy Step-2 rate API, and common-context projection used
 below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

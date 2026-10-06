@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
-import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
-import Boltzmann.Molecule.Definition73LocalVectorDelta
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
+public import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
 
 /-!
 # Actual E-frontiers have no unlisted strict affine contact
@@ -20,6 +22,8 @@ not a construction or uniqueness theorem for arbitrary gated words.
 The query retains its incoming convention; no outgoing lower-endpoint
 reader or right-germ assertion is substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

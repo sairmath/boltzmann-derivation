@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Agreement of the two actual particle-cap truncation rules
@@ -25,6 +27,8 @@ has exactly the physical T map, finite original fibers and the signed L1
 law. Exceptional inputs are retained in the raw fibers; no input-AE equality
 is substituted inside an inverse-image sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Original full one-atom support implies the logarithmic source bound
@@ -25,6 +27,8 @@ the input Q, its bound B or its position centers vary. The epsilon inverse
 power is unchanged. No physical-indicator, unrestricted Delta, P9.7, or
 Section 6 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

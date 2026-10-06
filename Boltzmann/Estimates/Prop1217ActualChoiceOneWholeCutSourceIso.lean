@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeSelectionSource
-import Boltzmann.Molecule.ActualAllSelectedState
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.OriginalLineSerialComponents
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeSelectionSource
+public import Boltzmann.Molecule.ActualAllSelectedState
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.OriginalLineSerialComponents
 
 /-!
 # The actual universal cut is the original CURRENT source
@@ -20,6 +22,8 @@ off the contact support. Canonical source transport and the exact E-star
 factor follow without a source-law premise. This is the universal-selection
 base chart; it does not assert compatibility for an arbitrary partial cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

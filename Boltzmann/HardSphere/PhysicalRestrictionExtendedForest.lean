@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRestrictionInducedForest
-import Boltzmann.Combinatorics.RootedPenroseInducedExtension
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionInducedForest
+public import Boltzmann.Combinatorics.RootedPenroseInducedExtension
 
 /-!
 # Extend an actual physical retained forest to its full ambient C-base
@@ -9,6 +11,8 @@ restriction decoder and the proved regular extension theorem construct the
 ambient selection-range witness. No ambient forest or producing graph is
 assumed. Raw overlap identities and physical orders remain unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

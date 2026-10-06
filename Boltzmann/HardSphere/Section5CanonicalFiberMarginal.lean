@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
 
 /-!
 # Integrating the complete canonical geometric fiber over its complement
@@ -9,6 +11,8 @@ fallbacks. Original joint L1 and the actual native forward-null-image law
 exclude all bad input sections on one output conull set. The remaining
 fiber is genuinely finite, so ordinary integration commutes with its sum.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

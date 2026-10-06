@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Unrooting
-import Boltzmann.Molecule.DisjointUnion
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Unrooting
+public import Boltzmann.Molecule.DisjointUnion
 
 /-!
 # Canonical gluing candidate for physical equation (5.26)
@@ -16,6 +18,8 @@ asserts that it is produced from a bounded full C-molecule by the selected
 forest and a certified O-creation trace.  Consequently this construction
 alone proves neither pair coverage nor reverse split faithfulness.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

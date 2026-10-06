@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
-import Boltzmann.HardSphere.Section5StructuralSpliceState
-import Boltzmann.HardSphere.Section5ActualCompressionPhases
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
+public import Boltzmann.HardSphere.Section5StructuralSpliceState
+public import Boltzmann.HardSphere.Section5ActualCompressionPhases
 
 /-!
 # Initial-phase readback for genuine geometric source stages
@@ -9,6 +11,8 @@ Before a global line is born, all actual source-piece prefix updates leave
 its original T1 coordinate unchanged. Undoing its literal birth shear
 therefore recovers the original normalized initial phase pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

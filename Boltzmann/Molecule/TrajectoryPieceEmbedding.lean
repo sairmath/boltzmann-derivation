@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceTransport
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceTransport
 
 /-!
 # Maximal trajectory pieces along a particle embedding
@@ -11,6 +13,8 @@ No time carrier is truncated: the global maximality and
 closure-meets-horizon convention, including outgoing boundary germs, is
 retained exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
-import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
+public import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
 
 /-!
 # Two actual first segment cuts produce a good step
@@ -11,6 +13,8 @@ states transport the original segment-end distance exactly. Only the local
 UP first-cut shape and standing physical Reduction 1 remain inputs here;
 no first atom, step map, chronology or goodness witness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

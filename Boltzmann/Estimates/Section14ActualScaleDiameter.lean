@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section10.RealScaleBounds
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleBounds
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # The actual real paper cutoffs supply the P14.5 displacement budget -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

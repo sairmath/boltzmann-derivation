@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
 
 /-!
 # The original clock alternative for the legal O second output
@@ -21,6 +23,8 @@ fixed tuple, native measures and epsilon normalization are unchanged.
 This is not the physical second-clock construction, mixed-fixed cut (9.26)
 or unrestricted Delta/full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
-import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
-import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
+module
+
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
+public import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+public import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
 
 /-!
 # Actual ov-segment cells are neighborhoods away from velocity jumps
@@ -25,6 +27,8 @@ zero. Complete regularity, positive diameter, strict parent order and
 explicit time injectivity remain; no all-C, interior, affine-neighborhood,
 physical indicator or prescribed-dynamics assumption is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

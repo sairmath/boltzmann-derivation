@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfYGeometry
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfYGeometry
 
 /-!
 # Original half-selector Y has its actual unique upper attachments
@@ -8,6 +10,8 @@ and the original line-path order identify any two upper bonds in one
 Y component. The resulting Y-plus-upper forest holds on the unchanged
 source, for either lower interval and every original boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

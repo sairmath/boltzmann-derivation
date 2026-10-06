@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Section92OriginalPlusNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Section92OriginalPlusNoTwo
 
 /-!
 # The actual bounded error source enters qualified I2 unchanged
@@ -12,6 +14,8 @@ occurs once. NoTwo eligibility is handled on the whole original collision
 measure: a violation has zero contribution, without restricting a null set
 to any fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

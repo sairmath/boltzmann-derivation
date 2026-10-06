@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TranslatedNormalSlabVolume
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.Estimates.TwoParticle
+module
+
+public import Boltzmann.HardSphere.TranslatedNormalSlabVolume
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.Estimates.TwoParticle
 
 /-!
 # Linear coefficients for bounded velocity slices
@@ -22,6 +24,8 @@ These are volume/arithmetic consequences only. In particular a translated
 slab does not imply a small collision flux. The actual source, signed-time
 integration, and logarithmic position-gain estimate are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

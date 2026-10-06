@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterPieceDegrees
+module
+
+public import Boltzmann.Molecule.Section14ClusterPieceDegrees
 
 /-!
 # The first Choice 2 cluster is C-only with one degree-three atom
@@ -8,6 +10,8 @@ its C-atoms include the endpoint of the original root ov-segment. All
 initial fixed C-ports are top ports on that one segment, so the original
 segment endpoint uniqueness makes this its only degree-three C-atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

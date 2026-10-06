@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14DiameterComparisonConstant
+module
+
+public import Boltzmann.Estimates.Section14DiameterComparisonConstant
 
 /-! # P14.5: a numerical layer choice supplies the actual finite-sum ratio -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutAssociatedHistory
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+module
+
+public import Boltzmann.Molecule.LayerCutAssociatedHistory
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
 
 /-!
 # Actual histories after temporal and complete-component restriction
@@ -13,6 +15,8 @@ No target trajectory or history correspondence is supplied as a premise.
 The component restriction is the existing structural realization, and all
 physical coordinates and closed-history readers are conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

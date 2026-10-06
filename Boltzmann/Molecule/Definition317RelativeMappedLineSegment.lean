@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317RelativeLineSegment
-import Boltzmann.Molecule.SubmoleculeTraversalTransport
-import Boltzmann.Molecule.LineTraversalEndFibers
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.Definition317RelativeLineSegment
+public import Boltzmann.Molecule.SubmoleculeTraversalTransport
+public import Boltzmann.Molecule.LineTraversalEndFibers
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Exact relative transport of occupied original line segments
@@ -11,6 +13,8 @@ with the same ordered retained edge/atom lists. Its mapped edges exhaust the
 FULL candidate line owned by the retained original port. No target incident
 edge is omitted and no empty edge is added to that occupied line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

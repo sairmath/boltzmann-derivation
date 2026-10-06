@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeBody
-import Boltzmann.HardSphere.Section5TopologicalInteractions
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeBody
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
 
 /-!
 # The actual truncation test between the two single-line O clusters
@@ -16,6 +18,8 @@ interaction: its truncation alternative vanishes and the interaction is
 exactly the existence of an original edge precollision. Both actual
 piece carriers and the original closed contact window are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

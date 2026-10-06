@@ -1,10 +1,12 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Main.StatementCandidate
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Main.StatementCandidate
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Representation-neutral raw closed-time context families
@@ -53,6 +55,8 @@ Theorem 1.  The downstream terminal/raw/canonical composition and the
 independent initial spatial-density bridge still consume the full paper
 solution and are not migrated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

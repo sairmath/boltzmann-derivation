@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedRawCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedRawCleanup
 
 /-!
 # Complete actual detached-lower cleanup with the same physical invariants
@@ -9,6 +11,8 @@ partition remains a UD molecule with proper lower layer, no top fixed end,
 no upper two-connection, and no weak lower degeneracy under the prescribed
 physical data. An empty selected carrier has an empty native tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

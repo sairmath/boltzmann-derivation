@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Mathlib.LinearAlgebra.Determinant
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.LinearAlgebra.StdBasis
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Mathlib.LinearAlgebra.Determinant
+public import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.LinearAlgebra.StdBasis
 
 /-!
 # A conditional determinant lemma on the actual finite atom carrier
@@ -28,6 +30,8 @@ Bottom phases are not variables of this endomorphism; in a subsequent
 fixed-bottom application they remain parameters. No actual global Jacobian,
 measure transport, mass normalization or global Delta identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

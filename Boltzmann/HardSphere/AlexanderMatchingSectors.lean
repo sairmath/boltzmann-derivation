@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
-import Mathlib.Topology.LocallyFinite
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
+public import Mathlib.Topology.LocallyFinite
 
 /-!
 # Fixed-side matching branches and their relative closed sectors
@@ -17,6 +19,8 @@ At a root both closed sectors contain the point, although their ambient
 velocity values need not agree. Their future quotient identification is
 a separate genuine collision-boundary gluing theorem, not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

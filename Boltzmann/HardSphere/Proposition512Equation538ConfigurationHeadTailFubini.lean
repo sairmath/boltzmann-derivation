@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.ConfigurationAppend
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Exact head-tail configuration Fubini for equation (5.38)
@@ -16,6 +18,8 @@ blocks.  Bochner Fubini then gives the required iterated-integral formula
 under one genuine full-integrand `Integrable` premise.  No molecule,
 operator, quotient, coverage, or flow input is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

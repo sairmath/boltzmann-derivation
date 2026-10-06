@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
 
 /-!
 # Original unpaid atoms of the actual kept prefix head
@@ -13,6 +15,8 @@ heads without assuming an exclusion or choosing another node.
 
 Consumer: HUB's remaining-speed Gaussian payment on this same actual head.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

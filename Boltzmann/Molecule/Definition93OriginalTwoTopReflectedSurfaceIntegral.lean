@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
-import Boltzmann.HardSphere.SphereReflection
-import Mathlib.MeasureTheory.Group.LIntegral
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
+public import Boltzmann.HardSphere.SphereReflection
+public import Mathlib.MeasureTheory.Group.LIntegral
 
 /-!
 # The independent top surface in reflected local coordinates
@@ -20,6 +22,8 @@ including zero, are retained. No source identity, integrability, original
 time-domain invariance, global reversal, normalization or analytic gain is
 assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

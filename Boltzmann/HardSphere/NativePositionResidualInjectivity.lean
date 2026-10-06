@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeHemisphereFrameLipschitz
-import Boltzmann.HardSphere.NativePositionResidualDerivative
+module
+
+public import Boltzmann.HardSphere.NativeHemisphereFrameLipschitz
+public import Boltzmann.HardSphere.NativePositionResidualDerivative
 
 /-!
 # Actual injectivity of the signed residual on a separated frame branch
@@ -17,6 +19,8 @@ segment avoids the excluded velocity balls. The branch is precisely
 the two lower speed bounds and the two original hemisphere conditions.
 No source law, boundary density or change of variables is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

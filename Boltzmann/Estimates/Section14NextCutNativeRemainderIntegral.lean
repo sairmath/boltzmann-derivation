@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutOtherNativeInputs
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Estimates.Section14NextCutOtherNativeInputs
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # SAME physical Q in the OWN actual next all-fixed native source
@@ -10,6 +12,8 @@ constructed next ALL-fixed chart. The SAME free state chooses the copied
 tuple before the OWN Other volume is integrated. This glues the actual
 next remainder source required by physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
+module
+
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
 
 /-!
 # A native collision-sphere double polar-cap bound
@@ -19,6 +21,8 @@ the zero exponent correctly gives no angular gain. This file proves only
 the cap estimate, not a joint velocity/angular tube bound, a source law,
 a dyadic estimate, or Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.SmallCutGeometry
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.SmallCutGeometry
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Literal retained-cut boundary and raw/associated coordinate bridges
@@ -17,6 +19,8 @@ from the existing inverse output chart. Their raw recovery is therefore
 that same complete original state. No reader-image, compatibility, source,
 AE, positivity, all-C, fullness, or measure-transport premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalScheduleCoordinates
-import Boltzmann.Molecule.ActualMaskHistoryPacking
-import Boltzmann.Molecule.ActualComplementResidualEmbedding
+module
+
+public import Boltzmann.Molecule.ActualTerminalScheduleCoordinates
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
+public import Boltzmann.Molecule.ActualComplementResidualEmbedding
 
 /-!
 # Exact residual image for the actual complete cutting-tree mask
@@ -19,6 +21,8 @@ selection, coloring, general Delta theory or discontinuous-test limit is
 introduced. Source-volume transport and the common profile limit are
 separate actual consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

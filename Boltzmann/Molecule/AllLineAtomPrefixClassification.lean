@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.Classification
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.Classification
 
 /-!
 # Fullness and C-kind classification of the actual all-line prefix
@@ -23,6 +25,8 @@ Fullness does not mean that bottom ends disappear. These classifications
 do not supply a shortened prefix layer convention, a governing oracle,
 a prescribed trajectory or a physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

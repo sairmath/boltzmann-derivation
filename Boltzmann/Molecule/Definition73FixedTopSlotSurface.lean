@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # Every original fixed top slot has its exact contact-surface law
@@ -12,6 +14,8 @@ retained. The regular reverse kernel itself obeys the swap identity before
 any top phase is integrated. No bottom marginal or null-slice conditional
 measure is assumed, and no mixed fixed-end global operator is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

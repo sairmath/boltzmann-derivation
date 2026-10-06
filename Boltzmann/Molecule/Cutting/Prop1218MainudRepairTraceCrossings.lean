@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudRepairCrossingCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudRepairCrossingCharge
 
 /-!
 # Original crossing charge along the recorded lower repair trace
@@ -8,6 +10,8 @@ states. Crossings through removed lower atoms are covered by the union
 of successive losses, so repeated original edges are counted only once
 in the final affected set. No new repair execution is selected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

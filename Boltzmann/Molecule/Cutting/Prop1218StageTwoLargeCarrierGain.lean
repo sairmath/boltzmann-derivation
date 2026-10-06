@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoHullIsolation
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvPartition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoHullIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvPartition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
 
 /-!
 # The actual large-carrier endpoint gain
@@ -16,6 +18,8 @@ They do not select a run, assert a positive rho threshold, remove the other
 original lower components, or identify the restricted carrier convention
 with Definition 8.4. No component-count or numerical certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkDispatchB
-import Boltzmann.Estimates.Section92ActualLinkTerminalLinksB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDispatchB
+public import Boltzmann.Estimates.Section92ActualLinkTerminalLinksB
 
 /-!
 # The per-leaf link route: the node dispatch and the terminal links
@@ -37,6 +39,8 @@ non-link classes and the two port/slot premises of the links), the terminal
 certificate, the terminal reading, the disjointness of the terminal links
 from the node links and the once-gain count `paid` are hypotheses here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

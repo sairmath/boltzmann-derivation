@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual partial deletion prefixes preserve regular joint domination
@@ -19,6 +21,8 @@ that depend on deleted clocks remain distinct inputs for the full operation
 consumer; this file does not discard those clocks from arbitrary events.
 No new trace datatype or generic Delta theory is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

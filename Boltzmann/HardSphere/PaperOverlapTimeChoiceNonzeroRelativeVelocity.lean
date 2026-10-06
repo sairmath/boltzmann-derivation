@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
-import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+module
+
+public import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
+public import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
 
 /-!
 # Conditional uniqueness of the actual paper overlap-time selection
@@ -18,6 +20,8 @@ independence, almost-everywhere regularity, or identification with the
 certified full-trajectory order event is proved. The total-product conclusion
 only removes the opaque choice within the existing PAPER-side product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

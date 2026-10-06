@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftNewEnds
-import Boltzmann.Molecule.Section14GraftSourcePortFiber
+module
+
+public import Boltzmann.Molecule.Section14GraftNewEnds
+public import Boltzmann.Molecule.Section14GraftSourcePortFiber
 
 /-! # Proposition 14.4: all original bottom and surviving top ends of the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

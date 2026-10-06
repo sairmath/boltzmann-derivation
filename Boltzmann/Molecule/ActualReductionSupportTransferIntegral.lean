@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73MeasurableFinalReader
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
-import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
-import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
+module
+
+public import Boltzmann.Molecule.Definition73MeasurableFinalReader
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+public import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
+public import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 
 /-!
 # Actual final transport on an original labeled reduction support
@@ -20,6 +22,8 @@ original molecule and the actual trajectory endpoint are retained. This
 support-local construction does not assert global measurability of the
 unrestricted family or a statement for every fixed final root.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

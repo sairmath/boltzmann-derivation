@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Boltzmann.Molecule.ActualNormalCStepAngular
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Boltzmann.Molecule.ActualNormalCStepAngular
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
 
 /-!
 # Actual selected-C unit trace preserves current spatial boxes
@@ -19,6 +21,8 @@ pullback edge fields, whole strict signed clocks and all-edge cap remain.
 This is a fixed-angle constructor bound, not angular integration, a finite
 word assertion, or the sharp estimate (9.77).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

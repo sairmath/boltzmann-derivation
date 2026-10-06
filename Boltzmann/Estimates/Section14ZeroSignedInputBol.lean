@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ZeroInputBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14ZeroInputBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proposition 14.4: the literal signed integral (14.18) and estimate (14.19)
@@ -9,6 +11,8 @@ bottom factor. The absolute bound proves integrability at every root and
 the signed Bol estimate with a constant independent of L and epsilon.
 The original tree sum and prescribed-solution identification remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

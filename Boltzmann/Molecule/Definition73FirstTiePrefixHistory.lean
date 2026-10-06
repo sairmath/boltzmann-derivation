@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FirstTiePrefix
-import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.Definition73FirstTiePrefix
+public import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # The actual closed history before the first repeated local event time
@@ -22,6 +24,8 @@ are supplied. Its horizon remains the FULL ORIGINAL horizon, not the
 first-tie terminal. No shortened prescribed reduction, governing oracle,
 adaptive stopped-kernel identity or singular time-tie nullity follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

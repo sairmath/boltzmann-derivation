@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814CompressedPrefixKernel
+module
+
+public import Boltzmann.Molecule.Definition814CompressedPrefixKernel
 
 /-!
 # Exact decoder image of the independently compressed source
@@ -14,6 +16,8 @@ the pointwise coordinate left inverse. Neither source identity is an input.
 The separate original clock block remains necessary to recover the original
 regular source: its radial/flux mass has not been replaced by unit mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

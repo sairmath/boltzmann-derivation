@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound
-import Boltzmann.Estimates.NormalPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound
+public import Boltzmann.Estimates.NormalPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual fixed-top C serial-position logarithmic gains
@@ -16,6 +18,8 @@ including negative Cv, remain. An explicit fixed-d/tau threshold adds
 exactly one logarithm. No supplied source law, L1, fixed-speed premise,
 O serial estimate, full pair union or full P9.2/Section6 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualBottomPositionLogGain
-import Boltzmann.Estimates.ActualNormalPositionLogGain
-import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
-import Boltzmann.Estimates.ActualOOutputPositionLogGain
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Estimates.ActualBottomPositionLogGain
+public import Boltzmann.Estimates.ActualNormalPositionLogGain
+public import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
+public import Boltzmann.Estimates.ActualOOutputPositionLogGain
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Canonically indexed original external-position logarithmic gain
@@ -27,6 +29,8 @@ is retained for the perpendicular case; Cx and Cv remain arbitrary REAL
 numbers. Other fixed orientations, ambient essential-supremum transfer,
 unrestricted Delta, weighted assembly and complete P9.2 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

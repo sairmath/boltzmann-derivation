@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ActualCutEndDecoding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutEndDecoding
 
 /-!
 # Canonical line coordinates determined by the actual incidence code
@@ -11,6 +13,8 @@ unchanged line cardinality. Root subsets and later matching/link data can
 therefore be counted on a common code-dependent carrier. No extra code
 coordinate or representative count is introduced by this fixed choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

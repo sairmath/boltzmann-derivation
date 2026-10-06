@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
-import Boltzmann.Molecule.Section15ActivationEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
+public import Boltzmann.Molecule.Section15ActivationEndpoints
 
 /-!
 # Actual prefix degrees for Proposition 15.1's growth cuts
@@ -10,6 +12,8 @@ in a full working molecule. Bond uniqueness is supplied by the recorded
 one-bond growth or by the proved saturation of the preceding closure; it is
 not replaced by an assumed output type or terminal degree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
+module
+
+public import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
 
 /-!
 # Canonical-`H0` concrete-signed cumulant representation bridge
@@ -45,6 +47,8 @@ paper forests, construct `L1` or `L1 union L2`, prove factorization through
 the restricted configuration, validate equation (5.81), or prove complete
 equation (5.82), Proposition 5.18, a zero-time rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

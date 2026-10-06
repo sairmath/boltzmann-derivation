@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventSchedule
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventSchedule
 
 /-!
 # Actual particle-local gaps between consecutive prefix atoms
@@ -13,6 +15,8 @@ The atom-fiber argument below is exactly the property constructed by
 `exists_eventTraversal`; it is not an assumed physical reduction field.
 Both the true ordered walk and the actual event map remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

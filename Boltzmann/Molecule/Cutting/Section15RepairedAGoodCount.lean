@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountNative
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountNative
 
 /-!
 # Every original A-record contributes a distinct actual native Good
@@ -11,6 +13,8 @@ Good component. The complete inventory may include arbitrary initial and
 terminal leaves; its exact reader list and type-enforced qualification
 are preserved. No final counting inequality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

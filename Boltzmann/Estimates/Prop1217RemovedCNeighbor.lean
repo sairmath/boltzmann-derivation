@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop124
-import Boltzmann.Molecule.Cutting.Proposition104
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop124
+public import Boltzmann.Molecule.Cutting.Proposition104
 
 /-!
 # Removed C-neighbors at an original singleton piece
@@ -11,6 +13,8 @@ end. A Three singleton has exactly one such port, and a port sees at most
 one C-atom. Hence at most one original removed C-neighbor can be charged
 to that Three step; a Four singleton cannot have a removed neighbor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

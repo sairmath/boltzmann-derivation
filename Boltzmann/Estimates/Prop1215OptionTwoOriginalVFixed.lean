@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
-import Boltzmann.Estimates.Prop1215OptionTwoFixedZeroFour
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedZeroFour
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 
 /-!
 # Original Option 2 fixed component in its actual first free output
@@ -12,6 +14,8 @@ has exactly one incoming bond to its actual complement. Execute the fixed
 branch there, keeping its native component reader and the same recorded
 DOWN with zero Four. No native unique-boundary or cost premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

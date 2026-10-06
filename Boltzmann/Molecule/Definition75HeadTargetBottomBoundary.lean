@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Proposition 7.5: the exact target bottom boundary after the head
@@ -19,6 +21,8 @@ are retained exactly. No removed-atom kernel equality is asserted. These
 are deterministic measurable coordinate identities, not a head-transition
 factorization, time-window identity, or physical-indicator recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualZeroSplit
+module
+
+public import Boltzmann.Estimates.Prop1213ActualZeroSplit
 
 /-!
 # Construct the actual ascent from region geometry
@@ -9,6 +11,8 @@ and the unrooted part. This is a partition used only for counting: R, the
 current molecule, particle lines and the actual deletion trace are unchanged.
 No target Clause (1b), Clause Six certificate or ascent bound is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

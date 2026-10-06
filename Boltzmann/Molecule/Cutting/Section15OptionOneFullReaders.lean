@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneSweepReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionOne
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneSweepReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionOne
 
 /-!
 # Common-source readers on the complete Option 1 macro execution
@@ -11,6 +13,8 @@ is direct, with no extra free cut. Inner atomless remainders and the final
 remainder are all retained. Forgetting readers recovers the three exact
 data fields of the existing complete execution, including output order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

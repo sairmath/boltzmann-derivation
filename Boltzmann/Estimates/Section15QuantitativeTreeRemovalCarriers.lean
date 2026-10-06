@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # Section 15 tree, file 9: the carriers of `M°`
@@ -22,6 +24,8 @@ and the counting part of target R1 (`removalCarriers`) is proved.
 
 Nonclaims: no Definition 3.20 clause and no layer quantity is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

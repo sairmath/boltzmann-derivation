@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
-import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
+public import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
 
 /-!
 # Tail integration through a concrete factorized Penrose operator
@@ -24,6 +26,8 @@ This module does not construct either provenance input, assert the result for
 an arbitrary carrier-exact Penrose family, assume orbit constancy, or replace
 an operator by one chosen only from finite cardinality.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

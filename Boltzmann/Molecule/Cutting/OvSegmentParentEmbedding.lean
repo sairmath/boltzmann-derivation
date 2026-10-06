@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
 
 /-!
 # Actual parent-atom embedding for original ov-segment bonds
@@ -14,6 +16,8 @@ selected incident atom lies in the derived singleton complement. This file
 does not identify that singleton with `lowestAtoms`, and does not construct
 the actual cut-output anchor assignment of Definition 8.12(3).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

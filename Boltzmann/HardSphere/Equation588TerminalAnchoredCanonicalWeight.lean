@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredNestedWeight
-import Boltzmann.HardSphere.Equation588CanonicalCutNestedWeight
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredNestedWeight
+public import Boltzmann.HardSphere.Equation588CanonicalCutNestedWeight
 
 /-!
 # Canonical-cut nested weights for arbitrary original regular sources
@@ -10,6 +12,8 @@ source is not required to have either label kernel. Its literal forest and
 terminal cap remain the original source conditions. This extends the
 termwise comparison, without changing or evaluating the outer source sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

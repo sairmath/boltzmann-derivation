@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedJointBoundary
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedJointBoundary
 
 /-!
 # Native original mixed fixed-boundary disintegration of the incoming O source
@@ -20,6 +22,8 @@ profile measurability, or finite target mass is required. This is an
 integrated joint-test identity; it does not assert equality with an
 independently defined physical conditional measure at every fixed tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

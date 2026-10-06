@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
 
 /-!
 # Source-piece atoms as exact candidate-layer atoms
@@ -8,6 +10,8 @@ registered tagged-atom equivalence to the candidate atoms in that piece's
 exact physical layer.  The proof is pointwise and dependent-carrier exact;
 it uses no cardinality equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

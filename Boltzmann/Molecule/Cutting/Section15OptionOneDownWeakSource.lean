@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneDownReadRun
-import Boltzmann.Molecule.Cutting.Section15TransUpCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneDownReadRun
+public import Boltzmann.Molecule.Cutting.Section15TransUpCounts
 
 /-!
 # Original weak witnesses and exceptional atoms for Option 1 DOWN
@@ -9,6 +11,8 @@ Only the raw legal-step analysis is reversed. Every decoded current and
 prior record is on the original complete molecule and its original cell.
 Exceptional counts use the unchanged literal multigraph recollision rank.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

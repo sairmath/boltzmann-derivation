@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
-import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
+module
+
+public import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
+public import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 
 /-!
 # Literal strict chronological words of equal incoming histories
@@ -22,6 +24,8 @@ outgoing germs remain outside the strict words; no terminal exclusion,
 governing certificate, source converse, oracle or measurable-code claim
 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

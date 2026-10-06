@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14EarlierTerminalReadback
-import Boltzmann.Estimates.Section14CThreeTerminalReadback
+module
+
+public import Boltzmann.Molecule.Section14EarlierTerminalReadback
+public import Boltzmann.Estimates.Section14CThreeTerminalReadback
 
 /-!
 # The original Section 14 input receives the C Three position gain
@@ -9,6 +11,8 @@ are used. Earlier states are constant along the actual current fiber.
 The same native factory is chosen before the observable and other inputs;
 its fixed readback transfers the local estimate to the original input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

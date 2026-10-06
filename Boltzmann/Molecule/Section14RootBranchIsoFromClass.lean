@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14RootBranchIsoFromChild
-import Boltzmann.Molecule.Section14RootBranchIsoFromEmpty
+module
+
+public import Boltzmann.Molecule.Section14RootBranchIsoFromChild
+public import Boltzmann.Molecule.Section14RootBranchIsoFromEmpty
 
 /-! # Proposition 14.4: original branch reconstruction from actual quotient equality -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

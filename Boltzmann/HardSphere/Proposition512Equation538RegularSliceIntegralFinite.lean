@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
 
 /-!
 # The regular slice-integral boundary from termwise integrability alone
@@ -23,6 +25,8 @@ proof are untouched, and nothing mathematical is added by it.
 
 This is a removal of two hypotheses, not a change of shape.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

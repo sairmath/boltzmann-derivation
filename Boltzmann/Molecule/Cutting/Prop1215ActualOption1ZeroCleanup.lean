@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroCleanup
 
 /-!
 # Actual Option 1 source produces its current-component cleanup
@@ -14,6 +16,8 @@ returned run has its own exact remaining state. Prefix concatenation,
 the strong one-bond alternative and numerical connection bounds remain
 separate consumers. No cleanup or mark certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

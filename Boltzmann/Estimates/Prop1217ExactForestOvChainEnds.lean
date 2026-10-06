@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # Exact forests supply the true ov-segment cycle endpoints
@@ -9,6 +11,8 @@ O-atoms. Keep that segment rather than replacing it by a Parent step.
 The two original endpoint ports and the genuine C-chain create the exact
 same-layer connection avoiding the endpoint required by Proposition10.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

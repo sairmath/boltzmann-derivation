@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ParameterizedSpatialDerivative
+module
+
+public import Boltzmann.Estimates.ParameterizedSpatialDerivative
 
 /-!
 # Joint measurability of a genuine spatial derivative field
@@ -15,6 +17,8 @@ image of the proved measurable coordinate-quotient field. No continuity of
 the derivative, velocity continuity, parameter topology, arbitrary derivative
 selection, or assertion about nongenuine derivative values is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

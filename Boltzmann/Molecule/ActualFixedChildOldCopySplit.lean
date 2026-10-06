@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceReadback
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceReadback
 
 /-!
 # Old parent copies split at the actual fixed-child cut
@@ -9,6 +11,8 @@ finite products of Dirac factors at the SAME supplied parent-free anchors.
 No original root is resampled. New-child chains, untouched volume and all
 clock/radial factors remain separate. This is not a whole operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

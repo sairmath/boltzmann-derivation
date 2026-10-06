@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529AllowedPrimePairSupportLocality
-import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalFrozenComplementPresentation
+module
+
+public import Boltzmann.HardSphere.Definition529AllowedPrimePairSupportLocality
+public import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalFrozenComplementPresentation
 
 /-!
 # Retained presentations with their locality obligation discharged
@@ -13,6 +15,8 @@ are unchanged. This is a consumer of proved locality, not a construction of
 the retained boundary or identification of its certified order factor with
 the literal paper order, and not a component-factorization theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

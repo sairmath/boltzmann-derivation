@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.WeightedLatticeLocalization
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+module
+
+public import Boltzmann.Estimates.WeightedLatticeLocalization
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 /-!
 # Lossless removal of the auxiliary lattice weights
@@ -16,6 +18,8 @@ ordinary-norm identification, density regularity, or time evolution is
 assumed. In particular this is a removal-of-localization bridge, not an
 assertion of the uniform evolution estimate needed before its use.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

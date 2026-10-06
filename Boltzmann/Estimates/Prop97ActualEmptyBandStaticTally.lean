@@ -1,17 +1,19 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
-import Boltzmann.Estimates.Prop1215HalfThinNumericSource
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
-import Boltzmann.Estimates.Prop97ActualCurrentStaticEmptyContinuation
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
+public import Boltzmann.Estimates.Prop1215HalfThinNumericSource
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
+public import Boltzmann.Estimates.Prop97ActualCurrentStaticEmptyContinuation
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
 
 /-!
 # The same original cleanup and static continuation on an empty band cell
@@ -23,6 +25,8 @@ position of the same complete tally is analytically good on an empty
 restriction, using its actual ports. This is a free-band execution packet;
 original outside-band, empty-end and prefix reflection are still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

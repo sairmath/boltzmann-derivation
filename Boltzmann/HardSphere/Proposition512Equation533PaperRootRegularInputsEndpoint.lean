@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PaperRootFirstLayerEndpoint
-import Boltzmann.HardSphere.Definition538RealizedRegularClassFirstCombined
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PaperRootFirstLayerEndpoint
+public import Boltzmann.HardSphere.Definition538RealizedRegularClassFirstCombined
 
 /-!
 # Equation (5.33) at one paper root at the first layer, from regular inputs
@@ -25,6 +27,8 @@ carried through verbatim.
 
 Proposition 5.12 is not made unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

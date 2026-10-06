@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MeasurablePartialEquivRestriction
-import Mathlib.Order.Disjointed
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import Boltzmann.Molecule.MeasurablePartialEquivRestriction
+public import Mathlib.Order.Disjointed
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
 
 /-!
 # Measurable agreeing priority branches from an AE-measurable map
@@ -22,6 +24,8 @@ A measurable diagonal is explicit. Targets need not be disjoint. Neither
 raw-map measurability nor AE-measurability follows from branch coverage;
 AE-measurability remains a genuine hypothesis of this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

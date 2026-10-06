@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeRootEdgeForms
-import Boltzmann.Molecule.Section14OriginalBranchLines
+module
+
+public import Boltzmann.Molecule.Section14TreeRootEdgeForms
+public import Boltzmann.Molecule.Section14OriginalBranchLines
 
 /-! # Proposition 14.4: original root and child incidence carriers
 
@@ -7,6 +9,8 @@ The two branch edge sets contain actual child edges, or the actual bottom
 end for an empty branch. Together with the two root top ends they exhaust
 the original edge carrier. Original ports split by their original atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
-import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
-import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
-import Boltzmann.Estimates.ClippedMaxwellianRepresentative
-import Boltzmann.Main.TheoremOneMassNormalization
+module
+
+public import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
+public import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
+public import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
+public import Boltzmann.Estimates.ClippedMaxwellianRepresentative
+public import Boltzmann.Main.TheoremOneMassNormalization
 
 /-!
 # A spatial representative continuous along every characteristic
@@ -29,6 +31,8 @@ adds every-characteristic time continuity only. It does not assert a
 candidate equation, identify original exceptional values, propagate an
 ordinary Bol norm, or extend dynamics outside the physical interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

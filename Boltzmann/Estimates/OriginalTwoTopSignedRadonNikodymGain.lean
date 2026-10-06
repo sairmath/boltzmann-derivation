@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original two-top signed boundary RN logarithmic gain
@@ -19,6 +21,8 @@ AE, not an arbitrary physical-fiber or ambient essential-input transfer.
 The exact C659 threshold, strict upsilon range, original support/cases,
 epsilon factor and logarithmic exponent p+3 are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

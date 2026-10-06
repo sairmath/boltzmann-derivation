@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTruncatedSupportMeasurability
-import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ActualTruncatedSupportMeasurability
+public import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
 
 /-!
 # Null measurability of the original Definition 5.3 body event
@@ -9,6 +11,8 @@ chart. Actual causal covariance identifies the molecule trajectory on one
 ambient conull set, before all times. The body event is exactly existence
 of an original reduction with the prescribed particle-line labeling.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

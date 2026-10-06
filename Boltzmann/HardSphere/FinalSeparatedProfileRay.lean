@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.SeparatedProfileFirstTime
+module
+
+public import Boltzmann.HardSphere.SeparatedProfileFirstTime
 
 /-!
 # The actual last transition and complete final profile ray
@@ -15,6 +17,8 @@ does not assert that every pair eventually separates, that the final
 profile is nonempty, or that its number of collisions is bounded.
 No next transition or fictitious infinity time is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

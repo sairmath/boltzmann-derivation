@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812OriginalCutArity
-import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
+module
+
+public import Boltzmann.Molecule.Definition812OriginalCutArity
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
 
 /-!
 # Original ancestry of the actual local cut-bond endpoints
@@ -14,6 +16,8 @@ No target acyclicity or endpoint certificate is assumed. These are literal
 original bond-associated ports. Inherited ports and the global finite-named
 raw-incidence wrapper remain outside this local bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

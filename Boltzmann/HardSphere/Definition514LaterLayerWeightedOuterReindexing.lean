@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514SectionAmbientNormalization
-import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
-import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
-import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
+module
+
+public import Boltzmann.HardSphere.Definition514SectionAmbientNormalization
+public import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
+public import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
 
 /-!
 # Genuine outer marked-class reindexing away from layer one
@@ -24,6 +26,8 @@ summability, pointwise Penrose law, normalized chosen component, separate
 retained/single series factorization, first-layer correspondence, or full
 equation (5.61) is inferred from the outer equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

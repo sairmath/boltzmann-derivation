@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFinitePrefixIntegral
-import Boltzmann.Molecule.ActualPrefixFreshness
-import Boltzmann.Molecule.ActualOriginalNativeRadialFlux
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixIntegral
+public import Boltzmann.Molecule.ActualPrefixFreshness
+public import Boltzmann.Molecule.ActualOriginalNativeRadialFlux
 
 /-!
 # The actual next finite polar-prefix source and radial/flux factor
@@ -17,6 +19,8 @@ All statements hold on the full spectator tuple used inside the literal
 C2073 lmarginal, hence also on its updateFinset-filled retained input. No
 outside normal completion, nonempty carrier, contact law or limit is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

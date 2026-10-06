@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
 
 /-!
 # Produce later singleton shapes inside the actual free output
@@ -8,6 +10,8 @@ native surviving state. Literal degree and fixed-port readers construct
 Two/Three/Four shapes there, retaining the same original identities. This
 supplies the intermediate Two test for a native ThirtyThreeA component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

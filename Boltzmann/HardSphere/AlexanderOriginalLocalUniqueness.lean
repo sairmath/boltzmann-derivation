@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Local uniqueness for arbitrary original trajectories
@@ -12,6 +14,8 @@ fixes its outgoing velocity in both trajectories, or has continuous
 velocity. Thus no candidate admissibility, no-simultaneity, or geometric
 pair-uniqueness premise is necessary for this comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

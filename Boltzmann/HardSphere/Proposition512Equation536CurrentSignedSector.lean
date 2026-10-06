@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
-import Boltzmann.HardSphere.Proposition512Equation535RealCorrelation
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
+public import Boltzmann.HardSphere.Proposition512Equation535RealCorrelation
 
 /-!
 # The current signed-sector input toward equation (5.36)
@@ -19,6 +21,8 @@ operator into one fixed `(s,n)` tail integral from equation (5.35).
 No equation-(5.17) molecule expansion, infinite-series reindexing,
 sum-integral interchange, equation (5.36), or recurrence formula is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

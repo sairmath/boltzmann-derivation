@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
 
 /-!
 # The initial links of a word leaf: goodness links, source links and their weights
@@ -48,6 +50,8 @@ of source links to the nodes of the actual extended prefix.
 No node transfer, no event mass and no choice of links from the
 classification is made here (`Section92ActualLinkDispatchB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

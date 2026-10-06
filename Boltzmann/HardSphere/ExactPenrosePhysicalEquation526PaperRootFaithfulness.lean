@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Recombination
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Recombination
 
 /-!
 # Paper-root faithfulness boundary for equation (5.26)
@@ -17,6 +19,8 @@ omitted equation-(5.18) root condition.  The recombination criterion below is
 still not inhabited, so this file does not assert injectivity or the paper's
 final bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFullIndexedVelocityLogGain
-import Boltzmann.Estimates.ActualFullIndexedPositionPairLogGain
-import Boltzmann.Estimates.ActualFullExternalPositionLogGain
+module
+
+public import Boltzmann.Estimates.ActualFullIndexedVelocityLogGain
+public import Boltzmann.Estimates.ActualFullIndexedPositionPairLogGain
+public import Boltzmann.Estimates.ActualFullExternalPositionLogGain
 
 /-!
 # The literal three-way (9.16) alternative on the actual full source
@@ -25,6 +27,8 @@ law, ambient essential-norm trace or fixed-end premise is supplied. This
 is the regular full-source three-way pointwise-test estimate, not an
 unrestricted Delta identification or complete Proposition9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
 
 /-!
 # A separate five-field enumeration record with bounded error subcarriers
@@ -36,6 +38,8 @@ Remaining dependencies include the F-error-carrier coverage and physical
 source identifications as well as `MoleculeClassIntegralRealization` and the
 Section 4--5 integral/formula proofs.  None is discharged by this record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

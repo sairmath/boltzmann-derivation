@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
-import Boltzmann.Molecule.Cutting.Section15CombinedLongGrowthGain
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
+public import Boltzmann.Molecule.Cutting.Section15CombinedLongGrowthGain
 
 /-!
 # Section 15 DOWN exports: the long-growth branch has no `{33B}` leaf
@@ -24,6 +26,8 @@ this on every block leaf (`Section15RepairedABlocks.no_exceptional`).
 Nonclaims: the `{33B}` separation, the other Section 15 branches and their
 dispatch are not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

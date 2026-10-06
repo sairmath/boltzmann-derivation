@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssociatedForwardAssembly
-import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
-import Boltzmann.HardSphere.Definition514AssociatedStructuralGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedForwardAssembly
+public import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
+public import Boltzmann.HardSphere.Definition514AssociatedStructuralGluing
 
 /-!
 # Structural laws for forward associated component restriction
@@ -11,6 +13,8 @@ Definition-5.14 component.  These laws use the common ambient event time and
 the carrier-exact segment restriction; collision and overlap side incidence
 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

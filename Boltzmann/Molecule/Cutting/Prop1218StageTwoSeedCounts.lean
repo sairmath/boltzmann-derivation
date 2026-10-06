@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
-import Boltzmann.Molecule.Cutting.Prop1218StageOne
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
+public import Boltzmann.Molecule.Cutting.Prop1218StageOne
 
 /-!
 # Section 13.5: produced seed statistics on the same Stage 1 output
@@ -31,6 +33,8 @@ molecule.  The actual general C/O 3COMPDN execution and gain, endpoint-exact
 detached-output transport, the producer and bound for weak-degenerate Y,
 later stages, and the original complete-cutting obligation remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

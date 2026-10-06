@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerTraversalIntervals
-import Boltzmann.Molecule.LayerCutEdgeCarriers
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LayerTraversalIntervals
+public import Boltzmann.Molecule.LayerCutEdgeCarriers
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Actual full-line traversals meeting a physical layer
@@ -10,6 +12,8 @@ The original full path certificate therefore supplies a nodup oriented
 traversal with its complete ownership fiber, and the literal layer atom
 filter is nonempty. No target molecule or cut path is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

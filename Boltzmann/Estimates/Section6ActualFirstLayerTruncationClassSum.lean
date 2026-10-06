@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualFirstLayerExactRootCover
-import Boltzmann.Estimates.Section6ActualFirstLayerAmbientTail
-import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstLayerExactRootCover
+public import Boltzmann.Estimates.Section6ActualFirstLayerAmbientTail
+public import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # The original first-layer bad mass in its finite actual PLUS source classes
@@ -18,6 +20,8 @@ legacy geometric class norm. Every root spectator is retained. The factor two
 belongs to the previously proved original error-to-bad-mass estimate and is
 inserted only in the final actual signed-correlation consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

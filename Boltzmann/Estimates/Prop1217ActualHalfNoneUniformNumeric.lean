@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNearCount
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNearCount
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
 
 /-!
 # One geometry-only actual tally with uniform numerical near/far bounds
@@ -9,6 +11,8 @@ The source-derived Four budget is geometric; uniform near witnesses,
 actual reached-charge density and original exception absorption give
 all physical good/far estimates on this SAME fixed tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

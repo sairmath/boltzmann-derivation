@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
 
 /-!
 # Same physical data along the generated actual Stage 4 execution
@@ -10,6 +12,8 @@ output reader applied to that step's current data, including literal signed
 clocks and restricted history. The weak-degeneracy budget is derived along
 this same execution rather than imposed on its terminal data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

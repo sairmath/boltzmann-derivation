@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedInputRoute
-import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
+module
+
+public import Boltzmann.Molecule.ActualSelectedInputRoute
+public import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
 
 /-!
 # Selected input route on the original overlap-copy locus
@@ -15,6 +17,8 @@ This removes the stronger regular-contact premise of the earlier consumer,
 not the need to establish the exact copy locus of the paper's associated
 variables. Arbitrary ordinary/profile tuples need not lie on this locus.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

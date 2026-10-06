@@ -1,17 +1,19 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.AlexanderGlobalConstruction
-import Boltzmann.HardSphere.Section15ActualCollisionHistory
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionOverlapPair
-import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
-import Boltzmann.Molecule.ActualContactOInsertion
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.AlexanderGlobalConstruction
+public import Boltzmann.HardSphere.Section15ActualCollisionHistory
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionOverlapPair
+public import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
+public import Boltzmann.Molecule.ActualContactOInsertion
 
 /-!
 # Original extra contacts supply the actual O-insertion qualifications
@@ -38,6 +40,8 @@ These are produced qualifications, not a target regularity, BODY, majorant,
 prescribed-flow matching or integral premise. The signed residual estimate
 and its complete original Q remain the subsequent consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

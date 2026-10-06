@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section14ChoiceTwoNoTwoKeyedCases
-import Boltzmann.Estimates.Section14NativeLocalizedInput
-import Boltzmann.Estimates.Section14NativeCaseRealTests
-import Boltzmann.Molecule.Section14NativeTerminalSupport
-import Boltzmann.Estimates.Section14LocalizedNativeIntegrable
-import Boltzmann.Estimates.Section14SelectedOrderedGain
-import Boltzmann.Estimates.Section14SelectedUniformThreshold
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoNoTwoKeyedCases
+public import Boltzmann.Estimates.Section14NativeLocalizedInput
+public import Boltzmann.Estimates.Section14NativeCaseRealTests
+public import Boltzmann.Molecule.Section14NativeTerminalSupport
+public import Boltzmann.Estimates.Section14LocalizedNativeIntegrable
+public import Boltzmann.Estimates.Section14SelectedOrderedGain
+public import Boltzmann.Estimates.Section14SelectedUniformThreshold
 
 /-!
 # Localized, integrable and ordered Choice 2 cases keyed on NoTwo
@@ -21,6 +23,8 @@ the realizing trajectory, its horizon and its contact certificate replaced by
 proof routed through `Section14ChoiceTwoNoTwoKeyedCases`. The same tally, case
 family, density identity, thresholds and exponents are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

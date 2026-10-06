@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudSurvivingConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudSurvivingConnections
 
 /-!
 # Actual lower components and the degree-three-minus-component quantity
@@ -9,6 +11,8 @@ their actual surviving-bond components. Every component contributes at
 least one, and a component with m >= 2 contributes m <= 2(m - 1).
 This gives the component arithmetic in (13.14) on the same actual state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

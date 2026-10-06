@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundarySource
-import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundarySource
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
 
 /-!
 # The original cross-bottom source with a joint native boundary test
@@ -23,6 +25,8 @@ unchanged. Infinite tests are allowed. No measurable-profile, source,
 alignment, finite-mass or prescribed-physical-boundary law is assumed.
 This is a weighted joint-test identity, not yet a marginal/RN theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

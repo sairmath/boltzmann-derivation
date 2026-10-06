@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
-import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
+public import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
 
 /-!
 # Actual whole-{3} O components: legal composite-event gain
@@ -38,6 +40,8 @@ fullness or fixed-port premise is assumed. Other source components,
 including isolated empty edges, are untouched. This is not a C/O closure,
 arbitrary Borel trace, physical Delta or fixed-fiber profile theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

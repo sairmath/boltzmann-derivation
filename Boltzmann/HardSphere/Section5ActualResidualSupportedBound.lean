@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5ActualResidualSupportCount
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5ActualResidualSupportCount
 
 /-!
 # The actual second error has its supported literal class bound
@@ -15,6 +17,8 @@ keeps its own particle count, epsilon exponent, and original residual L1
 integral. Uniform residual-family norms, class counting and small-epsilon
 absorption remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

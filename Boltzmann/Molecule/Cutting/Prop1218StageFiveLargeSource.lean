@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveHullPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveHullPotential
 
 /-!
 # The same Stage 5 source cleanup followed by the complete fixed-H loop
@@ -10,6 +12,8 @@ property produces the full actual upper loop Q, which is appended to that
 same R as E. Its endpoint is the actual complement of H; no carrier
 restriction is passed off as an executed cut, and no gain is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

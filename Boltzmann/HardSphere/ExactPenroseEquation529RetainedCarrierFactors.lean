@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510MiddleLocality
-import Boltzmann.HardSphere.ExactPenroseEquation529
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510MiddleLocality
+public import Boltzmann.HardSphere.ExactPenroseEquation529
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
 
 /-!
 # Retained-carrier factors for equation (5.29)
@@ -36,6 +38,8 @@ equation-(5.10) order factor remains the certified full-reduction refinement
 implemented by `Definition57ExactCertifiedOverlapOrderEvent`; this file does
 not prove its converse to the paper's literal `1_prec` predicate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

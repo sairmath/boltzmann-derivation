@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
-import Boltzmann.Molecule.Definition83GeneralCutRegular
+module
+
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

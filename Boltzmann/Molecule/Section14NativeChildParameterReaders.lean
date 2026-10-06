@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14NativeTreeParameterSplit
-import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+module
+
+public import Boltzmann.Molecule.Section14NativeTreeParameterSplit
+public import Boltzmann.Molecule.Section14DescendantNativeCoordinates
 
 /-! # Proposition 14.4: exact actual child parameter families after the native split -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

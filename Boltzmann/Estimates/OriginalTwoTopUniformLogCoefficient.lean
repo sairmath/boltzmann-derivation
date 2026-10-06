@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform logarithmic comparison for the literal two-top coefficients
@@ -23,6 +25,8 @@ scalar absorption lemma does not change the physical dimension.
 No source identity, L1 conclusion, physical Delta correspondence, ambient
 essential input bound or full Proposition 9.3 closure is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

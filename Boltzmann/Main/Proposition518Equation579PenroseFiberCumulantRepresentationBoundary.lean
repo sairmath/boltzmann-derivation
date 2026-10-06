@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
-import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+public import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
 
 /-!
 # Raw Penrose-fiber boundary for the equation-(5.79) cumulant representation
@@ -67,6 +69,8 @@ representation itself, Proposition 5.18, a `B0` consequence, a zero-time
 rate, or Theorem 1.  In particular, it introduces no hidden empty-target
 normalization and makes no all-forest identification.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

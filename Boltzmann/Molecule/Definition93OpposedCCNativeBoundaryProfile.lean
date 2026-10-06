@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SerialBoundaryProfileMeasurable
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition73SerialBoundaryProfileMeasurable
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
 
 /-!
 # The actual opposed C/C profile on the original native fixed boundary
@@ -25,6 +27,8 @@ finite-profile assumption, positivity or every-fixed physical law is
 asserted here. In particular, this file inserts no associated epsilon
 normalization: both unnormalized surface-radius factors are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCFirstSchedule
-import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+module
+
+public import Boltzmann.Molecule.ActualNormalCFirstSchedule
+public import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
 
 /-!
 # Actual first-C shifted history reconstruction and aligned append fiber
@@ -18,6 +20,8 @@ time and every spectator/empty line remain present. No source identity,
 compatibility premise, mass-one claim, all-C complement or angular decoder
 is supplied. This is the aligned step for the existing start=1 suffix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeOrderSplitEquiv
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import Boltzmann.Molecule.Section14TreeOrderSplitEquiv
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 /-! # Proposition 14.4: exact finite original class sum over both child orders -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
-import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
 
 /-!
 # Complete native inventory of the recursively constructed A-repair tree
@@ -14,6 +16,8 @@ native Bad equals the ORIGINAL Four-record multiplicity, unchanged by
 all A repairs. The algorithm producing the original records and their
 source numerical bounds is deliberately not postulated here as closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

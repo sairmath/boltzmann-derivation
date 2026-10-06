@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15FirstBadWordCuttingData
-import Boltzmann.Molecule.Section15RootPaddingTimeActual
-import Boltzmann.Molecule.Section15RootPaddingRank
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FirstBadWordCuttingData
+public import Boltzmann.Molecule.Section15RootPaddingTimeActual
+public import Boltzmann.Molecule.Section15RootPaddingRank
 
 /-!
 # Original nonempty first-bad component with its physical labels
@@ -16,6 +18,8 @@ The local horizon is bounded by the original one-layer width. This is
 structural preparation for root padding, not a physical E certificate
 for spectators and not a temporal splice or equation-(3.20) claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

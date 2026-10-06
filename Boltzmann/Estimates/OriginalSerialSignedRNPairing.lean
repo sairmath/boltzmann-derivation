@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OpposedCCActualSignedRNBound
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OpposedCCActualSignedRNBound
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # The actual original Case 1 signed RN pairing on native boundary L1
@@ -22,6 +24,8 @@ nonserial module; no Case3 geometric or analytic estimate is applied.
 No reflected clock domain, prescribed physical fiber, ambient-AE input
 restriction or unrestricted Delta identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

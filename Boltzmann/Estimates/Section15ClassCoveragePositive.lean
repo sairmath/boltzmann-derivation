@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15ClassCoverageSupply
+module
+
+public import Boltzmann.Estimates.Section15ClassCoverageSupply
 
 /-!
 # Section 15 class coverage: the positive-prior readback over supplied classes
@@ -32,6 +34,8 @@ original residual term and the physical width are those of FRONT's theorem.
 
 Nonclaims: no bound of a whole-class PLUS or of a residual is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

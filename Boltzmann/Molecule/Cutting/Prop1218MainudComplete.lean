@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLowerFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLowerFinish
 
 /-!
 # One complete original MAINUD tally from its source geometry
@@ -9,6 +11,8 @@ The complete tally has no 44 piece and its Four count is charged to the
 real degree-four anchor choices of this execution. The original component
 bound and good-UD lower count are separate Proposition 13.13 arguments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

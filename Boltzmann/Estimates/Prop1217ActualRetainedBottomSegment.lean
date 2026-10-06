@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputSegmentZones
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputSegmentZones
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 
 /-!
 # Literal original bottom segments on the actual retained fixed output
@@ -9,6 +11,8 @@ by the cut. Its exact atom membership, original bottom end and nonfixed
 ports survive on the SAME actual fixed output. No replacement line, link
 relation or independently chosen physical source is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

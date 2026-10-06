@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43PreEventAllComponentBounds
-import Boltzmann.HardSphere.ClosedCollisionFreeContinuationGraph
+module
+
+public import Boltzmann.HardSphere.Definition43PreEventAllComponentBounds
+public import Boltzmann.HardSphere.ClosedCollisionFreeContinuationGraph
 
 /-!
 # Bounds on every actual post-event molecule component
@@ -26,6 +28,8 @@ printed atom-count reading nor supplies existence of either reduction.
 No selected-oracle/pre-gate equality, full trajectory invariant, or complete
 Proposition 4.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original one-fixed source on a high-relative-speed C contact event
@@ -26,6 +28,8 @@ factor and finite-time-volume coefficient remain visible. This is neither
 the two-atom mixed-fixed cutting identity (9.26), unrestricted Delta,
 an essential-supremum assertion nor full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
 
 /-!
 # Selecting and exhausting the current single-three components
@@ -15,6 +17,8 @@ It disappears, so current-state cardinal descent constructs all selections
 and their chronological original Run. No selection, closure, execution or
 terminal certificate is supplied by the caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
 
 /-!
 # Distinct original M1 atoms have distinct crossing labels
@@ -8,6 +10,8 @@ M1 atoms on the same crossing segment. Each original M1 therefore injects
 into the actual original family of labels containing M1, furnishing the
 M1 term in the later time-ordered charge without a cardinality premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

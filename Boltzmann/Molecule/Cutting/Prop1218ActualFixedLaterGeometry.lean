@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLiveSees
-import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLiveSees
+public import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 
 /-!
 # Later elementary geometry on the actual fixed output
@@ -10,6 +12,8 @@ Its later degrees, C-fixed sides and live piece bonds use the literal
 actual-output atom and port readers. This is the geometry needed to
 replay a given fixed-branch tally after the free branch has been exhausted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

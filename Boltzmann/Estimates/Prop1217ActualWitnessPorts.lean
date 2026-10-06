@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualEarlierLivePort
-import Boltzmann.Estimates.Prop1217ActualGoodWitness
+module
+
+public import Boltzmann.Estimates.Prop1217ActualEarlierLivePort
+public import Boltzmann.Estimates.Prop1217ActualGoodWitness
 
 /-!
 # Actual ports in the original good witnesses
@@ -8,6 +10,8 @@ The finite witnesses' piece ports are exactly the ports of the recorded
 Definition 9.4 component.  In particular an end cannot become an empty end
 at an atom, and different edge identities give different actual ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

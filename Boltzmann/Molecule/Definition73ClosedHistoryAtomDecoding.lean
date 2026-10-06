@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ActualCollisionWordDecoder
-import Boltzmann.HardSphere.ClosedHistoryCanonicalPhysicalWord
+module
+
+public import Boltzmann.Molecule.Definition73ActualCollisionWordDecoder
+public import Boltzmann.HardSphere.ClosedHistoryCanonicalPhysicalWord
 
 /-!
 # Original atom decoding is determined by the closed incoming history
@@ -24,6 +26,8 @@ no terminal noncollision or positive-query assumption is introduced. The
 empty history at query zero remains included. This does not define a global
 history oracle or prove the paper's semantic prefix acceptance condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

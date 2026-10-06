@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedForwardStructuralLaws
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedForwardStructuralLaws
 
 /-!
 # Complete forward associated reduction on Definition 5.14 components
@@ -13,6 +15,8 @@ retains O-atoms, and uses the shifted associated horizon at arbitrary positive
 physical layers.  It makes no ordinary-reduction or operator-factorization
 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

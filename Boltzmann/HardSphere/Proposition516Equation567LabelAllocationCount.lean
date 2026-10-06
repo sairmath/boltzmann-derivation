@@ -1,6 +1,8 @@
-import Mathlib.Data.Nat.Choose.Multinomial
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fintype.Sigma
 
 /-!
 # Exact finite label-allocation count in equation (5.67)
@@ -14,6 +16,8 @@ subset of the labels still available.  The terminal equality requires that
 no label remains.  Hence the carrier records disjointness and exhaustion by
 construction, rather than replacing the paper allocation by a bare number.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

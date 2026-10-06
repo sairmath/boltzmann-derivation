@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ReferenceNearFar
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Section14ReferenceNearFar
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Retain the actual recorded pair for the far reference branch
@@ -8,6 +10,8 @@ The two free references identify the fixed original segments of the SAME
 recorded 33A pair. Retaining that pair supplies the actual far-case native
 gain and its count in Section 14, rather than only an aggregate good count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

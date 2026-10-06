@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14RegularizedMixedLocalization
+module
+
+public import Boltzmann.Estimates.Section14RegularizedMixedLocalization
 
 /-!
 # Point 2: the actual mixed input reduces to localized suprema
@@ -9,6 +11,8 @@ and sum with its original coefficient. The resulting polynomial lattice
 count is uniform over all cell assignments; no localized output estimate
 or extra spatial-support hypothesis is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

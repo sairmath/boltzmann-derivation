@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTreeConsumedMasks
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.ActualBothChildConsumedUnion
+module
+
+public import Boltzmann.Molecule.ActualTreeConsumedMasks
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.ActualBothChildConsumedUnion
 
 /-!
 # Literal source factors after cutting either actual child
@@ -12,6 +14,8 @@ radial factor and incoming flux is retained once with the SAME joint Q.
 For the fixed child only scalar multiplication is reordered; no dependent
 kernel integration order, source equality, or profile limit is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

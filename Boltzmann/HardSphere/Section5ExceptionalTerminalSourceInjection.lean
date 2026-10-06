@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # The original full error sources inject into the exact error root fiber
@@ -19,6 +21,8 @@ permutations, or equality between bounded and unbounded error families. The
 original orbit average and the actual positive-integral comparison are
 separate consumers; neither is replaced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
 
 /-!
 # The actual left native zero-offset incidence measure
@@ -22,6 +24,8 @@ dimension, not non-atomicity of its sphere: the genuine S0 sphere in
 dimension two is left unchanged. No right incidence measure, equator
 reciprocity, conditional source or Jacobian law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

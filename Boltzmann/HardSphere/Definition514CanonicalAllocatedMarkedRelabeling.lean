@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalAllocationLabelOrder
-import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalAllocationLabelOrder
+public import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
 
 /-!
 # Marked covariance of the actual canonical retained allocation
@@ -24,6 +26,8 @@ arbitrary nonroot permutation, and it does not identify an orbit average
 with a selected raw term. The separate single-root renaming covariance and
 the full equation-(5.61) sum identity are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

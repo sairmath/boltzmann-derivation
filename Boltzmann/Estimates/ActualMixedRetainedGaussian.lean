@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The original P9.8 Gaussian bound inside the same mixed retained word
@@ -14,6 +16,8 @@ The original logarithmic all-edge cutoff remains an explicit condition
 on Q's support. This is not a cutoff producer, named-normal support theorem,
 chronological identification of R, volume estimate or full (9.74).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

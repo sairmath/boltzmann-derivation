@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # Pointwise angular identities descend to the actual retained source
@@ -24,6 +26,8 @@ not restrictions of ambient-AE statements to a singular fiber. The signed
 clock, arbitrary original fixed tuple and either atom kind are retained.
 There is no unrestricted Delta or complete Proposition 9.2 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

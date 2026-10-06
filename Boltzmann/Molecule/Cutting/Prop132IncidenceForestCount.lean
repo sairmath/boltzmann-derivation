@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 
 /-!
 # Proposition 13.2: the auxiliary forest's literal incidence count
@@ -9,6 +11,8 @@ at most as many edges as vertices, hence there are at most as many such
 atoms as segment labels. The source application embeds restricted atoms
 and labels into the proved original lower atom--segment forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

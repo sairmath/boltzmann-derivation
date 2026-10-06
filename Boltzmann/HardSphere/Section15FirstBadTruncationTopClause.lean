@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15FirstBadRootPaddingData
-import Boltzmann.Molecule.Section15WordComponentTopClause
+module
+
+public import Boltzmann.HardSphere.Section15FirstBadRootPaddingData
+public import Boltzmann.Molecule.Section15WordComponentTopClause
 
 /-!
 # A genuine first-bad E history constructs the exceptional top clause
@@ -15,6 +17,8 @@ This is a pointwise statement about the supplied physical certificate.
 It does not apply an AE input to arbitrary trajectories, and does not
 assert the full multi-layer truncation class or an indicator estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

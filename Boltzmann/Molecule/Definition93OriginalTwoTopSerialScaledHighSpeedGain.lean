@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
 
 /-!
 # Original serial-bond two-fixed-top scaled high-speed gain
@@ -32,6 +34,8 @@ No contact, source, profile-measurability, event-measurability, AE or L1
 premise is added. This is an actual regular-source bound, not a global
 reversal, unrestricted Delta identity or full Proposition 9.3 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

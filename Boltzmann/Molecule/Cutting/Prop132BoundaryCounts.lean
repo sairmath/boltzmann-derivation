@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
 
 /-!
 # Proposition 13.2: original auxiliary boundary and outside edge counts
@@ -9,6 +11,8 @@ their outside labels define its actual neighbour set. Restricting the
 original incidence forest gives |P1| <= |L1| + |N(L1)|. Internal edges and
 the remaining P2 partition the source edge identities without duplication.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

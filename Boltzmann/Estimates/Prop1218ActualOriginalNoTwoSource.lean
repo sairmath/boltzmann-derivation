@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualRegularSelectableSource
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+module
+
+public import Boltzmann.Estimates.Prop1218ActualRegularSelectableSource
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
 
 /-!
 # Original NoTwo supplies the same actual selectable equation source
@@ -11,6 +13,8 @@ chronological, numerical and current-N physical-D equation outputs remain.
 The original input NoTwo is the structural Proposition 10.4 property;
 no target regularity or target NoTwo is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

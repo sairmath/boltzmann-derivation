@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderMatchingCandidate
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCandidate
 
 /-!
 # Joint position continuity for the actual matching candidate
@@ -16,6 +18,8 @@ condition, not an all-particle nonoverlap or physical chronology domain.
 In particular the empty matching still needs independent geometric
 separation before its free path could be declared original.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

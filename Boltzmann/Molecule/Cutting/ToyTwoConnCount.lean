@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
 
 /-!
 # Model III: grouping actual lower-neighbor witnesses
@@ -9,6 +11,8 @@ which original 2-connections already have a lower neighbor in an actual
 `{33}` output. It is not asserted to equal all 2-connections without proof
 of the remaining degree-witness step of the algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

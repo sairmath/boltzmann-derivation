@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.FixedEndMarkRegularSource
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.FixedEndMarkRegularSource
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original strict clock domain after fixing free endpoints
@@ -17,6 +19,8 @@ regular JOINT source equality. Both sides integrate ALL bottom phases;
 this is not a conditional-fiber or differently normalized operator claim.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

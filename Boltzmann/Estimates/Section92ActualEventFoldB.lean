@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
 
 /-!
 # The extended fold with per-node costs
@@ -29,6 +31,8 @@ Event transfers (the (9.78) per-step bounds) enter as further instances of
 
 Nonclaims: no event bound is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

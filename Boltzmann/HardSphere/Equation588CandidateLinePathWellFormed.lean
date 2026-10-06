@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFullEdgeSet
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFullNodup
-import Boltzmann.HardSphere.Equation588CandidateAllEmptyLinePath
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFullEdgeSet
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFullNodup
+public import Boltzmann.HardSphere.Equation588CandidateAllEmptyLinePath
 
 /-!
 # Equation (5.88): complete candidate line-path well-formedness
@@ -23,6 +25,8 @@ pointwise fact.  This module proves line-path well-formedness only; it does not
 construct parent acyclicity, lifespan, layer or link data, a molecule or
 representative, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

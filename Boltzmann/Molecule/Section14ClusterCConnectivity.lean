@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootClusterDegrees
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
+module
+
+public import Boltzmann.Molecule.Section14RootClusterDegrees
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
 
 /-!
 # Original C-cluster paths survive in the actual Choice 2 state
@@ -9,6 +11,8 @@ The proved root regularization transport keeps these ports together, and
 the cluster ordering keeps that actual segment intact. Lift the existing
 C-skeleton cluster path with every intermediate C-atom in the same piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

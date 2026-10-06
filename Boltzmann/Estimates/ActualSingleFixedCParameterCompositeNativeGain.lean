@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualCompositeWeakEventGain
-import Boltzmann.Estimates.ActualFixedTopCCompositeFiberParameterNormGain
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualFixedTopCCompositeFiberParameterNormGain
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 
 /-!
 # Actual whole-{3} C gain with arbitrary native fixed parameters
@@ -40,6 +42,8 @@ added. Isolated empty components outside the selected component remain.
 This is not an O assertion, arbitrary Borel trace, physical Delta identity
 or full Proposition9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

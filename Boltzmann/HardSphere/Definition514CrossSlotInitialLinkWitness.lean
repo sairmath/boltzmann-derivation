@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
-import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
+public import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # A current-model initial link outside every canonical component slot
@@ -22,6 +24,8 @@ are not identified with this unrestricted marked representative.
 No forward-choice equality, global decoder noninjectivity, or operator
 identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

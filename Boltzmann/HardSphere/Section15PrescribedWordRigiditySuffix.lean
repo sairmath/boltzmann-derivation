@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PrescribedWordRigidityHead
-import Boltzmann.Molecule.ActualHistoryWordGateGeometry
-import Boltzmann.Molecule.Section15PrescribedWordHistoryCongruence
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedWordRigidityHead
+public import Boltzmann.Molecule.ActualHistoryWordGateGeometry
+public import Boltzmann.Molecule.Section15PrescribedWordHistoryCongruence
 
 /-!
 # Every admitted prescribed suffix follows the actual remaining events
@@ -12,6 +14,8 @@ pair witnesses are reversed. The terminal free reader fixes the full query
 output. Actual lower-boundary exclusions remain explicit until their common
 AE discharge; neither count nor output is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedFlowForwardNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedFlowForwardNullImage
 
 /-!
 # AE congruence of the actual fiber-sum transport from its integral law
@@ -19,6 +21,8 @@ prescribed dynamics or for a supplied retained-boundary flow. No source-flow
 compatibility, positivity theorem for a new operator, or physical (5.59)
 is asserted by these conditional analytic consequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

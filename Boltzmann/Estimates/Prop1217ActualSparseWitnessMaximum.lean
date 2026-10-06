@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCost
-import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCost
+public import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
 
 /-!
 # Measurable maximal bounded-slot actual goodness witnesses
@@ -11,6 +13,8 @@ validity events use the SAME actual tally history and are measurable.
 The classifier uses only the already bounded polynomial^k code family.
 A separate construction is needed to show it captures min(k, actual good).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

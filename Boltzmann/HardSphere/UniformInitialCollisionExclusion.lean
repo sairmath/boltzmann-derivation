@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.ContactBoundary
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.Statistical.ContactBoundary
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # One initial null set excludes zero-time collisions on every trajectory
@@ -18,6 +20,8 @@ the state is the actual initial configuration. It is not a null set
 excluding collisions at every time, and it does not replace the closed
 hard-sphere domain by a strict pointwise domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

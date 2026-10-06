@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Literal fixed-top velocity-event and complementary sharp-profile pairings
@@ -25,6 +27,8 @@ L1, native pairing L1 and global output measurability are derived.
 This is not every-fixed profile convergence, a selected-own-norm bound,
 an arbitrary Borel trace theorem, or the full physical operation identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.AssociatedTransport
-import Mathlib.MeasureTheory.Constructions.HaarToSphere
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.AssociatedTransport
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Exact native nonserial two-sphere logarithmic coefficient
@@ -21,6 +23,8 @@ the threshold is chosen from fixed reference normals and tau before
 these exponents. This is the scalar conversion only; its source-bound
 consumer must separately prove the four-branch integration inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

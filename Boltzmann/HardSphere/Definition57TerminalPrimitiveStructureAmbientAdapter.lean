@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructure
+module
+
+public import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructure
 
 /-!
 # Ambient-isomorphism adapter for primitive terminal structure
@@ -7,6 +9,8 @@ This production module constructs the four small primitive
 certificates from the already proved deleted-cluster carrier package of a
 complete ambient molecule isomorphism.  It adds no summand or deletion claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

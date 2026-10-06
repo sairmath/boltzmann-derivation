@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualRefinedPairIdentity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRefinedPairIdentity
 
 /-!
 # The exact original family of bad 33A pairs after actual refinement
@@ -10,6 +12,8 @@ back to the original physical source. The family cardinal equals the real
 final bad-component count. No exception budget or strong degeneracy is
 assumed or concluded from the mere negation of uniform goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

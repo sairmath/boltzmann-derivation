@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.ActualOriginalClockHorizon
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.ActualOriginalClockHorizon
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Original PLUS spatial sectors at the same actual C-three frame
@@ -21,6 +23,8 @@ cap's high tail and the co-spine joint transport into each native fiber are
 separate obligations. No source AE is restricted to a copied boundary,
 and no reader alignment or desired box is a qualification hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

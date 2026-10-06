@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.SphereMeasure
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
 
 /-!
 # Reversing the collision normal preserves the sphere measure
@@ -20,6 +22,8 @@ The final assembly raises the heartbeat limit.  That is not hiding a hard proof:
 the steps are the three lemmas below plus one `congr`, and the cost is in
 unfolding `Measure.toSphere` twice inside a `Measure.ext` argument.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudClassified
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudClassified
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # A degree-four lowest MAINUD candidate belongs to the fixed original X1
@@ -11,6 +13,8 @@ contradict lowest selection. Two lower witnesses contradict the original
 absence of source two-connections. This is the X1 branch of the original
 component charging argument, before any numerical bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

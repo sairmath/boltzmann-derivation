@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
-import Boltzmann.Estimates.Prop1217ActualPrefixedForestClose
-import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
+public import Boltzmann.Estimates.Prop1217ActualPrefixedForestClose
+public import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
 
 /-!
 # The corrected source produces a complete physical close-pair tally
@@ -11,6 +13,8 @@ forest-UP tail, with original component budgets. Only the first supported
 bottom segment needs entry intactness: the partner may already be cut,
 in which case the SAME complete tally supplies its genuine earlier history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

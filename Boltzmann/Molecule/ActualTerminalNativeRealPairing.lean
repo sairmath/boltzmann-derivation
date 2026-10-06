@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Real complete-continuation transport for the actual terminal vector law
@@ -12,6 +14,8 @@ test is used only by the total Bochner integral's map theorem; the actual
 profile consumer must supply that property for its unchanged integrand.
 This is one finite substitution, not the full terminal native iteration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

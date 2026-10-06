@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14SurfaceDifferenceIntegral
+module
+
+public import Boltzmann.Estimates.Section14SurfaceDifferenceIntegral
 
 /-! # P14.5: the actual surface difference in the paper's shifted Bol norm -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

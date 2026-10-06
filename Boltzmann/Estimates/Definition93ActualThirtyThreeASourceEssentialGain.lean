@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
-import Boltzmann.Estimates.Definition93NativeSourceBoundedRepresentative
+module
+
+public import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
+public import Boltzmann.Estimates.Definition93NativeSourceBoundedRepresentative
 
 /-!
 # Actual whole33A gain with the intrinsic native-source input norm
@@ -20,6 +22,8 @@ every-fiber identity, or full Proposition9.3/Section6 closure is asserted.
 The original fixed ports are still chosen before dimension, analytic
 parameters, test and arbitrary original presentation family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

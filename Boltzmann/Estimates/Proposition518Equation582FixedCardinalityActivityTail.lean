@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation582FactorialTailENNReal
-import Boltzmann.Statistical.GrandCanonicalFixedCardinalityActivity
+module
+
+public import Boltzmann.Estimates.Proposition518Equation582FactorialTailENNReal
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinalityActivity
 
 /-!
 # Fixed-cardinality activity series and the equation-(5.82) factorial tail
@@ -38,6 +40,8 @@ or identify `f_A(0)` with `f₀`.  It proves no factorial-tail decay or
 empty-remainder absorption and supplies no forest, cumulant, Proposition-5.18,
 or zero-time estimate.  Thus it is not a proof of equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

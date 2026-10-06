@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 
 /-!
 # Section 15: the finite, measurable weak-degeneracy splitting
@@ -10,6 +12,8 @@ reader coordinates, with a unique cell at every point. Pullback by the
 existing full-molecule reader equivalence partitions the same input Q on
 its integrated carrier. Nothing is assumed about the support of Q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

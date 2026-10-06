@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeDownWord
-import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalClauses
-import Boltzmann.Molecule.Cutting.Section15WordNativeSource
-import Boltzmann.HardSphere.Section15QuantitativeBFKWindow
-import Boltzmann.Molecule.Cutting.Section15QuantitativeGamma
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownWord
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalClauses
+public import Boltzmann.Molecule.Cutting.Section15WordNativeSource
+public import Boltzmann.HardSphere.Section15QuantitativeBFKWindow
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeGamma
 
 /-!
 # Section 15 trees: the DOWN branch producer
@@ -50,6 +52,8 @@ Nonclaims: nothing about the artificial-root branch, the selection, the
 Section 9.2 rate or Proposition 6.3 is asserted; the provenance is a premise
 of `DownBranchProducer` and is not constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

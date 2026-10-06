@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5AllOReplayResidualMass
-import Boltzmann.HardSphere.Section5AllOReplayIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayResidualMass
+public import Boltzmann.HardSphere.Section5AllOReplayIntegral
 
 /-!
 # Literal equation-(7.8) weight on the original ordered residual source
@@ -23,6 +25,8 @@ distributional representation of the existing literal full regular integral,
 not sharp-D single-scale convergence, every-fixed-root AE, or an identification
 of the printed minus convention with the separate plus convention of (3.13).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

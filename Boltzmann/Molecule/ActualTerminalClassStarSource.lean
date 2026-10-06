@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalClassFamily
-import Boltzmann.Molecule.OriginalUnionStarSource
+module
+
+public import Boltzmann.Molecule.ActualTerminalClassFamily
+public import Boltzmann.Molecule.OriginalUnionStarSource
 
 /-!
 # The whole original STAR source for actual terminal-split classes
@@ -17,6 +19,8 @@ then normalized to one native root per original class by the proved family
 law. No terminal native-kernel, consumed-mask, singular-contact or operation
 inequality is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

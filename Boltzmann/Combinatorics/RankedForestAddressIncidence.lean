@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestAddresses
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Combinatorics.RankedForestAddresses
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Recovering literal forest edges from the constructed addresses
@@ -11,6 +13,8 @@ equivalence on the original edge identities and their endpoints. This
 module is used by the actual plane-shape decoder, not as an assumed
 graph-code injectivity result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

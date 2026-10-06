@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualRefiningOriginalLayerBudget
+module
+
+public import Boltzmann.Estimates.ActualRefiningOriginalLayerBudget
 
 /-!
 # Construct actual completed refinements of a finite ORIGINAL layer list
@@ -20,6 +22,8 @@ or total-budget premise is added. This is an Estimates-layer consumer.
 Final simultaneous thin indices, the full physical-layer total and the
 single-root application remain separate; no full P12.9 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

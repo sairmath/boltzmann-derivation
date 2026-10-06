@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.UnionRootPhaseTransport
+module
+
+public import Boltzmann.Molecule.UnionRootPhaseTransport
 
 /-!
 # Original bottom/output coordinates for the union retained basis
@@ -19,6 +21,8 @@ all fixed and isolated empty edges and every arbitrary signed clock tuple.
 There is no conditional fixed-bottom source law, radial/Jacobian theorem,
 causal reconstruction, profile limit or new normalization here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

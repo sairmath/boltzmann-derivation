@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 
 /-!
 # Finite support splitting of the existing full regular associated integral
@@ -20,6 +22,8 @@ This is the regular-only splitting identity, not unrestricted Delta,
 an arbitrary-cut identity, an operation-sequence construction, or the
 complete conclusion of Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
 
 /-!
 # Actual Option 2 prefix lists with one reader per original output position
@@ -9,6 +11,8 @@ The componentwise stage follows that same saved outer reader. Exact list
 identities retain duplicate data values at distinct positions and every
 inner atomless residual; no membership-based choice of readers is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

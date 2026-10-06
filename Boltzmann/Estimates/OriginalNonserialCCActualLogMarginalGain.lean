@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCLogBoundarySourceGain
-import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCLogBoundarySourceGain
+public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 
 /-!
 # The original nonserial C/C absolute logarithmic marginal gain
@@ -21,6 +23,8 @@ The positive threshold is fixed after d, the native reference normal and
 the layer width, before epsilon, all original geometry, real Cstar and Q.
 The exponent is literally 4*Cstar+1 and upsilon is the original exponent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

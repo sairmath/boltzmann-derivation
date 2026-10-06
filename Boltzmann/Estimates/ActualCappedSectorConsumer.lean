@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualNormalOSectorTrace
-import Boltzmann.Estimates.ActualCSectorTrace
-import Boltzmann.Estimates.ActualLiteralCapEvent
+module
+
+public import Boltzmann.Estimates.ActualNormalOSectorTrace
+public import Boltzmann.Estimates.ActualCSectorTrace
+public import Boltzmann.Estimates.ActualLiteralCapEvent
 
 /-!
 # C855's actual capped literal sector consumes the kept C/O spatial bounds
@@ -18,6 +20,8 @@ This is a capped-event result. It does not remove the cap from an arbitrary
 original input, infer an all-edge cap from dyadic radii, transfer source AE
 support, or assert that the remaining boxed trace is finite.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
-import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
+public import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
 
 /-!
 # The bottom-end bookkeeping of a two-sided `{33B}` cut
@@ -21,6 +23,8 @@ bottom end, since a full parent has no fixed end.
 Nonclaims: no measure statement; the remaining facts are produced for the
 actual `{33B}` cut in a separate file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerTripleRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerTripleRun
 
 /-!
 # The original fewest-bonds choice in Definition 13.12(4)
@@ -8,6 +10,8 @@ between its endpoints. Count its original bond edges, then minimize that
 natural count over all current marked pairs and their actual segments.
 This supplies the algorithm's source choice without an assumed selector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

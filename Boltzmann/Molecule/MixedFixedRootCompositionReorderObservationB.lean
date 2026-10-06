@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
 
 /-!
 # The (9.66) observation law on the extended co-spine
@@ -57,6 +59,8 @@ dimension condition is `2 ≤ d` and `SmallB` is required; both are exactly the
 conditions of the extended composition `compositionB`, where the `{33B}`
 one-step laws are proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

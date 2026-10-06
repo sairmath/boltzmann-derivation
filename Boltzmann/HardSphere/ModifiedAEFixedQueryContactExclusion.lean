@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedAEBackwardNullPreservation
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.HardSphere.ModifiedAEBackwardNullPreservation
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # Fixed-query absence of contact for all extensions of an actual history
@@ -21,6 +23,8 @@ extensions on a genuine full-measure initial set. It is not an all-times
 contact exclusion, a history reconstruction, an oracle soundness theorem,
 a T-measurability result or an integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

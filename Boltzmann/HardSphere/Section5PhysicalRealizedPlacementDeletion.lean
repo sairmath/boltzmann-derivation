@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit
-import Boltzmann.HardSphere.Section5PhysicalSourceDeletionSupport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit
+public import Boltzmann.HardSphere.Section5PhysicalSourceDeletionSupport
 
 /-!
 # Creation readback on the existing equation-(5.37) placement carrier
@@ -16,6 +18,8 @@ there is no new origin predicate or assumed representative identification.
 Deletion after a label permutation asserts geometry only, not that every
 permuted placement belongs to the physical source range.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

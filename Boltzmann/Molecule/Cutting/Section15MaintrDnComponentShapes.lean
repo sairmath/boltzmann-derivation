@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCounts
 
 /-!
 # Actual MAINTRDN component UP output shapes
@@ -9,6 +11,8 @@ saved states and selections. Every predicate here is tested on the
 literal actual original-data UP outputs. No native component or physical
 goodness classification is inferred from these atom-shape predicates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
-import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
-import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
+public import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
+public import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # Explicit original two-top native kernel and every-input gains
@@ -16,6 +18,8 @@ The two C bond slots and O slot1 case are handled on the SAME kernel with
 the original common threshold and full p+3 exponent. No native-AE trace
 onto another source or general recursive-tail identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

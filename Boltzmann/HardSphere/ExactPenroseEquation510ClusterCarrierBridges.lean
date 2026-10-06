@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
 
 /-!
 # Carrier bridges between target-cluster and component-restriction subtypes
@@ -14,6 +16,8 @@ These bridges let the canonical restriction namings serve as the
 target-side equivalences of `Definition57ExactClusterReconstruction`.
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

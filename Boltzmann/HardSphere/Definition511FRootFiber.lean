@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
-import Boltzmann.Molecule.FiniteEnumerationOfFinite
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+public import Boltzmann.Molecule.FiniteEnumerationOfFinite
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # The Definition-5.11 regular quotient is a fixed-root fibre
@@ -23,6 +25,8 @@ predicates exists in this development.  The only representative-level bridge
 is the `T` one at `s = 1`, and it lands on the exact Definition-3.20 variant.
 So nothing here fills a package field.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

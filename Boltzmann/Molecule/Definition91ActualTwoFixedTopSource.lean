@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
 
 /-!
 # The actual all-top-fixed source and its one-atom reverse law
@@ -24,6 +26,8 @@ weak-contact AE transfer, or native cutting equality is claimed. Dimension
 and real epsilon are arbitrary. No empty spectator is silently removed:
 the all-top-fixed hypothesis itself excludes empty top ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

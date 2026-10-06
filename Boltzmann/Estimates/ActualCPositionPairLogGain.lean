@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualCSerialPositionPairBound
-import Boltzmann.Estimates.ActualCCrossPositionPairBound
-import Boltzmann.Estimates.NormalPositionLogCoefficient
-import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualCSerialPositionPairBound
+public import Boltzmann.Estimates.ActualCCrossPositionPairBound
+public import Boltzmann.Estimates.NormalPositionLogCoefficient
+public import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original C serial and cross position-pair logarithmic gains
@@ -36,6 +38,8 @@ ambient singular-AE transfer, external-center parameter, O serial gain,
 other fixed orientation, unrestricted Delta or complete P9.2 is claimed.
 An epsilon-dependent tau needs a uniform bound before choosing one threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section10RealScaleSize
-import Boltzmann.Estimates.Section10NaturalCapInitialLinks
+module
+
+public import Boltzmann.Estimates.Section10RealScaleSize
+public import Boltzmann.Estimates.Section10NaturalCapInitialLinks
 
 /-!
 # Proposition 10.1 and Remark 10.2 from the original real regular-F scales
@@ -10,6 +12,8 @@ Their support/rho bounds and the auxiliary existing-F inclusion are proved,
 not assumed. The candidate family, original factor, NEW endpoint readers,
 far factor and equality conventions remain the established ones.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

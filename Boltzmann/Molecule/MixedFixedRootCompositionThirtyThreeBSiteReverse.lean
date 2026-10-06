@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
 
 /-!
 # Unselected collision atoms: fixed copies and the reverse correspondence
@@ -26,6 +28,8 @@ selected-port fiber of one original bond (`twoSite_selected_same_cut`).
 Nonclaims: no statement for unselected oscillator atoms, no measure or law,
 no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

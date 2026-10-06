@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutSurvivingForms
-import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutSurvivingForms
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
 
 /-!
 # Exact conditional form recovery at a selected candidate cut
@@ -16,6 +18,8 @@ the merge (5.87)--(5.88), pages 57--58; and Definition 8.1(3), pages 67--68.
 This condition is displayed explicitly, not asserted for arbitrary sequences.
 No arbitrary quotient descent or equation-(5.88) sum identity is concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

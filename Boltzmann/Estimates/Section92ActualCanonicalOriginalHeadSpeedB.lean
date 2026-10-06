@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.Section92ActualWordReadbackB
-import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.Section92ActualWordReadbackB
+public import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original incoming speed at the actual extended canonical prefix
@@ -23,6 +25,8 @@ the extended co-spine. The actual theta graph `wordReadbackGraphB` supplies
 regularity. No flux equality, frame alignment, new kernel, numerical payment
 or `NoThirtyThreeB` is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

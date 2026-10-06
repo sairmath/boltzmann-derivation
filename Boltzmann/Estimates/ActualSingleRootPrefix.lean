@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSingleRootDeletion
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Molecule.Section10.ExactConnectionAlternative
+module
+
+public import Boltzmann.Molecule.ActualSingleRootDeletion
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Molecule.Section10.ExactConnectionAlternative
 
 /-!
 # Original single-root exceptions through the SAME actual deletion prefix
@@ -17,6 +19,8 @@ application. A multi-layer sum of original budgets and the literal thin
 lexicographic-domain correspondence remain separate; no single-layer rho
 is silently substituted for the paper's total R.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

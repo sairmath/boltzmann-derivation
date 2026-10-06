@@ -1,7 +1,9 @@
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
-import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Topology.Algebra.Order.Group
+module
+
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Topology.Algebra.Order.Group
 
 /-!
 # The literal open-domain cutoff is bounded by its own ambient norm
@@ -20,6 +22,8 @@ changes the representative, or assumes any source measure. The compact
 continuous corollary derives the finite ambient norm for the same test.
 Neither finite ambient mass nor a nonempty domain is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

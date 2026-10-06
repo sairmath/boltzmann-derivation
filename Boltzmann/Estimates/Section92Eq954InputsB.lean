@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92Eq954MonovariantB
-import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
+module
+
+public import Boltzmann.Estimates.Section92Eq954MonovariantB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
 
 /-!
 # The (9.54) counts of Section 9.2: the two named inputs
@@ -38,6 +40,8 @@ and (9.51) bounds `#bad` by `#good + |H|` on the regular family, and by
 The all-constants form `Eq954ErrorInput` of the frozen head is not proved: its
 constant would have to bound `C*` uniformly, which (9.51) does not give.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

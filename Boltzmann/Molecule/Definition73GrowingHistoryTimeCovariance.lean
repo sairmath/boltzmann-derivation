@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
 
 /-!
 # Replacing one stored past clock commutes with the genuine future suffix
@@ -18,6 +20,8 @@ the original past clock law is claimed. This is a covariance of the actual
 future kernel, not an assertion that replacement preserves the full source.
 All real radii, all dimensions and zero-length suffixes are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

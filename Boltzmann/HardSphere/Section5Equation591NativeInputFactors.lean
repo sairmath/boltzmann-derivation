@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+module
+
+public import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
 
 /-!
 # Original start-layer input factors in equation (5.91)
@@ -12,6 +14,8 @@ start-layer readback is proved from native occurrence/crossing data and
 the genuine adjacent interface, before reindexing the product of absolute
 input density factors. This does not invoke any Penrose naturality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

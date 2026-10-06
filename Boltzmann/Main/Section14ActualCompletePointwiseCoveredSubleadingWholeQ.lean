@@ -1,4 +1,6 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
 
 /-!
 # The same covered native subleading slice at every physical root
@@ -19,6 +21,8 @@ Consumer: the same complete covered native step's subleading contribution
 in the pointwise Proposition 6.1 induction. The numerical whole-Q rate is
 a separate upstream producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

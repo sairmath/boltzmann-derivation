@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionRestrictedVolume
-import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.ActualCollisionRestrictedVolume
+public import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
 
 /-!
 # Genuine two-line collision branches preserve restricted all-line volume
@@ -20,6 +22,8 @@ These are actual local branch maps and volume formulas. A finite-word
 composition, chronological branch partition and coverage by a selected
 physical trajectory remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

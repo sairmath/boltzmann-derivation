@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation529PermutedWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529UniformFactorizedWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529UnitFactorFamily
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation529PermutedWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529UniformFactorizedWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529UnitFactorFamily
 
 /-!
 # The uniform equation-(5.10) chain at the canonical carrier boundaries
@@ -19,6 +21,8 @@ the ambient coherence of the canonical family, the per-molecule
 associated transport realizations with their flow-map conjugacy, and a
 global `AL'(F)` factor family with its naturality.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

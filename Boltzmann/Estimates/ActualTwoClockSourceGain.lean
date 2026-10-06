@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualTwoClockSectorGain
-import Boltzmann.Estimates.ActualCappedSourceSectorSum
+module
+
+public import Boltzmann.Estimates.ActualTwoClockSectorGain
+public import Boltzmann.Estimates.ActualCappedSourceSectorSum
 
 /-!
 # Two literal clock gains in the original capped source-sector sum
@@ -11,6 +13,8 @@ The finite remainder is chosen before the later atom, both window exponents
 and the measurable source event. No spatial coverage, cap removal, physical
 goodness/count correspondence or sharp whole-word estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

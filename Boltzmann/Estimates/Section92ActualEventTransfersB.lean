@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualEventFoldB
-import Boltzmann.Estimates.Section92ActualPrefixRestrictionSupportB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventFoldB
+public import Boltzmann.Estimates.Section92ActualPrefixRestrictionSupportB
 
 /-!
 # Event node transfers of the extended fold
@@ -70,6 +72,8 @@ The support of the constant window (item 3) and of a general window or event
 is a premise of the stated "lift nonzero ⇒" form. No whole (9.78) rate, no
 (9.54) absorption and no Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

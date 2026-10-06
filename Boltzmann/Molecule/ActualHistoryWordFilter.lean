@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
 
 /-!
 # Measurable history-word filters on the existing actual collision branches
@@ -15,6 +17,8 @@ The final gate is the unchanged chronological gate intersected with this
 filter. Disabled pairs may pass through contacts. This local measurable
 source is not yet asserted to cover or identify a selected physical flow.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

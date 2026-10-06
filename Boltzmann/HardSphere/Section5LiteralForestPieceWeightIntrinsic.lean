@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5LiteralForestPieceWeightNaturality
-import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
+module
+
+public import Boltzmann.HardSphere.Section5LiteralForestPieceWeightNaturality
+public import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
 
 /-!
 # Intrinsic representative naturality of the original piece-product weight
@@ -10,6 +12,8 @@ constructed from those pieces through the proved structural splice theorem.
 The original LiteralInitialForestIndex domain and true CoherentIso are
 unchanged, and no Full or inherited-label hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
-import Boltzmann.HardSphere.Remark513Equation534UpperSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
+public import Boltzmann.HardSphere.Remark513Equation534UpperSummability
 
 /-!
 # Proposition 5.12 from the concrete physical source
@@ -19,6 +21,8 @@ equation-(5.32)--(5.34) boundary arguments keep the still-required geometric
 and analytic inputs visible; this file does not assert inhabitants of those
 boundaries.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

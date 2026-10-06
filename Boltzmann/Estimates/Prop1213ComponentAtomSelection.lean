@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
+module
+
+public import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
 
 /-!
 # Select whole literal atom components
@@ -8,6 +10,8 @@ Its component inclusion is injective and lands in exactly the selected
 predicate. This supplies the rooted/rootless zero-fiber split without
 assuming a count or losing the component's crossing-line witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

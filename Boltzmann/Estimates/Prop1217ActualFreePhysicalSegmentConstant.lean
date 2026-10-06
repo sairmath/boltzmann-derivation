@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Prop122Four
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

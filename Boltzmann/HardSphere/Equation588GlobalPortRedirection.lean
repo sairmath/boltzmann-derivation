@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
-import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
+module
+
+public import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
+public import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
 
 /-!
 # Global port redirection for equation (5.88)
@@ -18,6 +20,8 @@ all-empty ends have no ports.  Every statement below is pointwise.  No fact is
 deduced from an aggregate cardinality identity, and no `RawIncidence`, line
 path, lifespan, layer, link, or molecule-well-formedness data are constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Atom budget over all literal terminal components
@@ -18,6 +20,8 @@ empty edges, instead of bounding the total number of components by atoms.
 No elementary classification, edge cap, contraction or Y estimate is
 assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

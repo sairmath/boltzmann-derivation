@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TerminalGaussianAllocation
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
-import Boltzmann.Molecule.Section14RootSegmentCoordinates
+module
+
+public import Boltzmann.Estimates.Section14TerminalGaussianAllocation
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+public import Boltzmann.Molecule.Section14RootSegmentCoordinates
 
 /-!
 # Point4 retains the original signed Gaussian and atom speed product
@@ -12,6 +14,8 @@ is asserted only on the actual Point4 source at each supplied original root.
 Consumer: the original uniform B and Gaussian allocation on the actual
 regularized word in14.28/P6.1, without assigning new-end Gaussians.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

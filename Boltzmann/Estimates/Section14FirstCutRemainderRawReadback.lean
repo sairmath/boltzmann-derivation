@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutStandardRawSource
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Estimates.Section14FirstCutStandardRawSource
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Actual first remainder raw output from the original retained history
@@ -11,6 +13,8 @@ The native terminal chart therefore reproduces the complete cut output.
 This is only the forward cut readback needed for the SAME physical Q in
 14.28/P6.1/Theorem1, without arbitrary reverse reconstruction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

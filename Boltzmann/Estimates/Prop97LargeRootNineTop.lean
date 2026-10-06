@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop123Count
-import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Count
+public import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Proposition 12.3, large root: Proposition 10.4(9) at the top with initial gains
@@ -38,6 +40,8 @@ it holds for the replacement links of Proposition 10.1 (Remark 10.2, printed
 page 96), not for an arbitrary forest. Nothing about Proposition 9.7 or the
 large-root producer is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

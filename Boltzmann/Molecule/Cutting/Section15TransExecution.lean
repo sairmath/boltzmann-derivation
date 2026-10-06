@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransActual
-import Boltzmann.Molecule.Cutting.Section15TransInvariant
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransActual
+public import Boltzmann.Molecule.Cutting.Section15TransInvariant
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
 
 /-!
 # Definition 15.5: actual TRANSDN execution through the terminal sweeps
@@ -16,6 +18,8 @@ This proves execution and exhaustion, not Proposition 15.6's full output
 shape and count statements. In particular no uniform goodness assumption
 is added to close a missing physical argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
-import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
-import Boltzmann.Estimates.PhysicalDerivativeStepDifference
-import Boltzmann.Estimates.PhysicalDerivativeContractionTime
-import Boltzmann.Estimates.ForcedGeometricEnvelope
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
+public import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
+public import Boltzmann.Estimates.PhysicalDerivativeStepDifference
+public import Boltzmann.Estimates.PhysicalDerivativeContractionTime
+public import Boltzmann.Estimates.ForcedGeometricEnvelope
 
 /-!
 # Genuine coupled derivative Cauchy bounds for the actual physical iterates
@@ -27,6 +29,8 @@ for actual consecutive derivatives, hence an every-point Cauchy sequence.
 No derivative continuity, differentiability of a limit or current density,
 limit equation, or ordinary Bol-norm conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

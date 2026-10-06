@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
-import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
+public import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
 
 /-!
 # Source-labelled chargeable segments at an actual upper step
@@ -10,6 +12,8 @@ are literal original incidences and current intactness tests. Actual
 phase geometry and pair selection pay every new loss of these labels
 with capacity two at a Four or 33A step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

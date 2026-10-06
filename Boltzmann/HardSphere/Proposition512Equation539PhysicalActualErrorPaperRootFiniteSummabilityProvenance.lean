@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Finite-summability provenance for the paper-root actual ambient bridge
@@ -15,6 +17,8 @@ source-tail-marginal bridge for every class, physical support, and tail count.
 It does not construct the supplied post-`L1` assembly, its full-flow data, or
 any placement-coverage statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

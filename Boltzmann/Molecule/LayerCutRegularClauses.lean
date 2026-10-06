@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutConnections
-import Boltzmann.Molecule.LayerCutInitialLinkIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutConnections
+public import Boltzmann.Molecule.LayerCutInitialLinkIncidence
 
 /-!
 # Exact regular-clause transport with the bottom boundary retained
@@ -11,6 +13,8 @@ Clause (1d) is transported at the ORIGINAL bottom only: every singleton
 cut selects its own bottom branch, so no above-layer predecessor clause
 is silently replaced by a statement about the cut's initial links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

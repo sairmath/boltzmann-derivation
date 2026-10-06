@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # The original geometric weighted operator as a real linear map
@@ -9,6 +11,8 @@ summability at every output for every density. Thus the literal geometric
 operator, with its indicator, arbitrary multiplier and physical chart,
 defines the original real linear-operator type without a domain premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

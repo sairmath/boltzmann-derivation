@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.CollisionQuotient
-import Boltzmann.HardSphere.BFKExtendedBound
-import Mathlib.Topology.Instances.NNReal.Lemmas
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.CollisionQuotient
+public import Boltzmann.HardSphere.BFKExtendedBound
+public import Mathlib.Topology.Instances.NNReal.Lemmas
 
 /-!
 # Closed collision times and BFK bounds for every actual E-certificate
@@ -18,6 +20,8 @@ is an actual E-certificate, with its dimension and positive diameter fields.
 Geometric contact-pair uniqueness, local finiteness and a collision-count
 bound are not assumed. Finite fibers remain a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

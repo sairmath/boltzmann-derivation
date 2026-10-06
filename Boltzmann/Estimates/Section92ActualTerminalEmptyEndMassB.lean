@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Estimates.TwoParticle
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Estimates.TwoParticle
 
 /-!
 # The terminal product mass: the first block times the empty ends
@@ -45,6 +47,8 @@ Nonclaims: no prefix, no fold, no goodness classification and no rate. The
 gain of an initially linked empty end (Proposition 9.2(3)) is not produced:
 it needs the initial-link factor (9.18) as a weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

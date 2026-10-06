@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
 
 /-!
 # Canonical pair-edge docking preparation
@@ -14,6 +16,8 @@ docking data.  These casts allow later joined-pair constructions to use either
 branch of a presentation dichotomy without changing the underlying canonical
 cluster docking isomorphism or its particle-set and label laws.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

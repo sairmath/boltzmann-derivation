@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeafGeometry
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRemainder
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeafGeometry
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRemainder
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
 
 /-!
 # The actual fixed leaf of a `{33B}` block
@@ -47,6 +49,8 @@ The single-bond input is the target's `NoTwoOvSegments` (Proposition
 two parallel bonds is a valid block whose fixed leaf has two bonds and no
 geometry. No kernel, measure or estimate is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

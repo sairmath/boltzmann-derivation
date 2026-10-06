@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
 
 /-!
 # Integration through the original supported geometric raw fiber
@@ -8,6 +10,8 @@ physical null-image theorem are used. Integrability is required of actual
 input sections, not an asserted operator equality. No selected-flow
 measurability, reverse support, or replay/geometric identification is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessLocalization
-import Boltzmann.Molecule.Cutting.Section15WeakGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessLocalization
+public import Boltzmann.Molecule.Cutting.Section15WeakGoodness
 
 /-!
 # Physical weak-cell goodness at the actual MAINTRUP core positions
@@ -12,6 +14,8 @@ product of independently chosen output supports. These statements retain
 the original source coordinates and exact state-relative piece carriers;
 transport to complete actual output readers is a separate statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

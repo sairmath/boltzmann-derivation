@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Actual incoming relative-velocity support bounds the retained source
@@ -27,6 +29,8 @@ This is the regular-source full-relative-velocity branch, not the other
 velocity pairs, perpendicular/tube geometry, ambient-AE transport,
 unrestricted Delta or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

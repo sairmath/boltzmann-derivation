@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearBudget
 
 /-!
 # The original source execution with the numerical good-component bound
@@ -12,6 +14,8 @@ trace. It constructs no new run, region choice or qualitative trace.
 The good-component count keeps the existing restricted seed convention.
 Post-cycle component and potential estimates are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

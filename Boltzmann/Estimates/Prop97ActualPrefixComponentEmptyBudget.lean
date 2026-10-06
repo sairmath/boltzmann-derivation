@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Original complete-component and EMPTY budget for an actual deletion prefix
@@ -19,6 +21,8 @@ original qualified family, never from the current target.
 This is the original-root predecessor for the UP Four/EMPTY ledger. It does
 not bound fragments of an arbitrary later free cut or complete Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

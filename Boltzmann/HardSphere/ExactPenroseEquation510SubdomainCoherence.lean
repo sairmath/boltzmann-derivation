@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
+module
+
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
 
 /-!
 # Permuted ambient coherence on a subdomain of the bounded molecule domain
@@ -26,6 +28,8 @@ Nothing is discharged here beyond the normal-form criterion, which is proved
 by global O-deletion confluence.  The deletion family, partial-dynamics
 covariance, and the local governing-value boundary remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

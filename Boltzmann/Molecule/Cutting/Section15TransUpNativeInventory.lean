@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeTree
-import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
-import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeTree
+public import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
+public import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCount
 
 /-!
 # Qualified native inventory of the repaired actual TRANSUP tree
@@ -12,6 +14,8 @@ actual elementary shapes; component-empty retained leaves are not erased.
 Independent native Bad is precisely the original central Four multiplicity.
 This module does not assume native qualification or a final count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.SymmetricDensity
+module
+
+public import Boltzmann.Statistical.SymmetricDensity
 
 /-!
 # Grand-canonical initial ensemble
@@ -8,6 +10,8 @@ on ambient labeled configuration spaces and vanish off the non-overlap domain.
 The factor `1/N!` belongs to the sector law and partition sum; it is not part
 of `W₀,N` itself.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

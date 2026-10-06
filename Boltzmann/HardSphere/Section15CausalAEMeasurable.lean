@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalAEWordChoice
-import Boltzmann.HardSphere.Section15CausalAECommonDomain
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.Section15CausalAEWordChoice
+public import Boltzmann.HardSphere.Section15CausalAECommonDomain
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Actual causal flow measurability from finite physical word branches
@@ -17,6 +19,8 @@ AE realization and finite histories remain explicit upstream inputs.
 No old Definition-4.3 context, new dynamics existence, forward null-image,
 integral, semigroup or equation-(3.20) conclusion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

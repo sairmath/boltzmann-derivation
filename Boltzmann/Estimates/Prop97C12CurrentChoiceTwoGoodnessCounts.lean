@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessReferences
-import Boltzmann.Molecule.Section14RecordedOperation
-import Boltzmann.Molecule.Cutting.Prop123Tree
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessReferences
+public import Boltzmann.Molecule.Section14RecordedOperation
+public import Boltzmann.Molecule.Cutting.Prop123Tree
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Choice 2 chronological good-count assembly for current Definition 9.4
@@ -12,6 +14,8 @@ block gains are supplied by the current original-reference producer.
 The tree, subcase count, component list and physical parameters remain
 those of the original chronological construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

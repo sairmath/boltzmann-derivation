@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualEligibleRootRelabeling
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
+module
+
+public import Boltzmann.HardSphere.Section5ActualEligibleRootRelabeling
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
 
 /-!
 # Actual signed presentation integrals under ordered changes of root labels
@@ -11,6 +13,8 @@ input and its literal root coordinates. Only a full line-order-preserving
 relabeling is used here; arbitrary root permutation symmetry is a separate
 whole-class statement.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

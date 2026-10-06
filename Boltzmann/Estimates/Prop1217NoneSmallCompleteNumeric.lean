@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217NoneSmallMiddleNumeric
-import Boltzmann.Estimates.Prop1217ActualNoneCompleteLinks
+module
+
+public import Boltzmann.Estimates.Prop1217NoneSmallMiddleNumeric
+public import Boltzmann.Estimates.Prop1217ActualNoneCompleteLinks
 
 /-!
 # Actual none-band complete cutting with the original numerical Four bound
@@ -10,6 +12,8 @@ none-band execution, preserving its prefix, tail, original physical data,
 Y invariants and actual linked good-piece conclusions. The Four bound is
 constructed here, not supplied as a numerical output premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

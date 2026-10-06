@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualLeadingCollisionCaps
-import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
-import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.HardSphere.Section14ActualLeadingCollisionCaps
+public import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
+public import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # Actual old O interactions on the original full-source leading branch
@@ -23,6 +25,8 @@ its entire untouched complement. Natural old-O contact excludes no-overlap;
 the all-query guard excludes truncated-overlap. No absence of cross contacts,
 flow matching, supplied graph embedding or target gate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

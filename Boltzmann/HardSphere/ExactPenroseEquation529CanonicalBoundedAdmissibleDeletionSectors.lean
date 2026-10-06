@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedAdmissibleDeletionWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedProvedCriterionSectors
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedAdmissibleDeletionWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedProvedCriterionSectors
 
 /-!
 # Conditional canonical bounded sectors from local O-deletion admissibility
@@ -22,6 +24,8 @@ All dynamical and transport hypotheses remain explicit. The family
 constructor also leaves its candidate factor family and naturality explicit;
 the core constructor leaves all retained-factor inputs downstream.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

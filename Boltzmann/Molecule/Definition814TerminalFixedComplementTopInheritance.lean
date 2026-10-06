@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814AllCSegmentSingleton
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Definition814AllCSegmentSingleton
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # Inherited complementary tops of the actual fixed output
@@ -15,6 +17,8 @@ cuts specialize it directly. It does not need fullness, an original
 fixed-ends-are-top premise, a line-injection premise, or a measure identity.
 It identifies actual endpoint carriers, not merely their cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

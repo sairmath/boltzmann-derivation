@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
-import Boltzmann.Molecule.Cutting.Degree
+module
+
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+public import Boltzmann.Molecule.Cutting.Degree
 
 /-!
 # Port witnesses satisfy the literal Three gain exclusions
@@ -9,6 +11,8 @@ conditions of the native O Three position estimate. Both serial slot pairs
 are excluded internally, and both edges of the fixed slot are excluded
 externally. No event or admissible-port condition is weakened.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

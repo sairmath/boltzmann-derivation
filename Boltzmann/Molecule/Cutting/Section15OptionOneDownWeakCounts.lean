@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakSource
 
 /-!
 # Original constant for the actual DOWN weak charging records
@@ -8,6 +10,8 @@ original decoded chronological records, and original literal rho(A) are
 unchanged. Legal DOWN traces prove every shape and exception estimate;
 no good-output count is assumed. Actual native transport is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

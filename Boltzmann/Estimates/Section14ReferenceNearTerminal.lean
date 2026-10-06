@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TallyExternalPort
-import Boltzmann.Estimates.Section14BlockEarlierNearPort
-import Boltzmann.Molecule.Section14ReferenceNearFar
+module
+
+public import Boltzmann.Estimates.Section14TallyExternalPort
+public import Boltzmann.Estimates.Section14BlockEarlierNearPort
+public import Boltzmann.Molecule.Section14ReferenceNearFar
 
 /-!
 # The recorded near reference pair selects its actual gain terminal
@@ -10,6 +12,8 @@ The same original pair then constructs either internal nonserial positions
 or an admissible port near a strictly earlier actual terminal. Native Three
 shape and all port exclusions are consequences of the SAME complete tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

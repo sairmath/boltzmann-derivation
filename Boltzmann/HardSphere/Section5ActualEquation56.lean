@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualComponentEdgeProduct
-import Boltzmann.HardSphere.Section5NormalizedPhysicalClassCountable
-import Boltzmann.HardSphere.Section5ActualTruncatedPartitionOperator
-import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentEdgeProduct
+public import Boltzmann.HardSphere.Section5NormalizedPhysicalClassCountable
+public import Boltzmann.HardSphere.Section5ActualTruncatedPartitionOperator
+public import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily
 
 /-!
 # The actual complete class sum in equation (5.6)
@@ -13,6 +15,8 @@ weight. Countability of the ORIGINAL class carrier supplies one output
 conull set for all classes and all densities. The old actual partition
 then gives the complete operator identity and absolute-density summability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

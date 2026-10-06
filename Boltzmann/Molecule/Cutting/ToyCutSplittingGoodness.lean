@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
-import Boltzmann.Molecule.Cutting.ToyCutGoodnessRealization
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+public import Boltzmann.Molecule.Cutting.ToyCutGoodnessRealization
 
 /-!
 # A binary source-input splitting and goodness of its actual cut outputs
@@ -16,6 +18,8 @@ the composed reader of that same branch. This does not assert goodness of
 the complement, a complete elementary cutting sequence, or any nonzero
 integral or positive-measure contribution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

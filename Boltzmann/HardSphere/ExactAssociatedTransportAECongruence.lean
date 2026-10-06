@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
+module
+
+public import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
 
 /-!
 # AE congruence of the exact certificate-supported associated transports
@@ -26,6 +28,8 @@ not identify bare and labeled support. These results do not apply to an
 arbitrary `TopologicallyReducesToM`, remove the molecule indicator, or
 assert AE congruence of the distinct raw PAPER Penrose operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

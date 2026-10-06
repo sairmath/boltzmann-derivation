@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OriginalComponentClosedGapPaperBoxProfileOutput
-import Boltzmann.Molecule.Definition818ActualChronologicalMeasure
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+module
+
+public import Boltzmann.Estimates.OriginalComponentClosedGapPaperBoxProfileOutput
+public import Boltzmann.Molecule.Definition818ActualChronologicalMeasure
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
 
 /-!
 # Actual chronological profile execution paired with the closed-gap native output
@@ -29,6 +31,8 @@ singular profile convergence is assumed. The complement is not assigned
 this gain. This is not algorithmic selection, general deletion/splitting,
 physical Delta identification or full Proposition8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

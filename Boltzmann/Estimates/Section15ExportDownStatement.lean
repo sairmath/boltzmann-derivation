@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15ExportDownProducer
-import Boltzmann.Molecule.Cutting.Section15ExportDownWordNativeSource
-import Boltzmann.Estimates.Section15SuppliedClassRateExports
-import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
+module
+
+public import Boltzmann.Estimates.Section15ExportDownProducer
+public import Boltzmann.Molecule.Cutting.Section15ExportDownWordNativeSource
+public import Boltzmann.Estimates.Section15SuppliedClassRateExports
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
 
 /-!
 # Section 15 DOWN exports: the DOWN branch statement with the per-leaf facts
@@ -32,6 +34,8 @@ class rate.
 Nonclaims: nothing about the artificial-root branch, the selection, the
 Section 9.2 rate or Proposition 6.3 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

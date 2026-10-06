@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+module
+
+public import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
 
 /-!
 # The full regular joint law projected to an actual stopped prefix
@@ -23,6 +25,8 @@ remain. No time-domain, contact, injectivity, positive-radius, fullness,
 input-independence or finite-mass premise is introduced. This bridge
 does not itself prove an adjacent-time nullity or a physical assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

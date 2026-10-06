@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14SelectedThreeTerminal
-import Boltzmann.Estimates.Section14FixedThreePullback
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+module
+
+public import Boltzmann.Estimates.Section14SelectedThreeTerminal
+public import Boltzmann.Estimates.Section14FixedThreePullback
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
 
 /-!
 # Each recorded original Three gives its actual Three terminal
@@ -10,6 +12,8 @@ At the selected step the actual free component retains its Three shape;
 the original atom decoder is preserved through every earlier fixed cut.
 This supplies the native shape required by the Section 14 position gains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

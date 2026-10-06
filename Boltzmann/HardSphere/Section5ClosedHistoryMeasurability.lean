@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
-import Mathlib.Topology.Order.IsLUB
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
+public import Mathlib.Topology.Order.IsLUB
 
 /-!
 # Measurable agreement of actual closed histories
@@ -11,6 +13,8 @@ Consequently fixed-query AE measurability gives a null-measurable CLOSED
 history-agreement event. No outgoing germ or pointwise measurable choice
 of a complete trajectory is required.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

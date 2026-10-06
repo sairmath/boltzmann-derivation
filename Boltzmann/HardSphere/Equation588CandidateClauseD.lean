@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateClauseB
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateClauseB
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
 
 /-!
 # Root descent for every equation-(5.88) candidate layer
@@ -16,6 +18,8 @@ and membership in the preceding crossing set.  At the bottom, the supplied
 exact pregluing support identity identifies H_0 with initial-link lines.
 No label-kernel or forest premise is needed for this clause.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

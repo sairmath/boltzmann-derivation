@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderScheduledFiniteTrajectory
-import Boltzmann.HardSphere.AlexanderThreeParticleCountWord
-import Boltzmann.HardSphere.AlexanderSourceCountComparison
-import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
+module
+
+public import Boltzmann.HardSphere.AlexanderScheduledFiniteTrajectory
+public import Boltzmann.HardSphere.AlexanderThreeParticleCountWord
+public import Boltzmann.HardSphere.AlexanderSourceCountComparison
+public import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
 
 /-!
 # A genuine positive-history counterexample to same-cap count-gate equality
@@ -18,6 +20,8 @@ certificate is assumed. The path's certificate is for its time-only schedule,
 NOT claimed to be a certificate for either truncated governing rule.
 This refutes general gate equivalence, not existence of either dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

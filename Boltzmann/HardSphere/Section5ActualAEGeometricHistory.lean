@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAEDeletedReduction
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEDeletedReduction
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # Geometric prescribed flow of the supported actual AE cluster product
@@ -14,6 +16,8 @@ selected geometric flow with that SAME actual product on the CLOSED layer.
 This theorem neither defines the full three-factor paper weight nor claims
 that the literal cluster events partition arbitrary truncated inputs.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

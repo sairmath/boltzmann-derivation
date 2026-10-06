@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualSingletonReplay
-import Boltzmann.Estimates.Prop1215ActualCutNoExceptional
+module
+
+public import Boltzmann.Estimates.Prop1215ActualSingletonReplay
+public import Boltzmann.Estimates.Prop1215ActualCutNoExceptional
 
 /-!
 # Regional singleton shape through literal actual-cut composition
@@ -9,6 +11,8 @@ carriers. If both supplied native tallies cut those identities only as
 Three/Four singletons, their exact literal chronological concatenation
 does the same on the original carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

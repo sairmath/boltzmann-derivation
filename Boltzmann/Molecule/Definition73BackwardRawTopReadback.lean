@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Every constructed backward raw fiber retains its original top phases
@@ -16,6 +18,8 @@ facts allow subsequent simultaneous fixed-TOP fibers to be constructed.
 They do not give mixed fixed-bottom/top disintegration, every-input regular
 contact support, unrestricted Delta or the full Proposition 8.14 operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.ExactLayerCycleLocalization
-import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
-import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+module
+
+public import Boltzmann.Molecule.Section10.ExactLayerCycleLocalization
+public import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+public import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 
 /-!
 # Literal cycle carriers and maximal ov-segment closure
@@ -9,6 +11,8 @@ Proposition 10.4(3), locked source pages 96--97. The original bond cycle
 is retained, and seriality at its original O-atoms is used to recover the
 complete maximal ov-segment blocks. No physical realization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

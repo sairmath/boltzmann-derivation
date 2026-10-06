@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst
 
 /-!
 # Finite-branch upper-integrability actual-error class-first construction
@@ -24,6 +26,8 @@ This module does not construct the cross-tail
 `Definition538Equation517PhysicalActualErrorPaperRootZeroExtendedNormalizedTailBoundary`,
 and makes no new off-support claim about the abstract zero-extended majorant.
 -/
+
+@[expose] public section
 
 
 namespace Boltzmann.HardSphere

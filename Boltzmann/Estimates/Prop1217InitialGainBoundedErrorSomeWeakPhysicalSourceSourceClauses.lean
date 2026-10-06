@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1217InitialGainSomeWeakPhysicalSource
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1217InitialGainSomeWeakPhysicalSource
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 # Genuine bounded-error some-lower weak physical branch
@@ -23,6 +25,8 @@ original rho, including H0. No all-33A-good convention or top Clause D is
 asserted. The original decoration is not consumed here; the whole-error
 Lambda-minus-one count and epsilon loss remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateFrontierReduced
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateFrontierReduced
 
 /-!
 # The equation-(5.87) index set with its Definition-3.20 clauses
@@ -33,6 +35,8 @@ Nothing here proves that the candidate map is a bijection onto `F_{Λ_ℓ}` at
 root `H`, states equation (5.88) as a summation identity, or removes the
 literal fixed-end obstruction recorded for the reverse direction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

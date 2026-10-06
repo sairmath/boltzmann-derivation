@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupport
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
-import Boltzmann.Molecule.ActualSelectedOReadback
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
-import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupport
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
+public import Boltzmann.Molecule.ActualSelectedOReadback
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
+public import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
 
 /-!
 # The same original masked Q through its actual build prefix
@@ -19,6 +21,8 @@ replaced by separately chosen readers. Kept readback is on each node's own
 kernel at every supplied free state. Selected readback is pointwise only
 where this original masked test supplies regular contact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

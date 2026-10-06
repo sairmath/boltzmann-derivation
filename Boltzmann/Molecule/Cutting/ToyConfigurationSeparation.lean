@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Exact non-overlap of the original concatenated configuration
@@ -8,6 +10,8 @@ exactly when its original two blocks are non-overlapping and every actual
 cross-block pair has the required separation. A Euclidean coordinate gives
 an explicit lower bound for that separation, without inspecting velocities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

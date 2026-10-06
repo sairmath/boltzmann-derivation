@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CrossSectorPlacementOrbits
+module
+
+public import Boltzmann.HardSphere.Section5CrossSectorPlacementOrbits
 
 /-!
 # One unchanged normalized anchor in every containing particle sector
@@ -8,6 +10,8 @@ labels, Definition 5.11 class, nonroot permutation carrier and every raw
 permutation representative remain the original ones. This supplies the
 coherent family needed for the original complementary-particle series.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

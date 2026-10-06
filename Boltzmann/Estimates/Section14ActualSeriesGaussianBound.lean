@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualQuadraticSeries
+module
+
+public import Boltzmann.Estimates.Section14ActualQuadraticSeries
 
 /-! # Proposition 14.4: a produced Gaussian envelope for the actual full tree series -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

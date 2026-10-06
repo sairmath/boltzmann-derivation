@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
-import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+public import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
 
 /-!
 # Equation (5.88): exact distinct-source-piece edge collisions
@@ -21,6 +23,8 @@ requires boundary-role-to-endpoint-position lemmas.  It also does not prove raw
 list nodup or coverage, `LinePathWellFormed`, layer or molecule data, or
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
-import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+public import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Integral formulas for one actual physical priority branch
@@ -24,6 +26,8 @@ many branch contributions are summable, or that a selected-flow fiber or
 full transport operator has an integral law. Original complementary
 coordinates and both physical clocks are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

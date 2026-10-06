@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualTerminalTransferB
-import Boltzmann.Estimates.Section92ActualWordComponentFactorB
-import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
+module
+
+public import Boltzmann.Estimates.Section92ActualTerminalTransferB
+public import Boltzmann.Estimates.Section92ActualWordComponentFactorB
+public import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
 
 /-!
 # The per-leaf (9.81) rate on the capped sector, from node and terminal costs
@@ -65,6 +67,8 @@ R4 head), and so are the extended (`{33B}`) versions of the two proved
 `lineCount ≤ 2 · atomCount + #ee` (all proved in `Section92ActualLeafCountsB`, which
 imports this module).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

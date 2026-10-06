@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14DescendantFreeTopAlignment
-import Boltzmann.Molecule.Section14DescendantScheduledOwners
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+module
+
+public import Boltzmann.Molecule.Section14DescendantFreeTopAlignment
+public import Boltzmann.Molecule.Section14DescendantScheduledOwners
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
 
 /-!
 # Proposition 14.4: actual child coordinates for the native tree recursion
@@ -11,6 +13,8 @@ already constructed standalone child and then into its own fixed-root
 convention. Its kind, free owner and ordered bottom owners are proved to
 be the original ones at the inherited original schedule position.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

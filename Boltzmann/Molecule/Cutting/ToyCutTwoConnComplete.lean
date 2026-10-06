@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnActual
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnEncoding
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnActual
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # Model III on actual complete output molecules
@@ -16,6 +18,8 @@ Section 11 goodness hypothesis remain explicit. Actual terminal component
 emptiness uses both its proved zero atom count and propagated no-empty edges.
 No theorem here proves Proposition 10.4 or the original Proposition 11.24 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

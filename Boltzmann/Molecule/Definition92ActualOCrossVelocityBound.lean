@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # Both legal O cross pairs retain the incoming-pair source bound
@@ -22,6 +24,8 @@ restriction of ambient-AE information to a singular source. The forbidden
 O serial pairs {1,3} and {2,4}, other fixed orientations, unrestricted
 Delta and the full Proposition 9.2 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

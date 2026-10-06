@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
-import Boltzmann.Molecule.Definition73FullRetainedTopSource
-import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
+public import Boltzmann.Molecule.Definition73FullRetainedTopSource
+public import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Derived compact real L1 and the actual terminal cut Bochner formula
@@ -25,6 +27,8 @@ Scope remains positive dimension/radius, all-C, one terminal atom, regular
 source, continuous compact ORIGINAL test. No unrestricted Delta, general
 mixed fixed-end disintegration, or noncompact physical L1 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

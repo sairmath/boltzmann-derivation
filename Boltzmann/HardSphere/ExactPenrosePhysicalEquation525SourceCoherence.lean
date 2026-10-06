@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Reconstruction
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Reconstruction
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # Source coherence for physical equation (5.25)
@@ -18,6 +20,8 @@ need not agree merely because their finite carriers have the same cardinality.
 Their agreement is isolated below as the remaining trace-relative source
 coherence law.  No creation-witness transport is assumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

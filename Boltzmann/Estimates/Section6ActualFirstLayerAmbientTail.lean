@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFirstLayerTruncationMajorant
-import Boltzmann.Statistical.GrandCanonicalFixedCardinality
-import Boltzmann.Statistical.ConfigurationAppendMeasure
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstLayerTruncationMajorant
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
 
 /-!
 # Original spectator normalization on the same first-layer physical source
@@ -14,6 +16,8 @@ removes Z inverse from the complete binomially weighted ambient series.
 
 No rate, selected-flow support, or new source-law premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

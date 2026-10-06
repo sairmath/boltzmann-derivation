@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseForestFixedPoint
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseForestFixedPoint
 
 /-!
 # Regular forest fixed points with isolated rootless vertices
@@ -7,6 +9,8 @@ The complementary C-components are vertices with no incident O edge.
 They need no root. It suffices that every edge belongs to a rooted
 component; the original selection then preserves every literal edge.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Combinatorics.RootedTruncatedPenroseData

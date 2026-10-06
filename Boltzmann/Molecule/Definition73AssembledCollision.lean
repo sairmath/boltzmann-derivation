@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledDiscontinuityTimes
-import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73AssembledDiscontinuityTimes
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Genuine C-collisions of the actual all-line trajectory
@@ -21,6 +23,8 @@ is supplied. Only this atom is assumed regular and C. The event may be
 zero. No same-component tie-nullity, full admissibility, prescribed-flow
 indicator, topological reduction, or Proposition 7.5 equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

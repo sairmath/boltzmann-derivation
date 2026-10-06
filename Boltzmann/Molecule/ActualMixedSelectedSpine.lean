@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualNormalCStepAngular
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualNormalCStepAngular
 
 /-!
 # Dependent selected C/O integration on an existing actual cut tree
@@ -18,6 +20,8 @@ premise. Source equality is the separate actual-producer induction, not a
 conclusion of this analytic layer. General fixed-subtree/P8.18 coverage and
 the Section 9 support and quantitative estimates are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

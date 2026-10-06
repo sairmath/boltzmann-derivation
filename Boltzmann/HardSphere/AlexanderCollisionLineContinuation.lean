@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderReductionCollisionEndpoints
+module
+
+public import Boltzmann.HardSphere.AlexanderReductionCollisionEndpoints
 
 /-!
 # Continuing physical collision pieces along their actual line
@@ -14,6 +16,8 @@ segment. The bottom-port physical pair theorem selects its particle; serial
 continuation supplies the outgoing case; maximal-piece uniqueness identifies
 the actual carrier. No global line-particle injectivity premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadRemovalGateNaturality
-import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
+module
+
+public import Boltzmann.Molecule.Definition75HeadRemovalGateNaturality
+public import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
 
 /-!
 # Actual real-time prefixes under canonical smallest-atom removal
@@ -28,6 +30,8 @@ a raw mixed C/O gate with the mixed physical prescription, which instead
 uses the all-O-deleted C-molecule. It proves no prescribed continuation,
 history-oracle acceptance, or physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

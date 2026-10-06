@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NormalNearClockWord
-import Boltzmann.Molecule.ActualProjectedClockDomain
+module
+
+public import Boltzmann.Estimates.Section14NormalNearClockWord
+public import Boltzmann.Molecule.ActualProjectedClockDomain
 
 /-!
 # Normal and near branches consume the same original projected strict clocks
@@ -9,6 +11,8 @@ Three terminals. All original parent constraints, including those involving
 omitted times, stay in the existential projection of the original D.
 Consumer: the original clock budget in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

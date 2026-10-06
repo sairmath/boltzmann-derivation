@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Boltzmann.Estimates.BolLocalizationDyadicSum
+module
+
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Estimates.BolLocalizationDyadicSum
 
 /-!
 # The exact summed collision-localization coefficient and time kernel
@@ -14,6 +16,8 @@ These are inequalities for the actual localization majorant, valid for
 infinite Bol norms. No density evolution inequality, regularity, or
 AE-to-pointwise inference is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

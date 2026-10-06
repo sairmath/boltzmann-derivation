@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.RootedPenroseActualComponentOwner
-import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
-import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+module
+
+public import Boltzmann.HardSphere.RootedPenroseActualComponentOwner
+public import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
+public import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 
 /-!
 # Actual original AL-prime endpoint owners for a linked retained boundary
@@ -23,6 +25,8 @@ All dependent carrier transport below uses the proved retained-molecule
 equality. No unordered-pair orientation, physical local-edge equivalence,
 interaction-context construction or full operator factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

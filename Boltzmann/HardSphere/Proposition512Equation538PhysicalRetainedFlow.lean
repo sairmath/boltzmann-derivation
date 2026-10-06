@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationFubini
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationFubini
 
 /-!
 # Complement flow descended to the strict physical retained quotient
@@ -16,6 +18,8 @@ summability, compatibility, and integrability inputs remain explicit.
 No Definition-5.11 fiber is counted, no retained operator term is identified,
 and no infinite retained-class series is interchanged with an integral.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

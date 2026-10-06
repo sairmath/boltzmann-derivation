@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedClusterEdgeAncestry
-import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedClusterEdgeAncestry
+public import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
 
 /-!
 # Actual reconstructed clusters under complete-component restriction
@@ -12,6 +14,8 @@ restricted clusters with their original ambient reconstructions, hence their
 actual BODY events and subset trajectories. No total dynamics realization
 or event compatibility is supplied.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

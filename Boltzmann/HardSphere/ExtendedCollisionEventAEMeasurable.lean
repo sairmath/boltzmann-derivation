@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Almost-everywhere measurability of actual sorted E collision events
@@ -16,6 +18,8 @@ an almost-everywhere equal measurable representative at each fixed query
 and rank. A collision at the query remains excluded by the strict-past
 convention, so the zero query reads no event for any initial state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

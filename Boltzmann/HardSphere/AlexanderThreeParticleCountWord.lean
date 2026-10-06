@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
 
 /-!
 # The literal one-collision, three-particle word
@@ -9,6 +11,8 @@ particles, with zero recollisions on both sides. Literal event identity and
 graph connectivity are retained, not supplied as numerical premises.
 Physical realization of this word is constructed separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

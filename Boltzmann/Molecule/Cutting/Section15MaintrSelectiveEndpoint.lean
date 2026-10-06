@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrCore
 
 /-!
 # Exact saved endpoint of a selectively repaired MAINTR core
@@ -10,6 +12,8 @@ exactly the same final complete molecule AND original-coordinate reader
 as the existing main-action executor. Refining a free branch does not
 change this saved endpoint. This identity does not assert output gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

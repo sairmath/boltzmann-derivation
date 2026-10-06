@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
+module
+
+public import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
 
 /-!
 # Actual loss and signed collision bounds at spatial-essential local scope
@@ -22,6 +24,8 @@ exact factor two for the absolute real operator, and dyadic radii remain
 unchanged. No finite lattice norm, temporal norm measurability, evolved
 regularity, ordinary-norm equality, or propagation assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

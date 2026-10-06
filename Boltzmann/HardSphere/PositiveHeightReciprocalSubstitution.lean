@@ -1,6 +1,8 @@
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.MeasureTheory.Function.JacobianOneDim
+module
+
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 /-!
 # Exact reciprocal substitution for positive native heights
@@ -21,6 +23,8 @@ than truncated natural subtraction. No prescribed-height conditional
 law, source identity, or restriction of an ambient almost-everywhere
 statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

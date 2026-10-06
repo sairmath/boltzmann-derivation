@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing
 
 /-!
 # Supported regular factorization after equation-(5.37) reindexing
@@ -15,6 +17,8 @@ identification with the full complementary flow of equation (5.6) is made.
 The remaining symmetry, orbit, normalization, and factorial steps of
 equation (5.37) stay outside this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

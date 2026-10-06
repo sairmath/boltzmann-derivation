@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationSameObservable
-import Boltzmann.Molecule.Definition73Equation78PlusInput
+module
+
+public import Boltzmann.Molecule.ActualOperationSameObservable
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
 
 /-!
 # PLUS Proposition 8.18 on the actual joint source
@@ -11,6 +13,8 @@ The producers are the existing full source chart, clock restoration and
 finite partitions. The final measure is the actual joint distribution.
 The every-fixed-root mixed C/O composition remains a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

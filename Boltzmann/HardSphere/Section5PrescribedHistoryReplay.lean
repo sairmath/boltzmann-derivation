@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5PrescribedNextAtomUniqueness
-import Boltzmann.HardSphere.ClosedHistoryCanonicalPhysicalWord
+module
+
+public import Boltzmann.Molecule.Section5PrescribedNextAtomUniqueness
+public import Boltzmann.HardSphere.ClosedHistoryCanonicalPhysicalWord
 
 /-!
 # Exact finite next-atom replay of an actual closed history
@@ -19,6 +21,8 @@ an actual relative topological-prefix reduction, including the printed
 layer convention, and existence/locality of the prescribed flow remain
 separate. The replay is not yet labeled a closed Definition 3.17 model.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

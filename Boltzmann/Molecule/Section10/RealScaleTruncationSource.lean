@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
 
 /-!
 # Original real-scale truncation-error source
@@ -11,6 +13,8 @@ No carrier-size or coding conclusion is a field. Only lower layers enter
 the old ceiling-cap interface; rounding the strict top trigger is neither
 needed nor asserted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

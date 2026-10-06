@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualInheritedFreeBottom
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInheritedFreeBottom
 
 /-!
 # Original effective OWN pair identities internal to the actual free output
@@ -9,6 +11,8 @@ native free-bottom embedding. Its endpoint reader is injective and keeps
 the exact original physical phase pair. This is a restriction of OWN pair
 identities, not a change to the molecule's raw Link carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Lower and upper sharp-domain cutoff limits on the actual nonfull joint source
@@ -17,6 +19,8 @@ explicit nullity of the ORIGINAL time-frontier preimage identifies these
 limits on this same source. No probability or finite-total-mass premise,
 ambient-volume trace, change of source, or profile-limit exchange is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

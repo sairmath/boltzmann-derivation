@@ -1,6 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-import Mathlib.Topology.MetricSpace.HausdorffDistance
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Nondegeneracy of the hard-sphere collision cylinders
@@ -11,6 +13,8 @@ the chosen unordered particle pairs. The proof contracts each connected
 component about one of its vertices. The deliberately nonoptimal constant
 depends only on the number of particles.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

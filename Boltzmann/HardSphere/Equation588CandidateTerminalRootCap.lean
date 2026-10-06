@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
-import Boltzmann.HardSphere.Equation588CandidateExactRootFiber
+module
+
+public import Boltzmann.HardSphere.Definition57ExactRegularParticleBound
+public import Boltzmann.HardSphere.Equation588CandidateExactRootFiber
 
 /-!
 # All candidate root caps from the outer terminal cap
@@ -22,6 +24,8 @@ construct the exact root-fiber member. No arbitrary source forest, label
 kernel, quotient coherence, reverse coverage, or equation-(5.88) identity is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

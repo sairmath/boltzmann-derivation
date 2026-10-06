@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEndpoints
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
-import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBondEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEndpoints
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBondEquiv
 
 /-!
 # Equation (5.88): exact edge set of the complete ordered raw traversal
@@ -24,6 +26,8 @@ length, finset cardinality, or aggregate identity is used to infer a pointwise
 fact.  This module does not package `FormsOrientedLinePath`,
 `LinePathWellFormed`, layer or molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

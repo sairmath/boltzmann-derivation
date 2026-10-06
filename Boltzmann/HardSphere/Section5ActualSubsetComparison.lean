@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
 
 /-!
 # Actual closed-prefix comparison on nested physical subsets
@@ -9,6 +11,8 @@ physical inclusion fixes the native finite-label embedding and the local
 initial configuration. All subsets, horizons, and isolation conditions
 are after AE; no certificate or finite-history premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

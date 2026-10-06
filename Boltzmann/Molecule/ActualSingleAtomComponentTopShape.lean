@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+module
+
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
 
 /-!
 # The original top carrier of a complete singleton component
@@ -17,6 +19,8 @@ Unselected source components, including isolated empty edges, remain
 unchanged. This is a finite-carrier theorem, not a new source law,
 source symmetry, physical Delta identity or whole Proposition9.1 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

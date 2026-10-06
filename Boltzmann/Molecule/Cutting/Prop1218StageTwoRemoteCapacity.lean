@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFirstTouch
 
 /-!
 # Capacity of the original remote contact assignment
@@ -16,6 +18,8 @@ one recorded cut has size at most twice the number of its atoms in A.
 An internal pair has capacity four and can have a fiber of size three.
 No contact, segment choice, chronological index, or Run is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

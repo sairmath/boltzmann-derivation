@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
-import Boltzmann.Molecule.Section14FixedTopSpineFlatProofOSite
-import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
-import Boltzmann.Molecule.Section14FixedTopSpineOfTally
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
+public import Boltzmann.Molecule.Section14FixedTopSpineFlatProofOSite
+public import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
+public import Boltzmann.Molecule.Section14FixedTopSpineOfTally
 
 /-!
 # The fixed ports of the terminals of a sided spine: proof of F3 (node B4f)
@@ -32,6 +34,8 @@ Uses the single-site cut geometry of `Section14FixedTopOSiteGeometry`, the
 free-output visibility of `Section14FixedTopSpineOfTally`, and F2
 (`sidedSpineOrder`). No law and no estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

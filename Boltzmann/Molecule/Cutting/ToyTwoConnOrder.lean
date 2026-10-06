@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnForest
 
 /-!
 # Model III: the lowest surviving ancestor meets the removed lower set
@@ -7,6 +9,8 @@ These order lemmas use the original parent relation and the actual restricted
 ancestor focus of Definition 11.21. They do not replace that focus by all
 ancestors in the ambient molecule, which could include upper atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

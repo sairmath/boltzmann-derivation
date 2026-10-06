@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeRootEdgePartition
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Section14TreeRootEdgePartition
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-! # Proposition 14.4: the root's intrinsic finite incidence coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalWordRigidityAE
-import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
+module
+
+public import Boltzmann.Molecule.Section15CausalWordRigidityAE
+public import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
 
 /-!
 # One common measurable initial domain for the actual causal AE flow
@@ -16,6 +18,8 @@ premise, old Definition-4.3 oracle or new dynamics existence assertion.
 AE certificate existence and finite histories remain the explicit upstream
 inputs; exceptional initial states are not given physical certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

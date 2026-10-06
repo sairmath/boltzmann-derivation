@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyPlusInvariant
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyPlusInvariant
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Full components of an actual fixed cut output
@@ -14,6 +16,8 @@ original atom also has degree four. Full output component atoms therefore
 decode to whole original components. Counts below use the existing raw
 component filter and follow from the explicit original-atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

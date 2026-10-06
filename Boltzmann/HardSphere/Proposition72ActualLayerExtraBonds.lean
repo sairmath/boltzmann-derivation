@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphSpanningForest
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphSpanningForest
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # Actual layer forests and every remaining bond's two ports
@@ -15,6 +17,8 @@ The complete port-word carrier has cardinality (4*|M|)^(2*R). This retains
 the two-endpoint cost; no forest encoding, graph reconstruction from this
 partial word alone, root labeling or full P7.2 count is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

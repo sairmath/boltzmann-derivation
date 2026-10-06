@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
-import Boltzmann.Molecule.ActualGeneralFreeFullness
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
 
 /-!
 # Original clock/cap support descends to the SAME actual free state
@@ -16,6 +18,8 @@ The resulting literal indicator absorption retains the remaining free
 clock/cap event. No fixed-copy agreement, contact, source-AE, kernel law,
 finite mass, or continuation-test hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

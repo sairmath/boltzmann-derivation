@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5StructuralPieceAllOReplayAE
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.HardSphere.Section5StructuralPieceAllOReplayAE
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Prescribed AllO flow of an original source piece on the actual mixed history
@@ -9,6 +11,8 @@ The layer start is fixed before the original-initial AE quantifier. The
 actual whole AllO history and the actual source-piece AllO replay are
 identified through every original source-piece line, including empty lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.Molecule.Section14RootBoundaryIso
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.Molecule.Section14RootBoundaryIso
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Original full-source leading classes and fixed-root leading classes
@@ -20,6 +22,8 @@ never identified with an edge-form-preserving DataIso.
 This supplies the actual class reindexing needed by the regular leading
 paper sum. It does not assert regular-value equality or a rate budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

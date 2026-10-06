@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeTermCoefficient
-import Boltzmann.Estimates.Section14TreeClassRootIntegrable
+module
+
+public import Boltzmann.Estimates.Section14TreeTermCoefficient
+public import Boltzmann.Estimates.Section14TreeClassRootIntegrable
 
 /-! # Proposition 14.4: the actual finite root sum is the coefficient convolution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

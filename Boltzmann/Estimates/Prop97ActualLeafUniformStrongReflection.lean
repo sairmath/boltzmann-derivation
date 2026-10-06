@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97PrefixPrimitiveReflection
-import Boltzmann.Estimates.Prop97PrefixRawStrongGeometry
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97PrefixPrimitiveReflection
+public import Boltzmann.Estimates.Prop97PrefixRawStrongGeometry
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
 
 /-!
 # Actual fixed-port strong pairs on the original qualified leaf
@@ -12,6 +14,8 @@ near bounds on the original full ALL-edge image of the qualified PLUS support
 and original-clock cell. Splitting metadata retain the physical epsilon.
 No synthetic after-fixing predicate or exception budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCellSymmetrization
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+module
+
+public import Boltzmann.Estimates.Section92ActualCellSymmetrization
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
 
 /-!
 # The symmetrized Proposition 9.7 Output
@@ -51,6 +53,8 @@ Output fields are transferred to the symmetrized word.
 `0 < ε` is used (the link factors are positive only then). No integral or
 measure statement is made; nothing is claimed for states outside the support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73RadialTimeKernel
-import Mathlib.Probability.Kernel.Composition.CompProd
+module
+
+public import Boltzmann.Molecule.Definition73RadialTimeKernel
+public import Mathlib.Probability.Kernel.Composition.CompProd
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

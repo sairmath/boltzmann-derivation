@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ExactTGaussianClock
-import Boltzmann.Estimates.Section14SubleadingGammaAbsorption
+module
+
+public import Boltzmann.Estimates.Section14ExactTGaussianClock
+public import Boltzmann.Estimates.Section14SubleadingGammaAbsorption
 
 /-!
 # The original T prefactor on every actual retained input
@@ -11,6 +13,8 @@ and O-slot copying internally. The original mixed Q absorbs the prescribed
 Gaussian cost, preserving its epsilon gain and the four remaining weights.
 This is product domination; it does not insert another flux into a kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

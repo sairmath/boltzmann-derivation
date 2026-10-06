@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
 
 /-!
 # Both actual C reductions constructed from the original mixed state
@@ -14,6 +16,8 @@ The two reductions initially use their own exact particle counts. Turning
 the constructed history into one common particle carrier and one common
 trajectory remains a subsequent explicit transport step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

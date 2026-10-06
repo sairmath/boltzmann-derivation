@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Definitions 3.22--3.23 for the geometric prescribed dynamics
@@ -30,6 +32,8 @@ one initial conull set is supplied separately by the geometric dynamics
 construction, whose trajectory is identified pointwise below, not by a
 comparison with another replay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

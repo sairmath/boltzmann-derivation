@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6InitialGainCodeRecovery
-import Boltzmann.Estimates.Section6InitialGainFiniteCode
-import Boltzmann.Estimates.Section6InitialGainPhysicalCode
-import Boltzmann.Estimates.Section6InitialGainProfile
+module
+
+public import Boltzmann.Estimates.Section6InitialGainCodeRecovery
+public import Boltzmann.Estimates.Section6InitialGainFiniteCode
+public import Boltzmann.Estimates.Section6InitialGainPhysicalCode
+public import Boltzmann.Estimates.Section6InitialGainProfile
 
 /-!
 # Actual gain-source recovery from the packed finite code
@@ -11,6 +13,8 @@ is supplied to the original physical-molecule decoder; the diagonal filter
 records the separate actual gain set. The actual physical reader produces
 both readbacks, with the unchanged total initial support as the slot budget.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

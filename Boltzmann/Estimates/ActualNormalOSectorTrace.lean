@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualFreeOriginalPositionTube
-import Boltzmann.Molecule.ActualNormalOUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeOriginalPositionTube
+public import Boltzmann.Molecule.ActualNormalOUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # The actual kept O integral retains original spatial boxes and the next graph
@@ -22,6 +24,8 @@ a domination, never identified with a new child physical event.
 Only the extracted scalar is proved finite. Terminal classification and
 finite whole-word estimates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

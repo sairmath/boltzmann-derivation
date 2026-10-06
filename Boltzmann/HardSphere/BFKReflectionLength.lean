@@ -1,6 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic
 
 /-!
 # The BFK supporting-reflection length estimate
@@ -15,6 +17,8 @@ The source's unconditional strict assertion is not used: one reflection at
 the comparison point gives equality. Strictness requires a positive radial
 jump, for example strict incoming incidence and strict supporting separation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildNormalizedProfile
-import Boltzmann.Molecule.ActualOrderedLiteralIntegral
+module
+
+public import Boltzmann.Molecule.ActualFixedChildNormalizedProfile
+public import Boltzmann.Molecule.ActualOrderedLiteralIntegral
 
 /-!
 # Actual fixed-child composition realizes the literal joint distribution
@@ -16,6 +18,8 @@ All original fixed coordinates, signed clocks, labels, initial links,
 printed-minus input and epsilon factors remain unchanged. Neither output
 fullness, every-fixed convergence nor a general P8.18 sequence is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

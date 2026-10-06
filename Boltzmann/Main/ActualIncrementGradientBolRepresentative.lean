@@ -1,5 +1,7 @@
-import Boltzmann.Main.ActualClassicalGradientRepresentative
-import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
+module
+
+public import Boltzmann.Main.ActualClassicalGradientRepresentative
+public import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
 
 /-!
 # One actual representative with increment and totalized-gradient Bol bounds
@@ -29,6 +31,8 @@ identify ordinary norms under AE equality, or complete classical (A.5). No old
 property, source assumption, closed cell, velocity or gradient interpretation
 is replaced or weakened.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

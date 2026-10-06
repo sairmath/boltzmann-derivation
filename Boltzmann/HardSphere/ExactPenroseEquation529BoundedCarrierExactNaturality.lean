@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
 
 /-!
 # Bounded carrier-exact naturality of equation (5.29)
@@ -17,6 +19,8 @@ from the exact underlying molecule-data isomorphism, while covariance of the
 two multiplication operators and their composition reuses the generic
 operator-conjugation lemmas.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.AllVelocityCollisionCongruence
-import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
+module
+
+public import Boltzmann.Estimates.AllVelocityCollisionCongruence
+public import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
 
 /-!
 # Genuine Duhamel transport at every fixed velocity
@@ -30,6 +32,8 @@ regularity, ordinary norm, or all-position conclusion is assumed. The
 position exception may depend on target time and incoming velocity; no
 uncountable common event is taken. Zero target time and T = 0 remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

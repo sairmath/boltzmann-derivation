@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeLineBoundary
-import Boltzmann.Molecule.LineTraversalEndpointPosition
+module
+
+public import Boltzmann.Molecule.Definition317RelativeLineBoundary
+public import Boltzmann.Molecule.LineTraversalEndpointPosition
 
 /-!
 # A relative candidate retains one consecutive block on each original line
@@ -10,6 +12,8 @@ that boundary unique. Once a retained block ends, no later original atom
 on that line can be retained again. This is derived from actual ports,
 crossing bonds, inherited ends, and the original duplicate-free edge list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Genuine empty index blocks in actual fixed-child refinements
@@ -13,6 +15,8 @@ The final applications use the actual co-singleton fixed child's proved
 no-empty geometry. Original empty-edge spectators remain in its parent's
 free output: no isolated empty-end phase volume is normalized here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

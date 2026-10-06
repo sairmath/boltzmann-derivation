@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeAuxiliaryForest
+module
+
+public import Boltzmann.Molecule.Section14TreeAuxiliaryForest
 
 /-!
 # Section 14.1: a small original single-layer tree belongs to T
@@ -10,6 +12,8 @@ are bounded using their actual finite line fibers. Cluster recollision and
 auxiliary forests use the preceding original-tree producers. Clause (1b)
 uses the existing canonical single-layer component bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

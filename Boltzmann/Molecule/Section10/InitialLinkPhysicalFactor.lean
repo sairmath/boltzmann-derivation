@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkPathProduct
-import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkPathProduct
+public import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
 
 /-!
 # Original and replacement initial-link factors on physical configurations
@@ -10,6 +12,8 @@ identity and boundary choice. New products read the actual original bottom
 ends of each new supported pair in the same normalized configuration.
 No equivalence between the old and new edge sets is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClock
-import Boltzmann.Estimates.Section14RegularizedSupportedProductReadback
-import Boltzmann.Estimates.Section14MaxwellianBalance
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClock
+public import Boltzmann.Estimates.Section14RegularizedSupportedProductReadback
+public import Boltzmann.Estimates.Section14MaxwellianBalance
 
 /-!
 # Pointwise allocation of a localized piece to the supported terminal factors (node B5)
@@ -26,6 +28,8 @@ molecule, read on the copied state (`piece_weighted_le_terminal_product`).
 This is pointwise (no kernel, no almost-everywhere statement); it is the
 domination of the reverse integration of (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

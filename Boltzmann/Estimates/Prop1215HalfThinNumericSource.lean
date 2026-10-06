@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215HalfThinSelectionSource
-import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
+module
+
+public import Boltzmann.Estimates.Prop1215HalfThinSelectionSource
+public import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
 
 /-!
 # Source-derived numerical inputs for the thin combinatorial core
@@ -8,6 +10,8 @@ The six elementary inputs below are proved from the actual half selector
 and original full-rho Reduction 1. They concern original physical source
 counts and location; none is a terminal tally or final gain premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

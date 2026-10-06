@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIIGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutThreeCompEncoding
-import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutThreeCompEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # The complete Model II operation on the two actual saved branches
@@ -20,6 +22,8 @@ The original model, uniform goodness and no-empty input conditions remain
 explicit. Actual component emptiness uses both zero atoms and no empty edges.
 This result does not close Proposition 10.4 or the original 11.24 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition814AllCCutRawReadback
-import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
+
+public import Boltzmann.Molecule.Definition814AllCCutRawReadback
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
 
 /-!
 # Actual terminal free raw output equals the existing local step chart
@@ -21,6 +23,8 @@ equality. The empty-bottom lemma itself does not require all-C.
 
 These are pointwise chart identities, not native cut-source composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSectorAESymmetry
-import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
+module
+
+public import Boltzmann.HardSphere.Section5ActualSectorAESymmetry
+public import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
 
 /-!
 # Sum the original normalized actual expansion over all particle numbers
@@ -10,6 +12,8 @@ all infinite sums, addition, the unchanged actual error estimate, and the
 original finite class/particle-number exchange. Further identification with
 the retained Penrose operator in (5.34) is not part of this result.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

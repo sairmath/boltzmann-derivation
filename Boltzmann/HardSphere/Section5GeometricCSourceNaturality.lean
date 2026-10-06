@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
-import Boltzmann.HardSphere.Equation588GeometricCutRecovery
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+public import Boltzmann.HardSphere.Equation588GeometricCutRecovery
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual marked source steps under physical cut/source transport
@@ -12,6 +14,8 @@ one-particle and prior functions. The original nonroot volume and epsilon
 factor are retained. This is a statement about actual source steps, not
 an identification of unrelated arbitrary densities or a class-sum formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

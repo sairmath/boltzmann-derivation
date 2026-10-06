@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
-import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
+public import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Compact tests against the existing residual-Dirac joint measure
@@ -27,6 +29,8 @@ bottom volume or carrier is replaced. Every real diameter, natural dimension,
 signed compact test, empty bottom and empty atom carrier remains. There is
 no positive-diameter, prescribed-flow, full Delta or Proposition 7.5 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

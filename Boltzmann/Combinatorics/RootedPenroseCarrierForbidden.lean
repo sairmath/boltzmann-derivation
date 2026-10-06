@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierForbiddenClauses
-import Boltzmann.Combinatorics.RootedPenroseCarrierCase2
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierForbiddenClauses
+public import Boltzmann.Combinatorics.RootedPenroseCarrierCase2
 
 /-!
 # The six actual forbidden clauses under ordered carrier renaming
@@ -15,6 +17,8 @@ the existing target forbiddenSet at the transported regime. It does not
 identify independently chosen selectionForestRegime witnesses, delete an
 earlier root component, or assert a physical multiplier/operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

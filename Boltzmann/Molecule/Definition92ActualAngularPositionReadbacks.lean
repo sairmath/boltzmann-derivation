@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.HardSphere.SphereMeasure
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.HardSphere.SphereMeasure
 
 /-!
 # Literal angular positions and conservative drift bounds
@@ -22,6 +24,8 @@ transfer, or unrestricted Delta assertion. In particular these algebraic
 bounds can be trivial for the excluded O serial cases: they do not remove
 the paper's restrictions on which position conditions yield a gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

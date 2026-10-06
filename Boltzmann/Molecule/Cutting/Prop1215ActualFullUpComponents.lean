@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Actual Option 1 full-upper bound without global no-splitting
@@ -20,6 +22,8 @@ structural inputs of the SAME opt1UDMolecule. It neither proves that
 attachment/survival nor equates refinement survivors with the original
 whole molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeClose
-import Boltzmann.Estimates.Prop1217ActualEffectiveGoodCount
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeClose
+public import Boltzmann.Estimates.Prop1217ActualEffectiveGoodCount
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
 
 /-!
 # Count the actual near tally while retaining its real bad-33A exceptions
@@ -15,6 +17,8 @@ This is the necessary explicit exception term for the original Reduction1
 consumer. It does not identify bad pieces with primitive original pairs,
 perform the nonprimitive refinement, or claim final constant absorption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

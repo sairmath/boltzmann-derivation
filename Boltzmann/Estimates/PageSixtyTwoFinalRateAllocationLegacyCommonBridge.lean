@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 
 /-!
 # Legacy-to-common final-rate allocation bridge
@@ -40,6 +42,8 @@ Proposition 5.18, a uniform-time statement, or Theorem 1.  Its three lexical
 imports are the direct owners of the common allocation, legacy allocation,
 and common-context projection used below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

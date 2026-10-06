@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBlocksIntegral
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBlocksIntegral
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Section 15: the regular qualified input of `M°` and the pointwise removal factorization
@@ -28,6 +30,8 @@ removed, `M° = removal M` is the canonical complete-component restriction of
 
 Nonclaims: no integral is computed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

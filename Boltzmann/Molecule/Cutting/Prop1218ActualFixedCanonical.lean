@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
 
 /-!
 # Canonical UD structure on the actual retained whole molecule
@@ -8,6 +10,8 @@ no reverse parent and upper no-top. Literal fixed C-port decoding also
 transfers the source lower no-bottom condition, completing the canonical
 native structure without an extra whole-state premise on the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

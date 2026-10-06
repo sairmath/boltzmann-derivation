@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperation
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperation
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
 
 /-!
 # Empty-edge and initial-link exclusion on actual cut outputs
@@ -9,6 +11,8 @@ output link decodes through the native component restriction to an original
 link. These actual maps prove preservation of the respective empty carriers;
 no inference from atom count, shape, or a supplied output certificate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

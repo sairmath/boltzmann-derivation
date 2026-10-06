@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1213InitialGainActualSource
-import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
-import Boltzmann.Estimates.Prop1218ActualRealizedEntry
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1213InitialGainActualSource
+public import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
+public import Boltzmann.Estimates.Prop1218ActualRealizedEntry
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # Corrected initial-gain physical source and its original half-none factor
@@ -14,6 +16,8 @@ factor consumer, not the older positive-only Definition1212 or its pure
 some-lower count conclusion. No target prefix, fiber law or final bound is
 an input. Original physical D is transported along the real prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

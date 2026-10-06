@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Original fixed sides of a whole two-C {33B} molecule
@@ -15,6 +17,8 @@ The whole shape supplies the exhaustive atom carrier and original fixed
 ports. The unique bond is retained explicitly. No seven-edge, no-empty,
 fixed-shape, source, measure, or serial-port relabeling premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

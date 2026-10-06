@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
-import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+public import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
 
 /-!
 # Corrected-good positions on the actual assembled sparse word
@@ -13,6 +15,8 @@ then keeps every native corrected-good position at the same original index.
 The final fixed remainder remains after this prefix.  No Four/EMPTY ledger
 or whole-word (9.51) estimate is supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
+module
+
+public import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
 
 /-!
 # Actual-source-AE first-serial proximity retains the finite-radius bound
@@ -20,6 +22,8 @@ the original theorem; no extra fixed-speed or finite-mass premise occurs.
 No ambient-AE restriction, derived-gap claim, original second-clock witness,
 mixed-fixed cutting identity or full Proposition 9.3 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

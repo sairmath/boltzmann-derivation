@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818FullTerminalPeelingIntegral
-import Boltzmann.Molecule.Definition818TerminalPeelingExhaustion
-import Boltzmann.Molecule.Definition73AllODeletionLiteralIntegral
-import Boltzmann.Molecule.ODeletionCanonicalConsequences
+module
+
+public import Boltzmann.Molecule.Definition818FullTerminalPeelingIntegral
+public import Boltzmann.Molecule.Definition818TerminalPeelingExhaustion
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralIntegral
+public import Boltzmann.Molecule.ODeletionCanonicalConsequences
 
 /-!
 # Actual deletion-before-cutting for the original mixed literal input
@@ -23,6 +25,8 @@ This is a concrete deletion-then-terminal-cut sequence, not arbitrary
 cutting sequences, unrestricted Delta or a prescribed physical-event
 comparison. Exhaustion concerns atoms, not the residual empty-edge carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularDraw
-import Boltzmann.Molecule.Section14OriginalTreePrefixSubstitution
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularDraw
+public import Boltzmann.Molecule.Section14OriginalTreePrefixSubstitution
 
 /-!
 # Section 14: finite angular reconstruction of the actual original tree
@@ -10,6 +12,8 @@ original top tuple, complete history, every signed clock and the product
 of existing fluxes. It defines no measure or kernel. Identification with
 the native integrated source is a separate theorem, not built into this map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

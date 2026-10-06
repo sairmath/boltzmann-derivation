@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OriginalTwoTopUniformLogGain
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopUniformLogGain
 
 /-!
 # Finite bounded original two-top uniform logarithmic gain
@@ -20,6 +22,8 @@ essential-norm restriction. There is no supplied L1, endpoint-speed,
 contact or source-law premise, physical Delta correspondence, arbitrary
 orientation transfer or full Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

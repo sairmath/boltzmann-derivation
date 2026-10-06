@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition325CorrectedRootFiberEnumerations
-import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
+module
+
+public import Boltzmann.HardSphere.Proposition325CorrectedRootFiberEnumerations
+public import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 
 /-!
 # Proposition 3.25 on the corrected carriers
@@ -33,6 +35,8 @@ class is the Definition-3.23 realization that Sections 4-5 supply.  And
 analytic estimate, no equation of Sections 4-5, and no inhabitant of the
 existence statement is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

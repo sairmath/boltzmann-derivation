@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14RootGaussianIntegrable
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.Section14RootGaussianIntegrable
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-! # Proposition 14.4: the existing Gaussian time estimate in original root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

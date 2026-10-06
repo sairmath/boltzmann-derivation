@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyReaderInput
-import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyReaderInput
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
 
 /-!
 # Original literal Q at the actual reduction reader
@@ -16,6 +18,8 @@ reader support with its original support-wide goodness witnesses. This is
 a pointwise Q and measurable splitting statement, not a nonzero integral,
 positive-measure branch, or prescribed-flow assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

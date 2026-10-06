@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14TreeRootPresentation
+module
+
+public import Boltzmann.Molecule.Section14TreeRootPresentation
 
 /-! # Proposition 14.4: exact end forms at the original tree root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

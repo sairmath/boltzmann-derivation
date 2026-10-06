@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransFinalTerminal
-import Boltzmann.Molecule.Cutting.Section15TransUpActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransFinalTerminal
+public import Boltzmann.Molecule.Cutting.Section15TransUpActual
 
 /-!
 # Actual terminal DOWN/UP outputs for TRANSUP
@@ -9,6 +11,8 @@ Only the source combinatorial mark argument is reversed. All free/fixed
 cuts, incidence maps, complete molecules, sweeps, and output predicates
 in this module use the original unreversed actual carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

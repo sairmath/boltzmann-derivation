@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814OriginalVectorMeasure
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorMeasure
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
 
 /-!
 # Original-to-whole-cut ordered local factors
@@ -20,6 +22,8 @@ in C560, not for a subsequently imposed singular contact/radial measure.
 No null-set restriction or full singular-operator identity is asserted.
 The literal lowest-C printed bottom-edge prescription remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

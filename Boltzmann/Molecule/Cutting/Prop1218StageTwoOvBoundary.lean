@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
 
 /-!
 # Actual ov-boundaries and the components left by a cut
@@ -16,6 +18,8 @@ inside the old connected carrier. Its segment must have been broken by
 the cut, so the endpoint in the new component is an actual ov-boundary
 atom. No component representative or counting certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

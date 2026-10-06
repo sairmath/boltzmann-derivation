@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Actual collision-side bounds on complete trajectory-piece carriers
@@ -27,6 +29,8 @@ zero are included. No maximality, positive event time, supplied jump,
 phase alignment, incoming/outgoing equality, molecular realization or
 prescribed-trajectory assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

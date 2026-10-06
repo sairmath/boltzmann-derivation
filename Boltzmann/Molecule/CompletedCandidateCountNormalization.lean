@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Exact particle-count normalization of candidate geometry
@@ -16,6 +18,8 @@ the generic cast exposes that equality explicitly. No physical history
 equality or normalized target reduction is assumed. This does not choose
 an arbitrary particle relabeling or replace the source-piece carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

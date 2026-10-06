@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1215ThinSelectionCountingCore
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
-import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
-import Boltzmann.Molecule.Cutting.Prop1215SelectedUpperBondCounted
-import Boltzmann.Molecule.Cutting.Prop1215SelectedYBondCounted
-import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
+module
+
+public import Boltzmann.Estimates.Prop1215ThinSelectionCountingCore
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedUpperBondCounted
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedYBondCounted
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
 
 /-!
 # The same selected good bonds from thin combinatorial hypotheses
@@ -14,6 +16,8 @@ and injective bond-family proofs using only their thin hypotheses. All
 underlying path, component, forest and actual incidence results are reused.
 No positive-only density selector is required by these geometric arguments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

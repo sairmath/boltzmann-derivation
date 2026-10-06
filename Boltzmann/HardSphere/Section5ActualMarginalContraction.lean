@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedOutputContraction
-import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
-import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
+module
+
+public import Boltzmann.HardSphere.Section5RetainedOutputContraction
+public import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
+public import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
 
 /-!
 # Original marginal and complete placement-sum L1 bounds
@@ -9,6 +11,8 @@ The original volume-preserving tail chart and Fubini turn full-output L1
 contraction into marginal contraction. Summing the finite honest placement
 fiber costs exactly its cardinality; no orbit term is assumed constant.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

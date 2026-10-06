@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoContactVelocityGain
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactVelocityGain
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original layered domain supplies the contact-time bound
@@ -19,6 +21,8 @@ The angular version uses the existing actual C/O first-contact readback.
 No two-atom source law, cutting equality, prescription, volume gain or
 full Proposition 9.3 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

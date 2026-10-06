@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualGaussianAngularDomain
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualGaussianAngularDomain
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # The actual all-original-end Gaussian in the same angular domain
@@ -23,6 +25,8 @@ are returned unchanged. No new energy/source/alignment premise, dyadic
 decomposition, continuation normalization or P8.18 closure is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

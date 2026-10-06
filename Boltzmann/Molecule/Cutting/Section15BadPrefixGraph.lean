@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
-import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
-import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
-import Boltzmann.Combinatorics.EmptyMultigraphComponents
+module
+
+public import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
+public import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
+public import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
+public import Boltzmann.Combinatorics.EmptyMultigraphComponents
 
 /-!
 # First-bad-prefix component bounds: the exact one-event graph step
@@ -19,6 +21,8 @@ The particle bound here is the component bound, not the later source
 bound including root spectators. The original-history prefix selection
 and its reduction to a molecule are separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

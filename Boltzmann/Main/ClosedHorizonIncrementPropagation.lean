@@ -1,4 +1,6 @@
-import Boltzmann.Main.SameRepresentativeIncrementPropagation
+module
+
+public import Boltzmann.Main.SameRepresentativeIncrementPropagation
 
 /-!
 # Closed-horizon and final-weight actual increment propagation
@@ -20,6 +22,8 @@ closed cells, all velocities and source hypotheses are unchanged.
 No everywhere differentiability, differentiated equation, actual gradient
 norm, full (A.5), or Theorem 1 is claimed by these increment statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

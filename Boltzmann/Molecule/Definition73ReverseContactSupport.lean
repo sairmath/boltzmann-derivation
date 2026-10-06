@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.ActualCollisionForwardNullImage
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.ActualCollisionForwardNullImage
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
 
 /-!
 # Every actual reverse C fiber satisfies the original forward contact law
@@ -22,6 +24,8 @@ physical acceptance or original fixed-end disintegration is assumed. This
 is a local support result under the constructed kernel itself, not an
 almost-everywhere statement in the external top parameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

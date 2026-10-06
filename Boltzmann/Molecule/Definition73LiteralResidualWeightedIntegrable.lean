@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTestIntegrable
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTestIntegrable
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 /-!
 # Actual printed-flux weighted ordinary integrability
@@ -30,6 +32,8 @@ atom carrier, solution, continuity at zero, critical-nullity or physical
 prescription premise is introduced. This is an L1 prerequisite, not an
 unrestricted Delta identity or a limit under bottom integration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

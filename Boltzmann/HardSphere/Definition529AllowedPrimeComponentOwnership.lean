@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
-import Boltzmann.HardSphere.Definition529AllowedPrimePairSupportLocality
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+public import Boltzmann.HardSphere.Definition529AllowedPrimePairSupportLocality
 
 /-!
 # Actual Definition-5.14 ownership of the equation-(5.29) allowed-prime indices
@@ -19,6 +21,8 @@ It does not identify an owner fiber with `AL'` for a new local forest or
 construct any local equation-(5.29) boundary. No factorization of the full
 truncated indicator, overlap-order factor, or equation (5.59) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

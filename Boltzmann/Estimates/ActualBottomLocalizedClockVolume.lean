@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLiteralCapEvent
-import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
+module
+
+public import Boltzmann.Estimates.ActualLiteralCapEvent
+public import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
 
 /-!
 # The actual bottom-localized literal source has the SAME clock-volume bound
@@ -17,6 +19,8 @@ literal data, clocks, end radii, compensation, empty components and the
 unselected-terminal hypotheses remain exactly those of C852. Constructing
 the physical localization or its tails and P9.7 classification is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

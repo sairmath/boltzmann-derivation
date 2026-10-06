@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation580SupportBridge
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580SupportBridge
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Paper-label carriers for equation (5.80)
@@ -32,6 +34,8 @@ follows the existing conservative candidate interpretation and does not
 resolve equation (5.73)'s `z` versus spatial-position notation ambiguity.  No
 forest, cumulant, (5.81)--(5.82), or zero-time-rate conclusion is claimed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

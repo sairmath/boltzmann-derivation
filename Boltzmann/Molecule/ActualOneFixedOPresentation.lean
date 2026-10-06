@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualThreeNativePairing
+module
+
+public import Boltzmann.Molecule.ActualThreeNativePairing
 
 /-!
 # Actual whole-{3} nonowner copies have a native one-fixed O presentation
@@ -20,6 +22,8 @@ This is only the finite presentation input to the retained bottom/top O
 kernel consumer. It asserts neither source symmetry nor a measure law.
 Ignored draft, uncompiled; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

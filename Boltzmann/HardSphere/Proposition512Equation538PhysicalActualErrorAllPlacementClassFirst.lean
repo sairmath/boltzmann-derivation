@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
 
 /-!
 # All-placement actual-error class-first constructor
@@ -30,6 +32,8 @@ density covariance, convert an aggregate identity into a termwise identity,
 use signed cancellation, or prove the required summability over infinitely
 many `k`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

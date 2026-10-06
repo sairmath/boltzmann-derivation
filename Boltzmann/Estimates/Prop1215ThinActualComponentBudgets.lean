@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1215HalfThinNumericSource
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
-import Boltzmann.Estimates.Prop1213ActualClosedNumeric
-import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
-import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
-import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
+module
+
+public import Boltzmann.Estimates.Prop1215HalfThinNumericSource
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+public import Boltzmann.Estimates.Prop1213ActualClosedNumeric
+public import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
+public import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
+public import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
 
 /-!
 # Actual component budgets from the proved thin numerical inputs
@@ -13,6 +15,8 @@ literal eta minimum argument. Only the five elementary original source
 charges are used; they are produced by the corrected-half adapter. The
 outside and isolated counts pay the same actual Option 1 inner prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

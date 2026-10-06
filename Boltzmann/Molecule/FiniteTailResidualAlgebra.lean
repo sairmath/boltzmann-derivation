@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import Mathlib.Data.Fin.Basic
+module
+
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.Data.Fin.Basic
 
 /-!
 # Finite dependent tail-residual substitution algebra
@@ -18,6 +20,8 @@ sets are measurable. The image recursion is an exact set equality, not a
 measure identity, marginal interpretation or source substitution theorem.
 The zero-coordinate case and empty sets require no special exclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

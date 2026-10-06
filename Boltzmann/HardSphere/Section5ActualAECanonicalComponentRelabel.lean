@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPenroseSource
-import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPenroseSource
+public import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 
 /-!
 # The actual Penrose source's canonical components under relabeling
@@ -12,6 +14,8 @@ relabels of the original components, including the complete subset-label
 equivalences. The existing canonical restrictions and particle-set
 recovery theorem are reused; no component presentation is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

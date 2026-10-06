@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72CanonicalIncidenceCoordinates
-import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+module
+
+public import Boltzmann.HardSphere.Proposition72CanonicalIncidenceCoordinates
+public import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
 
 /-!
 # Actual root and initial-link coordinates in a fixed incidence-code fiber
@@ -10,6 +12,8 @@ proved actual decoder. Root subsets and complete unordered initial-link
 pairs are read through that same line map. Original link identities are
 recovered injectively, using existing endpoint-pair well-formedness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusTermination
-import Boltzmann.Molecule.Cutting.ToyMainPotential
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusTermination
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
 
 /-!
 # The exact lower potential in model I plus
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Proposition 11.14, proof part 4.
 Equation (11.4) survives unchanged: the extra degree-two priority cut has
 no live lower neighbor, so its actual lower potential change is zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalComponentFreeUpsilonSharpNormProfileOutput
-import Boltzmann.Molecule.OriginalSharpCompactExtension
+module
+
+public import Boltzmann.Estimates.OriginalComponentFreeUpsilonSharpNormProfileOutput
+public import Boltzmann.Molecule.OriginalSharpCompactExtension
 
 /-!
 # Original component paper-box output at every printed exponent
@@ -25,6 +27,8 @@ weak common-profile statement, not an arbitrary discontinuous-input
 profile law, every-fixed physical trace, unrestricted Delta or full
 Proposition9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

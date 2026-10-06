@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyUpSigma
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpSigma
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # The initial potential and the criterion in Proposition 11.12(3)
@@ -10,6 +12,8 @@ All counts are of the original incidence carriers or the actual recorded
 UP cuts.  Parallel bond identities are retained until `NoTwoOvSegments`
 proves that the endpoint map is injective.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

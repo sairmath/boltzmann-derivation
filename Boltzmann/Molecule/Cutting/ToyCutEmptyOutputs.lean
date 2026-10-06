@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputData
 
 /-!
 # Empty ends belong exactly to the standalone free output
@@ -11,6 +13,8 @@ its inverse decodes the same original edge. No cardinality-based matching is
 used. These facts allow a second cut of only the fixed residual without
 moving any empty end already emitted by the first free output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

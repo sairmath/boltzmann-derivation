@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
-import Boltzmann.Molecule.ActualLiteralMixedSelectedSource
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
+public import Boltzmann.Molecule.ActualLiteralMixedSelectedSource
 
 /-!
 # Original and literal source laws for an actual chosen terminal set
@@ -15,6 +17,8 @@ The original schedule, complete Q, epsilon normalization and current kept C/O
 native operators are retained. Empty selected sets and spectator components
 remain allowed. No angular reindexing or arbitrary CutTree coverage is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

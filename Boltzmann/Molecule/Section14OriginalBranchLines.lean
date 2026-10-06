@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Proposition 14.4: disjoint original particle variables of the two branches
@@ -9,6 +11,8 @@ absent child retains exactly its original root-bottom line as a one-particle
 zero-atom branch. Thus both nonempty subtrees and the actual leaf cases are
 included in the source variable separation required by (14.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

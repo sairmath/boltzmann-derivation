@@ -1,7 +1,9 @@
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
-import Boltzmann.Kinetic.BolNormTsum
-import Boltzmann.Molecule.Section14TreeParticleCount
+module
+
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
+public import Boltzmann.Kinetic.BolNormTsum
+public import Boltzmann.Molecule.Section14TreeParticleCount
 
 /-!
 # Summing the per-class (14.28) bounds of the covered Proposition 6.1
@@ -35,6 +37,8 @@ with `2 eps^{theta_ell} / 5` is made in
 No per-class bound, count or piece-rate is assumed beyond the displayed
 hypotheses, and none is produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

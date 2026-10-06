@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkLedgerTransfersB
-import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitBridge
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkLedgerTransfersB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitBridge
 
 /-!
 # Section 9.2 reduced to the terminal payment of the matched empty ends
@@ -35,6 +37,8 @@ ledger weight and the incoming witness choices only, on Outputs whose cells igno
 atom-free empty ends and whose deletions splice no empty end
 (`Section92ActualMatchedEmptyTerminalStatementB`, `Section92ActualLinkLedgerWitnessB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

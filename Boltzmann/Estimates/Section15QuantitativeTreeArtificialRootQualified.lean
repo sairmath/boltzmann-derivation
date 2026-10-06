@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootCounts
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalClauses
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
-import Boltzmann.Estimates.RealTruncationGaussianSource
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootCounts
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalClauses
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
+public import Boltzmann.Estimates.RealTruncationGaussianSource
 
 /-!
 # Section 15 tree, file 10: the qualification of `M°^{+j}`
@@ -37,6 +39,8 @@ the removal, the selection and this qualification on the original `M` in the
 
 Nonclaims: no Proposition 9.7 output is produced or assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

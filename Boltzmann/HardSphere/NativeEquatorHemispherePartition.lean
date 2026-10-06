@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.ActualOutputNormal
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # Exact native equator transport on two fixed hemisphere branches
@@ -20,6 +22,8 @@ prescribed terminal position nor a conditional-measure representative.
 The native dimension-two sphere atoms are retained. No source law,
 Jacobian bound, fixed-boundary density or unrestricted Delta is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

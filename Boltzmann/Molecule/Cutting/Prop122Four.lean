@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.RunDecomposition
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.Cutting.RunDecomposition
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Proposition 12.2(4): a good molecule from a cyclic component
@@ -48,6 +50,8 @@ two sub-cases of the splitting inherit it.  The molecule is assumed full,
 as in every use of this clause (Propositions 12.3 and 12.5), so that every
 fixed end of an elementary molecule was created by an earlier cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.Estimates.Section14VelocityTailWeights
-import Boltzmann.Estimates.Section14ScaledVelocityTails
-import Boltzmann.Estimates.Section14SpatialDyadicSum
+module
+
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.Estimates.Section14VelocityTailWeights
+public import Boltzmann.Estimates.Section14ScaledVelocityTails
+public import Boltzmann.Estimates.Section14SpatialDyadicSum
 
 /-!
 # Proposition 14.4: original input estimate at the Gaussian velocity scale
@@ -12,6 +14,8 @@ The spatial coefficient now has fixed Gaussian exponent 1/8. In the
 paper's first-layer time frame, its scaled displacement is bounded
 independently of L, as needed for (14.19) without a logarithmic factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualEventTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventTransfersB
 
 /-!
 # The refined plan block of every node of the actual extended prefix
@@ -37,6 +39,8 @@ alone (its frames are private and are not used or copied).
 
 Nonclaims: no estimate and no measure statement; nothing about goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

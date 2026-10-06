@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 /-!
 # Boundary-safe original product accounting
@@ -9,6 +11,8 @@ in the proof of Proposition 10.1, printed page 96. An equality-distance
 edge is retained exactly when its original explicit convention selects the
 near value. Thus the accounting identity is genuinely pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

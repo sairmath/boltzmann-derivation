@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Carrier
-import Boltzmann.HardSphere.SingleLayerUnrootingRecovery
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Carrier
+public import Boltzmann.HardSphere.SingleLayerUnrootingRecovery
 
 /-!
 # Canonical unrooting of the retained equation-(5.26) coordinate
@@ -17,6 +19,8 @@ normalization or creation/reconstruction theorem.
 No disjoint-union molecule, creation trace, pair coverage, or reverse
 faithfulness theorem is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

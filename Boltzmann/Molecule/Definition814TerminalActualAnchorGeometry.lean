@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
 
 /-!
 # Actual terminal free anchors and their same-class fixed copies
@@ -16,6 +18,8 @@ original old-line owners therefore agree. The all-C premise is used only
 to provide the existing actual fixed-line embedding. No anchor direction,
 owner equality, contact, fullness or measure premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

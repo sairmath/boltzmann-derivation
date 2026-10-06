@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
 
 /-!
 # The unit carrier-exact factor family
@@ -10,6 +12,8 @@ when the allowed-prime overlap set is empty.  It is a concrete instance
 of the interface, not the general equation-(5.29) `AL'(F)` semantics,
 which remains parameterized by the selected forest.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

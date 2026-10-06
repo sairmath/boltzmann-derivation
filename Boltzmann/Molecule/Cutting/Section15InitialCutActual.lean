@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15InitialCut
+module
+
+public import Boltzmann.Molecule.Cutting.Section15InitialCut
 
 /-!
 # Actual initial-tree cutting outputs and exact counts
@@ -10,6 +12,8 @@ saturation reduces the remainder to the already proved growth phase.
 Actual whole-output shape counts are one {4} and one {33A} in the active
 case. No physical-goodness, X-cleanup, or global subcase count is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

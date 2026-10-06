@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCAlternativeGain
-import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
-import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCAlternativeGain
+public import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
+public import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform original C-source logarithmic gain for either outgoing slot
@@ -30,6 +32,8 @@ This is a pointwise-bounded measurable-test result for the actual original
 retained-bottom regular source. Distinct-layer support, other orientations,
 ambient essential-norm transfer, physical Delta and full P9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

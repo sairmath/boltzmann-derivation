@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
 
 /-! # Section 14: unchanged original tree velocities, clocks and flux at zero radius -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original serial two-top signed boundary RN logarithmic gain
@@ -28,6 +30,8 @@ Only pointwise bounded Q is used; no ambient essential-input restriction
 to singular fibers or unrestricted physical Delta identity is asserted.
 Remaining orientations/fullP9.3/P9.7/Section6 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

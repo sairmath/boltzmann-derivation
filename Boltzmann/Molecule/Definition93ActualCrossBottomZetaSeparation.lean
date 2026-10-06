@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Actual cross-bottom separation of the original zeta vector
@@ -22,6 +24,8 @@ geometry, not a source, measure, conditional-fiber, or coarea theorem.
 The residual-zero hypothesis remains explicit; it is not inferred from
 an ambient almost-everywhere statement or from arbitrary supplied phases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

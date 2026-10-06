@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # Actual first-band geometry over one physical-initial conull set
@@ -17,6 +19,8 @@ The initial conull set precedes all actual reductions and all first-band
 queries. Source fullness is not required. No collision geometry, target candidate, clock alignment, fixed-root
 exceptional-set removal or history-oracle acceptance is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

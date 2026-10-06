@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
 
 /-!
 # Actual fixed-top source through genuine general-cut boundary kernels
@@ -18,6 +20,8 @@ Positive radius is used for the genuine backward C support. Original fixed
 bottom labels remain outputs, not additional conditioned inputs. These are
 regular RAW boundary laws, not mixed fixed-end/star operators or full P8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparsePrefixCost
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparsePrefixCost
 
 /-!
 # Full original OWN family cost for sparse actual witness cells
@@ -10,6 +12,8 @@ For the corrected half selector, the source-derived budget bound replaces
 rhoThird by the original full rho. No final family-count inequality or
 polylogarithmic size estimate is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

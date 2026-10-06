@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.ExactCycleSegmentCarriers
+module
+
+public import Boltzmann.Molecule.Section10.ExactCycleSegmentCarriers
 
 /-!
 # The exact finite maximal-ov-segment partition of a genuine layer cycle
@@ -8,6 +10,8 @@ actual ambient maximal ov-segment identities. Their literal edge sets form
 a disjoint partition of the original cycle edges. Every block has original
 C-atoms at both ends, still on the same cycle and in the same layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

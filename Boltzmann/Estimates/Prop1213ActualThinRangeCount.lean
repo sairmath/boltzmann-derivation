@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 
 /-!
 # The same actual source bounds every initial thin range
@@ -8,6 +10,8 @@ The actual deletion cost occupies the one remaining R term, yielding the
 same crossing + (Gamma + 2) R bound. No all-layer forest or target root
 condition is added. This is the local-range input to later interval counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

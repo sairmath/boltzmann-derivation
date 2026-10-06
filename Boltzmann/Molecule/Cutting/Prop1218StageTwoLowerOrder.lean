@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 
 /-!
 # A highest-lower singleton cut on the actual UD state
@@ -14,6 +16,8 @@ It supplies a real lower prefix and a qualitative completion while the
 source algorithm's ov-component gain remains to be proved. In particular
 no full-component bound for its Four outputs is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

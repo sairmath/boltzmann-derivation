@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.IntervalDuhamelAE
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Estimates.IntervalDuhamelAE
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Actual spatial-translation differences of the AE Duhamel formula
@@ -21,6 +23,8 @@ depend on the chosen target time and spatial shift.
 No linearized equation, desired translation modulus, ordinary norm bound,
 evolved spatial regularity, or separate time-integrability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

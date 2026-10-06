@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyCover
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyDifferential
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyCover
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyDifferential
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+public import Mathlib.Topology.Compactness.Lindelof
 
 /-!
 # Countable conull physical sources for the actual truncated flow
@@ -12,6 +14,8 @@ hold almost everywhere by the existing physical construction and fixed-time
 event nullity. Second countability then gives a countable open cover.
 Every raw-map comparison is for the SAME concrete history-rule realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

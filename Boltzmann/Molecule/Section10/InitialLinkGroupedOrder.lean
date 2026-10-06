@@ -1,8 +1,10 @@
-import Mathlib.Data.List.Sort
-import Mathlib.Data.List.NodupEquivFin
-import Mathlib.Data.List.Pairwise
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Mathlib.Data.List.Sort
+public import Mathlib.Data.List.NodupEquivFin
+public import Mathlib.Data.List.Pairwise
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Constructed ordering by consecutive initial-link components
@@ -12,6 +14,8 @@ Sorting the literal finite vertex list constructs a bijective enumeration
 whose component labels are monotone. An actual change of component along
 successive vertices can occur at most once per nonterminal label.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

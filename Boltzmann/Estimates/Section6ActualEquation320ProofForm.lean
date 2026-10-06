@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
-import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
-import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
+public import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
 
 /-!
 # Equation (3.20) in the form its own proof establishes
@@ -45,6 +47,8 @@ Not asserted:
   direction of Proposition 7.5 is not available.
 * An `Err` term at the root count `s`. The proof does not give one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CollisionEventClusterRank
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.Molecule.CollisionEventClusterRank
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # The collision-only and all-atom line graphs of a C-molecule
@@ -15,6 +17,8 @@ including atomless lines. It is not an aggregate-to-component inference;
 a componentwise recollision formula still needs the actual restriction
 bridges. No dynamics, event history, BFK or oracle premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

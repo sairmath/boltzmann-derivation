@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
 
 /-!
 # The original dense owned family on a whole actual physical cell
@@ -17,6 +19,8 @@ support owners and primitive directions are retained. Old good witnesses
 and charged positions restrict monotonically to this cell; no equality
 between the old and new bad counts is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

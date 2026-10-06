@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
-import Boltzmann.Estimates.Prop1213ActualRootNumeric
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+module
+
+public import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
+public import Boltzmann.Estimates.Prop1213ActualRootNumeric
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 
 /-!
 # Whole and outer component budgets on the corrected half selection
@@ -10,6 +12,8 @@ charges now come from the same half selector and original full rho.
 This pays the complementary construction for either lower-choice branch,
 without creating an old positive-only selector or assuming a tally cost.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

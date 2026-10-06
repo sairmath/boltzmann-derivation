@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Source-coherent physical actual-error Fubini for equation (5.38)
@@ -20,6 +22,8 @@ aligned residual and the original source-tail marginal bridge without a new
 analytic premise.  No arbitrary permutation-cardinality equivalence,
 placement constancy, coverage, or full-flow hypothesis is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

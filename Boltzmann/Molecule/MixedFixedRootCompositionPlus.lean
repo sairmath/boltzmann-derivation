@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionInduction
-import Boltzmann.Molecule.ActualOperationSameObservablePlus
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
-import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionInduction
+public import Boltzmann.Molecule.ActualOperationSameObservablePlus
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+public import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
 
 /-!
 # The generic-Q Proposition 8.18 endpoint in co-spine form
@@ -38,6 +40,8 @@ Not claimed: the co-spine produced from a legal word (separate file),
 fixed-root sources, or any quantitative bound. The statement is a
 nonnegative inequality, not a signed or L1 identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

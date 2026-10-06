@@ -1,12 +1,14 @@
-import Boltzmann.Molecule.Section14GeneralTreeRootBoundary
-import Boltzmann.Estimates.Section14ExactTGaussianClock
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Estimates.ActualOriginalEdgeEnergy
-import Boltzmann.Molecule.Section14RegularRelativeSpeed
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.HardSphere.Section14TErrorCounting
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeRootBoundary
+public import Boltzmann.Estimates.Section14ExactTGaussianClock
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Estimates.ActualOriginalEdgeEnergy
+public import Boltzmann.Molecule.Section14RegularRelativeSpeed
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.HardSphere.Section14TErrorCounting
 
 /-!
 # Section 14: the velocity/clock prefactor of a general `rho = 0` tree
@@ -37,6 +39,8 @@ finite volume of the original strict time domain bounds it uniformly, and
 The factor `e^{10^5 L / beta}` is a single `L`-dependent constant (not a power
 of `n`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
 
 /-!
 # Actual MAINTRDN preprocessing output shapes and lower-seed four budget
@@ -11,6 +13,8 @@ Reversal proves only their original elementary shape and same-side
 conditions. Actual original cut maps identify every emitted output.
 The original XMinusZero cardinality bounds fours; cleanup adds none.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

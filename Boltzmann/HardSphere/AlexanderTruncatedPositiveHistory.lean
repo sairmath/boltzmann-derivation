@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderObservationClusterBounds
-import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
-import Boltzmann.HardSphere.AlexanderIncomingCutGate
+module
+
+public import Boltzmann.HardSphere.AlexanderObservationClusterBounds
+public import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
+public import Boltzmann.HardSphere.AlexanderIncomingCutGate
 
 /-!
 # Constructed incoming reductions with the exact source cluster bounds
@@ -17,6 +19,8 @@ therefore follow from the ORIGINAL truncated collision law, not from an
 unproved claim that the stopped continuation obeys the original future rule.
 The graph maps then transfer them to the SAME final source view.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
 
 /-!
 # The actual first-layer error integral on its original whole target
@@ -10,6 +12,8 @@ then apply the existing termwise whole-Q comparison and source injection
 to the integral values. The error, initial law and empty-forest target are
 unchanged; no geometric measurability or quantitative estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

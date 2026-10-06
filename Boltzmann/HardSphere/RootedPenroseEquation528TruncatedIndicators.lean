@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseEquation528ComponentSupports
+module
+
+public import Boltzmann.HardSphere.RootedPenroseEquation528ComponentSupports
 
 /-!
 # Exact component indicators in equation (5.28)
@@ -25,6 +27,8 @@ with the selected-forest interaction and overlap-order product from equation
 (5.10), and identifying the retained localized block with the extracted
 molecule operator, remain separate geometric and dynamical obligations.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

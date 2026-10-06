@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Original bottom-density AE transport before cutting
@@ -15,6 +17,8 @@ No AE assertion is restricted to a copied diagonal, fixed angular fiber or
 RF pushforward. This bridges an I3 AE input to original source integration;
 it does not supply a native recursion or any pointwise Bol estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

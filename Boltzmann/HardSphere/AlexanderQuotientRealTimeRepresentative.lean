@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientConull
-import Boltzmann.HardSphere.AlexanderInvariantQuotientJointContinuity
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientConull
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientJointContinuity
 
 /-!
 # The same physical quotient action with an explicit stationary complement
@@ -17,6 +19,8 @@ this same representative. Borel measurability on its null-modified
 complement is not assumed. Exact volume preservation and the completed
 measurable flow still require the separate physical transport argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

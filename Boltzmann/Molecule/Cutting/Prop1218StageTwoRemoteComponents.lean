@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
 
 /-!
 # Protection of an actual component behind an intact attachment segment
@@ -13,6 +15,8 @@ Every current ov-adjacency from this component to A uses its unique
 boundary anchor and its original attachment segment. These are geometric
 statements, not a bound on how many remote segments one pair can touch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

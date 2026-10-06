@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.Cutting.Prop122Four
 
 /-!
 # Original shapes of actual later free-MD pieces
@@ -12,6 +14,8 @@ are transported. Literal port and atom decoders, later segment integrity
 and exact degrees give original pieces at the corresponding deletion.
 Four status is equivalent in both directions, so its actual count survives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

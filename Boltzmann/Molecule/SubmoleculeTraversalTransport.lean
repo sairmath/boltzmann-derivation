@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.LineTraversalTransport
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.LineTraversalTransport
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Exact original traversal transport through an induced realization
@@ -10,6 +12,8 @@ retained target edge, including its oriented endpoint ports. A selected
 original traversal therefore transports constructor by constructor, with
 its exact ordered edge and atom lists and both nodup certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

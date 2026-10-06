@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionPairLocal
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairLocal
 
 /-!
 # A common-clock candidate for a finite matching of physical pairs
@@ -18,6 +20,8 @@ is not declared globally original or even nonoverlapping: excluding
 unselected geometric contacts and constructing an open physical matching
 cell are separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

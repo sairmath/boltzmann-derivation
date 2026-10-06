@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition812GeneralCutAnchors
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition812GeneralCutAnchors
 
 /-!
 # Original atom ownership in every actual terminal component
@@ -18,6 +20,8 @@ terminal's original atom fiber. Positive original bond count follows from
 the existing mixed-class theorem, without a caller witness or positivity
 premise. No measure, root normalization or whole-tree source law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

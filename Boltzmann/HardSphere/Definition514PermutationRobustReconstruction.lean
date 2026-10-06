@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Permutation-robust component reconstruction for equation (5.61)
@@ -25,6 +27,8 @@ No exact-`F` structural closure or canonical restriction isomorphism is
 constructed here.  They remain precisely the named hypotheses inherited from
 the finite assembly frontier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTailNormalizationIntegral
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+module
+
+public import Boltzmann.HardSphere.Section5ActualTailNormalizationIntegral
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
 
 /-!
 # Integrability of the original truncated marginal
@@ -10,6 +12,8 @@ Thus an integrable input gives an integrable full output, almost every
 integrable tail section, and an integrable original marginal. No geometric
 operator measurability or retained-term integrability is inferred here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop122DownOne
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
 
 /-!
 # A lower first cut in the actual whole state
@@ -14,6 +16,8 @@ The child then has degree two and its C-fixed ends are all top.  This proof
 uses the lower no-bottom condition directly; it does not assert a DOWN step
 or an ambient-order focus invariant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
-import Boltzmann.HardSphere.Section5CanonicalPaperSupportReduction
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
+public import Boltzmann.HardSphere.Section5CanonicalPaperSupportReduction
 
 /-!
 # Literal paper support and the original AllO history of a created source
@@ -10,6 +12,8 @@ physical input chart pulls the original AllO AE theorem back to the complete
 physical carrier. Consequently this product and the original AllO replay
 agree throughout the original closed layer, on paper support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

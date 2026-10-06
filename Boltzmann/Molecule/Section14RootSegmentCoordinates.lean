@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentStar
-import Boltzmann.Molecule.Section14RootSegmentAnchors
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentStar
+public import Boltzmann.Molecule.Section14RootSegmentAnchors
 
 /-!
 # The actual root-segment state in native fixed-parameter coordinates
@@ -11,6 +13,8 @@ variables and the constant original root phase. All signed clocks remain
 literal. This fixes the parameters and variables used in the pending native
 operator comparison; it does not define a new measure by pushforward.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

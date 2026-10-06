@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Molecule.ActualTopCNativeAngular
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Molecule.ActualTopCNativeAngular
 
 /-!
 # The canonical C `{3}` kept step with an event indicator
@@ -36,6 +38,8 @@ state-uniform bound `canonicalEventMass ≤ K` into HUB's per-node format.
 Nonclaims: no estimate of the event mass (the tube estimate), no choice of
 `E`, no whole-word fold or rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

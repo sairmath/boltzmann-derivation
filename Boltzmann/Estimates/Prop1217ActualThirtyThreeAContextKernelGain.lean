@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeASupportedPointwiseGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeASupportedPointwiseGain
 
 /-!
 # Context-dependent tests at arbitrary measurable actual 33A native boundaries
@@ -16,6 +18,8 @@ asserted, and the outer measure is NOT identified with an actual ancestor
 source. That source-composition obligation remains separate. The original
 native joint law, contact/readback, threshold, full exponent and events remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualErrorClassMarkedBound
-import Boltzmann.HardSphere.Section5RetainedNativeContraction
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorClassMarkedBound
+public import Boltzmann.HardSphere.Section5RetainedNativeContraction
 
 /-!
 # The original error-region residual budget is finite and L1
@@ -13,6 +15,8 @@ Native PAPER contraction, the actual root/nonroot chart and the full
 nonroot permutation count give the literal coefficient-one class bound.
 All original error classes and their own particle counts remain.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Labeling
-import Boltzmann.Statistical.ConfigurationAppend
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Labeling
+public import Boltzmann.Statistical.ConfigurationAppend
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Initial-link factor from equation (3.9)
@@ -24,6 +26,8 @@ factor is the finite product over the raw initial-link identity carrier;
 well-formedness makes its endpoint-pair map injective, so no two identities in
 that product represent the same unordered link pair.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePortParticles
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonParticipation
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePortParticles
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonParticipation
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Original candidate line incidence and actual event participation
@@ -11,6 +13,8 @@ third line; no equivalence is selected from a cardinality equality. The
 static incidence identity then composes with the actual separated-trajectory
 participation theorem, retaining the original event-time formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

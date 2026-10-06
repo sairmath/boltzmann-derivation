@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeGoodness
-import Boltzmann.Estimates.Section15QuantitativeTreeListPositions
-import Boltzmann.Estimates.Section15QuantitativeTreeClassified
-import Boltzmann.Molecule.Cutting.Section15NativeCellGain
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeGoodness
+public import Boltzmann.Estimates.Section15QuantitativeTreeListPositions
+public import Boltzmann.Estimates.Section15QuantitativeTreeClassified
+public import Boltzmann.Molecule.Cutting.Section15NativeCellGain
 
 /-!
 # Section 15 trees: the classification and counts of the native block
@@ -29,6 +31,8 @@ Nonclaims: the other components of the word (the DOWN pieces of `M<ℓ`), the
 word itself, the cells, the support and the estimate are not treated here;
 nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

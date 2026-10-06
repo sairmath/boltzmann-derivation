@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Certified modified dynamics only outside an initial null set
@@ -16,6 +18,8 @@ No fallback is certified. Measurability, null images, fiber transport,
 semigroup laws and integral identities are NOT part of this interface.
 The legacy total realization is neither changed nor declared equivalent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

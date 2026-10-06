@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # C atoms throughout actual residual and macro-first cuts
@@ -8,6 +10,8 @@ all emitted molecules and final remainders, including the last fixed
 piece of each macro. Main execution derives the actual input's C property
 from its existing original-state incidence map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

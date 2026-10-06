@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Section14RootedBoundaryInputIntegral
-import Boltzmann.Estimates.Section14SignedTreeBoltzmannRecurrence
-import Boltzmann.Estimates.Section14TreeBranchClassInput
-import Boltzmann.Molecule.Section14TreeRootAnchorOrder
+module
+
+public import Boltzmann.Estimates.Section14RootedBoundaryInputIntegral
+public import Boltzmann.Estimates.Section14SignedTreeBoltzmannRecurrence
+public import Boltzmann.Estimates.Section14TreeBranchClassInput
+public import Boltzmann.Molecule.Section14TreeRootAnchorOrder
 
 /-! # Proposition 14.4: inherited coordinates in the actual first-layer tree recursion -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

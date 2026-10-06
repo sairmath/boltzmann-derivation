@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Molecule.ActualOperationAssembly
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Molecule.ActualOperationAssembly
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 # The actual fixed remainder of the SAME lower half band
@@ -20,6 +22,8 @@ is retained. No forest, successful execution, or final count is assumed.
 This supplies the fixed continuation needed after the half free program.
 The final free-plus-fixed graft and terminal charge count remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
+module
+
+public import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
 
 /-!
 # Canonical truncated-correlation Penrose checkpoint
@@ -40,6 +42,8 @@ unconditional full equation (5.79), printed equation (5.81), complete
 equation (5.82), Proposition 5.18, estimate, rate, zero-time bound, or
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

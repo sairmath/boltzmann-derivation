@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualHistoryWordFilter
+module
+
+public import Boltzmann.Molecule.ActualHistoryWordFilter
 
 /-!
 # Exact geometry of the existing history-filter word gate
@@ -10,6 +12,8 @@ time. An enabled contact-free terminal interval forces an empty word.
 The lower-endpoint exclusion remains explicit and must be discharged from
 actual boundary genericity, not inferred from finite history.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

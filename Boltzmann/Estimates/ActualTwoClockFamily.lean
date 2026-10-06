@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
-import Boltzmann.Estimates.ActualMixedTwoBoxTrace
+module
+
+public import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
+public import Boltzmann.Estimates.ActualMixedTwoBoxTrace
 
 /-!
 # Actual special-two steps retain a finite future clock family
@@ -18,6 +20,8 @@ Its own freeReader law gives zero outside the stronger inherited test.
 No future gain, source-AE transfer, event measurability, support law or
 finite continuation is assumed. This is not a word/counting theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814AllCGeneralCutCompactLimit
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.Molecule.Definition814AllCGeneralCutCompactLimit
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # Actual general-cut regularization on the original whole strict domain
@@ -24,6 +26,8 @@ It is not a sharp-domain single-scale limit, a limit exchange, an
 individual mixed-fixed native fiber limit, unrestricted Delta, a physical
 event identification, or all of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportProducer
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportProducer
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
 
 /-!
 # Section 15 tree: the artificial-root branch from GAIN's caps producer
@@ -18,6 +20,8 @@ the constant relations `TransportConstants`, all fixed before `ε`.
 
 Nonclaims: GAIN's caps producer is a premise here, not a result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

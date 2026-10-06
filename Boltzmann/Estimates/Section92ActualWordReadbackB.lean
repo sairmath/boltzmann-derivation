@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The parameter readback graph on the extended co-spine
@@ -16,6 +18,8 @@ the literal parameter readback through the actual deletion transport, and
 is measurable. No `NoThirtyThreeB` is assumed; no integral identity or
 rate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

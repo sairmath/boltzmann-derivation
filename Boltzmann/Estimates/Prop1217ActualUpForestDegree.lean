@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualUpPhaseParents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpPhaseParents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # UP on an actual forest cannot create two C-top fixed ends in one phase
@@ -9,6 +11,8 @@ The complete choice-time descendant paths live in the source forest.
 Their unique incoming bond, together with the creating-cut history,
 bounds actual fixed top ports by one. No phase-parent certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

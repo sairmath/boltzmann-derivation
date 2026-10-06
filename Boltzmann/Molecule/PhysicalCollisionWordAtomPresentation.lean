@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Actual four-port presentations of physical collision-word atoms
@@ -15,6 +17,8 @@ on each side from distinct physical owners. It does not prove bond/end
 arities, line paths, acyclicity, layers, trajectory realization or reduction.
 Repeated physical pairs retain their separate original event identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

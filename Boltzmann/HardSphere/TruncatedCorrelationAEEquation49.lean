@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
-import Boltzmann.HardSphere.ModifiedDynamicsAESemigroup
-import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
-import Boltzmann.HardSphere.Proposition45AppendixAInputs
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
+public import Boltzmann.HardSphere.ModifiedDynamicsAESemigroup
+public import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
+public import Boltzmann.HardSphere.Proposition45AppendixAInputs
 
 /-!
 # Equation (4.9): the initial law transported to the final time
@@ -30,6 +32,8 @@ The support premise is the agreement domain, which is the paper's `D_N` minus
 the contact boundary and the two exceptional sets.  The passage from `D_N`
 support to agreement-domain support is not made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
-import Boltzmann.Estimates.Section92ActualThirtyThreeANodeCost
+module
+
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
+public import Boltzmann.Estimates.Section92ActualThirtyThreeANodeCost
 
 /-!
 # The far `{33A}` pair on sided leaves: the tube bound of the `{3}` leaf (node B5r, H1)
@@ -33,6 +35,8 @@ regular molecule (`Section14SingleAtomLeafFactory.line_ne_of_isRegular_bond_fixe
 actual tally pair its source is the regularity of the two-atom pair terminal
 (`section14_tally_pair_terminal`), read at the `{3}` atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

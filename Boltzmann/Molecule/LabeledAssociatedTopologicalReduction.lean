@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Label-compatible associated topological reduction
@@ -14,6 +16,8 @@ reduction.  Its support predicate is a coordinate-compatible refinement of
 the implemented associated-reduction support; no converse from the bare
 certificate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

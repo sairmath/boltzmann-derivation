@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularJointTopVolumeDomination
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Molecule.Definition73RegularJointTopVolumeDomination
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Ordinary-volume domination after relabeling and clocking actual top phases
@@ -25,6 +27,8 @@ an actual trajectory at an endpoint requires the separate strict-domain
 endpoint reader and is not asserted here. There is no prescribed-flow,
 physical-indicator or printed input-sign identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

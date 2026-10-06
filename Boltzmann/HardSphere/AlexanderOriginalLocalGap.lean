@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKOriginalTrajectory
+module
+
+public import Boltzmann.HardSphere.BFKOriginalTrajectory
 
 /-!
 # Genuine local gaps for arbitrary original trajectories
@@ -10,6 +12,8 @@ scalar has an actual reflected right limit. A uniform strict sign in a
 short right neighborhood contradicts any further contact in that
 neighborhood, since such a contact would reverse the same scalar again.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

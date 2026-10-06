@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualInheritedSupportEntry
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFactor
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInheritedSupportEntry
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFactor
 
 /-!
 # Actual support charges have canonical native OWN pair geometry
@@ -9,6 +11,8 @@ in the native free carrier. The canonical first supported endpoint has
 the prescribed entry intactness; both endpoint forms and physical phases
 are read exactly. Distinctness follows from the same endpoint embedding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

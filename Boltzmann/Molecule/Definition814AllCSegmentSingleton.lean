@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Exact all-C segment reduction and terminal bond orientation
@@ -12,6 +14,8 @@ incidence or a counting-only surrogate. A last scheduled atom has no parent;
 consequently each incident original bond reaches it through its bottom port.
 Original edge, port and atom identities are retained throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

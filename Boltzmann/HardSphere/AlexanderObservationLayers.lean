@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Actual event-time layers for a positive observation band
@@ -11,6 +13,8 @@ window. The construction preserves `tau` and the given positive layer count;
 it neither silently substitutes a single layer nor repairs the zero-layer
 first-band interface. Atomless particle lines can span the whole observation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

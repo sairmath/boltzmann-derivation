@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
 
 /-!
 # Fixed-TOP-dependent parameters for the same sharp O-legal composite gain
@@ -30,6 +32,8 @@ is added. This continuous compact sharp subclass is not an excluded O
 serial case, arbitrary physical Q, unrestricted Delta/profile identity
 or complete Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

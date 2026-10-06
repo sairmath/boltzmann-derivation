@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
-import Boltzmann.Molecule.Cutting.OvAdjacentIn
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+public import Boltzmann.Molecule.Cutting.OvAdjacentIn
 
 /-!
 # Original ports are isolated from deletions in other terminal SELECT parts
@@ -15,6 +17,8 @@ owner need not survive in the smaller state. All comparisons use the same
 original incidence; no native cut model or new execution relation is involved.
 Whole-family run rebasing and the Four bound remain subsequent consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

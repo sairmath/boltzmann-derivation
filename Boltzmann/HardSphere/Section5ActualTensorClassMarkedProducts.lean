@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
-import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.HardSphere.Section5CoherentNormalizedSector
+module
+
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
+public import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.HardSphere.Section5CoherentNormalizedSector
 
 /-!
 # The actual tensor input gives the original regular marked products
@@ -12,6 +14,8 @@ and the actual equation-(5.60) factorization supplies each component
 product. The original full-tail marginal and complete nonroot permutation
 average then read this as the original normalized native sector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeConnections
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeConnections
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # At most two good connections lost in an actual Stage 4 fixed cut
@@ -10,6 +12,8 @@ its degree-three witness, if any, would survive. Two such surviving bonds
 would be connected to each other through the unchanged lower component,
 so they cannot both become non-good. The counting uses actual bond images.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

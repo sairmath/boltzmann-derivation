@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteTops
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteTops
 
 /-!
 # The single-atom leaf of a single-site fixed cut (node B4)
@@ -15,6 +17,8 @@ the site is not a bond (`ULine`, `uBottomEdge`).
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

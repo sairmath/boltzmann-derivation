@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCrossing
-import Boltzmann.Molecule.Section15ActivationEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCrossing
+public import Boltzmann.Molecule.Section15ActivationEndpoints
 
 /-!
 # Source-identified scale cases on the actual Section 15 growth chain
@@ -15,6 +17,8 @@ entry or proves that the chain has at least D entries. The gamma wrapper
 uses the printed rank lower bound, not the size bound. This is only the
 graph-case selection, not the cutting/splitting or good/bad conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

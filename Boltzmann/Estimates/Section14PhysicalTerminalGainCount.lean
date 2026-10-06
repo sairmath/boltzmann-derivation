@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14DistinctGainTerminals
-import Boltzmann.Molecule.Section14CyclicClusterBudget
-import Boltzmann.Estimates.Section14ActualChoiceTwoTree
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Estimates.Section14DistinctGainTerminals
+public import Boltzmann.Molecule.Section14CyclicClusterBudget
+public import Boltzmann.Estimates.Section14ActualChoiceTwoTree
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # The actual selected terminal count pays the original recollision gain
@@ -13,6 +15,8 @@ terminal image. Multiplication of their paper epsilon gains retains the
 original rho; no native recollision count or counting premise replaces it.
 Consumer: the terminal product in (14.28), Proposition 6.1 and Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

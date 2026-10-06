@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeLayerSource
-import Boltzmann.Estimates.Prop1213InitialGainActualSource
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.ActualUnselectedLayerGraph
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeLayerSource
+public import Boltzmann.Estimates.Prop1213InitialGainActualSource
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.ActualUnselectedLayerGraph
 
 /-!
 # The actual upper-only prefix after the recLarge maximum layer
@@ -12,6 +14,8 @@ its zero thin fiber is its entire actual final physical layer. Keep the
 literal completed-list factorization and charge surgeries only to the
 original upper tail. No full-total recSmall or successful thin split is input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

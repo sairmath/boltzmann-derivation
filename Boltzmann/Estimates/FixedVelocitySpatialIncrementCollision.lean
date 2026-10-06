@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
+module
+
+public import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 
 /-!
 # Actual collision increments at all-velocity spatial-essential scope
@@ -31,6 +33,8 @@ infinite increment size, exact four-term factor, Gaussian partner mass,
 positive kernel, and full unnormalized sphere. No time evolution,
 regularity, finite ordinary norm, or all-phase pointwise cap is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

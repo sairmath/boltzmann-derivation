@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
 
 /-!
 # The actual free remainder after a one-boundary fixed cut
@@ -8,6 +10,8 @@ the lower forest, full lower degrees, one-way interface and upper UP guard.
 The upper carrier is not assumed to be a forest. The output and its
 partition are the actual general-cut free complement with literal labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

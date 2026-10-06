@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCycleMono
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCycleMono
 
 /-!
 # MAINUD upper/lower pairs have the original 33A shape
@@ -9,6 +11,8 @@ Every upper/lower pair therefore has a parent with no C-top fixed end:
 for C parents this is the complementary MONO condition, and for O parents
 the condition is vacuous. The original degree-two splitting test gives 33A.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.IntervalClassicalRestriction
-import Boltzmann.Main.TheoremOneClassicalUniqueness
-import Boltzmann.Kinetic.StandingBound
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalRestriction
+public import Boltzmann.Main.TheoremOneClassicalUniqueness
+public import Boltzmann.Kinetic.StandingBound
 
 /-!
 # Local comparison with an actual Gaussian-bounded classical solution
@@ -24,6 +26,8 @@ positions, ordinary-norm transfer, or derivative transfer is asserted.
 No evolved norm, derivative, equality, or new representative is assumed.
 The zero local horizon is included; neither larger solution is remasked.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

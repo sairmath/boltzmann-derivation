@@ -1,6 +1,8 @@
-import Boltzmann.Main.SpatialLipschitzRepresentative
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
-import Mathlib.Topology.Bases
+module
+
+public import Boltzmann.Main.SpatialLipschitzRepresentative
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+public import Mathlib.Topology.Bases
 
 /-!
 # One spatial full-measure event for all admitted characteristic times
@@ -24,6 +26,8 @@ at every time. It does not select a time-joint representative, identify
 original exceptional spatial values, or assert a new pointwise equation
 or ordinary Bol-norm propagation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

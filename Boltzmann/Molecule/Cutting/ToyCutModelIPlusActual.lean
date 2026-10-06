@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
-import Boltzmann.Molecule.Cutting.ToyCutOutputCountTransfer
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
-import Boltzmann.Molecule.Cutting.ToyPlusGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOutputCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+public import Boltzmann.Molecule.Cutting.ToyPlusGain
 
 /-!
 # Proposition 11.14 counts on the actual macro-first output list
@@ -18,6 +20,8 @@ actual outputs; the separate no-empty-end and
 whole-component statements identify each such output with one complete
 component. Definition 9.4 goodness uses its own actual reader proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

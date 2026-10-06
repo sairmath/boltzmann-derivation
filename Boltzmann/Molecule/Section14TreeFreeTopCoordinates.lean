@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeTopFreePort
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Section14TreeTopFreePort
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Equation (14.7): all actual free tops indexed by original tree atoms
@@ -11,6 +13,8 @@ proves bijectivity: no free or empty top coordinate is omitted. The actual
 native complementary phase volume becomes one phase coordinate per atom,
 with coefficient one. No source measure or kernel is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

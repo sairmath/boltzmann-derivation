@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularGraphAggregate
-import Boltzmann.HardSphere.Section5ActualRegularGraphRootCovariance
-import Boltzmann.HardSphere.Definition537PhysicalBaseRelabel
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularGraphAggregate
+public import Boltzmann.HardSphere.Section5ActualRegularGraphRootCovariance
+public import Boltzmann.HardSphere.Definition537PhysicalBaseRelabel
 
 /-!
 # Root covariance of the complete original regular aggregate
@@ -11,6 +13,8 @@ readback removes the choice of its representative, so the complete original
 class sum inherits the proved graph covariance. No individual signed orbit
 term is asserted to be constant and the original error is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

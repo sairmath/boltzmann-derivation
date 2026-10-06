@@ -1,10 +1,14 @@
-import Boltzmann.Molecule.ActualFreeConsumedBranchEquiv
-import Boltzmann.Molecule.ActualFreeConsumedNativeResidual
+module
+
+public import Boltzmann.Molecule.ActualFreeConsumedBranchEquiv
+public import Boltzmann.Molecule.ActualFreeConsumedNativeResidual
 
 /-!
 # Stable original-bond order for the actual free consumed rows
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

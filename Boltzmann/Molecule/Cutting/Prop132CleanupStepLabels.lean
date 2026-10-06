@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ActualRoundGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ActualRoundGeometry
 
 /-!
 # Zero original crossing-label loss at each literal cleanup step
@@ -7,6 +9,8 @@ The existing degree-two trace is replayed on its changing exact UD
 partition. Each individual recorded singleton preserves the original
 M1/M2 intact-label family, not merely the final cleanup endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

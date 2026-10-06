@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition73SerialFirstOutputSecondForward
-import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
-import Boltzmann.Molecule.Definition93SecondForwardNativeProfileIncidence
-import Boltzmann.Molecule.Definition93CrossBottomNativeClockOrder
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceBoundaryPosition
-import Boltzmann.Molecule.Definition93CrossBottomBoundaryClockOrder
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+module
+
+public import Boltzmann.Molecule.Definition73SerialFirstOutputSecondForward
+public import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
+public import Boltzmann.Molecule.Definition93SecondForwardNativeProfileIncidence
+public import Boltzmann.Molecule.Definition93CrossBottomNativeClockOrder
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceBoundaryPosition
+public import Boltzmann.Molecule.Definition93CrossBottomBoundaryClockOrder
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # The complete serial two-contact source in native boundary coordinates
@@ -24,6 +26,8 @@ Equal clocks are discarded only under ordinary real time volume. Tests
 and integrals may be infinite. No molecule, time-domain, support, supplied
 source/profile identity or prescribed-fixed-boundary law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

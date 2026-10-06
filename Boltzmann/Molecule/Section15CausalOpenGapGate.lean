@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15UnlayeredGraphGate
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
+module
+
+public import Boltzmann.HardSphere.Section15UnlayeredGraphGate
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
 
 /-!
 # The literal finite-history cap rule on an open physical flight interval
@@ -21,6 +23,8 @@ uncountable intersection of arbitrary trajectory conditions.
 This is a measurable local condition. It does not assert physical-history
 coverage, endpoint genericity, realization or selected-flow measurability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

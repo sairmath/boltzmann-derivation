@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedOperatorNaturality
-import Boltzmann.Molecule.AssociatedInputQNaturality
+module
+
+public import Boltzmann.Molecule.AssociatedOperatorNaturality
+public import Boltzmann.Molecule.AssociatedInputQNaturality
 
 /-!
 # Actual associated-integral covariance from source-only convergence
@@ -23,6 +25,8 @@ integral applies unsigned transport to |Q|, not abs to the signed result.
 No trajectory existence/uniqueness, weighted (5.88), global quotient
 descent or main-estimate conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

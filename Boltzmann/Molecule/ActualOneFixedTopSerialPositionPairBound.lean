@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
 
 /-!
 # Original C serial-position proximity at an actual fixed top
@@ -30,6 +32,8 @@ law, finite source, L1, fixed-speed, ambient-AE restriction, own-norm,
 other-pair, unrestricted Delta, or full Proposition9.2 premise/claim is
 introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

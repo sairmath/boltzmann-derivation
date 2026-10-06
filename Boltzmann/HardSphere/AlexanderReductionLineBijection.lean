@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderCollisionLineContinuation
-import Boltzmann.HardSphere.AlexanderLineCarrierConnectedness
-import Boltzmann.HardSphere.AlexanderMaximalPieceClosure
-import Boltzmann.HardSphere.AlexanderReductionLineSurjectivity
+module
+
+public import Boltzmann.HardSphere.AlexanderCollisionLineContinuation
+public import Boltzmann.HardSphere.AlexanderLineCarrierConnectedness
+public import Boltzmann.HardSphere.AlexanderMaximalPieceClosure
+public import Boltzmann.HardSphere.AlexanderReductionLineSurjectivity
 
 /-!+# Actual particle lines are in bijection with physical particles
 
@@ -19,6 +21,8 @@ terminal-collision-freedom, line-injectivity or gluing hypothesis is assumed.
 The reduction's dimension, positive diameter, side incidence and exact
 event/segment equivalences remain explicit through the certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

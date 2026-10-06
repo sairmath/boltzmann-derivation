@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
-import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
+public import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
 
 /-!
 # Complete ordered block replacement reconstructs the actual configuration
@@ -11,6 +13,8 @@ empty residual slot. It does not commute operators, assume an input tensor,
 or identify any physical flow or indicator. This is the coordinate bridge
 between ordered arbitrary-input local transport and the ambient fiber sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

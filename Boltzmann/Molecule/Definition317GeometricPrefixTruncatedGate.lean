@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Definition317GeometricPrefixCollisionEmbedding
-import Boltzmann.HardSphere.Section4ComponentCapsEmbedding
-import Boltzmann.Molecule.Section5ActualReductionCollisionGate
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
-import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrefixCollisionEmbedding
+public import Boltzmann.HardSphere.Section4ComponentCapsEmbedding
+public import Boltzmann.Molecule.Section5ActualReductionCollisionGate
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+public import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

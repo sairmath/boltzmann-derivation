@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Actual overlap locality strictly before a closed history endpoint
@@ -22,6 +24,8 @@ carriers are empty without an added positivity assumption. No overlap
 invariance at the terminal time, outgoing-germ identification there,
 closed-occurrence equivalence, oracle or reduction existence is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

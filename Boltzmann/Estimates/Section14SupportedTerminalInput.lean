@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NormalizedTerminalInput
-import Boltzmann.Estimates.Section14ActualThreeEndGaussian
-import Boltzmann.Molecule.Section14NativeTerminalSupport
+module
+
+public import Boltzmann.Estimates.Section14NormalizedTerminalInput
+public import Boltzmann.Estimates.Section14ActualThreeEndGaussian
+public import Boltzmann.Molecule.Section14NativeTerminalSupport
 
 /-!
 # The literal original input supplies the native supported terminal factors
@@ -13,6 +15,8 @@ masked amplitude is precisely the SAME concrete factor consumed in1186/87.
 Consumer: supported terminal integration for14.28/P6.1. No whole singular
 source law or independent copied boundary is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

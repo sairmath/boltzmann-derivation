@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualDeletedLineExceptions
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Estimates.Prop1217ActualDeletedLineExceptions
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Actual O-prefixes are literal edge deletions on the line-collision graph
@@ -17,6 +19,8 @@ This supplies the carrier transport for the actual Proposition 12.9(8)
 argument. No single-line exception count or cycle alternative is assumed
 or concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
-import Boltzmann.HardSphere.Definition514ComponentEdgePortFamilies
-import Mathlib.MeasureTheory.MeasurableSpace.Embedding
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+public import Boltzmann.HardSphere.Definition514ComponentEdgePortFamilies
+public import Mathlib.MeasureTheory.MeasurableSpace.Embedding
 
 /-!
 # Original associated-state coordinates for all Definition-5.14 parts
@@ -23,6 +25,8 @@ formula for singular regular-contact measures, or an associated-operator
 factorization. No dynamics, C-only, contact or presentation hypothesis is
 used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

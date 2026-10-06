@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
 
 /-!
 # Exact primitive exception family on the same actual profile cell
@@ -8,6 +10,8 @@ any dense-layer selection. The source is the immediate parent of the
 actual free output; reflection through an original O-deletion prefix is
 not asserted here. No physical state selects this family or its ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
 
 /-!
 # Exact angular support descends to the original full source
@@ -19,6 +21,8 @@ measurable equality set; it does not restrict ambient-AE identities to
 a singular source. Both atom kinds and all real clocks, including zero,
 are retained. This is not unrestricted Delta or full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

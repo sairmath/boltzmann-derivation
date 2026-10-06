@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
-import Boltzmann.HardSphere.Definition514CoveredMarkedReassembly
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+public import Boltzmann.HardSphere.Definition514CoveredMarkedReassembly
 
 /-!
 # Actual physical-source reassembly for the (5.61) component decomposition
@@ -19,6 +21,8 @@ They do not assert reassembly for the unrestricted first-layer marked
 carrier, whose decoder has a recorded counterexample, or identify that
 carrier with the physical source. They do not prove a weighted sum formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

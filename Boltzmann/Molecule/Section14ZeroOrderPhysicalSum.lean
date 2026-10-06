@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ZeroOrderClass
-import Boltzmann.Molecule.Section14ZeroOrderSourceTerm
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderClass
+public import Boltzmann.Molecule.Section14ZeroOrderSourceTerm
 
 /-!
 # The physical zero-order source sum is exactly one free term
@@ -10,6 +12,8 @@ zero-order representative, so no new integral identity is supplied as an
 assumption. The original quotient has one class, giving multiplicity one
 for the free input in (14.6), including its absolute counterpart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

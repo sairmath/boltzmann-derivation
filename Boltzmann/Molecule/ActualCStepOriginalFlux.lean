@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalCStepAngular
-import Boltzmann.Molecule.ActualNormalCLiveReadback
-import Boltzmann.Molecule.ActualTopCFixedState
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.ActualNormalCStepAngular
+public import Boltzmann.Molecule.ActualNormalCLiveReadback
+public import Boltzmann.Molecule.ActualTopCFixedState
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The actual selected-C step has the original canonical incoming flux
@@ -16,6 +18,8 @@ These are pointwise statements for every supplied free raw state and angle.
 No contact-support, source-AE, free-reader, or ordered-family alignment
 premise is inserted. Genuine presentation swaps preserve the flux.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

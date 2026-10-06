@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
-import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceWindowCoverage
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendPieces
-import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslatePieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceWindowCoverage
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendPieces
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslatePieces
 
 /-!
 # Actual endpoint regularity and window coverage of the separated trajectory
@@ -13,6 +15,8 @@ full global maximal-piece carriers. Consequently every original full-piece
 carrier meets the actual closed window, and every original particle has
 continuous velocity at both endpoints. No piece classification is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

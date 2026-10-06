@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Positive clock-gap levels under the actual single-contact surface law
@@ -12,6 +14,8 @@ unnormalized sphere remain unchanged; no finite velocity or clock tail
 is imposed. This is a single-contact measure statement, not a two-contact
 law or an assertion about every prescribed physical boundary fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

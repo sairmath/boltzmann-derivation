@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588AtomFreeRunBoundary
+module
+
+public import Boltzmann.HardSphere.Equation588AtomFreeRunBoundary
 
 /-!
 # Original atom-free lines and actual empty edges are equivalent
@@ -14,6 +16,8 @@ printed pages 25--26, and the atom-free runs in the merge (5.87)--(5.88),
 pages 57--58. No lifespan coverage, line count, forest, representative,
 or cut/gluing certificate is assumed beyond the displayed actual path law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledPieceEquivalence
-import Boltzmann.Molecule.Definition73EdgeTimeCellGerms
-import Boltzmann.Molecule.Definition73AssembledAssociatedEvents
+module
+
+public import Boltzmann.Molecule.Definition73AssembledPieceEquivalence
+public import Boltzmann.Molecule.Definition73EdgeTimeCellGerms
+public import Boltzmann.Molecule.Definition73AssembledAssociatedEvents
 
 /-!
 # The actual associated topological reduction of regular C-data
@@ -31,6 +33,8 @@ This is an actual associated reduction of this explicitly constructed
 trajectory, not identification with prescribed governing dynamics,
 the physical indicator, the printed minus input weight or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualPartnerEarlierState
-import Boltzmann.Molecule.ActualComplementZeroRowDecoder
-import Boltzmann.Molecule.ActualComplementResidualChart
+module
+
+public import Boltzmann.Molecule.ActualPartnerEarlierState
+public import Boltzmann.Molecule.ActualComplementZeroRowDecoder
+public import Boltzmann.Molecule.ActualComplementResidualChart
 
 /-!
 # Actual complementary-row elimination preserves the earlier native prefix
@@ -23,6 +25,8 @@ that the remaining contact/source composition has been completed. The
 already-consumed branch has no additional residual/profile factor.
 The remaining joint native-contact composition is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

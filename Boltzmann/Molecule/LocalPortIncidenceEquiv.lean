@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalLineSerialComponents
+module
+
+public import Boltzmann.Molecule.OriginalLineSerialComponents
 
 /-!
 # Original line reconstruction from local port incidence data
@@ -10,6 +12,8 @@ then recover the complete line map from the generated serial relation.
 The Proposition 7.2 application must construct these local laws from its
 actual code; they are not an assumed molecule reconstruction theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

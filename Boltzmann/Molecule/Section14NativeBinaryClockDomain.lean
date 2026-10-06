@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14OriginalBinaryClockDomain
-import Boltzmann.Molecule.Section14SignedAngularClocks
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14OriginalBinaryClockDomain
+public import Boltzmann.Molecule.Section14SignedAngularClocks
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 
 /-! # Proposition 14.4: whole actual native original D at the root split -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

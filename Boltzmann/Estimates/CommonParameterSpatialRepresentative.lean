@@ -1,8 +1,10 @@
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Boltzmann.Estimates.LipschitzBallAverage
+module
+
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Boltzmann.Estimates.LipschitzBallAverage
 
 /-!
 # Joint selection preserving every outer parameter slice
@@ -18,6 +20,8 @@ continuity proves joint measurability. Fubini is then applied separately
 at each outer parameter. No outer-parameter slice is discarded, and no
 measurability of arbitrary choice or uncountable AE intersection is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

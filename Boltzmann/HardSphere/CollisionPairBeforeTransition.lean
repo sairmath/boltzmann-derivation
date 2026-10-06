@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedPairTransitionTimes
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.HardSphere.ExtendedPairTransitionTimes
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # An actual colliding pair separated strictly before its positive collision
@@ -22,6 +24,8 @@ local fact: the attained first-time infimum is bounded by an actual earlier
 separation witness. No no-cut-collision assumption, global collision bound,
 subcollection-billiard law or BFK estimate is used or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalWordGate
-import Mathlib.Data.List.Forall2
+module
+
+public import Boltzmann.Molecule.Section15CausalWordGate
+public import Mathlib.Data.List.Forall2
 
 /-!
 # Causal decisions preserve every event while forgetting pair orientation
@@ -17,6 +19,8 @@ neither equality of ordered pairs nor an arbitrary permutation of event
 times is assumed. These are representation lemmas, not word rigidity or
 physical realization statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

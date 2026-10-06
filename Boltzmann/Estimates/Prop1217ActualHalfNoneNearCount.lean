@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
-import Boltzmann.Estimates.Prop1217ActualEffectiveGoodCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
+public import Boltzmann.Estimates.Prop1217ActualEffectiveGoodCount
 
 /-!
 # The original source constructs a counted near-pair tally
@@ -10,6 +12,8 @@ The actual source constructs one complete tally serving this whole finite
 family. Its true elementary-piece capacity proves the good-count bound;
 its Four budget remains the original outside and upper component count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

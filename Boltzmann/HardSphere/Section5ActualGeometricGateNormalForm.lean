@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Exact original mixed-history geometric gate and its excess-contact test
@@ -12,6 +14,8 @@ without actual gate acceptance. No residual is excluded or assumed absent.
 This gives the original gate comparison required for subsequent whole/piece
 compatibility, without strengthening it to all-atom identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

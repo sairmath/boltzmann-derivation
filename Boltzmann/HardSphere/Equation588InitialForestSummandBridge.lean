@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
-import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+public import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Literal initial-forest summands and the equation-(5.88) forward construction
@@ -28,6 +30,8 @@ arbitrary-H0 existence, singleton resolution, arbitrary-source realization,
 source-quotient coherence, reverse coverage, finite enumeration, or
 equation-(5.88) sum/integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

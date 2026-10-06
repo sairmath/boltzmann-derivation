@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
 
 /-!
 # Strict physical pair classes indexed through equation (5.37)
@@ -21,6 +23,8 @@ fibers.  In particular, they do not assume that every admissible tail subset
 is realized, that a realized placement is unique, or that the discarded
 complement series has already collapsed to a partial-flow operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

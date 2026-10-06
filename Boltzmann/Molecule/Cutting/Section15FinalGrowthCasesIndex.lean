@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15GrowthChain
-import Boltzmann.Molecule.Cutting.Section15FinalScaleCases
+module
+
+public import Boltzmann.Molecule.Section15GrowthChain
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleCases
 
 /-!
 # Indexed original bases of the Section 15 closure-growth chain
@@ -10,6 +12,8 @@ ends at A_(L+1). Every intermediate carrier below is the recorded original
 set, not a replacement with equal cardinality or an arbitrary rank sequence.
 These are graph-construction results, not cutting or physical-goodness claims.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

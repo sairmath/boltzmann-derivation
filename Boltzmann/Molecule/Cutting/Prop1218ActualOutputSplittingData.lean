@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
 
 /-!
 # Physical splitting data on actual general-cut outputs
@@ -8,6 +10,8 @@ Signed clocks, layers and component history retain their literal atom/port
 identities. Initial links restrict to genuinely inherited original edges;
 new affected-class copies are not assigned inherited links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

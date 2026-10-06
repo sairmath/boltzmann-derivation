@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure
-import Boltzmann.HardSphere.Remark513Equation534UpperSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure
+public import Boltzmann.HardSphere.Remark513Equation534UpperSummability
 
 /-!
 # Strict paper-root closure of equation (5.39)
@@ -17,6 +19,8 @@ existing conditional equation-(5.33) theorem without changing its equation-
 (5.15), density-invariance, regular-integrability, upper-naturality, or upper-
 integrability inputs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

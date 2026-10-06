@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
-import Boltzmann.Molecule.MixedSelectedAngularCoordinates
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
+public import Boltzmann.Molecule.MixedSelectedAngularCoordinates
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Literal original sites in the actual selected angular coordinate order
@@ -14,6 +16,8 @@ The resulting map is proved injective and exhausts the actual selected atom
 finset. Composing it with the existing actual owner equivalence gives the
 selected terminal index. No kernel, flux, source law or full test is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

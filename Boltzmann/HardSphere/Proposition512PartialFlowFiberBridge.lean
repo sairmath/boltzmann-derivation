@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ClusterExpansion
+module
+
+public import Boltzmann.HardSphere.ClusterExpansion
 
 /-!
 # Extended and partial flow fibers for Proposition 5.12
@@ -15,6 +17,8 @@ These are carrier and series results for an arbitrary certified partial
 dynamics family.  They assert no measure preservation, dynamical
 compatibility with Section 4, or complement-flow `L1` identity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

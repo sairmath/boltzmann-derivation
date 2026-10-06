@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCWeightedExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCWeightedExternalPositionNormGain
 
 /-!
 # Original C external weights with a measurable retained-parameter center
@@ -28,6 +30,8 @@ or ambient-AE restriction to a singular source is assumed. The fiber AE
 step uses the proved EVERY-input kernel readback. No O-case, arbitrary
 Borel trace, physical Delta/profile identity or full P9.2 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

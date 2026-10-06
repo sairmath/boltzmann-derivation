@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
-import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+public import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native inherited-top blocks and actual copied fixed-top parameters
@@ -19,6 +21,8 @@ The allocated original blocks are NOT yet identified with the entire actual
 OUTPUT complementary-top carriers. That terminal/all-C endpoint-completeness
 theorem is separate, as is any comparison of singular source measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

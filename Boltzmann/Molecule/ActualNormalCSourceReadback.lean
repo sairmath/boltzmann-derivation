@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalCLineInjective
-import Boltzmann.Molecule.ActualNormalCSchedule
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+module
+
+public import Boltzmann.Molecule.ActualNormalCLineInjective
+public import Boltzmann.Molecule.ActualNormalCSchedule
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
 
 /-!
 # Complete pre-last source readback for the actual normal-C free complement
@@ -20,6 +22,8 @@ a full source law: the existing every-fiber reconstruction is used first.
 The scalar-one line-volume split and raw-cut/copied-fixed reader are still
 separate downstream steps. This is not the whole C insertion or (9.66).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

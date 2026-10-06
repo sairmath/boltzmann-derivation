@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CanonicalInputTransport
+module
+
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
 
 /-!
 # Proposition 14.2: canonical signed regular pair cancellation
@@ -9,6 +11,8 @@ used on both molecules, so the result matches the representative-natural
 regular expression. Both the overlap sign and the original integer-power
 epsilon factor are retained. Physical IN identification remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

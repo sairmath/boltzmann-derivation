@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
-import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
+public import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
 
 /-!
 # Complete body paper weight under physical presentation changes
@@ -12,6 +14,8 @@ order certificate or support restriction is added to the original weight.
 These are the body-event time objects and literal factors. Canonical docking,
 physical transport, indexing and original O-order are existing shared results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

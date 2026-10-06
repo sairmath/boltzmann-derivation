@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
 
 /-!
 # Block partitions of the actual complete components: carriers and normalization
@@ -21,6 +23,8 @@ connectivity or nonemptiness premise is imposed. The two-block case
 
 These are finite-carrier and scalar statements only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

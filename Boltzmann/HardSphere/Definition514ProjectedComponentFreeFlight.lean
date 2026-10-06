@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ProjectedTrajectory
-import Boltzmann.HardSphere.Definition514NoCrossComponentCollisions
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedTrajectory
+public import Boltzmann.HardSphere.Definition514NoCrossComponentCollisions
 
 /-!
 # Collision participation and free flight on projected components
@@ -15,6 +17,8 @@ The result concerns the actual projections of one supplied global
 certificate.  It does not construct an independently selected local oracle,
 local modified-dynamics certificate, flow equivalence, or Penrose operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

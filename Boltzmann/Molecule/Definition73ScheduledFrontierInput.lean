@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # The actual next input is the latest original-line frontier edge
@@ -20,6 +22,8 @@ actual bottom port of the next scheduled atom. Empty original lines
 remain in the frontier carrier and are handled by the preceding module.
 This is the structural reader bridge, not a measure or kernel assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.Data.List.OfFn
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.Data.List.OfFn
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # The original one-atom source in its two actual bottom coordinates
@@ -25,6 +27,8 @@ integrals, arbitrary dimensions, real epsilon and C/O kind. No assumed
 source identity, contact, support, L1, probability normalization, physical
 indicator, unrestricted Delta or native cut-composition claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

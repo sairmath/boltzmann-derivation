@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutAssociatedTimeCells
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+module
+
+public import Boltzmann.Molecule.LayerCutAssociatedTimeCells
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
 
 /-!
 # Closed-layer motion of the actual cut associated state
@@ -13,6 +15,8 @@ This proves the assembled cut's complete closed-layer history from the
 original strict domain. It includes all occurring lines, both grid endpoints,
 and induced empty lines. No source/cut trajectory agreement is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

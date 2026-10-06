@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517Series
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517Series
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Tail marginalization of equation-(5.17) operator domination
@@ -13,6 +15,8 @@ The result is deliberately generic.  It does not identify either operator
 with a physical molecule realization, commute an operator with an integral,
 or identify the majorant with the unsigned term in equation (5.32).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

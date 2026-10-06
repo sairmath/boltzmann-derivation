@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualNumericFourCleanup
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
+module
+
+public import Boltzmann.Estimates.Prop1215ActualNumericFourCleanup
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
 
 /-!
 # One actual source supplies native Reduction 2 and the numerical Four cost
@@ -11,6 +13,8 @@ order and zero closure are read from that same source, never supplied as
 new output certificates. Original selector, source geometry, regularity,
 noTwo and original constant/reduction inputs remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

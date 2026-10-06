@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
-import Boltzmann.Molecule.Definition814SelectedBondReindex
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
+public import Boltzmann.Molecule.Definition814SelectedBondReindex
 
 /-!
 # Exact selected-atom and child-bond carriers in Proposition 8.14
@@ -10,6 +12,8 @@ cardinality and empty-carrier criterion are derived from the actual bond
 parent reader and the proved endpoint identity. No fictitious child bond
 is assigned to that endpoint. The actual output-copy anchor remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

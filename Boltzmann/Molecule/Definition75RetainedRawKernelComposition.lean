@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition75SmallestAtomStateUpdateBridge
-import Boltzmann.Molecule.Definition73ForwardKernelTransport
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomStateUpdateBridge
+public import Boltzmann.Molecule.Definition73ForwardKernelTransport
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Proposition 7.5: finite retained raw state-kernel transport
@@ -22,6 +24,8 @@ head transition, imposes chronological time windows, or identifies the
 global associated Delta distribution and physical-indicator recursion.
 These conclusions are not the complete Proposition 7.5 identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

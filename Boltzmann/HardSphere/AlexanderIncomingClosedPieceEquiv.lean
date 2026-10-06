@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv
-import Boltzmann.HardSphere.AlexanderMaximalPieceHorizon
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv
+public import Boltzmann.HardSphere.AlexanderMaximalPieceHorizon
 
 /-!
 # Genuine incoming-to-closed physical piece transport across an event gap
@@ -16,6 +18,8 @@ event-gap hypotheses are explicit intermediate trajectory hypotheses, not
 new certificate fields; the prescribed-prefix application derives them
 from the already proved finiteness of its actual collision carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

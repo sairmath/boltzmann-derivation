@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
 
 /-!
 # A literal separating edge between two distinct vertices of a forest
@@ -8,6 +10,8 @@ refinement site. Connectivity supplies a vertex-simple path internally; no
 path or separating-edge certificate is a caller input. Only one literal edge
 identity is erased. Actual O-deletion and fixed-layer transport are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

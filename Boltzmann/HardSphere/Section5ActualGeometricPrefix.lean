@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.Molecule.StrictPrefixOverlapLocality
+module
+
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.Molecule.StrictPrefixOverlapLocality
 
 /-!
 # Genuine geometric prefixes of actual original mixed histories
@@ -16,6 +18,8 @@ This is the forward geometric implication. It does not identify arbitrary
 relative witnesses with the actual prefix and does not prove the converse
 gate, equality of selected flows, or geometric support existence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

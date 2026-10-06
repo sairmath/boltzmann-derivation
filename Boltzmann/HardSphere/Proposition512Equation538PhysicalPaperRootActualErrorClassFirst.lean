@@ -1,6 +1,10 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

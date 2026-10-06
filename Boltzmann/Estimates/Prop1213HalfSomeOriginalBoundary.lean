@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # The present lower choice has its original physical boundary readers
@@ -10,6 +12,8 @@ The present branch has a genuine positive physical predecessor, whose
 line set, avoidance count and vStar are the existing original readers.
 No legacy Definition1212 selector is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

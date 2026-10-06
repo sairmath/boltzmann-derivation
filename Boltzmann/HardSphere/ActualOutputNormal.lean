@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.Normed.Module.Normalize
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # The actual positive-flux output direction
@@ -12,6 +14,8 @@ direction is extended by one fixed normal at zero displacement only to
 obtain a total measurable map. No continuity at zero, singular fiber law,
 or positive transverse mass is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

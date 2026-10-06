@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
+public import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The genuine derivative of an original pair-constraint wall
@@ -23,6 +25,8 @@ or coordinates are discarded.
 No supplied gradient, billiard record, BFK input, selected-constraint
 bound or collision-count conclusion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

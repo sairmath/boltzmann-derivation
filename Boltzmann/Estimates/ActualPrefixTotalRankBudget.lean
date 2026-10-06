@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualPrefixClusterCap
-import Boltzmann.Estimates.ActualCutTotalRankBudget
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
+module
+
+public import Boltzmann.Molecule.ActualPrefixClusterCap
+public import Boltzmann.Estimates.ActualCutTotalRankBudget
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
 
 /-!
 # ORIGINAL queried-layer total rank budget after ANY actual deletion prefix
@@ -21,6 +23,8 @@ No final-rho bound, target forest, component cap, thin-index assignment,
 fullness, source-family or IsExactLayerRefining premise is introduced.
 Global selected-fiber transport and zero/error/root conclusions are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

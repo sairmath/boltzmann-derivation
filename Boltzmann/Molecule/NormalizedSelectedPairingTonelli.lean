@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineNormalization
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineNormalization
 
 /-!
 # Independent parameter integration through the SAME normalized O pairing
@@ -18,6 +20,8 @@ The finite ofReal leaf/kept factors and selected fluxes suffice for scalar
 linearity at arbitrary real epsilon and arbitrary dimension. No positivity,
 source identity, AE, finite-integral or unit-mass premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

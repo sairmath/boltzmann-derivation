@@ -1,7 +1,9 @@
-import Boltzmann.Basic.Measure
-import Boltzmann.HardSphere.Collision
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Basic.Measure
+public import Boltzmann.HardSphere.Collision
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # The collision reflection preserves phase-space volume
@@ -18,6 +20,8 @@ full configuration is a skew product over the identity on positions and is
 again measure preserving.  This is the second building block of Liouville's
 theorem for the hard-sphere flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

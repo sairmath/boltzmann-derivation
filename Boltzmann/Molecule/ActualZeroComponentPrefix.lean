@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualZeroComponentPreservation
-import Boltzmann.Molecule.ActualPrefixClusterRank
+module
+
+public import Boltzmann.Molecule.ActualZeroComponentPreservation
+public import Boltzmann.Molecule.ActualPrefixClusterRank
 
 /-!
 # Zero-component fibers through the same actual refining prefix
@@ -15,6 +17,8 @@ This proves source zero and preservation of the entire original line
 fiber from target zero. It does not yet construct the zero-component
 quotient injection, atom-bearing count or original root-line incidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

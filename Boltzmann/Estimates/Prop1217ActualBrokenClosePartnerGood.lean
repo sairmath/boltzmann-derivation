@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Estimates.Prop1217ActualCloseSegmentsGoodStep
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Estimates.Prop1217ActualCloseSegmentsGoodStep
 
 /-!
 # An already-cut close partner gives actual physical goodness
@@ -8,6 +10,8 @@ Use the actual earlier first cut and regular segment positions. Keep D's
 physical fields and initialLink unchanged; only the SAME tally supplies
 its chronological history. Earlier pieces need no first-cut shape premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

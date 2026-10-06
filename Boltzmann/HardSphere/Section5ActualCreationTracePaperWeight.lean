@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5TracePaperPairSupport
+module
+
+public import Boltzmann.HardSphere.Section5TracePaperPairSupport
 
 /-!
 # Full paper support of the actual chronological creation
@@ -8,6 +10,8 @@ The constructed chronology supplies the literal third factor. Uniqueness on
 the finite original overlap carrier makes the total paper weight equal one
 on one input conull set before ALL actual constructions and time choices.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

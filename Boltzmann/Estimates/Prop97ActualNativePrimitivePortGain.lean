@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWord
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWord
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # Select the actual densest native E layer on the same completed prefix
@@ -17,6 +19,8 @@ The existing completed Choice13 executor supplies both real partial Runs on
 that fiber, with their identical final remainder. The numerical comparison
 keeps the full Gamma, dimension and physical-layer loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

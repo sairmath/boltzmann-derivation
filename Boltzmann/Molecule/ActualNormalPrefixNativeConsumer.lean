@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularPrefix
-import Boltzmann.Molecule.ActualNormalThreeNormalization
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularPrefix
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # A finite actual normal-O prefix outside the existing native remainder
@@ -23,6 +25,8 @@ This is finite normal-O prefix coverage on an actual existing FreeSpine,
 not arbitrary C/mixed-node angular extraction or all of equation (9.66).
 There is no source, matching, normalization, L1 or finite-mass premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

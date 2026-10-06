@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Exact collision occurrences of the actual one-collision trajectory
@@ -23,6 +25,8 @@ This identifies the genuine collision carrier. It does not assert absence
 of geometric overlaps, construct a topological reduction or prescribed
 flow, or establish a physical-indicator or measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

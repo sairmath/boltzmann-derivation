@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
 
 /-!
 # Literal fresh-atom insertion
@@ -7,6 +9,8 @@ The newly enabled source atom is distinguished from every previously
 retained atom. This equivalence records the actual insertion, including
 its values, for the joint physical-event and source-parse induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

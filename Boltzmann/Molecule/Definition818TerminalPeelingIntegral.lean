@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
-import Boltzmann.Molecule.Definition814TerminalFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
+public import Boltzmann.Molecule.Definition814TerminalFixedEndsAreTop
 
 /-!
 # Actual recursive terminal peeling in the printed cut order
@@ -23,6 +25,8 @@ fuel exhausts the atoms, or identify this restricted sequence with arbitrary
 cut selections or all of Proposition 8.18. Empty coordinate carriers, all
 signed real clocks, and zero or infinite integral values remain literal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

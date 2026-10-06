@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
 
 /-!
 # The complementary tops of a single-site fixed cut (node B4)
@@ -16,6 +18,8 @@ pp. 68--72). Cut every atom but one `site` as free.
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

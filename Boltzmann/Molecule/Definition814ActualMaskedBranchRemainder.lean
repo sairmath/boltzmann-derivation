@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
-import Boltzmann.Molecule.Definition814MaskedVectorRemainder
+module
+
+public import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
+public import Boltzmann.Molecule.Definition814MaskedVectorRemainder
 
 /-!
 # The actual original chain mask and its ordinary-profile remainder
@@ -21,6 +23,8 @@ All remainder profiles here are ordinary nonnegative profiles. The
 vector-only measure is not the full contact measure, and neither the
 remaining radial/C singular factors nor Proposition 8.14 are closed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

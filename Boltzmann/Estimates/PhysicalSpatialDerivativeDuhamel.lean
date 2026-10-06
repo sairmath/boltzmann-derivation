@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionSpatialDerivative
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
+module
+
+public import Boltzmann.Estimates.CollisionSpatialDerivative
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
 
 /-!
 # The actual spatial derivative Duhamel identity
@@ -20,6 +22,8 @@ The conclusion stays in the actual continuous-linear-map derivative
 carrier. It makes no unproved identification with a different gradient
 representative and asserts no ordinary gradient-norm summability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

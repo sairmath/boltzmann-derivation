@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
-import Boltzmann.Molecule.Cutting.ToyReverseComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
+public import Boltzmann.Molecule.Cutting.ToyReverseComponents
 
 /-!
 # Original canonical UD geometry under general C/O reversal
@@ -9,6 +11,8 @@ Actual bond identities, undirected components, circuit ranks and degrees
 are preserved. The two C fixed-end conditions exchange as required by
 the original definition of canonical UD.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
 
 /-!
 # Original-domain small-axis gain at the reflected local C clock
@@ -20,6 +22,8 @@ the unchanged coefficient 3+T and real exponent 1-2*upsilon.
 This is a pointwise support implication, not a source/AE identity, an
 integral estimate, an O reversal, or full Proposition9.3/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

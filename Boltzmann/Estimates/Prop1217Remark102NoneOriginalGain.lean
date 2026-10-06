@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217Remark102ActualNearFreeCount
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNumeric
-import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102ActualNearFreeCount
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNumeric
+public import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 
 /-!
 # Original no-lower-layer gain from counted Remark 10.2 good pieces
@@ -13,6 +15,8 @@ hierarchy absorbs its actual Four budget and recovers both rhoThird/C4
 and the full pre-deletion rho/C11 gain. No far count is renamed good;
 every counted piece has the first-cut witnesses from the actual tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

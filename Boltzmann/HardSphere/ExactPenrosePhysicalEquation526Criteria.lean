@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
 
 /-!
 # Exact reconstruction and fiber criteria for physical equation (5.26)
@@ -27,6 +29,8 @@ inverse Penrose gluing, no creation trace for an arbitrary printed pair, and
 no recombination isomorphism from independently presented retained and
 discarded molecules.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

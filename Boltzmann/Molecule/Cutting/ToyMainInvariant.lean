@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMain
-import Boltzmann.Molecule.Cutting.ToyLowest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMain
+public import Boltzmann.Molecule.Cutting.ToyLowest
 
 /-!
 # Carrier invariants of the main toy algorithms
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Definitions 11.4 and 11.13.
 The actual upper focus stays within the surviving upper atoms even while
 lower greedy cuts intervene. This supports exact output-carrier accounting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

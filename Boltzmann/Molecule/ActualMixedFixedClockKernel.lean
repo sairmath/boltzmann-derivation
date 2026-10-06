@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.Definition73OverlapClockKernel
+module
+
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
 
 /-!
 # Native mixed-fixed O kernel as its original signed clock
@@ -9,6 +11,8 @@ It evaluates the independently defined original mixed kernel at the supplied
 fixed tuple; no fixed-volume almost-everywhere identity is restricted to a
 copied parameter. The radial clock measure and its actual mass remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Molecule.ActualOriginalProjectedClockBound
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 
 /-!
 # A common explicit prefactor for the rooted part of Proposition9.8
@@ -24,6 +26,8 @@ place of the projection, forest reduction, multilayer theorem or physical
 Delta identification is introduced. This is the rooted case only.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

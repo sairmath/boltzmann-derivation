@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
-import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+public import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Exact per-cluster bounds for the actual disjoint union
@@ -16,6 +18,8 @@ theorem assumes only the two input bounds and the existing union's bounds
 compatibility and label disjointness; its restriction isomorphisms are
 constructed, not supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

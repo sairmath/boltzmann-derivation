@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
-import Boltzmann.Estimates.Section6InitialGainPackedRecovery
-import Boltzmann.Molecule.Section15ExactTruncationRawBounds
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
+public import Boltzmann.Estimates.Section6InitialGainPackedRecovery
+public import Boltzmann.Molecule.Section15ExactTruncationRawBounds
 
 /-!
 # Section 15 count, step S1: the complete physical code without top clause B
@@ -28,6 +30,8 @@ reused unchanged.
 Nonclaims: no count is proved here, nothing about Proposition 6.3 or
 equation (3.20) is asserted, and FRONT's positive-layer carrier is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

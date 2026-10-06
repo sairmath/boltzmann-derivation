@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalReversePrefix
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalReversePrefix
 
 /-!
 # Particlewise free motion of the actual outgoing-corrected reverse prefix
@@ -18,6 +20,8 @@ collide simultaneously. The constant raw extension at and after T is
 NOT asserted original; a separately constructed physical splice is still
 required at the finite terminal seam.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

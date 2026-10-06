@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
-import Boltzmann.Molecule.Section14SignedAngularClocks
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+public import Boltzmann.Molecule.Section14SignedAngularClocks
 
 /-! # Equation (14.18): the existing original signed source before integration -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

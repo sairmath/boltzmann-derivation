@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTerminalResidualImage
-import Boltzmann.Molecule.ActualMaskCausalReadback
-import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualImage
+public import Boltzmann.Molecule.ActualMaskCausalReadback
+public import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Actual complete-tree scheduled residual rows
@@ -17,6 +19,8 @@ radial factor. C1956 supplies the original O provenance. This is the direct
 tree application of the verified original-union row argument, not a new
 unmasked local transport theory, global Delta law or profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

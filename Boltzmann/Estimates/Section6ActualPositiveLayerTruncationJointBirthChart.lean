@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # The actual appended truncation source's birth configuration chart
@@ -12,6 +14,8 @@ output chart's last assembly map. Only the input chart shears the new terminal
 coordinates backwards by their original birth time i * tau. No physical
 support, fiber identity, density, or target integral is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

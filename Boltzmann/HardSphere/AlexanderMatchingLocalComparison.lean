@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingEndcaps
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingEndcaps
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalUniqueness
 
 /-!
 # Matching-window realization and comparison with literal local originals
@@ -20,6 +22,8 @@ global extension, separately assumed realization, or global-flow
 uniqueness premise. No joint continuity of a family of source flows is
 asserted by this comparison module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

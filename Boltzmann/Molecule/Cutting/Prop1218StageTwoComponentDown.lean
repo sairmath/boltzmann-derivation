@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionPhase
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionPhase
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
 
 /-!
 # Whole-state DOWN confined to one actual lower component
@@ -19,6 +21,8 @@ This is not an identification with the old ambient-ancestor `DownStep`, nor
 an endpoint-exact detached-incidence transport. No tree gain or vanishing
 pair count is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

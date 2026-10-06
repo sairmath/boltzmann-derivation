@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualForestSubquadraticProduct
+module
+
+public import Boltzmann.Estimates.ActualForestSubquadraticProduct
 
 /-!
 # Original forest 4/3 bound without charging isolated empty ends
@@ -12,6 +14,8 @@ assembly without charging synthetic empty copies once per layer. Empty
 edges are not removed from the molecule or assigned new physical values.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

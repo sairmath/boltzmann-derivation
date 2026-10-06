@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftParentIncidence
+module
+
+public import Boltzmann.Molecule.Section14GraftParentIncidence
 
 /-! # Proposition 14.4: every actual graft atom descends from the new root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

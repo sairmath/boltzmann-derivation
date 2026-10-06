@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderLinearBadSet
-import Boltzmann.HardSphere.AlexanderGrazingBadSet
+module
+
+public import Boltzmann.HardSphere.AlexanderLinearBadSet
+public import Boltzmann.HardSphere.AlexanderGrazingBadSet
 
 /-!
 # A unique first inward event outside a proved null set
@@ -16,6 +18,8 @@ Initial overlap is permitted.  This module selects a potential inward
 event; it does not construct an entire history-dependent modified
 trajectory or assert that a governing property enables that event.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

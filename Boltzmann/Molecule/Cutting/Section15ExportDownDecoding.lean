@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.Section15ExportWeakCellSeparation
-import Boltzmann.Molecule.Cutting.CutComponent
-import Boltzmann.Molecule.Cutting.Prop122Three
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.Section15ExportWeakCellSeparation
+public import Boltzmann.Molecule.Cutting.CutComponent
+public import Boltzmann.Molecule.Cutting.Prop122Three
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Section 15 DOWN exports: decoding read outputs into the original source
@@ -40,6 +42,8 @@ full form to the actual read outputs of the MAINTR core.
 Nonclaims: no output is constructed here, and nothing about a word, a leaf or
 Proposition 15.1 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

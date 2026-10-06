@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BlueprintClassIntegralRateContract
-import Boltzmann.Estimates.BlueprintNativeLayerRecursion
-import Boltzmann.Main.TheoremOneClassicalStatement
+module
+
+public import Boltzmann.Estimates.BlueprintClassIntegralRateContract
+public import Boltzmann.Estimates.BlueprintNativeLayerRecursion
+public import Boltzmann.Main.TheoremOneClassicalStatement
 
 /-!
 # I1's uniform producer contract with the pinned earlier I3 prefix
@@ -16,6 +18,8 @@ corrected Proposition 9.7 and the FRONT/NATIVE PLUS source and cutting bridges.
 Its same-source fixed-payment analysis input remains open. The numerical
 `tauMax` pays the rate while all physical clocks retain `parameters.tau`. No constructor of this contract is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

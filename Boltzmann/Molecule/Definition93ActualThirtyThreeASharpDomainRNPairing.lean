@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeAWeightedMarginalAC
-import Boltzmann.Molecule.Definition73SignedWeightedMarginalRNPairing
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.Analysis.Normed.Group.Bounded
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeAWeightedMarginalAC
+public import Boltzmann.Molecule.Definition73SignedWeightedMarginalRNPairing
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.Analysis.Normed.Group.Bounded
 
 /-!
 # Actual signed sharp-domain source equals its normalized native RN pairing
@@ -22,6 +24,8 @@ The output is the same native ALL-fixed signed RN expression bounded in
 the earlier actual-source gain. This is a distributional test identity,
 not an every-fixed-parameter physical fiber or unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
+module
+
+public import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
 
 /-!
 # Original regular integrals for independent labels and factors
@@ -10,6 +12,8 @@ Infinite lower values are permitted; real equality derives the second L1 first.
 Locked source: arXiv:2408.07818v3. See docs/INITIAL_FACTOR_CHOICE_C537.md
 for the exact premises, source mapping, frozen inventory and verification record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

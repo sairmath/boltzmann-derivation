@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonCrossing
-import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonCrossing
+public import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
 
 /-!
 # Exact crossing times on the original even-polygon labels
@@ -12,6 +14,8 @@ formula without a separately assumed pole or velocity-distinctness premise.
 No principal-angle reduction, event ordering, or physical trajectory is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

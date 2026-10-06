@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildKernels
-import Boltzmann.Molecule.ActualNewChildFamilySigned
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernels
+public import Boltzmann.Molecule.ActualNewChildFamilySigned
 
 /-!
 # Actual fixed-child kernels: signed and L1 native-root transport
@@ -10,6 +12,8 @@ the independently defined free/fixed laws give arbitrary signed and lower
 integral transport and genuine Integrable equivalences. The full fixed
 fiber is not assumed Markov. Joint original-profile L1 is a later consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

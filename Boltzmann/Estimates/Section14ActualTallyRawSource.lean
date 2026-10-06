@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+module
+
+public import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
 
 /-!
 # SAME original raw source through the complete actual tally
@@ -11,6 +13,8 @@ constructed before any test. Empty leaves and complete signed clocks
 remain; this is not an independent terminal fixed-boundary source law.
 Consumer: the complete physical tally source needed by14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

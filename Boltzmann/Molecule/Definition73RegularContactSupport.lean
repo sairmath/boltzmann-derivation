@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Definition 7.3: exact support of one actual regular-contact step
@@ -24,6 +26,8 @@ No global Delta identification, chronological window, Markov normalization,
 physical grazing-null assertion, overlap strictness for arbitrary actual
 trajectories, or physical-indicator recursion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

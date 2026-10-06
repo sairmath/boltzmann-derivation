@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Mathlib.MeasureTheory.Group.Prod
 
 /-!
 # Native volume of two strongly close phase points
@@ -18,6 +20,8 @@ paper's epsilon exponent without asserting a two-atom source identity,
 time-gap restriction, fixed-end normalization, or the complete {44} gain.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

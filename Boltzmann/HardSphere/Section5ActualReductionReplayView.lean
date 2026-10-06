@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
-import Boltzmann.Molecule.Section5AssociatedReductionPrefixReplay
+module
+
+public import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
+public import Boltzmann.Molecule.Section5AssociatedReductionPrefixReplay
 
 /-!
 # Constructed history views agree with every actual C-reduction prefix
@@ -14,6 +16,8 @@ trajectories and layer widths differ. Chart agreement remains explicit.
 The converse relative geometric classification and Footnote-6 carrier
 construction are not asserted by this forward identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

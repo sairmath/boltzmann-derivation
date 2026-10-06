@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Actual 3COMPUP outputs through the existing main cut executor
@@ -16,6 +18,8 @@ with elementary, four, and thirty-three shapes equivalent at each position.
 The whole run is not treated as a UP run or a ToyMainRun. This transport
 does not assume elementary outputs or assert the Model II numerical gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

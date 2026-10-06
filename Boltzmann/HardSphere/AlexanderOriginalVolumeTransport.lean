@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOriginalGlobalJacobian
-import Boltzmann.HardSphere.AlexanderOriginalConullImage
-import Boltzmann.HardSphere.AlexanderOriginalFlowInjectivity
-import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalGlobalJacobian
+public import Boltzmann.HardSphere.AlexanderOriginalConullImage
+public import Boltzmann.HardSphere.AlexanderOriginalFlowInjectivity
+public import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
 
 /-!
 # Volume transport of the actual original forward map
@@ -17,6 +19,8 @@ exact preservation of nonoverlap-restricted volume. It is not Borel
 measurability of an arbitrary null-modified representative, nor yet an
 invariant-domain all-real-time group construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ConcreteHistoryOracleFirstBandObstruction
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.ConcreteHistoryOracleFirstBandObstruction
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # First-layer readback at the existing physical source interface
@@ -11,6 +13,8 @@ This module now records the actual corrected first-layer readback at those
 interfaces. It does not construct global semantic soundness or claim a
 Section-15 physical error estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

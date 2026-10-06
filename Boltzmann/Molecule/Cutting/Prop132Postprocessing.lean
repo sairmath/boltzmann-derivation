@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperLoop
-import Boltzmann.Molecule.Cutting.Prop132LowerDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperLoop
+public import Boltzmann.Molecule.Cutting.Prop132LowerDown
 
 /-!
 # Complete original 2CONNUP after its crowded preprocessing
@@ -9,6 +11,8 @@ actual remaining whole state lies inside the original lower layer, so the
 original connecting-bond condition supplies a zero-Four DOWN completion.
 The same final tally retains the whole upper prefix and all its 33A gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Main.SpatialLipschitzRepresentative
-import Boltzmann.Main.TheoremOneMassNormalization
-import Boltzmann.Estimates.MeasurableSpatialRepresentative
-import Boltzmann.Estimates.ClippedMaxwellianRepresentative
+module
+
+public import Boltzmann.Main.SpatialLipschitzRepresentative
+public import Boltzmann.Main.TheoremOneMassNormalization
+public import Boltzmann.Estimates.MeasurableSpatialRepresentative
+public import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 
 /-!
 # An actual-source fixed-time spatially Lipschitz density representative
@@ -27,6 +29,8 @@ endpoints and T = 0. It asserts phase almost-everywhere equality, not equality
 of the original exceptional point values, time-joint selection, satisfaction
 of a new classical equation, ordinary Bol-norm equality, or complete (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

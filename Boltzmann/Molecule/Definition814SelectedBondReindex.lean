@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
-import Boltzmann.Molecule.Definition814SelectedAnchorMeasure
-import Mathlib.Data.List.FinRange
+module
+
+public import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
+public import Boltzmann.Molecule.Definition814SelectedAnchorMeasure
+public import Mathlib.Data.List.FinRange
 
 /-!
 # Exact selected-first permutation of original segment bonds
@@ -11,6 +13,8 @@ original bond subtype, without duplicates. This makes the selected-first
 measure representation explicit; it does not identify a selected atom with
 a child bond when that bond does not exist.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15RootPaddingActualReduction
-import Boltzmann.HardSphere.CanonicalCollisionWordAssembledIdentity
+module
+
+public import Boltzmann.HardSphere.Section15RootPaddingActualReduction
+public import Boltzmann.HardSphere.CanonicalCollisionWordAssembledIdentity
 
 /-!
 # The padded assembly starts at the same original particle phases
@@ -11,6 +13,8 @@ The constructed assembly therefore starts at the literal restriction of
 the SAME ambient initial configuration, including the missing roots.
 No chosen-flow equality or physical indicator is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

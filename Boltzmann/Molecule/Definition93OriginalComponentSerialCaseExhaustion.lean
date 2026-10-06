@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Exhaustive intrinsic serial cases of an original complete {33B} component
@@ -18,6 +20,8 @@ or supplied unique bond is used. All atoms, ports, sides and edge forms
 belong to the SAME complete canonical component. This is only a finite
 intrinsic geometric case split, not a source or physical-output assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

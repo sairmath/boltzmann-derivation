@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CreationTraceRerooting
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
+module
+
+public import Boltzmann.HardSphere.Section5CreationTraceRerooting
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
 
 /-!
 # Original component and overlap events under fixed rerooting
@@ -10,6 +12,8 @@ incidence, physical labels, actual subset trajectories and every event clock.
 The witness maps below keep those fields verbatim, including original pieces.
 Consequently the original Penrose interaction and AL factors are unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

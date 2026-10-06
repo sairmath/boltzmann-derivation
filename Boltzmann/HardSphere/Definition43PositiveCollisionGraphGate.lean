@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
-import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+public import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # Definition 4.3's positive-view gate on the actual physical event graph
@@ -23,6 +25,8 @@ bound and retains `(Gamma : Int) - 1`. No zero-layer comparison, history
 extension independence, oracle soundness, candidate existence, or T-flow
 measurability is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

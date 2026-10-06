@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualEventTransfersB
-import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventTransfersB
+public import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
 
 /-!
 # Isolated good `{4}`, good `{44}` and bad `{4}` node transfers
@@ -73,6 +75,8 @@ The isolated event transfer `actual_prefix_isolated_event_transferB` of
 No goodness classification of the actual node, no whole (9.78) rate, no
 (9.54) absorption, no Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15ExportCapsLowerNoWeak
-import Boltzmann.Estimates.Prop97NoOBornExport
+module
+
+public import Boltzmann.Estimates.Section15ExportCapsLowerNoWeak
+public import Boltzmann.Estimates.Prop97NoOBornExport
 
 /-!
 # Section 15 exports: the Chapter 15 caps Outputs splice no empty end
@@ -32,6 +34,8 @@ the Chapter 15 caps producer:
 Nonclaims: there is no new producer. Nothing is asserted about the relayering
 from the carrier `M°^{+j}` to `M°`, the Section 9.2 rate or Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

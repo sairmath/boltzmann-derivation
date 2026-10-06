@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.WeightedResidualEventComposition
+module
+
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.WeightedResidualEventComposition
 
 /-!
 # Reverse finite transport on exact tail-residual events
@@ -17,6 +19,8 @@ are derived from full-map injectivity and the standard Borel hypotheses.
 This is the finite composition consumer, not a proof of the local actual
 source substitutions or a global paper endpoint without those step laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

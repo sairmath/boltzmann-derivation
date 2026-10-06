@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Exact component updates in a collision history
@@ -14,6 +16,8 @@ component-size bound, or circuit-rank identity is a structure field. The
 particle-count reading is the one in Proposition 4.5(5); no equality with the
 different literal atom-count reading of equation (4.2) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

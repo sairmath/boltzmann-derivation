@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The native perpendicular affine Jacobian for the two original clocks
@@ -21,6 +23,8 @@ the same joint test are retained. No contact-source, sphere-height,
 singular-fiber, or coarea identity is asserted. An actual unit normal
 handles every natural dimension, including a zero-dimensional complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

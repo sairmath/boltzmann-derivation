@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
-import Boltzmann.HardSphere.Section5InitialForestRelabeling
-import Boltzmann.HardSphere.Equation571InitialForestNaturality
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
+public import Boltzmann.HardSphere.Section5InitialForestRelabeling
+public import Boltzmann.HardSphere.Equation571InitialForestNaturality
 
 /-!
 # Actual physical-line maps for recursive source-choice transport
@@ -10,6 +12,8 @@ original class/subset equivalence. Extend its full physical-label map to
 an ambient permutation so that both initial links and incoming roots can
 be transported by the same map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSingletonBadGeometry
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSingletonBadGeometry
 
 /-!
 # The original whole-pair port restoration
@@ -10,6 +12,8 @@ turns its fixed ends into free ends and gives two degree-four atoms. The
 same statement applies to each serial partner of an O fixed port; no
 regular-after-fixing target is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

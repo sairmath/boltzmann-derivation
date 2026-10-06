@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
-import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeCounts
 
 /-!
 # The positive finite primitive flag gives actual native gain
@@ -12,6 +14,8 @@ and its independent good/bad component counts. Source fullness, native
 connectedness and NoTwo remain explicit qualifications; the other finite
 profile branch and the unrestricted proposition are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

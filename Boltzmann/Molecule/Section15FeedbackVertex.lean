@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15FeedbackVertexForest
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
+module
+
+public import Boltzmann.Molecule.Section15FeedbackVertexForest
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
 
 /-!
 # Section 15: construction of the feedback-vertex seed
@@ -12,6 +14,8 @@ at most the original Definition-3.13 recollision number. Every surviving
 bond embeds in the constructed forest, so removing `Y₀` really leaves an
 acyclic induced multigraph. No forest or feedback-set certificate is input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

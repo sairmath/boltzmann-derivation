@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSource
-import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSource
+public import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
 
 /-!
 # The complete corrected prefix at a fixed original error terminal
@@ -13,6 +15,8 @@ zero-layer support before corrected source faithfulness is applied.
 The original error terminal is fixed throughout; no outer class or orbit
 coordinate is identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

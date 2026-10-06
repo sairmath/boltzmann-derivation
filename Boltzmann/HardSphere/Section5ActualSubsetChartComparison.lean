@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualMoleculeChartComparison
+module
+
+public import Boltzmann.HardSphere.Section5ActualMoleculeChartComparison
 
 /-!
 # Actual subset and no-cross conditions across exact physical charts
@@ -8,6 +10,8 @@ The original union collision condition then transports with both component
 coordinate maps. All frozen ambient inputs follow the selected-input AE
 quantifier, and the complete closed observation interval is retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
+module
+
+public import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
 
 /-!
 # Differences of genuine physical gain and frequency derivatives
@@ -24,6 +26,8 @@ facts are inferred from a signed gain-minus-loss aggregate, no mixed L1
 or desired stability estimate is assumed, and no derivative continuity,
 velocity regularity, evolution, or ordinary Bol norm is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

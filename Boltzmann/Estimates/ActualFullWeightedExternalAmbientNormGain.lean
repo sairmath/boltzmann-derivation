@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
-import Boltzmann.Estimates.ActualFullWeightedExternalPositionLogGain
+module
+
+public import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
+public import Boltzmann.Estimates.ActualFullWeightedExternalPositionLogGain
 
 /-!
 # Full original weighted external-position gain with its own sharp norm
@@ -18,6 +20,8 @@ The weight is one on the closed near event and epsilon^upsilon outside;
 no equality of the printed overlapping boundary values is asserted.
 This does not extend arbitrary ambient-AE classes to singular sources.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

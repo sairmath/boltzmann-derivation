@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeCoefficient
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeCoefficient
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # Window-general native cross-bottom profile gain
@@ -28,6 +30,8 @@ absorption, so infinite ENNReal tests and constants are retained. Native
 perpendicular sphere measure includes the genuine dimension-two S0.
 Only the ordinary real time-volume diagonal is removed by AE congruence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

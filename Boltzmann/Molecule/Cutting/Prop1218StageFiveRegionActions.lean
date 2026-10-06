@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseActions
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseActions
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
 
 /-!
 # Actions on the same complete upper region trace
@@ -9,6 +11,8 @@ replay theorem. Combining its literal actions with the actual phase actions
 propagates global no-C-top and supplies the original region action list.
 No execution choices, degree bounds or counts are supplied as outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

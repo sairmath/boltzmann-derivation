@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532PhysicalConfigurationEquiv
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalConfigurationEquiv
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Equation (5.15) after changing normalized line charts
@@ -15,6 +17,8 @@ chart-induced configuration equivalence without any raw-index compatibility
 assumption.  The proof is a commuting-square calculation; it does not assert
 that the chart-induced equivalence equals the internal one.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

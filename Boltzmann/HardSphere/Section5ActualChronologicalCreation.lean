@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MixedWordCreationTrace
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordCreationTrace
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 
 /-!
 # Actual chronological creation from component and overlap support
@@ -9,6 +11,8 @@ set. The complete mixed history, regular state, original clock domain and
 original creation trace are constructed together. Neither a creation trace
 nor an alignment of particles, phases or edge pairs is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

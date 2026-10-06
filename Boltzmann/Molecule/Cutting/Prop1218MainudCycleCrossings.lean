@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudRepairTraceCrossings
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudRepairTraceCrossings
 
 /-!
 # Crossing charge of the same actual MAINUD local cycle
@@ -10,6 +12,8 @@ branch retains the original exceptional anchor charge. The remainder is
 the same recorded lower repair trace. This does not remove the exceptional
 factor two or assert the original global five/one estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

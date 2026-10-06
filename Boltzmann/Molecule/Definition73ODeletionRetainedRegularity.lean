@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
-import Boltzmann.Molecule.Definition75RetainedAtomPresentation
+module
+
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
+public import Boltzmann.Molecule.Definition75RetainedAtomPresentation
 
 /-!
 # Actual O-deletion transports every retained regular-contact condition
@@ -25,6 +27,8 @@ real times and C/O kinds are retained at their actual surviving atoms.
 No trajectory, prescribed dynamics, singular-measure or Proposition 7.5
 identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

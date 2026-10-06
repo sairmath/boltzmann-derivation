@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
-import Boltzmann.Estimates.Section14OriginalInputFullBol
+module
+
+public import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
+public import Boltzmann.Estimates.Section14OriginalInputFullBol
 
 /-!
 # Proposition 14.3: the paper's logarithmic spatial factor
@@ -9,6 +11,8 @@ on L is absorbed at a stated small-epsilon threshold. The remaining
 exponential-in-atom-count factor is 2^d per atom, independent of L.
 Only the original layer interval and time budget enter the displacement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

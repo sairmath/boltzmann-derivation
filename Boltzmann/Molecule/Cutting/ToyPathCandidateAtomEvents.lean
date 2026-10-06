@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventTimes
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventTimes
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Original associated atom-event correspondence of the native path candidate
@@ -12,6 +14,8 @@ embedding is the unique empty-domain map. Layer windows and original parent
 time order follow from the displayed native event formulas; they are not
 assumed. No segment/port reduction or source-density support is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

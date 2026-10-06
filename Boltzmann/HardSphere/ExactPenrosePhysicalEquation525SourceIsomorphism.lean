@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Physical source-presentation isomorphisms for equation (5.25)
@@ -39,6 +41,8 @@ or symmetry argument.  The strict quotient below maps surjectively to the
 already defined strict quotient of created targets.  No injectivity,
 bijection, or identification with the Definition-3.3 quotient is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
+module
+
+public import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
 
 /-!
 # Naturality of the actual original mixed unsigned operator
@@ -13,6 +15,8 @@ so no global selected-flow measure preservation is used. The comparison
 retains one output conull set before all real densities; absolute fiber
 summability comes from actual physical finite predecessors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

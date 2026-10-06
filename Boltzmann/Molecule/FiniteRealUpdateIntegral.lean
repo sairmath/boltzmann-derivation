@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Real finite independent coordinate updates with the complete continuation
@@ -18,6 +20,8 @@ does not assert joint integrability. Continuation measurability is separately
 proved from measurable Q and sigma-finite coordinate measures, including the
 total Bochner integral's nonintegrable case. Empty lists retain Q itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

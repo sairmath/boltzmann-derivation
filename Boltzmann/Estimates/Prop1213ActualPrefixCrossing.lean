@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualComponentSource
+module
+
+public import Boltzmann.Estimates.Prop1213ActualComponentSource
 
 /-!
 # Literal physical crossing readers through an actual O-deletion prefix
@@ -8,6 +10,8 @@ crossing, including empty lines. Therefore crossing and root counts are
 unchanged. These are lifespan statements, not claims that complete
 components cannot split or that target Clause (1b) is automatic.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

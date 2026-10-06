@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteSplit
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteSplit
 
 /-!
 # States through an O-site cut (node B4)
@@ -21,6 +23,8 @@ peel (`OSitePeel`): every atom but the O-atom `site` is free.
 
 No measure identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Mathlib.Topology.Instances.NNReal.Lemmas
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Mathlib.Topology.Instances.NNReal.Lemmas
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Continuous continuation of the separation inequality
@@ -11,6 +13,8 @@ in the separation argument; the actual collision dynamics must supply its
 explicit boundary hypothesis. No differentiability or local finiteness of
 contact times is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

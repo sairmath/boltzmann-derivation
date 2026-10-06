@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalClassSections
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalClassSections
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # Original class transport between actual incoming root carriers
@@ -12,6 +14,8 @@ through the EXISTING Definition-3.3 quotient. This is the root-carrier step
 needed by recursive change of representative section, not the entire
 recursive reindexing or its weight law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

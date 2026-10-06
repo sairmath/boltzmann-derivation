@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
 
 /-!
 # A complete actual Stage 4 unique-boundary fixed-cut step
@@ -11,6 +13,8 @@ The same output retains UD structure, lower properness, regularity and the
 no-two condition, has fewer atoms, and carries the derived GoodUD loss and
 full-component potential needed for the next actual step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

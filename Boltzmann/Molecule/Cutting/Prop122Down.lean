@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.MonoDown
-import Boltzmann.Molecule.Cutting.Prop123
+module
+
+public import Boltzmann.Molecule.Cutting.MonoDown
+public import Boltzmann.Molecule.Cutting.Prop123
 
 /-!
 # Proposition 12.2(2) and 12.2(3) for the dual algorithm DOWN
@@ -70,6 +72,8 @@ and the tree counts `card_le_bondCount_add_one` and
 `bondCount_add_one_eq_card_iff_isTree`.  Only the order-sensitive steps are
 redone here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

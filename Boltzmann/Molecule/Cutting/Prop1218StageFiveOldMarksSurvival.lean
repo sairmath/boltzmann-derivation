@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveBoundaryMarked
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveBoundaryMarked
 
 /-!
 # Exact old and new marks after the same upper component suffix
@@ -10,6 +12,8 @@ boundary mark. The first kind survives by exterior preservation; the second
 kind has at least two marks and survives the actual component suffix.
 The final marked set is precisely these old marks and the retained boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

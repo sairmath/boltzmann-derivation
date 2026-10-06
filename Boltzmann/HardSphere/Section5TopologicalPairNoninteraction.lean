@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPairUnionHistory
-import Boltzmann.HardSphere.Section5TopologicalCrossContactEdges
+module
+
+public import Boltzmann.HardSphere.Section5ActualPairUnionHistory
+public import Boltzmann.HardSphere.Section5TopologicalCrossContactEdges
 
 /-!
 # The actual equivalence (5.9) and finite product (5.5)
@@ -11,6 +13,8 @@ AE contact-time uniqueness excludes the alternative disabled contact.
 Conversely, no actual cross collision makes every original edge contact
 disabled. No total realization or equivalence premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # One initial gain in the same whole geometric Q integral
@@ -10,6 +12,8 @@ whole-product comparison applies to this input directly. Linearity of the
 same whole fiber sum and positive integral extracts that gain exactly once.
 No geometric integrability, new dynamics or product bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

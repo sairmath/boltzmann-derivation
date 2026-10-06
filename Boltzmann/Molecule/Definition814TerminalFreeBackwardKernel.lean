@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
 
 /-!
 # The actual terminal free output's complete backward law
@@ -19,6 +21,8 @@ This is not yet commutation with the actual raw cut-output map, nor native
 free/fixed singular composition. In particular the discarded original
 spectators are not reconstructed by this free restriction alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

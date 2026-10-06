@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814FixedTopPinnedEndpoint
+module
+
+public import Boltzmann.Molecule.Definition814FixedTopPinnedEndpoint
 
 /-!
 # One actual top anchor as the outer native-volume coordinate
@@ -21,6 +23,8 @@ not assert compatibility with mixed original fixed-bottom inputs, the
 unrestricted Delta product, or global Proposition 8.14. Only the copy fiber
 is Markov: the actual reverse contact zero fibers are not normalized away.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

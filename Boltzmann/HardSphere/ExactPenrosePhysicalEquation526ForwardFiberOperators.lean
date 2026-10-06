@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardOperatorSums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardOperatorSums
 
 /-!
 # Unconditional fiber operators for physical equation (5.26)
@@ -15,6 +17,8 @@ exactly the series of these fiber operators.  No independently specified
 printed-pair operator, forward injectivity, off-range hypothesis, or broad
 pair coverage is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

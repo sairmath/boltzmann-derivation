@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualProposition98RealScale
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualProposition98RealScale
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # Pointwise supported selected-flux Gaussian with the original P9.8 constant
@@ -16,6 +18,8 @@ word. It transfers no weighted-source AE claim to another measure, and
 does not assume a source identity, support law, density positivity or
 finite mass. It does not reorder kept kernels or identify remainder R.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

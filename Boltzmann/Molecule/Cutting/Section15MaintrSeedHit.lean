@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
-import Boltzmann.Molecule.Cutting.ToyThreeCompRun
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRun
 
 /-!
 # MAINTR preprocessing and the genuine loss of an original base atom
@@ -14,6 +16,8 @@ containing Z therefore removes an original base atom in either case.
 This supplies a geometric progress fact for the literal central core; it
 does not postulate the final degree invariant or claim Proposition 15.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

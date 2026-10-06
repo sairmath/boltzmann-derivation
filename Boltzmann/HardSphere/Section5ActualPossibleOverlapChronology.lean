@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalContactIdentity
-import Boltzmann.HardSphere.Section5ComponentProductContactRegularity
-import Boltzmann.HardSphere.Section5ActualAEContactGeometry
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalContactIdentity
+public import Boltzmann.HardSphere.Section5ComponentProductContactRegularity
+public import Boltzmann.HardSphere.Section5ActualAEContactGeometry
 
 /-!
 # Genuine chronological uniqueness of original possible-overlap contacts
@@ -11,6 +13,8 @@ Definition-5.3 contact to that history. The proved time/pair readback then
 identifies the ORIGINAL possible overlap, including all original edge
 positions. One full-input conull set precedes every witness, pair and time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

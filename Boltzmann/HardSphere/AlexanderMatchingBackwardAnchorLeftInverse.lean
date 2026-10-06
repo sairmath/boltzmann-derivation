@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
 
 /-!
 # The actual backward anchor recovers a matching window's center source
@@ -24,6 +26,8 @@ identity `Hδ(Y) = W` are derived, not supplied as premises. Empty matching,
 coincident disjoint roots, pair orientations and the center incoming value
 are retained. No quotient image, open mapping or global flow claim occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

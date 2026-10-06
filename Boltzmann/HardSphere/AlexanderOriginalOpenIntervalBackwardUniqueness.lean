@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalLeftAffine
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalLeftAffine
 
 /-!
 # Incoming recovery and backward comparison of local original paths
@@ -24,6 +26,8 @@ collision-count or strict-incoming premise is used. The right-germ recovery
 itself does not require positive diameter; positive diameter is explicit
 only for the independently derived left contact-free affine germs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutAllEmptyEdgeRecovery
-import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+module
+
+public import Boltzmann.HardSphere.LayerCutAllEmptyEdgeRecovery
+public import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
 
 /-!
 # Complete actual candidate empty-edge recovery
@@ -17,6 +19,8 @@ Source: Definition 3.1(1b),(2), printed pages 25--27, and the all-empty
 branch of (5.87)--(5.88), pages 57--58. No full edge isomorphism, port
 kernel, original atom-free exclusion or count comparison is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

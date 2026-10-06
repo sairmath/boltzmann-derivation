@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5MarkedActualSignedOperator
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualSignedOperator
 
 /-!
 # Actual external-root membership for marked components
@@ -9,6 +11,8 @@ Thus a data isomorphism between actual marked components automatically
 transports the external-root predicate, including between different root
 thresholds. No additional root-membership premise is needed for (5.61).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

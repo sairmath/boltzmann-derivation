@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalCaps
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalCaps
 
 /-!
 # The actual retained molecule's own closed geometric history
@@ -7,6 +9,8 @@ Its unchanged physical labels construct the genuine projection chart. The
 existing coordinate projection theorem supplies conull pullback, including
 empty retained regions. Static original component caps were proved above.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

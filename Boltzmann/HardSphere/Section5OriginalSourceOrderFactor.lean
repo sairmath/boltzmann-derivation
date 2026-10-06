@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
-import Boltzmann.HardSphere.Section5RerootedPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
+public import Boltzmann.HardSphere.Section5RerootedPaperWeight
 
 /-!
 # The original source's ordered contacts in the retained block
@@ -10,6 +12,8 @@ trace. This gives the complete source weight as its original forest weight
 times the original order event, and proves that the event is untouched by
 the actual discarded flow. No order is discarded or resummed here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

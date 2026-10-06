@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Mathlib.Logic.Embedding.Set
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Mathlib.Logic.Embedding.Set
 
 /-!
 # Literal affected-component carriers for a bridge insertion
@@ -18,6 +20,8 @@ This is finite-graph bookkeeping relevant to Definition 3.13 and the
 Definition 4.3 cluster gate, not a governing-rule bound, a trajectory
 construction, or a closed-history oracle identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

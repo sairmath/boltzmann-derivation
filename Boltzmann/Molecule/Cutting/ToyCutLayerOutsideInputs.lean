@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideFixed
-import Boltzmann.Molecule.Cutting.ToyCutNoTwo
-import Boltzmann.Molecule.Cutting.ToyCutSecondConditions
-import Boltzmann.Molecule.Cutting.ToyCutUniformGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideFixed
+public import Boltzmann.Molecule.Cutting.ToyCutNoTwo
+public import Boltzmann.Molecule.Cutting.ToyCutSecondConditions
+public import Boltzmann.Molecule.Cutting.ToyCutUniformGoodness
 
 /-!
 # Actual inputs for the upper and lower outside algorithms
@@ -15,6 +17,8 @@ This supplies input certificates for UP and DOWN. It does not by itself
 assert a complete composed execution or the cross-bond count in 11.24.
 NoTwo remains the explicit upstream premise from Proposition 10.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

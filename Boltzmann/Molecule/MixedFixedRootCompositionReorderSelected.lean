@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # The (9.66) reordering, file 3: the selected sites and their charts
@@ -24,6 +26,8 @@ terminal-named chart. This file reads them back:
 
 Nonclaims: no source law, flux or support statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
-import Boltzmann.Molecule.Section14GoodPairSeparation
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
+public import Boltzmann.Molecule.Section14GoodPairSeparation
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # Definition 9.4 normal and good 33A on the same nonnegative original Q
@@ -18,6 +20,8 @@ AE fact to a fixed root. The physical clock width and native threshold
 remain explicit. Its complete Q may contain the original PLUS scalar
 and once-only initial gain after the actual unit normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
-import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+public import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
 
 /-!
 # Finite component assembly for equation (5.61)
@@ -22,6 +24,8 @@ for an arbitrary independent RHS.  The companion permutation-robust module
 replaces it on the production route by `List.Perm` and exact pointwise block
 recovery.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

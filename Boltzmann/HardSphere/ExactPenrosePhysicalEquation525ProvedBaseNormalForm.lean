@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525DeletionNormalForm
+module
+
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525DeletionNormalForm
 
 /-!
 # Proved equation-(5.25) base normal form
@@ -10,6 +12,8 @@ normal-form conjunct from strict equation-(5.25) raw uniqueness.  Its residual
 source-coherence criterion still includes every field of the strict source
 relation, including creation-witness transport.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

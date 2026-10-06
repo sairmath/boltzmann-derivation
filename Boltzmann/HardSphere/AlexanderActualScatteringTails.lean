@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderScatteringTailDomain
-import Boltzmann.HardSphere.AlexanderVelocityDiagonal
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringTailDomain
+public import Boltzmann.HardSphere.AlexanderVelocityDiagonal
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
 
 /-!
 # Genuine free tails of actual real-time original trajectories
@@ -17,6 +19,8 @@ explicitly noncollisional endpoint. No naive reversal across incoming
 collision values, global time-reversed certificate or finiteness premise
 is hidden in these local tail identifications.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

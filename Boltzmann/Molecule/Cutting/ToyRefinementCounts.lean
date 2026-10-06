@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # Actual nested output shapes and counters of toy main actions
@@ -9,6 +11,8 @@ chronological internal cuts use that piece's actual survivor states. Shape
 and count agreement follow from the proved pointwise port transport at
 each list position, before any counters are summed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

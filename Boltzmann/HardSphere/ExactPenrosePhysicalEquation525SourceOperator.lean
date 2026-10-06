@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
-import Boltzmann.HardSphere.ExactPenroseEquation527
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalSeries
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
+public import Boltzmann.HardSphere.ExactPenroseEquation527
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalSeries
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # The certified physical source operator in equation (5.25)
@@ -47,6 +49,8 @@ determined by, and natural under reconstruction from, the created target.
 That is the exact geometric gap behind the still-explicit equation-(5.25)
 bijection boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestriction
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.Molecule.ComponentRestriction
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Full initial-link line pairs under genuine component restriction
@@ -19,6 +21,8 @@ endpoints, and empty-line bottom ends remain in the symmetric square.
 Neither theorem asserts that every original link is retained, nor constructs
 a restriction realization from a component selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

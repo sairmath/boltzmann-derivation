@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
-import Mathlib.Probability.Kernel.Composition.CompProd
+module
+
+public import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
+public import Mathlib.Probability.Kernel.Composition.CompProd
 
 /-!
 # Actual free-before-fixed composition of ordinary profile kernels
@@ -19,6 +21,8 @@ an assumed step law or an aggregate test identity used termwise. Outputs
 need not be full; arbitrary selection and fixed-end orientations remain.
 No native singular mixed-fixed composition is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

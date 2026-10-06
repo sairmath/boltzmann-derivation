@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # A native positive-offset homogeneous slice
@@ -19,6 +21,8 @@ volume, not ambient volume restricted to a hyperplane. An actual unit
 normal suffices for every natural dimension; no dimension-two premise is
 needed for this elementary native-volume identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

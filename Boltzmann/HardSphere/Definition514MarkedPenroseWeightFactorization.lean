@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
-import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
+public import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
 
 /-!
 # Canonical marked Penrose-weight factorization boundary
@@ -23,6 +25,8 @@ equation-(5.59) analytic theorem; it is not inferred from the aggregate
 class identities and it does not claim equation (5.61), Proposition 5.16,
 or an inverse ambient assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

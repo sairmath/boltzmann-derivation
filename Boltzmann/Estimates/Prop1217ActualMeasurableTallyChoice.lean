@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFiniteTallies
-import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFiniteTallies
+public import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
 
 /-!
 # A measurable choice among actual complete cutting sequences
@@ -10,6 +12,8 @@ start, score each by its proved measurable original gain, and choose the
 least maximizing code. The chosen tally keeps its own genuine history
 and dominates every source-produced tally with the same start.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

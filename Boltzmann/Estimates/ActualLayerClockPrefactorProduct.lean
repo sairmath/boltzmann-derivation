@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerProjectedClockProduct
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualLayerProjectedClockProduct
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # Multiplying the same actual layer clock prefactors
@@ -25,6 +27,8 @@ full Proposition9.8 statement here. No source measure or physical operator
 factorization is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

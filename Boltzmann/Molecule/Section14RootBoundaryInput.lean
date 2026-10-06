@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14InputTwist
+module
+
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14InputTwist
 
 /-!
 # The actual root-boundary decoration keeps the literal (14.1) input
@@ -8,6 +10,8 @@ The existing whole time-domain equivalence and bottom-end readers identify
 the complete signed input. Reindex both finite products by their original
 particle lines; no density factor or empty line is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

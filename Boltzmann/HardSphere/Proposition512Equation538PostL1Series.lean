@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Proposition512Equation535RealCorrelation
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Proposition512Equation535RealCorrelation
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # The post-L1 inner-series algebra between equations (5.38) and (5.39)
@@ -19,6 +21,8 @@ interchange of sums and integrals, and equation (5.38) itself are not proved
 here.  They remain separate prerequisites for identifying an expression
 arising before the `L1` step with the series defined below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.MeasureTheory.Integral.Average
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Closed-ball averages of an almost-everywhere Lipschitz representative
@@ -16,6 +18,8 @@ error is the original Lipschitz constant times the radius. The shrinking
 radii are exactly ((n : real) + 1) inverse. This does not construct a joint
 representative or assert regularity of the original exceptional point values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

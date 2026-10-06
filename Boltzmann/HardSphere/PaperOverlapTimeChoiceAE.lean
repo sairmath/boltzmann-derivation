@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition53FixedInteractionContactTimeAE
-import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
+module
+
+public import Boltzmann.HardSphere.Definition53FixedInteractionContactTimeAE
+public import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
 
 /-!
 # Almost-everywhere independence of the actual paper overlap-time choices
@@ -29,6 +31,8 @@ paper pair-composed order, or prove the physical operator formula (5.59).
 Source: Definition 5.3, Remark 5.4 and the literal paper-time order factor
 of Definition 5.7/equation (5.10), locked arXiv:2408.07818v3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14JoiningBranches
-import Boltzmann.Molecule.Section14EarlierClusterSegments
-import Boltzmann.Molecule.Section14RootUncutSegments
+module
+
+public import Boltzmann.Molecule.Section14JoiningBranches
+public import Boltzmann.Molecule.Section14EarlierClusterSegments
+public import Boltzmann.Molecule.Section14RootUncutSegments
 
 /-!
 # The unique joining O-atom has degree three at its actual cut state
@@ -10,6 +12,8 @@ branch either carries an initial root fixed end or has an actual removed
 atom. It contributes one fixed port, and regularity excludes two fixed
 ports on this same serial branch. Thus the joining O-atom has degree three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

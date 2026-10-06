@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseCounts
 
 /-!
 # The first atom and singleton saturation in Proposition 15.1 case (1)
@@ -15,6 +17,8 @@ apply to the rest of the exact same insertion order.
 This is a full-working-carrier result. It does not strengthen or close the
 printed Proposition-15.1 statement, which does not assume fullness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

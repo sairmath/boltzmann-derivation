@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # The same original molecule in layer-origin coordinates
@@ -28,6 +30,8 @@ clock origin `(lo : ℝ)-1`, prove a time-domain or state-transport theorem,
 or identify either sign of the paper's input weights. Nor is this a
 `MoleculeDataIso`, whose bounds-preservation field would be inappropriate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

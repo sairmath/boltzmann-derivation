@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualTensorOverlapBridges
-import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Main.BlueprintActualTensorOverlapBridges
+public import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # The actual terminal cumulant endpoint for I4 Step 4
@@ -16,6 +18,8 @@ No new coherent family, all-H estimate, pointwise expansion or legacy common
 context is assumed. The factor mass is obtained by consuming the actual
 Step-3 endpoint at one particle and the same q's proved unit mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Uniqueness of the next prescribed atom on an actual particle pair
@@ -13,6 +15,8 @@ The physical pair is unordered and its normalized line labeling is a
 genuine equivalence. Only `LinePathWellFormed` is required: acyclicity,
 layer order and numerical counts are not needed for this freshness argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

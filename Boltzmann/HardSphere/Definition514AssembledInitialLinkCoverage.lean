@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514FiniteAssemblyLinkFamilyEquiv
-import Boltzmann.HardSphere.Definition514AssembledComponentSelections
-import Boltzmann.HardSphere.Definition514AssembledLinkRecovery
-import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyLinkFamilyEquiv
+public import Boltzmann.HardSphere.Definition514AssembledComponentSelections
+public import Boltzmann.HardSphere.Definition514AssembledLinkRecovery
+public import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
 
 /-!
 # Initial-link coverage of the actual reconstructed assembly
@@ -22,6 +24,8 @@ marking-coverage assumption, or supplied assembly coherence is needed.
 It does not assert coverage for arbitrary marked exact representatives,
 nor an unrestricted outer-decoder injectivity theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

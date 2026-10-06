@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Measurability of actual E collision counts at a fixed query
@@ -13,6 +15,8 @@ identifies it with the actual strict-past count almost everywhere.
 Fixed-time collision nullity then handles the closed interval, including
 query zero. No measurable collision-word choice is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

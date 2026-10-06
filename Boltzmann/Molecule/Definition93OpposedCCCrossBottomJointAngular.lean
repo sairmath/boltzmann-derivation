@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointSurface
-import Boltzmann.Molecule.Definition73SerialFirstOutputSecondForward
-import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointSurface
+public import Boltzmann.Molecule.Definition73SerialFirstOutputSecondForward
+public import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
 
 /-!
 # The original opposed C/C joint source in cross-bottom angular coordinates
@@ -26,6 +28,8 @@ supplied source law, measurable-profile assumption, prescribed-boundary
 conditional law, singular-slice AE transfer, or physical Delta limit is
 assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

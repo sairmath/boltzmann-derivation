@@ -1,6 +1,8 @@
-import Boltzmann.Main.FullHorizonGenuineRepresentative
-import Boltzmann.Estimates.Section14ActualNativeLeadingComparison
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Main.FullHorizonGenuineRepresentative
+public import Boltzmann.Estimates.Section14ActualNativeLeadingComparison
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # The actual covered preceding factor and the same-solution leading budget
@@ -14,6 +16,8 @@ Only its strictly earlier measurable and numerical fields are consumed.
 Consumer: the leading one-fifth budget in the actual Proposition 6.1
 induction. The covered-minus-finite-tree numerical payment is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

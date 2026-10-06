@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # The finite selector is the established Alexander dynamics on its good set
@@ -16,6 +18,8 @@ not certify exceptional fallbacks or infer pointwise good-set membership
 from an almost-everywhere statement. No new existence or regularity input
 is introduced, and no measurability of arbitrary governing rules is claimed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

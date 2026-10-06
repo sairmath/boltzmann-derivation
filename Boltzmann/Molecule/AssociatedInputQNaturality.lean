@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactorNaturality
-import Boltzmann.Molecule.AssociatedInputLineNaturality
+module
+
+public import Boltzmann.Molecule.InitialLinkFactorNaturality
+public import Boltzmann.Molecule.AssociatedInputLineNaturality
 
 /-!
 # Exact naturality of the literal associated input Q
@@ -22,6 +24,8 @@ Taking absolute values gives the literal unsigned input used in (3.12).
 This is a finite-factor identity, not a theorem about prescribed flow,
 associated-integral convergence, quotient descent or weighted (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

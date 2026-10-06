@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.FiniteHorizonGoverningAgreement
+module
+
+public import Boltzmann.HardSphere.FiniteHorizonGoverningAgreement
 
 /-!
 # Finite-horizon comparison from the actual source pre-collisional histories
@@ -19,6 +21,8 @@ This is an upstream comparison theorem, not Proposition 4.7: deriving
 the displayed actual-source gate agreement from the original cap-good
 domain and connecting that domain to the chosen rule remain obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

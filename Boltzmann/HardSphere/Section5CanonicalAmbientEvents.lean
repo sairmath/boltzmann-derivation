@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualInteractionAmbientChart
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5ActualInteractionAmbientChart
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
 
 /-!
 # Original canonical BODY and timed O contacts across ambient sizes
@@ -9,6 +11,8 @@ data and raw edges in both ambient carriers. Only physical label bounds
 change. Existing actual cross-carrier producers supply one source-input
 conull set before every matching target configuration.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

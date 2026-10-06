@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
-import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # Total PAPER coordinate representatives on their own physical volume
@@ -32,6 +34,8 @@ PAPER and certified indicators, transport input null sets through a flow
 fiber, construct local physical dynamics, or prove the operator identity
 (5.14)/(5.59) or the integral identity (5.58)/(5.60).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

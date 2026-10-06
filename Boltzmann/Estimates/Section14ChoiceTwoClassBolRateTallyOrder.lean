@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClockMask
-import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClockMask
+public import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
 
 /-!
 # The word of the tally sided spine (node B5)
@@ -18,6 +20,8 @@ Section 14.3 Point 5 (printed pp. 176--177).
 * `wordSteps_tallyBlocks`: the steps of the word are the peel order;
 * `mem_tallyBlocks_single`, `mem_tallyBlocks_pair`: where the blocks come from.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

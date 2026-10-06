@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.UnionScheduleCoordinates
-import Boltzmann.Molecule.ActualMaskHistoryPacking
-import Boltzmann.Molecule.ActualComplementResidualEmbedding
+module
+
+public import Boltzmann.Molecule.UnionScheduleCoordinates
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
+public import Boltzmann.Molecule.ActualComplementResidualEmbedding
 
 /-!
 # The exact strict residual image for two original consumed masks
@@ -28,6 +30,8 @@ compatibility, diagonal, inverse, image or transport premise is supplied.
 No Jacobian, volume/source identity, radial transport or profile limit is
 asserted; in particular no ambient measure is restricted to a zero slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

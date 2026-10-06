@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutFixedLines
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Definition814TerminalFixedLine
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFixedLines
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
 
 /-!
 # Actual C owners avoid the new fixed-bottom O fragments
@@ -12,6 +14,8 @@ atom. Component realization therefore excludes every actual C port from
 this frozen remainder fragment. This supplies the C update's spectator
 condition in the original 14.28 backward-source exchange.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

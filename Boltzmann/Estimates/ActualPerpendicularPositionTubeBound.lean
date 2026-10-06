@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
 
 /-!
 # Original C second-top-position tubes on the actual retained source
@@ -32,6 +34,8 @@ No source identity, L1 assumption, slice-measurability premise, universal
 fixed-speed restriction, ambient-AE transfer, or full P9.2 claim is added.
 Other slots, the O case, and unrestricted Delta remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

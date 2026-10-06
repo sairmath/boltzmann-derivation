@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Recover the original error class and its original regular prefix
@@ -14,6 +16,8 @@ Every previous-label subset is retained. The original orbit permutations
 and inverse factorial do not enter this injectivity statement; their finite
 average must be transported by the existing Remark-5.13 weight naturality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

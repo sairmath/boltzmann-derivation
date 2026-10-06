@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Exact local relations in the finitely named temporal-layer incidence
@@ -14,6 +16,8 @@ identification. No target path, target well-formedness, target endpoint,
 layer completion, or desired relation bridge is assumed. The raw initial
 link count remains an arbitrary supplied natural number throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

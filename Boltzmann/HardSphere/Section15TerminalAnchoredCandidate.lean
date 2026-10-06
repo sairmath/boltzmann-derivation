@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredLabels
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredLabels
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
 
 /-!
 # Actual labeled splice with terminal-anchored particle names
@@ -14,6 +16,8 @@ condition on the exceptional top piece is introduced.
 This constructs the labeled candidate; membership in the full corrected
 (3.20) truncation class and transport of its integrals are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

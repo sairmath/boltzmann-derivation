@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Molecule.DeletedClusterGraph
+module
+
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Molecule.DeletedClusterGraph
 
 /-!
 # The deleted C-skeleton of a C-molecule
@@ -9,6 +11,8 @@ Consequently the edges and bonds of its all-O-deleted C-skeleton are exactly
 its raw edges and raw bonds.  The lemmas below keep the equivalence on edge
 identities, so parallel bonds and loops are not collapsed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

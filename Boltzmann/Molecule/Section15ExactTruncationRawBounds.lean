@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15ExactTruncationLayerCount
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.Molecule.Section15ExactTruncationLayerCount
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Actual raw carrier bounds for corrected truncation representatives
@@ -15,6 +17,8 @@ link forest, four-port valence and line paths bound the other raw carriers.
 These auxiliary parameter-only bounds establish finiteness inputs, not
 the physical (3.20) inequality or a legacy/corrected identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

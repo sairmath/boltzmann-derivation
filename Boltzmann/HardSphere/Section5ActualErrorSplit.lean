@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualErrorResidualBound
-import Boltzmann.HardSphere.Section5ActualResidualPropagationBound
-import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorResidualBound
+public import Boltzmann.HardSphere.Section5ActualResidualPropagationBound
+public import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
 
 /-!
 # The actual error satisfies the two-error inequality
@@ -16,6 +18,8 @@ Both errors are genuine L1 functions. The second has the literal union of
 regular and error class bounds. The paper's additional quantitative class
 count is a separate step and is not assumed here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorSplit

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
-import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+public import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
 
 /-!
 # Equation (5.88): candidate source-segment edge nodup
@@ -13,6 +15,8 @@ The result is local to one source piece.  It does not assert cross-piece edge
 disjointness, splice nodup, edge-fiber coverage, `LinePathWellFormed`, or
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

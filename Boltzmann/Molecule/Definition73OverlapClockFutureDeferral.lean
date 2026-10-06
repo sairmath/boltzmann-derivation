@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
-import Boltzmann.Molecule.Definition73OverlapClockKernel
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
 
 /-!
 # Defer one actual O clock through the complete dependent future
@@ -22,6 +24,8 @@ remaining steps and empty spectator carriers are permitted.
 This gives a real singular-factor interchange, not yet the finite
 class-wise iteration or general mixed fixed-end Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

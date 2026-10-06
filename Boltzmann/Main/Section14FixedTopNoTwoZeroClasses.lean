@@ -1,8 +1,10 @@
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Molecule.Section14FixedTopNoTwoZero
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyedError
+module
+
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Molecule.Section14FixedTopNoTwoZero
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyedError
 
 /-!
 # NoTwo dichotomy for the covered sub-leading class masses of P6.1
@@ -34,6 +36,8 @@ same O-deletion, as the NoTwo-keyed error operations
 (`Section14ChoiceTwoNoTwoKeyedError`) require.
 No rate is proved for a NoTwo class here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

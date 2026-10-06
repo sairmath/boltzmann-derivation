@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73TwoAtomUnwindowedTimeDiagonal
-import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.Definition73TwoAtomUnwindowedTimeDiagonal
+public import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Unwindowed original time injectivity from actual whole33A geometry
@@ -21,6 +23,8 @@ at a strict parent-time boundary. No independent contact kernels, ambient
 null-set restriction, fixed-side retagging, physical Delta identity or
 sharp-domain convergence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

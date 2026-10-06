@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceVelocities
-import Boltzmann.Estimates.Section14OriginalTreeNormalizedAngular
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceVelocities
+public import Boltzmann.Estimates.Section14OriginalTreeNormalizedAngular
 
 /-!
 # Equations (14.16)--(14.18): the actual normalized surface expression
@@ -9,6 +11,8 @@ coordinate equality, with the sphere normal explicit. Zero radius is
 substitution in the surface expression only. All original clocks and the
 whole original domain are preserved. No new measure or kernel is defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

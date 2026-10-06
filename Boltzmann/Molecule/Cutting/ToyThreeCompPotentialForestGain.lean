@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestMarks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestMarks
 
 /-!
 # Model II: the potential gain for a loop on an arbitrary forest
@@ -7,6 +9,8 @@ Untouched source components cancel. The actual retained boundary atoms
 determine the remaining component difference, and the same original-atom
 census pays for the potential decrease in the recorded closure sweep.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

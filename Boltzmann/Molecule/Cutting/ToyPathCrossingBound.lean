@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
-import Boltzmann.Molecule.Cutting.ToyLayerIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
+public import Boltzmann.Molecule.Cutting.ToyLayerIncidence
 
 /-!
 # Actual excluded-line bound for adjacent-layer cross bonds
@@ -13,6 +15,8 @@ The same bound holds for the existing paired-bond subcarrier.
 This is an upper bound on actual bonds, not a replacement for the printed
 lower bound or for the original counted crossing-line carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
 
 /-!
 # Actual all-O transport of the whole initial-link relation
@@ -14,6 +16,8 @@ regularity follow from source data; target choices are not aligned by fiat.
 This remains the regular-only all-bottom theory, not unrestricted Delta,
 arbitrary fixed-end operators, physical acceptance or full Proposition 8.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
-import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
-import Boltzmann.HardSphere.BFKRealCollisionSet
+module
+
+public import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
+public import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
+public import Boltzmann.HardSphere.BFKRealCollisionSet
 
 /-!
 # One uniform BFK bound on the actual real-time collision carrier
@@ -15,6 +17,8 @@ proves a single global bound on the whole real axis, not a sum of two
 half-line bounds. No all-real-time existence or measure-preserving flow is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
 
 /-!
 # Exact native backward mass at a genuine original contact history
@@ -13,6 +15,8 @@ This pointwise equality can be used on correlated ancestor boundaries.
 It is stronger than support or an ambient almost-everywhere identity, but
 does not identify the marginal of a general mixed-fixed cut with volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

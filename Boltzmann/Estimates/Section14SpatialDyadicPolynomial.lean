@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SpatialDyadicSum
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Boltzmann.Estimates.Section14SpatialDyadicSum
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!
 # Proposition 14.3: polynomial dependence of the spatial tail coefficient
@@ -9,6 +11,8 @@ polynomial in the displacement slope and the inverse Gaussian loss.
 This supplies the numerical step needed to absorb those quantities into
 the paper's logarithmic parameters; no summability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitivePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitivePorts
 
 /-!
 # Section 15: a live alternative chain obstructs the A subtype
@@ -9,6 +11,8 @@ the pair cannot be thirty-three A. This is the actual fixed-port argument,
 including the auxiliary singleton cut in Definition 8.11, not a new
 assumption that nonprimitive pairs produce good molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

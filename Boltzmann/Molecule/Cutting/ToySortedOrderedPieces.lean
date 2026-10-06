@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryOrderedPieces
-import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceWindowCoverage
-import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryOrderedPieces
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceWindowCoverage
+public import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
 
 /-!
 # Original maximal pieces of one sorted particle from its actual events
@@ -12,6 +14,8 @@ The actual original collision law turns each internal jump into particle
 participation. Sorted regularity and endpoint crossing avoidance supply the
 remaining premises of the original global maximal-piece enumeration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

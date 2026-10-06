@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRun
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRun
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Refined co-spine blocks with `{33B}` blocks, I: the run output read chronologically
@@ -36,6 +38,8 @@ Nothing about leaves, kernels, measures or integrals is stated here. A `{33B}`
 block records no orientation, bond or serial case; that geometry is derived
 from the actual fixed output in later files.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

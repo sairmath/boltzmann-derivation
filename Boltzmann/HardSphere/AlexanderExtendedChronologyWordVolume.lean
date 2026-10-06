@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedChronologyWord
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyWord
 
 /-!
 # Actual finite E chronology Jacobians and restricted volume laws
@@ -13,6 +15,8 @@ This works for each fixed finite word, including an empty word and
 zero-duration free blocks. It does not assert that these domains form a
 countable conull partition, nor the global signed integral theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

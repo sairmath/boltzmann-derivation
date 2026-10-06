@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentForms
-import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
-import Boltzmann.Molecule.Cutting.ToyRefinementNested
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentForms
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
+public import Boltzmann.Molecule.Cutting.ToyRefinementNested
 
 /-!
 # Current-state port forms in an actual temporal component free piece
@@ -11,6 +13,8 @@ atom and port equivalences identify this evaluation with the original
 ambient state univ \ B. The proof compares actual segment incidences and
 reuses the established nested free-cut theorem; it never resets a fixed end.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyTimeCut
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyTimeCut
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Actual original mixed histories fix all early cuts of arbitrary candidates
@@ -10,6 +12,8 @@ early cut of every such candidate is the literal actual reader's original
 strict completed atom set. Neither a cut reduction nor current-layer
 geometric governing compatibility is assumed or concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

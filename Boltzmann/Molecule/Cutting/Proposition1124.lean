@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section11Support
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.PLExceptions
-import Boltzmann.Molecule.Cutting.ForestUnion
-import Boltzmann.Molecule.Cutting.EntryExit
+module
+
+public import Boltzmann.Molecule.Cutting.Section11Support
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.PLExceptions
+public import Boltzmann.Molecule.Cutting.ForestUnion
+public import Boltzmann.Molecule.Cutting.EntryExit
 
 /-!
 # Proposition 11.24: the four remaining clauses
@@ -169,6 +171,8 @@ and `(C')^l` of (11.20) are separate, while `Definition1123LayerSelection`
 carries a single constant; the negligibility clause therefore names the second
 one explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

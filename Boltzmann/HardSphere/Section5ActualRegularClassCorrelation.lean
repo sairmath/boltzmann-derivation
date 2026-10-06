@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CoherentCorrelationSeries
-import Boltzmann.HardSphere.Section5CoherentNormalizedSector
-import Boltzmann.HardSphere.Section5NormalizedEmptyAnchorClasses
-import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
+module
+
+public import Boltzmann.HardSphere.Section5CoherentCorrelationSeries
+public import Boltzmann.HardSphere.Section5CoherentNormalizedSector
+public import Boltzmann.HardSphere.Section5NormalizedEmptyAnchorClasses
+public import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
 
 /-!
 # Original normalized regular class series is its complete correlation orbit
@@ -11,6 +13,8 @@ series convergence. Its remaining terms are the complete coherent permutation
 sum. Each original factorial row is the original correlation integral, so the
 whole nonconstant orbit remains with its printed inverse nonroot factorial.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

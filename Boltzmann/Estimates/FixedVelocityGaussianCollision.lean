@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
-import Boltzmann.Estimates.GaussianCollisionMajorant
+module
+
+public import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
+public import Boltzmann.Estimates.GaussianCollisionMajorant
 
 /-!
 # Common-position Gaussian gain and loss-frequency bounds
@@ -23,6 +25,8 @@ incoming value is finite, so constant extraction does not require density
 measurability. No characteristic-time integrability, pointwise equation,
 spatial regularity, cover, or ordinary Bol-norm conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DyadicCollisionDensityDifference
-import Boltzmann.Kinetic.IntervalDuhamel
+module
+
+public import Boltzmann.Estimates.DyadicCollisionDensityDifference
+public import Boltzmann.Kinetic.IntervalDuhamel
 
 /-!
 # The actual Duhamel difference of two specified mild densities
@@ -14,6 +16,8 @@ equality. No comparison norm, time measurability of a supremum, or
 desired difference inequality is assumed. The original full sphere,
 closed unit cells and exact dyadic radii are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

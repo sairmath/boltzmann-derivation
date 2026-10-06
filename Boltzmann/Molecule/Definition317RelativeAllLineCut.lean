@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.SubmoleculeCutEdgeForms
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.SubmoleculeCutEdgeForms
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # All-line edge transport for canonical further cuts of relative candidates
@@ -10,6 +12,8 @@ to the full canonical edge sums, including one synthetic empty edge on
 each such line. Edge forms, port attachments and original owners commute.
 No equivalence of initial links, layer data or molecule completions is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

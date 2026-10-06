@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
 
 /-!
 # The actual bottom carrier of a singleton complete component
@@ -26,6 +28,8 @@ Its original proof body and statement are unchanged. The other three
 private helpers in that provider remain private. This consumer derives
 its component hypotheses rather than supplying a replacement interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

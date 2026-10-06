@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # The actual ordered overlap pair of an associated O-site
@@ -27,6 +29,8 @@ actual reduction, actual branch presentation, and original O-kind. No
 strict incoming sign, global admissibility, phase-alignment, label-matching,
 regular-contact kernel, or physical-indicator claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
 
 /-!
 # Ordinary bottom phase volume on all actual Definition-5.14 parts
@@ -20,6 +22,8 @@ This is ordinary ALL-bottom volume only. It does not identify all-edge
 Lebesgue measure with a singular regular-contact measure, assert a
 star-edge integration formula, or factor an associated operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

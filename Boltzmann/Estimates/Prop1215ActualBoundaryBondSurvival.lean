@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualBondThinGap
-import Boltzmann.Estimates.Prop1215ActualSpanningSegmentSweep
-import Boltzmann.Estimates.Prop1215ActualComponentBoundaryPrefix
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBondThinGap
+public import Boltzmann.Estimates.Prop1215ActualSpanningSegmentSweep
+public import Boltzmann.Estimates.Prop1215ActualComponentBoundaryPrefix
 
 /-!
 # Original upper-to-lower bonds survive the actual boundary prefix
@@ -12,6 +14,8 @@ cut keeps their upper endpoint and thus their entire segment. Finally the
 same cleanup's upper retention and port-form equality preserve that exact
 original bond, without an Opt1Geometry or new surviving-bond assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

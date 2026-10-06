@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeCode
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCode
 
 /-! # Proposition 14.4: the actual original class code is injective -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyDownIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownIncidence
 
 /-!
 # Cut and order transport under actual toy direction reversal
@@ -7,6 +9,8 @@ This is the duality used in Proposition 11.12.  In the no-O setting the cut
 edge forms and all elementary shapes are unchanged; the parent order and
 the forbidden fixed-end side are exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

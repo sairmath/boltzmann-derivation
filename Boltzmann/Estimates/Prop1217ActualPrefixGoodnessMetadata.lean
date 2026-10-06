@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
-import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+public import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 
 /-!
 # Actual prefix metadata for Definition 9.4
@@ -10,6 +12,8 @@ link and layer identities therefore imply the actual Definition 9.4
 metadata on every target edge and atom.  The supplied D and its transported
 reader are unchanged; no inherited-link replacement record is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
 
 /-!
 # Every-input fixed readback for the same actual Three normal bound
@@ -8,6 +10,8 @@ kernel's every-input readback. The same actual-tree induction supplies
 this fact at each complete terminal. No source or kernel is replaced.
 The Section 14 same-input consumer uses it to recover its original q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

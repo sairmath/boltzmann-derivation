@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
-import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
+public import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 
 /-!
 # Corrected equation-(5.81) candidate from an all-dimensional spatial bound
@@ -45,6 +47,8 @@ paper hierarchy and provide every displayed compatibility, cap, and
 spatial-density premise, together with a probability density carrying its
 measurability proof.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

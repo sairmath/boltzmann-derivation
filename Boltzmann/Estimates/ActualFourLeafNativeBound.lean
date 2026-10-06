@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
-import Boltzmann.Estimates.ActualTerminalSpatialBox
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
+public import Boltzmann.Estimates.ActualTerminalSpatialBox
 
 /-!
 # The actual whole-four component leaf with its contact normalization
@@ -19,6 +21,8 @@ power, rather than the coarse raw leaf epsilon factor. No continuity,
 event measurability, source identity, support or finite-mass premise is
 supplied. Other components and their empty edges are not modified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

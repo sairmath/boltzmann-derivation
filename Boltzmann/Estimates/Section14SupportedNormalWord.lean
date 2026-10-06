@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SupportedCausalNormal
+module
+
+public import Boltzmann.Estimates.Section14SupportedCausalNormal
 
 /-!
 # The actual supported normal Two/Three word keeps each Three time factor
@@ -12,6 +14,8 @@ no target bound/allocation/source identity is assumed. Consumer: the
 normal-factor part of14.28/P6.1 and its all-normal branch. Identifying the
 word with the physical source and mixed33A Gaussian payment remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

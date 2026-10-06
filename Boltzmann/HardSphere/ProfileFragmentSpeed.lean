@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ProfileFiniteFlightFragment
-import Boltzmann.HardSphere.ActualTrajectorySpeed
+module
+
+public import Boltzmann.HardSphere.ProfileFiniteFlightFragment
+public import Boltzmann.HardSphere.ActualTrajectorySpeed
 
 /-!
 # Regularity and actual positive speed on exact profile fragments
@@ -24,6 +26,8 @@ by the existing fragment theorem. Zero, query and transition-cut events
 are retained. No billiard record, extra event, two-sided initial table
 germ, positive-speed premise or BFK collision bound is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OpposedCCActualSupportReadback
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
-import Boltzmann.Molecule.Definition93OpposedCCNativeWeightAbsorption
-import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
-import Boltzmann.Molecule.Definition93OpposedCCNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCActualSupportReadback
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
+public import Boltzmann.Molecule.Definition93OpposedCCNativeWeightAbsorption
+public import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
+public import Boltzmann.Molecule.Definition93OpposedCCNormalization
 
 /-!
 # The actual opposed C/C native boundary density gain
@@ -29,6 +31,8 @@ source law, transformed support, measurability, L1, finite B or physical
 conditional-fiber premise is supplied. The already-proved C/C source
 identification is not replaced by an assumed density identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

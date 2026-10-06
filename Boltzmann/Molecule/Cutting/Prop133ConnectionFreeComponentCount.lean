@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeActualMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeActualMarks
 
 /-!
 # Native connection-free components inject into actual two-mark components
@@ -8,6 +10,8 @@ original lower component. The surviving-bond hull argument then constructs
 an actual post-upper-cut component with two marks. Different original
 components supply different current components, giving the counting bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

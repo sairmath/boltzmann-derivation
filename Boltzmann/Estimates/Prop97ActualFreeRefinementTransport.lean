@@ -1,17 +1,19 @@
-import Boltzmann.Molecule.ActualOperationWholeCutTransport
-import Boltzmann.Molecule.ActualGeneralFreeFullness
-import Boltzmann.Estimates.Prop97ActualCutStagedLegality
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
-import Boltzmann.Estimates.Prop1217ActualLegalSmallPiecePreservation
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.ActualOperationWholeCutTransport
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
+public import Boltzmann.Estimates.Prop97ActualCutStagedLegality
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
+public import Boltzmann.Estimates.Prop1217ActualLegalSmallPiecePreservation
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Transport of the actual free refinement into its parent cutting phase
@@ -26,6 +28,8 @@ Its public producer constructs the whole UP tally internally, executes
 that tally once, refines it and profiles each actual final list. The full
 clock/edge reader pulls every cell to the same parent real carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

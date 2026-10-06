@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.Molecule.Definition715LocalContactIdentity
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
 
 /-!
 # The original completed-atom gate on an actual finite history
@@ -26,6 +28,8 @@ unrestricted original future. Its completed atom set is not identified
 with an arbitrary history oracle. No Footnote-6 band convention, prescribed
 indicator, source measurability, or first-band obstruction is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Real.Basic
 
 /-!
 # Finite Penrose and inclusion-exclusion expansions
@@ -14,6 +16,8 @@ identifies its fiber with arbitrary subsets of the remaining allowed set.
 The results here are purely finite and hold over any commutative ring.  They
 do not assume the existence or properties of the paper's later Penrose map.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

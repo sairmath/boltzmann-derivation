@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ExactTClassRateCore
-import Boltzmann.Main.Section14TErrorZeroClassRateHolds
-import Boltzmann.Estimates.Section14TErrorPositiveClassRate
+module
+
+public import Boltzmann.Main.Section14ExactTClassRateCore
+public import Boltzmann.Main.Section14TErrorZeroClassRateHolds
+public import Boltzmann.Estimates.Section14TErrorPositiveClassRate
 
 /-!
 # (14.28) for the `T^err` classes with a positive-`rho` source (node B6a)
@@ -41,6 +43,8 @@ Neither `Section14ExactTClassRateCore` (node B5) nor
 hypotheses of the conditional theorems. No rate, count or piece bound is
 assumed beyond them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

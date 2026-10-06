@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentFamilyRawIsoGluing
-import Boltzmann.HardSphere.Definition514ComponentLinkEndpointReader
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFamilyRawIsoGluing
+public import Boltzmann.HardSphere.Definition514ComponentLinkEndpointReader
 
 /-!
 # Full component data gluing with explicit original-link coverage
@@ -17,6 +19,8 @@ layers, start layers, complete finish codes and both link endpoints are
 preserved. No root-label/marking isomorphism, outer decoder injectivity, or
 paper factorization is concluded by this data-level construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

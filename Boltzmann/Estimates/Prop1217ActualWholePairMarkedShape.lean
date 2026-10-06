@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualMarkedPairAuxShape
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+module
+
+public import Boltzmann.Estimates.Prop1217ActualMarkedPairAuxShape
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

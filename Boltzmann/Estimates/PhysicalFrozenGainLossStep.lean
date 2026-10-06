@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
+module
+
+public import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
 
 /-!
 # The physical positive frozen gain-loss step
@@ -18,6 +20,8 @@ An existing admitted actual mild solution is a fixed point of this step
 under its already specified regularity fields. This does not construct
 an iteration invariant, convergence, or everywhere spatial derivatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

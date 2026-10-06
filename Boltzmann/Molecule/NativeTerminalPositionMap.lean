@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NativePositionResidualReadback
+module
+
+public import Boltzmann.Molecule.NativePositionResidualReadback
 
 /-!
 # The literal terminal position after the native velocity shear
@@ -16,6 +18,8 @@ Subtracting an arbitrary terminal position gives precisely the signed
 clock gap times the existing actual residual map. This pointwise bridge
 does not identify an original fixed-boundary conditional measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

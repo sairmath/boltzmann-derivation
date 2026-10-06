@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalMaskedProfileSourceLimit
-import Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral
+module
+
+public import Boltzmann.Molecule.OriginalMaskedProfileSourceLimit
+public import Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral
 
 /-!
 # Actual masked ordered cut integrals converge jointly
@@ -23,6 +25,8 @@ The target is the actual nonfull regular JOINT measure, not an arbitrary
 fixed-fiber conditional law or a complete physical-Q operator theorem.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

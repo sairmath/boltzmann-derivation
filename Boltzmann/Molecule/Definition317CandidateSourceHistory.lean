@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateSourceState
-import Boltzmann.Molecule.LayerCutComponentAssociatedHistory
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceState
+public import Boltzmann.Molecule.LayerCutComponentAssociatedHistory
 
 /-!
 # Actual source-particle history of the same arbitrary geometric candidate
@@ -16,6 +18,8 @@ particle alignment, geometric support equality or desired reduction is
 assumed. A partial-terminal prescribed candidate and the complete local
 relative witness are subsequent consumers of these actual coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

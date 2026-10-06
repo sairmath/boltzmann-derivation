@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
-import Boltzmann.Molecule.Definition75HeadBoundaryKernel
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
+public import Boltzmann.Molecule.Definition75HeadBoundaryKernel
 
 /-!
 # Definition 7.3: a seed-independent raw bottom-boundary kernel
@@ -20,6 +22,8 @@ for one fixed schedule and presentation family. No general fixed-end
 restriction, chronological domain, global Delta/(7.6), physical indicator
 or Proposition 7.5 conclusion is supplied by naming this kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalCapGoodAdmission
-import Boltzmann.Molecule.Section15CausalWordRigidityAE
-import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
+module
+
+public import Boltzmann.HardSphere.Section15CausalCapGoodAdmission
+public import Boltzmann.Molecule.Section15CausalWordRigidityAE
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
 
 /-!
 # Actual E/T agreement through a cap-good original history
@@ -24,6 +26,8 @@ trajectory, layered oracle, measurable domain or equation (3.20) is assumed
 or asserted. The first-bad selector retains its source positivity premises;
 the cap-good agreement itself adds no positivity premise on either cap.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

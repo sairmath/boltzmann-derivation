@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
-import Boltzmann.Molecule.Section10.RealScaleErrorSource
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
+public import Boltzmann.Molecule.Section10.RealScaleErrorSource
 
 /-!
 # Common geometry used by the existing complete cut-code recovery
@@ -11,6 +13,8 @@ error and truncation source predicates. Both existing sources supply them
 on the SAME molecule. No top clause D, truncation trigger, reconstructed
 isomorphism or counting conclusion is a field.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

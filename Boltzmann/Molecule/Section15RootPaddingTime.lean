@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15RootPadding
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Section15RootPadding
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The two exact clocks of the one-layer padded source
@@ -15,6 +17,8 @@ local clock and strict ordering are preserved by the actual coproduct
 inclusion. This module proves time-domain transport, not a physical
 reduction indicator or the exceptional lower-layer temporal splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

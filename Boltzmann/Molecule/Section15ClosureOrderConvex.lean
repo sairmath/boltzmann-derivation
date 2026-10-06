@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15TransversalOriented
+module
+
+public import Boltzmann.Molecule.Section15TransversalOriented
 
 /-!
 # Section 15: order convexity of the actual upper closure
@@ -9,6 +11,8 @@ Transversal sets are convex for the original parent-generated order.
 The upper closure itself has a constructed transversal decomposition,
 so its required particle-line convexity will not be a new hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

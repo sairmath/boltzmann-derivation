@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalNormalization
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Molecule.ActualTerminalNormalization
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The original epsilon factor on the actual complete-terminal word
@@ -11,6 +13,8 @@ The existing production terminal-product theorem is read through precisely
 this enumeration, not reproved on a replacement atom carrier or new tree.
 This is scalar algebra only; no source, kernel or small-tree premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

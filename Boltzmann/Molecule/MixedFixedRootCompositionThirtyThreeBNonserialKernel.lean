@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
 
 /-!
 # The explicit s-finite kernel of a nonserial `{33B}` leaf
@@ -50,6 +52,8 @@ No source law, marginal identity, fiber law, finiteness or estimate is claimed
 here; the kernel is a representation of the existing explicit densities only,
 and outside the stated regime nothing is asserted about its integrals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

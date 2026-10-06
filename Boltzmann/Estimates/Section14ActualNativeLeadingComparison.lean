@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualNativeLayerCaps
-import Boltzmann.Estimates.Section14UniformLeadingComparison
+module
+
+public import Boltzmann.Estimates.Section14ActualNativeLayerCaps
+public import Boltzmann.Estimates.Section14UniformLeadingComparison
 
 /-!
 # The actual natural source's SAME-q leading comparison
@@ -13,6 +15,8 @@ used without changing their coefficients or the preceding-layer error.
 All numerical thresholds precede the original physical parameter record,
 its width, the common solution representative, and the previous input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

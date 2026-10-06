@@ -1,10 +1,14 @@
-import Boltzmann.Estimates.Prop1217ChoiceOneActualTally
-import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
-import Boltzmann.Estimates.Prop1217SourcePairActualFree
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Molecule.ActualOffLayerAuxiliary
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217ChoiceOneActualTally
+public import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
+public import Boltzmann.Estimates.Prop1217SourcePairActualFree
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Molecule.ActualOffLayerAuxiliary
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

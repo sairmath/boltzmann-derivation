@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # Actual all-O-deletion/component-restriction square for particle lines
@@ -22,6 +24,8 @@ square: no deletion of the restricted source, full molecule-data surgery
 square, initial-link identification, or prescribed-flow restriction theorem
 is supplied or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

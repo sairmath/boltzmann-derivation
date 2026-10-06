@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOriginalEdgeEnergy
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.ActualOriginalEdgeEnergy
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Proposition 14.4: the Gaussian-scale velocity decomposition
@@ -10,6 +12,8 @@ Gaussian loss. Thus the original two low dyadic terms remain, without
 accumulating an artificial logarithm in the layer count. The existing
 EVERY-fixed contact source and original-edge energy estimate are reused.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

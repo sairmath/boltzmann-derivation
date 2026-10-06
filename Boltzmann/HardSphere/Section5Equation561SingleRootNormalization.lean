@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+module
+
+public import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
 
 /-!
 # Positive-root normalization of the actual single-component orbit
@@ -13,6 +15,8 @@ satisfies the original fixed-root order-preserving (5.15) hypothesis.
 The root-moving covariance needed to identify normalized component
 composition with the physical disconnected-union law is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

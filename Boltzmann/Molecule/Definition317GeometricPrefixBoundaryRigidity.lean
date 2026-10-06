@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.Section5ActualReductionCollisionGate
+module
+
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 
 /-!
 # Empty-history and terminal rigidity of arbitrary geometric witnesses
@@ -12,6 +14,8 @@ cases give a reverse collision implication for an empty physical past and
 geometric gate rejection at the original strict-domain terminal time.
 No uniqueness of intermediate relative embeddings is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

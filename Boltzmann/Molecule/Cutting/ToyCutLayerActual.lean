@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerData
-import Boltzmann.Molecule.Cutting.ToyCutLinkEnds
-import Boltzmann.Molecule.Cutting.ToyCutIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerData
+public import Boltzmann.Molecule.Cutting.ToyCutLinkEnds
+public import Boltzmann.Molecule.Cutting.ToyCutIncidence
 
 /-!
 # Actual layer assignments for the complete C-cut
@@ -17,6 +19,8 @@ The layer certificate below is proved from the original molecule's layers,
 actual parent reflection, and actual endpoint incidences. No target lifespan
 or layer well-formedness certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
 
 /-!
 # The serial leaf's fixed carrier and the record of a two-sided cut
@@ -27,6 +29,8 @@ stated symmetry (pp. 79–81).
 Nonclaims: the incidence facts are produced separately; no measure statement
 and no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

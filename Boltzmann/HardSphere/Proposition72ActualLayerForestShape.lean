@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualForestAddresses
-import Boltzmann.Combinatorics.RankedForestPlaneEncoding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualForestAddresses
+public import Boltzmann.Combinatorics.RankedForestPlaneEncoding
 
 /-!
 # The exponential-size shape of the actual layer spanning forest
@@ -14,6 +16,8 @@ This is the actual shape factor. Full atom/port/serial/end decorations,
 extra-bond recombination and a complete molecule isomorphism decoder are
 still required before it can count complete molecule classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

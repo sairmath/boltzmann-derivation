@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathExactF
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedLayer
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathExactF
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedLayer
 
 /-!
 # Exact one-layer F-membership of the existing isolated free piece
@@ -9,6 +11,8 @@ contains one of its original lines, and both lines carry the previously
 proved positive root labels. The only quantitative premise is the literal
 strict cap `1 < Lambda`, which also admits its two particle lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

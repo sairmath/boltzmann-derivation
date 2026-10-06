@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOption1NativeEntry
-import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
-import Boltzmann.Molecule.Cutting.Prop1218CleanupGainComposition
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorUpperTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOption1NativeEntry
+public import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
+public import Boltzmann.Molecule.Cutting.Prop1218CleanupGainComposition
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorUpperTwo
 
 /-!
 # Actual Option 1 source branches give original gain after one cleanup
@@ -14,6 +16,8 @@ full-component budget and rho are unchanged. No original whole-state or
 native D premise is needed. This closes these two source branches, not the
 remaining small-G/small-M2 stages of Proposition 12.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

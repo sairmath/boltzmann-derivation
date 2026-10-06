@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
 
 /-!
 # Paper-root global identity closure for equation (5.39)
@@ -15,6 +17,8 @@ unchanged.  Neither equality is inferred from broad placement coverage, and
 the global equation-(5.39) identity is derived rather than retained as a
 field of this boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

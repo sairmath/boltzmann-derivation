@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalGaussianValueInvariant
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianValueInvariant
 
 /-!
 # Actual positive frozen gain-loss iterates and one Gaussian value invariant
@@ -23,6 +25,8 @@ existing representative is claimed. The actual full sphere and positive
 collision kernel remain inside every successor. No fresh weight reserve
 is spent at successive indices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

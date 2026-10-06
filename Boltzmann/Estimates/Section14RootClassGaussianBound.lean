@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14TreeClassRootIntegrable
-import Boltzmann.Estimates.Section14TreeClassInputBound
-import Boltzmann.Estimates.GaussianCollisionMoment
+module
+
+public import Boltzmann.Estimates.Section14TreeClassRootIntegrable
+public import Boltzmann.Estimates.Section14TreeClassInputBound
+public import Boltzmann.Estimates.GaussianCollisionMoment
 
 /-! # Proposition 14.4: an actual Gaussian majorant for physical class-root sums -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

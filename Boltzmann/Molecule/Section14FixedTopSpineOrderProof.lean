@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
 
 /-!
 # One atom per terminal, in the peel order (node B4, F2)
@@ -25,6 +27,8 @@ by induction on the sided spine:
 Only the actual cut tree, its literal terminal enumeration and its literal
 atom partition are used; no fixed-top, step-law or analytic hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

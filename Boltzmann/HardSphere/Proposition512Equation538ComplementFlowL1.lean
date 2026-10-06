@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
-import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
-import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
+public import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # The fixed-complement flow integral in equation (5.38)
@@ -20,6 +22,8 @@ fiber series is explicitly required to be summable.  No product Fubini
 theorem, infinite operator-series interchange, retained-subset reindexing,
 or complete equation (5.38) is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

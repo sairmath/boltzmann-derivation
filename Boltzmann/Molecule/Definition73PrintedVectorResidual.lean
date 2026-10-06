@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
 
 /-!
 # The literal vector residuals in Definition 7.3
@@ -20,6 +22,8 @@ This is only the local vector-coordinate block. No scalar radial residual,
 full history Jacobian, global Delta product, physical realization, or
 incoming-position volume replacement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

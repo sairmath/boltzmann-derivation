@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
 
 /-!
 # Stage 4(iii): an actual full upper-component UP branch
@@ -8,6 +10,8 @@ A genuine UD partition forces the single lower boundary to point outwards.
 Its upper endpoint selects a full actual component with that same boundary;
 one existing fixed-UP branch processes it while retaining its literal complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

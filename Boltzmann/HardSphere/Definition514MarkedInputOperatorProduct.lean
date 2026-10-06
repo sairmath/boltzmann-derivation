@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
-import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
+public import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
 
 /-!
 # Existing local lifts on the actual marked equation-(5.42) input
@@ -18,6 +20,8 @@ remain. No additional input-factorization premise is introduced. This is
 not the missing identification of the ambient physical Penrose operator
 with the ordered composition, nor an interchange of signed fiber sums.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

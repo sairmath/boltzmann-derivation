@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
 
 /-!
 # The actual one-fixed-top singleton source in its native free top phase
@@ -23,6 +25,8 @@ is added. The literal shape excludes empty spectator top ends rather than
 silently deleting them. Angular normalization, estimates, physical fixed
 fibers and a full Proposition 9.2 conclusion are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

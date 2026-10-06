@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
 
 /-!
 # The branch domination of the per-piece (14.28) assembly (node B5, item 2, proof)
@@ -25,6 +27,8 @@ regularized molecule with the constant root tuple `z = freeTransport (-query) ph
   `original`, in the time domain of the root boundary, which is that of `M`
   (`section14RootBoundary_timeDomain_iff`), so their projection lies in the projected domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

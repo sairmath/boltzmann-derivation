@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Complete free-state retention on the actual kept-C native fiber
@@ -10,6 +12,8 @@ kernel supplies this retention, including all empty edges and real clocks.
 Its mass is not divided out or assumed one; no ambient AE fact is moved to
 a contact measure. This is the C counterpart of the existing O fiber laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

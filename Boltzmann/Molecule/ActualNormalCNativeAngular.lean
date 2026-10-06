@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual bottom-C angular source through its native fixed-child update
@@ -16,6 +18,8 @@ The remaining local-kernel consumer must align the copied anchor and raw
 anchor under the OWN free source before using its angular formula. No
 pointwise equality of those distinct raw coordinates is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

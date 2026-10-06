@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
-import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
+public import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
 
 /-!
 # Actual piece and boundary maps of the full recursive source equivalence
@@ -10,6 +12,8 @@ node. Its outgoing and incoming label laws use the same recursively
 induced boundary correspondence. The entire source tree and all original
 fixed/free end data are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

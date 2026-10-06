@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
-import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
-import Boltzmann.HardSphere.Equation587OriginalRecursiveWeightNaturality
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
+public import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveWeightNaturality
 
 /-!
 # Actual glued fibers under the complete original source equivalence
@@ -11,6 +13,8 @@ Complete fiber weights are reindexed on one common conull set, with the
 actual transported edge conventions and the deletion family derived from
 the supplied original family. No fiber is collapsed to a target term.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561SingleOrbitWeight
-import Boltzmann.HardSphere.Section5Equation561SingleRootPhase
+module
+
+public import Boltzmann.HardSphere.Section5Equation561SingleOrbitWeight
+public import Boltzmann.HardSphere.Section5Equation561SingleRootPhase
 
 /-!
 # The single-orbit factor at the literal ambient phase z_r
@@ -9,6 +11,8 @@ its actual normalized single factor is evaluated at z_r for the discarded
 root r, exactly as in (5.61). The original printed (5.15) remains an explicit
 operator input; encoded component orbit permutations are never discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

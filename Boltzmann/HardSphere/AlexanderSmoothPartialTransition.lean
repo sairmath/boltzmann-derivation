@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
 
 /-!
 # Smooth composition of actual partial quotient transitions
@@ -10,6 +12,8 @@ both carrier tests and uses the actual inverse order. Physical matching
 flows construct the predicate; a later finite continuation must preserve
 it rather than inferring regularity from its trajectory values alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

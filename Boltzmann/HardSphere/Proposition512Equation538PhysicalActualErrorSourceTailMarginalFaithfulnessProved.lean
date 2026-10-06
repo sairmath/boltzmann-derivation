@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
 
 /-!
 # Physical source-tail marginal residual after proving faithfulness
@@ -16,6 +18,8 @@ dependencies.  Private witnesses verify that the resulting residual feeds
 the existing canonical-residual and original bridge-boundary constructors
 without any further premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

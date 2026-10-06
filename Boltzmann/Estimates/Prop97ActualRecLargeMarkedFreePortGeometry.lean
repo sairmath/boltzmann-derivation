@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
 
 /-!
 # Actual marked-union geometry before the recLarge physical replay
@@ -11,6 +13,8 @@ On the SAME free general-cut carrier its physical port reader consequently
 reads the original edge, with no serial diagonal premise. The toy marked
 UP tally is not identified with that carrier by these statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

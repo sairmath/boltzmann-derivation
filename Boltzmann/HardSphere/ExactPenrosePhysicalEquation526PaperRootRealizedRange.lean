@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ComponentPartitionAssembly
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ComponentPartitionAssembly
 
 /-!
 # Exact paper-root realized range for physical equation (5.26)
@@ -26,6 +28,8 @@ Only carrier and equivalence semantics are provided here.  Scalar sums,
 operator families, and zero extensions to the broad pair carrier are consumer
 layers and are not part of this minimal structural interface.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

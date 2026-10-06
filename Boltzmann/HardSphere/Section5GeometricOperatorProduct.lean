@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricPieceOperators
-import Boltzmann.HardSphere.Section5GeometricSourceNullImages
+module
+
+public import Boltzmann.HardSphere.Section5GeometricPieceOperators
+public import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 
 /-!
 # Ordered original source-piece operators and the actual lifespan shears
@@ -9,6 +11,8 @@ arbitrary real inputs. Each indicator is evaluated at its actual prefix
 input. This is the actual finite-fiber expansion of the geometric piece
 product; the whole selected geometric operator comparison is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

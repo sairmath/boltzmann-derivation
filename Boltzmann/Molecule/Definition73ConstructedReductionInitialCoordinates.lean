@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
-import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+public import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
 
 /-!
 # Initial coordinates of the actual constructed general reduction
@@ -21,6 +23,8 @@ retained, as are all original lines and empty ends. These are pointwise
 identities, not prescribed-flow, physical-indicator or positive-mass claims,
 and do not alter the separate printed sign in equation (7.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

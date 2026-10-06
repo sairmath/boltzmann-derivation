@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Original Tally from an actual elementary operation branch
@@ -10,6 +12,8 @@ raw serial steps preserve their exact component data and free-before-fixed
 order. The actual final elementary classification then gives an original
 complete Tally. This does not produce a Stage 4 or MAINUD execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

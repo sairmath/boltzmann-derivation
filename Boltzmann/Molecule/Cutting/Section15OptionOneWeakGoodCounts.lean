@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodTarget
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodTarget
 
 /-!
 # Option 1: the original weak-three numerical gain
@@ -10,6 +12,8 @@ atoms inject into distinct singleton positions. This proves the printed
 `|Y1| / 10 - rho(A) - 1` constant without assuming any good count. These
 original-piece counts are not yet a complete-output native reader theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

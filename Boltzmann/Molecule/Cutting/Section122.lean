@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.RunHistory
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.RunHistory
 
 /-!
 # Section 12.2-12.3: Lemmas 12.6 and 12.7, Propositions 12.9 and 12.10
@@ -58,6 +60,8 @@ NOT FORMALIZED HERE:
   Proposition 12.10, and the cutting-sequence case analysis of Lemma 12.6
   (which atom of `{n, n'}` is cut first, and the final `{33B}` contradiction).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

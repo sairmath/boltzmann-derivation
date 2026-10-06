@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularPenroseGraphSum
-import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
-import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularPenroseGraphSum
+public import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
+public import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
 
 /-!
 # The complete actual regular aggregate as its original graph sum
@@ -10,6 +12,8 @@ disjoint trace masks, fixed-root equivalence and complete complement collapse
 then reindex only these regular terms. Every actual input and raw fiber is
 retained; no identity is obtained by subtracting an error expansion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

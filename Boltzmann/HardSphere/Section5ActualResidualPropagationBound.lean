@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
 
 /-!
 # The actual regular propagation has its literal finite-class L1 bound
@@ -13,6 +15,8 @@ residual. Each class retains its own actual particle count.
 This is the analytic finite-class bound. No logarithmic enumeration bound
 or replacement of a class's particle count by the root count is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # Actual owned ports of the standalone fixed state
@@ -10,6 +12,8 @@ can differ from the canonical state convention. A pairwise involution gives
 the exact form correspondence while preserving owners and serial pairs.
 The native incidence and its port sides are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
 
 /-!
 # Recovering complete original particle lines from local serial components
@@ -10,6 +12,8 @@ case. It does not assume the old-line projection is injective on arbitrary
 cut incidence. This supplies the line-carrier reconstruction needed by
 the Proposition 7.2 decoder once its complete edge map is available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

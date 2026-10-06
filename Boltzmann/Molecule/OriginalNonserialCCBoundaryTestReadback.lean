@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.NativeTerminalPositionMap
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.NativeTerminalPositionMap
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
 
 /-!
 # The original raw boundary test in actual terminal-position coordinates
@@ -24,6 +26,8 @@ support, positive epsilon, hemisphere, supplied readback or integrability
 premise is assumed. Support remains necessary for the later integral gain.
 This pointwise majorant is not a whole-source or physical-fiber assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryResidual
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryResidual
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Measurable embedding of the actual strict printed-history coordinates
@@ -25,6 +27,8 @@ positive measure. No Jacobian, measure transport, grazing nullity, product
 of distributions, or global Delta identification is claimed. Every real
 diameter, dimension, actual bottom end and empty-atom case is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

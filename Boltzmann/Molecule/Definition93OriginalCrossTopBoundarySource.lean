@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopReversedSource
-import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
-import Boltzmann.Molecule.Definition93SerialContactNativeBoundarySource
-import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopReversedSource
+public import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
+public import Boltzmann.Molecule.Definition93SerialContactNativeBoundarySource
+public import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # The original cross-top source with its literal native fixed-boundary test
@@ -26,6 +28,8 @@ measurable-profile, finite-mass, positive reflected-domain or physical
 fixed-fiber premise. This is a weighted whole-source identity, not a
 marginal or Radon--Nikodym theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

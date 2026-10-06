@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixBase
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
-import Boltzmann.Molecule.Definition73PastHistoryJointReversal
-import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixBase
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+public import Boltzmann.Molecule.Definition73PastHistoryJointReversal
+public import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
 
 /-!
 # Constructed backward kernels for the actual growing histories
@@ -22,6 +24,8 @@ by this constructed backward kernel. All bottom labels and all past
 outputs/times are kept, including atom-free lines. This is not a fixed-input
 density, a physical prescription theorem, unrestricted Delta or cut gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

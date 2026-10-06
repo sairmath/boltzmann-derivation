@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountCode
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountCode
 
 /-!
 # Section 15 count, step S4: cardinality of the reduced carrier
@@ -24,6 +26,8 @@ explicit numerical hypotheses on `q`.
 Nonclaims: no statement about Proposition 6.3, equation (3.20) or FRONT's
 carrier; the class-level count is assembled in the next module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

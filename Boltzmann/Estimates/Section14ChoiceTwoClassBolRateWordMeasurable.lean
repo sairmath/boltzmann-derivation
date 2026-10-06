@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Measurability of the steps of the ordered terminal integral (node B5)
@@ -10,6 +12,8 @@ so local factors are measurable in the replacement, and the inner step of a
 two-step block is measurable in the outer replacement
 (`measurable_pair_inner`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

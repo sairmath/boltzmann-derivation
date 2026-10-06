@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily
 
 /-!
 # Canonical witnesses for the component-restriction consumer fields
@@ -12,6 +14,8 @@ of the restriction, and the label matching is the canonical label clause.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

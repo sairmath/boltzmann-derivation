@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
 
 /-!
 # Exact degree loss at the boundary of a terminal SELECT union
@@ -16,6 +18,8 @@ degree identity gives the exact boundary indicator, with all old adjacency
 and intactness read in the same whole current state. No connectivity of
 the entire union or original degree-four premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

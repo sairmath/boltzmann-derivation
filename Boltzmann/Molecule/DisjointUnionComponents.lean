@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.DisjointUnion
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.DisjointUnion
 
 /-!
 # Complete components of a molecule disjoint union
@@ -14,6 +16,8 @@ This file proves that statement directly at the generated connectivity
 relation and constructs the resulting component equivalence.  It does not
 assert that a disjoint union belongs to any created-molecule target class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

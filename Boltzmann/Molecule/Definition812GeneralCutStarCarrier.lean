@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutLinePath
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutLinePath
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exact nonfixed phase-edge carrier of the actual relined general cut
@@ -17,6 +19,8 @@ edge phase label. Local O factors and prescribed fixed phases must still
 provide the separate integral correspondence. No such operator equality is
 asserted here, and no cardinality equality replaces a carrier equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

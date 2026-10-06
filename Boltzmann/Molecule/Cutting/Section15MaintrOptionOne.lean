@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
 
 /-!
 # MAINTR Option 1: actual structural output counts
@@ -9,6 +11,8 @@ executor is used, including the two free macros and final direct sweep.
 The no-two structural premise stays explicit. The physical Y₁ gain,
 good/bad accounting, and Proposition 15.10 as a whole are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

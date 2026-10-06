@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowOpenness
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowOpenness
 
 /-!
 # A genuine global original from all literal finite windows
@@ -15,6 +17,8 @@ This supplies the exact reverse inclusion needed to identify the global
 physical carrier with the countable intersection of full window domains.
 It does not replace that carrier by a merely sufficient residual subset.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

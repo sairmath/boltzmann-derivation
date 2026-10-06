@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedFreePresentation
-import Boltzmann.Molecule.ActualDeletedFreeBottom
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreePresentation
+public import Boltzmann.Molecule.ActualDeletedFreeBottom
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
 
 /-!
 # Actual free-output regular extensions across deletion
@@ -12,6 +14,8 @@ regular-extension existence for arbitrary complete-state events.
 No source law, normalization, linked isomorphism or singleton-empty premise
 is supplied. This is the concrete existence input for the raw zero/Dirac law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

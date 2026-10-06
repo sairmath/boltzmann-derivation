@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixBranchPresentation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixBranchPresentation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Exact associated-state restriction to the all-line raw atom prefix
@@ -21,6 +23,8 @@ fixed ends; it does not assert that all coordinates are integrated. No
 target layer assignment, associated time domain, volume transformation,
 grazing-null statement, physical indicator or history oracle is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

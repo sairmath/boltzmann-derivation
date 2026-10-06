@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
+module
+
+public import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
 
 /-!
 # Native boundary phases outside both original clocks
@@ -13,6 +15,8 @@ clock restriction or finiteness premise. The actual native profile must
 be supplied by its proved measurability theorem; this lemma alone is not
 a singular source disintegration or an every-fixed boundary identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

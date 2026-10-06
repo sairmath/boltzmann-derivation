@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyModels
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModels
 
 /-!
 # Actual execution carriers for Definition 11.21
@@ -8,6 +10,8 @@ is a pair. All output identities and their chronological order are retained
 in the existing `ToyTwoConnRun`. The proofs below make no elementary-output
 or numerical gain assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

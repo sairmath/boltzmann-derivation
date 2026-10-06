@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryKernel
-import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryKernel
+public import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
 
 /-!
 # Exact causal incoming readers on reduced output histories
@@ -22,6 +24,8 @@ coordinates. It supplies neither time restrictions nor a complete dependent
 history-product assembly, ambient/singular measure identification, physical
 indicator, or global Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualSingletonNumeric
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualSingletonNumeric
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
 
 /-!
 # Complete original Option 2 tally with unchanged physical weak gain
@@ -10,6 +12,8 @@ recorded free/bond history to the original physical variables; the entire
 original weak count, including every unordered pair, is at most twice
 its good count. The history is constructed here, not an external premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

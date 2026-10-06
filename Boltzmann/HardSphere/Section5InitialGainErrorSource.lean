@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.HardSphere.Section5InitialGainStructuralGluing
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
-import Boltzmann.HardSphere.Section5FullSourcePaperHistory
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.HardSphere.Section5InitialGainStructuralGluing
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistory
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # The actual corrected prefix at its original error terminal
@@ -15,6 +17,8 @@ support, first-forest qualification or geometric conclusion is assumed.
 The existing error-splice theorem consumes these produced data with the
 original terminal and prefix root caps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

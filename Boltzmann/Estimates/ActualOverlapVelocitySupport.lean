@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualOverlapVelocityImage
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+module
+
+public import Boltzmann.Estimates.ActualOverlapVelocityImage
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Actual all-selected-O source support in the P9.9 velocity image
@@ -22,6 +24,8 @@ This is the all-O support/indicator application, not mixed-C (9.74), the
 angular volume estimate, independent terminal composition or full P9.9.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

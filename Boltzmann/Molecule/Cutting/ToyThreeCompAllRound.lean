@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllCore
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllOnes
-import Boltzmann.Molecule.Cutting.ToyThreeCompCleanupSplit
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllCore
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllOnes
+public import Boltzmann.Molecule.Cutting.ToyThreeCompCleanupSplit
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestGain
 
 /-!
 # The first actual round of every 3COMPUP run
@@ -11,6 +13,8 @@ component sweeps, and return to selection are extracted from the given
 trace. Their existing carrier identities pay the potential drop with the
 actual chronological outputs of that same round.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

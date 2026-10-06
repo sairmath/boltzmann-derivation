@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
 
 /-!
 # Reverse fibers of the rooted and truncated Penrose map
@@ -9,6 +11,8 @@ the previously operated components and the breadth-first choices through
 the stopping component, while clause (6) prevents an outside cluster from
 being discovered before the last retained cluster.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

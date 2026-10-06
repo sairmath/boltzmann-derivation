@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformClose
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformClose
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
 
 /-!
 # One geometry-only actual tally counts all native near families
@@ -9,6 +11,8 @@ candidate, dimension or physical state. Its uniform actual close-pair
 witnesses and proved finite good-step fibers then bound every candidate's
 literal supported near set on that SAME tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

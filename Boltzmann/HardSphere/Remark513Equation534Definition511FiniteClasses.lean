@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Remark513Equation534Definition511
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Remark513Equation534Definition511
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Equation-(5.34) orbit sums with no finiteness instance premise
@@ -16,6 +18,8 @@ restates the two identities without the instance premise.
 These are removals of a hypothesis.  Every other input, and both displayed
 identities, are unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

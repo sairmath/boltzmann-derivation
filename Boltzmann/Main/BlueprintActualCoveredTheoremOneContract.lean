@@ -1,5 +1,7 @@
-import Boltzmann.Main.BlueprintTheoremOneContract
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Main.BlueprintTheoremOneContract
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # I4: the actual-object contract on the covered factor family
@@ -24,6 +26,8 @@ The private scalar helpers below mirror the frozen module's private
 implementation verbatim (Lean privacy is module-scoped); no frozen
 declaration is renamed, removed or altered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

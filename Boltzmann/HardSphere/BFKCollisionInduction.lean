@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKCollisionBlocks
+module
+
+public import Boltzmann.HardSphere.BFKCollisionBlocks
 
 /-!
 # Finite-alphabet closure of the BFK collision induction
@@ -13,6 +15,8 @@ The recurrence retains both the incomplete-block `+ 1` and the final short
 suffix. In particular its empty-alphabet value is zero while its one-label
 value is positive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

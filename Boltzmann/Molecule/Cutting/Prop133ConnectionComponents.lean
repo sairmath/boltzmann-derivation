@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
 
 /-!
 # Original lower-component split in Proposition 13.3
@@ -8,6 +10,8 @@ one- or two-connection atoms. Choosing one such atom per component is
 injective because original bond components are disjoint. The two-way
 half split follows from the exact component partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

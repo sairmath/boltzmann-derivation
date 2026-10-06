@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Exact serial two-top coefficient to uniform logarithmic bound
@@ -19,6 +21,8 @@ real Cstar and endpoint phases. Both angular logarithms remain and one
 scalar absorption yields coefficient one at ((d+1)*max(0,Cstar)+3).
 No source/L1/physicalDelta/ambient-essential or fullP9.3 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.IntervalDuhamelAE
+module
+
+public import Boltzmann.Estimates.IntervalDuhamelAE
 
 /-!
 # Actual characteristic time integrability from separate gain and loss bounds
@@ -22,6 +24,8 @@ velocity upgrade, or modification of the original density is used.
 The unordered half-open integration interval is explicit; admitted target
 times include zero, and the physical interval may be a singleton.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

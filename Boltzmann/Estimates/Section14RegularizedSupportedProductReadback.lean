@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Estimates.Section14RootSegmentGaussianReadback
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Estimates.Section14RootSegmentGaussianReadback
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual Point4 terminal product keeps the original supported factor
@@ -12,6 +14,8 @@ by the original speed product. Point4 copying preserves both quantities.
 Consumer: the original uniform B and Gaussian allocation on the actual
 regularized terminal word in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

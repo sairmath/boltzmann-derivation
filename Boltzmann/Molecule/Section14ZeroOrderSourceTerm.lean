@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ZeroOrderPhysicalIntegral
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderPhysicalIntegral
 
 /-!
 # The zero-order term on the original source's external root labels
@@ -7,6 +9,8 @@ Read the proved physical integral through the unchanged realization
 interface used by (3.16). The original one-based singleton root label and
 the original layer index are retained in the free term of (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

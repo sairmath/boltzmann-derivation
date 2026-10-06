@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Naturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedRerootRecovery
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Naturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedRerootRecovery
 
 /-!
 # Exact recombination reduction for physical equation (5.26)
@@ -22,6 +24,8 @@ No retained-reroot stability, inverse gluing construction, or recombination
 criterion is inhabited here.  In particular, this file does not silently
 assume the missing total disconnected-union and O-creation constructors.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+module
+
+public import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
 
 /-!
 # Equation-(5.70) triangular construction boundary for Penrose cumulants
@@ -49,6 +51,8 @@ does not supply the separate empty-target normalization.  The module proves
 neither an unconditional full equation (5.79), the estimates (5.81)--(5.82),
 Proposition 5.18 from its hypotheses, a rate, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

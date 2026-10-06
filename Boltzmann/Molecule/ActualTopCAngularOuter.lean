@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCSourceAngular
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualTopCSourceAngular
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual top-C angular insertion outside the actual free raw source
@@ -12,6 +14,8 @@ every original clock are retained. Both source construction choices are
 changed by the existing actual equality, never by an alignment premise.
 This is an outer-integral consumer, not copied-fixed or native readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

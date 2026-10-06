@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
-import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
+module
+
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+public import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
 
 /-!
 # The certified C12 native lower carrier on the final qualified leaf
@@ -17,6 +19,8 @@ The only public input is the frozen CertifiedOutput. Its nativeLower field
 must still be produced by cc from the selected branch. This transport does
 not choose that branch or prove the C12 producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

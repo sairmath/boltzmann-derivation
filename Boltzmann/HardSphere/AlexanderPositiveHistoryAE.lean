@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteIncomingReduction
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteIncomingReduction
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # Actual positive-history C-reduction witnesses almost everywhere
@@ -14,6 +16,8 @@ The almost-everywhere theorem constructs an actual certificate BEFORE
 quantifying over observations and bands. It does not fabricate a total
 certified flow on singular initial states or validate the first-band oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

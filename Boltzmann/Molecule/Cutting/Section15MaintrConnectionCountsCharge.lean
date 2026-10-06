@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsPotential
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
-import Boltzmann.Molecule.Cutting.ToyMainGain
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsPotential
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
+public import Boltzmann.Molecule.Cutting.ToyMainGain
 
 /-!
 # Original cross-bond charges of the actual MAINTR core
@@ -11,6 +13,8 @@ existing Section 11 distinct-port charge bounds and lower potential give
 the stronger estimate `live connections <= 5 * pair events + components`.
 No desired connection gain or final pair-count inequality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

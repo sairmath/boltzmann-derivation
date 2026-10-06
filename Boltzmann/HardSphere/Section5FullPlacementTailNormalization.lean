@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullQuotientTailIntegrals
+module
+
+public import Boltzmann.HardSphere.Section5FullQuotientTailIntegrals
 
 /-!
 # Original placement fibers carry the complete full marginal terms
@@ -9,6 +11,8 @@ by the original ambient action, so the proved actual tail normalization
 descends to the existing placement-fiber equivalences without a coverage
 or same-output pointwise covariance assumption.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
-import Mathlib.Data.List.Sort
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+public import Mathlib.Data.List.Sort
 
 /-!
 # Literal schedule restriction to the two actual general-cut outputs
@@ -22,6 +24,8 @@ Empty output carriers require no additional case or inhabitance premise.
 No schedule-independence theorem, tie nullity, bottom-measure product law,
 fixed-end parameter disintegration, or Proposition 8.14 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

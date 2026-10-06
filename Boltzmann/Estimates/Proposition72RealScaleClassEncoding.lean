@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72OriginalClassEncoding
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
-import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
+module
+
+public import Boltzmann.HardSphere.Proposition72OriginalClassEncoding
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+public import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
 
 /-!
 # Original real-scale regular-F class injection into the whole finite code
@@ -11,6 +13,8 @@ and Definition-7.1 rho. Auxiliary scales supply structural membership only.
 The common finite line cap uses the ORIGINAL epsilon and size exponent.
 The actual full reader and full labeled decoder prove the class injection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
-import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
+public import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Actual physical AL-prime factors and equation (5.29) from supplied dynamics
@@ -18,6 +20,8 @@ and equality of the full input function. The AE assertion concerns factors
 before transport; it does not construct an old global builder or identify
 the post-transport paper operator from an ambient AE identity alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

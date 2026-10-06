@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryRadonNikodym
-import Boltzmann.Molecule.IteratedSignedLowerDecomposition
-import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryRadonNikodym
+public import Boltzmann.Molecule.IteratedSignedLowerDecomposition
+public import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Signed original-boundary density under either paper hypothesis
@@ -31,6 +33,8 @@ The AE carrier is native ALL-fixed volume, not an ambient test measure
 restricted to a singular collision source. This is not an every-boundary
 fiber limit, unrestricted physical Delta or complete Proposition 9.3 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSingletonComplementEmpty
-import Boltzmann.Molecule.ActualComplementPartnerReadback
+module
+
+public import Boltzmann.Molecule.ActualSingletonComplementEmpty
+public import Boltzmann.Molecule.ActualComplementPartnerReadback
 
 /-!
 # The actual normal-three deleted site's incoming pair
@@ -12,6 +14,8 @@ An arbitrary genuine original site presentation is retained: its two actual
 bottom ports determine the displayed ordering, before any phase is supplied.
 This is a pointwise reader theorem, not a source or angular-measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

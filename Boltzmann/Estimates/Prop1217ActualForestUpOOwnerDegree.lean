@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUpForestDegree
-import Boltzmann.Molecule.Cutting.RunDecomposition
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpForestDegree
+public import Boltzmann.Molecule.Cutting.RunDecomposition
 
 /-!
 # O owners in the strict focus of the actual forest UP
@@ -14,6 +16,8 @@ owner is cut. No gain, piece-shape or final counting conclusion is an input.
 This is the necessary raw-state predecessor for selected original bottom-end
 owner payment on the actual retained forest tail; it does not select a tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

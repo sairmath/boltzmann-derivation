@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCFixedRefinement
-import Boltzmann.Molecule.ActualTopCJointNativeSource
-import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
+module
+
+public import Boltzmann.Molecule.ActualTopCFixedRefinement
+public import Boltzmann.Molecule.ActualTopCJointNativeSource
+public import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 
 /-!
 # Genuine joint and literal consumers of one actual top-C fixed refinement
@@ -16,6 +18,8 @@ Only the actual top normal-C co-singleton fixed child, refined once by its
 total atom selection, is covered. No arbitrary fixed tree, bottom branch,
 conditional source premise, event descent or normalization is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

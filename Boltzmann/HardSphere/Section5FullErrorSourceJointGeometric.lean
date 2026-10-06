@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
-import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
 
 /-!
 # The actual exceptional terminal consumes its original regular PAPER history
@@ -13,6 +15,8 @@ retains every original nonroot coordinate and may be infinite.
 This is the necessary joint terminal step. Identification with the appended
 structural whole-Q product is a separate coordinate readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

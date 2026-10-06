@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
 
 /-!
 # Original identities of the actual bad 33A output pairs
@@ -13,6 +15,8 @@ bad count in the actual factor bound, not an assumed exceptional budget.
 Primitivity, strong degeneracy and the original Reduction 1 budget are
 not claimed here; they must be proved for the relevant subfamily.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

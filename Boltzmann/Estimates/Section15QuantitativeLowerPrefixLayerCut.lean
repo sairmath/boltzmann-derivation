@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5LayerCutNaturality
+module
+
+public import Boltzmann.Molecule.Section5LayerCutNaturality
 
 /-!
 # Isomorphic actual layer cuts from a layer-local carrier correspondence
@@ -27,6 +29,8 @@ of `M<ℓ` and the same layer of `M` have isomorphic actual cuts, although
 Nonclaims: nothing is said about any other layer, about the whole molecules,
 or about physical labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

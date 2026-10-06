@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
 
 /-!
 # Exact original-threshold arithmetic for Proposition 13.2
@@ -7,6 +9,8 @@ These scalar inequalities use upsilon = 3^(-d-1) and exactly
 A = 32 upsilon^-2. The actual execution supplies (13.2), (13.3),
 coverage and both cost bounds in the subsequent source theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

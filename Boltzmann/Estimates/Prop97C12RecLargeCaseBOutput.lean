@@ -1,15 +1,17 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBPlanOutput
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceTwo
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceOneThree
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJUp
-import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
-import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerOptionalComplementBadBound
-import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
-import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
-import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBPlanOutput
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceTwo
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceOneThree
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJUp
+public import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
+public import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerOptionalComplementBadBound
+public import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
+public import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # Case B of Proposition 12.11 (cc, Reduction 1)
@@ -40,6 +42,8 @@ every threshold.
 
 Nonclaims: no other branch of Reduction 1 is touched here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutNativeInputs
-import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
-import Boltzmann.Estimates.Section14FirstCutAllFixedSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Estimates.Section14FirstCutNativeInputs
+public import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
+public import Boltzmann.Estimates.Section14FirstCutAllFixedSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # SAME physical Q in the actual all-fixed native remainder source
@@ -13,6 +15,8 @@ ALL-fixed chart inverse. Its genuine kernel therefore consumes this SAME
 recovered physical Q without an ambient-volume slice argument.
 This is the native remainder assembly for physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

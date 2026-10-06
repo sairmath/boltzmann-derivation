@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
-import Boltzmann.Molecule.Cutting.ToyPolygonCollisionOccurrences
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+public import Boltzmann.Molecule.Cutting.ToyPolygonCollisionOccurrences
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
 
 /-!
 # Original candidate collision atoms and actual separated-trajectory events
@@ -17,6 +19,8 @@ No atom is replaced by a cardinality-selected index. This is an event-carrier
 bridge; the maximal-piece and port fields of a full topological reduction
 are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

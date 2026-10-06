@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
 
 /-!
 # Finite integral of the canonical-`H0` `f^A(0)` cumulant majorant
@@ -47,6 +49,8 @@ sources, and it infers no termwise fact from an aggregate identity.  It does
 not prove equation (5.71), complete equation (5.82), Proposition 5.18, a
 zero-time epsilon rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

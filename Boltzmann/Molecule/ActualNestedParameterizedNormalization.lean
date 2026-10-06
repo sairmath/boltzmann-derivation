@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedParameterizedStates
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Original normalization and signed clocks for the three actual outputs
@@ -18,6 +20,8 @@ nor a new source L1 or limit theorem. Clock reindexing alone does not split
 the original strict domain or authorize Fubini on nonintegrable tests.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Exact free continuation on an original line with no selected atom
@@ -25,6 +27,8 @@ clock, horizon, supplied phase alignment or chosen-walk agreement is used.
 This does not assign target layers or links, shorten a source band, identify
 a history oracle, or assert an associated reduction or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

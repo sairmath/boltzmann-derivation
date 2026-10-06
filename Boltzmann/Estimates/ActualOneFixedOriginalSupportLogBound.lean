@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The event-free original one-fixed support bound
@@ -31,6 +33,8 @@ This is the event-free first-fixed-bottom regular-source bound, not an
 ambient essential-supremum transfer, another fixed orientation,
 unrestricted Delta, the weighted near/far assembly, or complete P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

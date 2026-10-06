@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ReferenceNearTerminal
-import Boltzmann.Estimates.Section14CThreePortPositionGain
-import Boltzmann.Estimates.Section14OThreePortPositionGain
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearTerminal
+public import Boltzmann.Estimates.Section14CThreePortPositionGain
+public import Boltzmann.Estimates.Section14OThreePortPositionGain
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # The original near reference branch gives the SAME input's actual gain
@@ -12,6 +14,8 @@ native shape, port exclusion and position/order condition is constructed
 from the original tally, contacts and near branch. The exact paper upsilon,
 C/O logarithmic powers and small-epsilon thresholds are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

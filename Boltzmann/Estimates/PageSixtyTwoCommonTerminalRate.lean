@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # Representation-neutral terminal Step-3 and Step-5 budgets
@@ -42,6 +44,8 @@ legacy enumeration, reverse representation map, or aggregate-to-termwise
 inference.  It proves neither Proposition 5.18 nor a uniform-time or Theorem 1
 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

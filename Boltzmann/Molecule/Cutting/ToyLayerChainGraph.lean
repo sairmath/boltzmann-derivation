@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
 
 /-!
 # Literal layer forests and cross-bond counts in the chain family
@@ -8,6 +10,8 @@ original indices gives an injective child assignment and hence a forest in
 the literal multigraph, retaining edge identities. Cross bonds are exactly
 the central spine bond together with the explicitly indexed side bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

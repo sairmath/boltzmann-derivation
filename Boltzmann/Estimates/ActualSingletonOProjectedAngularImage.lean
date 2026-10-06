@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualOverlapVelocitySupport
-import Boltzmann.Estimates.SingletonVelocityCoordinates
-import Boltzmann.Molecule.ActualSingletonProjectedClock
-import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
+module
+
+public import Boltzmann.Estimates.ActualOverlapVelocitySupport
+public import Boltzmann.Estimates.SingletonVelocityCoordinates
+public import Boltzmann.Molecule.ActualSingletonProjectedClock
+public import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
 
 /-!
 # The actual singleton O angular integral on its velocity and clock image
@@ -21,6 +23,8 @@ estimate that continuation, identify an independent remaining operator,
 or claim the full mixed/multiple-component (9.74).
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514SupportInjectiveFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514SupportInjectiveFlowFactorization
 
 /-!
 # Component reduction indicators and inherited-input flow factorization
@@ -23,6 +25,8 @@ indicators is not identified here with an ambient molecule indicator or a
 Penrose cumulant.  Thus this is a conditional physical-input factorization,
 not equation (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

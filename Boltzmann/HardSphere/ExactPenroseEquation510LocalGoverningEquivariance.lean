@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
-import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
+public import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 
 /-!
 # Local governing-value equivariance for equation (5.10)
@@ -20,6 +22,8 @@ names precisely the unresolved oracle/gate naturality used by the equation-
 those four coordinate changes, only at the actual pre-collision times where
 Definition 5.3(3b) reads it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

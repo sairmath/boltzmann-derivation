@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualPairRestoration
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairRestoration
 
 /-!
 # The literal original pair after-fixing shape
@@ -8,6 +10,8 @@ Its erased-atom fixed-port set is recovered here directly from the real
 component remainder: it differs by exactly the original unique fixed port
 at the surviving atom. No target after-fixing shape is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

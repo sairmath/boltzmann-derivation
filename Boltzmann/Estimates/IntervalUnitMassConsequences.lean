@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.IntervalMassPropagation
-import Boltzmann.Estimates.CollisionMassBound
-import Boltzmann.Estimates.CollisionVelocityCancellation
+module
+
+public import Boltzmann.Estimates.IntervalMassPropagation
+public import Boltzmann.Estimates.CollisionMassBound
+public import Boltzmann.Estimates.CollisionVelocityCancellation
 
 /-!
 # Actual whole-phase consumers of derived interval unit mass
@@ -20,6 +22,8 @@ equivalence, global regularity upgrade, or remaining Theorem 1 estimate is
 claimed. The unnormalized full-sphere and positive collision kernel remain
 those of the existing actual collision operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,4 +1,6 @@
-import Mathlib.Probability.Kernel.Composition.Lemmas
+module
+
+public import Mathlib.Probability.Kernel.Composition.Lemmas
 
 /-!
 # Definition 7.3: domination under an actual product-coordinate update
@@ -22,6 +24,8 @@ and has no s-finiteness, finite-mass, probability or Markov hypothesis.
 No actual prefix-input domination, physical event or time-nullity result
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

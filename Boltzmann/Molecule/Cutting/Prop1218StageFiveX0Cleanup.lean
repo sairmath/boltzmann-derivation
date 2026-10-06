@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudSets
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudSets
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
 
 /-!
 # Stage 5 removes the original X0 through actual upper cleanup
@@ -12,6 +14,8 @@ one removed child lowers an original degree-three atom to at most two,
 while two distinct downward lines create two fixed ends. Absence of C-top
 fixed ends prevents degree below two, so neither can survive termination.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

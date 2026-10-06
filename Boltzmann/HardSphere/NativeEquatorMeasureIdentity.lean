@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
+module
+
+public import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
 
 /-!
 # Full native equator incidence equality and arbitrary paired tests
@@ -22,6 +24,8 @@ including the dimension-two atomic perpendicular sphere. This does
 not establish the physical prescribed-boundary substitution, the
 Case 3 Jacobian estimate, or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

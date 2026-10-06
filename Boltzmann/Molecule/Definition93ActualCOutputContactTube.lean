@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoContactAffineTube
-import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactAffineTube
+public import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
 
 /-!
 # Actual C angular outputs in the two-contact affine tubes
@@ -20,6 +22,8 @@ direction. Times are arbitrary signed reals, including equal or zero
 times. Only A is divided by. These are pointwise implications, with no
 volume, source identity, collision indicator, or Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

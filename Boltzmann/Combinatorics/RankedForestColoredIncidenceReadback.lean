@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RankedForestColoredDecoding
+module
+
+public import Boltzmann.Combinatorics.RankedForestColoredDecoding
 
 /-!
 # Exact parent, child and child-slot readback for the recovered colored forest
@@ -9,6 +11,8 @@ parents/children and the precise local child slot of every original edge.
 These are proved readbacks of that decoder, needed to recover original
 ports; they are not additional hypotheses on a selected isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

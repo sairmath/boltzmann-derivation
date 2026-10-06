@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialCovariance
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialCovariance
 
 /-!
 # The restricted every-bottom fiber law of a nonserial `{33B}` leaf
@@ -39,6 +41,8 @@ The fiber law is NOT claimed for tests charging the complement of the
 separated set, nor above the threshold, nor in dimension below two. No
 estimate, normalization or physical operator identification is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathGoodScales
-import Boltzmann.Molecule.Cutting.ToyPathRootAlternatives
-import Boltzmann.Molecule.Cutting.ToyPathConstantRegime
-import Boltzmann.Molecule.Cutting.ToyPathSourceClauses
-import Boltzmann.Molecule.Cutting.ToyScheduledInput
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathGoodScales
+public import Boltzmann.Molecule.Cutting.ToyPathRootAlternatives
+public import Boltzmann.Molecule.Cutting.ToyPathConstantRegime
+public import Boltzmann.Molecule.Cutting.ToyPathSourceClauses
+public import Boltzmann.Molecule.Cutting.ToyScheduledInput
 
 /-!
 # One native candidate, its original root alternatives and literal Q branch
@@ -20,6 +22,8 @@ paper's qualitative regime; it is not claimed for arbitrary later C'. No
 physical collision, nonzero Delta contribution or general Proposition 10.4
 is asserted. The physical layers are [1,2], independent of the ambient L.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

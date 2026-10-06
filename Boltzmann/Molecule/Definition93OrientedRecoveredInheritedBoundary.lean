@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Original inherited boundary phases recovered from arbitrary actual cut pairs
@@ -20,6 +22,8 @@ as G. No bond, no-empty, complete fixed-end classification, positivity,
 dimension, all-C or phase-alignment hypothesis is introduced. These are
 coordinate readbacks, not an every-boundary source disintegration theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

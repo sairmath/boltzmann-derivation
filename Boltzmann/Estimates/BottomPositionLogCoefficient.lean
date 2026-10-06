@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Exact logarithmic coefficient for the bottom-position tube bound
@@ -25,6 +27,8 @@ not by epsilon, Q, B, the centers or Cv. A later original-source wrapper
 may absorb it into one more logarithmic power at its explicit threshold.
 There is no inverse epsilon factor and no normalization of sphere volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

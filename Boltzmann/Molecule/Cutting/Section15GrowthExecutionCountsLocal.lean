@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionActual
 
 /-!
 # Local exact shape-count profiles for growth execution
@@ -8,6 +10,8 @@ page 186. All counts are on actual complete outputs. The profile is a
 proved conclusion of each literal phase, not an input certificate.
 The two-sided closure-cleanup source-order qualification is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

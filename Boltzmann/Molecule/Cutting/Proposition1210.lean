@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.Proposition122
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.Proposition122
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Proposition 12.10
@@ -333,6 +335,8 @@ page 96 and printed page 98:
   `RawIncidence.proposition1210Conclusion` of `Section122.lean` now has no
   consumer at all.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

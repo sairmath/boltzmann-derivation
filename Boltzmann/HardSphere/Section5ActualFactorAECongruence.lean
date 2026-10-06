@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+module
+
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
 
 /-!
 # Factor representatives in the original next-layer scalars
@@ -11,6 +13,8 @@ null-image consumer transports it through the unchanged signed native
 operator, and the original root/nonroot chart gives the root equality.
 The coherent endpoint is read back through its already proved raw law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

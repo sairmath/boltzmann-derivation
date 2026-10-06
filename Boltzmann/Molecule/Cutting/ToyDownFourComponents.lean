@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
-import Boltzmann.Molecule.Cutting.ToyReverseComponents
-import Boltzmann.Molecule.Cutting.ToyDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+public import Boltzmann.Molecule.Cutting.ToyReverseComponents
+public import Boltzmann.Molecule.Cutting.ToyDown
 
 /-!
 # Full-component Four bound for the same global DOWN run
@@ -10,6 +12,8 @@ relation. The recorded Four predicate, original component identities and
 pointwise initial degrees are then transported back to the original
 incidence. No actual molecule or output reader is direction-reversed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

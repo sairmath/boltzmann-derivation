@@ -1,9 +1,11 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
-import Boltzmann.HardSphere.ClusterExpansion
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.DeletedClusters
-import Boltzmann.Molecule.EdgeOrder
-import Mathlib.Data.Prod.Lex
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
+public import Boltzmann.HardSphere.ClusterExpansion
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.DeletedClusters
+public import Boltzmann.Molecule.EdgeOrder
+public import Mathlib.Data.Prod.Lex
 
 /-!
 # The possible-overlap graph of a fixed C-molecule
@@ -21,6 +23,8 @@ abstract cluster graph `Cl_G`.  Identifying it with the auxiliary cluster
 graph of a concretely constructed molecule `M_G` requires the later
 simultaneous-creation bridge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

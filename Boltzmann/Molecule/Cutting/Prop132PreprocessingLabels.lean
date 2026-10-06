@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ActualRoundGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ActualRoundGeometry
 
 /-!
 # Original crowded L1 equals the broken family at actual loop entry
@@ -8,6 +10,8 @@ trace. The crowded remainder is exactly the source partition after those
 free cuts. Its proved stage invariant makes cleanup preserve all original
 crossing labels. Thus the loop-entry broken family is the original L1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

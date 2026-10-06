@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Original Y attachments survive the same Option 1 run
@@ -17,6 +19,8 @@ to-base bond existence remains an explicit internal source premise, not
 a post-state attachment or survival certificate. Nothing identifies the
 refinement survivors with the original whole atom set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

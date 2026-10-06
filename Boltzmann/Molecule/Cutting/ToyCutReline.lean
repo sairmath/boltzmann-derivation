@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 
 /-!
 # C-cut forms under an actual change of particle-line ownership
@@ -12,6 +14,8 @@ cut forms and elementary shapes transport through these explicit maps.
 This file does not construct a cut, a well-formed line carrier, or a legal
 operation history. It supplies local transport for such constructions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

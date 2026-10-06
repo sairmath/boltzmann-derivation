@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0Rate
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0Rate
 
 /-!
 # All-target selected-forest generated zero-time rate
@@ -51,6 +53,8 @@ There is no construction of full equation (5.78), full equation (5.79),
 printed equation (5.81), complete equation (5.82), Proposition 5.18, the
 missing `B0` estimate, a positive-time estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

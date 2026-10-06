@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
-import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
+public import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
 
 /-!
 # Unit mass bound for the actual same-side-two kept O kernel
@@ -14,6 +16,8 @@ top O fiber is its actual live-line update. Their zero/Dirac alternatives
 give mass at most one, without an ambient-AE or probability assumption.
 This is one constructor estimate, not a finite spatial trace assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

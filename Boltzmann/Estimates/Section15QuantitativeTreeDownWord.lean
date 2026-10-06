@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeSplit
-import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
-import Boltzmann.Estimates.Section15QuantitativeTreeDown
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeRun
-import Boltzmann.Estimates.Prop97InitialGainLeafLedger
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeSplit
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
+public import Boltzmann.Estimates.Section15QuantitativeTreeDown
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeRun
+public import Boltzmann.Estimates.Prop97InitialGainLeafLedger
 
 /-!
 # Section 15 trees: the DOWN word on the class
@@ -47,6 +49,8 @@ Nonclaims: the native trees, the profile and the DOWN run are parameters;
 no classification, count or estimate of a leaf is proved here, and nothing
 about Proposition 15.1, (15.5) or Proposition 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

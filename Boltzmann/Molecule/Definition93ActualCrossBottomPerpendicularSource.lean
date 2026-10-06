@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
 
 /-!
 # Actual cross-bottom source in normal and perpendicular residual coordinates
@@ -20,6 +22,8 @@ All lower integrals may be infinite. No residual-zero condition, assumed
 readback, measure law, profile finiteness, Dirac conditioning, or
 every-prescribed-boundary interpretation is supplied or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

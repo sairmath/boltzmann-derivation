@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionLoop
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoClosureBarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionLoop
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoClosureBarrier
 
 /-!
 # The exact good closure removed before single-component DOWN
@@ -12,6 +14,8 @@ lower no-bottom. No property is inferred backwards from later component
 DOWN. Confinement and terminal absorption identify the endpoint of this
 same prefix, before Definition 13.6(5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

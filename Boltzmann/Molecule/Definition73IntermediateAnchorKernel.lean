@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SingleLineNativeSplit
-import Boltzmann.Molecule.Definition73IntermediateRegularSource
+module
+
+public import Boltzmann.Molecule.Definition73SingleLineNativeSplit
+public import Boltzmann.Molecule.Definition73IntermediateRegularSource
 
 /-!
 # One actual intermediate-frontier phase anchoring the complete regular source
@@ -24,6 +26,8 @@ fiber or arbitrary line-independent joint source is assumed. Identifying
 this frontier with the affected segment anchor, multiple-anchor gluing,
 unrestricted Delta and the global cut identity are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Mathlib.Data.Finset.Lattice.Fold
-import Boltzmann.Estimates.ActualCompositeWeakEventGain
-import Boltzmann.Estimates.ActualOCompositeWeakEventGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Boltzmann.Estimates.ActualCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualOCompositeWeakEventGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # A fixed-dimension, fixed-L, fixed-width threshold for selected Section 14 gains
@@ -12,6 +14,8 @@ logarithmic power, uniformly in the original atom count and layer. No
 small-width conclusion is inferred from small epsilon. Consumer: actual
 localized qCase ordered estimates in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

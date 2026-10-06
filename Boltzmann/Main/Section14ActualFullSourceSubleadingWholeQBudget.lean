@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
-import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
+public import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
 
 /-!
 # The positive-atom subleading slice's absolute whole-Q bound
@@ -18,6 +20,8 @@ the printed q! once. The original epsilon factor remains outside once.
 The resulting finite class sum supplies whole-Q domination with constant
 one, before any Gaussian, flux, subleading rate or Bol budget is paid.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

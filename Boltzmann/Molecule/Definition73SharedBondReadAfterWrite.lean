@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+module
+
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

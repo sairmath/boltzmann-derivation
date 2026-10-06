@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
-import Boltzmann.Estimates.Section14PaperOrderCutoff
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+public import Boltzmann.Estimates.Section14PaperOrderCutoff
 
 /-!
 # The actual natural source's cutoff and geometric tail
@@ -11,6 +13,8 @@ is the natural cap minus two; its first omitted order is the cap minus
 one. A numerical threshold, chosen before the parameters' physical time,
 pays that actual first omitted order's geometric tail.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

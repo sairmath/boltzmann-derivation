@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalFlow
-import Mathlib.Topology.Instances.NNReal.Lemmas
+module
+
+public import Boltzmann.HardSphere.OriginalFlow
+public import Mathlib.Topology.Instances.NNReal.Lemmas
 
 /-!
 # Genuine real-time original hard-sphere trajectories
@@ -16,6 +18,8 @@ collision-count bound, or synthetic clock is an input.
 This is a trajectory restriction bridge, not an all-real-time existence,
 measurable-flow, or full external-theorem closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

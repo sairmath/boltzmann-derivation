@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Exact whole-cut integration coordinates and fixed-parameter restriction
@@ -14,6 +16,8 @@ through the genuine fixed-edge decoder. Nothing is integrated over this
 parameter block. This module makes no claim that supplied parameters are
 the paper's prescribed anchors, or that the pre-cut singular factors agree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

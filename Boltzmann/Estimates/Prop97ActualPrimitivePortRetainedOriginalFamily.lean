@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97ActualPrimitivePortOriginalFamily
-import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortOriginalFamily
+public import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 The SAME original E witness is read at the SAME old word's actual prefix.
@@ -13,6 +15,8 @@ The literal deleted-site ledger accounts for every discarded pair, once,
 and the retained pairs keep their fixed-port certificate on the actual
 leaf restriction. The cardinality output retains the actual deletion debt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

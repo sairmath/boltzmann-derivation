@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyDomain
+module
+
+public import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyDomain
 
 /-!
 # Recognizing actual history-dependent truncated chronology windows
@@ -12,6 +14,8 @@ The two flights of an isolated event use the old and updated words.
 Geometric unordered-pair uniqueness is needed only to exclude other pairs
 at the two values of the event endpoint. No global integral claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

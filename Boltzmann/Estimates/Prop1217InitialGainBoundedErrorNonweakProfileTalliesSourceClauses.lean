@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyWeakProfile
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyWeakProfile
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
 
 /-!
 # Actual bounded-error nonweak tallies on the original weak-profile cells
@@ -31,6 +33,8 @@ Only the unqualified profile parts are asserted measurable. This file does
 not assert that the qualified intersections are measurable, or supply a
 signed-Q law, an integral bound, a second tally, or the cut-target ND of 156.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

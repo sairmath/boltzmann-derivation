@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition
-import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition
+public import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Full-flow and fixed-retained L1 constructor for the integrated regular seam
@@ -17,6 +19,8 @@ equation-(5.29) constructor.  No pointwise complementary-flow removal,
 arbitrary-linear-operator continuity, orbit constancy, or cardinality-based
 coordinate choice is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMaskPrefixCoordinates
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.ActualMaskPrefixCoordinates
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Exact causal recovery on the original union-vector source
@@ -26,6 +28,8 @@ supplied. This is coordinate recovery on this explicit union source only:
 no radial factor, volume transport, nested source equality or limit is
 asserted, and the source is not identified with the first-cut source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

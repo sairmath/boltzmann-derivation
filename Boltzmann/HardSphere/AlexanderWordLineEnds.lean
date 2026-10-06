@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordLineCarriers
+module
+
+public import Boltzmann.HardSphere.AlexanderWordLineCarriers
 
 /-!
 # Actual unique endpoints of collision-word particle lines
@@ -8,6 +10,8 @@ original particle. A vacant particle keeps its own single empty edge, which
 is both ends. Endpoints are derived from the actual port-side laws, without
 assuming a line-end or path certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

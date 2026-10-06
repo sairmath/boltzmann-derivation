@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedReductionNextEventMatching
-import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionNextEventMatching
+public import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 
 /-!
 # Almost-everywhere matching of the next actual E-event
@@ -18,6 +20,8 @@ is used, and no contact exclusion or phase matching is added as a premise.
 This is still a one-step result, not the induction identifying the whole
 candidate word, its chronological coding, or a converse E-realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

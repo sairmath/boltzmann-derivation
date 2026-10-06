@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualGoodWitness
-import Mathlib.Data.Fintype.Option
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodWitness
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Polynomial witness cost and bounded-slot actual witness codes
@@ -12,6 +14,8 @@ entire code family has polynomial^k size. Unlike selecting witnesses for
 every atom, this permits a logarithmic cost proportional to rho once k is
 chosen proportional to rho. Selection and validity are proved separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
 
 /-!
 # Two C contacts sharing the first contact's actual bottom-second phase
@@ -21,6 +23,8 @@ These are local two-contact source identities. They do not identify a
 whole molecule's scheduled source, impose a fixed G bottom phase, or
 assert the later equator/Jacobian law or unrestricted physical Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

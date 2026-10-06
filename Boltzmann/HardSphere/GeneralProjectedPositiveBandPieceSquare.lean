@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.GeneralProjectedPrescribedWordRestriction
-import Boltzmann.HardSphere.CanonicalPositiveBandPieceDescriptors
-import Boltzmann.HardSphere.GeneralProjectedWordTimeCells
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.TrajectoryPieceEmbedding
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedPrescribedWordRestriction
+public import Boltzmann.HardSphere.CanonicalPositiveBandPieceDescriptors
+public import Boltzmann.HardSphere.GeneralProjectedWordTimeCells
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.TrajectoryPieceEmbedding
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # The exact actual positive-band reduction piece square
@@ -25,6 +27,8 @@ trajectories are not identified, and the positive-band restriction is kept.
 No original O-containing molecule/word identification, independent local
 oracle acceptance, first-band repair or operator identity follows here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

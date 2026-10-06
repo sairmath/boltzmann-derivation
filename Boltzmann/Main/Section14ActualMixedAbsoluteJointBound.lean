@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
-import Boltzmann.Molecule.Section14ActualInputIntegrability
+module
+
+public import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
+public import Boltzmann.Molecule.Section14ActualInputIntegrability
 
 /-!
 # Absolute whole-input domination of the actual mixed orbit
@@ -20,6 +22,8 @@ masked-joint readback. No fixed-fiber AE restriction is used.
 Consumer: the original native subleading terms in (14.3)-(14.4), before
 their actual cut, flux and Gaussian rates are integrated and summed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

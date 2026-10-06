@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeLegacy
-import Boltzmann.Molecule.ActualSplittingOperationTree
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeLegacy
+public import Boltzmann.Molecule.ActualSplittingOperationTree
 
 /-!
 # Section 15 trees: the native cut tree as a legacy cutting sequence
@@ -31,6 +33,8 @@ runs as the corresponding fold of `cutAt`.
 Nonclaims: no word, classification, count or estimate is produced here, and
 nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

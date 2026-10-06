@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftSourceEmbedding
+module
+
+public import Boltzmann.Molecule.Section14GraftSourceEmbedding
 
 /-! # Proposition 14.4: retain the complete original branch traversals -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

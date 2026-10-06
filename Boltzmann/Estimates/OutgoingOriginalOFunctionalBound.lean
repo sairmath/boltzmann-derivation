@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Mathlib.Probability.Kernel.MeasurableIntegral
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Native ALL-fixed output essential bound for the original outgoing O source
@@ -28,6 +30,8 @@ real Cstar. Original signed clocks, fixed phases, physical dimension and
 normalization remain unchanged. Other fixed orientations, a physical
 Delta correspondence and full Proposition 9.3 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

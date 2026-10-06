@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
-import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+public import Boltzmann.Molecule.Definition73ScaledProfileIntegrable
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # The common regularization limit of an actual arbitrary finite cut tree
@@ -19,6 +21,8 @@ the common scale limit at each inner cutoff and then removing that cutoff.
 Output fullness, source-identification and inner-measurability assumptions
 are not added. Native mixed-fixed singular contraction is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
-import Boltzmann.Combinatorics.EmptyMultigraphComponents
-import Boltzmann.HardSphere.CanonicalCollisionWordGridHistoryWitness
-import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+public import Boltzmann.Combinatorics.EmptyMultigraphComponents
+public import Boltzmann.HardSphere.CanonicalCollisionWordGridHistoryWitness
+public import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
 
 /-!
 # A concrete causal Chapter 4 history gate and positive-query representation
@@ -29,6 +31,8 @@ histories with no regular extension; neither that exceptional domain's
 nullity nor all-time dynamical existence is inferred. No Proposition 4.7,
 Definition 3.17 relative-submolecule, or equation (5.14) closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

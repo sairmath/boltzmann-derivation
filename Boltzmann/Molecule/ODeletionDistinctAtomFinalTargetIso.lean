@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
+module
+
+public import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
 
 /-!
 # Final-target comparison for distinct-atom O-deletions
@@ -7,6 +9,8 @@ This module starts from the canonical second-step construction and proves the
 remaining quotient and carrier coherence under the exact composite edge-form
 boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # A dimension-only determinant threshold near the native identity
@@ -19,6 +21,8 @@ This statement concerns only actual native Euclidean endomorphisms;
 it does not assert injectivity of a nonlinear map, a source identity,
 or a conditional change-of-variables law. Dimension zero is included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

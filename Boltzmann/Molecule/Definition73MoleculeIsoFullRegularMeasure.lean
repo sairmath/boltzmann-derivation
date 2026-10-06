@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Exact original full-real regular measure transport
@@ -18,6 +20,8 @@ or full Proposition 7.5/8.13. Both terminal factors come from the SAME
 original admissible value; independently chosen factors need a separate
 original-measure almost-everywhere bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

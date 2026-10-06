@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1Assembly
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantTonelliBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1Assembly
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantTonelliBridge
 
 /-!
 # Support-injectivity-free physical post-`L1` assembly
@@ -23,6 +25,8 @@ physical-majorant `HasSum` exactly as in the existing constructor.
 The only remaining analytic fields are the normalized realization chart,
 fixed-tail integrability, and the non-root integral--series interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionExactLayerBonds
-import Boltzmann.Molecule.ODeletionExactLayerReaders
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerBonds
+public import Boltzmann.Molecule.ODeletionExactLayerReaders
 
 /-!
 # Exact physical-layer cluster ranks through one actual O-deletion
@@ -15,6 +17,8 @@ no fabricated component `+1`, no fullness/forest/positivity hypothesis, and
 no assumption of graph or rank correspondence. Iterated original-cluster
 inventories, deletion counts and thin-layer construction are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

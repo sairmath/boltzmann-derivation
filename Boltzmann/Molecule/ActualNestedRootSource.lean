@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedRootOutputReadback
+module
+
+public import Boltzmann.Molecule.ActualNestedRootOutputReadback
 
 /-!
 # The original union source in the actual ordered three-output root coordinates
@@ -15,6 +17,8 @@ ordered root-coordinate vector-source identity for one nested pair of
 actual cuts, not yet equality with the full second-fixed bond-space kernel
 or a statement about arbitrary operation sequences and physical Q_M.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

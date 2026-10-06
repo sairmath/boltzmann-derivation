@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Empty-survivor terminal states of the actual 3COMPUP execution
@@ -14,6 +16,8 @@ assume elementarity, a graph invariant, a gain estimate, or a particular
 choice of cuts. Empty suffixes preserve any existing piece count whose
 predicate is false on empty cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

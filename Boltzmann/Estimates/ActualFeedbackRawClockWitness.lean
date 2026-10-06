@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
-import Boltzmann.Estimates.ActualBlockClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
+public import Boltzmann.Estimates.ActualBlockClockPrefactor
 
 /-!
 # The constructed feedback partition retains its raw clock witness
@@ -23,6 +25,8 @@ recombine removed clocks, derive the per-piece scalar bounds from
 Definition3.20, or claim the entire printed Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14SurfaceGaussianIntegrability
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
-import Boltzmann.Molecule.Section14SurfaceInputMeasurable
+module
+
+public import Boltzmann.Estimates.Section14SurfaceGaussianIntegrability
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
+public import Boltzmann.Molecule.Section14SurfaceInputMeasurable
 
 /-! # Equations (14.18)--(14.22): an actual integrable bound for every signed surface source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

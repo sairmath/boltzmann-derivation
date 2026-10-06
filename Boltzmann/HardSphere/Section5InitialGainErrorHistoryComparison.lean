@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
-import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
+public import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
 
 /-!
 # The actual exceptional terminal consumes the corrected geometric history
@@ -10,6 +12,8 @@ Here only the proven corrected prefix comparison is transported through
 the same exceptional flow. Its existing product null-image theorem keeps
 the lower history as frozen coordinates. No geometric L1 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

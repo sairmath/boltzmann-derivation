@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
 
 /-!
 # Equation (5.60) for the unchecked (5.42) weight, read at root labels
@@ -18,6 +20,8 @@ unchecked weights at the component root-label configurations induced by `z`.
 No new analytic content is added; the epsilon factors and the integrability
 premises are the ones equation (5.60) already carries.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

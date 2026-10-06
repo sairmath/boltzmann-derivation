@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
 
 /-!
 # Original-bond anchors derived from actual mixed maximal segments
@@ -14,6 +16,8 @@ edge at a lowest C atom is the same phase variable. The literal printed
 bottom-edge prescription and the original singular factors require their
 separate source-normalization argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

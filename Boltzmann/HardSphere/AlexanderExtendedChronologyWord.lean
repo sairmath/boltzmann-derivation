@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedOneVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOneVolume
 
 /-!
 # Finite chronological words of genuine E collision charts
@@ -9,6 +11,8 @@ state. Physical recognition uses genuine E time translation and the proved
 zero/one-collision recognition, not a supplied branch-realization premise.
 No countable cover or measurable selection of words is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

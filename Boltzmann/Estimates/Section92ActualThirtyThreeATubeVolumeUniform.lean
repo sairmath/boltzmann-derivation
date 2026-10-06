@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # Uniform logarithmic form of the {33A} tube volume
@@ -22,6 +24,8 @@ clock bound T (for the fold `T = max 1 ellHi * τ`), not on ε, υ, Cstar, γ
 or the boundary. The cap is enlarged to `L^(max 0 Cstar) ≥ 1` by monotonicity
 of the event, so every real Cstar is allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

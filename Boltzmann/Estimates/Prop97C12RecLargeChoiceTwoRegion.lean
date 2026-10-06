@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Molecule.ActualPrefixClusterCap
-import Boltzmann.Molecule.ActualPrefixClusterRank
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Molecule.ActualPrefixClusterCap
+public import Boltzmann.Molecule.ActualPrefixClusterRank
 
 /-!
 # The Case A region of Choice 2 on the recLarge target (cc, P12.11)
@@ -35,6 +37,8 @@ chain from all atoms to the complement of the Case A region, with
 
 Nonclaims: no complement run, no root ledger, no Word, no payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadRemovalCollisionContinuation
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition75HeadRemovalCollisionContinuation
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Canonical smallest-atom removal in the unchanged real clock origin
@@ -32,6 +34,8 @@ with the literal particle-count cast. No whole time-domain, target
 regularity, prescribed-flow equality, oracle acceptance, mixed raw/all-O
 gate identification or physical-indicator recursion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

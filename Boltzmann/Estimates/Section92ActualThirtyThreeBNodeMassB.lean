@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafSupportSet
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeSeparationB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafSupport
-import Boltzmann.Estimates.Section92ThirtyThreeBLeafKernelMass
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafSupportSet
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeSeparationB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafSupport
+public import Boltzmann.Estimates.Section92ThirtyThreeBLeafKernelMass
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The `{33B}` node mass of the extended fold
@@ -38,6 +40,8 @@ with `M = ε ^ υ · |log ε| ^ K`, `K = leafKernelMassLogExponent d Cv`.
 Nonclaims: no rate; the epsilon thresholds are the explicit ones of the leaf
 kernel bound and of the Case 3 geometry, assumed as hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

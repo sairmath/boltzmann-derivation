@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # The original exact layer forests supply the Lemma 12.6 cycle endpoints
@@ -10,6 +12,8 @@ incident lines while avoiding that very atom. Proposition 10.4's already
 proved exact-forest seriality then contradicts their equal orientation.
 The detour form is retained for the actual parent-convex free restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

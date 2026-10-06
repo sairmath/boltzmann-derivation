@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Physical relabeling of genuine E-dynamics certificates
@@ -16,6 +18,8 @@ the pointwise free-flight equation, including time zero. Its only governing
 property is the constant-true E gate. It asserts no covariance for arbitrary
 history-dependent governing properties and uses no dynamics existence input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

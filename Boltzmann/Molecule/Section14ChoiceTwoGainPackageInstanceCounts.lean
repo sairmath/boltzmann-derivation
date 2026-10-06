@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop122
-import Boltzmann.Molecule.Cutting.SigmaCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop122
+public import Boltzmann.Molecule.Cutting.SigmaCount
 
 /-!
 # Identity (12.1) along any recorded elementary cutting (node B5p)
@@ -33,6 +35,8 @@ step from the literal shape of each recorded piece and the increment
 
 No estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSingletonComplementEmpty
-import Boltzmann.Molecule.ActualDeletedComplementSource
+module
+
+public import Boltzmann.Molecule.ActualSingletonComplementEmpty
+public import Boltzmann.Molecule.ActualDeletedComplementSource
 
 /-!
 # Actual normal-three complement source with one genuine partner phase
@@ -12,6 +14,8 @@ source stay intact; no rest-mass or source-law hypothesis is introduced.
 This supplies the real one-partner phase source for the native normal O step,
 not the unresolved identification of all canonical native slots or words.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

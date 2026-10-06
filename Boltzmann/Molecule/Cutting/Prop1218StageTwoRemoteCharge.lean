@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
 
 /-!
 # Actual whole-segment first-contact charges in a region cycle
@@ -16,6 +18,8 @@ A single permitted pair can first touch three remote segments. Therefore
 no per-pair capacity two is asserted here. The exact indexed weights are
 the necessary input to the remaining global counting argument in (13.9).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

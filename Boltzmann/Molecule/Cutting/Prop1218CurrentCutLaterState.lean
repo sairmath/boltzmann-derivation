@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 
 /-!
 # Later states of the actual complement cut
@@ -7,6 +9,8 @@ The previously proved equality of newly fixed port sets extends the
 initial degree and C-fixed comparisons to each surviving original atom.
 No new broken-segment analysis is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

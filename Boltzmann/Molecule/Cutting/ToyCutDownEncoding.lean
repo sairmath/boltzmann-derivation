@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyRunChronology
-import Boltzmann.Molecule.Cutting.ToyDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRunChronology
+public import Boltzmann.Molecule.Cutting.ToyDown
 
 /-!
 # Encoding actual DOWN cuts on the original incidence
@@ -12,6 +14,8 @@ Each existing DOWN constructor supplies its actual atom witnesses. Empty
 selection steps remain bookkeeping; each nonempty cut has one refinement.
 No reversed output molecule or replacement algorithm is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

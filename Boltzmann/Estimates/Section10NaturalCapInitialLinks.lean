@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section10NaturalCapSize
-import Boltzmann.Molecule.Section10.Proposition101Uniform
+module
+
+public import Boltzmann.Estimates.Section10NaturalCapSize
+public import Boltzmann.Molecule.Section10.Proposition101Uniform
 
 /-!
 # Quantitative Proposition 10.1 and Remark 10.2 for natural-cap regular F
@@ -11,6 +13,8 @@ an upper bound for Gamma, before any molecule, labeling or configuration.
 This module concerns the existing natural-cap family only. It neither
 assumes nor proves the separate molecule enumeration in Proposition 7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

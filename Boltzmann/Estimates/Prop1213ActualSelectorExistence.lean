@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualCrossingSelector
-import Boltzmann.Estimates.Prop1213ActualTerminalAvoidance
-import Boltzmann.Estimates.Prop1213LowerSelectorConstruction
+module
+
+public import Boltzmann.Estimates.Prop1213ActualCrossingSelector
+public import Boltzmann.Estimates.Prop1213ActualTerminalAvoidance
+public import Boltzmann.Estimates.Prop1213LowerSelectorConstruction
 
 /-!
 # Construct Definition 12.12 on the actual original-source refinement
@@ -12,6 +14,8 @@ constant hierarchy then constructs g by the printed threshold rule. Finally
 execute the original optional lower stopping/maximal-threshold selection.
 No selector, terminal count, or numerical component bound is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

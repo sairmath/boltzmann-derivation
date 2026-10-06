@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalNativeRealPairing
-import Boltzmann.Molecule.FiniteRealUpdateIntegral
-import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeRealPairing
+public import Boltzmann.Molecule.FiniteRealUpdateIntegral
+public import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
 
 /-!
 # Actual finite terminal native partial-law integration
@@ -17,6 +19,8 @@ the existing original joint L1. The list substitution itself needs no L1;
 only its final product/ordered comparison uses genuine Fubini. No source,
 copied-anchor, normalization or kernel premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

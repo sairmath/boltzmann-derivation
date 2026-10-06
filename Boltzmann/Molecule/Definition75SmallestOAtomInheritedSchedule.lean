@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
 
 /-!
 # Proposition 7.5: the inherited schedule after deleting the smallest O atom
@@ -22,6 +24,8 @@ transport real atom times, split or reindex the integration domain, compare
 trajectory indicators, prove equations (7.13)/(7.15), or prove Proposition
 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

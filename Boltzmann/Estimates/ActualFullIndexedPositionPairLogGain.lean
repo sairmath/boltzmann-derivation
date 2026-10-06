@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualFullIndexedPositionPairBound
-import Boltzmann.Estimates.UniformPositionPairLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualFullIndexedPositionPairBound
+public import Boltzmann.Estimates.UniformPositionPairLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original full-source indexed position-pair logarithmic gain
@@ -22,6 +24,8 @@ derived, not assumed. Explicit O exclusions and dimension d>=2 remain.
 This is not ambient essential-supremum transfer, unrestricted Delta,
 other fixed orientations, weighted pairs or complete P9.2/9.7/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

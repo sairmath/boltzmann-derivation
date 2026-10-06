@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
-import Boltzmann.Estimates.Prop97NormalizedErrorInterface
+module
+
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+public import Boltzmann.Estimates.Prop97NormalizedErrorInterface
 
 /-!
 # Qualified entry points to the single natural-clause gain execution
@@ -11,6 +13,8 @@ normalized candidate retains its actual error membership, relaxed chart
 and original error-family root loss. No family membership or output field
 is added as a desired-success premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814MaskedVectorRemainder
+module
+
+public import Boltzmann.Molecule.Definition814MaskedVectorRemainder
 
 /-!
 # One original radial/flux factor at an arbitrary explicit mask
@@ -15,6 +17,8 @@ complete masked profile and printed flux exactly once. The full original
 state and the same joint Q are never changed. No source-measure, contact,
 profile-limit, or singular-slice identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

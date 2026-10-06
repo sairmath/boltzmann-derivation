@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
 
 /-!
 # Actual source-piece regular coordinates
@@ -18,6 +20,8 @@ These states construct complete actual piece reductions with exact
 coordinate roundtrips. Their identification with the original history
 restart and the corresponding support equivalence remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+module
+
+public import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
 
 /-!
 # The omitted endpoint behind a reached new free end
@@ -24,6 +26,8 @@ two-velocity isometry, not an equality across a C atom. No exploration
 termination, global energy accounting, Y-volume or physical cut law is
 claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

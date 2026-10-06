@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutPushoutRecovery
-import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
+module
+
+public import Boltzmann.HardSphere.LayerCutPushoutRecovery
+public import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
 
 /-!
 # Complete owner-occurrence fibers for actual temporal cuts
@@ -14,6 +16,8 @@ literal same-line merge preceding (5.88), pages 57--58. This owner-fiber
 equivalence assumes no extra owner, label-kernel, emptiness or edge-recovery
 certificate, and makes no complete-incidence reassembly claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

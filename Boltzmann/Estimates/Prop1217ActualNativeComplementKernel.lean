@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualThreeKernelSource
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThreeKernelSource
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Genuine correlated complement kernel with the current terminal removed
@@ -14,6 +16,8 @@ The kernel is constructed from the real rest source and is S-finite. Its
 test formula is exact, with unchanged mass. No independent fixed-tail law
 or replacement of original fixed parameters is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

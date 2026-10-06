@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.AssociatedTransport
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.AssociatedTransport
 
 /-!
 # The actual atom-factor and sign split behind Proposition 5.16
@@ -15,6 +17,8 @@ predicates is assumed or concluded. This is not the Penrose operator identity
 (5.59), an integral factorization (5.58), the weighted sum (5.61), or the
 complete Proposition 5.16. Empty residuals and atom-free singles are retained.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedPenroseTensorCarrier
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedPenroseTensorCarrier
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
 
 /-!
 # Concrete weighted two-carrier magnitude consumer around equation (5.79)
@@ -52,6 +54,8 @@ summand, individual cumulant identity, aggregate-to-termwise inference,
 Proposition 5.18 bound, `B0` consequence, epsilon threshold, zero-time
 estimate, Main endpoint, or Theorem 1 conclusion is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
 
 /-!
 # Equation-(5.33) from the minimal physical-orbit assembly
@@ -13,6 +15,8 @@ assembly.  In particular, the existing concrete source assembly and the
 paper-root broad assembly can both feed this consumer without another
 route-specific equation-(5.33) wrapper.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

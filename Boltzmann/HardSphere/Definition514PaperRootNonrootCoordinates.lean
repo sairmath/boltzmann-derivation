@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514RootPhaseProjection
-import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514RootPhaseProjection
+public import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
 
 /-!
 # Paper-shaped root and nonroot coordinates for Definition 5.14
@@ -14,6 +16,8 @@ configuration and one root phase per discarded component.  It remains an
 arbitrary-integrand coordinate theorem: no Penrose locality, product
 integrand, (5.58), (5.59), (5.61), or Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

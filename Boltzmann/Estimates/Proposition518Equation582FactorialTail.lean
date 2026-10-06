@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Mathlib.Analysis.SpecialFunctions.Exponential
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Mathlib.Analysis.SpecialFunctions.Exponential
 
 /-!
 # The factorial tail occurring in equation (5.82)
@@ -39,6 +41,8 @@ zero-time correlation bound, or convergence rate is proved here.  Paper
 parameters and any common smallness threshold remain to be supplied by later
 callers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

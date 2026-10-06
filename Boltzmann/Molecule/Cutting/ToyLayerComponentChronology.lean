@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyRunChronology
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRunChronology
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyDown
 
 /-!
 # Original chronological survivor states of component DOWN
@@ -10,6 +12,8 @@ list on the original atom identities. Earlier atoms E outside the original
 component remain deleted. Only remaining states and cuts are compared;
 local focus and anchor records are not identified with ambient ones.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

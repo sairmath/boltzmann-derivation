@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
 
 /-!
 # Literal bond embedding of the actual Stage 4 free complement
@@ -8,6 +10,8 @@ edge is a bond with exactly the decoded native endpoints. Two native bonds
 with the same original edge have the same original bottom port, hence the
 same native port and native edge. Parallel edge identities are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

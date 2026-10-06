@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularError
-import Boltzmann.HardSphere.PenroseClasses
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularError
+public import Boltzmann.HardSphere.PenroseClasses
 
 /-!
 # From strict equation-(5.26) pair classes to Definition 5.11
@@ -17,6 +19,8 @@ predicate.  It then forgets the discarded molecule, the all-label
 preservation requirement, and the no-initial-link certificate.  No
 injectivity, surjectivity, or equivalence statement is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementProfileIntegral
-import Boltzmann.Molecule.ActualComplementZeroRowPrefix
+module
+
+public import Boltzmann.Molecule.ActualComplementProfileIntegral
+public import Boltzmann.Molecule.ActualComplementZeroRowPrefix
 
 /-!
 # Simultaneous actual complementary rows on ONE original ROOT source
@@ -21,6 +23,8 @@ restarting C2041 on an incorrectly identified consumed mask. It does not
 pass any contact limit or identify the remaining native singular execution.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

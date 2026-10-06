@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OriginalCrossBottomActualBoundaryTestGain
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+module
+
+public import Boltzmann.Estimates.OriginalCrossBottomActualBoundaryTestGain
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
 
 /-!
 # Actual original cross-bottom compact profile limit with logarithmic gain
@@ -23,6 +25,8 @@ profile and flux approximation. It does not assert a pointwise physical
 fiber identity, arbitrary discontinuous physical-indicator convergence,
 different residual scaling rates, or the other cases of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

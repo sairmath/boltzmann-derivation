@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.ReductionWitnessComparison
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.ReductionWitnessComparison
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Literal Definition 5.3 interactions of actual AE subset trajectories
@@ -14,6 +16,8 @@ governing property is proved below; no total semantic realization or free
 history is supplied. Off the admissible-prefix domain the same existential
 formula gives false. This defines events, not a partition of T inputs.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

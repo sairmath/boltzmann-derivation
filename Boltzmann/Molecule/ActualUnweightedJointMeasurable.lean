@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+module
+
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
 
 /-!
 # Joint measurable unweighted retained word
@@ -12,6 +14,8 @@ Tonelli step toward (9.74); native kernels and epsilon factors keep their
 current order. No support graph, Y estimate or arbitrary-tree coverage is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

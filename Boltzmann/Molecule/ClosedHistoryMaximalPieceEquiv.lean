@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
-import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
+public import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
 
 /-!
 # Complete maximal-piece correspondence inside a shared closed history
@@ -15,6 +17,8 @@ A piece meeting the boundary only in closure is not silently included.
 The global pieces themselves are kept, and no equality of their carriers
 outside the history or molecular atom/edge identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

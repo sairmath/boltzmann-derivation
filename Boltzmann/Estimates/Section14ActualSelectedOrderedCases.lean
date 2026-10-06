@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualCaseIntegrable
-import Boltzmann.Estimates.Section14SelectedOrderedGain
+module
+
+public import Boltzmann.Estimates.Section14ActualCaseIntegrable
+public import Boltzmann.Estimates.Section14SelectedOrderedGain
 
 /-!
 # Actual localized physical qCase receives the selected ordered gain
@@ -13,6 +15,8 @@ The single layer is derived from exact-T membership. Consumer: (14.28)/P6.1.
 The original density has not yet been identified with the selected-only
 operator, whose unselected coordinates still remain parameters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

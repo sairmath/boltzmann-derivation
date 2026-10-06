@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Unrestricted ordinary printed-flux integral transport
@@ -34,6 +36,8 @@ singular nullity, physical indicator or unrestricted paper Delta identity.
 Every dimension, ordered phase, real clock, original bottom tuple, empty
 atom carrier and empty strict stratum remains included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

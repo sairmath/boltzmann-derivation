@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound
-import Boltzmann.Estimates.LayerErrorIteration
+module
+
+public import Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound
+public import Boltzmann.Estimates.LayerErrorIteration
 
 /-!
 # Iterating the actual residual family over its finite particle cutoff
@@ -17,6 +19,8 @@ applied to that maximum. The resulting scalar sum supplies the actual-family
 version of the page-62 Step-2 term without constructing a legacy fixed-s
 Proposition-3.25 bundle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

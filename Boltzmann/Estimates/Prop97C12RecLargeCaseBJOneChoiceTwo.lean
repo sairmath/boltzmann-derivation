@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
-import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
+public import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
 
 /-!
 # Choice 2 for `J_1` in Case B (cc, P12.11 / P12.5)
@@ -27,6 +29,8 @@ chain on the physical support of the prefix with
 
 Nonclaims: no Word, comparison of the choices or payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

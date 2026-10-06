@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14MixedInputLocalization
-import Boltzmann.Estimates.Section14MixedGaussianCompensation
+module
+
+public import Boltzmann.Estimates.Section14MixedInputLocalization
+public import Boltzmann.Estimates.Section14MixedGaussianCompensation
 
 /-!
 # Actual compensated inputs retain the original localization budget
@@ -10,6 +12,8 @@ original coefficient gain; no gain is assumed for the new input family.
 Each localized piece retains its separately reduced exponent, original
 strict clocks, plus input shift and all-original-edge velocity cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

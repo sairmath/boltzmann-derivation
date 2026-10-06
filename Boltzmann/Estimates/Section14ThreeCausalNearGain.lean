@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14CThreeCausalNearGain
-import Boltzmann.Estimates.Section14OThreeCausalNearGain
+module
+
+public import Boltzmann.Estimates.Section14CThreeCausalNearGain
+public import Boltzmann.Estimates.Section14OThreeCausalNearGain
 
 /-!
 # The common C/O gain for one actual causal Three envelope
@@ -9,6 +11,8 @@ factory is reused; its source is selected before the analytical envelope.
 Both literal admissibility alternatives and the O nonserial exclusions
 remain. Consumer: the actual recorded near-reference envelope in (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

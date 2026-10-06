@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCount
 
 /-!
 # Original pair/greedy occurrence count in a selective native inventory
@@ -15,6 +17,8 @@ The concrete algorithm must construct this trace and its qualified
 inventory elsewhere. This bridge assumes neither a final gain nor an
 injection and does not by itself close an original paper proposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

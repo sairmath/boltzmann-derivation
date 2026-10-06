@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Choice3 contextual credit survives the same original SELECT rebase
@@ -11,6 +13,8 @@ good witnesses. Only the actual Choice3 normal component shapes are used;
 no FortyFour credit is transported. The final wrapper constructs the same
 rebased Run with its exact states, endpoint and Four counter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

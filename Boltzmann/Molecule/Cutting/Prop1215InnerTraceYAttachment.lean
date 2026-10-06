@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerPrefixYInvariant
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerPrefixYInvariant
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 
 /-!
 # Original Y attachments remain intact at the actual trace terminal
@@ -11,6 +13,8 @@ components therefore retains its entire segment, including its upper
 endpoint. This derives the current Y-attachment clause from the original
 component attachment, without any current-survival input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

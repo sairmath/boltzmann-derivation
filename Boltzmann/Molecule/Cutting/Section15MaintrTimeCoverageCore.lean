@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
 
 /-!
 # Actual leaf atom/time witnesses for native macros
@@ -10,6 +12,8 @@ constructed leaf reads its original root time for every source point.
 Elementary output shapes, when established by a caller, then provide
 actual nonfixed ports. No witness list or time coverage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

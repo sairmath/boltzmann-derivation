@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Literal inherited fixed ends in the oriented two-atom cut
@@ -27,6 +29,8 @@ one-bond ordered-port analysis, not an assumed output classification or an
 all-C substitution. No source law, native measure identity, general 33A
 orientation symmetry, or full (9.26) claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

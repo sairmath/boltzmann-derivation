@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812OrderedCutCarrier
-import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
-import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
+module
+
+public import Boltzmann.Molecule.Definition812OrderedCutCarrier
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
+public import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
 
 /-!
 # Actual original bonds and the ordered nearest-selected output model
@@ -15,6 +17,8 @@ The target is still the explicitly ordered bond-associated output model,
 not the complete edge carrier of a standalone general-cut molecule. Ends,
 fixed-variable assignments and complete singular operators remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

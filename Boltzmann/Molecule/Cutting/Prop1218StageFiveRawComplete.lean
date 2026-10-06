@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveUpperComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveUpperComplete
 
 /-!
 # One actual Stage 5 execution before phase-dependent goodness
@@ -9,6 +11,8 @@ Their literal chronological concatenation gives one complete original tally,
 with the source full-component budget and X1 gain. Every 33B lies in the
 original lower carrier; no splitting data are needed for this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

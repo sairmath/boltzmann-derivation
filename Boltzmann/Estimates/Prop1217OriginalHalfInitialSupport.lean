@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
-import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
+public import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
 
 /-!
 # Initial-link-within alternatives on retained lines lie in literal Y
@@ -11,6 +13,8 @@ then apply the replacement's exact support and distinct-partner theorem.
 The incoming initial-link alternative remains a local premise; proving
 its exceptional-set bound from actual Proposition 12.9 is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

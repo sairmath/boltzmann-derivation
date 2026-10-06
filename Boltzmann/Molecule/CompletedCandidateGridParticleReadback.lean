@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateGridAssociated
-import Boltzmann.Molecule.CompletedCandidateCountNormalization
+module
+
+public import Boltzmann.Molecule.CompletedCandidateGridAssociated
+public import Boltzmann.Molecule.CompletedCandidateCountNormalization
 
 /-!
 # Original physical particles of normalized candidate grid geometry
@@ -13,6 +15,8 @@ explicit finite-index cast, including empty and untouched lines.
 No source-piece history, selected support or candidate atom identity is
 assumed. The geometry remains on the original candidate's free continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

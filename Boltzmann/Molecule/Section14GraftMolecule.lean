@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftLinePath
-import Boltzmann.Molecule.Section14GraftParentAcyclic
+module
+
+public import Boltzmann.Molecule.Section14GraftLinePath
+public import Boltzmann.Molecule.Section14GraftParentAcyclic
 
 /-! # Proposition 14.4: the complete first-layer original labeled graft molecule -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # Definition 8.12(3): an ordered nearest-selected cut-edge bijection
@@ -19,6 +21,8 @@ bonds, a singleton selected bottom atom, and nonproper selections remain
 within scope. Bridging this ordered model to actual molecule atoms, bonds,
 and the general-cut output carrier is a separate dependency.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

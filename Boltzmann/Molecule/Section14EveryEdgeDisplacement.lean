@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14LineDisplacement
+module
+
+public import Boltzmann.Molecule.Section14LineDisplacement
 
 /-!
 # Every original edge inherits its own line's bottom-cell localization
@@ -8,6 +10,8 @@ existing serial event displacement, summed along the same certified
 original line, bounds every intermediate edge as well as both endpoints.
 The center is the bottom cell of that edge's literal original line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

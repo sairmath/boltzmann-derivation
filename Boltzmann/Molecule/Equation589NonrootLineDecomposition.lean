@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact non-root line decomposition in equation (5.89)
@@ -18,6 +20,8 @@ This is only the first carrier decomposition in (5.89).  It does not
 construct the equation-(5.88) incidence gluing, the second tagged carrier,
 or a global Definition-3.20 representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativePriorTimeCover
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativePriorTimeCover
 
 /-!
 # Real binary A-refinement preserves earlier original-time witnesses
@@ -9,6 +11,8 @@ Both singleton outputs read the exact original atom times. Their proved
 three/two degrees provide nonfixed ports, so subsequent (9.46) witnesses
 remain available after a previous A-pair has been refined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

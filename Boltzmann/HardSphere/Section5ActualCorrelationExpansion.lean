@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
-import Boltzmann.HardSphere.Section5ActualGrandCanonicalExpansion
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
+public import Boltzmann.HardSphere.Section5ActualGrandCanonicalExpansion
 
 /-!
 # Actual next-layer correlation expansion with the original error
@@ -9,6 +11,8 @@ root epsilon factors. The proved original class series identify both the
 complete regular correlation orbits and the complete error majorants. The
 left side is the actual next truncated iterate, by its defining recursion.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

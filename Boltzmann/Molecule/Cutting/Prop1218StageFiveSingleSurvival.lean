@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
 
 /-!
 # Persistence through the recorded upper single-component operations
@@ -9,6 +11,8 @@ given UP trace. Every other component retains its vertices, port forms,
 degrees and marks. Induction follows those recorded endpoints and gives
 survival exactly when the initial component does not have one mark.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

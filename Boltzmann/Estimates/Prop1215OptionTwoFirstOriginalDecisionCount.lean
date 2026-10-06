@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoDecisionCount
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
-import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoDecisionCount
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
 
 /-!
 # The first actual free-decision count is original G
@@ -10,6 +12,8 @@ first free output. Convex materialization preserves the boundary test,
 and original attachment excludes zero-boundary V components. Thus this
 actual starting count equals unchanged Definition 12.14 G.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

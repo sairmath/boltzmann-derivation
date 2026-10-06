@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRegularNormalization
-import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularNormalization
+public import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
 
 /-!
 # Chosen complete retained molecules represent their original physical class
@@ -9,6 +11,8 @@ back to any original physical representative of the same retained quotient.
 This identifies the native molecule selected by a full term with the unchanged
 normalized anchor used across containing sectors.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

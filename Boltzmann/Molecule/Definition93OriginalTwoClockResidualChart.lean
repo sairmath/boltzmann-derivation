@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # The original two-clock serial residual coordinates
@@ -16,6 +18,8 @@ domain, source law, endpoint bound, or velocity separation is assumed.
 This module proves coordinates only: no measure/Jacobian formula, singular
 fiber evaluation, source identification, or Proposition 9.3 gain is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

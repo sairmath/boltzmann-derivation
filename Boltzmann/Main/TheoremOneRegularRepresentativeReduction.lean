@@ -1,8 +1,10 @@
-import Boltzmann.Main.TheoremOneClassicalStatement
-import Boltzmann.Main.FullHorizonGenuineRepresentative
-import Boltzmann.Statistical.SpatialAEPhaseEquality
-import Boltzmann.Main.MaxwellianAEInvariance
-import Boltzmann.Statistical.ComparisonDensityAEInvariance
+module
+
+public import Boltzmann.Main.TheoremOneClassicalStatement
+public import Boltzmann.Main.FullHorizonGenuineRepresentative
+public import Boltzmann.Statistical.SpatialAEPhaseEquality
+public import Boltzmann.Main.MaxwellianAEInvariance
+public import Boltzmann.Statistical.ComparisonDensityAEInvariance
 
 /-!
 # Exact reduction of the repaired target to genuinely regular representatives
@@ -29,6 +31,8 @@ obligation. This equivalence does not prove convergence, external-flow
 existence, an all-dimensional cover, or a general solution-class bridge.
 No ordinary supremum or derivative is transported through AE equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

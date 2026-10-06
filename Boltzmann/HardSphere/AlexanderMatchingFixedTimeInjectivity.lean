@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderMatchingEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalBackwardUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderMatchingEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalBackwardUniqueness
 
 /-!
 # Fixed-time injectivity of genuine matching quotient evaluation
@@ -22,6 +24,8 @@ These statements fix the observation time. They do not assert injectivity
 on the product of initial states and time, or an open-image/homeomorphism
 property for the resulting quotient-valued map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

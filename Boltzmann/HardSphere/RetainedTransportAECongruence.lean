@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedFlowFiberTransportAECongruence
-import Boltzmann.HardSphere.ExactPenroseEquation529
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.ModifiedFlowFiberTransportAECongruence
+public import Boltzmann.HardSphere.ExactPenroseEquation529
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # AE congruence on the actual retained physical subset
@@ -22,6 +24,8 @@ for arbitrary prescribed dynamics. No complete ambient lift, arbitrary
 frozen-complement section, PAPER/certified equality, or physical component
 operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

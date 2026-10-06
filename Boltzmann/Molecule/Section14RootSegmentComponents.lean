@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14RootSegmentDegreeThree
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Section15NativeConnectivity
-import Boltzmann.Molecule.Cutting.TreeCount
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentDegreeThree
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Section15NativeConnectivity
+public import Boltzmann.Molecule.Cutting.TreeCount
 
 /-!
 # Every actual regularized component contains a degree-three atom
@@ -12,6 +14,8 @@ both incident atoms have already been proved to have degree three.
 This supplies a degree-three witness in every output atom component,
 even when the original root segment disconnects the molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

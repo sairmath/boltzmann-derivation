@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
-import Boltzmann.Estimates.Proposition518Equation579PenroseSupportCarrier
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+public import Boltzmann.Estimates.Proposition518Equation579PenroseSupportCarrier
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # An explicit unordered Penrose construction around equation (5.79)
@@ -36,6 +38,8 @@ sum over outputs or `H1`, identify an initial cumulant, prove Proposition
 5.18, or derive a zero-time correlation rate.  In particular the printed
 singleton/no-isolated issue remains open.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

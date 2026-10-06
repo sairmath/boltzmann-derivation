@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyFreePieceIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyFreePieceIncidence
 
 /-!
 # Exact port incidence under the original component carrier maps
@@ -10,6 +12,8 @@ is reflected through the free-piece edge injection and the native layer
 cut's retained `Sum.inl` edge identities. No cardinality construction or
 C/full/NoTwo hypothesis is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

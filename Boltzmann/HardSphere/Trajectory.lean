@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Contact
-import Mathlib.Topology.Order.LeftRight
+module
+
+public import Boltzmann.HardSphere.Contact
+public import Mathlib.Topology.Order.LeftRight
 
 /-!
 # Primitive hard-sphere trajectory events
@@ -9,6 +11,8 @@ predicates from paper Definitions 1.1 and 3.7.  It deliberately does not claim
 that an arbitrary path is admissible or that a history-dependent collision
 rule has a well-defined flow.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

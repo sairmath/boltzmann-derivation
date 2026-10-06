@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.HardSphere.AlexanderOriginalRegularityInput
-import Boltzmann.Statistical.CorrelationCertificateIndependence
+module
+
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.HardSphere.AlexanderOriginalRegularityInput
+public import Boltzmann.Statistical.CorrelationCertificateIndependence
 
 /-!
 # The original grand-canonical evolution and the actual Section 4 source
@@ -21,6 +23,8 @@ the same proof includes the vacuum N=0.
 The correlation theorem reuses the proved AE tail-integral transport. It
 does not provide any numerical correlation estimate or uniform-time rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
-import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
+module
+
+public import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
+public import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 
 /-!
 # Finite Borel splitting of the actual nonfull joint integral
@@ -23,6 +25,8 @@ It is a source-level splitting statement, not a cutting/composition
 identity, a physical-indicator identification, arbitrary-discontinuous
 profile convergence, a fixed-fiber formula or all of Proposition8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

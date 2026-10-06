@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # One uniform original-real-scale line cap for the complete finite code
@@ -9,6 +11,8 @@ regular-F representative satisfies it. Its real value is at most the
 same original logarithmic power, with no auxiliary structural parameter
 or auxiliary epsilon entering this quantitative bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

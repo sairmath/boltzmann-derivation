@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
-import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairProduct
-import Boltzmann.HardSphere.Definition529PaperOrderPullbackProduct
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairProduct
+public import Boltzmann.HardSphere.Definition529PaperOrderPullbackProduct
 
 /-!
 # Complete literal paper-factor product for given actual overlap times
@@ -24,6 +26,8 @@ This does not prove time-choice independence, identify certified `Unit`
 order with paper order, replace projected trajectories by independent local
 trajectories, or prove the physical operator identities (5.14)/(5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

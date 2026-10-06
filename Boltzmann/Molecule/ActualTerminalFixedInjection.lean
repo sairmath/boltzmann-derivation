@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualExplorationFrontier
-import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
-import Mathlib.Data.Sum.Basic
+module
+
+public import Boltzmann.Molecule.ActualExplorationFrontier
+public import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
+public import Mathlib.Data.Sum.Basic
 
 /-!
 # Distinct retained fixed edges have distinct actual terminal positions
@@ -24,6 +26,8 @@ does not identify fixed copies with independent integrated coordinates,
 make the shared anchor map injective, or prove the still separate
 consume-once C-pair/global exploration contraction invariant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

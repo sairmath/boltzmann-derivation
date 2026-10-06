@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionExactLayerReaders
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.Section10.InitialLinkForestDeletion
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerReaders
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.Section10.InitialLinkForestDeletion
 
 /-!
 # The actual fixed-layer auxiliary graph after one O-deletion
@@ -11,6 +13,8 @@ Actual retained bottom ports transport the full unordered endpoint pair.
 Consequently source forest status implies target forest status. No target
 graph correspondence, target forest, or caller-supplied endpoint law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

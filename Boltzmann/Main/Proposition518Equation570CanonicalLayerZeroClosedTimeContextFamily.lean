@@ -1,6 +1,8 @@
-import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
-import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget
-import Boltzmann.Main.Proposition518Equation579RawAggregateClosedTimeContextFamily
+module
+
+public import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
+public import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget
+public import Boltzmann.Main.Proposition518Equation579RawAggregateClosedTimeContextFamily
 
 /-!
 # Canonical exact layer-zero override
@@ -92,6 +94,8 @@ printed equation (5.81), complete equation (5.82), Proposition 5.18 in full,
 the allowed dependencies of `L` or `Cstar14`, the missing `B0` estimate, or
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

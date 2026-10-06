@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredBoundary
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredBoundary
 
 /-!
 # A concrete coherent exceptional sequence with anchored terminal labels
@@ -13,6 +15,8 @@ The resulting structural sequence retains every molecule's raw data;
 only auxiliary lower names and their displayed boundary indices change.
 This is not yet a summation-index bijection or an integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

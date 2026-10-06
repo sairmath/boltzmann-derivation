@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalReversePrefix
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalReversePrefix
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Finite reverse comparison of two actual original trajectories
@@ -12,6 +14,8 @@ An agreed-prefix supremum then extends equality to the finite horizon.
 No reverse trajectory is presumed to exist merely because a forward path
 exists; the separately supplied actual paths remain explicit inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

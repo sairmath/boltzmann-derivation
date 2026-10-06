@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Exact O-serial adjacency and retained edge witnesses in the actual cut
@@ -10,6 +12,8 @@ adjacency preserves and reflects the original layer-restricted relation,
 including both serial directions. No segment orientation, skeleton
 equivalence, forest or F qualification is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

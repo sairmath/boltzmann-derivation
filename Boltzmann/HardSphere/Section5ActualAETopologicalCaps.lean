@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
-import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
-import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
-import Boltzmann.HardSphere.Section4ActualCapAgreement
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.HardSphere.AlexanderSourceComponentGate
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
+public import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
+public import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
+public import Boltzmann.HardSphere.Section4ActualCapAgreement
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.HardSphere.AlexanderSourceComponentGate
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 
 /-!
 # Original component caps on actual topological molecule events
@@ -17,6 +19,8 @@ right gap when the endpoint collides. The physical word and its component
 bounds are constructed from the truncated certificate. No terminal-free,
 Footnote 7, initial nonoverlap, molecule uniqueness or total oracle is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveDegree
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveDegree
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Actual elementary pieces meet only finitely many effective OWN pairs
@@ -10,6 +12,8 @@ each bottom then bounds the pairs meeting the piece. An actual elementary
 piece has at most two atoms, so at most eight native OWN pairs meet it.
 This is a structural capacity bound, independent of a chosen good-step map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

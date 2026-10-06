@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OrientedCutThirtyThreeNormalBound
-import Boltzmann.Molecule.Definition93OrientedOriginalTestNestedSource
-import Boltzmann.Molecule.Definition93OrientedAnchoredFixedSourceIndependence
-import Boltzmann.Molecule.Definition93OrientedActualFreeBottomDisintegration
+module
+
+public import Boltzmann.Estimates.Section14OrientedCutThirtyThreeNormalBound
+public import Boltzmann.Molecule.Definition93OrientedOriginalTestNestedSource
+public import Boltzmann.Molecule.Definition93OrientedAnchoredFixedSourceIndependence
+public import Boltzmann.Molecule.Definition93OrientedActualFreeBottomDisintegration
 
 /-!
 # The actual oriented 33A retained-TOP source on the same bounded native kernel
@@ -17,6 +19,8 @@ all original phases, signed clocks, and zero/infinite lower values are retained.
 This is the actual oriented two-atom EACH-TOP source consumer for (14.28)/P6.1;
 it does not identify an external ancestor's arbitrary mixed-bottom fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

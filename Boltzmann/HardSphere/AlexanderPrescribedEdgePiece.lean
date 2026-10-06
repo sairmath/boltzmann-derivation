@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEdgeFlightConstruction
-import Boltzmann.HardSphere.AlexanderPrescribedHistoryPrefix
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgeFlightConstruction
+public import Boltzmann.HardSphere.AlexanderPrescribedHistoryPrefix
 
 /-!
 # The constructed named-edge to physical maximal-piece map
@@ -16,6 +18,8 @@ the complete actual word and parse at every observation, and hence this
 map. This is not yet an injective or exhaustive piece correspondence and
 does not identify that rule with the printed layered governing rule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

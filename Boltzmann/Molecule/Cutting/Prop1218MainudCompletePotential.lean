@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudPotentialTrace
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudPotentialTrace
 
 /-!
 # The same complete MAINUD tally carries its exact original lower potential
@@ -9,6 +11,8 @@ identifies the actual entry degree-three-minus-component quantity with the
 bounds the entry atoms in two-mark components by twice that same count.
 All original Four, 44, literal execution and prescribed-D facts remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

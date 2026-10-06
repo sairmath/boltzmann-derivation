@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GeneralTreeComponents
-import Boltzmann.Molecule.Section14AngularDraw
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixBase
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeComponents
+public import Boltzmann.Molecule.Section14AngularDraw
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixBase
 
 /-!
 # Section 14: angular realization of a backward prefix with pinned lines
@@ -29,6 +31,8 @@ of the incoming fluxes. Only definitions and structural readers are given
 here: measurability and locality (`generalTreeRealize_local`); the integral
 identity is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

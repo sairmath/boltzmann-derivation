@@ -1,22 +1,24 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationAmbientTail
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPaperSum
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
-import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
-import Boltzmann.Molecule.Definition73Equation78PlusIntegral
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.Molecule.InitialGainWeight
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
-import Mathlib.Algebra.Group.Subgroup.Basic
-import Mathlib.Data.Fintype.Perm
-import Mathlib.GroupTheory.GroupAction.Quotient
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationAmbientTail
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPaperSum
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+public import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
+public import Boltzmann.Molecule.Definition73Equation78PlusIntegral
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.Molecule.InitialGainWeight
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+public import Mathlib.Algebra.Group.Subgroup.Basic
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.GroupTheory.GroupAction.Quotient
 
 /-!
 # Actual placement orbits and qualified whole-class PLUS readback
@@ -31,6 +33,8 @@ The resulting finite source-fiber bound cancels the placement average,
 reaching the qualified whole-class FULL PLUS sum with the strictly earlier
 residual retained. No numerical integral rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

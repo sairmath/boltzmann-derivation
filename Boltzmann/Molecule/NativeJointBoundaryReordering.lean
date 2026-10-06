@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Coefficient-one native ordering of the joint terminal-position density
@@ -21,6 +23,8 @@ introduced: those may already occur inside the supplied density.
 The statement is a native product-measure identity, not a molecule source,
 physical conditional, singular-fiber or operator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

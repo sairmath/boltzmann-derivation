@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Section 13, Stage 1: an elementary singleton seed execution
@@ -15,6 +17,8 @@ recorded step per original seed. In particular its Four count is at most
 the seed count. Neither an elementary-output certificate nor a counting
 certificate is part of the input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

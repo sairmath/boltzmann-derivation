@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # The connected-cut induction in the general C/O Lemma 13.14
@@ -10,6 +12,8 @@ law creates one new three per affected remaining component. The forest
 boundary injection separates these changes, while untouched components
 retain their previous single loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Keep the selected constants and pay the actual SOME branchwise cases
@@ -8,6 +10,8 @@ is raised to the actual branchwise fee 2^36. The update is made before the
 E/sparse epsilon choice and does not select K, C12, C13, Cstar, a tally,
 a classifier, a profile, a program or a Word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

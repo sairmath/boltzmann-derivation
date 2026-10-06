@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 
 /-!
 # Actual connection loss at the SELECT lower cut
@@ -19,6 +21,8 @@ These conclusions concern the immediate lower-cut state; they neither
 construct the later upper cleanup nor assume post-cut canonical structure
 or absence of lower bottom fixed ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

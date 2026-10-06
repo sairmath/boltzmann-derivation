@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterLineBridge
-import Boltzmann.HardSphere.ODeletionExactClusterRecollision
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterLineBridge
+public import Boltzmann.HardSphere.ODeletionExactClusterRecollision
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # Chain transport of exact-cluster C-atom membership
@@ -14,6 +16,8 @@ reconstruction interface.
 
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

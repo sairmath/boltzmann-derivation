@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
 
 /-!
 # Transporting the new replacement through a vertex enumeration
@@ -8,6 +10,8 @@ enumeration are transported to the supported physical lines. Literal new
 pairs, neighbor counts and loop exclusion commute with this bijection.
 No old-to-new edge isomorphism is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

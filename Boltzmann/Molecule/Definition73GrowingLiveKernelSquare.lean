@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
-import Boltzmann.Molecule.Definition73TwoLineRegularUpdate
+module
+
+public import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
+public import Boltzmann.Molecule.Definition73TwoLineRegularUpdate
 
 /-!
 # The actual growing-history step has the actual two-line live marginal
@@ -23,6 +25,8 @@ No input factorization, input absolute continuity, real-time free transport,
 chronological ordering, contact, regularity, event-time injectivity, Markov
 normalization, stopped-history identification or physical claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

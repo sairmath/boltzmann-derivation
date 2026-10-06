@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.TrajectoryPieceTransport
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.TrajectoryPieceTransport
 
 /-!
 # Transport of the atom-event correspondence along an isomorphism
@@ -15,6 +17,8 @@ carriers are compared over the same time carrier without casts.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

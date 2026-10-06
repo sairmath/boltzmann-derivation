@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeReplayHistory
-import Boltzmann.Estimates.Prop1217Remark102ActualNearFreeCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeReplayHistory
+public import Boltzmann.Estimates.Prop1217Remark102ActualNearFreeCount
 
 /-!
 # Remark 10.2 singleton goodness survives actual free-band replay
@@ -9,6 +11,8 @@ nonseriality conditions, original phases, and actual earlier-piece history.
 Replacement links are separate relation parameters with a literal port
 reader; original D.initialLink is never modified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

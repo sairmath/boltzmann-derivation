@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualRootClockFubini
+module
+
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualRootClockFubini
 
 /-!
 # Original projected clocks over a finite atom partition
@@ -23,6 +25,8 @@ does not assume a block-volume estimate or close general Proposition9.8.
 Original empty edges and fixed/free statuses are untouched by atom clocks.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

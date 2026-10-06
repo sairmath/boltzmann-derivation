@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKNondegeneracy
-import Boltzmann.HardSphere.BFKTriangleExcess
+module
+
+public import Boltzmann.HardSphere.BFKNondegeneracy
+public import Boltzmann.HardSphere.BFKTriangleExcess
 
 /-!
 # Geometric comparison points for consecutive complete collision blocks
@@ -10,6 +12,8 @@ lies strictly inside every selected cylinder, which supplies the strictness
 needed in the final counting argument even when the metric projection is on
 the boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14TreeRootEdgeForms
+module
+
+public import Boltzmann.Molecule.Section14TreeRootEdgeForms
 
 /-! # Proposition 14.4: an actual descendant cut has one crossing bond -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # Section 13.5: the actual lower components selected by the seeds
@@ -25,6 +27,8 @@ These are source selection and carrier facts, not an execution of 3COMPDN
 or a proof of its quantitative gain.  No detached output-port identification
 or boundary-loss estimate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

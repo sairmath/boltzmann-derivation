@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
 
 /-!
 # Execute the recorded tally as an actual cutting sequence
@@ -9,6 +11,8 @@ subset laws prove legality at every step and identify the resulting
 components with the actual tally list.  No new cut or history is selected;
 this cutting tree has one sub-case and preserves the support restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

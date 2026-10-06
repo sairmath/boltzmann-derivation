@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTriple
-import Boltzmann.Molecule.Cutting.Prop1218LowerTripleStep
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTriple
+public import Boltzmann.Molecule.Cutting.Prop1218LowerTripleStep
 
 /-!
 # Both actual lower triple intermediate states with the upper retained
@@ -9,6 +11,8 @@ in the literal next whole state. Pair priority excludes a second old mark
 at the singleton boundary. Lower survivors therefore remain degree three
 or four, and the final lower reference geometry is preserved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

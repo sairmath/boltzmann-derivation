@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordComponentFactor
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
+module
+
+public import Boltzmann.Estimates.Section92ActualWordComponentFactor
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
 
 /-!
 # The (9.78) epsilon factors on the extended refined word, with no `{33B}` remainder
@@ -61,6 +63,8 @@ coSpineB chain) is not done here and nothing is assumed about it: the identity
 only places each `{33B}` factor on its own block. The private lemmas of the
 original module are copied, not re-exported.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

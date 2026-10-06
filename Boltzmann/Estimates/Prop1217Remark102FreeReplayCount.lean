@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217Remark102FreeReplaySingletons
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodCount
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102FreeReplaySingletons
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodCount
 
 /-!
 # The real Remark 10.2 count survives the same whole replay
@@ -9,6 +11,8 @@ literal phases and generated chronological history; original Reduction 1
 handles 33A. Count the actual mapped prefix inside the same complete whole
 tally, with arbitrary remaining steps and without changing original links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

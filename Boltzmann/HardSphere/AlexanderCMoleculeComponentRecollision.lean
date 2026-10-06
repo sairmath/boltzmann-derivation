@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderComponentRestrictionBondGraph
-import Boltzmann.HardSphere.AlexanderRawBondLineRank
-import Boltzmann.HardSphere.AlexanderCMoleculeCollisionGraph
+module
+
+public import Boltzmann.HardSphere.AlexanderComponentRestrictionBondGraph
+public import Boltzmann.HardSphere.AlexanderRawBondLineRank
+public import Boltzmann.HardSphere.AlexanderCMoleculeCollisionGraph
 
 /-!
 # Literal recollision excess of a complete C-molecule component
@@ -16,6 +18,8 @@ atom-free component is included: its one isolated particle line contributes
 zero recollision excess. This is a combinatorial source identity, not an
 existence theorem for physical trajectories or prescribed histories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

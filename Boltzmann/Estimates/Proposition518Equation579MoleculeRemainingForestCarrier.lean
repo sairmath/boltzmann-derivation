@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier
 
 /-!
 # A forest realization of the remaining molecule initial links
@@ -48,6 +50,8 @@ bound, or epsilon threshold is proved.  Empty vertex, edge, selected, and
 remaining carriers remain admissible exactly when the explicit premises
 permit them; no dimension or positive-cardinality assumption is inserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

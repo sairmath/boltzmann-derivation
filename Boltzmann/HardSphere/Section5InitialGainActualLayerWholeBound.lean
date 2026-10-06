@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
-import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
 
 /-!
 # The actual layer cumulant in the finite gain-class whole-Q bound
@@ -9,6 +11,8 @@ coefficient-one finite-image whole estimate. The one-particle input is the
 measurable representative of the same actual constructed state. All L1
 and cap premises are supplied by its existing specification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

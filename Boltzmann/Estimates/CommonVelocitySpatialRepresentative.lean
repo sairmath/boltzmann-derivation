@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CommonParameterSpatialRepresentative
+module
+
+public import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 
 /-!
 # A common measured-parameter event for the joint spatial representative
@@ -20,6 +22,8 @@ relationship with the zero hull are retained in the conclusion.
 No measure or topology on the outer parameter, velocity continuity,
 candidate dynamics, or identity at original exceptional points is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

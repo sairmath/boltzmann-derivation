@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonGroupTimes
-import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonGroupTimes
+public import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
 
 /-!
 # Original polygon window membership under a common small perturbation
@@ -11,6 +13,8 @@ perturbation parameters. Original pairs are retained pointwise, including
 those outside the physical time window. No event, window or rank assertion
 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

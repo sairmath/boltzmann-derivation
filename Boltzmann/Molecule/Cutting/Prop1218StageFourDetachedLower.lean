@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourNoTwoConnections
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourNoTwoConnections
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
 
 /-!
 # Actual removal of all detached full lower components
@@ -10,6 +12,8 @@ Its actual complement has no such component, by the literal isolated
 component injection. When nonempty, the selected set has an actual complete
 native tally charged to the original full lower-component number.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

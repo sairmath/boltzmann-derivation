@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
-import Boltzmann.Molecule.Definition73EdgeTimeCells
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
 
 /-!
 # Literal atom clocks and edge-time cells under an actual O-deletion
@@ -23,6 +25,8 @@ target regularity, equality of measures, shortened layers, prescribed
 dynamics or Proposition 7.5. All real atom times remain literal; no
 nonnegative-time, injectivity, contact or diameter premise is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
 
 /-!
 # High-velocity tail of the actual covered PLUS payload (integral side)
@@ -18,6 +20,8 @@ explicit hypothesis with `c` a free positive parameter. The weighted
 source integral itself is bounded by the dyadic reserve and the (9.75)
 fold; no capped-sector, word-rate or full-rate statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
-import Boltzmann.Combinatorics.RootedPenroseForestFixedPoint
+module
+
+public import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
+public import Boltzmann.Combinatorics.RootedPenroseForestFixedPoint
 
 /-!
 # Read every actual forest surgery as an original creation trace
@@ -9,6 +11,8 @@ and pairs inside a single terminal C-component. Therefore an arbitrary
 actual reverse deletion supplies the original possible-overlap set and
 tagged trace. No selected forest or trace is an input certificate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

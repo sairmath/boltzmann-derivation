@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+module
+
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
 
 /-!
 # The ambient normalization action on equation-(5.26) pair representatives
@@ -26,6 +28,8 @@ Nothing about the paper-root carrier is proved here, and the support hypothesis
 is not discharged.  What this module removes is the projection half of the
 decomposition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

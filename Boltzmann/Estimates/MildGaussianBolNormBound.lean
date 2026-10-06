@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.DensityDifferenceDuhamelSummation
-import Boltzmann.Estimates.WeightedBolTimeKernel
-import Boltzmann.Estimates.WeightedLatticeDyadic
-import Boltzmann.Estimates.WeightedLatticeLimit
-import Boltzmann.Estimates.FreeTransportBolNorm
-import Boltzmann.Estimates.ENNHalfSingularConversion
+module
+
+public import Boltzmann.Estimates.DensityDifferenceDuhamelSummation
+public import Boltzmann.Estimates.WeightedBolTimeKernel
+public import Boltzmann.Estimates.WeightedLatticeDyadic
+public import Boltzmann.Estimates.WeightedLatticeLimit
+public import Boltzmann.Estimates.FreeTransportBolNorm
+public import Boltzmann.Estimates.ENNHalfSingularConversion
 
 /-!
 # Finite ordinary Bol norm of a specified Gaussian mild density
@@ -24,6 +26,8 @@ constructs no new density, assumes no desired norm evolution, and does
 not identify a fixed point with another solution or assert a gradient
 bound. No velocity continuity or derivative continuity is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15TransversalExtension
+module
+
+public import Boltzmann.Molecule.Section15TransversalExtension
 
 /-!
 # A recorded rank-preserving growth sequence for Section 15
@@ -14,6 +16,8 @@ not included as an input field of the execution.
 This is a graph-growth sequence. It is not yet the elementary cutting and
 splitting sequence or the good/bad count in Proposition 15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

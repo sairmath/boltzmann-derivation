@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineNormalization
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineNormalization
 
 /-!
 # The SAME incoming witness survives actual selected-spine normalization
@@ -10,6 +12,8 @@ is used, and the incoming geometry is retained before all analytic inputs.
 This supplies the witness needed by later actual contact/graph consumers;
 it introduces no support premise or new source/kernel assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutPregluingData
-import Boltzmann.HardSphere.LayerCutPushoutRecovery
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
-import Boltzmann.Molecule.LayerCutInitialLinkGraph
+module
+
+public import Boltzmann.HardSphere.LayerCutPregluingData
+public import Boltzmann.HardSphere.LayerCutPushoutRecovery
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+public import Boltzmann.Molecule.LayerCutInitialLinkGraph
 
 /-!
 # Actual candidate links and their complete original line endpoint pairs
@@ -18,6 +20,8 @@ recovery, full raw isomorphism or equality of quotient classes is asserted.
 Source: Definition 3.1(3), printed pages 25--27; the bottom boundary in
 Definition 3.20, pages 31--32; and (5.87)--(5.88), pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

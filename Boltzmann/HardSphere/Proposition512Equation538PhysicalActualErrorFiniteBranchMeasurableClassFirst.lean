@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst
 
 /-!
 # Finite-branch measurable paper-root actual-error class-first construction
@@ -21,6 +23,8 @@ keeps truncated-dynamics permutation equivariance; its first-layer sibling
 keeps the exact first-layer index equality.  None of these remaining premises
 is proved in this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

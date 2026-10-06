@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixRank
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.Cutting.Proposition1211
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixRank
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.Cutting.Proposition1211
 
 /-!
 # The actual large-recollision source of (12.15)
@@ -14,6 +16,8 @@ forests and cluster caps pay that layer's literal cyclic-cluster count.
 This is a source for the recLarge execution, not a cutting, Word, or gain
 estimate. No physical datum, desired count, or successful run is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

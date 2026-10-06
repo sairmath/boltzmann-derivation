@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranch
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranch
 
 /-!
 # The far steps of a branch of a tally spine (node B5, generic)
@@ -12,6 +14,8 @@ recorded pair's ports, possibly swapped (`tallyFarFirstPort`,
 block's references is the far case of these ports (`tallyFarPorts_far`). The
 far predicate is that of `TallyFarPairStatement` (`tallyFarPred`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

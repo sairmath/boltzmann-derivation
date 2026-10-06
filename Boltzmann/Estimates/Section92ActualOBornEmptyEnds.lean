@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
-import Boltzmann.Molecule.ActualLayerRefinementPrefix
-import Boltzmann.Molecule.ODeletionExactLayerSeparation
-import Boltzmann.Molecule.ODeletionExactLayerComponents
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.ActualOperationStaged
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+module
+
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
+public import Boltzmann.Molecule.ActualLayerRefinementPrefix
+public import Boltzmann.Molecule.ODeletionExactLayerSeparation
+public import Boltzmann.Molecule.ODeletionExactLayerComponents
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.ActualOperationStaged
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
 
 /-!
 # O-born empty ends: the separating deletions of Definition 12.8 create none
@@ -72,6 +74,8 @@ traces is a property of the producer (its packets carry
 arbitrary `PerLeafCore`; an arbitrary certified prefix may delete the only atom
 of a line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

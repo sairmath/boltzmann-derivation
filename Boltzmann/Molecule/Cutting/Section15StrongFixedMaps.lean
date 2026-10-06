@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
-import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
+public import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
 
 /-!
 # Exact carrier maps for the strong-pair eligibility test
@@ -11,6 +13,8 @@ retagging of the input molecule or a claim of integral equivalence after
 arbitrary status changes. The current surviving state determines exactly
 which of the original free-piece edges have become fixed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

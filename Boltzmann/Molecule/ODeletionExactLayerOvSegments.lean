@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Same-physical-layer ov-connectivity under an actual O-deletion
@@ -16,6 +18,8 @@ C-skeleton rank transport. It does not assert that rank transport itself,
 deletion counts, thin-layer construction or Proposition 12.9 is completed.
 No fullness, forest, nonempty-line or endpoint-form restriction is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

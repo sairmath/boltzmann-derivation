@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14TreeClassRootSplit
-import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14TreeClassRootSplit
+public import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 
 /-! # Proposition 14.4: the actual root anchor fixes the intrinsic branch order -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

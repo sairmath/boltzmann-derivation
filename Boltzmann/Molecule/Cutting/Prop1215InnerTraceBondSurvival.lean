@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # Original upper bonds survive the same actual inner traces
@@ -12,6 +14,8 @@ lemmas. Induction over the exact two recorded sweeps therefore retains the
 whole original segment. The same cleanup's upper retention and port-form
 identity transport that same bond to its remainder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

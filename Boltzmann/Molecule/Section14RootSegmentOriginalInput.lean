@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentNativeComparison
-import Boltzmann.Molecule.Section14RootSegmentStar
-import Boltzmann.Molecule.Section14InputTwist
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentNativeComparison
+public import Boltzmann.Molecule.Section14RootSegmentStar
+public import Boltzmann.Molecule.Section14InputTwist
 
 /-!
 # Point 4 for the literal original equation-(14.1) input
@@ -11,6 +13,8 @@ clock shift and strict domain D remain in that Q; the weaker new parent
 domain is never substituted. Both signed and absolute inputs are covered,
 and the original sign and integer epsilon normalization are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # Exact original raw-state recovery from both actual cut outputs
@@ -15,6 +17,8 @@ regular-contact support. It transports the SAME arbitrary original test
 to a test on the two actual outputs. It is not a source-measure identity,
 an independent source normalization or the printed bottom-anchor bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

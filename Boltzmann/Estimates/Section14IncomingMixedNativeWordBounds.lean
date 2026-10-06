@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14IncomingMixedOriginalNativeWord
-import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
+module
+
+public import Boltzmann.Estimates.Section14IncomingMixedOriginalNativeWord
+public import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
 
 /-!
 # SAME-Q normal and good bounds on the genuine incoming native cut word
@@ -10,6 +12,8 @@ chosen before all tests, supplied original parameters and free states.
 The original incoming C/O geometry, threshold, layer domain and logarithmic
 loss remain unchanged. Consumer: mixed33A factors in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

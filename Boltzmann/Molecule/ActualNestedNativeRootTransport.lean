@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedRootSource
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualNestedRootSource
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Native joint transport of the actual nested original union source
@@ -21,6 +23,8 @@ This is the joint signed/L1 transport of the proved ordered root law, not
 a second-fixed bond-space kernel, physical indicator theorem or closure of
 the general operation sequence. Empty coordinate groups and d = 0 remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

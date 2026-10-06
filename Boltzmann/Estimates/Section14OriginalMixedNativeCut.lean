@@ -1,9 +1,11 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Section14TreeClassEmbedding
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
 
 /-!
 # The literal original mixed Q on the actual mixed cut source
@@ -16,6 +18,8 @@ bottom law is kept exactly, including all C/O choices and signed clocks.
 Consumer: the physical source side of the mixed14.28/P6.1 word estimate.
 No independent bottom volume or whole retained terminal word is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

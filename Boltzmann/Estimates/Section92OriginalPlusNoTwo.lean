@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # NoTwo eligibility for the original complete PLUS contribution
@@ -13,6 +15,8 @@ functional, with the original epsilon prefactor and one original initial
 gain scalar, is zero. Regular and error classes use this same collision
 measure, so no new class qualification or fixed-fiber null premise occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

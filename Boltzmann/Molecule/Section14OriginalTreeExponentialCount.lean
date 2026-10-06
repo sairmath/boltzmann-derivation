@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeCodeInjective
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCodeInjective
 
 /-! # Proposition 14.4: a uniform exponential bound on the actual original quotient -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

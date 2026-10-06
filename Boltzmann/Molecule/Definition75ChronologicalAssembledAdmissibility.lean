@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledAdmissibility
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+module
+
+public import Boltzmann.Molecule.Definition73AssembledAdmissibility
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 
 /-!
 # Actual admissibility in the auxiliary chronological sector
@@ -23,6 +25,8 @@ No layer window is silently added to this ordering-only sector. No whole
 associated-domain, overlap, physical-indicator, topological-reduction,
 singular tie-nullity, or Proposition 7.5 equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

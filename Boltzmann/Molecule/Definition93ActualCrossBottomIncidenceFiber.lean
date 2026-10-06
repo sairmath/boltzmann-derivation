@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeIncidenceFiberReadback
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+module
+
+public import Boltzmann.HardSphere.NativeIncidenceFiberReadback
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
 
 /-!
 # The native incidence fiber recovers the prescribed first anchor
@@ -14,6 +16,8 @@ so its recovered first anchor is exactly the prescribed first phase.
 Neither alignment nor residual vanishing is assumed. This pointwise
 identity does not assert a physical conditional-measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

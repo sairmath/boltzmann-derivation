@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutReline
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutReline
 
 /-!
 # Elementary C-piece shapes under relining
@@ -7,6 +9,8 @@ The same explicit atom, port, and edge maps preserve all elementary shapes.
 There is no map or equivalence on particle lines. All witnesses are transported
 pointwise, and each fixed end keeps its actual local side.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

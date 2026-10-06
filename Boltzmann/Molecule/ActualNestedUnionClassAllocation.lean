@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Boltzmann.Molecule.OriginalUnionStarSource
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Boltzmann.Molecule.OriginalUnionStarSource
 
 /-!
 # Newly affected original classes are wholly in the actual parent-free output
@@ -18,6 +20,8 @@ and actual free allocation are proved, not passed as geometry premises.
 Already first-affected classes use the existing nested class disintegration;
 no new chain measure, integral identity, profile limit or P8.18 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

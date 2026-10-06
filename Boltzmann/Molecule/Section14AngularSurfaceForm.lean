@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14AngularDraw
+module
+
+public import Boltzmann.Molecule.Section14AngularDraw
 
 /-!
 # Equations (14.16)--(14.18): the explicit angular surface expression
@@ -10,6 +12,8 @@ velocities, clocks and flux are independent of radius; only the partner
 position is translated. This is a deterministic coordinate tuple using
 the existing collision map, not a new measure or kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

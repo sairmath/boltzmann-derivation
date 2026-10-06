@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
-import Boltzmann.Molecule.ActualSplitDeletionForest
-import Boltzmann.Molecule.LineTraversalEndFibers
+module
+
+public import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
+public import Boltzmann.Molecule.ActualSplitDeletionForest
+public import Boltzmann.Molecule.LineTraversalEndFibers
 
 /-!
 # Exact incident-boundary charge after actual atom deletion
@@ -25,6 +27,8 @@ input. This is the boundary term needed before applying the independent
 forest product and feedback-energy estimates, not their full assembly.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

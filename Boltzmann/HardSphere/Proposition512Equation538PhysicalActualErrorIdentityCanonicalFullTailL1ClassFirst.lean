@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorOperatorConjugacyClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorOperatorConjugacyClassFirst
 
 /-!
 # Actual-error class-first boundary from identity-canonical full-tail L1
@@ -26,6 +28,8 @@ full-tail integrability rather than producing it, and obtaining it from the
 broad reindexing boundary would be circular because that boundary is itself
 assembled from the present actual-error class-first output.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

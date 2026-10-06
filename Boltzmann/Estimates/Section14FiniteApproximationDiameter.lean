@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualClassDiameterRate
+module
+
+public import Boltzmann.Estimates.Section14ActualClassDiameterRate
 
 /-! # P14.5: the finite original leading approximation has a uniform diameter error -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

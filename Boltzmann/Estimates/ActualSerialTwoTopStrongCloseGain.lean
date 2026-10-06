@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.OriginalTwoTopSerialCrudeSourceBound
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.StrongClosePhasePairVolume
-import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
-import Boltzmann.Estimates.StrongCloseNormalizedVolume
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopSerialCrudeSourceBound
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
+public import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+public import Boltzmann.Estimates.StrongCloseNormalizedVolume
 
 /-!
 # Actual serial two-top strong-close joint-source gain
@@ -30,6 +32,8 @@ This is the literal serial two-top C orientation of the actual regular
 joint source, not every orientation, physical Delta or full Proposition9.3.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

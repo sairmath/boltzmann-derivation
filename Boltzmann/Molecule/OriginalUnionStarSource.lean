@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalUnionClassMeasure
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+module
+
+public import Boltzmann.Molecule.OriginalUnionClassMeasure
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
 
 /-!
 # The original star source for two selections' union of O-classes
@@ -22,6 +24,8 @@ comparison, radial/flux factors and a common profile limit are separate.
 No equality of measures is inferred from the support equations.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

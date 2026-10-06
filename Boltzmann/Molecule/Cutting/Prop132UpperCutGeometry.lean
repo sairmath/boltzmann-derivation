@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
 
 /-!
 # The prescribed 2CONNUP pair preserves the actual focus geometry
@@ -8,6 +10,8 @@ partner. Their literal remainder is exactly the pair-cut UD partition.
 The same proof starts the original frozen focus and preserves it at every
 later highest selection, without a geometric output certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

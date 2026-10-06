@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # Original endpoint provenance for native Section 15 components
@@ -11,6 +13,8 @@ support restriction or integral assumption. The cut constructor uses the
 existing literal cut decoders. Initial links are read on the ORIGINAL
 molecule, so links crossing final components are not discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

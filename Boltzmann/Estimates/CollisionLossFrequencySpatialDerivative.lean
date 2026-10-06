@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FixedVelocityGaussianCollision
-import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Boltzmann.Estimates.FixedVelocityGaussianCollision
+public import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
+public import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!
 # Genuine spatial differentiation of the physical loss frequency
@@ -25,6 +27,8 @@ inference, evolved everywhere derivative, positive iteration or full (A.5)
 is assumed or claimed. The linear bound does not need separate sign
 hypotheses on the real amplitudes: the stated pointwise bounds suffice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

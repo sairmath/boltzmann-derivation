@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73PrintedPhaseRadiusCoordinates
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Boltzmann.Molecule.Definition73PrintedPhaseRadiusCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Differentiability of the literal local printed coordinates
@@ -17,6 +19,8 @@ is retained as a continuous linear map on the full output/time carrier.
 These facts do not compute the full determinant, change any measure or identify
 a global distribution product. Grazing and physical realization remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

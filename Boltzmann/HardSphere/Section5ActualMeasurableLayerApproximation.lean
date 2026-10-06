@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
-import Boltzmann.HardSphere.Section5ActualFactorAECongruence
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
+public import Boltzmann.HardSphere.Section5ActualFactorAECongruence
 
 /-!
 # A measurable approximation from the actual constructed layer factors
@@ -10,6 +12,8 @@ factor already constructed by the actual residual iteration. At zero the
 value is exactly the original density. The actual coherent cumulants and
 residual family are preserved, including the zero-particle sector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

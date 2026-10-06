@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
-import Mathlib.Analysis.InnerProductSpace.TwoDim
+module
+
+public import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Two-dimensional fixed-incoming second-outgoing null-set pullback
@@ -18,6 +20,8 @@ so an all-dimensional statement would be false. Higher-dimensional
 rotational averaging is not asserted or supplied by this two-dimensional
 argument. No velocity-pair AE result is restricted to a fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

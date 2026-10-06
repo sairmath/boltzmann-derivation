@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
 
 /-!
 # The potential bound along the original census trace
@@ -15,6 +17,8 @@ and no numerical bound for an individual cycle is a caller premise.
 This is the actual large-carrier phase estimate in the existing restricted
 marked-component convention, not a completed quantitative Stage 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

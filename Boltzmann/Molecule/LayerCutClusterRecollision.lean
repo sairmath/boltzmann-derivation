@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutCSkeletonEquiv
-import Boltzmann.Molecule.LayerCutExactCAtoms
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.LayerCutCSkeletonEquiv
+public import Boltzmann.Molecule.LayerCutExactCAtoms
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Exact cluster bond fibers and recollision numbers of the actual cut
@@ -18,6 +20,8 @@ following (5.88), pages 57--58, of the locked arXiv:2408.07818v3 paper.
 No recollision bound, forest, F qualification or reverse reassembly is
 assumed or concluded by the structural equality itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

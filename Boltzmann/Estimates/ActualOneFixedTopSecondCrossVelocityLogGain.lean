@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopSecondCrossVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSecondCrossVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual fixed-top C second cross-velocity logarithmic gain
@@ -22,6 +24,8 @@ Numeric d=1 in absorption is not a physical dimension substitution.
 This covers only the literal C top1/bottom0 velocity pair, not O,
 other pairs, unrestricted Delta, full P9.2 or Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

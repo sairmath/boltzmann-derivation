@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 
 /-!
 # Pointwise accounting for missing counted-line partners
@@ -9,6 +11,8 @@ charged to an actual omitted counted line in its original component.
 Component uniqueness makes that charge injective. The original counted
 carrier is the domain throughout; it is never replaced in a source count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

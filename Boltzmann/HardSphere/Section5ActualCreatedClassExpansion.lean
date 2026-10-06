@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalForestClassOperator
+module
+
+public import Boltzmann.HardSphere.Section5OriginalForestClassOperator
 
 /-!
 # Actual complete created-class expansion inside the original class sum
@@ -9,6 +11,8 @@ output conull set before all densities. The actual dynamics equality and
 both grouped summability statements are inherited from the proved original
 Penrose expansion. This does not yet flatten or reroot the class indices.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

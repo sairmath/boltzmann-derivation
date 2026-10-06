@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
-import Boltzmann.Molecule.PhysicalCollisionWordGraph
-import Boltzmann.Molecule.PhysicalCollisionWordParentOrder
+module
+
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+public import Boltzmann.Molecule.PhysicalCollisionWordGraph
+public import Boltzmann.Molecule.PhysicalCollisionWordParentOrder
 
 /-!
 # Original strict collision graphs and times on the constructed incidence
@@ -18,6 +20,8 @@ certificate is assumed. This module does not add layer/link data,
 a global maximal-piece correspondence, or a closed topological reduction.
 The actual query-time collision remains outside this strict event carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

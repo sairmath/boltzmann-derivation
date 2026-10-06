@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEMoleculeRelabel
-import Boltzmann.HardSphere.Section5ActualAEComposedRelabel
-import Boltzmann.HardSphere.Section5TopologicalInteractions
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMoleculeRelabel
+public import Boltzmann.HardSphere.Section5ActualAEComposedRelabel
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
 
 /-!
 # Relabeling the actual body event and its timed interactions
@@ -10,6 +12,8 @@ covariance and reduction-piece uniqueness. Only the body's reduction and
 particle reader are transported. Timed contacts are retained for the
 original ordered O-contact realization; no Footnote 7 clause is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualAnchoredOAngularSource
+module
+
+public import Boltzmann.Molecule.ActualAnchoredOAngularSource
 
 /-!
 # Removing the selected flux once in the actual complete angular integral
@@ -13,6 +15,8 @@ No division by flux, weighted-to-unweighted AE inference, extra source
 flux, independent future law, or unit-mass assertion is used.
 The actual common-prefactor consumer must discharge the source bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
 
 /-!
 # Actual upper crossings on the corrected original selector
@@ -9,6 +11,8 @@ one-step crossing ratio is unchanged. In the absent branch, the actual
 density and selector-existence hierarchy then pay this upper crossing
 count at 2/C6 times rhoThird, without a legacy positive-only selector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

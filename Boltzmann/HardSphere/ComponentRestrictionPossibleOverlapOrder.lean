@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionEdgeOrder
-import Boltzmann.HardSphere.ComponentRestrictionCanonicalPairs
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionEdgeOrder
+public import Boltzmann.HardSphere.ComponentRestrictionCanonicalPairs
 
 /-!
 # Physical possible-overlap order on literal component restrictions
@@ -21,6 +23,8 @@ root-priority, AL-prime, multiplier, or operator transport.
 No second global order instance is installed on the generalized carrier:
 at a full base it is literally the existing possible-overlap carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

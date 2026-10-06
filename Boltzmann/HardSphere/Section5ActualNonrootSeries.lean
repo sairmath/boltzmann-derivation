@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedNativeSeriesBoundary
-import Boltzmann.HardSphere.Section5ActualCorrelationRescaling
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5RetainedNativeSeriesBoundary
+public import Boltzmann.HardSphere.Section5ActualCorrelationRescaling
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual native correlation series through the original nonroot integral
@@ -10,6 +12,8 @@ L1 series boundary gives almost every legitimate nonroot integral and
 interchange, and the original rescaled correlation equality identifies
 that integral with the original associated-integral expression.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

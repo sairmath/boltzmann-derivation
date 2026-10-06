@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
-import Boltzmann.Molecule.DeletedClusterGraphComponents
-import Mathlib.Logic.Equiv.Sum
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
+public import Mathlib.Logic.Equiv.Sum
 
 /-!
 # Exact deleted-cluster forests under genuine disjoint union
@@ -21,6 +23,8 @@ No one-layer, exact-cluster bound, reconstruction, or operator-factorization
 claim is made here.  Bounds compatibility and label disjointness below are
 only the inputs required by the existing labeled union constructor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

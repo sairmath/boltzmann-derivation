@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPayment
-import Boltzmann.Molecule.Cutting.Proposition1211
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPayment
+public import Boltzmann.Molecule.Cutting.Proposition1211
 
 /-!
 # The Case B payment by the common constants (cc, P12.11)
@@ -24,6 +26,8 @@ already chosen before `ε`:
 
 Nonclaims: scalar and order facts only; no word, leaf or count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

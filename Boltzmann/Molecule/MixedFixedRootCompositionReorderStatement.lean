@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionPlus
-import Boltzmann.Molecule.ActualMixedParameterReader
-import Boltzmann.Molecule.ActualTerminalCutClass
-import Boltzmann.Molecule.ActualSmallTerminalThree
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.ActualOperationGraft
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionPlus
+public import Boltzmann.Molecule.ActualMixedParameterReader
+public import Boltzmann.Molecule.ActualTerminalCutClass
+public import Boltzmann.Molecule.ActualSmallTerminalThree
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.ActualOperationGraft
 
 /-!
 # Equation (9.66) on a co-spine: interface
@@ -39,6 +41,8 @@ are propositions to be proved and are not assumed anywhere.
 Not claimed here: any word-level statement, any estimate, fixed-root
 (Stage B) sources, `{33B}` leaves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

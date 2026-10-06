@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalSequenceEncoding
-import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSequenceEncoding
+public import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
 
 /-!
 # Faithful target coverage of the full original recursive source carrier
@@ -11,6 +13,8 @@ gluing returns the supplied original exact-F representative. Quotient
 induction covers the entire original target root fiber. No deletion
 family, Full/consumed-free restriction or target-coverage premise occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

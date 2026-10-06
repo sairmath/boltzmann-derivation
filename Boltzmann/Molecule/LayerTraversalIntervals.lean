@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Layering
-import Boltzmann.Molecule.LinePath
-import Mathlib.Data.List.Chain
-import Mathlib.Order.Interval.Set.OrdConnected
+module
+
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Molecule.LinePath
+public import Mathlib.Data.List.Chain
+public import Mathlib.Order.Interval.Set.OrdConnected
 
 /-!
 # Exact physical-layer intervals in actual particle-line traversals
@@ -17,6 +19,8 @@ atom/edge enumeration choice, labels, quotient kernel, or representative
 existence is assumed. The index statements retain actual traversal positions;
 the block statement retains the original atom list and its literal filter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

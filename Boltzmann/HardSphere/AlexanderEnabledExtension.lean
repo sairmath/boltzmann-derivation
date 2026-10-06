@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderEnabledFirstEvent
+module
+
+public import Boltzmann.HardSphere.AlexanderEnabledFirstEvent
 
 /-!
 # Exact governing-rule preservation under a selected physical append
@@ -9,6 +11,8 @@ can then be reflected while preserving the governing collision iff through
 the new event. Uniqueness of the contact pair is proved from the concrete
 real-time exceptional-set exclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

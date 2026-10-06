@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The same signed Q on all actual complete components
@@ -15,6 +17,8 @@ introduce neither a product-Q premise nor an integrability premise. Actual
 pair-section estimates and finite original empty boxes must still produce
 joint integrability before the signed Fubini consumer is invoked.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

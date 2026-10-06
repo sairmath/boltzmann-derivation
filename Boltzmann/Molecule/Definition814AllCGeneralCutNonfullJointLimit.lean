@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition814AllCGeneralCutProfileIntegral
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # All-C general-cut limits paired with every original fixed parameter
@@ -25,6 +27,8 @@ native kernels. No separate slice L1 or exchange of inner limits is assumed.
 General C/O composition, physical Q, unrestricted Delta and full
 Proposition 8.14/8.18 remain outside this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

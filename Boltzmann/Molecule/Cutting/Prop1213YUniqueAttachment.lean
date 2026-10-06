@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213YPhysicalBoundary
-import Boltzmann.Molecule.Cutting.Prop1213ThinBoundaryBonds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YPhysicalBoundary
+public import Boltzmann.Molecule.Cutting.Prop1213ThinBoundaryBonds
 
 /-!
 # Original selected Y has a unique upper attachment per component
@@ -11,6 +13,8 @@ the lines of two such bonds in one component. Original line-path order
 then identifies the bonds themselves. This is the printed footnote 15
 uniqueness, without a source unique-attachment input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

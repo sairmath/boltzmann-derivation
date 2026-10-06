@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Remark 10.2: the logarithmic bound for the full candidate family
@@ -11,6 +13,8 @@ family already has the proved bound `n^(2*n)`. Under `n <= rho <= L^C` and
 gives the printed form with an explicit constant. The size hypotheses are
 kept explicit; this module does not assert Proposition 7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

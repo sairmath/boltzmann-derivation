@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualCompletedLayerExceptions
-import Boltzmann.Molecule.ActualOffLayerRecollision
+module
+
+public import Boltzmann.Estimates.ActualCompletedLayerExceptions
+public import Boltzmann.Molecule.ActualOffLayerRecollision
 
 /-!
 # The SAME actual cut graph of an unselected physical layer
@@ -17,6 +19,8 @@ bounds and names are fixed. No target zero/acyclicity, Nodup, forest,
 fullness, target-F, component rank or budget hypothesis is added. This
 is the graph prerequisite, not cyclic-seed transport or P12.11 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

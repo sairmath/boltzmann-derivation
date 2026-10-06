@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleSurvival
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleSurvival
 
 /-!
 # An actual upper cycle preserves every unrelated original component
@@ -9,6 +11,8 @@ The entry no-single condition therefore protects all such components in
 H from the recorded single-component suffix. The fixed hull protects its
 exterior as well. No unrelated component is deleted in the full cycle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

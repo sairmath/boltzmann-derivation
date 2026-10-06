@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 
 /-!
 # Full current free components charge to the original region before deletion
@@ -12,6 +14,8 @@ contradict degree four. Thus its literal image propagates along the whole
 original K component, even when other components split after deletion.
 Distinct full native components receive distinct original K charges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

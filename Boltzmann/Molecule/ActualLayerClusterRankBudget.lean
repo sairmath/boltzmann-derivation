@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # The exact component-count step in the actual layer rank budget
@@ -23,6 +25,8 @@ the reverse of the existing sharpened bond/line counting inequality,
 followed by the actual layer-cut rank transport. No O-deletion result,
 rank comparison, component equality, or empty-line exclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

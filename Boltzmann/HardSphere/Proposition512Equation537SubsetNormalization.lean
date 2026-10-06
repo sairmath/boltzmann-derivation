@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Factorial
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Factorial
+public import Mathlib.Data.Fintype.Powerset
 
 /-!
 # The finite subset normalization in equation (5.37)
@@ -21,6 +23,8 @@ the precise factorial coefficient displayed in (5.37).
 No subset reindexing of an infinite series, interchange of sums and
 integrals, flow invariance, or recurrence identity is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCActualSupport
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCActualSupport
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
 
 /-!
 # The SAME original branch test on the closed native velocity branch
@@ -27,6 +29,8 @@ not an added transformed-support premise. The original time windows,
 scalar-flux cutoffs and subsequent source integration remain separate.
 No source law, physical fixed-fiber identity or AE restriction is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

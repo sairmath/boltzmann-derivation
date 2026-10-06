@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
+module
+
+public import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
 
 /-!
 # Completion boundary for canonical O-deletion at a site
@@ -7,6 +9,8 @@ This candidate production module transports layer and link data privately and
 exposes only the endpoint transport and target-well-formedness obligations
 needed to assemble the existing certified O-deletion relation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

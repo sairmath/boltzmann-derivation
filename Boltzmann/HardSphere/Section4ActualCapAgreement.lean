@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
-import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
-import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
-import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
-import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
+public import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
+public import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
+public import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
+public import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # Exact final collision-word caps enable the actual source events
@@ -17,6 +19,8 @@ The final physical comparison below is new and uses finite-history
 certificate uniqueness on the actual pre-collisional source histories.
 The original legacy Definition46Context is not inhabited or identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

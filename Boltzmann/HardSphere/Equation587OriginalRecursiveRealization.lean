@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
-import Boltzmann.HardSphere.Equation588TerminalAnchoredCanonicalWeight
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
+public import Boltzmann.HardSphere.Equation588TerminalAnchoredCanonicalWeight
 
 /-!
 # Actual regular sequence and literal forest of each original source choice
@@ -9,6 +11,8 @@ from the finite dependent source tree. Qualification, root descent and the
 terminal root identity are derived. The actual forest is the original leaf.
 No inherited-label kernel or changed source-class relation is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

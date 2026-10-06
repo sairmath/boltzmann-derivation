@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathCoreIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCoreIncidence
 
 /-!
 # Original line paths of the alternating matching core
@@ -8,6 +10,8 @@ the even-index atom followed by its odd-index neighbor. All traversals
 retain their original edge lists and complete owner fibers. This file
 constructs no second, two-layer raw incidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionVirtualPhases
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.AssociatedReductionVirtualPhases
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The exact clock origin of associated-reduction phases and times
@@ -26,6 +28,8 @@ InputSignIsolation premise, or claim a physical-indicator identity. It also
 does not construct a globally shifted trajectory, relabel particles, or
 identify the resulting coordinates with a complete Definition-7.3 domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

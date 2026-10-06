@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyScheduledInput
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
+module
+
+public import Boltzmann.Molecule.Cutting.ToyScheduledInput
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 /-!
 # Nonempty scheduled literal-input support with a finite-mass density
@@ -18,6 +20,8 @@ epsilon. Its entire selected support has the existing all-33 goodness.
 No approximation equation, physical trajectory, Delta-supported reader,
 positive-measure branch or nonzero associated operator is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

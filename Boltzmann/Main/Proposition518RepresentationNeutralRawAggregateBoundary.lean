@@ -1,17 +1,19 @@
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRate
-import Boltzmann.Main.StatementCandidate
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.InitialLinkFactor
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRate
+public import Boltzmann.Main.StatementCandidate
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Representation-neutral raw-aggregate layer-zero boundary
@@ -78,6 +80,8 @@ equation (5.82), Proposition 5.18, or Theorem 1.  It does not use the
 zero-layer clause of equation (3.18), a zero-time boundary, an aggregate-to-
 termwise inference, or any common-to-legacy representation map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

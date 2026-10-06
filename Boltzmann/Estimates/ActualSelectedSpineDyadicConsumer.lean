@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineAllEndGaussian
-import Boltzmann.Estimates.ActualEndDyadicGaussian
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineAllEndGaussian
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
 
 /-!
 # Dyadic localization for the actual finite selected spine
@@ -17,6 +19,8 @@ not equality with a rounded finite logarithmic cap. No source-AE angular
 transfer, trace linearity package, singleton V/T/domain or general
 (9.66)/P9.9/P8.18 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

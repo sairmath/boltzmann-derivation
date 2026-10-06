@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
-import Boltzmann.Estimates.Section92ActualLinkAssignmentB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
+public import Boltzmann.Estimates.Section92ActualLinkAssignmentB
 
 /-!
 # The initial links of the empty ends at the terminal of the weighted fold
@@ -62,6 +64,8 @@ the per-block ledger of `sector_constant_le_nineEightyOneB` cannot move a gain
 paid at that node to the empty-end factor; two empty ends linked to each other
 share one link factor, i.e. one `ε^υ` for two good empty ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

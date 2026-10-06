@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudSinglePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudSinglePotential
 
 /-!
 # Actual lower repair steps decrease the original potential by their 33 count
@@ -8,6 +10,8 @@ loss geometry gives the actual next invariant and boundary degrees. Each
 macro removes exactly two original degree-three atoms, and its literal
 elementary list has exactly one 33 piece. No replacement Run is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

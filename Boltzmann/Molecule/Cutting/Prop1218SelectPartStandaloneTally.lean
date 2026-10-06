@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneDown
 
 /-!
 # Exact elementary tally from the actual standalone SELECT-part run
@@ -8,6 +10,8 @@ steps. Every emitted piece retains its actual current native state. The
 complete tally preserves the exact Four count of that execution and has
 zero ThirtyThreeB and FortyFour counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

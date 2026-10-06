@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreeSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeSingletonShapes
 
 /-!
 # Lift original piece bonds into the same actual free branch
@@ -7,6 +9,8 @@ The actual endpoint-exact free output preserves intactness and visibility
 through its literal original atom and port readers. Both bond witnesses
 are constructed from their original ports, including later deletions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

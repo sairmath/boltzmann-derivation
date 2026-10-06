@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualHalfLinkedChargedTally
-import Boltzmann.Estimates.Prop1217ActualOriginalLinkChargeIdentity
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
-import Boltzmann.Estimates.Prop1217ActualReachedPairGeometry
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfLinkedChargedTally
+public import Boltzmann.Estimates.Prop1217ActualOriginalLinkChargeIdentity
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+public import Boltzmann.Estimates.Prop1217ActualReachedPairGeometry
 
 /-!
 # Actual retained original LINK charges on one selected half tally
@@ -16,6 +18,8 @@ explicit two-times-endpoint debt. The same selected tally also retains
 the actual bottom-port owner degree and piece-shape law for unary charges.
 No final error budget is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

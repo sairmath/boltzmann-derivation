@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourUpperPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourUpperPotential
 
 /-!
 # Initial-budget bounds for the same generated actual fixed-cut execution
@@ -7,6 +9,8 @@ Keep all witnesses of the actual iteration. The upper-component potential
 applies to that exact recorded trace, bounding its UD-boundary counter and
 therefore its GoodUD loss by twice the initial upper component count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

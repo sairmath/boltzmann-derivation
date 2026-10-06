@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
+module
+
+public import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
 
 /-!
 # The Definition-3.20 all-line lifespan coverage gap
@@ -15,6 +17,8 @@ paper-facing Definition 3.20 or Proposition 3.25: Table 3 and Proposition
 10.4(5) supply the intended nonempty-lifespan semantics that the legacy Lean
 predicate omits.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

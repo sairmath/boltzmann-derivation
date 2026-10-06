@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTerminalUncutClass
-import Boltzmann.Molecule.ActualTerminalClassStarSource
-import Boltzmann.Molecule.ActualTerminalCutClass
-import Boltzmann.Molecule.ActualTreeConsumedMasks
-import Boltzmann.Molecule.ActualBothChildConsumedUnion
+module
+
+public import Boltzmann.Molecule.ActualTerminalUncutClass
+public import Boltzmann.Molecule.ActualTerminalClassStarSource
+public import Boltzmann.Molecule.ActualTerminalCutClass
+public import Boltzmann.Molecule.ActualTreeConsumedMasks
+public import Boltzmann.Molecule.ActualBothChildConsumedUnion
 
 /-!
 # Exact tree consumption on the genuine original split-class source
@@ -19,6 +21,8 @@ for every original fixed tuple, real epsilon and signed clock tuple.
 No ambient-AE statement is restricted to a singular contact measure.
 No terminal-kernel composition or whole Proposition 8.18 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

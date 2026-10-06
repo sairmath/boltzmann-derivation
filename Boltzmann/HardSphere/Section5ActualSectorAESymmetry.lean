@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
-import Boltzmann.HardSphere.Section5NormalizedSectorDensityCongruence
+module
+
+public import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
+public import Boltzmann.HardSphere.Section5NormalizedSectorDensityCongruence
 
 /-!
 # The original normalized sector expansion only needs AE density symmetry
@@ -9,6 +11,8 @@ representative, then return every original term and the SAME original actual
 error via genuine null-image density congruence. This discharges the stronger
 symmetry interface for the actual previous-layer density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

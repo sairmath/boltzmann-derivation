@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedFullBondKernel
+module
+
+public import Boltzmann.Molecule.ActualNestedFullBondKernel
 
 /-!
 # The same original source paired with independent full FF/FX kernels
@@ -15,6 +17,8 @@ No source equality, diagonal support, Markov condition or normalization is
 a caller premise. This is a vector-source identity, not yet the physical
 operator application or domination for arbitrary legal operation sequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

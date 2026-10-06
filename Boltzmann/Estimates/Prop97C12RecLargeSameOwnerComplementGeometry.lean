@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 
 /-!
 # Geometry of the same selected owner's literal complement
@@ -11,6 +13,8 @@ the same actual deletion prefix, and its upper complement satisfies
 Remark 10.5. These are geometry statements for the literal sets used by
 the component expense; no numerical component bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

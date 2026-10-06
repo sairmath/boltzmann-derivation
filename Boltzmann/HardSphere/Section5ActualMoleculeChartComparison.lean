@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
+module
+
+public import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
 
 /-!
 # Actual molecule comparison across ambient particle charts
@@ -8,6 +10,8 @@ The existing actual causal comparison then supplies the trajectory and
 BODY correspondence on one selected-input set, independently of every
 frozen coordinate in either ambient space.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

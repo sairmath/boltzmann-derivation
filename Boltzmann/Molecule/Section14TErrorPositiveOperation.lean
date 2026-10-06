@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ErrorDeletionContact
-import Boltzmann.Molecule.Section14TErrorGeometry
-import Boltzmann.Molecule.Section14ChoiceTwoOperation
+module
+
+public import Boltzmann.Molecule.Section14ErrorDeletionContact
+public import Boltzmann.Molecule.Section14TErrorGeometry
+public import Boltzmann.Molecule.Section14ChoiceTwoOperation
 
 /-!
 # Actual positive-source-rho error reduction to the supplied T tree
@@ -12,6 +14,8 @@ cyclic-cluster count still pays the printed error rho/(10 Gamma).
 This is the operation AFTER deletion; comparison of the error integral
 with that retained source integral is a separate analytic requirement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

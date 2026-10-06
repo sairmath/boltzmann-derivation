@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
+module
+
+public import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 
 /-!
 # Exact fixed-root-fiber boundary for Proposition 3.25
@@ -34,6 +36,8 @@ printed page 34.  Accordingly, every carrier below remains a literal
 identifies a paper carrier with `Fin s`.  In particular, it does not insert,
 remove, or absorb the possible `|H|!` factor discussed in Remark 3.26.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

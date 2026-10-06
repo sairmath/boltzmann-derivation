@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.GrandCanonicalActivitySplit
-import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+module
+
+public import Boltzmann.Statistical.GrandCanonicalActivitySplit
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 
 /-!
 # Fixed-cardinality activity and partition-function cancellation
@@ -32,6 +34,8 @@ transport the independent real factorial-tail estimate to `ENNReal`.  It
 supplies no forest, cumulant, Proposition-5.18, or zero-time estimate and is
 not a proof of equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Section 15: the literal remaining bond forest is an acyclic core graph
@@ -11,6 +13,8 @@ not conversely. The ranked-cycle argument is the existing private proof
 in `Proposition518Equation579UnorderedPenroseConstruction`, restated here
 as a small Section-15 bridge without importing an analytic application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217Remark102ForestLinks
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNearCount
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102ForestLinks
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNearCount
 
 /-!
 # Actual OWN link goodness without a near/far restriction
@@ -10,6 +12,8 @@ The original source chooses ONE tally before the replacement or D, and
 actual first-cut witnesses count distinct Remark 10.2 good pieces. No
 position restriction or changed SplittingData.initialLink is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

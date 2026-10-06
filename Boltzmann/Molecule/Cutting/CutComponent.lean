@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutEffect
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.CutEffect
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Components of a molecule under repeated cutting
@@ -34,6 +36,8 @@ The two existing readings of Definition 8.3, `portForm` for the remainder of
 the whole molecule and `piecePortForm` for a piece cut off that remainder, are
 recovered as special cases below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

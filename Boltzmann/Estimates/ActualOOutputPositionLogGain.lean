@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOOutputPositionTubeBound
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOOutputPositionTubeBound
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original O second-output position support and logarithmic gain
@@ -16,6 +18,8 @@ The explicit coefficient and its fixed-d/tau threshold agree exactly with
 the bottom-position theorem; no doubled constant or extra inverse epsilon.
 Other fixed orientations, forbidden O top0 gain and wholeP9.2 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

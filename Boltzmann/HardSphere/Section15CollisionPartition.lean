@@ -1,8 +1,10 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Real.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic
 
 /-!
 # The finite chronological partition in Proposition 15.2
@@ -26,6 +28,8 @@ bottom-edge injection, construct the restricted subsystem dynamics, or
 assert a collision bound. In particular, no almost-everywhere statement
 is applied to an arbitrary trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

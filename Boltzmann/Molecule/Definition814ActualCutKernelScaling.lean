@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814GeneralCutProfileKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutProfileKernelComposition
 
 /-!
 # Literal finite prefactors through the actual ordered cut operator
@@ -10,6 +12,8 @@ free-before-fixed composition, not merely multiplying a root observable.
 This is an ordinary-kernel identity, retaining the entire original test
 and the same copied boundary. It supplies no native singular fiber law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

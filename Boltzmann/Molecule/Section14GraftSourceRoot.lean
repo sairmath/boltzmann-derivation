@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftBranchDescendants
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchDescendants
 
 /-! # Proposition 14.4: the actual intrinsic root of an occupied source branch -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

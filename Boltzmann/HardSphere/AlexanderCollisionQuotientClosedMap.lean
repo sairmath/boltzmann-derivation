@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+module
+
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
 
 /-!
 # Closed finite-step saturation for the actual ordinary collision relation
@@ -24,6 +26,8 @@ needed to identify the full saturation with a single finite iterate and
 finish the projection's closed-map theorem. Neither quotient separation
 nor projection closedness is assumed anywhere below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

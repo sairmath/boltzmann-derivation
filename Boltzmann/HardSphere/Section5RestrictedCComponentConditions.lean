@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RestrictedCComponentEvents
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedCComponentEvents
 
 /-!
 # Original component conditions in the restricted C chart
@@ -8,6 +10,8 @@ Actual pair-union no-cross events and BODY events agree on one local input
 set before all frozen ambient coordinates. This gives the full original
 component support, including the empty selected region.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

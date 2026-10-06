@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
-import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
+public import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 
 /-!
 # Full physical flight between actual consecutive profile events
@@ -27,6 +29,8 @@ time, missing boundary event, billiard certificate or BFK bound is assumed.
 This does not extend the fixed profile to a two-sided germ at its first
 time and does not bound reflections at a profile boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

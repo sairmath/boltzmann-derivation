@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.AEWeightedCollisionTransport
+module
+
+public import Boltzmann.Estimates.AEWeightedCollisionTransport
 
 /-!
 # Exact collision congruence for almost-everywhere density representatives
@@ -15,6 +17,8 @@ No fixed incoming velocity fiber or pointwise spatial equality is inferred.
 The nested nonnegative integrals remain valid even when infinite;
 physical finiteness is transferred only after their equality is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

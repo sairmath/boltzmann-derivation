@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
 
 /-!
 # The same sparse cell transports charges to the actual refined output
@@ -10,6 +12,8 @@ good positions plus the exact final bad indices of this SAME output.
 This preserves the original support; it does not classify a bad pair as
 uniformly close, and it does not replace raw and final bad counts by equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4OriginalPartitionAgreement
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.Section4OriginalPartitionAgreement
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Particle-cap Proposition 4.7 comparison on the genuine common AE domain
@@ -38,6 +40,8 @@ operator comparison hypothesis, selected-map measurability or additional
 Liouville decomposition is introduced. Raw signed sums are distinguished
 from their summability, which is transported independently.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

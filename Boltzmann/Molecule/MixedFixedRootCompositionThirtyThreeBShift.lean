@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBStatement
-import Boltzmann.Molecule.Section14RawPhaseShift
-import Boltzmann.Molecule.Section14LocalKernelShift
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBStatement
+public import Boltzmann.Molecule.Section14RawPhaseShift
+public import Boltzmann.Molecule.Section14LocalKernelShift
 
 /-!
 # Common phase translation of the explicit `{33B}` leaf densities
@@ -30,6 +32,8 @@ density (the diagonal is a single time).
 
 Nonclaims: no source law, no estimate, nothing about Case 3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

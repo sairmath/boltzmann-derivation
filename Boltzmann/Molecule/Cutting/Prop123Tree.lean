@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop123Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Run
 
 /-!
 # Proposition 12.3
@@ -32,6 +34,8 @@ regular, satisfies Proposition 10.4 (2), (8) and (9) and Definition 3.20
 (1b)–(1c) as named hypotheses; the base support restriction is any set
 constant along maximal ov-segments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

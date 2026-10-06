@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
 
 /-!
 # Finite collision-chain construction with an exact signed clock
@@ -8,6 +10,8 @@ time of the first real event minus one, a SIGNED real number. In particular,
 an original event at zero has synthetic time one and clock offset minus one.
 All event vertices, incoming velocities, pairs and oriented normals are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

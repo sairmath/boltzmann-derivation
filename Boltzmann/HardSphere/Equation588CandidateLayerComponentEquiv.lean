@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
 
 /-!
 # Exact layer connectivity for the equation-(5.88) candidate
@@ -18,6 +20,8 @@ These are the atom components used by Definition 3.20(1b).  The separate
 edge/line cluster carriers, skeleton graphs, forest conditions, and complete
 representative predicate are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

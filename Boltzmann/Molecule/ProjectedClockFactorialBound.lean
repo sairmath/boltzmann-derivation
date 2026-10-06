@@ -1,6 +1,8 @@
-import Mathlib.Data.Nat.Factorial.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Nat.Factorial.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic
 
 /-!
 # The factorial inequality in projected root-clock integration
@@ -13,6 +15,8 @@ The real-ratio endpoint retains both omitted counts and their range bounds.
 No time-domain volume, tree encoding or counting estimate is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

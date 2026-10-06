@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSource
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOriginalPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSource
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOriginalPowerConstants
 
 /-!
 # Both Stage 2 branches with the same original hundredth-power constants
@@ -9,6 +11,8 @@ Fix the original cThree, cFour and cFive as the successive hundredth
 powers of cTwo. A single explicit size requirement implies all scalar
 conditions in both branches of the same original Stage 1 source execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

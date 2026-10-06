@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14PhysicalRootIntegrandIntegrable
-import Boltzmann.Estimates.Section14TreeClassPhysicalRecurrence
+module
+
+public import Boltzmann.Estimates.Section14PhysicalRootIntegrandIntegrable
+public import Boltzmann.Estimates.Section14TreeClassPhysicalRecurrence
 
 /-! # Proposition 14.4: integrability of the physical original-class root term -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

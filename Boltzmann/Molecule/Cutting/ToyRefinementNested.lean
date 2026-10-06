@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # Cutting inside an actual freed toy macro
@@ -8,6 +10,8 @@ refinement. A cut of B inside the macro creates fixed ends only at its
 remaining internal neighbors. Reading the next free piece C agrees
 pointwise with the existing ambient state S\\B used by ordered refinements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

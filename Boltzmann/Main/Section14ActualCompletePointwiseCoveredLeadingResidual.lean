@@ -1,7 +1,9 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
-import Boltzmann.HardSphere.Section14ActualContactOOwnRootMajorant
-import Boltzmann.Molecule.Section14PhysicalPrefactor
-import Boltzmann.Molecule.Section14CanonicalInputTransport
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
+public import Boltzmann.HardSphere.Section14ActualContactOOwnRootMajorant
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
 
 /-!
 # The actual covered leading residual at every physical root
@@ -18,6 +20,8 @@ The separate residual factor two multiplies the proved insertion count
 Consumer: the covered complete G's leading own-root error budget, before
 the original error-Q rate estimates. The bound allows infinity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

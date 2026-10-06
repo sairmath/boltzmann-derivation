@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OutgoingMixedCopiedBoundary
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailSource
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Estimates.Section14OutgoingMixedCopiedBoundary
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailSource
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # The genuine outgoing mixed fixed tail at the SAME copied boundary
@@ -12,6 +14,8 @@ law has exactly the complete free/fixed joint image of this genuine tail
 at the standard actual copied tuple. No fixed-volume null set is used.
 Consumer: the mixed33A native word and SAME-Q estimate in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

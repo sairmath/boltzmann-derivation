@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # Joint local reversal with the entire past history retained
@@ -21,6 +23,8 @@ conditions and true reverse kernel; O retains its original signed time and
 works for any outer measure and real radius. No backward-history recursion,
 source/cut identity or unrestricted Delta is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

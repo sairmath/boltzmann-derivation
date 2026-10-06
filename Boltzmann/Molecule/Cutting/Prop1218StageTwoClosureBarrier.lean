@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
 
 /-!
 # A fixed closure confines the actual phase and cleanup traces
@@ -13,6 +15,8 @@ outside partner, by uniqueness of the affected maximal ov-segment.
 Both trace conclusions retain their given chronological records and
 their whole current states.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeEarlierReader
-import Boltzmann.Estimates.Prop1217ActualPhysicalWitnessEvent
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeEarlierReader
+public import Boltzmann.Estimates.Prop1217ActualPhysicalWitnessEvent
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
 
 /-!
 # The original geometric C-three witness at its actual canonical head
@@ -12,6 +14,8 @@ external parameter is an atom/port of the same computed free child,
 chosen before a state. All phase and signed-clock values are read from
 one original source state in its original support and cell.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

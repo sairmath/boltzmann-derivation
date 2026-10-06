@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.DeletedClusterGraphComponents
-import Boltzmann.Molecule.Cutting.Proposition125
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
+public import Boltzmann.Molecule.Cutting.Proposition125
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
 
 /-!
 # Choice 2 on one layer component: the rooted cluster order (cc, P12.11)
@@ -32,6 +34,8 @@ For one complete component `κ` of a physical layer of an actual molecule:
 
 Nonclaims: no cut, state, degree, run, good or Four statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

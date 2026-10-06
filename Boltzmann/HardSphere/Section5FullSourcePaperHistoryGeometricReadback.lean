@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullSourcePaperHistory
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
+module
+
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistory
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
 
 /-!
 # Joint geometric comparison for the original full PAPER history
@@ -16,6 +18,8 @@ geometric measurability or geometric integrability is assumed. The separate
 structural-coordinate identification with the full operator product is not
 asserted by the joint comparison alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

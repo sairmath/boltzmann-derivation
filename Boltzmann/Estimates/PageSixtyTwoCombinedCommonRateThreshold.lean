@@ -1,16 +1,18 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateConstructors
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateConstructors
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Combined common-context page-62 rate threshold
@@ -40,6 +42,8 @@ premise is added.  This module does not choose the four rates, build a
 parameter or context family, derive the width bound, invert an aggregate
 inequality, reconstruct Formulae, or prove Proposition 5.18 or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

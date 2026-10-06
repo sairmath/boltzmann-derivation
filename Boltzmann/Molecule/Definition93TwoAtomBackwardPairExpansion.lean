@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoAtomBackwardRawExpansion
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+module
+
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardRawExpansion
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
 
 /-!
 # The actual two-step backward source in native ordered-pair coordinates
@@ -22,6 +24,8 @@ real epsilon and natural dimension, without atom-kind, contact, no-empty,
 positivity, normalization, source-law or alignment premises. It is not an
 original-top pair-volume chart or the mixed-fixed cut identity (9.26).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

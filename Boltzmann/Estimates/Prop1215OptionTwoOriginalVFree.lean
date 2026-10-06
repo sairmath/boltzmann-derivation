@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualFreeTree
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualFreeTree
 
 /-!
 # Actual free DOWN on an original Definition 12.14 V component
@@ -8,6 +10,8 @@ The actual thin order makes a whole thin layer parent-convex. Definition
 that convexity and the original lower forest. Materialize the exact source
 component as free and run the already constructed original DOWN once.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

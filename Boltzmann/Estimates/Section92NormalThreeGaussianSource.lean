@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92FamilyRetainedGaussian
-import Boltzmann.Molecule.ActualMixedNormalFirstGraph
+module
+
+public import Boltzmann.Estimates.Section92FamilyRetainedGaussian
+public import Boltzmann.Molecule.ActualMixedNormalFirstGraph
 
 /-!
 # The same two-family B and Gaussian with all selected normals fixed first
@@ -16,6 +18,8 @@ are unchanged. No Y-domain volume, full legal-word source or uniform I1 rate
 is asserted, and no weighted-source AE assertion is transferred to a bare
 word or fixed-normal fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

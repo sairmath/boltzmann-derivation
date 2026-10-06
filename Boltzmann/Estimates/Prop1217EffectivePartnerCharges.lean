@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+module
+
+public import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
 
 /-!
 # Bound charges to exceptional endpoints of the effective link family
@@ -9,6 +11,8 @@ endpoints can receive at most twice its cardinality in distinct endpoint
 charges. This is a concrete finite-fiber lemma for the replacement, never
 a degree claim for the raw original links or a final good-piece count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

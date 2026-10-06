@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
+module
+
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Boltzmann.Molecule.Definition73GrowingFuturePrefixDomination
 
 /-!
 # Independent original O clock law, with the actual radial Jacobian and flux
@@ -16,6 +18,8 @@ an actual time-insensitive future, while retaining that time in the full
 joint observable. No chronological window, endpoint or physical acceptance
 event is removed here, and no global fixed-end Delta identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

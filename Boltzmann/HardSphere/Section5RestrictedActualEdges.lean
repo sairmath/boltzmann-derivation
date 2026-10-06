@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RestrictedActualClusters
-import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
-import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedActualClusters
+public import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
+public import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
 
 /-!
 # Original owned-edge readers for actual restricted clusters
@@ -11,6 +13,8 @@ owned maximal segment, including independently chosen representatives.
 This is the same argument used by the Definition-5.14 reconstruction reader,
 applied directly to actual canonical carriers without total-dynamics data.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

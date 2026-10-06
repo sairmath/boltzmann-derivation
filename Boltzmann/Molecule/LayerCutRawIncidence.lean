@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutEdgeArity
+module
+
+public import Boltzmann.Molecule.LayerCutEdgeArity
 
 /-!
 # Explicit finite naming of literal temporal-layer incidence
@@ -21,6 +23,8 @@ edge owners. No target path, layer data, initial-link endpoint data, target
 well-formedness, standalone cut molecule, or reverse coverage is assumed
 or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

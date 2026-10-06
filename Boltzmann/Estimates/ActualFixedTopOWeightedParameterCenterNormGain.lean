@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionNormGain
 
 /-!
 # Actual O external-position weights with a measurable fixed-parameter center
@@ -27,6 +29,8 @@ near/far exponents, original phase boxes, inherited clock domain, labels
 and epsilon normalization are unchanged. This is not an excluded O serial
 edge, arbitrary Borel trace, physical Delta or weighted-profile assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedATrace
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryJoin
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedATrace
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryJoin
 
 /-!
 # Continue A-repair at the identical original fixed reader
@@ -14,6 +16,8 @@ This is a compositional construction, not a claim that a supplied terminal
 tree already satisfies a final paper count. Concrete TRANS/MAINTR clients
 must still construct their original records and that continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

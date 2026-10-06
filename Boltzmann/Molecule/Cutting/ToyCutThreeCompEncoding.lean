@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Same-run encoding and actual replay of 3COMPUP
@@ -17,6 +19,8 @@ refinement. Replay uses the existing complete-molecule cut executor and
 its constructed well-formedness certificates. Shape and gain results are
 separate from this carrier encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
 
 /-!
 # Concrete equation-(5.29) Penrose/tsum compatibility
@@ -23,6 +25,8 @@ realization interface.  It is distinct from the paper-facing
 support-injectivity route used to commute tail integrals, and it does not
 assert infinite-sum continuity for an arbitrary linear operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

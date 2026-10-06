@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnLowerRun
-import Boltzmann.Molecule.Cutting.ToyTwoConnCount
-import Boltzmann.Molecule.Cutting.ToyThreeCompRun
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnLowerRun
+public import Boltzmann.Molecule.Cutting.ToyTwoConnCount
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRun
 
 /-!
 # Proposition 11.22: complete two-connection coverage and the half gain
@@ -13,6 +15,8 @@ live child, so it also has degree three and the legal priority test forces a
 `{33}` output. Every original 2-connection is therefore covered, and the
 proved two-top-port grouping gives the exact factor one half.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

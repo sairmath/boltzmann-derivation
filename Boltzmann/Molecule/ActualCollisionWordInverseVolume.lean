@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualCollisionWordBranch
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.MeasureTheory.Integral.IntegrableOn
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordBranch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Exact inverse change of variables on genuine finite collision words
@@ -27,6 +29,8 @@ measurability is constructed. In particular these fixed-word formulas
 are not the global integral-preservation claim in (A.2), nor an L1 law
 for an associated or raw PAPER transport operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

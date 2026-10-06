@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
 
 /-!
 # Literal occurrence and initial-root clauses for the finite chain
@@ -12,6 +14,8 @@ The canonical initial-root set is empty. The source initial-root condition
 on the link degree of its original bottom ends therefore holds by empty
 membership elimination. No requirement on the other bottom ends is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

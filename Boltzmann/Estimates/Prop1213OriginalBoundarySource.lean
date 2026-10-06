@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
-import Boltzmann.Molecule.Equation588AdjacentInterface
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+public import Boltzmann.Molecule.Equation588AdjacentInterface
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # Original crossing boundaries, including H0, without a physical zero layer
@@ -11,6 +13,8 @@ support. Positive boundaries read the existing physical crossing sets.
 Their sum with the original recollisions is exactly Definition 7.1 rho.
 The old positive-only rho is related explicitly, not silently identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

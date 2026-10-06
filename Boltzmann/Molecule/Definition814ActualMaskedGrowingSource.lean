@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
-import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+public import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
 
 /-!
 # Actual atom-grouped consumed-copy construction of the regular source
@@ -23,6 +25,8 @@ class-wise reordered free/fixed star operator. Moving dependent radial
 measures between different atoms and mixed fixed-end disintegration remain.
 It does not identify unrestricted Delta or prove Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

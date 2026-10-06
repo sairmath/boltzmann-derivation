@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.RootClockMoment
-import Boltzmann.Molecule.ProjectedClockFactorialBound
-import Boltzmann.Molecule.ActualProjectedRootClockVolume
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.RootClockMoment
+public import Boltzmann.Molecule.ProjectedClockFactorialBound
+public import Boltzmann.Molecule.ActualProjectedRootClockVolume
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # The actual projected descendant clock bound
@@ -25,6 +27,8 @@ by a nonempty zero-dimensional domain. No volume law, integrability, tree
 encoding, forest decomposition or source-kernel premise is supplied.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
-import Boltzmann.Molecule.Cutting.CutRegular
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
+public import Boltzmann.Molecule.Cutting.CutRegular
 
 /-!
 # Lemma 8.5 for the actual endpoint-exact general-cut incidence
@@ -21,6 +23,8 @@ The proof uses actual serial-component relining and never identifies the
 new edge forms with the endpoint-insensitive legacy `portForm` convention.
 No output regularity, local simple-pair, or new incidence premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualNeighborRawCopyExtraction
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition814ActualNeighborRawCopyExtraction
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Actual scheduled source with an original consumed O branch exposed
@@ -19,6 +21,8 @@ occurrence, even when both of its branches belong to the consumed mask.
 No global class-wise exchange of the coupled radial measures is asserted.
 All real radii, natural dimensions and measurable nonnegative tests remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

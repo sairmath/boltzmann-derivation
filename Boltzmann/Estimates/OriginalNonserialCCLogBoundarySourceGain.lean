@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCBoundarySourceGain
-import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBoundarySourceGain
+public import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
 
 /-!
 # The original nonserial C/C logarithmic boundary-source gain
@@ -23,6 +25,8 @@ source identity, transformed support, L1 or finite-mass premise is added.
 This is a native boundary-pairing estimate, not a physical fixed-fiber
 identity or the full arbitrary-input assertion of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

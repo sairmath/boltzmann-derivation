@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorSourceOrbitBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorSourceOrbitBridge
 
 /-!
 # Global actual equation-(5.17) source orbit endpoint for equation (5.39)
@@ -17,6 +19,8 @@ but no domination argument is used in the equality itself.
 The endpoint is the actual equation-(5.17) `O1` source contribution.  It is
 not the signed exact-error Penrose sum and not the unsigned upper-error sum.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

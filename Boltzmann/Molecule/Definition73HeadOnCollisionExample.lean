@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OneCollisionFullReduction
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionFullReduction
 
 /-!
 # An inhabited full single-collision example from explicit head-on data
@@ -15,6 +17,8 @@ certificate is assumed. Initial and terminal event times remain allowed.
 This is one inhabited example, not a general physical-indicator converse,
 prescribed governing flow, history-locality claim or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

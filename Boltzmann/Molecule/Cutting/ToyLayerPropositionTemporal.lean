@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerProposition
-import Boltzmann.Molecule.Cutting.ToyLayerTemporalComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerProposition
+public import Boltzmann.Molecule.Cutting.ToyLayerTemporalComponents
 
 /-!
 # Source layer selection with complete temporal component bounds
@@ -16,6 +18,8 @@ This file does not derive that hypothesis, NoTwoOvSegments, or the full
 Proposition 10.4 from exact F membership. The component bound itself is
 independent of those missing source bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

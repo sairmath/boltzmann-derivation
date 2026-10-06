@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
 
 /-!
 # The original selected-line physical separation and partner target
@@ -10,6 +12,8 @@ line outside S1 meets one of the upper physical layer's thin indices at
 or below the selected upper index, hence meets the original upper-or-middle
 target. These facts locate the partner line used in the density argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

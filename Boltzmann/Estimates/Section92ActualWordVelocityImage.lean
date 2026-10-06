@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
-import Boltzmann.Estimates.ActualOverlapVelocityImage
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+public import Boltzmann.Estimates.ActualOverlapVelocityImage
 
 /-!
 # The actual word's velocity image with ORIGINAL end radii
@@ -20,6 +22,8 @@ count remains literal, including empty components; no gain/count estimate
 or whole (9.75)/(9.81) rate is asserted. This is the published No33B tree
 branch, with original time/Q unchanged and no alternate kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

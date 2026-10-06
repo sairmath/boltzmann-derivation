@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryDisintegration
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryDisintegration
 
 /-!
 # Actual weighted original fixed-boundary marginal
@@ -19,6 +21,8 @@ indicator. No ambient AE statement is restricted to a singular source;
 the actual source, fixed ends, signed clocks and SAME Q are unchanged.
 The original epsilon normalization has not yet been applied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

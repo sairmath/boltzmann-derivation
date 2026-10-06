@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialSpatialTimeInversion
-import Boltzmann.Molecule.Definition73RadialTimeDilation
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition73RadialSpatialTimeInversion
+public import Boltzmann.Molecule.Definition73RadialTimeDilation
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Definition 7.3: exact dilation of the joint spatial/radial-time integral
@@ -16,6 +18,8 @@ positive dilation and measurable nonnegative tests. They supply one side
 of a future fixed-radius extraction; no aggregate identity is interpreted
 as pointwise in radius and no global Delta measure is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

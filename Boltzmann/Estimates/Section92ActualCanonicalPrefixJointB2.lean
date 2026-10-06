@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussianB
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
-import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupportB
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussianB
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
+public import Boltzmann.Estimates.ActualWordRestoredCanonicalClockSupportB
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The same original weighted Covered source through the actual extended prefix
@@ -43,6 +45,8 @@ domain are the original ones (none of them reads the co-spine).
 Nonclaims: no estimate of the remaining CPS kernels, no finite primitive
 mass, no integral rate, and no `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

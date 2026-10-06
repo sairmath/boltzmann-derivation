@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
-import Boltzmann.Estimates.LinearVelocitySliceCoefficients
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
+public import Boltzmann.Estimates.LinearVelocitySliceCoefficients
 
 /-!
 # Original C first-top-position tubes on the actual retained source
@@ -32,6 +34,8 @@ factor give actual unscaled source L1 and the signed K.toReal bound.
 No assumed source identity, measurability of a slice integral, L1 premise,
 ambient-AE transfer, O first-top gain, or full Proposition 9.2 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

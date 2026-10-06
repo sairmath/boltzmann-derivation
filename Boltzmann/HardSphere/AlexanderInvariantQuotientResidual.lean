@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderFreeQuotientTopology
-import Boltzmann.HardSphere.AlexanderInvariantResidual
-import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
+module
+
+public import Boltzmann.HardSphere.AlexanderFreeQuotientTopology
+public import Boltzmann.HardSphere.AlexanderInvariantResidual
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
 
 /-!
 # Residuality in the full ordinary collision quotient
@@ -16,6 +18,8 @@ ordinary collisions remain in the target carrier.
 No incoming-slice homeomorphism, quotient Baire instance, joint flow
 continuity, or smooth atlas is assumed or asserted by this category proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

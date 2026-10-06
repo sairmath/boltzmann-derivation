@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5UniformCreatedWeightPresentation
+module
+
+public import Boltzmann.HardSphere.Section5UniformCreatedWeightPresentation
 
 /-!
 # Original created classes lying over one original forest
@@ -7,6 +9,8 @@ Restrict the existing physical created-class carrier to targets admitting
 the original base and forest trace. There is no creation-order sum and no
 new quotient. Each retained class carries its existing complete weight.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

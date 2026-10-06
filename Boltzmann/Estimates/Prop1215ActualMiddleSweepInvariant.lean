@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualMiddleSegmentSweep
+module
+
+public import Boltzmann.Estimates.Prop1215ActualMiddleSegmentSweep
 
 /-!
 # Middle atoms and their intact segments survive the actual boundary sweep
@@ -8,6 +10,8 @@ keeps both endpoint guards; the local segment protection theorem then
 preserves every initially intact segment meeting the middle. In particular
 any selected subset of the middle retains its original no-fixed-port property.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

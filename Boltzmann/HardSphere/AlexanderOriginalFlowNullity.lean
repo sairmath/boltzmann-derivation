@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalSemigroup
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
 
 /-!
 # Null pullbacks of the actual original forward flow
@@ -19,6 +21,8 @@ No measurable-flow, inverse, volume-preservation or all-time invariant-set
 claim is made here. In particular the observation time is fixed before
 taking measure, and no union over all real times is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

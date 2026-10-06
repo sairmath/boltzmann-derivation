@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Exact initial support and Definition 7.1 size bookkeeping
@@ -10,6 +12,8 @@ original linked-line carrier. The displayed rho is bounded by the original
 atom and line counts and the number of layers. These are individual-molecule
 counting identities and inequalities; no enumeration of molecules is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

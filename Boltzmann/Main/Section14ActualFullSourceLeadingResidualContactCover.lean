@@ -1,11 +1,13 @@
-import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
-import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOrderedContact
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.HardSphere.Section14ActualOriginalAllowedPrimeContactQualifications
-import Boltzmann.HardSphere.Section14ActualOriginalBodyFailurePrecollision
-import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
-import Boltzmann.HardSphere.Section14ActualQualifiedContactJointIso
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
+public import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOrderedContact
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.HardSphere.Section14ActualOriginalAllowedPrimeContactQualifications
+public import Boltzmann.HardSphere.Section14ActualOriginalBodyFailurePrecollision
+public import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
+public import Boltzmann.HardSphere.Section14ActualQualifiedContactJointIso
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Original full-source qualified contacts cover its leading residual
@@ -25,6 +27,8 @@ actual original data isomorphism. No fixed end is imposed on that source.
 Consumer: the original leading residual in (14.3)-(14.4), followed by
 the qualified-contact whole-Q majorant and original error-class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

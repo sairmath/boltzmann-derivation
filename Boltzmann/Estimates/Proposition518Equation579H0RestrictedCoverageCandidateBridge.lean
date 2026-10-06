@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient
 
 /-!
 # Local canonical-`H0` coverage to the equation-(5.80) candidate
@@ -37,6 +39,8 @@ bound, construct a molecule family or forest, prove full signed (5.79), prove
 complete (5.82), establish a cumulant representation or Proposition 5.18,
 supply the missing `B0` estimate, prove the zero-time bound, or prove Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

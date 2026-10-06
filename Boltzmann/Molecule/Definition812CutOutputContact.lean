@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812CutContactPresentation
-import Boltzmann.Molecule.Definition812CutOutputPartition
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Molecule.Definition812CutContactPresentation
+public import Boltzmann.Molecule.Definition812CutOutputPartition
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # Actual cut presentations and regular contact conditions
@@ -16,6 +18,8 @@ the general O-segment surgery of Definition 8.3(2). No physical acceptance,
 unrestricted Delta or full Proposition 8.14 closure is asserted.
 See docs/CUT_CONTACT_CORRESPONDENCE_C541.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

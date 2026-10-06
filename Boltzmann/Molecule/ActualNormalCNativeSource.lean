@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCNativeAngular
-import Boltzmann.Molecule.ActualNormalCCopiedAnchor
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeAngular
+public import Boltzmann.Molecule.ActualNormalCCopiedAnchor
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # Actual bottom-C source factors through its native retained-bottom kernel
@@ -16,6 +18,8 @@ multiplication. Both original and free clocks, every actual empty free
 coordinate, the full recovered original Q, and the actual copied tuple
 remain unchanged. This is not a mass-one argument or a new kernel definition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

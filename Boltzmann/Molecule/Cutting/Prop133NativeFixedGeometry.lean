@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Native fixed-output geometry for the original component DOWN
@@ -9,6 +11,8 @@ surviving bonds, degrees and C-port fixed predicate. Use these proved
 correspondences to supply native connectivity, lower MONO and the exact
 source degree-three cardinality, without changing any atom or source mark.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

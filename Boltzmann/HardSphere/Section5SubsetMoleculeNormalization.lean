@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSubsetEquation56
-import Boltzmann.HardSphere.Section5ActualFullMoleculeChart
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetEquation56
+public import Boltzmann.HardSphere.Section5ActualFullMoleculeChart
 
 /-!
 # A molecule on its exact subset chart
@@ -9,6 +11,8 @@ line chart, clocks and bounds remain the original ones. Actual trajectory
 comparison reuses the existing full-molecule chart theorem, and therefore
 does not assume a pointwise covariance of the exceptional fallback.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

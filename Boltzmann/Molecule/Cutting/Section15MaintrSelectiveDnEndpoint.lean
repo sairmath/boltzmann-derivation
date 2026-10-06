@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
 
 /-!
 # The exact original saved endpoint for selective MAINTRDN
@@ -10,6 +12,8 @@ refinement leaves the same original fixed molecule and composed reader.
 The record equality and endpoint identity retain literal ordered cuts,
 not merely their atom union or final cardinality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

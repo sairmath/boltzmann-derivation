@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14DescendantTreeGeometry
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Boltzmann.Molecule.ActualRootedDescendantPartition
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeGeometry
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
 
 /-!
 # Proposition 14.4: the two actual child slots of an original tree
@@ -10,6 +12,8 @@ None for a bottom end. Parenthood is exactly membership in these slots.
 For the original zero-recollision descendant tree the children are distinct.
 No encoded replacement tree, counting hypothesis or integral identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

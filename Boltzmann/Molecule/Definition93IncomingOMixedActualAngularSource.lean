@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualCSurface
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSurfaceIntegral
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualCSurface
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSurfaceIntegral
 
 /-!
 # Original incoming mixed normalized density in reflected angular coordinates
@@ -26,6 +28,8 @@ profile measurability, contact, alignment, integrability or AE premise
 is added. This is a normalized formula for the proved native density,
 not an analytic gain, every-physical-fiber law or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

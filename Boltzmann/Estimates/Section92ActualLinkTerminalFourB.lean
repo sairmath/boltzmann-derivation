@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkTerminalReadingB
-import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
-import Boltzmann.Estimates.Section92ActualLinkReadOnceB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkTerminalReadingB
+public import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
+public import Boltzmann.Estimates.Section92ActualLinkReadOnceB
 
 /-!
 # A first `{4}` good only through an initial link, at the terminal of the fold
@@ -47,6 +49,8 @@ The once-gain count `paid` of the empty ends is a premise of
 `exists_weighted_terminal_extended_transfer_and_boundB`; it fails for a leaf
 with an atom-free initial-link tree (`Section92ActualLinkDeficitAbsorptionB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

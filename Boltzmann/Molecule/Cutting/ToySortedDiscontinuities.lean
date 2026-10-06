@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySortedRods
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedRods
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 
 /-!
 # Velocity discontinuities of the constructed sorted path
@@ -10,6 +12,8 @@ constant in a full neighborhood. Thus every velocity is continuous there,
 and the original velocity-discontinuity set is a subset of the explicit
 finite pair-event set. No simplicity of events or collision law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

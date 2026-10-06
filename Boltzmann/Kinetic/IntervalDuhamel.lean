@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
 
 /-!
 # Interval-local Duhamel formula from the characteristic differential equation
@@ -28,6 +30,8 @@ wrapper; it is not inferred from `toReal`. The explicit formula retains
 `gain.toReal - loss.toReal`; expanding this into a signed real velocity/sphere
 integral still requires its measurable finite-integral representation bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

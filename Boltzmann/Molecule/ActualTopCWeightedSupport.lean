@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCAngularOuter
-import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.ActualTopCAngularOuter
+public import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Original support on the actual top-first C weighted angular source
@@ -13,6 +15,8 @@ support back; no unweighted AE assertion or source equality is assumed.
 The next complete free/fixed raw readback and native TOP consumers need
 this weighted support. This file does not assume or claim those readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

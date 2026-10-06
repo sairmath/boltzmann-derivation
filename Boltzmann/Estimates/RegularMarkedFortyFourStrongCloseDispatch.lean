@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
-import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
+module
+
+public import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+public import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
 
 /-!
 # All four fixed-side orientations with the paper's marked regularity
@@ -37,6 +39,8 @@ asserted. The actual seven-edge and original unique-bond hypotheses stay
 explicit; isolated empty components are not silently discarded.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

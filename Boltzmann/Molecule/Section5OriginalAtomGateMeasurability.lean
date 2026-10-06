@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledStrictCollisionGraph
-import Boltzmann.HardSphere.Section4ActualHistoryGate
+module
+
+public import Boltzmann.Molecule.Definition73AssembledStrictCollisionGraph
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
 
 /-!
 # Measurability of the original strict-past atom graph gate
@@ -10,6 +12,8 @@ times in [0,query). The finite threshold partition proves measurability,
 retaining zero-time events, excluding query-time events, and keeping all
 isolated vertices. No trajectory or governing equivalence is assumed here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.RawIncidence

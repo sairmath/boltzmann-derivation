@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualRegularGraphRootCovariance
-import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
-import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularGraphRootCovariance
+public import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+public import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 
 /-!
 # The original regular graph sum with every particle retained
@@ -14,6 +16,8 @@ larger sector sum with complementary particles. The gate and its source
 readback are constructed here; no symmetry of the target class sum is an
 input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

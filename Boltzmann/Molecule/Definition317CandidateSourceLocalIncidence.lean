@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateSourceIncidence
-import Boltzmann.Molecule.LayerCutSubmoleculeRebase
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceIncidence
+public import Boltzmann.Molecule.LayerCutSubmoleculeRebase
 
 /-!
 # Actual source-layer incidence of a restricted relative candidate
@@ -14,6 +16,8 @@ This constructs the complete atom/port/incident-edge relation, including
 induced boundary forms, owners and serial pairings. A full local relative
 history witness still requires its own proved layer and history readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

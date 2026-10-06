@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedClassFinite
-import Boltzmann.HardSphere.Equation587RegularSequenceTransport
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedClassFinite
+public import Boltzmann.HardSphere.Equation587RegularSequenceTransport
 
 /-!
 # Original one-layer class and previous-subset choices in (5.86)--(5.87)
@@ -13,6 +15,8 @@ through molecule isomorphisms. No new quotient or unit-fiber claim appears.
 The recursive lower class choices, their weight transport and the final
 literal forest still have to be connected to this one-layer carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
-import Boltzmann.Estimates.Prop1215OptionTwoFixedSingletonDown
-import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedSingletonDown
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 
 /-!
 # Original Option 2 fixed components produce only Three singletons
@@ -13,6 +15,8 @@ native component forest. Its actual fixed output may split, but the same
 constructed original DOWN has zero Two, Four and pair counters and every
 recorded piece is a Three singleton.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

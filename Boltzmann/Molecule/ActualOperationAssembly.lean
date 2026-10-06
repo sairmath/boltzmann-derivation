@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationBranch
-import Boltzmann.Molecule.ActualDeletionPrefixCutConsumer
-import Boltzmann.Molecule.ActualNativeTerminalLiteralInput
-import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
+module
+
+public import Boltzmann.Molecule.ActualOperationBranch
+public import Boltzmann.Molecule.ActualDeletionPrefixCutConsumer
+public import Boltzmann.Molecule.ActualNativeTerminalLiteralInput
+public import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
 
 /-!
 # Proposition 8.18, (8.8) and (8.9), on legal operation trees
@@ -40,6 +42,8 @@ ordered word (I_{M_1} ∘ … ∘ I_{M_k} of (8.7), Remark 8.15) is the existing
 C825 theorem instantiated at `Branch.toCutTree`:
 `branch_native_realization`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeTerminal
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceContinuation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeTerminal
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceContinuation
 
 /-!
 # Repaired central TRANSUP followed by its genuine terminal tree
@@ -11,6 +13,8 @@ the unchanged terminal DOWN/UP execution is grafted. The resulting tree
 has the exact free-before-fixed leaf order. Fullness, NoTwo, common-cell
 support and original parent-time order are displayed prerequisites.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

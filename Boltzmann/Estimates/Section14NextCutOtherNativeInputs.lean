@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14NextCutFixedNativeInputs
+module
+
+public import Boltzmann.Estimates.Section14NextCutFixedNativeInputs
 
 /-!
 # SAME OWN next Other phases at the actual standard native input
@@ -9,6 +11,8 @@ standard live input reads exactly1239's OWN next Other block for EACH
 native small step and signed clock. This is the complementary readback
 needed by physical14.28/P6.1/Theorem1 OWN native remainder source gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TranslatedNormalSlabVolume
+module
+
+public import Boltzmann.HardSphere.TranslatedNormalSlabVolume
 
 /-!
 # Fixed-angle normal-velocity affine tubes give translated slabs
@@ -17,6 +19,8 @@ inferred from the translated slab. Small p is a genuine angular region
 requiring the separate polar-cap estimate, not a null set to discard.
 This is a fixed-angle slice bound, not the full joint or source estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
 
 /-!
 # Genuine collision-word branches in physical initial and query coordinates
@@ -18,6 +20,8 @@ of length at most the original atom count. This one-way coverage does
 not assert that all words follow a chosen governing rule, have ordered
 collision times, or form a disjoint chronological flow partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

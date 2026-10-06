@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualWholeGainSource
-import Boltzmann.Estimates.Prop1213ActualOriginalDensity
-import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
+module
+
+public import Boltzmann.Estimates.Prop1218ActualWholeGainSource
+public import Boltzmann.Estimates.Prop1213ActualOriginalDensity
+public import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
 
 /-!
 # Original powers and pre-deletion density pay the same whole current tally
@@ -13,6 +15,8 @@ no final gain or density input. Original hierarchy, selector, geometry,
 current regular/noTwo, Reduction 1 and remaining alternative stay explicit.
 This is not yet a transport of the tally or D back across the O-deletions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

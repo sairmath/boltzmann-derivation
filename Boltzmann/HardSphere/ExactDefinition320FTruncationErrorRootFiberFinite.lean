@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320TFinite
-import Boltzmann.Molecule.ExactDefinition320TruncationSizeBound
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
+public import Boltzmann.Molecule.ExactDefinition320TruncationSizeBound
 
 /-!
 # Finite fixed-root fibers of a bounded corrected truncation-error subcarrier
@@ -35,6 +37,8 @@ by the same code as the regular family.
 No cardinality estimate, no equation (3.20), no integral realization, and no
 Proposition 3.25 statement follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

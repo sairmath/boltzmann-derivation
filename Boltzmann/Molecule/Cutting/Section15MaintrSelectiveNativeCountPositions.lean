@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
-import Mathlib.Data.List.Flatten
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
+public import Mathlib.Data.List.Flatten
 
 /-!
 # Distinct positions inside literal flattened selective blocks
@@ -10,6 +12,8 @@ one block precedes every position inside a later block, even if other
 blocks are empty and even if the output values/readers repeat. No global
 good count or injection is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

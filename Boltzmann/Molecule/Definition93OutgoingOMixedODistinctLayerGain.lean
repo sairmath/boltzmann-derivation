@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
-import Boltzmann.Molecule.Definition93ActualDistinctLayerOOutputSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerOOutputSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Distinct original layers for the mixed-boundary legal O output
@@ -26,6 +28,8 @@ original-slice L1 and the bound. No (9.22), time-window, clock-gap, contact,
 profile-L1 or source-law premise is added. This native slice result does
 not claim every physical mixed fiber, unrestricted Delta or all P9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

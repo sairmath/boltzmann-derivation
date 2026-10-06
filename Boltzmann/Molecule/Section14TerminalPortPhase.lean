@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TerminalWitnessReadback
+module
+
+public import Boltzmann.Molecule.Section14TerminalWitnessReadback
 
 /-!
 # The actual terminal port reads its original goodness variable
@@ -9,6 +11,8 @@ from those contact equations; complete-component restriction is literal.
 This is the pointwise input needed to carry Section 14's original good
 witnesses into the SAME terminal tests, not a source-composition law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

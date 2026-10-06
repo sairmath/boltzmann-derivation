@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderObservationGate
-import Boltzmann.HardSphere.AlexanderFiniteIncomingReduction
+module
+
+public import Boltzmann.HardSphere.AlexanderObservationGate
+public import Boltzmann.HardSphere.AlexanderFiniteIncomingReduction
 
 /-!
 # Constructed source gates for the original incoming physical history
@@ -17,6 +19,8 @@ assumed. The concrete truncated theorem also derives incoming finiteness.
 This does not identify the printed atom-count alternative or validate the
 separate zero-time interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

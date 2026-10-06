@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # Genuine local live-kernel restriction along an injective line map
@@ -12,7 +14,11 @@ existing actual kernels, not measures defined by transporting one another.
 This supplies the local step for a separate backward-prefix restriction
 induction. It assumes only the explicit finite owner/kind correspondence;
 no measure equality, support, positivity, fullness, or mass-one premise.
--/ 
+-/
+
+@[expose] public section
+
+
 
 set_option autoImplicit false
 set_option warningAsError true

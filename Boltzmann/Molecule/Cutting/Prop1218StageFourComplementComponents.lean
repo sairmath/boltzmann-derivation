@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
 
 /-!
 # A unique-boundary deletion does not split retained components
@@ -8,6 +10,8 @@ removed atom by the component of the unique outside boundary endpoint.
 Every original bond preserves the label. Original connectivity between
 retained atoms therefore already has a path entirely in the complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

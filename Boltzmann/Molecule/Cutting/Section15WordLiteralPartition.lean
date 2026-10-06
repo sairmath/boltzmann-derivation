@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WordNativeSource
-import Boltzmann.Molecule.Cutting.Section15ComponentLiteralPartition
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WordNativeSource
+public import Boltzmann.Molecule.Cutting.Section15ComponentLiteralPartition
 
 /-!
 # Literal Q cutting for an actual nongrid history component
@@ -14,6 +16,8 @@ cutting readers are unchanged.
 This does not E-certify the free continuation, identify every Q point as
 physical, pad spectator roots, or identify an exact-root (3.20) summand.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

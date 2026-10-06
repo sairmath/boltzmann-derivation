@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MildGaussianBolNormBound
-import Boltzmann.Estimates.MildSpatialGradientBolControl
-import Boltzmann.Kinetic.StandingBound
+module
+
+public import Boltzmann.Estimates.MildGaussianBolNormBound
+public import Boltzmann.Estimates.MildSpatialGradientBolControl
+public import Boltzmann.Kinetic.StandingBound
 
 /-!
 # Joint ordinary density and genuine-gradient Bol control
@@ -27,6 +29,8 @@ This is a generic same-mild-density implication, not a constructor,
 old/new solution identification, general weak-solution equivalence,
 differentiated collision equation or global continuation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

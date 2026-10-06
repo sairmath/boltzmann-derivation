@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580Packing
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580Packing
 
 /-!
 # Nonzero-support boundaries for equation (5.80)
@@ -34,6 +36,8 @@ support condition: in (5.79), a zero external factor already makes the full
 term vanish.  This module also does not assemble that pointwise zero/nonzero
 case split, reindex the sum over `K`, or prove Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

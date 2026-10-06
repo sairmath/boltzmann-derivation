@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14FiniteApproximationDiameter
-import Boltzmann.Estimates.Section14PaperOrderCutoff
-import Boltzmann.Estimates.Section14SameRepresentativeInput
+module
+
+public import Boltzmann.Estimates.Section14FiniteApproximationDiameter
+public import Boltzmann.Estimates.Section14PaperOrderCutoff
+public import Boltzmann.Estimates.Section14SameRepresentativeInput
 
 /-! # P14.5: the same solution and exact current-layer cutoff in the finite sum -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

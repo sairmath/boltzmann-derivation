@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Positive-radius relative-velocity boundaries of the actual contact surface
@@ -17,6 +19,8 @@ slot-zero contact surface, including its actual flux and signed clock.
 No two-contact lift, original-source frontier, finite source, profile
 convergence, physical fixed-fiber or splitting-selection law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

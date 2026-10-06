@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
-import Boltzmann.Molecule.Cutting.ToyLayerPairedSubcarrier
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
+public import Boltzmann.Molecule.Cutting.ToyLayerPairedSubcarrier
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
 
 /-!
 # The precise incidence loss on the original counted-line carrier
@@ -11,6 +13,8 @@ tag recording one of the two possible losses. This quantifies the missing
 entry/exit incidence without replacing the exact bound of Proposition
 11.24 by a weaker statement. The latter remains a separate source claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

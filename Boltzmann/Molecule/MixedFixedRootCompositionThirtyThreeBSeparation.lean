@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
-import Boltzmann.Molecule.PortAtAtomEdgeInjective
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
+public import Boltzmann.Molecule.PortAtAtomEdgeInjective
 
 /-!
 # Discharging the (9.23) restriction of a `{33B}` co-spine on regular states
@@ -57,6 +59,8 @@ Nothing is claimed off the regular states or for states that are not
 separated, the epsilon threshold `SmallB` is not touched, no measurability of
 the test is needed, and no estimate is stated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
 
 /-!
 # Position-preserving native count contribution of an actual A-repair block
@@ -10,6 +12,8 @@ molecule data or equal readers at different cuts do not identify counted
 components. This is a local insertion theorem into a type-qualified actual
 inventory; it neither rearranges leaves nor resets previous witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

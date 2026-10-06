@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217AnchoredThirtyThreeAPointwiseKernel
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217AnchoredThirtyThreeAPointwiseKernel
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual 33A terminal geometry produces genuine every-boundary native gains
@@ -22,6 +24,8 @@ identity, L1, finite marginal or trace of native-volume AE facts is needed.
 This remains a native terminal factory; arbitrary ancestor/recursive-tail
 compatibility and physical witness/support production remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

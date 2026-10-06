@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
 
 /-!
 # Certified actual finite Ov charge refinement
@@ -9,6 +11,8 @@ finished components and charge survival. The old un-certified existential
 producer supplies the public position readers only; its chosen tree is not
 used as a certificate source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

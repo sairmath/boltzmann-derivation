@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5LayerCutPhysicalGate
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Section5LayerCutPhysicalGate
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # Actual event-time past under a layer cut
@@ -19,6 +21,8 @@ Upper-layer atoms are excluded from the strict past, but this does not
 claim that their finite prescribed gates are disabled. No selected-flow
 conjugacy or full operator composition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

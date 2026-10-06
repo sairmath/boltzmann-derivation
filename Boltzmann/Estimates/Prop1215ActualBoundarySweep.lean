@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualUpperSweepGuard
-import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
+module
+
+public import Boltzmann.Estimates.Prop1215ActualUpperSweepGuard
+public import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
 
 /-!
 # Replay the actual boundary-only degree-two sweep
@@ -9,6 +11,8 @@ in the original Option 1 sweep. Actual thin order preserves both directional
 endpoint guards. Each recorded deletion is therefore a genuine elementary
 two-piece, with its literal chronological state and no Four cost.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

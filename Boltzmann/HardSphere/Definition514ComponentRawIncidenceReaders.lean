@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentEdgePortFamilies
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentEdgePortFamilies
 
 /-!
 # Primitive incidence readers for the actual Definition 5.14 source families
@@ -16,6 +18,8 @@ edge forms and port sides already have readers in the imported modules.
 No initial-link coverage, full ambient isomorphism, outer injectivity or
 equation (5.61) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

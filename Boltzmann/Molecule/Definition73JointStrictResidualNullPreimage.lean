@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
-import Boltzmann.Molecule.Definition73FixedBottomGlobalChangeVariables
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+public import Boltzmann.Molecule.Definition73FixedBottomGlobalChangeVariables
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Joint ordinary-volume null preimages on the actual strict stratum
@@ -29,6 +31,8 @@ positive diameter or nonempty carrier is assumed. In particular, there is
 no nonlinear pullback of an arbitrary AE identity without this null-set
 argument and its explicit measurable envelope.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

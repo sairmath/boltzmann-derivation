@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 /-!
 # Actual consumed branches grouped by the original atom schedule
@@ -24,6 +26,8 @@ reorders dependent radial measures or proves a full source/cut identity.
 No atom kind, dimension, radius, nonempty carrier or positive mass premise
 is added to the actual mask or schedule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

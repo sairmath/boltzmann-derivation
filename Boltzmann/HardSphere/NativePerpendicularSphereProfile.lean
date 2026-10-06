@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.MeasurableNormalReflection
-import Boltzmann.HardSphere.NativeSphereExactHeightLaw
+module
+
+public import Boltzmann.HardSphere.MeasurableNormalReflection
+public import Boltzmann.HardSphere.NativeSphereExactHeightLaw
 
 /-!
 # Native varying-perpendicular-sphere profiles
@@ -18,6 +20,8 @@ existing total height chart and its normal and height parameters. No
 measurable-family, finite-profile, conditional-source, or prescribed-
 height measure identity is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15BoundaryBalance
-import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCounts
+module
+
+public import Boltzmann.Molecule.Section15BoundaryBalance
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCounts
 
 /-!
 # Section 15: the exact original lower-closure boundary
@@ -11,6 +13,8 @@ the bottom boundary count used by Proposition 15.2 with that same count.
 Reversal here is only a finite incidence identity on unchanged atoms and
 edges; no physical trajectory, event time, or reduction is reversed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

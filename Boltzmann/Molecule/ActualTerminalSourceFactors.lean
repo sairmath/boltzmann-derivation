@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalConsumedMask
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.ActualBothChildSourceFactors
+module
+
+public import Boltzmann.Molecule.ActualTerminalConsumedMask
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.ActualBothChildSourceFactors
 
 /-!
 # Literal terminal factors on the original tree-consumed source
@@ -22,6 +24,8 @@ alignment, measurability, normalization or positivity premise is supplied.
 This is a literal factor identity, not the identification of native terminal
 contact kernels or a claim of complete Proposition 8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

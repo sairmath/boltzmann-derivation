@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5CausalReplayGoverning
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
-import Boltzmann.HardSphere.AlexanderWellDefinedness
-import Boltzmann.Molecule.Section5LayerCutActualCollision
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
-import Boltzmann.Molecule.Section5ReductionFiniteHistory
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
-import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayGoverning
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
+public import Boltzmann.Molecule.Section5LayerCutActualCollision
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
+public import Boltzmann.Molecule.Section5ReductionFiniteHistory
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+public import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 
 /-!
 # Genuine regular local trajectories on the actual layer-cut particles
@@ -23,6 +25,8 @@ satisfies global admissibility and has finite collisions. No candidate
 admissibility, isolation or selected-flow identity is supplied. Original
 global admissibility remains explicit; a reduction alone is only local.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

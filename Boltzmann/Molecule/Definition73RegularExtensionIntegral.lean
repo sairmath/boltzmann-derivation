@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Definition 7.3: exact weighted integrals over regular extensions
@@ -24,6 +26,8 @@ time events may be used literally, without identifying different endpoint
 conventions. No physical molecule indicator, arbitrary fixed-end integral,
 global Delta identification, or Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

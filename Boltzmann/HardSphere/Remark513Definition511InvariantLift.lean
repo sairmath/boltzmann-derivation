@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
 
 /-!
 # Direct Definition-5.11 descent for invariant subtype terms
@@ -20,6 +22,8 @@ Remark-5.13 average.
 No equation-(5.32) operator, realization family, integrability theorem, or
 outer class sum is supplied here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

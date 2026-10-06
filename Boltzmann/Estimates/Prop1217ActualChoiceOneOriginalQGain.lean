@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadPhysicalGain
-import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadPhysicalGain
+public import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The same original signed Q through its actual Choice1 head
@@ -26,6 +28,8 @@ The resulting normalized bound explicitly retains the original/native
 epsilon-factor ratio and both spectator costs. Paying that ratio by the
 remaining actual normal Run is a later operation-tree obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

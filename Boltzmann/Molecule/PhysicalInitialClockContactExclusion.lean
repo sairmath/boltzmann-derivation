@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # Exact initial clock charts and a uniform absence of lower contact
@@ -22,6 +24,8 @@ collision count, Alexander field, chosen-flow measurability or positive
 dimension is needed. Only the initial physical configuration is read;
 there is no assertion excluding later actual collisions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

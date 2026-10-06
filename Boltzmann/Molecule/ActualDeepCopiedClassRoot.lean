@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCreatedClassSplit
-import Boltzmann.Molecule.ActualTerminalRootGrouping
+module
+
+public import Boltzmann.Molecule.ActualCreatedClassSplit
+public import Boltzmann.Molecule.ActualTerminalRootGrouping
 
 /-!
 # Actual deep copied boundaries read their SAME original class root
@@ -12,6 +14,8 @@ in the fixed end's class then reads that very boundary. This is the concrete
 anchor input to the canonical chain/copy factor identification in (9.64),
 not a source law inferred merely from contact support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

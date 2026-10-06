@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
 
 /-!
 # Marked component-decoder naturality for Definition 5.14
@@ -8,6 +10,8 @@ for a simultaneously marked exact-F relabeling commutes with the literal
 ambient line decoder.  The statement retains both the residual and every
 single-root branch of the canonical decomposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

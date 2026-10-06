@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
-import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
+module
+
+public import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
+public import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
 
 /-!
 # Zero-time selection and independent empty-carrier obstructions
@@ -9,6 +11,8 @@ branch. No positive first-band history is forced empty. The independent
 facts that an empty retained carrier cannot cover a genuine collision are
 unchanged; the former before-tau corollaries are retired.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

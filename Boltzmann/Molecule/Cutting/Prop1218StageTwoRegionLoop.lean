@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionPhase
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionPhase
 
 /-!
 # Exhausting the original region by actual successive lower phases
@@ -16,6 +18,8 @@ states need no current connectedness, exact two-mark count, upper degree
 bound or canonical UD assertion. This stops before the single-three
 component DOWN cleanup and the subsequent region selection of (5)--(6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

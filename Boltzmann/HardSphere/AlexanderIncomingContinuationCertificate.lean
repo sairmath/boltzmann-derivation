@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderIncomingContinuationAdmissible
-import Boltzmann.HardSphere.AlexanderIncomingContinuationPointwise
-import Boltzmann.HardSphere.AlexanderIncomingClosedCut
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationAdmissible
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationPointwise
+public import Boltzmann.HardSphere.AlexanderIncomingClosedCut
 
 /-!
 # A constructed physical certificate for the incoming continuation
@@ -11,6 +13,8 @@ constructed from the actual path, including the pointwise derivative.
 This is not a replacement hypothesis and is not a claim that the continued
 path obeys the original governing property at or after the observation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

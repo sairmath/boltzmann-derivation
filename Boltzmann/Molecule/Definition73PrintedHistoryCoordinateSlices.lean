@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryResidual
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryResidual
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
 
 /-!
 # Exact coordinate slices of the actual printed-history map
@@ -24,6 +26,8 @@ actual bottom end, and the original atom kind and serial ordering remain
 unchanged. Derivative values, triangular determinants, measure transport,
 and the global associated Delta product are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

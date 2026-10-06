@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14RootIntegrandIntegrable
-import Boltzmann.Estimates.Section14SignedTreeBoltzmannRecurrence
+module
+
+public import Boltzmann.Estimates.Section14RootIntegrandIntegrable
+public import Boltzmann.Estimates.Section14SignedTreeBoltzmannRecurrence
 
 /-! # Equation (14.20): integrability in the actual physical root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingCandidate
-import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
-import Boltzmann.HardSphere.AlexanderOneCollisionSymmetries
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCandidate
+public import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
+public import Boltzmann.HardSphere.AlexanderOneCollisionSymmetries
 
 /-!
 # The ordinary matching backward-anchor test domain
@@ -27,6 +29,8 @@ is assumed or concluded. These analytic statements treat the fixed real
 parameters explicitly; later physical uses must retain their positive
 diameter and positive-offset hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual LAST-C two-original-clock gain at the current free state
@@ -17,6 +19,8 @@ volume. No matching, source-support transfer, classification or all-word
 gain is assumed. The estimate is valid for every real upsilon; the paper's
 fixed positive upsilon is a special case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

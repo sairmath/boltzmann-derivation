@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreTerminal
-import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
-import Boltzmann.Molecule.Cutting.Section15MaintrSeedHit
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreTerminal
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
+public import Boltzmann.Molecule.Cutting.Section15MaintrSeedHit
 
 /-!
 # Structural initial conditions imply actual MAINTR core exhaustion
@@ -19,6 +21,8 @@ have produced these conditions. Given a connected original base with at
 least one atom already removed, the actual maximal run exhausts the base
 and upper region. No final completion or final degree premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

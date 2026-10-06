@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingSectors
-import Boltzmann.HardSphere.AlexanderMatchingRawSmooth
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingSectors
+public import Boltzmann.HardSphere.AlexanderMatchingRawSmooth
 
 /-!
 # Actual side masks and their local stability away from roots
@@ -16,6 +18,8 @@ discriminant conditions are the exact analytic root hypotheses; they do
 not assert nonoverlap or a physical realization outside the actual
 geometric domains. Distinct internal roots may still coincide.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

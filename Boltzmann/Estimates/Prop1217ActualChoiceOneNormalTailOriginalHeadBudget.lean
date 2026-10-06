@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailCurrentBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailCurrentBudget
 
 /-!
 # The genuine normal-tail budget on the initial native head source
@@ -16,6 +18,8 @@ is assumed, and its atom-count power does not replace its paid power.
 Physical strong-close gain, signed original Q and constant absorption are
 separate consumers; none is claimed or supplied as an input here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

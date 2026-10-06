@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73RegularContactPositionSurface
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Boltzmann.HardSphere.CollisionMeasure
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactPositionSurface
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Definition 7.3: ordinary-input local contact laws have nonsingular times
@@ -25,6 +27,8 @@ Both atom kinds, all real times, equal velocities, genuine zero fibers and
 infinite nonnegative integrals are retained. Positive dimension and radius
 are precisely the hypotheses of the actual position/surface formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

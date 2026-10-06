@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualSolutionFreeTransportL1
+module
+
+public import Boltzmann.Estimates.ActualSolutionFreeTransportL1
 
 /-!
 # Actual bounded-test Duhamel identity with derived mixed integrability
@@ -26,6 +28,8 @@ lattice cover, dimension restriction or initial gradient is assumed.
 This identity is not an epsilon-small molecule remainder estimate or
 a proof of an unrestricted paper solution-class equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
-import Boltzmann.Estimates.ActualComponentClusterRank
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
+public import Boltzmann.Estimates.ActualComponentClusterRank
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
 
 /-!
 The localized positive-cluster rank for the actual J1 component carrier.
@@ -9,6 +11,8 @@ existing per-component forest rank identity, and reindex the same arbitrary
 prefix owner fiber. The original bounded-family Gamma caps pay that positive
 fiber, including empty selections, empty positive fibers and Gamma = 0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualInitialCorrelationDomination
-import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCorrelationDomination
+public import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
 
 /-!
 # The first actual error PAPER input is bounded by the initial tensor
@@ -9,6 +11,8 @@ label set as its previous set. This preserves the original native weight,
 flow, epsilon and nonroot integral. The only prior bound is the actual
 initial correlation domination; no initial cumulant forest bound is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

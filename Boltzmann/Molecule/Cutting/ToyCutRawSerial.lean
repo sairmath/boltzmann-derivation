@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutRawArity
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRawArity
 
 /-! # Actual serial pairing and parent order after a cut
 
@@ -7,6 +9,8 @@ line label is used only for this local pairing. Global output lines will be
 its actual serial components. Surviving parent bonds reflect to original
 parent bonds, so cutting cannot create a parent cycle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

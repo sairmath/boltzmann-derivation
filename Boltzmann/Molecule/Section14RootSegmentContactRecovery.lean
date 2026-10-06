@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentRecoveryGeometry
-import Boltzmann.Molecule.Section14RootSegmentAnchors
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentRecoveryGeometry
+public import Boltzmann.Molecule.Section14RootSegmentAnchors
 
 /-!
 # Recover the original contact state from the actual root-segment split
@@ -11,6 +13,8 @@ original phases, contacts, top values and unchanged real atom times.
 This is the reverse implication needed in the zero-fiber case of the
 native backward operator comparison, not a new kernel or measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

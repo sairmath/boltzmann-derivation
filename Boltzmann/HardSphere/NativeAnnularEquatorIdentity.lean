@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeOffsetTranslation
-import Boltzmann.HardSphere.NativeAnnularHeightLimit
-import Boltzmann.HardSphere.NativeTranslatedFiberLimit
+module
+
+public import Boltzmann.HardSphere.NativeOffsetTranslation
+public import Boltzmann.HardSphere.NativeAnnularHeightLimit
+public import Boltzmann.HardSphere.NativeTranslatedFiberLimit
 
 /-!
 # Native equator reciprocity for compact annular paired tests
@@ -25,6 +27,8 @@ is no prescribed-height conditional law, assumed measure identity, source
 law or integrability premise. Extension to arbitrary measurable paired
 tests, and the removal of the annular restriction, are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

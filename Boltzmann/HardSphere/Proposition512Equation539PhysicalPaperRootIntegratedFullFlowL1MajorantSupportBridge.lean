@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge
 
 /-!
 # Definition 5.39: a norm-majorant integrated FullFlow/L1 support bridge
@@ -10,6 +12,8 @@ genuine majorant boundary, target-term measurability, and almost-everywhere
 norm domination.  It does not construct the majorant and leaves the
 off-support target vanishing premise unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
 # Original actual Penrose factors on physical source presentations
@@ -18,6 +20,8 @@ is asserted by these factor theorems. Body consumers reuse the same physical
 component isomorphisms, line/edge readers and allowed-set transport; the
 original stronger factor statements and their proofs remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

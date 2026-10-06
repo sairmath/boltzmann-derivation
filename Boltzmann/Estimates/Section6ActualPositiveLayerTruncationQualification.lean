@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
-import Boltzmann.Molecule.InitialGainTruncationRepresentative
-import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
-import Boltzmann.Molecule.Section15ExactTruncationLayerCount
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
-import Boltzmann.Molecule.LayerCutConnections
-import Boltzmann.Molecule.LayerCutExactLines
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
+public import Boltzmann.Molecule.InitialGainTruncationRepresentative
+public import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
+public import Boltzmann.Molecule.Section15ExactTruncationLayerCount
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
+public import Boltzmann.Molecule.LayerCutConnections
+public import Boltzmann.Molecule.LayerCutExactLines
 
 /-!
 # The SAME actual positive-layer splice is a corrected truncation source
@@ -22,6 +24,8 @@ Every strictly lower clause uses the existing structural transport and
 the original regular source qualification. No whole representative,
 terminal regularity, phase matching or quantitative estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PenroseClasses
-import Boltzmann.Molecule.Remark513Normalization
-import Boltzmann.Molecule.Remark513OrbitTransport
+module
+
+public import Boltzmann.HardSphere.PenroseClasses
+public import Boltzmann.Molecule.Remark513Normalization
+public import Boltzmann.Molecule.Remark513OrbitTransport
 
 /-!
 # The Remark 5.13 average on Definition 5.11 classes
@@ -19,6 +21,8 @@ normalized representative and the normalized-orbit transport theorem.  No
 covariance claim is made here for a concrete transport operator, and no
 outer sum from equation (5.34) is defined.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

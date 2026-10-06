@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderTrace
-import Boltzmann.Molecule.ActualDeletionContactReconstruction
-import Boltzmann.Molecule.ActualOperationReadback
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderTrace
+public import Boltzmann.Molecule.ActualDeletionContactReconstruction
+public import Boltzmann.Molecule.ActualOperationReadback
 
 /-!
 # Equation (9.66) for an actual qualified word
@@ -33,6 +35,8 @@ original epsilon normalization; the deleted clocks are restored, not
 forgotten. Not claimed: leaves with `{33B}` components, the graph form of
 `WordReorderStatement`, or any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

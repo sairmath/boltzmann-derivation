@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Mathlib.Data.Fintype.List
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Mathlib.Data.Fintype.List
 
 /-!
 # A genuine finite family of actual elementary cuttings
@@ -10,6 +12,8 @@ Since atom sets are finite, this gives a finite enumeration of the SAME
 tally type, without replacing its physical history or assuming a finite
 family that already contains a desired gain witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

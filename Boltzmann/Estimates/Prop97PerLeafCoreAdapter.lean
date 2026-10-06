@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97NormalizedErrorInterface
+module
+
+public import Boltzmann.Estimates.Prop97NormalizedErrorInterface
 
 /-!
 # The estimate-free per-leaf core of a Proposition 9.7 Output
@@ -20,6 +22,8 @@ enters the rate later as an explicit loss input (regular `0`, error family
 
 Nonclaims: no estimate, no new constant record; the projections copy fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

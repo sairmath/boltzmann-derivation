@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
 
 /-!
 # The parentless fixed cut at every top configuration
@@ -26,6 +28,8 @@ backward law at the leaf's copy phases (`bottomPeelFiber`); the order is the
 reverse of the cut order, which the assembly undoes by a Tonelli swap and the
 single-atom Liouville identity. Every fixed tuple is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

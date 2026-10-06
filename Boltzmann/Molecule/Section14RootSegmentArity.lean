@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentRaw
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentRaw
 
 /-!
 # Actual edge arities for the root-segment regularization
@@ -7,6 +9,8 @@ The fibers are the literal old ports, restricted to one side exactly for
 the bonds split in Section 14.3, Point 4. These are the local certificates
 used to construct the output's complete serial-component lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

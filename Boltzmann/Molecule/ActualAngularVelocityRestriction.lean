@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualAnchoredOAngularSource
+module
+
+public import Boltzmann.Molecule.ActualAnchoredOAngularSource
 
 /-!
 # Restricting the true complete O angular continuation to its velocity image
@@ -12,6 +14,8 @@ restriction to a fixed-normal event, nor a replacement by independent rest.
 The support premise is intended for the actual all-selected-O P9.9 producer;
 this transport lemma alone is not a P9.9 closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEvents
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEvents
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # Comparing arbitrary geometric prefix events with actual original atoms
@@ -14,6 +16,8 @@ The resulting map is not asserted to fix ambient atom identities. In
 particular equal event counts do not supply relative-embedding uniqueness,
 descendant closure, equality of completed subsets, or a reverse gate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition73RegularContactPositionSurface
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Boltzmann.HardSphere.CollisionMeasure
-import Boltzmann.Molecule.Definition73ReversedFluxSurfaceBound
-import Boltzmann.Molecule.Definition73CollisionSurfaceSliceIntegral
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactPositionSurface
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Boltzmann.Molecule.Definition73ReversedFluxSurfaceBound
+public import Boltzmann.Molecule.Definition73CollisionSurfaceSliceIntegral
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Definition 7.3: the actual C outgoing-phase measure is nonsingular
@@ -25,6 +27,8 @@ This concerns the actual local regular kernel, not physical grazing, a
 global Delta identity, a cut-phase law, or same-component time-tie nullity.
 Positive dimension and positive radius are the genuine surface hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

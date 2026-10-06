@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
-import Boltzmann.Molecule.Cutting.Prop122
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
+public import Boltzmann.Molecule.Cutting.Prop122
 
 /-!
 # The degree bound during a frozen lower focus
@@ -14,6 +16,8 @@ The path is read in the initial state and the degree in the current state.
 No equality with a recomputed live focus or an ambient ancestor set is
 asserted. This local bound does not produce a complete sweep or cleanup.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

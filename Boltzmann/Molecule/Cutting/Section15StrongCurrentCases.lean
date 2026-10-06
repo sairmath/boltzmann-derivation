@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongCurrentPair
-import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
-import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongCurrentPair
+public import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
 
 /-!
 # The original strong-profile alternative for every later A-pair
@@ -17,6 +19,8 @@ of a uniform inequality on the support; this distinction also handles
 empty cells. The remaining nonprimitive time split and actual chronological
 refinement are separate operations, not assumed good-output conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

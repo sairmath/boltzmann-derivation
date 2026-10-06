@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536IntegralReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536IntegralReindexing
 
 /-!
 # Integrated physical source terms at one retained tail subset
@@ -20,6 +22,8 @@ applications of `Summable.tsum_sigma`.  No subset covariance, constancy,
 factorial collapse, Penrose factorization, epsilon scaling, orbit averaging,
 or equation-(5.32) majorant is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

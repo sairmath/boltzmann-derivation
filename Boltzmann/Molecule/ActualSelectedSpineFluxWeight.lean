@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
 
 /-!
 # Actual selected flux products along the current free spine
@@ -14,6 +16,8 @@ event on its actual free source. Kept identities hold on the corresponding
 actual native fibers. Neither statement asserts arbitrary-state readback,
 an unweighted angular marginal, or the final original-terminal B_N identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

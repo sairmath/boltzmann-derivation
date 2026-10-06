@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
 
 /-!
 # The actual first cut on a retained maximal ov-segment
@@ -9,6 +11,8 @@ For an intact original segment this proves its first-cut port is free or
 a bond, and records exactly that port in the same tally's actual history.
 Neither a cut-atom choice nor a history witness is supplied externally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

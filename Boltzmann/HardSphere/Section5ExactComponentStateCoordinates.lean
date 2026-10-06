@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Original associated-state coordinates for every exact component family
@@ -13,6 +15,8 @@ particle-line edges are retained. These are proved coordinate equivalences;
 no regularity, time-domain, trajectory, dynamics or measure factorization
 is assumed or concluded by this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

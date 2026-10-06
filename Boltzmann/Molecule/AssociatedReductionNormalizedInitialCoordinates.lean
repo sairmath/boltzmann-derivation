@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Exact normalized initial coordinates of an actual reduction
@@ -26,6 +28,8 @@ pointwise coordinate identities, not measure assertions, physical-flow
 uniqueness, a prescribed-dynamics/oracle identification, or a change to the
 separate printed spatial sign in equation (7.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

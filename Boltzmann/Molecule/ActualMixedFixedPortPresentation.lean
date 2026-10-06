@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+module
+
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
 
 /-!
 # Literal mixed fixed labels supplied by the original elementary shape
@@ -16,6 +18,8 @@ Only serial branch order is chosen. No side, kind, flag or label changes.
 Isolated empty edges are allowed and are not silently discarded: this
 theorem gives no bottom-shape/exhaustive four-edge or source-law claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

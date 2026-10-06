@@ -1,9 +1,11 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Kinetic.BolNorm
-import Mathlib.Analysis.Normed.Module.RCLike.Real
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Kinetic.BolNorm
+public import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Topology.Semicontinuity.Basic
 
 /-!
 # Exact ordinary and essential local suprema on the original closed cell
@@ -18,6 +20,8 @@ the cylinder by an open ball or silently discard exceptional phase points.
 This is a conditional representation bridge, not a proof of evolved phase
 regularity, an extra field of any solution predicate, or a proof of (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

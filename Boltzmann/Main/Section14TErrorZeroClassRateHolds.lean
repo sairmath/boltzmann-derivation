@@ -1,6 +1,8 @@
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Main.Section14FixedTopNoTwoZeroClasses
-import Boltzmann.Estimates.Section14TErrorZeroClassRate
+module
+
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Main.Section14FixedTopNoTwoZeroClasses
+public import Boltzmann.Estimates.Section14TErrorZeroClassRate
 
 /-!
 # (14.28) for the `T^err` classes with a `rho = 0` source (node B6b)
@@ -49,6 +51,8 @@ powers. The extra O-atom alone, deleted by the comparison majorant of
 obligation of node B6b. No rate, count or piece bound is assumed by any
 declaration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

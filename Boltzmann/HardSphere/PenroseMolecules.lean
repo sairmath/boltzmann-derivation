@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.Molecule.Definition320TError
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.Molecule.Definition320TError
 
 /-!
 # Penrose molecules from Definition 5.7
@@ -41,6 +43,8 @@ Penrose operator.  The disconnected-union relation and variable-renaming
 operation needed by (5.14)--(5.15) remain explicit dependencies because the
 implemented molecule core has no total disjoint-union constructor.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

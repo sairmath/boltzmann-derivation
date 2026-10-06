@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalTreeLocalizedBol
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeLocalizedBol
 
 /-!
 # Proposition 14.3: original input factors with the velocity cutoff
@@ -9,6 +11,8 @@ weights sum to exactly the product of input norms. Combining these
 measurable majorants with the actual localized tree estimate proves the
 cutoff version of (14.8). The velocity-tail step remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

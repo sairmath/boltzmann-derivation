@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterPieces
+module
+
+public import Boltzmann.Molecule.Section14ClusterPieces
 
 /-!
 # The actual two serial branches of the joining O-atom
@@ -7,6 +9,8 @@ Orient the literal bottom-port pair using the proved cluster order. One
 branch belongs to the assigned cluster and the other to a strictly earlier
 cluster. Every port at the joining atom lies on one of these two segments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutEdgeCarriers
+module
+
+public import Boltzmann.Molecule.LayerCutEdgeCarriers
 
 /-!
 # Exact forms of literal temporal layer edges
@@ -9,6 +11,8 @@ asymmetric free/fixed operation of Definition 8.3. Inherited ends keep
 their original status; new boundary ends are free. The actual induced
 empty-line branch has emptyEnd form. No cut molecule or path is assumed.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;

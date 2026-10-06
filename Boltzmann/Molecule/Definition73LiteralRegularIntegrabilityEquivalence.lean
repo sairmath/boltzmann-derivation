@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
 
 /-!
 # Exact ordinary-bottom integrability criterion for the literal regular input
@@ -33,6 +35,8 @@ closure. Integrability on the actual regular-extension event remains the
 same unresolved analytic condition, now on its exact ordinary-volume
 carrier rather than on a replacement or stronger domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualCorrelationExpansion
-import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
-import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5ActualCorrelationExpansion
+public import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # One actual correlation step with the coherent next cumulant
@@ -16,6 +18,8 @@ The residual is the unchanged previous residual propagated by the original
 signed operators. The additional one-layer error is the original actual
 error, with its already proved original-class bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

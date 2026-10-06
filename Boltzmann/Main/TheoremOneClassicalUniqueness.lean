@@ -1,7 +1,9 @@
-import Boltzmann.Main.ActualClassicalGradientRepresentative
-import Boltzmann.Main.SameRepresentativeReservedGaussian
-import Boltzmann.Main.SameRepresentativeReservedNorm
-import Boltzmann.Estimates.MildSolutionUniqueness
+module
+
+public import Boltzmann.Main.ActualClassicalGradientRepresentative
+public import Boltzmann.Main.SameRepresentativeReservedGaussian
+public import Boltzmann.Main.SameRepresentativeReservedNorm
+public import Boltzmann.Estimates.MildSolutionUniqueness
 
 /-!
 # Original-source uniqueness through the specified continuous representatives
@@ -30,6 +32,8 @@ exceptional positions, uncountable AE intersection, ordinary-norm AE
 invariance, everywhere spatial derivative, or general solution-class
 equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

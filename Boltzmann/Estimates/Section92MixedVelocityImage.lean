@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOverlapVelocityImage
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Estimates.ActualOverlapVelocityImage
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # P9.9 on the genuine mixed C/O source
@@ -18,6 +20,8 @@ coverage remains a combinatorial input from P9.7. The joint normal-three
 reordering (9.66) and the integral volume bound (9.75) are not asserted by
 this source-locus theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

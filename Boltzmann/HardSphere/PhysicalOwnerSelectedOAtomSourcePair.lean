@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
-import Boltzmann.HardSphere.PhysicalOwnerSelectedOAtomEquiv
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
+public import Boltzmann.HardSphere.PhysicalOwnerSelectedOAtomEquiv
 
 /-!
 # Full source-pair law for the physical owner selected-O-atom equivalence
@@ -20,6 +22,8 @@ The existing full physical split link remains explicit. This proves one
 structural field, not a local retained boundary or any dynamical/operator
 identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeBFixedOrientation
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeBFixedOrientation
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
 
 /-!
 # The geometry of a two-atom `{33B}` leaf, for any well-formed molecule
@@ -46,6 +48,8 @@ the other with degree 1), and it carries no `Geometry` and no
 `NonserialGeometry` (all constructors record a unique bond). No kernel,
 measure, source law or estimate is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

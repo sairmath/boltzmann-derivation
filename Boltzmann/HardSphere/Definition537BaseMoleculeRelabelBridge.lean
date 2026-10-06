@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition537CanonicalPairOrientationTransport
-import Boltzmann.HardSphere.Definition537PairRepresentativeNormalization
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Definition537CanonicalPairOrientationTransport
+public import Boltzmann.HardSphere.Definition537PairRepresentativeNormalization
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # From an ambient normalization permutation to a base-molecule relabeling
@@ -31,6 +33,8 @@ composes the line labeling with the permutation on the label subtype, and
 postcomposition composes it with the same permutation on `ℕ`, and the base line
 labeling reads the underlying natural number of the particle label either way.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessActual
-import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessActual
 
 /-!
 # Full A-or-B goodness on unchanged nonupper core leaves
@@ -11,6 +13,8 @@ the literal original-coordinate macro readers, including the inner fixed
 leaf of a greedy triple. Only the control action is reversed for MAINTRDN.
 It does not repair upper pairs or assume a global gain inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

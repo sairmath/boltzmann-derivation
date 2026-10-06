@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SlotZeroAngularReadback
-import Boltzmann.HardSphere.PerpendicularOutputReadback
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroAngularReadback
+public import Boltzmann.HardSphere.PerpendicularOutputReadback
 
 /-!
 # The complete original slot-zero joint with its output velocity explicit
@@ -18,6 +20,8 @@ almost-everywhere alignment, prescribed-output conditional measure or
 finite-test premise is introduced. In particular, pointwise readbacks
 at zero output displacement are not assertions about a singular fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

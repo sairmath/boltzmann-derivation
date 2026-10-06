@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordStrictLayers
-import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordStrictLayers
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
 
 /-!
 # Actual finite strict history in the original layered molecule carrier
@@ -18,6 +20,8 @@ collision at the query itself, which is absent from the strict word.
 No trajectory identity, full reduction or repaired first-band oracle is
 claimed. All original particles and isolated lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

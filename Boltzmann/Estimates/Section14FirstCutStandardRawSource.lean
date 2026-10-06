@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutBackwardSource
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Estimates.Section14FirstCutBackwardSource
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # The selected-step standard tuple in the genuine remainder raw source
@@ -11,6 +13,8 @@ raw state. The target is the existing backwardRegularStateKernel, not a
 kernel defined by transport. This feeds the original-root physical14.28
 cut comparison; recovering its full physical Q remains a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.InitialLinkFactor
-import Boltzmann.Molecule.InitialLink
-import Boltzmann.Molecule.Layering
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Boltzmann.Molecule.InitialLink
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # Definition 9.4: normal, bad and good elementary molecules
@@ -81,6 +83,8 @@ Definition 8.12, printed pages 71–72.
 * Empty ends carry no atom and belong to no component; their classification
   (2b), (3f) is stated on edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

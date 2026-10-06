@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeighted975AssemblyB
-import Boltzmann.Estimates.Section92ActualCoveredWordVelocityTailB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeighted975AssemblyB
+public import Boltzmann.Estimates.Section92ActualCoveredWordVelocityTailB
 
 /-!
 # The (9.75) word-rate assembly on the full covered payload from link-weighted sector bounds
@@ -37,6 +39,8 @@ No weighted sector bound, no assignment of links to nodes and no near-event mass
 proved here; no (9.53), (9.54) or (9.81) rate, no producer of
 `ThirtyThreeBSeparatedOnRestrictionCore` and no Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

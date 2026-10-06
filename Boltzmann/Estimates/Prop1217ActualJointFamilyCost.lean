@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualJointProfileSplitting
-import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualJointProfileSplitting
+public import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
 
 /-!
 # The original candidate-family and actual profile cost
@@ -11,6 +13,8 @@ the good-profile atom cost. Remark 10.2 and the literal H0 term in the full
 original rho yield 2^atoms |log epsilon|^((2C+1)rho), with only the original
 polylogarithmic size and small-epsilon conditions explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

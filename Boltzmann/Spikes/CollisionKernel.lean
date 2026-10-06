@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # M0 spike: collision-localized measure kernels
@@ -6,6 +8,8 @@ import Boltzmann.Basic.PhaseSpace
 Definition 7.3 uses Dirac notation informally. This alias tests a rigorous
 kernel-valued replacement without asserting the final equivalence theorem.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Spikes
 

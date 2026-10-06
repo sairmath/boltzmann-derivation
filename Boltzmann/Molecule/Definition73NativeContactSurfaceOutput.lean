@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
-import Boltzmann.HardSphere.ActualPositiveFluxOutput
+module
+
+public import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
+public import Boltzmann.HardSphere.ActualPositiveFluxOutput
 
 /-!
 # The actual contact surface in native output/perpendicular coordinates
@@ -19,6 +21,8 @@ The totalized direction at zero displacement does not assert a conditional
 law at that individual output. This local identity does not prescribe a
 bottom endpoint, reverse the original clock, or close the two-atom estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

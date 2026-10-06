@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateLayerCarrier
-import Boltzmann.Molecule.AtomFreeSpectatorRestriction
+module
+
+public import Boltzmann.Molecule.Definition317CandidateLayerCarrier
+public import Boltzmann.Molecule.AtomFreeSpectatorRestriction
 
 /-!
 # A genuine candidate cut on exactly the original layer particles
@@ -16,6 +18,8 @@ extra atom-free spectators disappear. No original source root or lifespan
 is changed. Relative incidence and physical history consumers remain
 separate from these exact structural carrier results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

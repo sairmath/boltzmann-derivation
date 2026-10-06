@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14FixedTopNoTwoZeroClasses
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Estimates.Section14TErrorZeroClassRate
+module
+
+public import Boltzmann.Main.Section14FixedTopNoTwoZeroClasses
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Estimates.Section14TErrorZeroClassRate
 
 /-!
 # The per-representative (14.28) core for `rho > 0`
@@ -39,6 +41,8 @@ two consumers:
 `Section14ExactTClassRateCore` is NOT proved here; it is the open producer
 obligation of node B5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

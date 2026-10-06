@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeUpRun
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeUpRun
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 
 /-!
 # The original component budget for the same current free execution
@@ -11,6 +13,8 @@ original selected carrier by the full-component injection. These bounds
 apply to the supplied execution; they do not choose another run or assume
 its cost, and do not assume native component counts are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

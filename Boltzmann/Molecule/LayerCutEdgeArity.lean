@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutEdgeForms
-import Boltzmann.Molecule.LayerEdgePortFibers
+module
+
+public import Boltzmann.Molecule.LayerCutEdgeForms
+public import Boltzmann.Molecule.LayerEdgePortFibers
 
 /-!
 # Exact arity of the actual temporal-layer edge carrier
@@ -14,6 +16,8 @@ of an actual retained bond preserve their unique original incidence.
 No target molecule, target well-formedness, assumed form/count bridge, or
 aggregate count identity occurs in these proofs.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;

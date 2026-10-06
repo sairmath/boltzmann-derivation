@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualFarProfileCost
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFarProfileCost
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
 
 /-!
 # Sparse uniform original goodness and actual far cells on source states
@@ -11,6 +13,8 @@ profiles. Each original-source cell fixes a distinct-step code with the
 same original clause witnesses throughout the cell. The actual classifier
 is measurable and its cost is polynomial^k times 2^original-support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

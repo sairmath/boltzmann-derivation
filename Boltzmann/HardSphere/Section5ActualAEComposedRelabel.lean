@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Actual disjoint composition and interaction guards under relabeling
@@ -13,6 +15,8 @@ times. The concrete raw interaction Boolean is then transported on the
 SAME actual composed path and the SAME physical pair of represented edges.
 No total realization or supplied flow/rule covariance is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Joint measurability of the actual dependent fixed-output integral
@@ -21,6 +23,8 @@ identity, AE assertion, geometry, positive radius or dimension is assumed.
 This proves the measurability needed for subsequent native-boundary
 integration; it does not itself identify any original mixed-fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

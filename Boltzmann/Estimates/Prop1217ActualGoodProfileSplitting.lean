@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
 
 /-!
 # A measurable good-step profile for one fixed actual cutting
@@ -10,6 +12,8 @@ have more steps than atoms. Each cell fixes all pointwise goodness truth
 values and the actual good count. This does not yet choose uniform
 Definition 9.4 existential witnesses on an entire cell.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

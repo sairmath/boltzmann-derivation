@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CompressionBondTraversal
-import Boltzmann.HardSphere.Equation588SourceEndConsumption
+module
+
+public import Boltzmann.HardSphere.Equation588CompressionBondTraversal
+public import Boltzmann.HardSphere.Equation588SourceEndConsumption
 
 /-!
 # Equation (5.88): exact candidate source traversal lift
@@ -23,6 +25,8 @@ nodup or full edge-fiber coverage for redirected raw lists, perform an
 iterated splice across source occurrences, establish `LinePathWellFormed`,
 construct layer data or a molecule, or prove equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

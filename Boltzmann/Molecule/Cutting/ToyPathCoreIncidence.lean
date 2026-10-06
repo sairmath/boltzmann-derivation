@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # One layer of alternating neighboring-particle collisions
@@ -10,6 +12,8 @@ matching and odd indices the second. Boundary ranks have two original
 edges; interior ranks have three. All names below are actual finite
 identities. No two-layer incidence or cutting operation is redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

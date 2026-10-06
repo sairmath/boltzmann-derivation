@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoMarkedBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoMarkedBudget
 
 /-!
 # The actual cycle potential comparison
@@ -14,6 +16,8 @@ The restricted carrier convention and its unresolved correspondence with
 Definition 8.4 remain unchanged. This is a local original-cycle estimate,
 not a completed quantitative Stage 2 or final obligation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

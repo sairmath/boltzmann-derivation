@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
-import Boltzmann.Molecule.ActualJointTerminalPrintedFluxTransport
-import Boltzmann.Molecule.ActualTerminalResidualSliceLimit
+module
+
+public import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
+public import Boltzmann.Molecule.ActualJointTerminalPrintedFluxTransport
+public import Boltzmann.Molecule.ActualTerminalResidualSliceLimit
 
 /-!
 # Actual complete-tree native profile consumer
@@ -14,6 +16,8 @@ No L1, source, domination or convergence premise is introduced.
 This supplies the original-source profile consumer, not rough-indicator
 convergence, native terminal kernel alignment or complete P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
-import Boltzmann.HardSphere.Definition529ActualComponentClusterEvent
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterEvent
 
 /-!
 # Genuine interaction contexts for the actual owner-local potential pair
@@ -22,6 +24,8 @@ The original AL-prime index and full retained boundary remain explicit.
 This does not construct a separately prescribed component flow, a complete
 local equation-(5.29) boundary, or an operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

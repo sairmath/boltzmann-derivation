@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SelectedGainFamily
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+module
+
+public import Boltzmann.Estimates.Section14SelectedGainFamily
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
 
 /-!
 # Actual native gain integrals pay the original recollision exponent
@@ -13,6 +15,8 @@ readback laws. No product of fiber integrals is identified with an ancestor
 integral here. That source composition is a separate remaining obligation.
 Consumer: the reserved gain product in (14.28), P6.1 and Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

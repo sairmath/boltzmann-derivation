@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.SoleComponentRetainedSource
-import Boltzmann.Molecule.SoleComponentBottomSource
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.RetainedBottomTerminalAngular
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
-import Boltzmann.Molecule.Definition73ScheduledContactSupport
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.SoleComponentRetainedSource
+public import Boltzmann.Molecule.SoleComponentBottomSource
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.RetainedBottomTerminalAngular
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
+public import Boltzmann.Molecule.Definition73ScheduledContactSupport
 
 /-!
 # Flattening a sided spine, II: the single-component leaf identity (node B4f)
@@ -37,6 +39,8 @@ inherited fixed tuple `fixedRestriction`, with the component's own ε-factor.
 
 No step law and no estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

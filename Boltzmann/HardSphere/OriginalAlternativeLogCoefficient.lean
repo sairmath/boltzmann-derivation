@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AffineTubeLogCoefficient
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.AffineTubeLogCoefficient
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Logarithmic majorant of the exact incoming original-alternative coefficient
@@ -22,6 +24,8 @@ Arbitrary real Cstar is retained through max 0 Cstar. The proof does not
 absorb Kbox, change an epsilon exponent, or assert a source identity,
 mixed-fixed disintegration, weak-contact formula or Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

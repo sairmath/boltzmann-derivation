@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ZeroTreeInputSource
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeInputSource
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
 
 /-! # Equations (14.18) and (14.22): the literal signed surface source tends to its zero-radius source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
-import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
+public import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
 
 /-!
 # Physical recognition and exact volume of literal interval transitions
@@ -16,6 +18,8 @@ quotient-volume comaps. A finite physical application constructs this
 interval interface from actual matching continuation; it cannot assume
 this interface in place of the needed physical construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

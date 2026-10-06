@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.BolLocalizationShift
+module
+
+public import Boltzmann.Estimates.BolLocalizationShift
 
 /-!
 # Exact multiplicity of Euclidean lattice neighborhoods
@@ -14,6 +16,8 @@ as many times as there are lattice points in the radius-R ball at zero.
 The ball is genuinely finite; no finiteness of the function or its sum
 is assumed. No covering, regularity, or dimension restriction is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

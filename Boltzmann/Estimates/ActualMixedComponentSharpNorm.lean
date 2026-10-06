@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
-import Boltzmann.Estimates.ActualMixedOFixedSharpAmbientNorm
+module
+
+public import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
+public import Boltzmann.Estimates.ActualMixedOFixedSharpAmbientNorm
 
 /-!
 # A genuine mixed elementary component has the sharp coefficient-one bound
@@ -34,6 +36,8 @@ SOURCE DEPENDENCY: The presentation construction reuses the canonical
 bottom-carrier theorem and the visibility-only exported original
 OrientedTwoAtomCutCarriers.single_atom_bottom_shape, with unchanged proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

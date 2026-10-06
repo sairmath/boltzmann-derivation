@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixKernel
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixKernel
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
 
 /-!
 # Actual component-by-component execution in the printed terminal order
@@ -17,6 +19,8 @@ interchange or independent product. Equality with the recursive evaluator is pro
 Definition818ActualFlatExecutionEquality.
 Ordinary-profile formalization. No singular Delta or physical-Q assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

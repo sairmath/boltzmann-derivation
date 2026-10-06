@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
+module
+
+public import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
 
 /-!
 # Atom valence after canonical O-deletion
@@ -9,6 +11,8 @@ retained atom and side, to an equivalence of the corresponding port fibers.
 This module uses that restriction to transport the two top-port and two
 bottom-port conditions to the deletion target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

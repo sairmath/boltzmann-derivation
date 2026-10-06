@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
-import Boltzmann.Molecule.PhysicalOpenGapCountableWordChoice
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
+public import Boltzmann.Molecule.PhysicalOpenGapCountableWordChoice
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Measurable query extensions for bare finite E histories and the AE flow
@@ -25,6 +27,8 @@ arbitrary exceptional-state totalization is everywhere measurable.
 No source partition, converse E-realization, semigroup, null-image or
 fiber-integral identity is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

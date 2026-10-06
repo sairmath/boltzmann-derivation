@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Stage 4: an actual outgoing fixed-upper UP branch
@@ -8,6 +10,8 @@ Fullness and the unique outgoing surviving bond produce the local no-top
 condition. Freeing the complement leaves the selected subset fixed, and one
 terminal UP trace runs legally there with the literal free complement retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

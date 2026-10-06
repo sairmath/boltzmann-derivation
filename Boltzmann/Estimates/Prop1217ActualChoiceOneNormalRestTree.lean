@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
 
 /-!
 # The same Choice1 head and its actual fixed normal continuation
@@ -15,6 +17,8 @@ input. This theorem constructs the tree and its shapes, not a mixed
 terminal source identity or an epsilon-normalized rest estimate. Those
 remain necessary consumers of this exact tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

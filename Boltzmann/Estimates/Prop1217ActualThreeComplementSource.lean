@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeComplementKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeComplementKernel
 
 /-!
 # Actual Three source in its native and literal complementary coordinates
@@ -14,6 +16,8 @@ coordinates in every genuine native fiber. Later and empty terminals are
 retained. This does not identify this correlated complement kernel with a
 canonical fixed-tail native law; that further composition remains open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

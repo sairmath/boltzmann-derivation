@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCyclePotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSource
 
 /-!
 # The original source with marked-component and potential estimates
@@ -11,6 +13,8 @@ now also receives (13.11) and (13.12). Entry no-single and cut confinement
 come from the original source, and the estimates concern its own data.
 No new Run, qualitative trace or numerical input certificate is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

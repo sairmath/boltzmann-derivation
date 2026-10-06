@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutLinePath
-import Boltzmann.Molecule.Recollision
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutLinePath
+public import Boltzmann.Molecule.Recollision
 
 /-!
 # Selection preservation along actual general-cut bonds
@@ -16,6 +18,8 @@ ends are still retained and require their own prescribed free-side choice.
 Initial links have not been discarded or asserted internal to either side.
 No output no-crossing or component certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
 
 /-!
 # Literal free continuation of a complete incoming history
@@ -11,6 +13,8 @@ may collide at that terminal time; the continuation does not perform its
 outgoing reflection. Ordered labels, normals and the event at time zero
 are preserved strictly before the positive terminal time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

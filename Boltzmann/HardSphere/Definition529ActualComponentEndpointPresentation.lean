@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition529ActualComponentReconstructionDeletedEdge
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentReconstructionDeletedEdge
 
 /-!
 # Actual reconstructed endpoint edges from full owned-edge presentations
@@ -15,6 +17,8 @@ cast reader makes the exact dependent carrier transport explicit. Neither
 statement assumes raw-edge alignment, line-based edge identification, an
 interaction context, a choice of joined-pair orientation, or new dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

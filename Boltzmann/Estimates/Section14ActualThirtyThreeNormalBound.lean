@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Section14ReorientedThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14OrientedCutThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14TwoTopThirtyThreeNormalBound
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Section14ReorientedThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14OrientedCutThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14TwoTopThirtyThreeNormalBound
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual anchored and terminal 33A kernels retain normal and good bounds
@@ -19,6 +21,8 @@ retains its full joint law. The SAME source has the ordinary every-input
 bound without a gain event and the existing good every-input bound.
 Consumer: normal and selected actual 33A factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

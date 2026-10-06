@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalStarBlocks
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Molecule.ActualTerminalStarBlocks
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # Later owned-root changes preserve the actual earlier terminal state
@@ -18,6 +20,8 @@ It supplies the earlier-test readback for the actual partner-position
 chart; it does not assert a conditional volume law on a singular source.
 Used by the actual root-coordinate replacement and native elimination consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

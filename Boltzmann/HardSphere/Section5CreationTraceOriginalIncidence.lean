@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5TracePaperEdgeReadback
+module
+
+public import Boltzmann.HardSphere.Section5TracePaperEdgeReadback
 
 /-!
 # Original incidence readback along a creation trace
@@ -7,6 +9,8 @@ Complete deletion sends every edge of one O-serial segment to its original
 C edge. Retained C incidence and the two original edges of each O tag are
 therefore available on either side of every atom in the created target.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Definition510CreationTrace

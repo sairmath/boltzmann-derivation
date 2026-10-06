@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # The complete matching factor between consecutive physical layers
@@ -16,6 +18,8 @@ lines on both sides, including atom-free lines.
 This is the adjacent-layer factor, not the full graph/forest encoding or
 the complete Proposition 7.2 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

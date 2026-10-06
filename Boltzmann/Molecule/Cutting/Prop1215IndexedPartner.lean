@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 
 /-!
 # One indexed partner crossing retains attachment and distinctness
@@ -14,6 +16,8 @@ S3 producer. The original endpoint separation must still force the chosen
 walk to meet thin-D. No cycle/stem, SELECT/DOWN, cleanup or counting result
 is asserted. No second existential crossing output is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

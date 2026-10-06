@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
 
 /-!
 # Weighted selected-edge majorant for the `H0`-filtered equation-(5.79) sum
@@ -47,6 +49,8 @@ almost-everywhere boundary convention is not strengthened to a pointwise
 statement, and no measurability, integrability, or sum-integral interchange
 is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

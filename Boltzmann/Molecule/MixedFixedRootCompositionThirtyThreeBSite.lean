@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteCopied
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFacts
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteCopied
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFacts
 
 /-!
 # The incidence facts of every two-ends `{33B}` cut
@@ -25,6 +27,8 @@ the serial leaves of `Geometry` and to the nonserial printed Case 3 alike.
 Nonclaims: no measure, law or estimate; the one-step law itself is assembled
 from these facts elsewhere (`TwoSiteFacts.toCut`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

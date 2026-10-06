@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
 
 /-!
 # Equation (9.66) for an actual word: the selection is exactly the normal `{3}`
@@ -24,6 +26,8 @@ the classification of `Output.classified` (`mem_selectedAtoms_wordSpine`):
 Not claimed: counts of unselected terminals, shapes of terminals, `{33B}`
 leaves, or any analytic statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

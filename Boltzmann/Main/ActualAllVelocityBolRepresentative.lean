@@ -1,6 +1,8 @@
-import Boltzmann.Main.OriginalAllVelocityIncrement
-import Boltzmann.Main.MeasurableAllVelocityRepresentative
-import Boltzmann.Main.AllVelocityBolNormBridge
+module
+
+public import Boltzmann.Main.OriginalAllVelocityIncrement
+public import Boltzmann.Main.MeasurableAllVelocityRepresentative
+public import Boltzmann.Main.AllVelocityBolNormBridge
 
 /-!
 # An actual-source all-velocity representative with finite ordinary density norm
@@ -27,6 +29,8 @@ This is a construction for each admitted time, not an identification of
 original exceptional point values. It does not yet give a time-coherent
 equation, actual spatial-gradient Bol bound, complete (A.5), or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

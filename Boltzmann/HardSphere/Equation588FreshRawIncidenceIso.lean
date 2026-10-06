@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588FreshGlobalEdgeSlots
+module
+
+public import Boltzmann.HardSphere.Equation588FreshGlobalEdgeSlots
 
 /-!
 # Full raw-incidence isomorphism of fresh and original candidates
@@ -14,6 +16,8 @@ five raw identity carriers and every stored incidence map. No identity
 carrier is replaced by its size, and no molecule layer, initial-link
 endpoint, root-label, or quotient result is assumed as a field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

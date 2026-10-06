@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.PLExceptions
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.PLExceptions
 
 /-!
 # Attaching a forest to a forest
@@ -95,6 +97,8 @@ sets.
   above as motivation only.  Instantiating `ForestUnionUniqueAttachment` for
   it is the caller's job.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

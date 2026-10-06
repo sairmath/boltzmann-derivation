@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPorts
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.PhysicalCollisionWordLinePath
-import Mathlib.Data.List.Sort
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPorts
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.PhysicalCollisionWordLinePath
+public import Mathlib.Data.List.Sort
 
 /-!
 # Exact original per-line chronology of the actual strict collision word
@@ -33,6 +35,8 @@ unclipping, governing-oracle acceptance or terminal-germ claim is made.
 The original target may be the supplied all-O-deleted target as in C1597;
 it is never replaced by the independently constructed word molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

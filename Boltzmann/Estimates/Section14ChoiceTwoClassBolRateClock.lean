@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The clock budget at the fixed width (node B5)
@@ -21,6 +23,8 @@ inequalities are homogeneous. Hence
 * `clockPrefactor_budget`: the Proposition 9.8 prefactor at the width pays the
   actual projected domain at `τ`, with `scale = max(1/width, n)` and `K = 1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

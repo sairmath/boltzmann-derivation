@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalRetainedCoordinates
+module
+
+public import Boltzmann.Molecule.ActualTerminalRetainedCoordinates
 
 /-!
 # Scalar-one retained-coordinate transport for the actual whole tree source
@@ -9,6 +11,8 @@ jointly with ALL original fixed phases and unchanged signed clocks, has
 native complementary volume. No fixed-bottom conditional law, support-based
 measure identification or actual terminal native-kernel claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

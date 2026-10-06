@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Section 15 count, step S2: isolated empty top roots carry exchangeable labels
@@ -31,6 +33,8 @@ Nonclaims: this is not a counting statement, not Proposition 7.2,
 Proposition 6.3 or equation (3.20), and it neither uses nor asserts FRONT's
 positive-layer truncation carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

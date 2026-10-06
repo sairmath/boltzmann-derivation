@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointSigma
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleCensus
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointSigma
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleCensus
 
 /-!
 # The exact two-and-internal-pair budget of the original region prefix
@@ -15,6 +17,8 @@ inside A plus its number of 33A pieces wholly inside A is exactly one.
 No Run, selection, contact assignment, or single-component suffix is
 constructed or replaced. Remote contact capacities are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

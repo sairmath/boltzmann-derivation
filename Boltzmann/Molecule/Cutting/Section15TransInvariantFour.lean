@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
-import Boltzmann.Molecule.Cutting.Section15TransSigmaCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
+public import Boltzmann.Molecule.Cutting.Section15TransSigmaCount
 
 /-!
 # The unique central `{4}` output of TRANSDN
@@ -10,6 +12,8 @@ acyclicity assumption on its induced graph. A non-anchor lowest ancestor
 has a missing original child; an all-four surviving transversal cannot
 have lost any original atom, by its original connected boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

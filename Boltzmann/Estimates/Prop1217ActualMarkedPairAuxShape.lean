@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Cutting.Good
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

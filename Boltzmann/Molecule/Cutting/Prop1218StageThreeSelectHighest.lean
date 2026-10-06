@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.DegThree
-import Boltzmann.Molecule.Cutting.Up
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Molecule.Cutting.DegThree
+public import Boltzmann.Molecule.Cutting.Up
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Highest atoms for the SELECT crossing-segment charge
@@ -19,6 +21,8 @@ identity are retained. Neither result asserts the full classification in
 Lemma 13.9(ii), nor a separate uniqueness statement for the highest atom.
 Serial O atoms are included through the existing degree-three port anatomy.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

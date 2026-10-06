@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
-import Boltzmann.Main.ConcreteModel
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
+public import Boltzmann.Main.ConcreteModel
 
 /-!
 # The selected-final-time rate bridge into the concrete Theorem-1 model
@@ -17,6 +19,8 @@ The independent Step-5 estimate is unchanged.
 The paper-rate capstone consumes a supplied `FinalLayerPaperRateAllocation`;
 it does not construct any of that allocation's scalar bounds.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

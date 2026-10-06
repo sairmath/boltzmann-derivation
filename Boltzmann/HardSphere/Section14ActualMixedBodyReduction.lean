@@ -1,12 +1,14 @@
-import Boltzmann.HardSphere.Section5TopologicalPaperWeight
-import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
-import Boltzmann.HardSphere.Section5TopologicalComponentHistory
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
-import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
-import Boltzmann.Molecule.AssociatedReductionPieceNeighborhood
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
-import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalPaperWeight
+public import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
+public import Boltzmann.HardSphere.Section5TopologicalComponentHistory
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
+public import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
+public import Boltzmann.Molecule.AssociatedReductionPieceNeighborhood
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+public import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
 
 /-!
 # The original mixed reduction on actual signed BODY support
@@ -20,6 +22,8 @@ The sign and AL-prime remain in the actual weight; neither is replaced by a
 support assumption or by one.  No raw-source-to-BODY converse, ungated
 Footnote-7 condition or fixed-fiber almost-everywhere restriction is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
 
 /-!
 # Ambient measurability of the fixed-`n` equation-(5.79) coefficient
@@ -26,6 +28,8 @@ sum with an ambient integral.  They do not specialize to `H0`, factor through a
 restricted configuration, construct a forest or cumulant expansion, or prove
 Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

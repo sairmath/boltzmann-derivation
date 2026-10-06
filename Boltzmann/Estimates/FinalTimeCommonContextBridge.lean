@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FinalTimeRepresentationBridge
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.FinalTimeRepresentationBridge
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # Final-time representation for a common main-estimate context
@@ -16,6 +18,8 @@ identity; it does not choose `L`, construct a positive width or context,
 prove the identity, cover zero time, build a family, or introduce any
 enumeration representation or reverse bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

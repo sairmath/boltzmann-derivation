@@ -1,10 +1,12 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Section14ActualTallyRetainedSource
-import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Section14TreeClassEmbedding
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Section14ActualTallyRetainedSource
+public import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
 
 /-!
 # The literal original mixed Q in its complete actual tally raw source
@@ -17,6 +19,8 @@ remains the SAME original retained source marginal, including all C/O
 heads, empty leaves and signed clocks. Consumer: physical14.28/P6.1.
 No independent terminal native word or final rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section12SegmentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section12SegmentCount
 
 /-!
 # The counting functional of identity (12.1)
@@ -22,6 +24,8 @@ the port representation.  The increment of the total degree is the degree law of
 Definition 8.3, and the increment of the bond count is controlled by the path
 identity `card_bondsInSegment_add_one`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

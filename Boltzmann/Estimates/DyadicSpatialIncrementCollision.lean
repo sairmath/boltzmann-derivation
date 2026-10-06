@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
-import Boltzmann.Estimates.BolCollisionLocalization
+module
+
+public import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
+public import Boltzmann.Estimates.BolCollisionLocalization
 
 /-!
 # Dyadic localization of the actual spatial collision increment
@@ -31,6 +33,8 @@ No time evolution, desired increment modulus, finite ordinary norm,
 spatial or velocity regularity, gradient bound, or complete (A.5) is assumed.
 The literal covering premise and strictly positive time gap stay explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedNormalizationPermutation
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedNormalizationPermutation
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
 
 /-!
 # Normalization coordinates for a strict physical retained class
@@ -22,6 +24,8 @@ integration transport through both coordinate changes.  These are carrier
 statements only.  No density, flow, molecule, or Penrose covariance is
 asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

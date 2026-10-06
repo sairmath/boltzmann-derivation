@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Symmetric labeled configuration densities
@@ -8,6 +10,8 @@ while the factor `1/N!` in equation (1.6) accounts for relabeling in the law.
 This file keeps those two roles separate: permutation invariance is a property
 of the density and no factorial is inserted into the density itself.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

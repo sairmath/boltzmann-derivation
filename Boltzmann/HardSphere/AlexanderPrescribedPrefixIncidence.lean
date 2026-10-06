@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # Actual finite incidence carriers for an all-particle incoming prefix
@@ -20,6 +22,8 @@ well-formed molecule and a physical topological reduction are not supplied
 or assumed here. The raw link identity count is preserved without asserting
 an endpoint law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

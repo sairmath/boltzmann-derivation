@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualTallyRawSource
-import Boltzmann.Estimates.Section14PhysicalActualTallyRawSource
-import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
-import Boltzmann.Molecule.Definition73OverlapClockKernel
-import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
+module
+
+public import Boltzmann.Estimates.Section14ActualTallyRawSource
+public import Boltzmann.Estimates.Section14PhysicalActualTallyRawSource
+public import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
+public import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 
 /-!
 # The actual full tally source with all O clocks deferred
@@ -44,6 +46,8 @@ This is the actual C/O source transport needed before class-copy/native
 cut composition. It does not itself identify the terminal native gain word
 or prove 14.28, signed T/TError budgets, or positive Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

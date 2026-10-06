@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Crude native-source bound for the original incoming mixed orientation
@@ -32,6 +34,8 @@ premise is supplied. Other kind/orientation cases and the final {44} gain
 are not asserted here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

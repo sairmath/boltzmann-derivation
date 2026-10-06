@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Original maximal segments of the actual physical cluster product
@@ -15,6 +17,8 @@ This constructs the segmentPieceEquiv field for the original mixed
 reduction. Neither an abstract correspondence nor a product reduction is
 assumed. The original C/O event correspondence remains a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

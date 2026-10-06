@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutStatePortMaps
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStatePortMaps
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
 
 /-!
 # The same original port readings through actual state cuts
@@ -11,6 +13,8 @@ the existing fixed transition or free-output map. These are pointwise
 identities, not an assertion of goodness, measure preservation, or an
 independently chosen support for an output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

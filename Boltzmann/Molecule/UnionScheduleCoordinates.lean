@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.UnionComplementVectorCoordinates
-import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+module
+
+public import Boltzmann.Molecule.UnionComplementVectorCoordinates
+public import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
 
 /-!
 # Original union-complement phases and real scalars in the actual schedule
@@ -18,6 +20,8 @@ carriers. No new causal, Jacobian, source or profile-limit premise is supplied.
 This is the actual union instantiation of the existing coordinate argument,
 not mask(A union B), a cardinality-only surrogate or a new volume theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

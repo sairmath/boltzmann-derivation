@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
 
 /-!
 # Literal selected-piece nonroot coordinates and the weights in (5.90)
@@ -13,6 +15,8 @@ finish-layer summand. No label kernel, fullness or consumed-end premise is
 needed for these native carrier, exponent and phase-volume statements.
 Input-density factors (5.91) and operator composition (5.92) are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

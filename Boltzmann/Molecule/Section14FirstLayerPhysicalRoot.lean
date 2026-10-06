@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FirstLayerIntegral
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerIntegral
 
 /-!
 # Signed and absolute Q_M normalization at the physical root phase
@@ -9,6 +11,8 @@ into the first-layer phase transported back by tau, exactly as in (14.2).
 The same identity holds for |Q_M|, needed by the subleading estimate.
 These are actual retained integrals; prescribed physical IN is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

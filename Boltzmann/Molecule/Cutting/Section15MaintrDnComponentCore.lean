@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentInvariant
-import Boltzmann.Molecule.Cutting.Section15MaintrDnControl
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentInvariant
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnControl
 
 /-!
 # Actual MAINTRDN component prefix derives central exhaustion
@@ -13,6 +15,8 @@ three seeds and component separation derive the reverse-control proper
 forest invariant. Nonempty original lower closure supplies an already
 removed base atom. Final exhaustion is proved, never an input field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

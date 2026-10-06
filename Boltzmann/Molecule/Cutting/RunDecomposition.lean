@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Decomposing an execution of UP at a chosen step
@@ -12,6 +14,8 @@ that port's segment; and the pieces of an execution are the pieces of its
 two halves.  The comparability of two atoms of an intact segment from a top
 port complements the bottom-port version of `Prop122Three`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

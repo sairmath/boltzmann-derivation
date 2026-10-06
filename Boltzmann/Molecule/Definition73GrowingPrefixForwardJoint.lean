@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingStepJointGraph
-import Boltzmann.Molecule.Definition73BackwardPrefixBase
+module
+
+public import Boltzmann.Molecule.Definition73GrowingStepJointGraph
+public import Boltzmann.Molecule.Definition73BackwardPrefixBase
 
 /-!
 # Exact forward-prefix joint induction step
@@ -21,6 +23,8 @@ All real radii, natural dimensions, original bottom labels and spectator
 lines are retained. This is a forward induction interface, not backward
 recursion, physical-source acceptance, unrestricted Delta or cut gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

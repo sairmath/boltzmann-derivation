@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionSingleton
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionSingleton
 
 /-!
 # A constructed complete growth/cleanup plan
@@ -9,6 +11,8 @@ retains each actual one-bond order and chooses real X-zero partners.
 Closure cleanup remains explicitly order-qualified (upper-lowest, then
 lower-highest). Terminal growth has no fabricated exterior partner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

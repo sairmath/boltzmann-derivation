@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # The literal final shear in equation (5.93)
@@ -14,6 +16,8 @@ These statements prove only this change of variables. They do not assert the
 supported-flow composition (5.92)--(5.94), any convergence hypothesis, or the
 weighted estimate (5.88). No initial/terminal configuration is reselected.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

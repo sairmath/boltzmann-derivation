@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseOperatorBridge
-import Boltzmann.Molecule.Remark513Normalization
+module
+
+public import Boltzmann.HardSphere.PenroseOperatorBridge
+public import Boltzmann.Molecule.Remark513Normalization
 
 /-!
 # Remark 5.13 normalization and carrier-exact equation (5.15)
@@ -20,6 +22,8 @@ The final operator equality remains conditional on
 here, and no non-root integral from equation (5.32), arbitrary-representative
 covariance, Definition-5.11 quotient descent, or equation (5.34) is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

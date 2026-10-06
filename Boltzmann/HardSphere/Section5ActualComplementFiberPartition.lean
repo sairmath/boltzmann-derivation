@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSubsetRootlessExistence
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetRootlessExistence
 
 /-!
 # Complete actual C partition in a fixed regular retained fiber
@@ -9,6 +11,8 @@ by the original actual BODY uniqueness theorem and the original pair
 quotient. Thus this is the complete coefficient-one partition, with no
 assumed coverage, operator identity, or summability certificate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

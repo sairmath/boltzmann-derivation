@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
 
 /-!
 # The deficit ledger input at incoming-witness choices
@@ -33,6 +35,8 @@ No transfer is produced. The consumers (the witness variants of the outer
 integral, of the (9.75) assembly, of the per-leaf (9.81) bounds and the bridge to
 Theorem 1) are in `Section92ActualLinkWitnessDeficit2B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

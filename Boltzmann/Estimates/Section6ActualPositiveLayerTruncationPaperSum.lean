@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointSource
-import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointSource
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # The actual positive truncation PAPER sum reaches the same approved PLUS
@@ -12,6 +14,8 @@ Each term consumes the published joint source bound with the same full
 corrected prefix, appended molecule, initial gain, epsilon and layer width.
 The original actual preceding residual remains in the final estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

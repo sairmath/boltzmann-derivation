@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
-import Boltzmann.Molecule.Definition73PrintedPhaseRadiusCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+public import Boltzmann.Molecule.Definition73PrintedPhaseRadiusCoordinates
 
 /-!
 # Literal printed residuals on the shared atom-output history
@@ -24,6 +26,8 @@ There is no global Jacobian, volume identity, distribution product, grazing
 nullity, physical realization, or Delta identification in this module.
 Every real diameter, dimension, empty bottom end and empty-atom case remains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

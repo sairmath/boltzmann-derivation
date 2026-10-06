@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.AnisotropicContractionImageCover
-import Boltzmann.Estimates.ActualVelocityCoordinateBudget
+module
+
+public import Boltzmann.Estimates.AnisotropicContractionImageCover
+public import Boltzmann.Estimates.ActualVelocityCoordinateBudget
 
 /-!
 # Actual tagged velocity-input boxes for Proposition 9.9
@@ -21,6 +23,8 @@ Thus C(d)^N times L^((1+8d max(0,Cv))K) suffices, without a global component
 count assumption. Zero dimensions, zero atoms and empty products are kept.
 No input cover, width-product identity or cardinal bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 

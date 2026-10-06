@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Growing prefixes of actual ordered atom outputs and times
@@ -22,6 +24,8 @@ readers, but it is not used to discard times from the growing output
 carrier. This module constructs no kernel, distribution product, time
 restriction, physical indicator, or ambient/singular measure identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

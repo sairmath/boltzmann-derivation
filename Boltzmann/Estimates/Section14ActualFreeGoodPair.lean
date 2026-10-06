@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ActualFixedPortWitness
-import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.Section14ActualFixedPortWitness
+public import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # A selected original good 33A piece is good in its actual free output
@@ -11,6 +13,8 @@ phase reader, original contact support, literal clocks and layers retain
 all four Definition 9.4(3b) alternatives on the SAME image restriction.
 This is the free-leaf step of Section 14's good-pair transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

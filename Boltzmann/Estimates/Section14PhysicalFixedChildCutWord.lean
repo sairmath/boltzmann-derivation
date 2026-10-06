@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
+module
+
+public import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
 
 /-!
 # EACH original root keeps its literal mixed Q through the fixed-child word
@@ -10,6 +12,8 @@ inside the full recovered test. Consumer: physical source side of14.28/P6.1.
 The two correlated raw bottom images remain; native terminal substitution
 and the final rate are separate remaining obligations.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Section14PhysicalFixedChildCutWord

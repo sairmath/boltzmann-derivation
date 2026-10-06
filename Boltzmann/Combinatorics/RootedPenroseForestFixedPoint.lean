@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Regular rooted forests are actual Penrose fixed points
@@ -9,6 +11,8 @@ An input forest whose every component contains a root and has fewer than
 the missing selection certificate for arbitrary regular retained molecules.
 Literal edge identities are preserved throughout.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Combinatorics

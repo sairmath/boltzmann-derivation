@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClassify
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWordMeasurable
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeaves
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClassify
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWordMeasurable
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeaves
 
 /-!
 # The reverse integration of a gain branch of a sided spine (node B5, generic)
@@ -21,6 +23,8 @@ The retained clocks `genericThree` are the `{3}` leaves that are not gain
 terminals: each integrates its clock against the clock test with cost `mass`.
 A `{2}` leaf costs `1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

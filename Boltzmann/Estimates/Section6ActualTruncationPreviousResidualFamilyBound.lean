@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
-import Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
+public import Boltzmann.HardSphere.Section5ActualResidualFamilyNormBound
 
 /-!
 # The previous-layer part of the actual equation-(3.20) source
@@ -9,6 +11,8 @@ own particle number. The top clause places every such number below
 `3 * Lambda_ell`, exactly the finite family range in corrected (3.20).
 The genuine orbit and epsilon coefficient are left explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

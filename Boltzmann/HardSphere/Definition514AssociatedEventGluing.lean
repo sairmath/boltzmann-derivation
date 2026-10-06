@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514ProjectedOverlapOccurrenceEmbedding
-import Boltzmann.HardSphere.Definition514ProjectedCollisionOccurrenceEmbedding
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedOverlapOccurrenceEmbedding
+public import Boltzmann.HardSphere.Definition514ProjectedCollisionOccurrenceEmbedding
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Associated atom--event correspondence gluing for Definition 5.14
@@ -17,6 +19,8 @@ made, so overlap atoms are not discarded.  This file constructs only the
 `AssociatedAtomEventCorrespondence`; incidence, parent order, layer windows,
 and the complete ambient reduction remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

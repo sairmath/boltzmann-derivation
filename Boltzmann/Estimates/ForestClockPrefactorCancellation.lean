@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ProjectedClockLogLoss
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ProjectedClockLogLoss
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # Simultaneous forest clock-prefactor cancellation
@@ -13,6 +15,8 @@ the exact total atom and omitted counts. No clock-volume identity,
 partition, independence or molecule-count estimate is assumed here:
 this is the scalar inequality consumed by the actual forest proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

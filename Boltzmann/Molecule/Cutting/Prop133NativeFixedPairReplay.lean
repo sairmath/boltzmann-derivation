@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
 
 /-!
 # Exact 33A count in the actual native fixed-output replay
@@ -8,6 +10,8 @@ The existing exact total-33 count and reflection of 33B show that a tally
 with no 33B or 44 keeps exactly its Four and 33A counts on the original
 displayed state. No new native splitting data is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

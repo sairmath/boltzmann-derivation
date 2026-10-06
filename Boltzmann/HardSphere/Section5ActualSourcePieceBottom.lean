@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceState
-import Boltzmann.Molecule.Section5ActualLifespanShears
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceState
+public import Boltzmann.Molecule.Section5ActualLifespanShears
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # The actual physical bottom of every original source piece
@@ -10,6 +12,8 @@ The edge's lower atom is strictly in an earlier layer and its upper atom is
 in the source piece's layer. Thus the true layer start is in its time cell.
 Zero-port source lines read the actual layer-start phase directly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

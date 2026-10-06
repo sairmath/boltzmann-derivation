@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15ComponentConvex
-import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
+module
+
+public import Boltzmann.Molecule.Section15ComponentConvex
+public import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
 
 /-!
 # The original G bound for a genuine restricted component
@@ -16,6 +18,8 @@ Other ambient components and their collisions are retained in the actual
 history throughout the proof. The independent subsystem BFK input stays
 explicit; no almost-everywhere assertion is specialized to a trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

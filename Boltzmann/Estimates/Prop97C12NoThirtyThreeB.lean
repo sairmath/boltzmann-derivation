@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
 
 /-!
 # Outputs without `{33B}` pieces carry the lower no-weak export (cc)
@@ -14,6 +16,8 @@ Output whose leaves have no `{33B}` component carries the export
 
 Nonclaims: no Output is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

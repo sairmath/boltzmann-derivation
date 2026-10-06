@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
-import Boltzmann.Estimates.ActualSplitDeletionEnergy
-import Boltzmann.Estimates.ActualForestIncidentSubquadratic
-import Boltzmann.Estimates.ActualDeletionBoundarySubquadratic
-import Boltzmann.Molecule.ActualSplitDeletionClock
-import Boltzmann.Estimates.ActualForestCommonClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
+public import Boltzmann.Estimates.ActualSplitDeletionEnergy
+public import Boltzmann.Estimates.ActualForestIncidentSubquadratic
+public import Boltzmann.Estimates.ActualDeletionBoundarySubquadratic
+public import Boltzmann.Molecule.ActualSplitDeletionClock
+public import Boltzmann.Estimates.ActualForestCommonClockPrefactor
 
 /-!
 # One actual feedback partition and prefactor for velocities and clocks
@@ -32,6 +34,8 @@ No recombination with removed clocks, multilayer assembly, source-measure law,
 momentum law or complete Proposition9.8 is asserted here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

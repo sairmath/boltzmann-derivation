@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # The two layers on the actual Stage 4 free complement
@@ -15,6 +17,8 @@ Every lower atom is retained under the same literal decoder.
 Forest and good-connection conclusions require further graph arguments;
 the direction and degree conclusions here do not assume those outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

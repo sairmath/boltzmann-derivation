@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneDownMacroCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneDownMacroCounts
 
 /-!
 # Original-cell native weak gain on actual DOWN Option 1 outputs
@@ -10,6 +12,8 @@ output list, and source cell are all original and unreversed. The common
 source keeps every current/prior time dependency. Only the sufficient
 weak alternatives of (9.46) are counted here, not full GoodThree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

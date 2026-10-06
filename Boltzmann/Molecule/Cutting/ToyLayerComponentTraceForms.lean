@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
-import Boltzmann.Molecule.Cutting.ToyDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
+public import Boltzmann.Molecule.Cutting.ToyDown
 
 /-!
 # Port forms at the actual entries of a component DOWN trace
@@ -9,6 +11,8 @@ atom equivalence. The removed set is their complement in the same original
 component. The current-state form theorem then applies to that exact entry;
 the supplied trace is neither replaced nor required to be complete.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

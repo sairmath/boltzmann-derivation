@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72TNumericProfile
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
+module
+
+public import Boltzmann.HardSphere.Proposition72TNumericProfile
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
 
 /-!
 # Complete finite T code, actual reader and full original labeled recovery
@@ -11,6 +13,8 @@ incidence code and the actual root subset. All other fields are recovered
 from original source clauses and the established complete singleton decoder.
 No source isomorphism, root/line map or reconstruction conclusion is input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

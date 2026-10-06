@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
 
 /-!
 # Section 15: exact original rank additivity across separated components
@@ -9,6 +11,8 @@ ranks. The following identity derives that sum from literal bond sets
 and component quotients. Neither edge multiplicities nor isolated atoms
 are discarded. No numerical rank-additivity premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

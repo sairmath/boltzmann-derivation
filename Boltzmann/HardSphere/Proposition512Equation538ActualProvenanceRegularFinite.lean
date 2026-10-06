@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
 
 /-!
 # The actual-provenance reindexing boundary with two fewer regular premises
@@ -26,6 +28,8 @@ it is a series over all tail numbers and is not a consequence of any finiteness
 result here; likewise the covariance family is a genuine per-tail-number
 hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

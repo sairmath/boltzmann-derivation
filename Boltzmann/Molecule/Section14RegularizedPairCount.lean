@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14RootSegmentSigma
-import Boltzmann.Molecule.Section14RegularizedPairBoundary
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.CollisionEventClusterRank
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentSigma
+public import Boltzmann.Molecule.Section14RegularizedPairBoundary
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.CollisionEventClusterRank
 
 /-!
 # Positive original rho forces a pair in the actual regularized DOWN run
@@ -12,6 +14,8 @@ identity and the existing implication no-pair implies no-two then force
 a positive pair count. All initial conditions and NoTwo are produced from
 the original paper input and its own physical realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14RootChildClassEquality
-import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+module
+
+public import Boltzmann.Molecule.Section14RootChildClassEquality
+public import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
 
 /-! # Proposition 14.4: child isomorphisms on the retained original carriers -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

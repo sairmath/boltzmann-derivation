@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownSourceBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownSourceBudget
 
 /-!
 # A physical current UP/DOWN branch with original source charges
@@ -12,6 +14,8 @@ charged through both fixed outputs to original whole full components
 contained in S. The two real executions and chronological decoded lists
 are retained, with exact additive Four cost and no 33B or 44.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFirstErrorPaperInput
-import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorWholeMajorant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFirstErrorPaperInput
+public import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorWholeMajorant
 
 /-!
 # The actual first error reaches the original whole error target
@@ -14,6 +16,8 @@ first-error source injection supplies coefficient one on the original
 error target. The actual initial cumulants are neither changed nor bounded
 individually here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

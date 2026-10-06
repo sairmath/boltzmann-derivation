@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Original C-cluster energy at an actual collision
@@ -25,6 +27,8 @@ No molecule deletion is constructed, and no 4/3-power summation or full
 Proposition9.8 conclusion is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

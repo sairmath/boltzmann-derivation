@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
 
 /-!
 # Equation (5.88): atom nodup for the ordered raw traversal fold
@@ -21,6 +23,8 @@ fold.  It does not prove folded edge nodup or edge-fiber coverage, construct a
 global `LinePathWellFormed` certificate, add layer or molecule data, or prove
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

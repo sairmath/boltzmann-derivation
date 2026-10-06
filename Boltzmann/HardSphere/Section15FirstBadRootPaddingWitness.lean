@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15FirstBadRootPaddingData
+module
+
+public import Boltzmann.HardSphere.Section15FirstBadRootPaddingData
 
 /-!
 # Genuine first-bad history yields the exact rooted exceptional component
@@ -21,6 +23,8 @@ arbitrary trajectory. The padded object is structural: no E certificate
 for its spectator particles, physical reduction indicator, earlier-layer
 splice, corrected truncation representative or equation (3.20) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

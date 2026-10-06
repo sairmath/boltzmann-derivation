@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # Actual fixed-bottom disintegration with all original fixed labels retained
@@ -23,6 +25,8 @@ and its independently constructed residual-Dirac realization. It does not
 prove an unrestricted Delta identity, a pointwise density in fixed-top
 parameters, the independent source/cut gluing identity, or Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

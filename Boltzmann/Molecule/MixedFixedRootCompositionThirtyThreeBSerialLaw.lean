@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
 
 /-!
 # The step law of a serial `{33B}` cut in kernel form
@@ -28,6 +30,8 @@ kernel in dimension zero, where the unit sphere is empty).
 The incidence facts are produced separately; the printed Case 3 is treated
 separately; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

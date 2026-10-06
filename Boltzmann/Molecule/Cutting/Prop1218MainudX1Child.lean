@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFourAnchorFull
-import Boltzmann.Molecule.Cutting.DegThree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFourAnchorFull
+public import Boltzmann.Molecule.Cutting.DegThree
 
 /-!
 # The fixed original X1 carrier has at most one X1 ov-child per atom
@@ -10,6 +12,8 @@ That same port cannot see an X1 C-atom: C endpoints are unique, and a
 lower intermediate would contradict the original UD no-reverse condition.
 Two remaining different X1 children would require three bottom ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

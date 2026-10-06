@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompRun
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRun
 
 /-!
 # Section 11: the selected sweep cuts only its component closure
@@ -11,6 +13,8 @@ connected `B` cannot already have lost a port while its unique neighbor in
 `B` still survives. Hence it cannot be the degree-three partner of a cut
 atom in `A`. Degree-two cleanup likewise cannot cut outside `B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

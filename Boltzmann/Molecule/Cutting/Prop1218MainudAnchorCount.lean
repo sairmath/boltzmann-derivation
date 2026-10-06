@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorChronology
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorChronology
 
 /-!
 # Actual degree-four MAINUD anchors satisfy the original component budget
@@ -9,6 +11,8 @@ upper component is literally an original full component. Strict chronology
 prevents reuse of either charge. The X1 childless injection then gives exactly
 the original full-upper plus X1 ov-component budget of Proposition 13.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

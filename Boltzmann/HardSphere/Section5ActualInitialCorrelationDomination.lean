@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+module
+
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
 
 /-!
 # The actual initial correlation is bounded by the initial tensor
@@ -8,6 +10,8 @@ the original initial law. Its complete factorial sum is the same partition
 function, so normalization cancels with coefficient one. This is a bound
 on the actual correlation, not on individual initial cumulants or forests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

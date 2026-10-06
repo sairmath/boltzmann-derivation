@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereReflection
-import Mathlib.Analysis.InnerProductSpace.Orthogonal
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.HardSphere.SphereReflection
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Native perpendicular negation for the first collision coordinates
@@ -19,6 +21,8 @@ identity retains an arbitrary nonnegative test, including infinite values,
 without a measurability or finite-mass premise. No collision-source law,
 time-domain reversal, fixed-flag change or singular-fiber claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

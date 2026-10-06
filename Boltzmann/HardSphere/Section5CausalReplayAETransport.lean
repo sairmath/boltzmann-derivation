@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Actual cross-carrier replay transport on the output AE domain
@@ -25,6 +27,8 @@ selections and physical Penrose multipliers remain upstream obligations.
 This is not full (5.15), P3.25 or chapter closure. No all-query output AE set,
 all-point FiberSummable statement or finiteness of every ENNReal sum is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

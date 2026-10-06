@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92InitialLinkCandidateData
-import Boltzmann.Molecule.InitialGainRepresentative
+module
+
+public import Boltzmann.Estimates.Section92InitialLinkCandidateData
+public import Boltzmann.Molecule.InitialGainRepresentative
 
 /-!
 # Regular exact-F eligibility of the original 10.1 candidate source
@@ -10,6 +12,8 @@ Hence all exact regular-F clauses, including gain-or-link bottom descent,
 are preserved. This is static eligibility, not a transfer of collision
 measures to a different epsilon or a whole-Q integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

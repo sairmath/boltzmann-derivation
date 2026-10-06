@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ClusterNativeNoFour
-import Boltzmann.Molecule.Section14RegularizedDown
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+module
+
+public import Boltzmann.Molecule.Section14ClusterNativeNoFour
+public import Boltzmann.Molecule.Section14RegularizedDown
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 
 /-!
 # Actual Choice 2 DOWN blocks replay on the regularized molecule
@@ -11,6 +13,8 @@ The native zero-Four theorem applies to that same execution. Each replayed
 piece is therefore Two, Three or ThirtyThreeA, and the remainder is exactly
 the current state minus its selected cluster piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

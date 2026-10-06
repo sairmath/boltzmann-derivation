@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14SelectedPairTerminal
-import Boltzmann.Estimates.Section14FixedPairPullback
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
-import Boltzmann.Molecule.Section14FixedTerminalState
-import Boltzmann.Molecule.Section14CurrentFreeContact
+module
+
+public import Boltzmann.Estimates.Section14SelectedPairTerminal
+public import Boltzmann.Estimates.Section14FixedPairPullback
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+public import Boltzmann.Molecule.Section14FixedTerminalState
+public import Boltzmann.Molecule.Section14CurrentFreeContact
 
 /-!
 # The same recorded original good pair reaches its actual terminal
@@ -12,6 +14,8 @@ The selected original pair produces its atom-bearing 33A terminal. Exact
 fixed-state readers and original contact transport preserve goodness on
 the literal terminalState image support at every recursive step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

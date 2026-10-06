@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
-import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
-import Mathlib.Geometry.Manifold.ChartedSpace
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
+public import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
+public import Mathlib.Geometry.Manifold.ChartedSpace
 
 /-!
 # An actual topological chart atlas for the ordinary collision quotient
@@ -28,6 +30,8 @@ topology nor asserts Hausdorff separation, a smooth transition theorem,
 or a full smooth-flow/manifold result. The charted-space value is explicit
 and opt-in, so no global instance selection is changed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

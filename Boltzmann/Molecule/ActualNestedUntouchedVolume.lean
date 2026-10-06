@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualUnionFirstOutputReadback
+module
+
+public import Boltzmann.Molecule.ActualUnionFirstOutputReadback
 
 /-!
 # Native untouched volume under the two actual cuts
@@ -11,6 +13,8 @@ definition or a probability normalization of a nonempty phase space.
 This is the untouched factor of the full nested union-source law; the
 genuine class chains and dependent copy fibers are handled separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

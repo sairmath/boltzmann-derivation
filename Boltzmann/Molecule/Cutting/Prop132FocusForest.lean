@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph
 
 /-!
 # The original upper forest on a frozen 2CONNUP focus
@@ -8,6 +10,8 @@ Only live source paths define the focus. No-reverse geometry keeps each
 such path in the original upper carrier. Its actual induced forest then
 leaves at most one parent bond into a child from the same rooted focus.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

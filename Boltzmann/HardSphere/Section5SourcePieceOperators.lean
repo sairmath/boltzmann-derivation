@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Actual unsigned source-piece operators on the original full configuration
@@ -11,6 +13,8 @@ All full-coordinate raw fibers are finite by the physical backward decoder,
 including the exceptional stationary fallback. No supplied finite-fiber or
 universal-summability field is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

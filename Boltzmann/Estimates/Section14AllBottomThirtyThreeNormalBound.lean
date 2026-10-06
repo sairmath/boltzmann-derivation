@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
-import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
-import Boltzmann.Estimates.OutgoingAllBottomCrudeSourceBound
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
+public import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+public import Boltzmann.Estimates.OutgoingAllBottomCrudeSourceBound
 
 /-!
 # The SAME explicit all-bottom 33A source has normal and good bounds
@@ -14,6 +16,8 @@ absolute and signed bounds remain together. The normal bound needs no
 good event or smallness condition. Consumer: unselected/selected actual
 33A factors in (14.28)/P6.1, before any whole-tree source comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedInputRoute
-import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
+module
+
+public import Boltzmann.Molecule.ActualSelectedInputRoute
+public import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
 
 /-!
 # One actual selected input route with genuine-source phase readback
@@ -18,6 +20,8 @@ All original ends and every bad component remain in the target carrier,
 including empty components. No energy inequality, contraction or full
 arbitrary selected-only Proposition 9.9 assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

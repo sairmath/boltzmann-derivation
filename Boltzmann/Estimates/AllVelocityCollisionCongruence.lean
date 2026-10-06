@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionAECongruence
+module
+
+public import Boltzmann.Estimates.CollisionAECongruence
 
 /-!
 # Exact collision congruence at every fixed incoming velocity
@@ -23,6 +25,8 @@ certificates. No all-position equality, spatial or velocity regularity,
 ordinary norm bound, time evolution, or representative existence is asserted.
 The result holds in every dimension, including an empty normal sphere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

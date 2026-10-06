@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceIsomorphism
 
 /-!
 # Conditional physical bijection boundary for equation (5.25)
@@ -25,6 +27,8 @@ whose equivalence preserves only intrinsic root-line labels.  Passing to
 that coarser quotient still requires the paper's non-root relabeling
 symmetry argument.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

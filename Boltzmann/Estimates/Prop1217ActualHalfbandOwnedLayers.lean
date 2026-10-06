@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # Actual halfband owners in the original completed layer prefix
@@ -17,6 +19,8 @@ once and retains its physical source intersections, certified tree, NEW
 bad indices and both sparse charge cases. No selected-layer membership,
 final exception budget or different choice of layers is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

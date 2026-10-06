@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SingleLayerCandidateAssembly
-import Boltzmann.Molecule.Definition73AssembledFreeTail
-import Boltzmann.Molecule.CompletedPrescribedReduction
+module
+
+public import Boltzmann.Molecule.SingleLayerCandidateAssembly
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
+public import Boltzmann.Molecule.CompletedPrescribedReduction
 
 /-!
 # A genuine first-layer reduction before the original width is exhausted
@@ -15,6 +17,8 @@ Every stored event clock and physical particle reader is derived. No
 target history, prescribed reduction or completed local witness is a
 premise. Original-source relative incidence is supplied separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

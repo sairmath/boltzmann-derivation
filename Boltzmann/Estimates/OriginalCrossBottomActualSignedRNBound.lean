@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # The actual original cross-bottom signed boundary RN logarithmic bound
@@ -22,6 +24,8 @@ No global source integrability, finite marginal mass, conditional source
 identity, ambient-AE input restriction or every-fixed physical-fiber
 identification is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

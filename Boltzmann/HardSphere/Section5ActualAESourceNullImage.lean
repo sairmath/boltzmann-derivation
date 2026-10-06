@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterNullImage
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEClusterNullImage
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 
 /-!
 # Full physical null images of the actual created source support
@@ -15,6 +17,8 @@ exception is deleted from a raw fiber and no mixed reduction is assumed at
 exceptional inputs. They supply the required premise for subsequent output
 comparisons, not an operator identity by themselves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

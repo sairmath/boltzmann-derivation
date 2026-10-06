@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNormalThreeNativeState
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeNativeState
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual same-side elementary-two O source insertion
@@ -19,6 +21,8 @@ supplied. The elementary-two producer removes Extra internally. All original
 free empty components and all signed clocks remain. This is one actual node,
 not an arbitrary mixed word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

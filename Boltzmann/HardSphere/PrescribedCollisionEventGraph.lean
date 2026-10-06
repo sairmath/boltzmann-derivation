@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # The closed physical collision-event graph of a prescribed reduction
@@ -28,6 +30,8 @@ construct a history reduction, prove oracle soundness or measurability,
 identify event-graph circuit rank with the bond recollision number, or
 assert uniqueness of molecule data or a T-flow partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

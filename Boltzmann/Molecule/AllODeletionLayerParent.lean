@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+module
+
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 
 /-!
 # Actual AllO parent bonds with both C-anchors in one original layer
@@ -10,6 +12,8 @@ stays in that layer. This follows from the original parent-layer
 monotonicity along the oriented segment. It is not an unrestricted
 ambient-to-layer reachability assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualConstructedErrorFamily
+module
+
+public import Boltzmann.HardSphere.Section5ActualConstructedErrorFamily
 
 /-!
 # The actual first error vanishes in the zero-particle sector
@@ -11,6 +13,8 @@ zero-sector identity for the original constructed first error.
 This is the endpoint needed to consume the positive-sector estimate (6.4)
 in the existing residual-family maximum, whose index includes zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

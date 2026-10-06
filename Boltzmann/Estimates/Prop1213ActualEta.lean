@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualRootNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213ActualRootNumeric
 
 /-!
 # The printed eta exists from the actual index cap
@@ -8,6 +10,8 @@ It uses only the actual index cap, not complete Refinement.WellFormed.
 The genuine selector's stopping inequalities then give the original vStar
 estimate for this eta, including the empty-middle alternative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

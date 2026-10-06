@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualSingletonNumeric
-import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualSingletonNumeric
+public import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
 
 /-!
 # Original physical weak atom gain on the same complete actual Option 2 tally
@@ -9,6 +11,8 @@ original V singleton shape and the printed Four budget. Each original
 weak atom in V then contributes a distinct good step for the same D on
 that same tally. All original weak pairs are a separate remaining count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

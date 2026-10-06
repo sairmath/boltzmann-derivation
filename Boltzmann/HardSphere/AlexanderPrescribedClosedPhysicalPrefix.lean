@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderIncomingClosedPieceEquiv
-import Boltzmann.HardSphere.AlexanderIncomingSegmentEquiv
-import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingClosedPieceEquiv
+public import Boltzmann.HardSphere.AlexanderIncomingSegmentEquiv
+public import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
 
 /-!
 # Actual closed-event and maximal-piece realization of a prescribed prefix
@@ -18,6 +20,8 @@ values, initial anchors, temporal sides and actual collision participation
 survive. This unlayered physical realization does not identify the printed
 layered governing rule or assert a full Definition 3.8 TopologicalReduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

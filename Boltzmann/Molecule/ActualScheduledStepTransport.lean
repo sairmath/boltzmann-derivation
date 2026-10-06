@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualScheduledResidualRows
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.ActualComplementResidualEmbedding
-import Boltzmann.Molecule.PiCoordinateEventTransport
+module
+
+public import Boltzmann.Molecule.ActualScheduledResidualRows
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.ActualComplementResidualEmbedding
+public import Boltzmann.Molecule.PiCoordinateEventTransport
 
 /-!
 # One actual scheduled complementary residual substitution
@@ -26,6 +28,8 @@ dimensions and real epsilon are retained. No source, diagonal, local-map
 law or image-measurability premise is supplied. This proves one actual
 step, not the whole finite induction or a global physical/Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

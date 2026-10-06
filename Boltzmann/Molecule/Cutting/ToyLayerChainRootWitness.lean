@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
 
 /-!
 # Explicit original through-root witnesses in the chain diagnostic
@@ -9,6 +11,8 @@ atom on either line is the same original isolated lower atom. Thus neither
 has an upper atom. These are pointwise incidence proofs, independent of the
 paired-bond cardinality argument and of any physical realization claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

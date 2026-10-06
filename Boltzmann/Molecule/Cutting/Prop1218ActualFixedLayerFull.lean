@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Full-layer budgets of the actual retained molecule
@@ -8,6 +10,8 @@ Such a component is already an ambient component, so different full native
 components map injectively to the source full-component quotient. Fullness
 is always measured in the entire retained state, not in the isolated layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

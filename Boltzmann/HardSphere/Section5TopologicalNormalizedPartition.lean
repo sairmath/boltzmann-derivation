@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
-import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
+public import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
 
 /-!
 # The actual body-event partition with one fixed root marking
@@ -16,6 +18,8 @@ This is the Definition 5.3 body event on the stated fixed-marking carrier.
 It is not a partition for the separate stronger Footnote-7 witness or for
 the old unrestricted decorated carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

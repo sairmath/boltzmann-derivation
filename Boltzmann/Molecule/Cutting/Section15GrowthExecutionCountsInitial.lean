@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
 
 /-!
 # Exact actual initial growth profile
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Proposition 15.1 case (1), pages
 no Two, and only Threes otherwise. The active case and full original
 working carrier remain explicit. No physical-goodness conclusion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

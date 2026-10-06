@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionPrintedFluxTransport
-import Boltzmann.Molecule.ActualJointUnionPrintedFluxTransport
-import Boltzmann.Molecule.UnionResidualSliceLimit
+module
+
+public import Boltzmann.Molecule.ActualUnionPrintedFluxTransport
+public import Boltzmann.Molecule.ActualJointUnionPrintedFluxTransport
+public import Boltzmann.Molecule.UnionResidualSliceLimit
 
 /-!
 # Native ORIGINAL union-profile approximation with the original printed flux
@@ -31,6 +33,8 @@ pairing. This is the native union-coordinate consumer, not yet the original
 union-star source identity, a physical Q, mixed-fixed operator composition
 or an unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

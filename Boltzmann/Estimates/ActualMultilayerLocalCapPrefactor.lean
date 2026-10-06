@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
-import Boltzmann.Estimates.ActualPointwiseLayerClockProduct
-import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
+module
+
+public import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
+public import Boltzmann.Estimates.ActualPointwiseLayerClockProduct
+public import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
 
 /-!
 # One multilayer prefactor from the original local cluster caps
@@ -27,6 +29,8 @@ Gaussian/logarithmic absorption and the entire printed Proposition9.8
 remain separate consumers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

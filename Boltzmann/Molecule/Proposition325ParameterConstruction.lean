@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Proposition-3.25 parameter and initial-law constructors
@@ -36,6 +38,8 @@ They construct no Section-4--5 data, original-flow witness, positive-time
 family, analytic input, Formulae/enumeration package, Proposition 5.18
 estimate, `B0` consequence, zero boundary, or Theorem 1 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

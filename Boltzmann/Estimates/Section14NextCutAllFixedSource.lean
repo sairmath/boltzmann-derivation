@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutFixedReadbackGeometry
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Section14NextCutFixedReadbackGeometry
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Independently constructed ALL-fixed source of the actual next remainder
@@ -11,6 +13,8 @@ constructed before any copied tuple or test, and integrates only its own
 unfixed native line volume. EACH fixed tuple is read in its own contact
 source. This is the next native source needed by physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

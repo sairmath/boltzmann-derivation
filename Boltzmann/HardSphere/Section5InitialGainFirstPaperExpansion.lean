@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5InitialGainForestIntegrable
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5InitialGainForestIntegrable
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # The actual first PAPER row with its corrected initial forest inputs
@@ -13,6 +15,8 @@ linearity and prior AE transport expand the finite forest sum, retaining
 the original full/no-link restriction, flow, epsilon factor and root chart.
 No initial-cumulant estimate or output-integrability premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

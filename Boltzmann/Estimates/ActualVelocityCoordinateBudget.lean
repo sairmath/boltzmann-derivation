@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalAtomBudget
-import Boltzmann.Molecule.ActualElementaryEdgeCap
-import Boltzmann.Molecule.ActualTerminalEmptyBudget
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomBudget
+public import Boltzmann.Molecule.ActualElementaryEdgeCap
+public import Boltzmann.Molecule.ActualTerminalEmptyBudget
 
 /-!
 # Actual velocity-coordinate budget for Proposition 9.9
@@ -23,6 +25,8 @@ This proves the actual count/constant prerequisite. It does not construct
 the exploration map, prove its contraction, or supply an analytic source
 law. No empty component is discarded to simplify the N bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

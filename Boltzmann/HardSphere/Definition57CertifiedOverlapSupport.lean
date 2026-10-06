@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
 
 /-!
 # The certified overlap factor is exact labeled associated support
@@ -16,6 +18,8 @@ changed.  This does not identify the full reduction with the literal paper
 order event, pair-composed cluster trajectories, or independently evolved
 component partial trajectories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

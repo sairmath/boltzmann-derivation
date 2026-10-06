@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedOneChronology
-import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOneChronology
+public import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
 
 /-!
 # Recognizing the actual incoming E collision on its open chronology
@@ -10,6 +12,8 @@ recognizes the entire incoming phase prefix. The literal non-strict E gate
 then supplies the selected actual collision, with its oriented normal.
 This is not yet recognition of the outgoing flight or the full endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

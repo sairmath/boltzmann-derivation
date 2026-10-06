@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Exact prefix restriction, clock change and ORIGINAL-bounds time domain
@@ -27,6 +29,8 @@ is added. These are original-bounds statements, not clock invariance of
 the fixed domain D, shortened Footnote 6 layers, a volume identity or a
 history oracle. Empty selections and every original particle line remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

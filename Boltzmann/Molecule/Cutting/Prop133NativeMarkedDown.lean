@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
 
 /-!
 # Original DOWN on a marked native component
@@ -8,6 +10,8 @@ tally once. A source degree-three atom excludes every Four output; two
 source marks force a pair by Proposition 12.2(3). The exact same replay
 then has a positive 33A count and no 33B or 44 outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

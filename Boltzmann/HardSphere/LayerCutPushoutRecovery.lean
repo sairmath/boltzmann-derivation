@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.LayerCutTaggedOccurrences
+module
+
+public import Boltzmann.HardSphere.LayerCutTaggedOccurrences
 
 /-!
 # Exact interface quotient and inherited kernel of the actual cut sequence
@@ -15,6 +17,8 @@ Source: Definitions 3.1, 3.18 and 3.20, pages 25--26 and 31--32, and
 the literal interface preceding (5.88), pages 57--58. This is line-carrier
 recovery, not full incidence reassembly or coarse class descent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

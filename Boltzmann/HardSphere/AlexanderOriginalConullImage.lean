@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalReverseCandidate
-import Boltzmann.HardSphere.AlexanderOriginalReverseComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalReverseCandidate
+public import Boltzmann.HardSphere.AlexanderOriginalReverseComparison
 
 /-!
 # A genuine conull image for the actual original time map
@@ -14,6 +16,8 @@ The time is fixed outside the AE quantifier. This does not assert that the
 fixed-time source is invariant, that the whole exact forward-existence
 domain is onto, or that the raw selected map is already measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

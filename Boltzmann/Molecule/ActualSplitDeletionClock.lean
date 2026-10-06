@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Original block clocks and the actual split-line deletion output
@@ -23,6 +25,8 @@ source-measure premise is needed. Particle lines, all empty edges and the
 original cut construction remain untouched.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

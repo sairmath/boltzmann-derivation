@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NativeJointFromWeightedMarginals
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+module
+
+public import Boltzmann.Estimates.Prop1217NativeJointFromWeightedMarginals
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
 
 /-!
 # An explicit oriented mixed cut kernel with the full original joint law
@@ -17,6 +19,8 @@ kinds, original phases, signed clocks and actual free/fixed anchoring are
 retained. This establishes the two-atom oriented mixed-fixed case; it is
 not a general arbitrary-tail ancestor composition theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

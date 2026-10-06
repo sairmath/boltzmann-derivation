@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
 
 /-!
 # Actual chronological witnesses survive literal free-band replay
@@ -9,6 +11,8 @@ remaining steps are arbitrary. Transport the actual free-first tree
 order and the recorded earlier free/bond port forms to that same whole
 tally, without assuming faithful pre-filled history or changing links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

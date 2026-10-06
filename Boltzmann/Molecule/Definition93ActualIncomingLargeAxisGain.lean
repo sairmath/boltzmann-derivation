@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ContactTubeRealPowerGain
-import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
+module
+
+public import Boltzmann.HardSphere.ContactTubeRealPowerGain
+public import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
 
 /-!
 # The original incoming contact branch at a large affine axis
@@ -12,6 +14,8 @@ polynomial coefficient. The original incoming ball, angular position and
 existential unrestricted second time are unchanged. This branch is legal
 for both C and O. No source identity or measurable projection is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

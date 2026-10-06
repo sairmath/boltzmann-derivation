@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Original-kind regular states after canonical smallest-atom removal
@@ -36,6 +38,8 @@ The layer origin is unchanged, not reset to the head time. Whole D is
 not a total chronological sector. This does not identify prescribed
 physical dynamics or prove the physical regular-extension event identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

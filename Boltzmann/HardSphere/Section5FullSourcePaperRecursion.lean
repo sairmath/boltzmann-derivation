@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullSourcePaperHistory
+module
+
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistory
 
 /-!
 # The last native PAPER integral of the same joined source
@@ -10,6 +12,8 @@ native PAPER recursion across these dependent carriers, preserving its
 canonical complete deletion, every epsilon factor and the supplied forest
 boundary convention. No geometric replacement of the PAPER weight is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

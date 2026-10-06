@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
 
 /-!
 # Singleton reduction of edge-on-line on C-molecules
@@ -11,6 +13,8 @@ edge-on-line clauses into plain line-ownership equations on either end.
 
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

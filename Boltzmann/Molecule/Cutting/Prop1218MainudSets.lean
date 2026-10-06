@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
 
 /-!
 # The fixed source sets of Definition 13.12
@@ -9,6 +11,8 @@ union is a finite, source-determined set, reached by a finite layer. X1 is
 then defined from this same X0, as on printed page 162. No terminal degree
 classification or component count is a premise of these constructions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

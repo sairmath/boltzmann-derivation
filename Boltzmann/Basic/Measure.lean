@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # Lebesgue-measure conventions
@@ -7,6 +9,8 @@ The paper integrates over labeled copies of `ℝ^(2dN)`. This file records the
 corresponding mathlib volume measures and proves that the nested
 Euclidean/product/function representation introduces no scalar normalization.
 -/
+
+@[expose] public section
 
 namespace Boltzmann
 

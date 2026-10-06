@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Every actual backward fiber reads back its supplied live configuration
@@ -22,6 +24,8 @@ acceptance or fixed-bottom conditioning is assumed. The derived live marginal
 is a Dirac weighted by the ACTUAL backward-fiber mass, including zero and
 infinite mass; it is not asserted to be a probability measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoRegion
-import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop1213ActualPrefixRank
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.ActualThinComponentOwner
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoRegion
+public import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop1213ActualPrefixRank
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.ActualThinComponentOwner
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

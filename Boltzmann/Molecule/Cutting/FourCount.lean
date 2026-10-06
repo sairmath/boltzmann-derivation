@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop122
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122
 
 /-!
 # Proposition 12.2(2): at most one `{4}` molecule
@@ -21,6 +23,8 @@ component of `M`)", and connectedness is exactly what makes the cited step
 work: on a connected molecule a proper nonempty surviving set always meets a
 destroyed maximal ov-segment, so it always contains an atom of degree at most 3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

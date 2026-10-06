@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # Complete free-state readback through the actual kept native steps
@@ -15,6 +17,8 @@ the supplied complete free state on each fiber. The existing actual source
 laws then retain arbitrary two-variable observations on that SAME joint.
 There is no mass-one, free-marginal or general fixed-subtree claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

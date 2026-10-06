@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalAtomPartition
-import Boltzmann.Molecule.ActualTerminalOwnedChain
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
+public import Boltzmann.Molecule.ActualTerminalOwnedChain
 
 /-!
 # Actual terminal-split original chains: one native root per original class
@@ -14,6 +16,8 @@ This is the finite class factor used by the whole original STAR source,
 not yet the terminal native-law identification or the operation inequality.
 Empty class families, atom-empty terminal indices and d=0 are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

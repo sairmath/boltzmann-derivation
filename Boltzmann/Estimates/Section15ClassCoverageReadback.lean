@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15ClassCoveragePositive
-import Boltzmann.Estimates.Section15ClassCoverageFirstLayer
-import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
+module
+
+public import Boltzmann.Estimates.Section15ClassCoveragePositive
+public import Boltzmann.Estimates.Section15ClassCoverageFirstLayer
+public import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
 
 /-!
 # Section 15 class coverage: the (3.20) readback over supplied classes
@@ -38,6 +40,8 @@ factorials, the residual mass and the physical width are FRONT's.
 Nonclaims: no bound of a whole-class PLUS or of a residual mass is proved, so
 (6.5) is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

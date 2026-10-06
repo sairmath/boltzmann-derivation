@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricFiberIntegral
+module
+
+public import Boltzmann.HardSphere.Section5GeometricFiberIntegral
 
 /-!
 # Fubini for two actual geometric source steps
@@ -9,6 +11,8 @@ Its L1 domain and AE integrability of the inner input sections remain
 explicit analytic conditions. This proves an interchange, not those bounds
 or the unmasked whole-molecule identity (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

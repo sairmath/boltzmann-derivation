@@ -1,9 +1,13 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceUpdates
-import Boltzmann.Molecule.Section14DescendantPrefixSeparation
-import Boltzmann.Molecule.Section14DescendantPrefixParameters
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceUpdates
+public import Boltzmann.Molecule.Section14DescendantPrefixSeparation
+public import Boltzmann.Molecule.Section14DescendantPrefixParameters
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
 
 /-! # Proposition 14.4: exact original reconstruction on each actual child -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

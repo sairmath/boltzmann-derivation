@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92CanonicalCOriginalPartnerGaussian
-import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Estimates.Section92CanonicalCOriginalPartnerGaussian
+public import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The actual kept C leaf consumes its canonical partner Gaussian once
@@ -21,6 +23,8 @@ literal signed budget. Consumer: the complete word Gaussian allocation
 before the canonical C part of the original J integral. No whole rate or
 good/bad classification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

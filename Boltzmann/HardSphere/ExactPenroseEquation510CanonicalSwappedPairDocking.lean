@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalPairEdgeDocking
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairPresentationDichotomy
-import Boltzmann.HardSphere.ExactPenroseEquation510PairSwapDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalPairEdgeDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairPresentationDichotomy
+public import Boltzmann.HardSphere.ExactPenroseEquation510PairSwapDocking
 
 /-!
 # Canonical swapped joined-pair docking
@@ -17,6 +19,8 @@ The two endpoint equalities consumed here are pointwise facts of the swapped
 case of the dichotomy.  They are not assumed globally for all canonical
 presentations and are not an additional premise of the paper.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14SupportedTerminalInput
-import Boltzmann.Estimates.Section14ActualTwoEndGaussian
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14SupportedTerminalInput
+public import Boltzmann.Estimates.Section14ActualTwoEndGaussian
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # Supported original terminal factors on their actual copied native fibers
@@ -13,6 +15,8 @@ factor almost everywhere in EVERY supplied copied fiber. Earlier factors
 stay unchanged under later replacement. Consumer: the ordered reverse
 integral for14.28/P6.1. No physical whole-source identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

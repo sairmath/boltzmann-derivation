@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73PrintedVectorResidual
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.Molecule.Definition73PrintedVectorResidual
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Literal local vector-residual and separation-radius coordinates
@@ -21,6 +23,8 @@ No volume-preserving assertion is made for this radius coordinate. Its radial
 Jacobian, any global triangular determinant, grazing or endpoint null sets,
 and the global associated Delta product remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

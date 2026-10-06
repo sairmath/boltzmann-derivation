@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.InitialLinkPath
-import Boltzmann.Molecule.Section10.InitialLinkGroupedOrder
-import Boltzmann.Molecule.Section10.InitialLinkProductAccounting
-import Boltzmann.Molecule.Section10.InitialLinkReplacementRelabel
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkPath
+public import Boltzmann.Molecule.Section10.InitialLinkGroupedOrder
+public import Boltzmann.Molecule.Section10.InitialLinkProductAccounting
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementRelabel
 
 /-!
 # The actual grouped path product in Proposition 10.1
@@ -12,6 +14,8 @@ constructed component-sorted enumeration has at most k−1 component exits.
 Consequently its actual relaxed pair product is at least the ORIGINAL far
 factor to that power. All new equality-boundary choices are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

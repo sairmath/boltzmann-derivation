@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.HardSphere.Section14ActualContactOClassSumMajorant
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.HardSphere.Section14ActualContactOClassSumMajorant
 
 /-!
 # The actual leading residual on the original joint source
@@ -21,6 +23,8 @@ tensor or mask is asserted to be invariant. The resulting concrete leading
 residual class sum feeds the existing qualified-contact/error-class bound
 in (5.85) and the leading part of (14.3)-(14.4), before rate estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

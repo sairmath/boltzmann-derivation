@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Estimates.Section92ActualSelectedAtomsB
+module
+
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Estimates.Section92ActualSelectedAtomsB
 
 /-!
 # The same-current Gaussian inventory steps on the extended co-spine
@@ -31,6 +33,8 @@ spine (`selectedAtomsB`).
 
 Nonclaims: no fold, no Proposition 9.3(2) producer, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AllEdgeSpatialSupport
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+module
+
+public import Boltzmann.Molecule.Section14AllEdgeSpatialSupport
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
 
 /-!
 # Actual localized inputs with global all-edge spatial support
@@ -10,6 +12,8 @@ input is pointwise smaller, satisfies global all-edge spatial support,
 and gives EXACTLY the same actual regularized density at every phase.
 Thus the original Gaussian and coefficient budgets remain available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

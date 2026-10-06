@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
-import Boltzmann.Molecule.Cutting.Remark105
-import Boltzmann.Molecule.Cutting.Remark106
-import Boltzmann.Molecule.Cutting.Section122
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+public import Boltzmann.Molecule.Cutting.Remark105
+public import Boltzmann.Molecule.Cutting.Remark106
+public import Boltzmann.Molecule.Cutting.Section122
 
 /-!
 # Original Y attachments from the actual selected particle lines
@@ -16,6 +18,8 @@ The literal selected-layer/Y identities and the existing source geometry
 remain explicit. No original bond is identified with a replacement bond,
 and no post-state attachment or survival premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

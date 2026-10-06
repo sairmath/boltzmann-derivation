@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FrozenGainLossFlow
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Boltzmann.Estimates.FrozenGainLossFlow
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!
 # Genuine spatial derivative of one positive frozen gain--loss step
@@ -18,6 +20,8 @@ integral is differentiated. Nonnegative frequency bounds each attenuation
 factor by one. The conclusion differentiates the literal frozen formula,
 without clipping, changing its coefficients, or taking an iteration limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

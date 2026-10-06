@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordEdgePorts
+module
+
+public import Boltzmann.HardSphere.AlexanderWordEdgePorts
 
 /-!
 # Derived acyclic parent order of the literal word incidence
@@ -9,6 +11,8 @@ strict chronological word-position order. Every actual parent step thus
 decreases chronological rank toward its child, ruling out parent cycles
 without an acyclicity or source-molecule premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

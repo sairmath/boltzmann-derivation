@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
-import Boltzmann.Estimates.CollisionGaussianAE
-import Boltzmann.HardSphere.CollisionExchange
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
+public import Boltzmann.Estimates.CollisionGaussianAE
+public import Boltzmann.HardSphere.CollisionExchange
 
 /-!
 # Collision velocity integrability and cancellation from the essential bound
@@ -15,6 +17,8 @@ certificates. Whole-phase cancellation retains the separate whole-phase
 integrability needed by Fubini. The Gaussian velocity bound alone does not
 control integration over the unbounded position space.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualBoundarySweep
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundarySweep
 
 /-!
 # Boundary degree-two cuts preserve every intact middle segment
@@ -9,6 +11,8 @@ to face the middle, whereas the directional guard and degree two make that
 same port fixed. This contradiction protects the entire segment, including
 ports owned by O-atoms in the middle, without a segment-zone assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

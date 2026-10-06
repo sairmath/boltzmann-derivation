@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedEquation515
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedEquation515
 
 /-!
 # Equation (5.15) for arbitrary molecule-data isomorphisms
@@ -32,6 +34,8 @@ naturality of the actual equation-(5.29) operator is proved here. Consumers
 of this interface, including orbit-constancy results, remain conditional
 on this stronger covariance until a genuine construction supplies it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

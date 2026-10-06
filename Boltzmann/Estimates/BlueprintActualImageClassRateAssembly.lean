@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.BlueprintClassIntegralRateContract
-import Boltzmann.Estimates.Prop97ActualRegularImagePlusIngress
-import Boltzmann.Estimates.Prop97ActualFirstErrorImagePlusIngress
-import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
-import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateStandingBoundContract
+module
+
+public import Boltzmann.Estimates.BlueprintClassIntegralRateContract
+public import Boltzmann.Estimates.Prop97ActualRegularImagePlusIngress
+public import Boltzmann.Estimates.Prop97ActualFirstErrorImagePlusIngress
+public import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
+public import Boltzmann.Main.BlueprintEarlierLayerCoveredClassRateStandingBoundContract
 
 /-!
 # H1/H2 glue: from the per-candidate Section 9.2 rate to the three actual image class rates
@@ -48,6 +50,8 @@ module proves no rate itself. The uniform threshold is fixed by the
 dimension and layer count alone, before the physical width, the actual
 data and the candidates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

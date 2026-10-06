@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
 
 /-!
 # Provenance constructor for the paper-root actual source orbit
@@ -27,6 +29,8 @@ The old source-to-tail-marginal boundary remains an explicit physical and
 analytic input.  Nothing here constructs that boundary, assumes orbit
 coverage, or identifies the actual term with a signed or upper error term.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

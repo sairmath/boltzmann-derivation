@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Estimates.ActualOriginalClockHorizon
+module
+
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Estimates.ActualOriginalClockHorizon
 
 /-!
 # Logarithmic radius of the original PLUS line tube
@@ -22,6 +24,8 @@ primitive log-gain estimates, which allow fixed real Cx and Cv. The actual
 Four loss retains its dependence on Cx; CPS integration and finite rates
 are not proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

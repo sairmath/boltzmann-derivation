@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
 
 /-!
 # Actual equation-(5.25) reindexing with the fixed paper root set
@@ -13,6 +15,8 @@ source/created operator equality on this fixed paper carrier.
 This is the source-to-created reindexing, not the preceding Penrose
 evaluation, the later [Definition 3.3] root averaging, or equation (5.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

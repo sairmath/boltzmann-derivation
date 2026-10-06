@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # Original non-overlap for ordered positions with physical rank offsets
@@ -9,6 +11,8 @@ a unit direction. Contact occurs precisely at equal scalar positions of
 adjacent ranks. Velocities remain arbitrary and no collision schedule,
 sorting certificate, or molecule reader is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

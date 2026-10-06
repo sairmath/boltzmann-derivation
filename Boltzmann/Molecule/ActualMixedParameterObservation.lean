@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterReader
-import Boltzmann.Molecule.ActualMixedFluxObservation
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterReader
+public import Boltzmann.Molecule.ActualMixedFluxObservation
 
 /-!
 # Actual mixed selected parameters in the same normalized flux observation
@@ -10,6 +12,8 @@ Geometric choices and O orientations precede all analytic parameters. Kept
 native kernels retain their current free states and their own epsilon factors;
 selected densities are neither cancelled nor moved to an unweighted law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

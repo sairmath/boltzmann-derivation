@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalInteractionFactorNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalInteractionFactorNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Actual target reconstruction of the physical AL multiplier
@@ -11,6 +13,8 @@ presentation which creates the target. Both inputs of the old interface
 are now proved: full source reconstruction and local factor naturality.
 This does not assert naturality or existence of the created-core flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

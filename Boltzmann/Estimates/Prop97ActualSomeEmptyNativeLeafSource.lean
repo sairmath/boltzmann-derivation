@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
-import Boltzmann.Estimates.Prop97ActualSomeMixedLeafProgramWord
-import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
-import Boltzmann.Estimates.Prop1217ActualFreePairShapes
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
+module
+
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
+public import Boltzmann.Estimates.Prop97ActualSomeMixedLeafProgramWord
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
+public import Boltzmann.Estimates.Prop1217ActualFreePairShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
 
 /-!
 The actual empty-support SOME slot executes its already selected whole
@@ -11,6 +13,8 @@ universal free-output atom decoder. Its legal cutting branch has the same
 indexed pieces and all tree cells. The native physical restriction is
 empty, so its lower certificate follows without selecting a physical datum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

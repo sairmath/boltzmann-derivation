@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
-import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
+public import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
 
 /-!
 # Literal original boundary readback after the serial output chart
@@ -24,6 +26,8 @@ Neither the presentations nor the original fixed flags are changed.
 These are pointwise coordinate identities, not a disintegration or a
 claim about every prescribed physical fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

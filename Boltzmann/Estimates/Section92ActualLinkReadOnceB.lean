@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualLinkDispatchB
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
-import Boltzmann.Molecule.Cutting.AtomPorts
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDispatchB
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+public import Boltzmann.Molecule.Cutting.AtomPorts
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # One source link is read at most once along the actual fold
@@ -48,6 +50,8 @@ witnesses of Definition 9.4 on the actual run output. The case of an empty end
 linked to another empty end (Definition 9.4(3f)) is not a link node and is not
 treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

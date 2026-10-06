@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Pointwise particle-number summability for the equation-(5.79) coefficient
@@ -60,6 +62,8 @@ printed (5.81), full printed (5.82), Proposition 5.18, the zero-time
 correlation bound, or Theorem 1.  No termwise conclusion is inferred from an
 aggregate identity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

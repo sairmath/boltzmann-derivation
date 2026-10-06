@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
 
 /-!
 # Exact literal equation-(7.8) bottom weight on the actual prefix
@@ -23,6 +25,8 @@ plus-shift equation-(3.13) input. No fullness, diameter positivity,
 regular contact, time order, strict-past selection, endpoint deletion,
 volume identity, shortened layer convention or history oracle is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

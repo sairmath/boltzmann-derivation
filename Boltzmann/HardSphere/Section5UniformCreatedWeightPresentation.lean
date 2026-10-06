@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5SupportedSourceForestWeight
-import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
-import Boltzmann.HardSphere.Section5TopologicalCreatedWeight
-import Boltzmann.HardSphere.Section5PhysicalSourceClassFinite
+module
+
+public import Boltzmann.HardSphere.Section5SupportedSourceForestWeight
+public import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
+public import Boltzmann.HardSphere.Section5TopologicalCreatedWeight
+public import Boltzmann.HardSphere.Section5PhysicalSourceClassFinite
 
 /-!
 # Uniform actual weight comparison on the original finite created carrier
@@ -11,6 +13,8 @@ simultaneous before every representative, including one constructed from
 the current input. The original source reconstruction and full AL law are
 reused unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

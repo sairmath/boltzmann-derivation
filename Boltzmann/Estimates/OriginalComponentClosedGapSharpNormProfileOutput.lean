@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Boltzmann.Molecule.OriginalTwoContactGapBoundary
-import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+public import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Original whole-{33B} closed-gap selection: own sharp norm and profile output
@@ -36,6 +38,8 @@ trace is assumed. The complementary branch is NOT discarded or given
 this gain. No algorithmic cell selection or whole Proposition9.3 claim
 is made; unselected components, including isolated empty edges, remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

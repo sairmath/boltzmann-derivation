@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15ExactTruncationRootFinite
+module
+
+public import Boltzmann.Molecule.Section15ExactTruncationRootFinite
 
 /-!
 # Corrected, exact-root class contribution in equation (3.20)
@@ -20,6 +22,8 @@ function, equation-(3.20) hypothesis, physical error inequality, convergence
 claim, or identification with the actual Definition-4.8 error is introduced.
 The previous cumulative-error contribution requires its own source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

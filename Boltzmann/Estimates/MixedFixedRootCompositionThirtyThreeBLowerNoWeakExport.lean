@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Molecule.Cutting.OperationSequence
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Molecule.Cutting.OperationSequence
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # The proposed export: no weak degeneracy on the lower carrier of `{33B}` components
@@ -33,6 +35,8 @@ module; the consumer is `MixedFixedRootCompositionThirtyThreeBLowerNoWeak`.
 `LowerNoWeakExport` is GAIN's proposed export. It is a definition only: it is
 not produced, assumed or used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

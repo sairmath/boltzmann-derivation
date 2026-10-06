@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualFreeTerminalGoodPair
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Estimates.Section14ActualFreeTerminalGoodPair
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # The original selected good pair owns its actual 33A terminal
@@ -9,6 +11,8 @@ complete component. Existing connectivity retains the whole actual pair.
 Original goodness then reaches this SAME terminal on the exact image
 support, with no native shape or nonempty-component hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

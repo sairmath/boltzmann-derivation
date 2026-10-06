@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponentMap
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponentMap
 
 /-!
 # Full-component potential across an actual Stage 4 fixed cut
@@ -10,6 +12,8 @@ The source components wholly removed and those still represented are
 disjoint budgets, so their counts can pay for the fixed tally and the
 next actual remainder together.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

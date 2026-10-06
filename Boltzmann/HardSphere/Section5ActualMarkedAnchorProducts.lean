@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualMarkedAnchorAssembly
-import Boltzmann.HardSphere.Section5ActualRetainedOrbitRow
-import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedAnchorAssembly
+public import Boltzmann.HardSphere.Section5ActualRetainedOrbitRow
+public import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
 
 /-!
 # Original anchor products through actual physical retained operators
@@ -10,6 +12,8 @@ equation-(5.60) decompositions then compare component products, with input
 L1 supplying each section's legitimate factorization. No component product
 identity or output integrability is a hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

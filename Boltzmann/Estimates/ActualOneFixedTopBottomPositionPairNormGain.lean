@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopBottomPositionPairLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopBottomPositionPairLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-top bottom-position gain uses the SAME sharp own norm
@@ -27,6 +29,8 @@ premise is supplied. Norm zero needs no division. This is the supported
 continuous compact sharp-input subclass, not an arbitrary Borel trace,
 position-pair union, unrestricted Delta or full P9.2/Section6 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

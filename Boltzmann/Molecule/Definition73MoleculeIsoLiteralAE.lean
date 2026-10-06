@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ActualLiteralAE
-import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ActualLiteralAE
+public import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralIntegral
 
 /-!
 # Complete literal input transport through the original full-real chart
@@ -14,6 +16,8 @@ measure. Real equality retains source product L1 and derives target L1 first.
 No physical-indicator correspondence, fixed-end cutting, unrestricted Delta
 or full Proposition 7.5 is asserted. See docs/OBSERVED_LITERAL_INPUT_C538.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

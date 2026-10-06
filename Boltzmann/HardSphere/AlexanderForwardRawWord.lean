@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
-import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
+public import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
 
 /-!
 # Actual finite trajectories as smooth raw forward collision words
@@ -17,6 +19,8 @@ pair-uniqueness assumption or conull restriction is needed for the actual
 representation theorem. This is a smooth covering formula, not a claim
 that arbitrary raw branches satisfy the governing rule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

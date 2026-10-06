@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompSupport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompSupport
 
 /-!
 # Section 11: the exact support of one region sweep and degree-two cleanup
@@ -10,6 +12,8 @@ The legal sweep is followed by terminating degree-two cleanup. The resulting
 state is proved to be exactly `S \ B`, not an abstract state with the desired
 counts. Elementarity is inherited along the same recorded UP cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

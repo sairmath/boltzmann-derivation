@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72SingleLayerPortKernel
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.HardSphere.Proposition72SingleLayerPortKernel
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # All original single-layer edges, including every empty edge
@@ -11,6 +13,8 @@ port kernel recovers all remaining edges through the existing construction.
 The resulting edge equivalence preserves original fixed/free/bond/empty
 forms; empty edges are never inferred from port data or discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

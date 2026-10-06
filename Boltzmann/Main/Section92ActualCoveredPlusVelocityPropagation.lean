@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusVelocityTail
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusVelocityTail
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Source-side velocity propagation for the actual covered PLUS payload
@@ -25,6 +27,8 @@ read from the same covered PLUS payload (its nonzero points satisfy the
 original regular contact condition at every original atom); no new
 premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

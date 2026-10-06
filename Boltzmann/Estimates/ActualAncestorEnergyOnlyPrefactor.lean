@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualOutgoingDescendantProduct
-import Boltzmann.Estimates.ActualAncestorGaussianProduct
-import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
-import Boltzmann.Estimates.ActualRootedProposition98
-import Boltzmann.Estimates.ProjectedClockLogLoss
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+module
+
+public import Boltzmann.Estimates.ActualOutgoingDescendantProduct
+public import Boltzmann.Estimates.ActualAncestorGaussianProduct
+public import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
+public import Boltzmann.Estimates.ActualRootedProposition98
+public import Boltzmann.Estimates.ProjectedClockLogLoss
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 
 /-!
 # Energy-only ancestor products and common paper clock prefactors
@@ -32,6 +34,8 @@ recollision losses, multilayer assembly and physical Delta remain outside
 this file; the structural count/width bounds remain explicit premises.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

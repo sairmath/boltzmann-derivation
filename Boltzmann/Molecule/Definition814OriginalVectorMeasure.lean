@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalVectorChart
-import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorChart
+public import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Simultaneous original vector-chain support and actual port phases
@@ -20,6 +22,8 @@ reader agrees almost everywhere with every original port phase. This does
 not prove the complete Proposition 8.14 operator or the literal lowest-C
 printed bottom-edge prescription.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

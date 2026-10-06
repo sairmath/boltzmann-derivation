@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentActual
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentActual
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Original-coordinate readers through the literal MAINTRUP prefix
@@ -14,6 +16,8 @@ Original port coordinates and atom layers are proved by the existing
 cut-identity maps. The resulting certificates do not assert goodness,
 factorization, or measure transport and introduce no external input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualIntermediateNativeFixedPoint
-import Boltzmann.Estimates.Prop1217ActualNativeRestKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualIntermediateNativeFixedPoint
+public import Boltzmann.Estimates.Prop1217ActualNativeRestKernel
 
 /-!
 # Zero-or-unit original conditional fibers and actual native rest bounds
@@ -15,6 +17,8 @@ not a normalization or a measure inferred from contact support alone.
 It does not freeze parameters depending on the other original terminals
 or identify the remaining spectator-volume law with the fixed tail.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

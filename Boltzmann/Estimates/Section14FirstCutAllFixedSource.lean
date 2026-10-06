@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutFixedLines
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFixedLines
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # The actual first remainder's source with ALL fixed inputs retained
@@ -17,6 +19,8 @@ uses the SAME actual regular remainder measure and keeps every signed
 clock. This is the necessary fixed-child source for the 14.28 physical
 cut word, not yet equality with the original root's whole cut image.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

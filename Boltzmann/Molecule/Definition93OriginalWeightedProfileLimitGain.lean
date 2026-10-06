@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalWeightedTwoClockProfileLimit
-import Boltzmann.Molecule.Definition93OriginalCaseOneWeightAbsorption
+module
+
+public import Boltzmann.Molecule.Definition93OriginalWeightedTwoClockProfileLimit
+public import Boltzmann.Molecule.Definition93OriginalCaseOneWeightAbsorption
 
 /-!
 # The original Case 1 weighted profile limit and its epsilon gain
@@ -18,6 +20,8 @@ epsilon^upsilon times the SAME Q at the common phase. It does not yet
 integrate over clocks or perpendicular velocities or identify the actual
 opposed C/C source, and therefore is not the full bound (9.25).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

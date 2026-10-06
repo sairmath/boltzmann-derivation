@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # The original single fixed port of an actual whole-{3} component
@@ -28,6 +30,8 @@ Unselected source components, including isolated empty edges, remain
 untouched. This is a structural premise-removal theorem, not an angular
 formula, norm estimate, physical Delta identification or whole P9.1 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

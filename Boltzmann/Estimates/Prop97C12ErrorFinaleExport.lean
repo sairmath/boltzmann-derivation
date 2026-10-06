@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97C12ReductionOneExport
+module
+
+public import Boltzmann.Estimates.Prop97C12ReductionOneExport
 
 /-!
 # Proposition 9.7 with the lower no-weak export for both families (cc)
@@ -25,6 +27,8 @@ normalized `F^err` candidates, every Output with the lower no-weak export.
 
 Nonclaims: nothing about the Section 9.2 rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Original X0 reflects every C-atom cut by Stage 5 cleanup
@@ -11,6 +13,8 @@ At a C-atom, every new fixed bottom port therefore reflects a child in the
 original lower or X0 set. The original degree and new fixed-port count then
 put each degree-two C-cut in X0. In particular X1 survives the same trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPadding
-import Boltzmann.Molecule.Section15WordComponentBounds
+module
+
+public import Boltzmann.Molecule.Section15RootPadding
+public import Boltzmann.Molecule.Section15WordComponentBounds
 
 /-!
 # Root padding of the actual original-word component
@@ -15,6 +17,8 @@ original particles when s <= N. Its clocks can be transported by the
 actual atom equivalence in Section15RootPadding. No physical indicator,
 prescribed-flow identity or earlier-layer splice is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

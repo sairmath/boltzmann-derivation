@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTripleStep
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTripleStep
 
 /-!
 # The literal lower triple Run while the upper carrier survives
@@ -8,6 +10,8 @@ followed by the actual 33 pair in the intermediate state. Its literal
 endpoint removes exactly the three selected atoms. The same original
 reference survives, with no degree two at either intermediate endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

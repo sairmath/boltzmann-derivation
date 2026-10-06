@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
+module
+
+public import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
 
 /-!
 # The copy measure on its literal actual terminal STAR coordinates
@@ -17,6 +19,8 @@ Diracs at each actual STAR's own native fixed boundary. No coverage of all
 non-owner STARs, owner induction, contact law, or global source identity
 is asserted. Root alone compiles and promotes this uncompiled scratch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

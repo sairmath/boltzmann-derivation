@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
+module
+
+public import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
 
 /-!
 # Particle counts along a Penrose creation trace
@@ -12,6 +14,8 @@ This file proves that identification and its exact cardinality consequence.
 It does not claim the analogous recollision-number equality: that statement
 also needs a carrier-exact comparison of the post-deletion C-bond graphs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

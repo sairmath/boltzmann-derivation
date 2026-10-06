@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRemainder
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Molecule.ActualNormalCNativeFactory
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
-import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRemainder
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Molecule.ActualNormalCNativeFactory
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+public import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
 
 /-!
 # Refined co-spine blocks, III: one co-spine node per block
@@ -36,6 +38,8 @@ atoms.
 
 Nonclaims: no `{33B}` node; no analytic statement in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

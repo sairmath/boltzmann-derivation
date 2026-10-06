@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
 
 /-!
 # Endpoint transport for canonical raw O-deletion
@@ -8,6 +10,8 @@ source well-formedness.  It does not construct target well-formedness.
 Maximal ov-segment preservation is derived separately from the raw surgery's
 exact incidence maps and edge quotient.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

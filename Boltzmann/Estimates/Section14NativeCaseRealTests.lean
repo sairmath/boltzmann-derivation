@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Bounded real tests for the actual Section 14 native cases
@@ -11,6 +13,8 @@ constructed ENNReal case tests are at most one, and taking toReal keeps
 their exact values, nonzero supports and native integrals. No raw-volume
 essential norm is substituted for a pointwise bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

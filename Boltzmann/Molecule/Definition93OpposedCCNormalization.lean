@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Literal serial opposed C/C normalization
@@ -15,6 +17,8 @@ or presentation is retagged. This scalar identity preserves the no-empty
 condition and the unique bond, but needs no atom-kind or bond-location
 premise. It does not construct physical fibers or a counting algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

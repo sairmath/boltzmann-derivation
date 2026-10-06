@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.InitialLinkFactor
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Exact initial-link factor semantics on the original-bounds prefix
@@ -26,6 +28,8 @@ No state-dependent bottom alignment, phase/time shift, volume argument,
 shortened layer convention, prescribed flow or physical indicator is
 asserted. The configuration here is the same on both sides.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

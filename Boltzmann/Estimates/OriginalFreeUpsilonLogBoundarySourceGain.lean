@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalFreeUpsilonBoundarySourceGain
-import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.OriginalFreeUpsilonBoundarySourceGain
+public import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
 
 /-!
 # Original whole-source logarithmic gain for every printed exponent
@@ -19,6 +21,8 @@ The existing scalar logarithmic theorem already accepts arbitrary upsilon.
 This is a native boundary-pairing estimate, not an every-fixed physical
 trace, arbitrary-measurable-input profile limit or full P9.3/Section6 result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

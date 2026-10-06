@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # The actual `{4}` count in one Proposition 12.10 run
@@ -12,6 +14,8 @@ support a later `{4}` step.  This argument uses the given indexed UP run and
 works for both C- and O-atoms.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

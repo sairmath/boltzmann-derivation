@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAncestorProjectedClockBound
-import Boltzmann.Molecule.ActualProjectedClockDomain
+module
+
+public import Boltzmann.Molecule.ActualAncestorProjectedClockBound
+public import Boltzmann.Molecule.ActualProjectedClockDomain
 
 /-!
 # Original one-layer upside-down clock bounds
@@ -14,6 +16,8 @@ in both directions of the projection identity. This is the rooted
 upside-down single-layer case, not general forest or layer assembly.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

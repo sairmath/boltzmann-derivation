@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
 
 /-!
 # The actual first backward history in native ordered-pair coordinates
@@ -15,6 +17,8 @@ contact support, positive radius/dimension, local mass-one assumption, or
 new reversal theorem is introduced. The deterministic count-zero Dirac is
 evaluated literally; the actual reverse contact mass is never normalized.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ODeletionExactLayerReaders
-import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.CollisionEventClusterRank
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerReaders
+public import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.CollisionEventClusterRank
 
 /-!
 # An actual off-layer O-deletion preserves the original whole-layer rho
@@ -19,6 +21,8 @@ forest, all-C, target source-family, or rank certificate is assumed.
 This is a one-step off-layer result, not the full multi-layer budget,
 thin-layer construction, or Proposition 12.9(8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

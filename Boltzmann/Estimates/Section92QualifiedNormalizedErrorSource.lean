@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92NormalizedErrorQualification
-import Boltzmann.Estimates.Section92NormalizedRegularReadback
-import Boltzmann.Estimates.Section92OriginalPlusNormalization
-import Boltzmann.Estimates.Section92OriginalPlusNoTwo
-import Boltzmann.Estimates.Prop97NormalizedErrorInterface
+module
+
+public import Boltzmann.Estimates.Section92NormalizedErrorQualification
+public import Boltzmann.Estimates.Section92NormalizedRegularReadback
+public import Boltzmann.Estimates.Section92OriginalPlusNormalization
+public import Boltzmann.Estimates.Section92OriginalPlusNoTwo
+public import Boltzmann.Estimates.Prop97NormalizedErrorInterface
 
 /-!
 # The original error PLUS magnitude enters its actual normalized candidates
@@ -21,6 +23,8 @@ is not identified with the magnitude PLUS Q used here. Truncation-error
 membership is retained separately and is not cast into bounded Ferr.
 No operation-word producer, (9.51) estimate, or integral rate is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

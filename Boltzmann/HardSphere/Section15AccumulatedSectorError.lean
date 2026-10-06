@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15LayeredSectorDensity
+module
+
+public import Boltzmann.HardSphere.Section15LayeredSectorDensity
 
 /-!
 # The actual finite accumulated sector error and its bad-mass bound
@@ -20,6 +22,8 @@ identifying it with a difference at the final time needs separate AE
 operator algebra/semigroup work and is not asserted here. Grand-canonical
 tails, correlation normalization and equation (3.20) remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

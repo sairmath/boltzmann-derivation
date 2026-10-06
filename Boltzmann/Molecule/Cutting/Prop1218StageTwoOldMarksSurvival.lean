@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentBudget
 
 /-!
 # Old marked atoms through the original single-component suffix
@@ -16,6 +18,8 @@ the closure together with the boundary atoms selected by the original
 post-cut mark filter. All degrees use the actual whole states, including
 segments through O atoms. No prefix, run or contact data is reselected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

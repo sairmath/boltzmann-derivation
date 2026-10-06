@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Actual residual application with every Reduction 1 condition on one tally
@@ -16,6 +18,8 @@ Proposition 12.18 conclusion or of the Option 1 prefix properties. Those
 premises and the original constant comparisons remain explicit. No
 universal Proposition 12.18 obligation or chapter-closure claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

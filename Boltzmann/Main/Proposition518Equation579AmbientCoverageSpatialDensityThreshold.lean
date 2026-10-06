@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
 
 /-!
 # All-dimensional spatial-density threshold for ambient equation-(5.79) coverage
@@ -37,6 +39,8 @@ tensor-representation, or pointwise-to-correlation bridge.  It therefore
 proves neither Proposition 5.18 nor the zero-time correlation estimate or
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

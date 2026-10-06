@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

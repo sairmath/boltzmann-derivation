@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+module
+
+public import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
 
 /-!
 # Two original weighted marked steps with genuine joint integrability
@@ -10,6 +12,8 @@ joint nonroot representation, without any section-integrability oracle.
 This does not identify an already unweighted geometric source recursion
 with the weighted recursion.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualRootClockVolume
-import Boltzmann.Molecule.ActualClockOrientationReversal
+module
+
+public import Boltzmann.Molecule.ActualRootClockVolume
+public import Boltzmann.Molecule.ActualClockOrientationReversal
 
 /-!
 # Exact clock volume for original ancestor domains
@@ -23,6 +25,8 @@ does not assert a forest decomposition, projected-volume estimate, source
 identity, physical Delta limit or complete Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

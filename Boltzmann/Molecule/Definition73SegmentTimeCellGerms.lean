@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCellGerms
-import Boltzmann.Molecule.Definition73OvSegmentTimeCells
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCellGerms
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCells
 
 /-!
 # Original side-incidence germs inside segment time cells
@@ -23,6 +25,8 @@ particle participation, contact, C-only condition, time injectivity,
 maximality, event correspondence or associated reduction is assumed or
 proved by these temporal statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

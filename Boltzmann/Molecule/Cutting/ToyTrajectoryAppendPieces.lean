@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppend
-import Boltzmann.Molecule.TrajectoryPieceEmbedding
-import Mathlib.Data.Fin.Embedding
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppend
+public import Boltzmann.Molecule.TrajectoryPieceEmbedding
+public import Mathlib.Data.Fin.Embedding
 
 /-!
 # Original global maximal pieces of an appended trajectory
@@ -14,6 +16,8 @@ sum equivalence without any cardinality argument.
 
 No collision, admissibility, non-overlap or translation premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

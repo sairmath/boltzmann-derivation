@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
-import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # Exact successor recursion on the corrected actual source carrier
@@ -10,6 +12,8 @@ keeps the same zero-layer forest, full prior and all original PAPER factors.
 The literal head/tail bijection then flattens the finite successor row with
 coefficient one. The actual next coherent cumulant is the existing one.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
-import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # The actual inner component chronology and its final UP
@@ -13,6 +15,8 @@ original UP on the same last upper-only molecule. The changing one-bond
 decisions and their Four sum are recorded; equality of that free-decision
 count to unchanged original G remains a separate transport obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

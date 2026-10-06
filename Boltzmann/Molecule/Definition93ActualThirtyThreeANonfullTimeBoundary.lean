@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeDomainBoundary
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeDomainBoundary
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Original time-boundary nullity in the actual nonfull joint coordinates
@@ -18,6 +20,8 @@ law or profile-convergence premise is added. This result concerns the
 original regular joint source and does not identify physical Delta or an
 arbitrary prescribed fixed-parameter fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

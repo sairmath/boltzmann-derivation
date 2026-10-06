@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
 
 /-!
 # The actual free output retains the original after-fixing shape
@@ -7,6 +9,8 @@ This is the erased-state clause of Definition12.4, on the literal atom and
 port decoders of the same actual free cut. Fixed ports, sides and O-serial
 pairs all retain their original identities. No target shape is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

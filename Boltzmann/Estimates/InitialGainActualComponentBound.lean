@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.InitialGainComponentAllocation
-import Boltzmann.Estimates.ActualEmptyComponentOwnNormBound
-import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
-import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
+module
+
+public import Boltzmann.Molecule.Cutting.InitialGainComponentAllocation
+public import Boltzmann.Estimates.ActualEmptyComponentOwnNormBound
+public import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
+public import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
 
 /-!
 # The selected initial-gain factors on the existing actual component sources
@@ -13,6 +15,8 @@ physical carriers, fixed parameters, time/phase support and normalization
 remain unchanged. In particular the Four inverse epsilon cost is retained.
 No integral estimate or source integrability is added as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

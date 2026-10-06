@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutElementary
 
 /-!
 # Complete output types for the Section 15 growth and initial phases
@@ -10,6 +12,8 @@ incidence maps, including all cuts after the activation partner was removed.
 Fullness remains an explicit working-carrier hypothesis. Elementary shape
 is not identified with physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

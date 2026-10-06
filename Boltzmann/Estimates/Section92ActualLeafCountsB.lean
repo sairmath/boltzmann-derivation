@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualCoveredWordVelocityTailB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTerminalCount
+module
+
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualCoveredWordVelocityTailB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTerminalCount
 
 /-!
 # The counting hypotheses of the per-leaf (9.81) bound
@@ -68,6 +70,8 @@ is exactly the per-leaf hypothesis `linesBound` of `sector_constant_le_nineEight
 No estimate, transfer or measure statement; the (9.54) counts and the transfers of the per-leaf
 bound are untouched. The two extended counts are proved at `normalThreeSelectCore` only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

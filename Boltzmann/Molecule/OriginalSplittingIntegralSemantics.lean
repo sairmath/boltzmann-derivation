@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Splitting
-import Boltzmann.Molecule.OriginalPaperBoxBorelSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Splitting
+public import Boltzmann.Molecule.OriginalPaperBoxBorelSplitting
 
 /-!
 # Actual integral semantics for the existing Definition8.9 classifier
@@ -14,6 +16,8 @@ The original epsilon factor, fixed labels, signed clocks and source remain.
 No new partition record, algorithmic cell invariant, native cut or
 every-fixed physical source identity is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

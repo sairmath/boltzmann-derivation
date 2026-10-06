@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # The actual retained correlation step on original root measure
@@ -16,6 +18,8 @@ No operator decomposition, output integrability, or integrated recurrence is
 assumed. The individual marked integrals remain ready for the actual
 equation-(5.60) component product and the subsequent class reassembly.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

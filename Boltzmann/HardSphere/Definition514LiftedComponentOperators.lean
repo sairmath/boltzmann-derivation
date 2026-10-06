@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
 
 /-!
 # Carrier-exact lifted component operators for Definition 5.14
@@ -16,6 +18,8 @@ This defines the correctly typed right-hand carrier for a future proof of
 flow or Penrose operator, assert flow/reduction locality, or prove (5.58),
 (5.59), (5.61), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

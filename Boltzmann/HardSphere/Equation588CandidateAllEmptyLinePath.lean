@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Equation (5.88): candidate all-empty line path
@@ -23,6 +25,8 @@ mixed/nonempty traversal branch, combine the branches into
 the exact singleton fiber, define layers, links, a molecule or representative,
 or establish equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

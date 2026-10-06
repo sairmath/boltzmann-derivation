@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Definition511Average
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511Average
 
 /-!
 # Pointwise Remark 5.13 averages on Definition 5.11 classes
@@ -14,6 +16,8 @@ This is only a pointwise lifting of the already verified scalar average.  It
 does not assert the concrete covariance required by equation (5.32), and it
 does not define the outer sum or integral in equation (5.34).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

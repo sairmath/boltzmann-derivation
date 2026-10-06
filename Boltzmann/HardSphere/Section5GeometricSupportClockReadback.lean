@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricSupportAssembly
-import Boltzmann.Molecule.Definition73PhysicalInitialLabeledUniqueness
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSupportAssembly
+public import Boltzmann.Molecule.Definition73PhysicalInitialLabeledUniqueness
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # Original clock readback on simultaneous geometric source and whole supports
@@ -11,6 +13,8 @@ Original physical-initial uniqueness identifies the complete absolute
 state, and hence every original source atom clock. This is a comparison
 on simultaneous supports; no missing support direction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

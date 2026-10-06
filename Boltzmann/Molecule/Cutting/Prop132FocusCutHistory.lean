@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop132FocusFixedTop
-import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
-import Boltzmann.Molecule.Cutting.Prop132PairRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132FocusFixedTop
+public import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
+public import Boltzmann.Molecule.Cutting.Prop132PairRetention
 
 /-!
 # Actual focus-cut history and the crossing atom's degree
@@ -11,6 +13,8 @@ whole state retains that history. The source forest bounds C fixed top
 ports, while the ordinary O serial-port law rules out degree two on an
 intact crossing. A later highest crossing atom therefore has degree three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514LiteralEquation78InputFactorization
-import Boltzmann.HardSphere.Definition514FullRegularAssociatedLIntegralProduct
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Definition514LiteralEquation78InputFactorization
+public import Boltzmann.HardSphere.Definition514FullRegularAssociatedLIntegralProduct
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # A regular-only lower-integral bound for the actual literal input
@@ -30,6 +32,8 @@ The printed MINUS sign is unchanged. This is a REGULAR-only measure bound,
 not an unrestricted Delta identification, a physical prescription-indicator
 factorization or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

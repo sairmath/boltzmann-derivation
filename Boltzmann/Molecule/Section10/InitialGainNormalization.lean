@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.InitialGainWeight
-import Boltzmann.Molecule.Section10.Proposition101Molecule
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Molecule.InitialGainWeight
+public import Boltzmann.Molecule.Section10.Proposition101Molecule
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Propositions 10.1 and 10.4(8) with the original singleton gains
@@ -14,6 +16,8 @@ candidate both majorizes the complete factor and supplies clause (8).
 The old finite-size smallness and actual bottom forest assumptions are
 retained. No new source estimate or terminal count is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

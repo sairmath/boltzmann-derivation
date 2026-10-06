@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
-import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
 
 /-!
 # One original cTwo threshold pays both parts of Proposition 13.3
@@ -8,6 +10,8 @@ The sufficient dimension-dependent cTwo size already used by Part 2
 implies Part 1's cThree size after the printed cThree = cTwo^100.
 Thus combining the two source cases requires no extra constant choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

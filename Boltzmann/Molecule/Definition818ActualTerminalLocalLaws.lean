@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818ActualComponentLeafKernel
 
 /-!
 # Actual independently normalized local laws at every terminal component
@@ -22,6 +24,8 @@ local laws. This file does not redefine that reader, assemble a global
 independent product, assert a whole-source identity, or identify ordinary
 profile measures with singular Delta or physical-Q limits.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

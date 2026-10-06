@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseShapes
 
 /-!
 # Exact {33A}/{4} counts for one later ordered growth phase
@@ -9,6 +11,8 @@ removes it permanently. The actual complete replay therefore emits exactly
 one {33A} and no {4} for this phase. This is a local full-working-carrier
 result, not the full source sequence, its X cleanup, or physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

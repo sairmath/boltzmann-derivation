@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
+module
+
+public import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
 
 /-!
 # Actual zero-attachment components supply their DOWN marks
@@ -10,6 +12,8 @@ thin component and preserves its original upper-or-Y bond, a contradiction.
 Actual terminal degrees and the lower endpoint guard then supply a degree-three
 atom. No Opt1Geometry or assumed output component nonfullness is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualFullSourceLeadingClassEquivalence
-import Boltzmann.Estimates.Section14OriginalLayerLeadingRegularSum
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceLeadingClassEquivalence
+public import Boltzmann.Estimates.Section14OriginalLayerLeadingRegularSum
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # The original positive leading paper slice
@@ -17,6 +19,8 @@ non-descendant cancellation and real cutoff identify its regular part
 with the original finite tree approximation. Native weights and their
 explicit residuals are not made constant by this paper-only identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

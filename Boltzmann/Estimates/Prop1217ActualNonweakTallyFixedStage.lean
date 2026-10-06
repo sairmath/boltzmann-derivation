@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.ActualCutClassReflection
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.ActualCutClassReflection
 
 /-!
 # The actual historical fixed stage of one original tally
@@ -21,6 +23,8 @@ exterior free output. This construction does not identify the whole
 historical stage with a single direct false cut. The later B comparison
 must restrict both outputs to their genuine atom-bearing components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

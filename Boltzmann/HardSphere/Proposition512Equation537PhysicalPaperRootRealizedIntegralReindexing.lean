@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # Support-only fixed-tail integration for equation (5.37)
@@ -14,6 +16,8 @@ source value through its proved equality with the realized series.  It does
 not reuse the older broad integral boundary and imposes no analytic
 obligation on unsupported retained classes.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
 
 /-!
 # Local reduction of the supported regular placement bridge
@@ -27,6 +29,8 @@ derive integral commutation for an arbitrary algebraic linear map.  It also
 uses no finite-cardinality equivalence, orbit constancy, or aggregate
 cancellation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

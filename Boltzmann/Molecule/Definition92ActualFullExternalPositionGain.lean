@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition92ActualFullPositionInnerAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullPositionInnerAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Original full-source external-position gain at any canonical slot
@@ -26,6 +28,8 @@ source L1 before the signed estimate. This is a finite original-source
 bound, not a logarithmic consumer, weighted or essential-supremum result,
 unrestricted Delta, or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

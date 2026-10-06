@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocess
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocess
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
 
 /-!
 # Actual componentwise SELECT2/free-cut/UP for MAINTRDN
@@ -12,6 +14,8 @@ existing component trace. This is equality of the very same fixed cut,
 not equality of independently chosen SELECT2 outputs. All UP residuals
 are retained. Extra marks are not identified here with physical Y1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

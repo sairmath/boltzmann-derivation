@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIComplete
-import Boltzmann.Molecule.Cutting.ToyCutModelIWeighted
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIComplete
+public import Boltzmann.Molecule.Cutting.ToyCutModelIWeighted
 
 /-!
 # A complete actual ModelI execution weighted at the original source rho
@@ -13,6 +15,8 @@ final state, and actual readers. The sufficient threshold is explicit.
 No new source identification, executor, or Proposition 11.24 assertion is
 introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
 
 /-!
 # Physical presentation transport of the actual Definition 5.3 body event
@@ -9,6 +11,8 @@ reused. Only the body's genuine reduction and particle-line reader are
 transported. The separate stronger Footnote-7 clause is neither assumed
 nor inferred. This supplies event descent for the physical partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

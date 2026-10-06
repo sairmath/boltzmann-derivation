@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ContactTubeRealPowerGain
-import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
+module
+
+public import Boltzmann.HardSphere.ContactTubeRealPowerGain
+public import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
 
 /-!
 # Actual C contact-set epsilon gain in the large-axis branch
@@ -16,6 +18,8 @@ ordering, fixed velocity bound, physical source factorization, flux bound,
 essential-supremum or unrestricted Delta conclusion is assumed or claimed.
 This is the large-axis volume branch, not all of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

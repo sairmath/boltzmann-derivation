@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionSiteComponentRestriction
-import Boltzmann.Molecule.ODeletionOutsideComponentRestrictionIso
+module
+
+public import Boltzmann.Molecule.ODeletionSiteComponentRestriction
+public import Boltzmann.Molecule.ODeletionOutsideComponentRestrictionIso
 
 /-!
 # Actual carriers for a deletion inside a selected component union
@@ -14,6 +16,8 @@ equivalence; it is not a cardinality bijection or a separately chosen surgery.
 This module constructs carriers and literal readers only. The complete
 local O-deletion certificate is assembled separately from these maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

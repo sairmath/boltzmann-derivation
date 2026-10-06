@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Section 14: line components of the scheduled backward prefixes of a tree
@@ -26,6 +28,8 @@ those joins: the class of the second owner is merged into that of the first.
 Only finite combinatorics of the actual schedule and presentations is
 proved here; no measure, kernel or estimate appears.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

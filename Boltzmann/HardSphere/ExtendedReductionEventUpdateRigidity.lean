@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedReductionCollisionPairRigidity
-import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
-import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
-import Boltzmann.Molecule.ActualCollisionOrientationInvariance
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionCollisionPairRigidity
+public import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
+public import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
+public import Boltzmann.Molecule.ActualCollisionOrientationInvariance
 
 /-!
 # Exact local determinism at an actual E-frontier event
@@ -21,6 +23,8 @@ All complementary lines remain literal. This is one-event determinism,
 not uniqueness of arbitrary trajectories, a governed-word converse, or a
 measurable/disjoint selected-flow partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

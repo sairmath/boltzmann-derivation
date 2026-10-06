@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Literal query and collision readers for whole residual contacts
@@ -11,6 +13,8 @@ positive partial piece time, including grid ties. Equal CLOSED physical
 histories transfer collisions only strictly before their common horizon;
 no terminal outgoing germ is inferred from an incoming endpoint value.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

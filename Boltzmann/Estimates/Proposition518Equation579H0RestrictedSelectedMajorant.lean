@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient
 
 /-!
 # Selected-edge majorant for the `H0`-filtered equation-(5.79) sum
@@ -44,6 +46,8 @@ Proposition 5.18, the zero-time correlation bound, or Theorem 1.  It assumes
 no equation-(3.16) bridge, ambient measurability, integrability, or
 sum-integral interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

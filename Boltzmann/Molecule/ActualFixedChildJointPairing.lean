@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildJointSource
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualFixedChildJointSource
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Actual fixed-child ordered joint pairing
@@ -11,6 +13,8 @@ Original joint L1 supplies the needed Fubini hypotheses and finite ordered
 absolute pairing. The following profile consumer proves that L1 premise
 from the original molecule, rather than asking for it as physical input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

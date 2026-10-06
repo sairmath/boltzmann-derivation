@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPaddingTimeWord
-import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingTimeWord
+public import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
 
 /-!
 # Actual local-history clocks for the padded exceptional component
@@ -16,6 +18,8 @@ claim; the separate after-event construction supplies it when required.
 This proves clocks and lifespans, not the associated reduction indicator
 or the earlier regular-layer/exceptional-terminal splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,13 +1,15 @@
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.Main.BlueprintActualZeroTimeForestSource
-import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
-import Boltzmann.HardSphere.Equation571InitialGainLinkForest
-import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
-import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.Main.BlueprintActualZeroTimeForestSource
+public import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
+public import Boltzmann.HardSphere.Equation571InitialGainLinkForest
+public import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+public import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # The actual initial-series rate needed by I4
@@ -19,6 +21,8 @@ The finite expansion below integrates close factors with the existing
 ranked-forest theorem. No pointwise flow matching or Chapter 5 estimate is
 introduced as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

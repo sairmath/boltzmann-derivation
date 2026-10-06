@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.Definition73ODeletionTimeCells
-import Boltzmann.Molecule.LineTraversalAtomOrder
-import Boltzmann.Molecule.LineTraversalEndFibers
-import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
-import Boltzmann.Molecule.ExactDefinition320TError
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.Definition73ODeletionTimeCells
+public import Boltzmann.Molecule.LineTraversalAtomOrder
+public import Boltzmann.Molecule.LineTraversalEndFibers
+public import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
+public import Boltzmann.Molecule.ExactDefinition320TError
 
 /-!
 # Forward raw O insertion at an actual common edge contact
@@ -23,6 +25,8 @@ condition sufficient for finite no-return. This file does not identify
 these factory hypotheses with the actual BODY/AL-prime event and does not
 assert equation (5.85).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

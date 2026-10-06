@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactLayerCarrierBounds
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactLayerCarrierBounds
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Finite fixed-root fibers of a bounded corrected `F^err` subcarrier
@@ -36,6 +38,8 @@ No cardinality estimate, no equation (3.17)-(3.20), no integral realization,
 and no Proposition 3.25 statement follows.  The truncation-error and `T^err`
 families are not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

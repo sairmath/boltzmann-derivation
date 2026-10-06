@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalGap
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalGap
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Genuine right affine germs from local original laws
@@ -22,6 +24,8 @@ an input. All clocks and intervals remain real, including negative times.
 This is a right-germ theorem, not yet full local uniqueness or a global
 extension theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

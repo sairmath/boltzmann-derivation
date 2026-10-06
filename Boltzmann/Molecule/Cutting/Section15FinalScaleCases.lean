@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
 
 /-!
 # Numerical recurrence and threshold implications in Proposition 15.1
@@ -8,6 +10,8 @@ These scalar implications do not provide a growth chain, collision history,
 or actual cutting counts. Their rank/size/collision inequalities must be
 proved independently on the original carriers before any application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Definition 7.3: actual regular states are exact Dirac fixed points
@@ -23,6 +25,8 @@ diameters, natural dimensions, original C/O kinds, and literal shared-edge
 coordinates remain unchanged. No chronology, physical realization, global
 Delta, fixed-end disintegration, or Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

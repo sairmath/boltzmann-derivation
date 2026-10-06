@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97LargeRootWord
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97LargeRootWord
 
 /-!
 # Proposition 12.3: the large-root producer on qualified actual sources
@@ -44,6 +46,8 @@ error family's admissible factor), the PLUS magnitude, `τ` and the caps are
 not used by this combinatorial producer; no integral, rate or small-root case
 is asserted, and this is not Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

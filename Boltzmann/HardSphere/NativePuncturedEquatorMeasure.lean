@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.NativeAnnularEquatorIdentity
-import Boltzmann.HardSphere.NativeZeroOffsetLeftMeasure
-import Boltzmann.HardSphere.PuncturedCompactAnnularExtension
-import Boltzmann.HardSphere.NativeZeroOffsetRightMeasure
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
+module
+
+public import Boltzmann.HardSphere.NativeAnnularEquatorIdentity
+public import Boltzmann.HardSphere.NativeZeroOffsetLeftMeasure
+public import Boltzmann.HardSphere.PuncturedCompactAnnularExtension
+public import Boltzmann.HardSphere.NativeZeroOffsetRightMeasure
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
 
 /-!
 # Equality of the actual native incidence measures on nonzero velocities
@@ -31,6 +33,8 @@ The zero-velocity fibers are not removed here: equality on the full paired
 space requires their separate proved nullity laws. Native measures,
 including the dimension-two perpendicular sphere, remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

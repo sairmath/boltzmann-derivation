@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeCounts
 
 /-!
 # A local selective candidate at its exact native component position
@@ -11,6 +13,8 @@ The candidate's genuine port rules out a component-empty output. The
 qualified inventory is an explicit structural input; its construction
 and the concrete algorithm's candidate witnesses are separate theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

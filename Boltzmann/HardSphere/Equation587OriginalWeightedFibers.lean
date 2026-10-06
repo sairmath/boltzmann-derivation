@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveCanonicalWeight
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveCanonicalWeight
 
 /-!
 # Exact finite weighted fibers of the original recursive gluing map
@@ -9,6 +11,8 @@ finite-choice conull set transports all these fibers to canonical-cut
 weights. No surjectivity onto the target carrier, singleton fiber, or unit
 weighted contribution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

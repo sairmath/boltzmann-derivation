@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixInitialLinks
-import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixInitialLinks
+public import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
 
 /-!
 # The complete actual all-line prefix on the FULL ORIGINAL layer bounds
@@ -26,6 +28,8 @@ of Definitions 3.15--3.17 and Footnote 6, pages 29--30. It supplies no
 new terminal band, local renumbering, prefix associated reduction,
 governing oracle or prescribed-dynamics/physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

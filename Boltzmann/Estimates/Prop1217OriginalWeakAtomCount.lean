@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
-import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
+public import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Count original physical weak atoms in their actual singleton tally
@@ -11,6 +13,8 @@ velocity witnesses make every chosen step good. Thus the original weak
 atom count is paid by the same tally's original-D good count, without a
 bounded-fibre or goodness-witness record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PairFactorization
+module
+
+public import Boltzmann.Estimates.PairFactorization
 
 /-!
 # Comparing two tensor products in `L^1`
@@ -29,6 +31,8 @@ the exponent would be `s-1` in the natural numbers, which truncates at `s = 0`
 and makes the induction step false to state; the `s+1` form carries the same
 content without the truncation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

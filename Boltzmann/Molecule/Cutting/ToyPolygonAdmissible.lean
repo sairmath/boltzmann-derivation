@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbedEvents
-import Boltzmann.Molecule.Cutting.ToySortedCollision
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbedEvents
+public import Boltzmann.Molecule.Cutting.ToySortedCollision
 
 /-!
 # Admissibility of the actual perturbed polygon sorted trajectory
@@ -14,6 +16,8 @@ The conclusion is the original localized admissibility predicate on the
 closed two-layer time window. It does not identify an associated molecule,
 assert a kernel value or support mass, or claim any input-density property.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

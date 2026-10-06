@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingFreeContinuation
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingFreeContinuation
 
 /-!
 # Exact pointwise free-flight equation for the incoming continuation
@@ -7,6 +9,8 @@ The germ transport includes the within-`Ici 0` derivative at time zero.
 The free tail is differentiated as the literal Euclidean shear; its
 derivative is not inferred merely from absence of velocity discontinuities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

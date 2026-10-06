@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
-import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 
 /-!
 # The actual first Option 2 output and its literal partition
@@ -12,6 +14,8 @@ literal preimage of the original upper layer and whole middle band.
 Actual parent paths and original thin order prove the one-way interface.
 The original lower forest is transported by actual bond embeddings.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

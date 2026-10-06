@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814OriginalVectorMeasure
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorMeasure
 
 /-!
 # One original vector chain per union-affected maximal class
@@ -23,6 +25,8 @@ This is the original union-class chain measure only. Its remaining
 union-class/untouched-star coordinate chart, actual nested-cut source
 comparison, radial factors and Proposition 8.18 are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

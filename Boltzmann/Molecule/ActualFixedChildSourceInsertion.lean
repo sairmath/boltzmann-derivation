@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildRetainedFamily
-import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
+module
+
+public import Boltzmann.Molecule.ActualFixedChildRetainedFamily
+public import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
 
 /-!
 # Actual fixed-child family inside the WHOLE original union source
@@ -16,6 +18,8 @@ keeps one arbitrary correlated observable and the SAME original fixed tuple.
 It does not yet split the child into its own two output kernels or claim
 the complete Proposition 8.18 operation induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

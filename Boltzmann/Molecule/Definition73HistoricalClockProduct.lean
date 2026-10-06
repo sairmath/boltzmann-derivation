@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FiniteClockPiKernel
-import Boltzmann.Molecule.Definition73SelectedClockPrefix
+module
+
+public import Boltzmann.Molecule.Definition73FiniteClockPiKernel
+public import Boltzmann.Molecule.Definition73SelectedClockPrefix
 
 /-!
 # Original historical incoming pairs parameterize the selected clock block
@@ -22,6 +24,8 @@ No original/reduced source identity, selected-atom kind assertion, physical
 acceptance, history independence or Markov normalization is assumed or proved.
 All real radii, all dimensions and empty selected carriers are allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
 
 /-!
 # Bounded factorized wiring for equations (5.10) and (5.29)
@@ -26,6 +28,8 @@ all-O deletion family, the all-O normal-form criterion, docking data, bounded
 permuted coherence, associated transports, or a general `AL'(F)` family is
 asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

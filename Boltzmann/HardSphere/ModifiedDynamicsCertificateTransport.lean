@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Coordinate transport of an actual modified-dynamics certificate
@@ -15,6 +17,8 @@ certificate with a separately selected target additionally requires the
 existing `ModifiedDynamicsWellDefinedAt` at that exact target gate and input.
 No flow existence, almost-everywhere upgrade, or associated integral is claimed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

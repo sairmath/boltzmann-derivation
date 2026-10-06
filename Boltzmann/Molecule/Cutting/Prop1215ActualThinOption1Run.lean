@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
 
 /-!
 # One actual thin band executes the inner prefix and strong UD cleanup
@@ -10,6 +12,8 @@ prefix. Retain all four chronological blocks, original source charges and
 cleanup survivor laws. The resulting run preserves all Y and its freedom;
 its remaining UD source is ready for the original-D tail and source counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

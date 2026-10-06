@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
-import Boltzmann.Molecule.Cutting.Prop123Links
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
+public import Boltzmann.Molecule.Cutting.Prop123Links
 
 /-!
 # The original link factor read at the variables of cut ports
@@ -11,6 +13,8 @@ history, and agrees exactly with the original bottom-end link relation.
 Regular contact constraints identify both endpoint phases and the exact
 printed distance-factor relation, without a near-distance assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
-import Boltzmann.Molecule.Definition73IntermediateRegularSource
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
+public import Boltzmann.Molecule.Definition73IntermediateRegularSource
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # Genuine original and terminal contact in every intermediate native fiber
@@ -16,6 +18,8 @@ an ordinary-volume AE identity. Its future mass remains unnormalized.
 It prepares the native Three rest integral; general mixed-fixed source
 factorization and physical acceptance remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

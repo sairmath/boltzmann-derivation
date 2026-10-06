@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
 
 /-!
 # Extracting paired and initial growth records
@@ -8,6 +10,8 @@ exactly the previously constructed phase list with actions decoded to
 their original atom sets. Liveness and unsplitness follow from that
 phase's graph construction, rather than from an assumed output trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

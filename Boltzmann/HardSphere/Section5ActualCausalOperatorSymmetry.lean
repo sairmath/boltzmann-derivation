@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.HardSphere.Section4ActualAEIteration
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.HardSphere.Section4ActualAEIteration
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Actual truncated operators preserve AE permutation symmetry
@@ -12,6 +14,8 @@ causal trajectory gives covariance on initial volume. Genuine forward null
 images upgrade this to the complete raw output operator, including every
 exceptional predecessor. Iteration then preserves AE input symmetry.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

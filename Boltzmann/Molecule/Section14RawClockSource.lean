@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14BackwardClockSource
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Section14BackwardClockSource
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # The original all-edge backward source under the Section 14 clock change
@@ -10,6 +12,8 @@ recorded phase and clock. The proved backward-history identity therefore
 transports the existing complete raw-state source at every top tuple. This
 is the source input for the fixed-root layer normalization in (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

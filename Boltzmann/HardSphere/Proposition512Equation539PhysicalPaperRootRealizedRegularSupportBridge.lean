@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
 
 /-!
 # Support-aware paper-root regular bridge to equation (5.39)
@@ -21,6 +23,8 @@ the flattened Remark-5.13 orbit.  In particular, no orbit constancy,
 unrealized-placement coverage, full-flow identification, or equation-(5.6)
 bridge is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

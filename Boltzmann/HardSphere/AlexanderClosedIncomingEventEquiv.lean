@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Data.Set.Finite.Lemmas
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Data.Set.Finite.Lemmas
 
 /-!
 # A closed collision window as a strictly incoming later window
@@ -18,6 +20,8 @@ finiteness in the existence theorems, not added to a physical certificate.
 No new trajectory or reduction is constructed, and no collision or cluster
 bound is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

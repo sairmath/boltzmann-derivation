@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Original-direction goodness for actual DOWN outputs
@@ -17,6 +19,8 @@ one common original support. Empty control steps emit no molecule. The
 saved fixed remainder and its literal composed reader are propagated at
 each step; no goodness predicate is transported through direction reversal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

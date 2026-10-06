@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
-import Boltzmann.Molecule.Cutting.Prop132FourBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
+public import Boltzmann.Molecule.Cutting.Prop132FourBudget
 
 /-!
 # One original 2CONNUP phase followed by whole-state cleanup
@@ -9,6 +11,8 @@ The cleanup is replayed with its literal singleton list. The output is
 canonical, strictly smaller, and the same Run's Four count is paid by the
 actual decrease of the upper full-component count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

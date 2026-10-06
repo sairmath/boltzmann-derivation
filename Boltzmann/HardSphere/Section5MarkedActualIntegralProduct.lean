@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # The actual marked nonroot integral product
@@ -15,6 +17,8 @@ This is the actual regular summand needed before the equation-(5.61) class
 reassembly. It requires neither a pointwise operator certificate at every
 root nor integrability on a prescribed exceptional root slice.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIGoodness
-import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
-import Boltzmann.Molecule.Cutting.ToyCutGoodShapeCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
+public import Boltzmann.Molecule.Cutting.ToyCutGoodShapeCount
 
 /-!
 # The literal weighted gain of the same actual Model I run
@@ -12,6 +14,8 @@ A separate explicit large-rho condition gives a positive linear coefficient.
 Both actual counts use the supplied run and its literal original-source readers;
 no new execution or identification of rho with Definition 7.1 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

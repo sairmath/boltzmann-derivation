@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
-import Boltzmann.Molecule.Cutting.Remark106
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
+public import Boltzmann.Molecule.Cutting.Remark106
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Exact fixed-end charge at the boundary of a lower cut
@@ -12,6 +14,8 @@ for the affected maximal ov-segments, including their intermediate
 O-atoms. No assumption that a boundary atom originally had degree four
 is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

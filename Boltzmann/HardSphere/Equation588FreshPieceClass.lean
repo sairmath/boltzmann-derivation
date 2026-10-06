@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
-import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
+module
+
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+public import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
 
 /-!
 # Coherent freshening preserves each actual source quotient class
@@ -14,6 +16,8 @@ actual arbitrary-root Definition-5.11 classes. The required-label kernel
 remains explicit. This is not invariance of arbitrary previous-interface
 labels on a coarse source class or equality of merged candidate classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

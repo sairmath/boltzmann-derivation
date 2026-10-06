@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Actual terminal append readback at all original coordinates
@@ -12,6 +14,8 @@ bottom, including empty-line spectators, remains the preceding bottom.
 These are pointwise coordinate identities for arbitrary histories, not
 contact-support assertions or assumptions about a cut-source measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

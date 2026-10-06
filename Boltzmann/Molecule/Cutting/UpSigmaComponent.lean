@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Boltzmann.Molecule.Cutting.Prop122Four
 
 /-!
 # Equation (12.1) and Proposition 12.2(2)–(3) on one component of a
@@ -22,6 +24,8 @@ Combined with the degree-2 exclusion argument of Proposition 12.2(3) and the
 `{4}` count of Proposition 12.2(2), both run inside the component, a cyclic
 component yields a `{33A}` piece cut inside it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

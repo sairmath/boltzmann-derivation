@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
+module
+
+public import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
 
 /-!
 # The original error permutation average of positive marked integrals
@@ -15,6 +17,8 @@ is substituted for a positive integral, no geometric L1 or measurability is
 assumed, and no sum is moved through a geometric lintegral. The actual
 residual keeps its own original permutation average elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

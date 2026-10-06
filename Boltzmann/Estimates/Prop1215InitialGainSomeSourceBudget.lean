@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1213ActualHalfSomeHalfOpenBudget
-import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
-import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfSomeHalfOpenBudget
+public import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
+public import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
 
 /-!
 # Actual Option 2 source budget with the author's initial-gain correction
@@ -13,6 +15,8 @@ The private ascent proofs reuse the frozen corrected-source arguments.
 The single public result produces the actual complete N tally and its
 source-derived budget, without an all-33A-good assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

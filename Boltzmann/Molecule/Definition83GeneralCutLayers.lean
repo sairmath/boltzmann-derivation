@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
-import Boltzmann.Molecule.Cutting.ToyCutLayerData
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+public import Boltzmann.Molecule.Cutting.ToyCutLayerData
 
 /-!
 # Actual endpoint layers of the general cut
@@ -17,6 +19,8 @@ target empty edge is proved inherited before a new end's port is chosen.
 Layer well-formedness follows from original layers and actual new-parent to
 original nonempty-ancestor reflection. No output layer certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

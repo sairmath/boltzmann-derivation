@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
+module
+
+public import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
 
 /-!
 # Root/nonroot assembly and the Definition 5.14 input tensor
@@ -11,6 +13,8 @@ The resulting fixed-root input product retains the inverse label swap on
 every normalized single component.  No Penrose operator locality, integral
 factorization, (5.58), (5.59), or Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

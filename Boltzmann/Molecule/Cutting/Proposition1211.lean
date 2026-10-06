@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Definition128
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.PLAscentRecursion
-import Boltzmann.Molecule.Cutting.PLExceptions
-import Boltzmann.Molecule.Cutting.Section122
-import Mathlib.Tactic.NormNum
+module
+
+public import Boltzmann.Molecule.Cutting.Definition128
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.PLAscentRecursion
+public import Boltzmann.Molecule.Cutting.PLExceptions
+public import Boltzmann.Molecule.Cutting.Section122
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Proposition 12.11: the combinatorial core
@@ -284,6 +286,8 @@ Every printed step of the combinatorial core is a proved theorem here.
   `#{33A}` enter `p1211_1222` as real numbers constrained by the printed
   bounds (12.20) and (12.21).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

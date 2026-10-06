@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCore
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
-import Boltzmann.HardSphere.SingleLayerRerooting
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCore
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+public import Boltzmann.HardSphere.SingleLayerRerooting
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # A labeled single physical layer on the alternating path
@@ -13,6 +15,8 @@ all incidence, layers of atoms, initial links and physical labels are
 retained. These constructors assert no ExactF membership or physical
 realization, and positivity of the physical layer remains a separate input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

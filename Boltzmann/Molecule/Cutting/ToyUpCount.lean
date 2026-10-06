@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # Proposition 11.12(3): the first degree-two obstruction
@@ -9,6 +11,8 @@ Starting with no degree-two atom, a run producing no `{33}` cannot create a
 degree-two atom.  The proof uses the actual `UpStep` priority test and the
 one-fixed-end bound with `NoTwoOvSegments` explicitly assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

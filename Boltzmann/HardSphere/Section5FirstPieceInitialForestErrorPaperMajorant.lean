@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorSourceInjection
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
-import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorSourceInjection
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
+public import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
 
 /-!
 # A given first error forest from native PAPER to its chosen positive row
@@ -18,6 +20,8 @@ norm-of-integral inequality suffices for this one native term; no native or
 geometric output L1 assertion is introduced here. The upper integral may be
 infinite. The later single-piece/whole-sequence reader remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

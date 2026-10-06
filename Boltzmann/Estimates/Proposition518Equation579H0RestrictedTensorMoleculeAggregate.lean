@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate
 
 /-!
 # Tensor-retaining canonical-`H0` molecule aggregate
@@ -58,6 +60,8 @@ equation (5.79), complete displayed bound (5.82), estimate (5.71), cumulant
 representation, Proposition 5.18, missing `B0` estimate, zero-time bound, or
 Theorem 1 is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

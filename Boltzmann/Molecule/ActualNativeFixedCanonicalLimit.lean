@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedConsumedClockPairing
-import Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit
+module
+
+public import Boltzmann.Molecule.ActualFixedConsumedClockPairing
+public import Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit
 
 /-!
 # The same canonical joint limit with the actual fixed-child partial law
@@ -16,6 +18,8 @@ no new L1, source identity, separate child limit, or inner limit exchange is
 assumed. The free child's remaining native partial-law identification and
 the complete P8.14/P8.18 applications are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

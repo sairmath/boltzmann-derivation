@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
 
 /-!
 # Actual inherited free parameters and joint dependent fixed parameters
@@ -18,6 +20,8 @@ mixed-fixed disintegration or an assumed source identity. No all-C,
 terminality, fullness, fixed-end orientation, dimension or epsilon premise
 is used, and empty carriers are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Localized original pieces as actual regularized cut-input tests
@@ -10,6 +12,8 @@ measure comparison proves that its integral is unchanged at every supplied
 root phase. The full original observable, including its strict D, remains
 inside recovery; no replacement clock domain is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

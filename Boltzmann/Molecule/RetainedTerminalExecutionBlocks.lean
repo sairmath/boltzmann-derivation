@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.RetainedTerminalLocalLaws
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
-import Mathlib.Data.Sum.Basic
+module
+
+public import Boltzmann.Molecule.RetainedTerminalLocalLaws
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+public import Mathlib.Data.Sum.Basic
 
 /-!
 # Actual retained terminal child-update blocks
@@ -16,6 +18,8 @@ normalization, source identity or measurable-test premise.
 This is literal execution algebra. Top-only source applicability and the
 complete raw-coordinate recovery are supplied separately in the consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOProfilePolarPairing
-import Mathlib.MeasureTheory.Integral.Marginal
+module
+
+public import Boltzmann.Molecule.ActualOProfilePolarPairing
+public import Mathlib.MeasureTheory.Integral.Marginal
 
 /-!
 # One native polar extraction directly on a retained finite marginal
@@ -14,6 +16,8 @@ marginal, with every other coordinate and signed time retained. It uses
 plain radius measure and displays the original radius Jacobian and
 epsilon-normal flux. No source law, finite-mass or limiting claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

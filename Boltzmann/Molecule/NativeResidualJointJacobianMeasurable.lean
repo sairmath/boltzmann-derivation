@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Mathlib.Analysis.Calculus.FDeriv.Equiv
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Mathlib.Topology.Instances.Matrix
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Mathlib.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The actual residual Jacobian on the joint separated domain
@@ -20,6 +22,8 @@ assumed. This is a parameter-measurability prerequisite, not a density,
 physical fixed-fiber or source identity. The zero extension makes no claim
 about the actual derivative outside the separated domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

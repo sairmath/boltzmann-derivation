@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AllOFullRegularMeasure
-import Boltzmann.Molecule.Definition73ActualLiteralAE
-import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Molecule.Definition73AllOFullRegularMeasure
+public import Boltzmann.Molecule.Definition73ActualLiteralAE
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # Actual complete-input domination through all-O deletion
@@ -17,6 +19,8 @@ an arbitrary deleted-clock observable is not claimed to descend.
 Regular-only scope: no unrestricted Delta, fixed-end cutting, physical
 acceptance or full numbered closure. See docs/ALL_O_OBSERVED_INPUT_C539.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

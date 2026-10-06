@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNearProper
 
 /-!
 # Connected lower repair while the original upper carrier survives
@@ -10,6 +12,8 @@ law creates one new three per affected remaining component. The whole-state fore
 boundary injection separates these changes, while untouched components
 retain their previous single loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

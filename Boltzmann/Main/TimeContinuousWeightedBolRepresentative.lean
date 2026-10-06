@@ -1,7 +1,9 @@
-import Boltzmann.Main.TimeContinuousSpatialRepresentative
-import Boltzmann.Estimates.FiniteSpatialLipschitzBolNorm
-import Boltzmann.Estimates.BolNormTimeSpatialRegularity
-import Boltzmann.Estimates.WeightedBolPreliminary
+module
+
+public import Boltzmann.Main.TimeContinuousSpatialRepresentative
+public import Boltzmann.Estimates.FiniteSpatialLipschitzBolNorm
+public import Boltzmann.Estimates.BolNormTimeSpatialRegularity
+public import Boltzmann.Estimates.WeightedBolPreliminary
 
 /-!
 # Actual continuous candidates with measurable finite auxiliary Bol sums
@@ -20,6 +22,8 @@ constant may depend on that localization scale. This does not prove a
 uniform nonlinear evolution estimate, finite unweighted norm, candidate
 equation or equality of ordinary norms of phase-AE representatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

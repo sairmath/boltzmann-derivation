@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialSpatialTimeInversion
-import Boltzmann.Molecule.Definition73RadialContactKernel
-import Boltzmann.Molecule.Definition73IncomingSpatialCoarea
+module
+
+public import Boltzmann.Molecule.Definition73RadialSpatialTimeInversion
+public import Boltzmann.Molecule.Definition73RadialContactKernel
+public import Boltzmann.Molecule.Definition73IncomingSpatialCoarea
 
 /-!
 # Definition 7.3: radius-integrated incoming disintegration identity
@@ -25,6 +27,8 @@ infinite. This is an aggregate identity, not a fixed-radius equality or an
 inference of termwise equality from aggregate equality. No global associated
 Delta product, chronology, or complete Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

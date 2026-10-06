@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OutgoingOriginalSignedRadonNikodymGain
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalSignedRadonNikodymGain
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Parent-anchored original all-bottom signed RN gains
@@ -29,6 +31,8 @@ No new angular estimate, source identity premise, global reversal, physical
 Delta equality, every-fixed conditional-source identification or ambient
 essential-input restriction is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

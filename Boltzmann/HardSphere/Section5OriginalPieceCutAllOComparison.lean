@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
-import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
-import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
+module
+
+public import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
+public import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
 
 /-!
 # Complete Figure-11 comparison on the original full source pieces
@@ -19,6 +21,8 @@ physical-reader alignment, no-link or all-root premise is supplied. This
 is the actual data correspondence on a regular original mixed state, not
 yet the selected geometric dynamics certificate or either support identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

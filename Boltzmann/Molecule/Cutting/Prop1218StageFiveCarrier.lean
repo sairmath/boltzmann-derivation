@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveTwoMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveTwoMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
 
 /-!
 # The actual Stage 5 union of components meeting X1
@@ -10,6 +12,8 @@ ordinary components. This applies to the source-selected union meeting X1.
 Its two-mark condition and original X1 ov-component lower bound therefore
 hold when the selected union itself is used as the remaining state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

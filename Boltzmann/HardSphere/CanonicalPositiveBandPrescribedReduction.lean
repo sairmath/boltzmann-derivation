@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordPrescribedLayers
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordPrescribedLayers
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
 
 /-!
 # Actual canonical prescribed reduction on a positive Footnote-6 band
@@ -24,6 +26,8 @@ strictly before query remain. Isolated physical lines and empty words remain.
 There is no noGrid/strict-D premise, arbitrary future identity, zero-layer
 zero-time construction, selected history oracle or AE claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

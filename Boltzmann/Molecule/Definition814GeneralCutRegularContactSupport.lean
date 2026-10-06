@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition73ScheduledContactSupport
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition73ScheduledContactSupport
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # Actual regular-contact support supplies original affected-bond diagonals
@@ -27,6 +29,8 @@ paper Delta, assert arbitrary fixed-end disintegration, equate the whole
 cut measure with the source measure, or prove Proposition 8.14. The
 singleton-lowest-C printed bottom-edge prescription is not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

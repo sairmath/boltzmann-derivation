@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.UpComponents
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.ToyLayerPaths
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.UpComponents
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.ToyLayerPaths
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 
 /-!
 # The (PL) argument: `#comp + #ee ≤ |H|`
@@ -39,6 +41,8 @@ of the atoms of one particle line along its bonds.  Components are the bond
 components of the whole molecule; the ov-components of `UpComponents` inject
 into them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

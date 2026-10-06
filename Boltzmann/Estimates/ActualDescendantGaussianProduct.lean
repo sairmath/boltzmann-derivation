@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualDescendantVelocityProduct
-import Boltzmann.Estimates.FourThirdGaussianAbsorption
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import Boltzmann.Estimates.ActualDescendantVelocityProduct
+public import Boltzmann.Estimates.FourThirdGaussianAbsorption
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Actual descendant product with a Gaussian bottom-energy bound
@@ -20,6 +22,8 @@ premise, tree encoding, time-volume estimate or complete Proposition9.8
 is assumed or claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

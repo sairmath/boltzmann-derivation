@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
 
 /-!
 # Section 13.5: a whole-state lower singleton prefix
@@ -13,6 +15,8 @@ This is a lower singleton sweep, not the DOWN or 3COMPDN algorithm. Its
 Four bound is the number of lower atoms. It does not assert Proposition
 13.7's gain or a full-component bound for these lower outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

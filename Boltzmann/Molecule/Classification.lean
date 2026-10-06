@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Layering
+module
+
+public import Boltzmann.Molecule.Layering
 
 /-!
 # Basic molecule classifications and cardinalities
@@ -9,6 +11,8 @@ C-molecule means exactly that every atom is a collision atom. The numerical
 quantities are derived from the finite identity carriers and the already
 defined root-line predicate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

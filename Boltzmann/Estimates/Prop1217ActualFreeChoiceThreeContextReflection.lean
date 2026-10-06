@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualFreeLinksEdgesReflection
-import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeLinksEdgesReflection
+public import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Choice3 contextual credit on the same literal original Run
@@ -15,6 +17,8 @@ the literal free-tally replay list; its good count is read at the same
 indices. No original Tally, Reduction 1, replacement physical reader or
 automatic pair goodness is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

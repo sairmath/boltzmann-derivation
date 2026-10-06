@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # All original two-atom bond slots avoid the strict time boundary
@@ -19,6 +21,8 @@ C-kind, seven-edge, regularity, supplied nullity or source law is added.
 This prepares the SAME common-profile limit in all four configurations,
 without asserting a physical conditional-fiber law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

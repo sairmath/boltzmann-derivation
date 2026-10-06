@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStep
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStep
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 
 /-!
 # The lower layer after one upper degree-two cleanup cut
@@ -16,6 +18,8 @@ the preceding ov-properness. These are local facts about one recorded
 upper degree-two cut; no completed cleanup run or post-cut canonical
 structure is assumed or produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition72RealScaleLayerMatchings
-import Boltzmann.HardSphere.Equation571CanonicalInitialForest
-import Boltzmann.HardSphere.Equation571InitialForestChoiceCount
-import Boltzmann.Molecule.Section10.InitialLinkRho
+module
+
+public import Boltzmann.Estimates.Proposition72RealScaleLayerMatchings
+public import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+public import Boltzmann.HardSphere.Equation571InitialForestChoiceCount
+public import Boltzmann.Molecule.Section10.InitialLinkRho
 
 /-!
 # Actual initial forest and its joint budget with layer matchings
@@ -17,6 +19,8 @@ once to the original Definition-7.1 rho, on the paper's REAL regular-F
 source. Decorated layer graphs, root labelings and the other three source
 families are separate; this module does not assert complete P7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

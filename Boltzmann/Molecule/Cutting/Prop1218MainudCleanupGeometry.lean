@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperTwo
 
 /-!
 # Source geometry for actual MAINUD upper degree-two cleanup
@@ -8,6 +10,8 @@ including its O-atoms. Removing one of its degree-two atoms preserves that
 no-top condition: a new top fixed end would make the removed atom an intact
 ov-parent, which would force its original degree to be at least three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

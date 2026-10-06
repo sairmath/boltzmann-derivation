@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularSourceOrbitBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularSourceOrbitBridge
 
 /-!
 # Global regular source orbit endpoint for equation (5.39)
@@ -20,6 +22,8 @@ factor `epsilon^(s(d-1))` and the surviving `1/(|M|_p-s)!` orbit
 normalization.  No signed-error, actual-error, upper-error, or complete
 Proposition-5.12 conclusion is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

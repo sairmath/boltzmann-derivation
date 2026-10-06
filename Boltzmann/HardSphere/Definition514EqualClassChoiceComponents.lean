@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
-import Boltzmann.HardSphere.Definition514InputProductFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+public import Boltzmann.HardSphere.Definition514InputProductFactorization
 
 /-!
 # Actual component isomorphisms extracted from equal forward class choices
@@ -22,6 +24,8 @@ isomorphism, all-label preservation, or initial-link coverage is assumed or
 concluded. In particular, global gluing still needs its separate original
 initial-link coverage hypotheses; quotient equality does not supply them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
+module
+
+public import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
 
 /-!
 # Exact comparison of the two source cluster-count readings
@@ -14,6 +16,8 @@ particle pairs and the integer `Gamma - 1` branch are preserved. These are
 combinatorial consequences of the proved bond/carrier identity, not a new
 physical certificate or a repaired source convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

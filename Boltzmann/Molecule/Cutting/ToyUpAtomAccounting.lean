@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompGain
 
 /-!
 # Section 11: atom accounting along actual UP cuts
@@ -7,6 +9,8 @@ The selected atoms are counted in their original carrier, separately from
 counts of pieces. Exact state differences and cut disjointness justify the
 telescoping counts used in the aggregate proof of equation (11.12).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

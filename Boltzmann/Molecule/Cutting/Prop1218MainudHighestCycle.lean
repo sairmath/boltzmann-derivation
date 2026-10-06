@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLocalCycle
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLocalCycle
 
 /-!
 # The actual highest-focus cycle preserves MAINUD MONO and strictly advances
@@ -9,6 +11,8 @@ highest remaining atom of the frozen live focus. Its exact upper endpoint
 proves that only this upper atom and original lower atoms were removed,
 supplying the input to the source MONO theorem rather than assuming it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

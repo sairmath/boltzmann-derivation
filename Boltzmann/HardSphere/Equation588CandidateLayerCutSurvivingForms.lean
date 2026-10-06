@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeRecovery
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeRecovery
 
 /-!
 # Literal form recovery for every surviving source edge at a candidate cut
@@ -12,6 +14,8 @@ Source: Definition 3.1, pages 25--27; the merge before (5.88), pages 57--58;
 and the ordinary submolecule rule Definition 8.1(3), pages 67--68. The full
 relevant contexts are distinguished from the separate Definition 8.3 cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

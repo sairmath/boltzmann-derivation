@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Section14ActualSeriesDifferenceSource
-import Boltzmann.Estimates.Section14PrescribedRootIntegrable
-import Boltzmann.Estimates.Section14ActualGainLossJointEquation
-import Boltzmann.Estimates.Section14RootTimeGaussian
+module
+
+public import Boltzmann.Estimates.Section14ActualSeriesDifferenceSource
+public import Boltzmann.Estimates.Section14PrescribedRootIntegrable
+public import Boltzmann.Estimates.Section14ActualGainLossJointEquation
+public import Boltzmann.Estimates.Section14RootTimeGaussian
 
 /-! # Proposition 14.4: the actual Gaussian-weighted series/solution comparison step -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

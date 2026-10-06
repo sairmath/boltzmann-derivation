@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Naturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Naturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
 
 /-!
 # Unconditional physical forward map for equation (5.26)
@@ -27,6 +29,8 @@ which does not impose the root-label convention fixed after equation (5.18).
 `ExactPenrosePhysicalEquation526PaperRootFaithfulness` restricts this map to
 the exact `[s]` subcarrier and isolates its remaining recombination boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

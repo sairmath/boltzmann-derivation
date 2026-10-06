@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
 
 /-!
 # Definition-5.11 fibers reindexed by physical tail subsets
@@ -19,6 +21,8 @@ every subset is realized uniquely.
 The final `tsum` theorems retain the residual fiber.  Collapsing it requires
 the still-missing physical relabeling/orbit analysis and term invariance.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualRealizedEquationSource
-import Boltzmann.Estimates.Prop1218ActualRealizedSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1218ActualRealizedEquationSource
+public import Boltzmann.Estimates.Prop1218ActualRealizedSplittingData
 
 /-!
 # Whole equation with D identified with the actual original realization
@@ -13,6 +15,8 @@ All earlier source, selector, chronological and numerical outputs remain.
 The source geometry, transported Reduction 1, remaining alternative and
 some/chosen branch conditions are still explicit obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

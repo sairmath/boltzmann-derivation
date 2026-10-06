@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14NativeTreeParameterSplit
-import Boltzmann.Molecule.Section14DescendantSchedule
+module
+
+public import Boltzmann.Molecule.Section14NativeTreeParameterSplit
+public import Boltzmann.Molecule.Section14DescendantSchedule
 
 /-!
 # Proposition 14.4: original branch families have the actual child native law
@@ -8,6 +10,8 @@ The actual inherited child schedule and actual atom bijection reindex the
 occupied original branch family into the native finite family of the
 independently constructed child, with coefficient one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

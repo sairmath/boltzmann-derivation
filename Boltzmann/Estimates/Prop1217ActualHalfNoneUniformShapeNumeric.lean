@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNearCount
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeNearCount
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNumericTally
 
 /-!
 # The SAME actual permitted cutting has original numerical bounds
@@ -9,6 +11,8 @@ while applying the original Four, near/far and reached-factor estimates.
 The cutting and all shape facts remain before every physical state and
 OWN candidate, and the original constants and density are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

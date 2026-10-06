@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Original cross-layer bonds inject into actual crossing-line occurrences
@@ -24,6 +26,8 @@ Only original well-formedness is required. This is the Section9 case-two
 boundary count, not a molecule enumeration or a source-measure theorem.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

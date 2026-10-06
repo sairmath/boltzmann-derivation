@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.BoundedFinsetWords
-import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
-import Boltzmann.HardSphere.Equation571CanonicalInitialForest
-import Boltzmann.Molecule.Section10.InitialLinkRho
+module
+
+public import Boltzmann.Combinatorics.BoundedFinsetWords
+public import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
+public import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+public import Boltzmann.Molecule.Section10.InitialLinkRho
 
 /-!
 # Count all initial-link pairs in the same canonical line coordinates
@@ -13,6 +15,8 @@ The entire carrier, including diagonals and shared endpoints, has the
 uniform power bound. Actual reconstruction still uses the same complete
 pair set and original link identities proved in the code decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

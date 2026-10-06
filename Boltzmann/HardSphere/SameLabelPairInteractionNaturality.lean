@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Pair interaction under isomorphisms preserving the same physical labels
@@ -14,6 +16,8 @@ The edge statements concern the actual image edges of the supplied full
 molecule-data isomorphisms. They do not identify those images with separate
 boundary presentations, and do not infer raw-edge identity from line identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedStrictInitialSeparation
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedStrictInitialSeparation
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # Original closed D_N preservation on one genuine E initial AE domain
@@ -23,6 +25,8 @@ are unused. No ExtendedContactRegularity supplement, uncountable exceptional
 union, pointwise replacement of D_N, arbitrary-start separation statement,
 ordinary-flow identity, flow measurability or BFK bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantRootedMolecule
+module
+
+public import Boltzmann.Molecule.Section14DescendantRootedMolecule
 
 /-! # Definition 14.1: actual child interval and absence of initial links -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeForms
-import Boltzmann.HardSphere.Equation588CandidateLayerCutLayersLabels
-import Boltzmann.HardSphere.Equation588CandidateLayerCutInitialLinks
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeForms
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutLayersLabels
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutInitialLinks
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Exact selected-cut recovery under the displayed consumed-end condition
@@ -27,6 +29,8 @@ the ordinary submolecule rule Definition 8.1(3), pages 67--68, of the locked
 paper. The ordinary submolecule makes new crossing boundaries free, so an
 original consumed fixed end cannot be silently restored by that operation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

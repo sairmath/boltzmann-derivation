@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.ActualNestedMaskedRemainder
-import Boltzmann.Molecule.OriginalUnionStarSource
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.ActualNestedMaskedRemainder
+public import Boltzmann.Molecule.OriginalUnionStarSource
 
 /-!
 # The original union source supplies the actual three-output factors
@@ -17,6 +19,8 @@ remains unchanged. This is an AE factor identity on its OWN finite vector
 source, not an identification of that source with the unstrengthened
 first-cut source, a radial/contact limit, or full Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

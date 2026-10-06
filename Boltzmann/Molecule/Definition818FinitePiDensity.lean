@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Finite dependent products of ordinary densities
@@ -10,6 +12,8 @@ identifies a product of independently constructed ordinary component
 measures with the original product density. It imposes no factorization
 on the joint test function and makes no assertion about singular Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

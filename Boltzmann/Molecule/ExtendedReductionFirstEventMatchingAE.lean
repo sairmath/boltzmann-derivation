@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
-import Boltzmann.HardSphere.ExtendedReductionFirstEventMatching
+module
+
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+public import Boltzmann.HardSphere.ExtendedReductionFirstEventMatching
 
 /-!
 # Almost-everywhere first-event matching without an initial genericity premise
@@ -18,6 +20,8 @@ Ordered head pairs are not identified: reversed orientations may encode
 the same physical update. No recursive matching, converse realization,
 disjoint partition or chosen-flow existence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

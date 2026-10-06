@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
-import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
+module
+
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+public import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
 
 /-!
 # Original small-axis support gives actual-source velocity proximity
@@ -26,6 +28,8 @@ The original second-clock witness remains explicit. Reconstructing it and
 proving the native two-atom mixed-fixed cutting identity (9.26) are separate;
 this theorem asserts neither a source estimate nor full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

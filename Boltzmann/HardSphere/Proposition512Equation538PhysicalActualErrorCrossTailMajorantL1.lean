@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst
 
 /-!
 # Cross-tail L1 closure for the physical actual-error majorant
@@ -14,6 +16,8 @@ an explicit premise.  The normalized identity-anchor inputs used by the
 class-first route alone do not fill that global family without an additional
 majorant/operator covariance theorem.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

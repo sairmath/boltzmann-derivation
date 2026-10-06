@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleErrorSource
-import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleErrorSource
+public import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
 
 /-!
 # Original real error-F size and rho bounds from existing arithmetic
@@ -12,6 +14,8 @@ their proofs or constants. Both complete original carriers and Definition
 is evaluated in the real scales before the auxiliary ceiling is taken.
 No top clause D, class injection or counting estimate is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

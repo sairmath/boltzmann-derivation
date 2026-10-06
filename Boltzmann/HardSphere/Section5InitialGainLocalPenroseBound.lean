@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainLocalGraphBound
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainLocalGraphBound
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # The fixed-tail signed graph sum and its actual Penrose forest bound
@@ -16,6 +18,8 @@ This is finite algebra before the normalized tail integral. In particular
 no termwise absolute-value bound over the original graphs is substituted
 for the signed Penrose fiber sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

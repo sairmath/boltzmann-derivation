@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperLoop
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperLoop
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
 
 /-!
 # MAINUD's surviving lower state has no full component
@@ -10,6 +12,8 @@ lower would equal an original lower component, and all of its incident
 segments would still be intact. Its original connection to upper would
 therefore force an upper atom to survive inside lower, a contradiction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Section 15: circuit-rank comparison along actual graph embeddings
@@ -9,6 +11,8 @@ vertices and additional literal edges. It contracts source components and
 counts the complement edge carrier; neither simplicity nor preservation
 of ambient connected components is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

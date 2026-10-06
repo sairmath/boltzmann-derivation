@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOHalfAxisGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopOScaledHighSpeedGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopOSmallAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOHalfAxisGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOScaledHighSpeedGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOSmallAxisGain
 
 /-!
 # Original two-fixed-top O branch assembly
@@ -27,6 +29,8 @@ assumption is added.
 No L1, source identity, fixed-end retagging, unrestricted Delta or every-
 physical-fiber premise or conclusion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

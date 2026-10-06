@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
+module
+
+public import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
 
 /-!
 # Exact adjacent-end naturality
@@ -22,6 +24,8 @@ supply the supported label law in the displayed corollary.
 No full candidate gluing isomorphism, arbitrary source-class independence,
 reverse coverage, enumeration, or complete (5.88) identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

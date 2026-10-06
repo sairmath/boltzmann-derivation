@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
-import Boltzmann.Molecule.Equation593NonrootShear
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+public import Boltzmann.Molecule.Equation593NonrootShear
 
 /-!
 # Actual error-splice nonroot variables, epsilon powers and final shear
@@ -19,6 +21,8 @@ with no finite-integral premise or totalized Bochner-integral argument.
 This is a change of variables, not prescribed-flow composition, class-sum
 multiplicity, or the error estimate (3.18).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

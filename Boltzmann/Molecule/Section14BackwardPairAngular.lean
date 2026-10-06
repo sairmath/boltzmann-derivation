@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition73CollisionJointReversal
+module
+
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
 
 /-!
 # Section 14: the actual backward pair angular formula for either atom kind
@@ -11,6 +13,8 @@ with exactly one radius power. This removes the singleton-molecule
 restriction of the existing fixed-top angular wrapper; no kernel is defined
 or replaced, and no whole-tree factorization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

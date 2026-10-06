@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFiniteRefinement
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFiniteRefinement
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
 
 /-!
 # Original pair identities after the actual finite refinement
@@ -11,6 +13,8 @@ pair. The literal free-output and O-deletion-prefix maps then identify its
 same original source atoms. No primitive or exceptional-budget assumption
 is used to obtain this identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

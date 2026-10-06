@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # The actual physical query reader at a literal strict-past frontier
@@ -20,6 +22,8 @@ incoming. Missing neighbors at zero/full prefixes are vacuous, including
 the empty atom carrier. No time injectivity, regular-contact assumption,
 strict window, governing rule or selected-flow statement is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

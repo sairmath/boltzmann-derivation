@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialForestCount
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import Boltzmann.HardSphere.Equation571InitialForestCount
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # Counting the literal initial set together with its forest
@@ -14,6 +16,8 @@ implementation with those exact subset/cardinality clauses. The bound
 counts both choices, including empty sets, without asserting realization
 by a molecule or counting the other parts of Proposition 7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCAngularOuter
-import Boltzmann.Molecule.ActualNormalThreeNormalization
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualTopCAngularOuter
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # The literal original Q_M indicator in the actual top-C angular source
@@ -16,6 +18,8 @@ free BOTTOM anchor, original signed angular time and true C output. This
 does not replace it by a copied-fixed native state or claim arbitrary
 finite mixed extraction, unrestricted Delta, or physical event acceptance.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
 
 /-!
 # Actual retained marked class scalars on the original literal roots
@@ -17,6 +19,8 @@ equation-(5.15) family or assumption of orbit constancy. Nonfull and linked
 representatives contribute zero. Integrability remains the responsibility
 of the existing actual input and native contraction producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

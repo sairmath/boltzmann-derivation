@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # Section 14: the actual approximation remainder from equation (3.16)
@@ -12,6 +14,8 @@ The actual formula consumer targets the canonical `ctx.proposition61Remainder`
 and `CommonProposition61At`. The formula estimates below cover positive layers;
 layer-zero initialization and complete Section-14 estimates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

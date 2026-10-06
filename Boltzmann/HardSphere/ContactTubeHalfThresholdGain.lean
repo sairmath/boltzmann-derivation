@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ContactTubeRealPowerGain
+module
+
+public import Boltzmann.HardSphere.ContactTubeRealPowerGain
 
 /-!
 # The literal half-threshold large-axis contact-tube coefficient
@@ -21,6 +23,8 @@ are retained; neither positivity nor smallness of the tube radius is
 assumed. This is a proved numeric coefficient estimate, not an assumed
 source bound, actual contact-volume theorem or mixed-fixed cut identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

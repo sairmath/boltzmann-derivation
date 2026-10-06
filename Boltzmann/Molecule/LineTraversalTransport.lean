@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OvSegment
+module
+
+public import Boltzmann.Molecule.OvSegment
 
 /-!
 # Actual line traversal transport under local relation preservation
@@ -14,6 +16,8 @@ No target path certificate, target well-formedness, endpoint end form,
 complete target edge fiber, global carrier equivalence, or cut molecule
 is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

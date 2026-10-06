@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15PrescribedWordRigiditySuffix
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedWordRigiditySuffix
 
 /-!
 # Every admitted prescribed word has the actual event count and full output
@@ -14,6 +16,8 @@ There is no assumed final event count, output alignment, associated
 reduction or geometric governing oracle. Common AE boundary discharge
 and selected-flow measurability are separate consumers.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

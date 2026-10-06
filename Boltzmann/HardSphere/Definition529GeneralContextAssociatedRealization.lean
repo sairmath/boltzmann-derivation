@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ActualRawOperatorComposition
-import Boltzmann.HardSphere.ExactPenroseEquation529
+module
+
+public import Boltzmann.HardSphere.Definition514ActualRawOperatorComposition
+public import Boltzmann.HardSphere.ExactPenroseEquation529
 
 /-!
 # General-context associated realization on the original one-layer carrier
@@ -31,6 +33,8 @@ Compatibility of general-context deletion with component restriction is not
 proved here, so no existing C-context component-composition theorem or full
 equation (5.59) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ReferenceTallyIndices
-import Boltzmann.Molecule.Section14OriginalNearPorts
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+module
+
+public import Boltzmann.Molecule.Section14ReferenceTallyIndices
+public import Boltzmann.Molecule.Section14OriginalNearPorts
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
 
 /-!
 # A recorded near reference pair gives the actual ordered terminal positions
@@ -10,6 +12,8 @@ One common prefix offset preserves its strict order. Original port lifting
 and contact readback then construct both native position witnesses. No
 terminal order or native phase-alignment premise is supplied by the caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

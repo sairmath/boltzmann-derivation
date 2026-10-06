@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapProduct
-import Boltzmann.HardSphere.Section5GeometricComponentFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapProduct
+public import Boltzmann.HardSphere.Section5GeometricComponentFiniteFibers
 
 /-!
 # The existing Penrose expansion inside the actual geometric operator
@@ -10,6 +12,8 @@ AL(F) factor is retained. Global null images transfer the actual E-product
 identity to output fibers. Their proved finiteness justifies moving the
 finite signed forest sum through the literal raw operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

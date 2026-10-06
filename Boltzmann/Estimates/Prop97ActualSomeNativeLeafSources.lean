@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
-import Boltzmann.Estimates.Prop97ActualSomeEmptyNativeLeafSource
-import Boltzmann.Estimates.Prop97ActualSomeActiveNativeLeafSource
+module
+
+public import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
+public import Boltzmann.Estimates.Prop97ActualSomeEmptyNativeLeafSource
+public import Boltzmann.Estimates.Prop97ActualSomeActiveNativeLeafSource
 
 /-!
 # Native sources of the same actual SOME final word
@@ -10,6 +12,8 @@ The recorded replacement, weak flag and active phase are read from the
 single actual result. Replacements use their literal output tally; kept
 leaves use the native execution recorded by the same selected phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

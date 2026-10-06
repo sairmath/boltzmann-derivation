@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
 
 /-!
 # Global exact counts after the initial closure
@@ -10,6 +12,8 @@ are computed from original closure cardinalities and insertion lengths.
 Its qualified closure order is not silently identified with the printed
 global-lowest instruction. Physical goodness remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

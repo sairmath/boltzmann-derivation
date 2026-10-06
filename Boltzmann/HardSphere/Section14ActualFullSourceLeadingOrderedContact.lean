@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOInteraction
-import Boltzmann.HardSphere.Section5TracePaperPairSupport
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.HardSphere.Section14ActualFullSourceLeadingOInteraction
+public import Boltzmann.HardSphere.Section5TracePaperPairSupport
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original ordered contacts on the full-source leading branch
@@ -15,6 +17,8 @@ its original absolute clock. The genuine trace reader transports those SAME
 timed events to the paper joined pairs. The original time domain then supplies
 the literal ordering clause, without selecting another family or contact time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

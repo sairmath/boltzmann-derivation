@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentChronology
-import Boltzmann.Molecule.Cutting.ToyLayerComponentPriorShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentChronology
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentPriorShapes
 
 /-!
 # Transporting a supplied component DOWN witness to original ordered outputs
@@ -9,6 +11,8 @@ Elementarity is transported from the supplied native witness; it is not an
 existence theorem. Pointwise original-atom accounting uses completeness of
 that same actual run and the existing original-atom conservation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

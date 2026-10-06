@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ResidualSweep
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ResidualSweep
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
 
 /-!
 # Retained inner residuals of actual Section 15 macro sweeps
@@ -12,6 +14,8 @@ remainders lose all empty ends at their first performed cut. The final
 direct sweep preserves this fact. The original residual values, layers,
 links, and list positions are retained throughout these proofs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

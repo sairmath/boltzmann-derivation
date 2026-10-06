@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # One fixed original top phase and its genuine contact-surface source
@@ -25,6 +27,8 @@ This local regular-contact statement does not construct an ordinary kernel
 at simultaneously prescribed bottom and top phases. It does not identify
 unrestricted Delta, perform cross-atom reordering, or close Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

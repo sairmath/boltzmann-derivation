@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
 
 /-!
 # Bounding the actual truncated created-source fiber by the original operator
@@ -10,6 +12,8 @@ unsigned operator on the absolute density. Every original physical input
 and the original piece support remain present. No flow equality, new
 weight, integrability or universal fiber-summability premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

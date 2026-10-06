@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
-import Mathlib.Data.Fintype.Option
+module
+
+public import Boltzmann.Estimates.Prop1217FiniteMeasurableMaximum
+public import Mathlib.Data.Fintype.Option
 
 /-!
 # A deterministic measurable optional witness from a finite carrier
@@ -9,6 +11,8 @@ it. The proved finite measurable maximum therefore returns a valid witness
 whenever one exists, and returns absence exactly when no witness exists.
 The enumeration and tie breaking are fixed independently of the state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

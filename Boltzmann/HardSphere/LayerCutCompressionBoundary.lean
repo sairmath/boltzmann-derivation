@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutCompressionSourceBlocks
-import Boltzmann.Molecule.LayerCutTraversalBoundary
-import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
-import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
+module
+
+public import Boltzmann.HardSphere.LayerCutCompressionSourceBlocks
+public import Boltzmann.Molecule.LayerCutTraversalBoundary
+public import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
+public import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
 
 /-!
 # Actual compression boundary ports recover one original bond
@@ -17,6 +19,8 @@ the maximal-empty-run merge preceding (5.88), pages 57--58. No boundary
 name, original bridge, full edge recovery or reassembly certificate is
 assumed. The two retained endpoints remain distinct actual source ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleORetainedMeasure
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Section14InputTwist
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Molecule.ActualSingleORetainedMeasure
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Section14InputTwist
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The original Section 14 input in the single-atom retained raw decoder
@@ -19,6 +21,8 @@ associated clock window times the two shifted serial phase factors. The
 original ellLo shift is kept. No atom-kind, contact, measure, integrability
 or input-regularity assumption is needed by this pointwise reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

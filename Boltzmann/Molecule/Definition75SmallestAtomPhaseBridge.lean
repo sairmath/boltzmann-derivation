@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
-import Boltzmann.Molecule.Definition75SmallestOAtomPhaseReindex
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
+public import Boltzmann.Molecule.Definition75SmallestOAtomPhaseReindex
 
 /-!
 # Proposition 7.5: original-source phases for a kind-neutral smallest atom
@@ -20,6 +22,8 @@ No collision/overlap kernel equality at the removed atom, singular-kernel
 factorization, strict-time replacement, physical indicator recursion or
 complete identity (7.13)--(7.16) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

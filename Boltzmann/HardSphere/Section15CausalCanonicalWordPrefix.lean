@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionEventPhaseTransitions
-import Boltzmann.Molecule.Section15CausalLineWordLabels
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionEventPhaseTransitions
+public import Boltzmann.Molecule.Section15CausalLineWordLabels
 
 /-!
 # Exact prefixes of the actual canonical causal collision word
@@ -16,6 +18,8 @@ trajectory realization is supplied as a new hypothesis. Zero-time events
 and repeated physical pairs are retained. These are local carrier facts
 for the actual causal-word coverage proof, not that complete proof itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

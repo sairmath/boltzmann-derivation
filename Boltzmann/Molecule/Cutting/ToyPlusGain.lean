@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusFour
-import Boltzmann.Molecule.Cutting.ToyMainGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusFour
+public import Boltzmann.Molecule.Cutting.ToyMainGain
 
 /-!
 # Proposition 11.14 and equations (11.6)--(11.7)
@@ -9,6 +11,8 @@ to the same actual ordered main execution. The positive scale is retained
 explicitly. The physical H0/goodness attachments of the original source are
 not inferred from these combinatorial counting and elementarity conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

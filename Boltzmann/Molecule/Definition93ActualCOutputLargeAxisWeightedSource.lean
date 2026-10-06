@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputLargeAxisGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputLargeAxisGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original one-fixed source weighted on a large-axis C contact event
@@ -22,6 +24,8 @@ measure of the event. The original signed interval and its full volume
 are retained. B may be infinite. This is not a two-atom cut identity,
 an essential-supremum transfer, a physical indicator or P9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

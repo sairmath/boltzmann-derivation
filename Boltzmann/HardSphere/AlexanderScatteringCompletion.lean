@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderScatteringFreeEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringFreeEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 
 /-!
 # Actual whole-real completion of a finite history with scattering ends
@@ -17,6 +19,8 @@ literal finite history, rather than inserting it in a new certificate.
 This construction does not assert that a global regular carrier is open,
 invariant or the complement of a closed null exceptional set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

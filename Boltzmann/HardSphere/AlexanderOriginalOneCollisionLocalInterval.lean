@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
-import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
 
 /-!
 # Constructing a literal one-collision path on an open real interval
@@ -22,6 +24,8 @@ No global original existence or future regularity is assumed. Extension
 past the two free endpoints, finite-word gluing and matching simultaneous
 collision blocks remain separate constructive tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

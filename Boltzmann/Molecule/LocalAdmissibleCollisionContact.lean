@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceOutgoingVirtualPhase
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceOutgoingVirtualPhase
 
 /-!
 # Actual collision contact from local admissibility
@@ -17,6 +19,8 @@ is assumed or concluded. Particle identity equalities between incoming and
 outgoing strands remain explicit; actual reduction consumers discharge
 them separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

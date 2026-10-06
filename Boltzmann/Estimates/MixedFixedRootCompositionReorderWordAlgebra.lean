@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWord
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWord
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
 
 /-!
 # The leaf pairing of (9.66) for an actual qualified word: algebra
@@ -26,6 +28,8 @@ assembly:
 
 No estimate and no almost-everywhere statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

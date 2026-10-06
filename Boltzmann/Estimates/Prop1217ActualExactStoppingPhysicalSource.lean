@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217NoneSelectedLines
-import Boltzmann.Estimates.Prop1213ExactStoppingSelector
-import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualSomeLowerOriginalPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217NoneSelectedLines
+public import Boltzmann.Estimates.Prop1213ExactStoppingSelector
+public import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualSomeLowerOriginalPhysical
 
 /-!
 # One actual physical source with exact stopping and the some-lower equation
@@ -17,6 +19,8 @@ original Y capture and small-stop half-density are retained in the output. Origi
 physical Reduction 1 and the some-lower case remain explicit for the gain; this is not
 closure of the absent-lower case or of every original operation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

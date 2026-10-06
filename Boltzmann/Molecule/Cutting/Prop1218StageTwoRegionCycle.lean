@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFinish
 
 /-!
 # A new actual region cycle in the fixed original large carrier
@@ -15,6 +17,8 @@ All steps use their actual whole states and are appended as original Runs.
 This is an execution and shape statement, not the boundary charge or the
 positive gain of Proposition 13.7, and not a native detached-incidence bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

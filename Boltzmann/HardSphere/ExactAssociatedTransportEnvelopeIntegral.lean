@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactAssociatedTransportFiniteEnvelope
-import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+module
+
+public import Boltzmann.HardSphere.ExactAssociatedTransportFiniteEnvelope
+public import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
 
 /-!
 # An explicit integrable finite envelope for exact associated transport
@@ -18,6 +20,8 @@ integrable majorant does NOT establish measurability of the dominated
 selected associated transport. No selected-flow partition, support
 measurability, governing compatibility or raw PAPER L1 law is concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

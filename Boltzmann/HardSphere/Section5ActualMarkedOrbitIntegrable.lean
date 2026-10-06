@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
 
 /-!
 # L1 of the original actual eligible marked class scalar
@@ -11,6 +13,8 @@ The existing native contraction and the established whole/none and root
 marginal readers then give L1 of every original orbit term. Finite averaging
 and the original eligible-class readback retain the literal root set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

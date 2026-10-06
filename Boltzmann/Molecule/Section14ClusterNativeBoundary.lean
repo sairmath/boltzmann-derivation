@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterNativeConnectivity
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
+module
+
+public import Boltzmann.Molecule.Section14ClusterNativeConnectivity
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
 
 /-!
 # The actual cluster free output retains the DOWN boundary condition
@@ -8,6 +10,8 @@ The two literal port decoders and the existing second-free C-fixed law
 pull a hypothetical native C-bottom fixed end back to the original
 current cluster piece. Its established boundary theorem excludes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

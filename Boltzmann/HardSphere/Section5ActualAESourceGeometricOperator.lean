@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAESelectedMixedSupport
-import Boltzmann.HardSphere.Section5TopologicalSourceGeometricFibers
+module
+
+public import Boltzmann.HardSphere.Section5ActualAESelectedMixedSupport
+public import Boltzmann.HardSphere.Section5TopologicalSourceGeometricFibers
 
 /-!
 # The complete actual physical source reads as the original geometric operator
@@ -16,6 +18,8 @@ The forest sign is already inside physicalSourceWeight; it is kept exactly
 once. This single-source result asserts neither an infinite source-class
 interchange nor the full Penrose expansion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

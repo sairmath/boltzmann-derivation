@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialEssentialTimeLSC
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.SpatialEssentialTimeLSC
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Time regularity of the original all-velocity spatial-essential increment
@@ -27,6 +29,8 @@ Volterra comparison. No desired increment modulus or evolution estimate
 is assumed. The physical closed-time carrier and zero-time case remain
 unchanged, and no outside-interval regularity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

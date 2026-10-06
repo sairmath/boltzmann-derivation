@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Actual C-only reduction times are injective
@@ -17,6 +19,8 @@ arbitrary regular C-state has injective times, nor that its exceptional
 tie set is null for the singular measure. There is no assertion for
 arbitrary O-atoms and no prescribed-dynamics or physical-indicator claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

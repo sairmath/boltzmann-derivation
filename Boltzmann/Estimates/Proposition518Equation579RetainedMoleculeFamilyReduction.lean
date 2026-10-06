@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedTensorMoleculeAggregate
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingBottomForestReduction
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedTensorMoleculeAggregate
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingBottomForestReduction
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # Reduce retained molecule families to source-facing data
@@ -51,6 +53,8 @@ complete (5.82), construct a cumulant representation, prove Proposition
 5.18, supply the missing `B0` estimate, prove the zero-time bound, or prove
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

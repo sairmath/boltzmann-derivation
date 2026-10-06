@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingScatteringMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingScatteringMeasure
 
 /-!
 # The genuine raw regular projection is a Borel embedding
@@ -10,6 +12,8 @@ therefore proves a measurable embedding, without asserting a continuous
 incoming section or changing either topology. The actual raw and quotient
 flows commute pointwise through this same projection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

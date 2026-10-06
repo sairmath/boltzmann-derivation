@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PenrosePostL1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PenrosePostL1
 
 /-!
 # Equation (5.39) for an arbitrary fixed-carrier linear operator
@@ -20,6 +22,8 @@ hypothesis is used here.  The chart-correct Proposition-5.12 source spine
 uses these statements with the physically normalized charted operator; the
 earlier Penrose-family wrappers remain available for the canonical branch.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

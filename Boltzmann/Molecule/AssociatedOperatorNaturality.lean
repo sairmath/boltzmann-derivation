@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedSupportNaturality
-import Boltzmann.Molecule.AssociatedFlowFiberNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
+module
+
+public import Boltzmann.Molecule.AssociatedSupportNaturality
+public import Boltzmann.Molecule.AssociatedFlowFiberNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
 
 /-!
 # Actual associated operators under trajectory conjugacy
@@ -22,6 +24,8 @@ operator-equality, well-formedness, measurability or integrability premises.
 This does not construct trajectory conjugacy or claim integral covariance,
 quotient descent, or a quantitative weighted estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

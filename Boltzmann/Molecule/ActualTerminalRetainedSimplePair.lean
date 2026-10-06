@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualRetainedSimplePair
+module
+
+public import Boltzmann.Molecule.ActualRetainedSimplePair
 
 /-!
 # A specified retained O simple pair has one exact terminal location
@@ -16,6 +18,8 @@ No alignment, regularity-preservation, fullness or source-law premise is used.
 All complete components, including unrelated empty-edge components, remain.
 Uncompiled scratch; root owns the sole compiler and production promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

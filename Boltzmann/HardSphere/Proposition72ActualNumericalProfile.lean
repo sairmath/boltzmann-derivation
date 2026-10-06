@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72NumericalProfiles
-import Boltzmann.HardSphere.Proposition72ActualCompleteFiniteCode
+module
+
+public import Boltzmann.HardSphere.Proposition72NumericalProfiles
+public import Boltzmann.HardSphere.Proposition72ActualCompleteFiniteCode
 
 /-!
 # The actual original profile and full reader into its finite union
@@ -10,6 +12,8 @@ atom number and Definition-7.1 rho. The complete finite code is then read
 into the whole finite dependent profile union, with no profile-counting
 or molecule-recovery hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

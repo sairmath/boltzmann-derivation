@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardRawTopReadback
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73BackwardRawTopReadback
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Simultaneous literal fixed-top fibers of the actual regular source
@@ -23,6 +25,8 @@ This does not condition the original fixed-bottom coordinates as well,
 prove every-input regular-contact support, identify unrestricted Delta, or
 close the fixed-end/star operator identity of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

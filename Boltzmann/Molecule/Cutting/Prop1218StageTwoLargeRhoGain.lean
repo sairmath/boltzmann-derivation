@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoAmbientSeedCount
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoAmbientSeedCount
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # The numerical large-branch threshold for the actual seed gain
@@ -16,6 +18,8 @@ the execution producer or its gain proof. The ambient variant uses the
 proved one-way comparison on the same current state and original Z0.
 Neither lemma claims strict positivity from unrestricted real constants.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

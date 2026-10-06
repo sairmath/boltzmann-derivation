@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalDuhamel
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
+module
+
+public import Boltzmann.Kinetic.IntervalDuhamel
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Unconditional time measurability of the interval Duhamel integrand
@@ -20,6 +22,8 @@ Only measurability is concluded: finiteness of the time integral remains a
 separate analytical obligation. In particular no phase-space almost-everywhere
 bound is promoted to a bound along every characteristic.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualLayerCutEnergyFrontier
+module
+
+public import Boltzmann.Estimates.ActualLayerCutEnergyFrontier
 
 /-!
 # Exact two-sided copies of original cross-layer bonds
@@ -21,6 +23,8 @@ No energy, source, multiplicity, or boundary-volume identity is assumed.
 Original edge identities, parallel bonds, layers and empty lines are kept.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

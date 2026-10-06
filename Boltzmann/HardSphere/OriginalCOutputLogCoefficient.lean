@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+module
+
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
 
 /-!
 # Numerical logarithmic bound for the exact original C-output coefficients
@@ -20,6 +22,8 @@ them from nonzero Q support. Native velocity volume and the unnormalized
 collision sphere are unchanged. No new geometry, source law, L1, epsilon
 normalization, physical Delta correspondence or P9.3 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

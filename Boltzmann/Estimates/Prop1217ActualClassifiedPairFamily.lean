@@ -1,4 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualFreeClassifiedRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeClassifiedRefinement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

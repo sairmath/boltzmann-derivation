@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
-import Boltzmann.Estimates.IncomingMixedStrongCloseJointBound
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
+module
+
+public import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
+public import Boltzmann.Estimates.IncomingMixedStrongCloseJointBound
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
 
 /-!
 # The original whole-{44} incoming-mixed strong-close joint bound
@@ -31,6 +33,8 @@ This is the original JOINT estimate in this orientation, not a physical
 Delta identification or the completed {44} gain in every orientation.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

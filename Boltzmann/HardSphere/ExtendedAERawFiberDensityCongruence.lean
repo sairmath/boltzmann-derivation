@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
-import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
 
 /-!
 # Density congruence and linearity of the literal raw E-fiber sum
@@ -18,6 +20,8 @@ query is exactly the identity on the original carrier, so its fiber sum
 returns the original density pointwise. No total-realization operator
 or PAPER multiplier is silently substituted for these exact raw sums.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

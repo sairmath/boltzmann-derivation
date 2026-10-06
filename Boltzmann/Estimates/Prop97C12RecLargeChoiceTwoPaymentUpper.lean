@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPayment
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPayment
 
 /-!
 # The literal complement expense of Case A paid by the common constants (cc, P12.11)
@@ -17,6 +19,8 @@ recollisions strictly above the selected layer.  With `σ ≤ L C6⁻¹ R_{ℓ1}
 
 Nonclaims: no geometric bound, no complement run and no Output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

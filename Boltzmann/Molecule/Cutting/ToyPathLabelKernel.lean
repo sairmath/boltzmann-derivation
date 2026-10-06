@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # Literal line labels for a path sequence with nonterminal roots
@@ -16,6 +18,8 @@ Literal label injectivity in that same terminal piece discharges the full
 inherited-label kernel of the existing equation-(5.88) construction.
 No raw incidence, quotient relation, or label convention is redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

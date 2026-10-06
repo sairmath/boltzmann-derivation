@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedSeparationInterval
-import Boltzmann.HardSphere.RegularTrajectory
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationInterval
+public import Boltzmann.HardSphere.RegularTrajectory
 
 /-!
 # Separation across finitely many collisions
@@ -8,6 +10,8 @@ A finite set of collision times partitions a closed time interval into
 collision-free pieces. The endpoints remain included in every propagation
 step, as required by the non-strict separation statement in Remark 4.2.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

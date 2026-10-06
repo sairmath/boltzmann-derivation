@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualPrefixedForestLinks
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPrefixedForestLinks
 
 /-!
 # Remark 10.2 link classification on the same actual forest cutting
@@ -10,6 +12,8 @@ actual cut history are unchanged. One geometry-only forest tail then
 provides genuine own-piece or strictly-earlier-piece link witnesses for
 every symmetric, ov-segment-inherited replacement relation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

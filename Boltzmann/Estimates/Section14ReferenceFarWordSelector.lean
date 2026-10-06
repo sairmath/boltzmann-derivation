@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalThirtyThreeFarWord
-import Boltzmann.Estimates.Section14ReferenceCausalFarGain
+module
+
+public import Boltzmann.Estimates.Section14OriginalThirtyThreeFarWord
+public import Boltzmann.Estimates.Section14ReferenceCausalFarGain
 
 /-!
 # A recorded original far case supplies the SAME word's chosen far mask
@@ -10,6 +12,8 @@ contact transport gives that pair's printed phase/layer/time event. No
 second source or fixed-port choice is introduced. The mask is one on the
 original test support. Consumer: recorded far branches of14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

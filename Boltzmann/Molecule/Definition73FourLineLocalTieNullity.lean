@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
-import Boltzmann.Molecule.Definition73FourPhaseLocalTieNullity
+module
+
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+public import Boltzmann.Molecule.Definition73FourPhaseLocalTieNullity
 
 /-!
 # Equal-time nullity for the actual four-line local law
@@ -26,6 +28,8 @@ remain; dimension and radius positivity are the local coarea assumptions.
 This is a four-line LOCAL law, not an identification of two actual history
 steps, a first-tie nullity theorem, or a whole associated-measure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

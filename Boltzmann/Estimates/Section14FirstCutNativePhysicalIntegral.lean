@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutNativeTopPhysicalSource
-import Boltzmann.Estimates.Section14FirstCutNativeRemainderIntegral
+module
+
+public import Boltzmann.Estimates.Section14FirstCutNativeTopPhysicalSource
+public import Boltzmann.Estimates.Section14FirstCutNativeRemainderIntegral
 
 /-!
 # SAME full physical Q in the actual native first-cut integral
@@ -11,6 +13,8 @@ chooses every copied phase before the remainder integral. Only the
 proved original complement chart and genuine free step law are used.
 This is the native source consumed by physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

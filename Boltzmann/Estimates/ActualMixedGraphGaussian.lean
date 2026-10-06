@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
-import Boltzmann.Molecule.ActualMixedNormalFirstGraph
+module
+
+public import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
+public import Boltzmann.Molecule.ActualMixedNormalFirstGraph
 
 /-!
 # The SAME P9.8 Gaussian bound inside the actual parameter graph
@@ -12,6 +14,8 @@ This is the fixed-normal Gaussian majorant needed by the existing Y bound;
 actual terminal-coordinate matching, cutoff production and Y application
 remain separate, not supplied here as assumed measure identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

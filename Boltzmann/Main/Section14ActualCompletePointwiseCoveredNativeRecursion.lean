@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseNativeRecursion
-import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseNativeRecursion
+public import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
 
 /-!
 # The same complete native recursion with a pointwise covered source residual
@@ -26,6 +28,8 @@ restriction, every-root numerical bound, or Bol-rate conclusion.
 
 Consumer: the own-root insertion/error estimates for this same complete G.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeBFixedOrientation
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeBFixedOrientation
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
 
 /-!
 # Original fixed geometry of an actual complete {33B} component
@@ -18,6 +20,8 @@ fixed-shape or branch-presentation premise. A target atom transports back to
 the SAME source component. No atom-only cut replaces the canonical component,
 and no source, covariance or physical-operator assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

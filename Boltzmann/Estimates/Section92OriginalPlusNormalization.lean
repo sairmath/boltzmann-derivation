@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92NormalizedRegularQualification
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Estimates.Section92NormalizedRegularQualification
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Original whole PLUS contribution under actual 10.1 normalization
@@ -14,6 +16,8 @@ Every candidate is a same-incidence actual molecule, qualified by the
 preceding module. No fixed-root null-set restriction or measurable choice
 of a pointwise majorizing candidate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

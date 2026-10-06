@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # Actual-error normalization residual provenance
@@ -27,6 +29,8 @@ No aggregate source equality is converted into a termwise equality.  No
 signed cancellation, cardinality-selected permutation, support-coverage
 claim, or statement uniform over infinitely many tail offsets is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualComplementResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualComplementResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Unrestricted printed-flux transport on the actual complementary carrier
@@ -27,6 +29,8 @@ that arbitrary tests are integrable. All original bottom phases, untouched
 and empty coordinates, signed clocks and natural dimensions remain. This
 is not a radial approximation limit or a physical/global Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

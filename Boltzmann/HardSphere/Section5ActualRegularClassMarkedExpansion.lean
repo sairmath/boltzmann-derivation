@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
-import Boltzmann.HardSphere.Section5MarkedActualCorrelationProductStep
-import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
-import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
-import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
+public import Boltzmann.HardSphere.Section5MarkedActualCorrelationProductStep
+public import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
+public import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
+public import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
 
 /-!
 # The original regular correlation orbit consumes the previous marked expansion
@@ -19,6 +21,8 @@ through the same complete signed operator; it is never defined as a new
 difference.  No output integrability, component identity or orbit identity
 is an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

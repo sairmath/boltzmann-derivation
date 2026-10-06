@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutNativeTopPhysicalSource
-import Boltzmann.Estimates.Section14NextCutNativeRemainderIntegral
+module
+
+public import Boltzmann.Estimates.Section14NextCutNativeTopPhysicalSource
+public import Boltzmann.Estimates.Section14NextCutNativeRemainderIntegral
 
 /-!
 # Full actual next native physical integral with SAME Q
@@ -12,6 +14,8 @@ free state before the remainder kernel. This is the full source consumer
 required by physical14.28/P6.1/Theorem1; canonical old-source kernel
 specialization is the next direct integration consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

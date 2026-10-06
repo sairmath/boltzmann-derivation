@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
-import Boltzmann.Molecule.Section14ClusterNativeNoFour
+module
+
+public import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
+public import Boltzmann.Molecule.Section14ClusterNativeNoFour
 
 /-!
 # The original selected C-vertices embed in the actual native C-skeleton
@@ -9,6 +11,8 @@ Each original cluster C-skeleton edge gives intact current ov-adjacency,
 then native ov-adjacency and a native C-skeleton bond. The vertex map is
 injective and retains its exact literal twice-decoded original atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

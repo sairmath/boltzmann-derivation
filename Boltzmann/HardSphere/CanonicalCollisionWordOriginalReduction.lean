@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ClosedHistoryMaximalPieceTransport
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+module
+
+public import Boltzmann.HardSphere.ClosedHistoryMaximalPieceTransport
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 
 /-!
 # The actual closed reduction on the original certified trajectory
@@ -26,6 +28,8 @@ and zero-time collisions remain allowed. There is no supplied reduction,
 piece equivalence, strict-domain, contact-matching, oracle-identification,
 measurability or Proposition 7.5 assumption or conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

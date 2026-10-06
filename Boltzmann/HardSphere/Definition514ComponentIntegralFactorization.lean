@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentProductMeasure
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentProductMeasure
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Integration of explicit component-local products
@@ -16,6 +18,8 @@ both actual product integrability and integrability on the original nonroot
 carrier before stating the integral formulas. No root coordinate is changed
 or integrated out. This is not (5.58), (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

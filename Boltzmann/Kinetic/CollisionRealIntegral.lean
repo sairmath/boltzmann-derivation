@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.CollisionOperator
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Kinetic.CollisionOperator
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Exact signed-real collision integral
@@ -21,6 +23,8 @@ inner ordinary unnormalized full-sphere surface measure are unchanged.
 There is no factor of one half, no diameter factor, and no dimension
 restriction beyond the dimensions supported by the existing definitions.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

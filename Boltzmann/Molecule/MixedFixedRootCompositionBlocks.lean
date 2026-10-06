@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksSteps
-import Boltzmann.Molecule.MixedFixedRootCompositionPlus
-import Boltzmann.Molecule.ActualOperationWord
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksSteps
+public import Boltzmann.Molecule.MixedFixedRootCompositionPlus
+public import Boltzmann.Molecule.ActualOperationWord
 
 /-!
 # Refined co-spine of a legal word's output, with readback
@@ -40,6 +42,8 @@ Nonclaims: components of shape `{33B}` are excluded by hypothesis (no native
 kernel with fixed ends on both sides of one C atom is available); no
 quantitative bound and no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor
 
 /-!
 # The FullFlow/L1 truncated-multiplier field is already implied
@@ -20,6 +22,8 @@ tail coordinates, three are measurable charts, and the rest are the identities
 and integrability statements that fixed-retained Proposition 4.5(4) consumes.
 None of them is discharged here, and no constructor of the boundary is claimed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

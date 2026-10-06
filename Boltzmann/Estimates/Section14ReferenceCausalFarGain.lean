@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14TerminalCausalFarGain
-import Boltzmann.Estimates.Section14ReferenceFarGain
+module
+
+public import Boltzmann.Estimates.Section14TerminalCausalFarGain
+public import Boltzmann.Estimates.Section14ReferenceFarGain
 
 /-!
 # The actual recorded far pair supplies its causal native gain envelope
@@ -11,6 +13,8 @@ That event's explicit causal envelope dominates q and has a genuine native
 integral gain at every boundary. All source choices precede q. Consumer:
 the reserved far events in the reverse integral bound for (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

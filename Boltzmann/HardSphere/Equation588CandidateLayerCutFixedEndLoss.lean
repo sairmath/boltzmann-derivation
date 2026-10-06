@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeForms
-import Mathlib.Data.Fintype.Card
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeForms
+public import Mathlib.Data.Fintype.Card
 
 /-!
 # Complete fixed-end loss at an actual candidate cut
@@ -22,6 +24,8 @@ Source: complete Definitions 3.1--3.3, printed pages 25--27; the merge
 before (5.88), pages 57--58; and ordinary submolecule Definition 8.1(3),
 pages 67--68. The asymmetric free/fixed cut of Definition 8.3 is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

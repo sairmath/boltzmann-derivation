@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentLines
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentLines
 
 /-!
 # Regularity of the actual Section 14 root-segment split
@@ -9,6 +11,8 @@ Its original serial predecessor is on that same segment; it becomes a
 free bottom end, or was already an original free bottom end. Thus the
 actual output satisfies Definition 8.2, without an output regularity premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

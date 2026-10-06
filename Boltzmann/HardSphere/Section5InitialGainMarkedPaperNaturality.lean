@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainMarkedInputNaturality
-import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainMarkedInputNaturality
+public import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
 
 /-!
 # The corrected first PAPER step on the actual chosen source
@@ -9,6 +11,8 @@ marked isomorphism. The initial forest identity is proved from its real
 links and complete previous subset. Root labels, the epsilon coefficient,
 the original nonroot integral and every chronological PAPER factor remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

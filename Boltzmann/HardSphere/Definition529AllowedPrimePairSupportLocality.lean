@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Actual allowed-prime factor locality on the two cluster supports
@@ -21,6 +23,8 @@ independently reconstructed component factors, or split the complete (5.29)
 multiplier. In particular the certified (5.10) order factor and its unresolved
 bridge to the paper's literal overlap-order predicate are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

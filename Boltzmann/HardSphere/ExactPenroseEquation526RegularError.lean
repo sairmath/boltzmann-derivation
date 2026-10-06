@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation525526Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation525526Sums
 
 /-!
 # The multiplicity-free regular/error split after equation (5.26)
@@ -9,6 +11,8 @@ prove that the two exact Definition-5.7 predicates are disjoint.  This file
 proves that fact from the strict-versus-saturated component-count clauses and
 then derives the exact sum-type reindexing without duplicating a molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

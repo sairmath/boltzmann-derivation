@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualGlobalZeroThinRoot
-import Boltzmann.Estimates.ActualCompletedLayerExceptions
+module
+
+public import Boltzmann.Estimates.ActualGlobalZeroThinRoot
+public import Boltzmann.Estimates.ActualCompletedLayerExceptions
 
 /-!
 # Original per-layer line alternatives on the SAME global thin refinement
@@ -20,6 +22,8 @@ declared single-layer refining, and no total-R budget replaces per-layer rho.
 P12.9(8), arbitrary unrefined-layer conventions and chapter closure remain
 separate. Empty occurring lines are covered without inventing an atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Section 15: exact rank of a one-bond atom extension
@@ -10,6 +12,8 @@ both the original bond count and the atom count by one, leaving the literal
 Definition 3.13 recollision number unchanged. Selection of a transversal
 extension is a separate issue; it is not assumed in these counting theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

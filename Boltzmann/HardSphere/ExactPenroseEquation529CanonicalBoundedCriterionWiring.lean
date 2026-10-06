@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
 
 /-!
 # Canonical bounded criterion wiring for equations (5.29) and (5.15)
@@ -14,6 +16,8 @@ governing-value boundary, associated transports, flow covariance, and
 `AL'(F)` factor naturality all remain explicit.  No global rule equivariance,
 cross-`N` stability, docking inhabitant, or equation-(5.15) premise is added.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

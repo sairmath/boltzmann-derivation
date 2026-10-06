@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
-import Boltzmann.Molecule.Section14RecordedFreeReference
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
+public import Boltzmann.Molecule.Section14RecordedFreeReference
 
 /-!
 # The near step of the tally sided spine (node B5, statement)
@@ -23,6 +25,8 @@ single-atom near-event factories of node B5r.
 
 Only the statement; the proof is a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
 
 /-!
 # Identity-canonical full-tail transport for the paper-root majorant
@@ -18,6 +20,8 @@ zero-extended normalized-tail boundary used to obtain joint integrability.
 No fixed-head slice, signed marginal, or already integrated series is used to
 infer a product-space statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

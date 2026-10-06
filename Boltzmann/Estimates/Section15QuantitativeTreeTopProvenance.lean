@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopEmbedding
-import Boltzmann.Molecule.Section15RootPaddingTimeActual
-import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
-import Boltzmann.Molecule.Section15ComponentQualification
-import Boltzmann.Molecule.Section15NativeAtomComponent
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopEmbedding
+public import Boltzmann.Molecule.Section15RootPaddingTimeActual
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
+public import Boltzmann.Molecule.Section15ComponentQualification
+public import Boltzmann.Molecule.Section15NativeAtomComponent
 
 /-!
 # Section 15 trees: the same-E core provenance of the top (tree file 4c)
@@ -38,6 +40,8 @@ no particle-line or initial-link correspondence is asserted or derived.
 Nonclaims: the readback isomorphism and FRONT's padding isomorphism are
 inputs here; nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

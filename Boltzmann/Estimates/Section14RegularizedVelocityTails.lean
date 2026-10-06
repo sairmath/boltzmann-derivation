@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14RegularizedMixedLocalization
-import Boltzmann.Estimates.Section14RetainedVelocityTails
+module
+
+public import Boltzmann.Estimates.Section14RegularizedMixedLocalization
+public import Boltzmann.Estimates.Section14RetainedVelocityTails
 
 /-!
 # Removing the velocity cutoff on the actual regularized mixed source
@@ -10,6 +12,8 @@ inside each actual density. The Gaussian compensation uses ONLY original
 bottom energy, and the cutoff checks ALL original edges after recovery.
 No new source law or restriction of ambient AE statements is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

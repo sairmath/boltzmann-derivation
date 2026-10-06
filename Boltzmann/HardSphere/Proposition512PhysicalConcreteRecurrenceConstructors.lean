@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # Constructors for the physical Proposition 5.12 recurrence boundary
@@ -22,6 +24,8 @@ compatibility is required.  The constructors below therefore remove only
 hypotheses already supplied by proved naturality theorems; all geometric,
 dynamical, integrability, and source-assembly inputs remain explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

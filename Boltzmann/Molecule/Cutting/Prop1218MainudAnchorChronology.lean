@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudX1Components
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudX1Components
 
 /-!
 # Actual MAINUD anchors retain their source states and strict chronology
@@ -9,6 +11,8 @@ upper carrier and original lowest rule. Earlier anchors are absent from
 every later recorded state because their frozen focus has been exhausted.
 These are the source facts needed for the original component injections.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

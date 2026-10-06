@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
-import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
+public import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Native time-volume gain for the actual C output contact event
@@ -25,6 +27,8 @@ is only in ordinary Lebesgue measure, not in a singular source measure.
 The physical two-atom cutting identity, flux/Q integral and full P9.3
 conclusion remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

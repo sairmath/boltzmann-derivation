@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
-import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
+public import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
 
 /-!
 # Actual compression bonds for the two path pieces
@@ -10,6 +12,8 @@ The literal two-occurrence maximal empty run therefore constructs an actual
 native global compression bond. Its endpoints and label retain the original
 source injections; no bond is inferred from a count or a label alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

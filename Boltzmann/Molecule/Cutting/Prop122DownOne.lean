@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop122
-import Boltzmann.Molecule.Cutting.MonoDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122
+public import Boltzmann.Molecule.Cutting.MonoDown
 
 /-!
 # Proposition 12.2(1) for the dual algorithm DOWN
@@ -49,6 +51,8 @@ Everything that does not mention the orientation is reused verbatim from
 are themselves orientation-free.  Only the two order-sensitive steps, the shape
 of a single-atom cut and the shape of a pair cut, are redone here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

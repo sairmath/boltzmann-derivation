@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionVirtualPhases
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Boltzmann.Molecule.AssociatedReductionAdjacency
+module
+
+public import Boltzmann.Molecule.AssociatedReductionVirtualPhases
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Boltzmann.Molecule.AssociatedReductionAdjacency
 
 /-!
 # The actual ordered collision pair of an associated C-site
@@ -25,6 +27,8 @@ admissibility, normalized-label alignment, phase-alignment premise,
 prescribed-dynamics assertion, or physical-indicator factorization here.
 This file does not assert strictness of the contact coefficient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

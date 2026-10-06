@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ParameterizedSpatialDerivative
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Estimates.BolNormFatou
+module
+
+public import Boltzmann.Estimates.ParameterizedSpatialDerivative
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Estimates.BolNormFatou
 
 /-!
 # Ordinary Bol bounds for the literal totalized spatial gradient
@@ -22,6 +24,8 @@ velocity continuity, or identification of the canonical coordinate-limsup field
 at nondifferentiability points is asserted. Existing Rademacher theorems retain
 their separate EACH-velocity spatial-AE genuine-gradient interpretation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

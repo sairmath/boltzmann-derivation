@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Exact surgery for oriented line traversals
@@ -13,6 +15,8 @@ These operations do not establish list nodup, edge-fiber coverage,
 `LineEndWellFormed`, or `LinePathWellFormed`.  Those global properties require
 separate disjointness and exact-coverage proofs for the incidence under study.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToySortedGhost
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
-import Mathlib.Topology.MetricSpace.Basic
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Tactic.FunProp
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedGhost
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+public import Mathlib.Topology.MetricSpace.Basic
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Tactic.FunProp
 
 /-!
 # Original ranks at continuously perturbed pair crossings
@@ -13,6 +15,8 @@ individual comparisons for sufficiently small perturbations, so the two
 original ranks stay unchanged. This does not assert that other simultaneous
 pairs retain their ranks or that all event times are distinct.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NativeTerminalPositionMarginal
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMarginal
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Exact weighted terminal-position density on an actual residual branch
@@ -20,6 +22,8 @@ fixed-parameter native-volume identity. It does not assert joint inverse
 measurability in outer parameters, a physical prescribed-boundary source,
 or a singular-fiber/Dirac identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

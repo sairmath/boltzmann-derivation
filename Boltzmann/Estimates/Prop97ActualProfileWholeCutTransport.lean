@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationWholeCutTransport
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
+module
+
+public import Boltzmann.Molecule.ActualOperationWholeCutTransport
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
 
 /-!
 # The actual free-output port profile on one whole cut
@@ -17,6 +19,8 @@ It does not yet graft the free output's tally/refiner cuts into the parent
 tree, produce the final list's Sound/finished fields, or count original bad
 components. There are no assumptions supplying those conclusions here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

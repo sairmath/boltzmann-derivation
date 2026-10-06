@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Proposition104NoTwoOvSegments
-import Boltzmann.Molecule.LocalAdmissibleCollisionContact
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.Proposition104NoTwoOvSegments
+public import Boltzmann.Molecule.LocalAdmissibleCollisionContact
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # Pointwise physical NoTwo for Section 15's C-molecules
@@ -23,6 +25,8 @@ carrier and original molecule. No almost-everywhere specialization, external
 collision bound, endpoint-injectivity hypothesis or NoTwo assumption is used.
 The general OO persistent-contact issue is not asserted to be resolved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

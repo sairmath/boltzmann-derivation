@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # Footnote-8 certificates from ambient label permutations
@@ -26,6 +28,8 @@ Nothing here asserts equation (5.15) itself.  That statement remains the
 `Definition57Equation515AtRealizationBoundary` of a Penrose realization; this
 file only builds the relabeling that such a boundary quantifies over.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

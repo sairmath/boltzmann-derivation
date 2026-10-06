@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.HardSphere.Equation588CompressionBondTraversal
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.HardSphere.Equation588CompressionBondTraversal
 
 /-!
 # Literal source endpoints of native compression bonds
@@ -11,6 +13,8 @@ child and parent atoms. In the two-piece path sequence the strict source
 index order forces these same occurrences to be in pieces 1 and 2.
 No endpoint or port is reconstructed from an aggregate count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

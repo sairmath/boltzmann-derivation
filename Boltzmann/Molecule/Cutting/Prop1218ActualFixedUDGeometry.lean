@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondEmbedding
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondEmbedding
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 
 /-!
 # Native forests and lower properness on the actual retained output
@@ -10,6 +12,8 @@ Restrict original forests using the literal native bond embedding. With
 exact current-state degrees and ov-parenthood this supplies native UD
 structure and lower ov-properness for the actual Stage 3 remainder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

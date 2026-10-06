@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricCompositionFibers
+module
+
+public import Boltzmann.HardSphere.Section5GeometricCompositionFibers
 
 /-!
 # The actual ordered geometric operators with the original piece indicator
@@ -10,6 +12,8 @@ same original piece-support indicator on its input. Its deletion is the
 remaining reverse geometric support step, not an assumption hidden in the
 proof. One output conull set precedes ALL arbitrary real densities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

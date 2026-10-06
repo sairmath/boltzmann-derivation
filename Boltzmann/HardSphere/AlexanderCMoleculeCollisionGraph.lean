@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
+module
+
+public import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
 
 /-!
 # The collision graph of an actual C-molecule
@@ -13,6 +15,8 @@ complete molecule components. Isolated empty lines are included by the
 raw-edge quotient. No cardinality equality constructs any map here, and no
 bond-rank comparison is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # The actual target has an original crossing-threshold candidate
@@ -10,6 +12,8 @@ when cSeven is at least 3; recollisions consume at most the other half
 when cTen is at least 2. Exact actual-prefix transport supplies all these
 source facts on the same N. No candidate or selector is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

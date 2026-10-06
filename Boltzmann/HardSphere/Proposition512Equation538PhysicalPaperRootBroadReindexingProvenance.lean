@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularBroadProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularBroadProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance
 
 /-!
 # Paper-root provenance for the broad equation-(5.38) reindexing boundary
@@ -18,6 +20,8 @@ actual-side provenance, this closes every field of the combined integrated
 normalized-tail reindexing boundary from the two paper-root class-first
 boundaries alone.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

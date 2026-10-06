@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftEndReaders
+module
+
+public import Boltzmann.Molecule.Section14GraftEndReaders
 
 /-! # Proposition 14.4: complete original particle-path well-formedness of the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

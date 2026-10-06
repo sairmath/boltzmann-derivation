@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessSplit
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessSplit
 
 /-!
 # The genuine finite-family budget on the no-witness cell
@@ -9,6 +11,8 @@ members of that actual finite family, choose their uniform ports once, and
 assemble the static witness excluded by the same final cell. No cardinality
 budget, rho bound, or successful transport is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedFullKernelSource
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualNestedFullKernelSource
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Signed transport of the actual independent full FF/FX laws
@@ -17,6 +19,8 @@ the original/native profile theorem and the appropriate Fubini application.
 Empty root groups, empty bond complements and d = 0 are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ActualHalfSelectionConstants
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfSelectionConstants
 
 /-!
 # Strong thin-boundary successor of the common half constants
@@ -8,6 +10,8 @@ five/six base. Enlarge seven, then the source scale and ten/twelve, to
 supply the original half-source's stronger boundary condition and top bound.
 This successor changes no epsilon, source, tally or completed execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

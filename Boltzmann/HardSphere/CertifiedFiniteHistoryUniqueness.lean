@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CertifiedHistoryCollisionFreePropagation
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.CertifiedHistoryCollisionFreePropagation
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Same-rule uniqueness on finite actual collision histories
@@ -24,6 +26,8 @@ uniqueness conditional on two supplied certificates and their genuine
 finite histories, not existence, a uniform collision bound, selected-map
 measurability, a branch-source characterization or an AE statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

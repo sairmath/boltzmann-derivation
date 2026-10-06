@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
-import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
-import Boltzmann.HardSphere.Section5ActualErrorSplit
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
+public import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
 
 /-!
 # Corrected full prefixes at the original exceptional PAPER endpoint
@@ -17,6 +19,8 @@ factor. It is an input to the subsequent structural whole-Q readback, not
 an assertion that the lower PAPER history is already geometric. Genuine
 joint L1 and the integral interchange precede the geometric inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

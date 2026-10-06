@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation525526
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation525526
 
 /-!
 # Summation transport for equations (5.25) and (5.26)
@@ -12,6 +14,8 @@ No bijection boundary is constructed here.  In particular, the theorems do
 not turn local creation or restriction witnesses into the global uniqueness
 claims required by equations (5.25) and (5.26).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

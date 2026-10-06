@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The literal regular-contact state set is presentation independent
@@ -20,6 +22,8 @@ All dimensions, real diameters and all-edge/real-time states are retained.
 No chronology, positivity, physical dynamics, grazing-nullity or global
 Delta statement is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

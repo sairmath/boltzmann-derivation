@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleRootFiniteCompacts
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Molecule.Section14SingleRootFiniteCompacts
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Finite compact mass at the actual copied Section 14 root boundary
@@ -11,6 +13,8 @@ recovered image. Multiple copied fixed tops remain at the same supplied
 original phase. No singleton hypothesis is imposed on the regularized carrier.
 Consumer: integrability of actual localized qCase tests in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

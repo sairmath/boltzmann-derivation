@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Proposition 7.5: chronological real-time sectors
@@ -21,6 +23,8 @@ layer-monotone, does not partition (7.5) over all schedules, and does not
 construct the state-dependent product of the `Delta_n` kernels.  In
 particular it proves neither equation (7.15) nor Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

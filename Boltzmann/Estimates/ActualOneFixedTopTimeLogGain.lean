@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original one-fixed-TOP time-window epsilon gain
@@ -35,6 +37,8 @@ This proves the pointwise-test regular-source fixed-TOP time-window branch only,
 not the other support cases of (9.14), an ambient essential-supremum
 transfer, unrestricted Delta, Proposition 9.7 or Section 6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

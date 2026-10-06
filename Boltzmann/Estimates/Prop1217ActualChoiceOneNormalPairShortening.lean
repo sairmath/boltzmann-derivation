@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
-import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
+public import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
 
 /-!
 # Actual last-Two shortening and a literal final-33A expansion
@@ -21,6 +23,8 @@ transport, with only its real final-Two exclusion of Four changed. Existing
 O/C Two and Three joint backends are not rebuilt here. The nested-head reader
 for the same co-singleton is supplied separately by the imported module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupReplay
 
 /-!
 # A terminal upper degree-two cleanup on the actual partition
@@ -17,6 +19,8 @@ the same original run has exactly the recorded singleton steps and zero
 Four count. No lower no-bottom, canonical, properness or connection-loss
 certificate is needed for this producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

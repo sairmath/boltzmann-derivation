@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14FirstCutComplementLines
+module
+
+public import Boltzmann.Estimates.Section14FirstCutComplementLines
 
 /-!
 # Scalar-one native complement volume for the actual first mixed cut
@@ -8,6 +10,8 @@ complement and the actual remainder's ALL-fixed complement. Literal
 inherited-top identities determine both maps, including empty carriers.
 This is the native chart consumed by the original 14.28 source exchange.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

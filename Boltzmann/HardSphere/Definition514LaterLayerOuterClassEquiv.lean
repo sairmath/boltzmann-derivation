@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514EqualClassChoiceComponents
-import Boltzmann.HardSphere.Definition514ComponentFamilyMarkedIsoGluing
-import Boltzmann.HardSphere.Definition514LaterLayerMarkedGluing
-import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
+module
+
+public import Boltzmann.HardSphere.Definition514EqualClassChoiceComponents
+public import Boltzmann.HardSphere.Definition514ComponentFamilyMarkedIsoGluing
+public import Boltzmann.HardSphere.Definition514LaterLayerMarkedGluing
+public import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
 
 /-!
 # Exact outer class correspondence away from the initial-link layer
@@ -24,6 +26,8 @@ continues to expose both original-link coverage laws. The equivalence is
 unweighted: the paper's Fun can vary within classes, so neither (5.61) nor
 physical Penrose factorization or Proposition 5.16 follows from this alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

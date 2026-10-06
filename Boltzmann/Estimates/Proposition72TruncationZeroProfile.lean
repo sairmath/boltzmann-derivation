@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
-import Boltzmann.HardSphere.Proposition72NumericalProfiles
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
+public import Boltzmann.HardSphere.Proposition72NumericalProfiles
 
 /-!
 # Zero rho in the original truncation family
@@ -10,6 +12,8 @@ all atoms are therefore at the exceptional top. The crossing, rank and
 initial-support coordinates vanish, and the existing full fixed-profile
 carrier has the required universal exponential bound even in this case.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

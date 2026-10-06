@@ -1,8 +1,10 @@
-import Boltzmann.Main.Section14ActualSingleCRegularExtension
-import Boltzmann.Main.Section14ActualPaperRowIntegrability
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.Molecule.Section14PhysicalPrefactor
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Main.Section14ActualSingleCRegularExtension
+public import Boltzmann.Main.Section14ActualPaperRowIntegrability
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # Signed root-set pairing for the original actual single-C paper row
@@ -18,6 +20,8 @@ The one-C regular-extension theorem supplies the actual strict contact and
 the genuine forward C root output. No fixed source slice, inverse physical
 flow, Gaussian bound or conditional row-equality premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

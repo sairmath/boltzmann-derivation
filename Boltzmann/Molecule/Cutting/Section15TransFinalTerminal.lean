@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
-import Boltzmann.Molecule.Cutting.Section15TransFinalSweep
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
+public import Boltzmann.Molecule.Cutting.Section15TransFinalSweep
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
 
 /-!
 # The actual terminal UP/DOWN outputs of TRANSDN
@@ -11,6 +13,8 @@ carrier. No terminal shape or full-component conclusion is an input. The
 structural `NoTwoOvSegments` input is explicit and is not an external
 collision theorem or a proof of admissibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

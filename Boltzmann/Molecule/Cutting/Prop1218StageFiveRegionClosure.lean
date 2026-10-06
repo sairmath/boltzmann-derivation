@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveGoodClosure
-import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveGoodClosure
+public import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
 
 /-!
 # The exact original good closure removed by the given upper region Run
@@ -9,6 +11,8 @@ Original good-closure connectivity, its degree-four boundary and original
 degree lower bounds confine every actual cut. Terminal upper absorption
 gives the other inclusion, identifying the endpoint of that same Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

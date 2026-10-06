@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
-import Boltzmann.Molecule.Definition814UntouchedStarVolumeSplit
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
+public import Boltzmann.Molecule.Definition814UntouchedStarVolumeSplit
 
 /-!
 # Actual star-vector measure gluing with unchanged untouched volume
@@ -23,6 +25,8 @@ All statements remain vector-only. No contact/radial/flux/time source
 measure, singular-density replacement, printed lowest-C external-bottom
 identification or complete Proposition 8.14 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

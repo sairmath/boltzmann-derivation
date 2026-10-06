@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14UniqueThreeGoodCount
+module
+
+public import Boltzmann.Molecule.Section14UniqueThreeGoodCount
 
 /-!
 # The same complete one-three DOWN execution has a good recorded tally
@@ -7,6 +9,8 @@ Serialize the supplied counted run with its exact pair count. Zero Four
 and a positive pair count locate its first pair. Its two earlier free
 references give a good piece on each regular-contact near/far subcase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.Lemma59TruncatedIndicatorBound
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.Lemma59TruncatedIndicatorBound
 
 /-!
 # Lemma 5.9, equation (5.16): the O-atom half at the certified boundary
@@ -25,6 +27,8 @@ O-molecule itself, is not made here: it needs the Definition-3.8 event of the
 whole one-layer molecule with O-atoms on the ambient carrier, which this
 development does not yet state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

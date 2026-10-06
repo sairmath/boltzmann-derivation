@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # Section 14: original finite coordinates under the paper's root convention
@@ -8,6 +10,8 @@ Changing end statuses to the one-fixed-root convention changes neither
 the actual parent order nor the four ordered port coordinates. Explicit
 equivalences transport these existing finite objects in both directions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

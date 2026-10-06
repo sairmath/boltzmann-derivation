@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
-import Boltzmann.Molecule.Cutting.ToyPolygonCollisionRanks
-import Boltzmann.Molecule.Cutting.ToySortedOrderedPieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+public import Boltzmann.Molecule.Cutting.ToyPolygonCollisionRanks
+public import Boltzmann.Molecule.Cutting.ToySortedOrderedPieces
 
 /-!
 # Actual participating particles of each original separated polygon event
@@ -13,6 +15,8 @@ original particle. The other block is continuous by actual event separation.
 All perturbation bounds precede the sphere diameter. No associated reduction,
 maximal-piece correspondence, density support, or kernel mass is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

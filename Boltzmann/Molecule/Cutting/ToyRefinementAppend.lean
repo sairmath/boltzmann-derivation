@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Concatenation of existing chronological free-cut records
@@ -7,6 +9,8 @@ The second block starts at the actual survivor state after the first
 block's cuts. Its focus and anchor remain the same bookkeeping fields
 specified by the existing refinement recorder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

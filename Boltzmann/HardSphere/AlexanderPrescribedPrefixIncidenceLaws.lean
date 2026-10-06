@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidence
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidence
 
 /-!
 # Exact port, side and seriality laws of the constructed raw prefix
@@ -10,6 +12,8 @@ in the target, so both two-port atom valences follow from genuine fiber
 equivalences. Synthetic vacant-line edges have no incidences. Layer and
 physical trajectory realization are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

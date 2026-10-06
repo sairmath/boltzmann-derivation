@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.WeightedLatticeLocalization
-import Boltzmann.Estimates.BolLocalizationDyadicSum
+module
+
+public import Boltzmann.Estimates.WeightedLatticeLocalization
+public import Boltzmann.Estimates.BolLocalizationDyadicSum
 
 /-!
 # A uniform Gaussian coefficient for auxiliary lattice weights
@@ -14,6 +16,8 @@ The coefficient is finite without a finite unweighted lattice sum. The
 cell values are arbitrary ENNReal values. No ordinary-norm identification,
 covering, density regularity, or time evolution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixCorrespondence
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixCorrespondence
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15, Case 1: the layer quantities of `M<ℓ` are those of `M`
@@ -27,6 +29,8 @@ since every initial link and every line of the bottom layer is retained.
 Nonclaims: clauses (1b) and (1d) and the representative predicate itself are
 assembled in the qualification module, not here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

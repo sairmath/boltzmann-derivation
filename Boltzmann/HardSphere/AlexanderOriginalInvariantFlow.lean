@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
-import Boltzmann.HardSphere.AlexanderOriginalFlowInjectivity
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
+public import Boltzmann.HardSphere.AlexanderOriginalFlowInjectivity
 
 /-!
 # Actual positive-time equivalences on the original invariant carrier
@@ -10,6 +12,8 @@ literal original maps, even at incoming collision states. An inverse
 component is chosen only after surjectivity inside the same carrier has
 been proved from arbitrarily long actual past.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

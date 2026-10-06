@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixed
-import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixed
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
 
 /-!
 # Original Option 2 component executions with exact total Four cost G
@@ -11,6 +13,8 @@ records an actual original DOWN execution. Summing those constructed Four
 counters gives exactly original G. This is the component execution family;
 it does not yet claim a chronological whole-molecule concatenation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

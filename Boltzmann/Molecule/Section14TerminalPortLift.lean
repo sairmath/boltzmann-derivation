@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalWitnessReadback
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Section14TerminalWitnessReadback
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # Lift the paper's original near-position ports to their actual terminal
@@ -10,6 +12,8 @@ inverse port at that same atom. Native seriality reflects to the original
 ports, so an original nonserial near pair remains admissible. These facts
 supply witnesses for the Section 14 terminal position-gain consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

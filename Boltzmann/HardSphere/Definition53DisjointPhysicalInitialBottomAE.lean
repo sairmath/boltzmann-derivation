@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
-import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
+public import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
 
 /-!
 # Joint bottom null avoidance on the original physical initial configuration
@@ -17,6 +19,8 @@ then transfers without assuming its measurability or selecting reductions.
 This is a coordinate result, not a relation between independent partial
 trajectories and a dynamics on their union.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

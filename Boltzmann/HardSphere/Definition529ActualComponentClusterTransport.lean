@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
 
 /-!
 # Actual component cluster transport on the original physical carrier
@@ -20,6 +22,8 @@ asserted here. No full molecule-data isomorphism, reduction-indicator
 comparison, prescribed-flow covariance, certified-order factorization, or
 equation-(5.14)/(5.59) identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

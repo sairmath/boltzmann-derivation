@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Positional shape correspondence along the same actual main run
@@ -11,6 +13,8 @@ fixed remainder, using the current original-atom map at each step. It proves
 the three shape equivalences before any filtered counts are taken. It does
 not choose a different run or assert a quantitative Model I bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootFaithfulness
-import Boltzmann.Molecule.DisjointUnionNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootFaithfulness
+public import Boltzmann.Molecule.DisjointUnionNaturality
 
 /-!
 # Component-partition assembly for physical equation (5.26)
@@ -18,6 +20,8 @@ paper-root restricted forward map, but it does not prove pair surjectivity or
 physical canonical reconstruction and makes no claim of a complete
 equation-(5.26) bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

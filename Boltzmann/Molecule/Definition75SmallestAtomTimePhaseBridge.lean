@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
-import Boltzmann.Molecule.Definition75SmallestAtomPhaseBridge
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
+public import Boltzmann.Molecule.Definition75SmallestAtomPhaseBridge
 
 /-!
 # Proposition 7.5: combined original-source phase and time coordinates
@@ -19,6 +21,8 @@ Only ordinary nonnegative Lebesgue integrals are reindexed. No singular
 kernel factorization, strict-endpoint replacement, removed-atom collision
 formula, trajectory-indicator recursion, or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

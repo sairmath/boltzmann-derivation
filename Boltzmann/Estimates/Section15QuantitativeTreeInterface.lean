@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeArithmetic
-import Boltzmann.Estimates.Section15QuantitativeTreeClassified
-import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
-import Boltzmann.Estimates.Section15QuantitativeTreeIncidenceMatch
-import Boltzmann.Molecule.Cutting.Section15WordNativeSource
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeArithmetic
+public import Boltzmann.Estimates.Section15QuantitativeTreeClassified
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
+public import Boltzmann.Estimates.Section15QuantitativeTreeIncidenceMatch
+public import Boltzmann.Molecule.Cutting.Section15WordNativeSource
 
 /-!
 # Section 15 trees: the interface consumed by the Section 9.2 rate
@@ -71,6 +73,8 @@ Nonclaims: no branch producer, Proposition 9.7 variant, selection, removal,
 provenance, transport, word or ledger is constructed, and nothing about
 Proposition 6.3 or the Section 9.2 rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

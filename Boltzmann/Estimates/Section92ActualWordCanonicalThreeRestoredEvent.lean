@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
 
 /-!
 # The original PLUS leaf restoration consumes its real C-three event
@@ -13,6 +15,8 @@ The original good-three event is then consumed on that target's actual
 frame, with its already fixed gain/link alternatives and free parameters.
 No target qualification or expected integral bound is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

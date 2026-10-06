@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Complete fixed-profile finite-code bound with one exponential atom factor
@@ -10,6 +12,8 @@ profile sums, not a molecule-counting or encoding hypothesis. The forest
 constant is independent of the number of layers. The original-real-scale
 application must derive these numerical inputs from its original source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

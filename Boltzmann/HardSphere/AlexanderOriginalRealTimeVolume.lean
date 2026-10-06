@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeFlow
-import Boltzmann.HardSphere.AlexanderOriginalReverseVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeFlow
+public import Boltzmann.HardSphere.AlexanderOriginalReverseVolume
 
 /-!
 # Whole-real-time volume transport on the actual original invariant carrier
@@ -16,6 +18,8 @@ nonoverlap volume. Borel measurability of a raw null-modified representative
 is not asserted. Physical trajectory laws apply on the displayed invariant
 carrier, not on the stationary complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

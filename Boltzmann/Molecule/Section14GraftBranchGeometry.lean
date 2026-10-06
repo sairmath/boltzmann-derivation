@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftBranchCarriers
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchCarriers
 
 /-! # Proposition 14.4: original branch endpoints and port uniqueness -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

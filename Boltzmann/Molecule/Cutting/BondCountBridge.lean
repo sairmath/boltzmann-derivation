@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.SigmaCount
-import Boltzmann.Molecule.Recollision
+module
+
+public import Boltzmann.Molecule.Cutting.SigmaCount
+public import Boltzmann.Molecule.Recollision
 
 /-!
 # The two readings of `#bond` are one count
@@ -58,6 +60,8 @@ union of maximal ov-segments.  Nothing here needs an acyclicity, regularity or
 particle-line certificate: only the oriented-bond certificate
 `BondOrientationWellFormed`, which is what names the two endpoints of a bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCOnlyForestDeletion
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.ActualCOnlyForestDeletion
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Actual single-layer feedback selection and raw deleted-cluster budgets
@@ -27,6 +29,8 @@ Original-cycle reflection and the resulting original NoBondCycle result
 remain separate from this cluster-budget assembly.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

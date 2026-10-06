@@ -1,4 +1,6 @@
-import Boltzmann.Main.AllVelocityBolNormBridge
+module
+
+public import Boltzmann.Main.AllVelocityBolNormBridge
 
 /-!
 # The same representative's ordinary norm along the reserved schedule
@@ -24,6 +26,8 @@ evolution with a weight schedule still above beta. It proves neither an
 O(shift) evolved increment bound, gradient propagation, full (A.5), nor
 Theorem 1. No representative is selected again or silently substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

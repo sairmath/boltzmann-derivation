@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # Original fixed-side exhaustion of a singleton elementary component
@@ -27,6 +29,8 @@ The mixed witnesses have exactly the literal atom/side/form properties
 needed by the actual mixed component presentation theorem. This
 classification uses only the existing public structural providers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

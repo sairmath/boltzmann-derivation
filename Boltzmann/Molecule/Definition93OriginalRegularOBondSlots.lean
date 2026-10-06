@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Original regular O fixed-end/bond slot exclusions
@@ -20,6 +22,8 @@ choice of physical source, or measure assertion. They discharge the illegal
 serial O branches in the finite orientation reduction, not the entire
 33A classification or the analytic/physical Proposition9.3 statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

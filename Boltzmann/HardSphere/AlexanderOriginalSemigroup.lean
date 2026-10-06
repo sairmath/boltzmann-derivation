@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalTimeShift
-import Boltzmann.HardSphere.AlexanderOriginalWellPosedness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalTimeShift
+public import Boltzmann.HardSphere.AlexanderOriginalWellPosedness
 
 /-!
 # The actual original forward dynamics on its exact existence domain
@@ -11,6 +13,8 @@ and the genuine restart theorem proves invariance and the semigroup law.
 No measurability, volume preservation, inverse, or negative-time extension
 is asserted by this forward construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

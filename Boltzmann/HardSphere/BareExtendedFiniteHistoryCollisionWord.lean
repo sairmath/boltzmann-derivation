@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # A genuine collision word for a bare finite E-history
@@ -27,6 +29,8 @@ The regular-horizon finite-history hypothesis is explicit. This proves
 coverage of a GIVEN certificate, not trajectory existence, word-code
 uniqueness, disjoint sources or a global physical measure law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

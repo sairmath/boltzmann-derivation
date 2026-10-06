@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationReadback
-import Boltzmann.Molecule.ActualNativeTerminalCanonicalPairing
+module
+
+public import Boltzmann.Molecule.ActualOperationReadback
+public import Boltzmann.Molecule.ActualNativeTerminalCanonicalPairing
 
 /-!
 # (8.8) and (8.9) on actual staged operation sequences
@@ -32,6 +34,8 @@ coordinates of the current actual tree.
   the ordered atom-block sense, to the legacy run of its schedule, with the
   legacy legality PRODUCED by the staged data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

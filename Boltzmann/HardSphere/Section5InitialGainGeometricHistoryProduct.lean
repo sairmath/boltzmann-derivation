@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
 
 /-!
 # Corrected full-source history in the same native geometric product
@@ -14,6 +16,8 @@ readers remain the existing ones. The exact zero input is the real whole
 initial-link/birth input times the actual decorated gain scalar, once.
 No source with isolated vertices is coerced into the old source carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

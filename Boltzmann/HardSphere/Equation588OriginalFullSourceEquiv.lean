@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588OriginalFullSourceInjectivity
-import Boltzmann.HardSphere.Equation587OriginalTargetCoverage
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+module
+
+public import Boltzmann.HardSphere.Equation588OriginalFullSourceInjectivity
+public import Boltzmann.HardSphere.Equation587OriginalTargetCoverage
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
 
 /-!
 # Original full source choices correspond to all original full target classes
@@ -12,6 +14,8 @@ Together with native recovery and rooted section rigidity this proves a
 bijection, with coefficient ONE, on precisely the original full domains.
 The broader fixed-end carriers are not silently identified with them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

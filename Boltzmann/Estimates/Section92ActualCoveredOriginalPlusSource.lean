@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusAmplitude
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
-import Boltzmann.Estimates.Section92ActualCoveredLatticeSourceEnvelope
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusAmplitude
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+public import Boltzmann.Estimates.Section92ActualCoveredLatticeSourceEnvelope
 
 /-!
 # The original PLUS source with its literal Covered bottom factors
@@ -12,6 +14,8 @@ Strict earlier-layer measurability and the same solution's ordinary Bol
 bound produce its measurable Gaussian amplitude. The original line count
 and empty product are retained; no word rate or payment is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

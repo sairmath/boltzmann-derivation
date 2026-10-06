@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.AssociatedReductionAdjacency
-import Boltzmann.Molecule.ODeletionCSkeleton
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.AssociatedReductionAdjacency
+public import Boltzmann.Molecule.ODeletionCSkeleton
 
 /-!
 # Comparison of reduction witnesses along one particle line
@@ -17,6 +19,8 @@ per-line core of Remark 3.9's uniqueness of C-molecule reductions.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

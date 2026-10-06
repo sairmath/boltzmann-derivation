@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
+module
+
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
 
 /-!
 # Retained initial-density tensor representation
@@ -26,6 +28,8 @@ identify the other factors in equation (5.79), construct `H0` or a Penrose
 output, prove an initial cumulant or Proposition 5.18, or derive a zero-time
 correlation estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

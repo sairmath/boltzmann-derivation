@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoStepSingletonComposition
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoStepSingletonComposition
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
 
 /-!
 # Original lower singletons through the whole actual component trace
@@ -9,6 +11,8 @@ retained carrier's tally. The regional singleton reader tracks every
 original lower atom through both branch decisions. The same composed
 initial tally retains exact total Four and absence of 33B/44.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
 
 /-!
 # Prototype: actual unordered-pair coverage of the four polygon groups
@@ -8,6 +10,8 @@ label in an explicit block. Coverage and uniqueness use the original label
 formulas and pointwise inverse identities, not equal cardinalities. No
 incoming velocity or physical-rank assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

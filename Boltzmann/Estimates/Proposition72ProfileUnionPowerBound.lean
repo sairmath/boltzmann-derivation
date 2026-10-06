@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72CompleteCodePowerBound
-import Boltzmann.HardSphere.Proposition72NumericalProfiles
+module
+
+public import Boltzmann.Estimates.Proposition72CompleteCodePowerBound
+public import Boltzmann.HardSphere.Proposition72NumericalProfiles
 
 /-!
 # Bound the whole finite profile union with the original atom exponential
@@ -9,6 +11,8 @@ The original fixed total atom count bounds each layer coordinate; each
 profile's exact rho identity bounds roots, extra edges, initial links and
 every injectively indexed interface. No molecule-counting premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

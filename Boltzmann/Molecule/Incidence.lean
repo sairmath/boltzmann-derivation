@@ -1,4 +1,6 @@
-import Mathlib.Data.Fintype.Card
+module
+
+public import Mathlib.Data.Fintype.Card
 
 /-!
 # Finite molecule incidence data
@@ -11,6 +13,8 @@ paths, seriality, layers, roots, initial-link endpoints, or a full molecule.
 Edges are identities in their own finite type. In particular, nothing in this
 representation collapses distinct parallel bonds to one simple-graph edge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

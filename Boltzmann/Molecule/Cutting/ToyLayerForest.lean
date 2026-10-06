@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
-import Boltzmann.Molecule.Cutting.ToyComponents
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
+public import Boltzmann.Molecule.Cutting.ToyComponents
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Section 11.6: attaching middle trees to the top forest
@@ -10,6 +12,8 @@ induced bond multigraph. Internal edges use their original forest accounting;
 each joining bond uses a distinct middle-component root. The construction
 therefore preserves all atom and bond identities, including multiplicities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

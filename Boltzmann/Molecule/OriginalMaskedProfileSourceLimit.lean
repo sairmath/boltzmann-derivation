@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalHybridRegularSourceLimit
-import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
+module
+
+public import Boltzmann.Molecule.OriginalHybridRegularSourceLimit
+public import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
 
 /-!
 # Original masked local profiles converge to the regular joint source
@@ -25,6 +27,8 @@ The nonfull target is the actual joint pushforward, not an independently
 conditioned fixed-end fiber. No full mixed-fixed operator claim is made.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

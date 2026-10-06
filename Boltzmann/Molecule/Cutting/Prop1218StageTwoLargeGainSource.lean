@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeCarrierGain
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhasePotentialSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeCarrierGain
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhasePotentialSource
 
 /-!
 # Actual seed-component gain on the unchanged original large-carrier phase
@@ -16,6 +18,8 @@ positive rho-scale conclusion is asserted without the source large-branch
 threshold, and no remaining lower execution or complete obligation is
 constructed by this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

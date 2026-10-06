@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.AECollisionProductLocalization
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+module
+
+public import Boltzmann.Estimates.AECollisionProductLocalization
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # Actual collision gain and loss localization after partner integration
@@ -16,6 +18,8 @@ remains inside the AE phase statement. The same one-factor essential
 bound, positive time gap, weight ordering and explicit Euclidean covering
 premise are retained. No pointwise upgrade or assertion of (A.5) is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

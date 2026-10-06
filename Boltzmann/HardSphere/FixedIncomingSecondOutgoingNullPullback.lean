@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Fixed-incoming second-outgoing null-set pullback in source dimensions
@@ -31,6 +33,8 @@ No velocity-pair AE event is restricted to a fixed incoming fiber. No
 density bound, representative regularity, spatial cover, norm estimate,
 or Appendix-A collision estimate is inferred from this geometric theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ErrorProposition98
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.Section92ErrorProposition98
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The two-family P9.8 bound inside the same mixed retained word
@@ -16,6 +18,8 @@ The existing geometric Selection has a mixed free-spine skeleton. This
 local application does not claim arbitrary legal-operation coverage or the
 remaining joint clock and Y estimate (9.75), and its threshold is fixed-tau.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

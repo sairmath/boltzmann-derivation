@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Exact regular-state clock covariance on the original carriers
@@ -23,6 +25,8 @@ bottom volume and a real shift parameter, not an assertion that ambient
 time-null sets pull back through a Dirac measure. No exceptional-set,
 physical-indicator, global flow or input-sign identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

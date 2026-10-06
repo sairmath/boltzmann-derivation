@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Literal free-transport paths along original particle-line traversals
@@ -21,6 +23,8 @@ yet an assembled particle configuration or topological reduction. Empty
 lines remain a separate singleton-edge case. No time-domain, measure,
 physical-indicator or Proposition 7.5 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProofTree
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNear
-import Boltzmann.Molecule.Section14OriginalNearPorts
-import Boltzmann.Molecule.Section14ReferenceTallyIndices
-import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
-import Boltzmann.Molecule.Section14FixedTopSpineFixedPortsProof
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProofTree
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNear
+public import Boltzmann.Molecule.Section14OriginalNearPorts
+public import Boltzmann.Molecule.Section14ReferenceTallyIndices
+public import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
+public import Boltzmann.Molecule.Section14FixedTopSpineFixedPortsProof
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # The near step of the tally sided spine (node B5, proof of `TallyNearStatement`)
@@ -36,6 +38,8 @@ the regular-contact readback (`terminal_internal_near_ports`, `terminal_earlier_
 transports the original near reference ends to it, and the single-atom leaf factories give the
 gain (`nearGain_of_internal`, `nearGain_of_external`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

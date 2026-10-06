@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Actual named angular tuples with normals outermost
@@ -13,6 +15,8 @@ Only independent angular coordinates are regrouped. No current-state kept
 kernel is permuted, no sphere marginal is forgotten or normalized, and no
 support, velocity-image or product-volume estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

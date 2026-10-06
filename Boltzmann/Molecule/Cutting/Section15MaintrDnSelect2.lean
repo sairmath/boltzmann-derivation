@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroConclusion
-import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroConclusion
+public import Boltzmann.Molecule.Cutting.Section15TransFinalCarrier
 
 /-!
 # The same actual SELECT2 choice under the MAINTRDN top-end hypothesis
@@ -12,6 +14,8 @@ the existing literal-path saturation theorems. In particular no equality
 between unrelated noncomputable SELECT2 choices is asserted, and the
 working macro is still the original actual unreversed molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

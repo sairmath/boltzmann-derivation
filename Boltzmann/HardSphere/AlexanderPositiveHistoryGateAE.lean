@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # Almost-everywhere physical certificates with exact source history gates
@@ -12,6 +14,8 @@ soundness certificate is postulated. Singular-state certified existence,
 the zero-layer first band and printed atom-count identification remain
 outside this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

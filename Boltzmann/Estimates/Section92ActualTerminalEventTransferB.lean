@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
-import Boltzmann.Estimates.Section92ActualTerminalEmptyEndMassB
+module
+
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+public import Boltzmann.Estimates.Section92ActualTerminalEmptyEndMassB
 
 /-!
 # The terminal event transfer of the extended fold
@@ -87,6 +89,8 @@ the literal form of the two terminal hypotheses of
 No node transfer, no (9.54) count, no Proposition 9.7 and no rate. The
 (3e)/(3f) initial-link gains are not produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

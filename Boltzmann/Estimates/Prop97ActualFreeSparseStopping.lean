@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessRhoBudget
-import Boltzmann.Estimates.Prop1217ActualSparseStoppingCoverage
-import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
-import Boltzmann.Estimates.Prop1217ActualOutputGoodnessMetadata
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessRhoBudget
+public import Boltzmann.Estimates.Prop1217ActualSparseStoppingCoverage
+public import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
+public import Boltzmann.Estimates.Prop1217ActualOutputGoodnessMetadata
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # The actual bounded-rho sparse stopping program on one original leaf
@@ -15,6 +17,8 @@ all tests read the same physical phases and clocks through the existing
 state reader. A filled code keeps its distinct good positions through
 this same refinement and profile. This is not the whole (9.51) ledger.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

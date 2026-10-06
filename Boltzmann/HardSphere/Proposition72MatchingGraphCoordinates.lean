@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualAdjacentLayerMatching
-import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualAdjacentLayerMatching
+public import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
 
 /-!
 # Full matching graphs in common code-dependent line coordinates
@@ -11,6 +13,8 @@ pair subsets of that cardinality. The existing polynomial estimate holds
 on this carrier, while equality of two actual graphs proves the forward
 matching square through the common line coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

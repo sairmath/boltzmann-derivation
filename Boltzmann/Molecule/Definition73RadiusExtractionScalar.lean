@@ -1,6 +1,8 @@
-import Mathlib.MeasureTheory.Integral.Lebesgue.Add
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Definition 7.3: the finite positive radius-extraction scalar
@@ -21,6 +23,8 @@ These statements do not supply an aggregate spatial identity, extract a
 fixed-radius disintegration, or prove a global associated Delta identity or
 the complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

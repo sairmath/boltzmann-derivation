@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
-import Boltzmann.Molecule.Definition73ForwardKernelTransport
+module
+
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
+public import Boltzmann.Molecule.Definition73ForwardKernelTransport
 
 /-!
 # Proposition 7.5: actual head-boundary support of retained kernels
@@ -19,6 +21,8 @@ No chronological restriction, initial-seed independence, global associated
 Delta measure, physical indicator recursion or full Proposition 7.5 is
 claimed. No kernel normalization hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

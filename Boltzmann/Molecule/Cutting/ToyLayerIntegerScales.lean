@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # Exact integer-log specializations of the existing source scales
@@ -15,6 +17,8 @@ terminal value is rounded before a power is taken. No new cap is defined.
 The qualitative source hierarchies and analytic dependency packages remain
 outside this numerical statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

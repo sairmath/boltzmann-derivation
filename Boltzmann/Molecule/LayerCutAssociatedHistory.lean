@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.LayerCutAssociatedMotion
-import Boltzmann.Molecule.Definition73AssembledClockCovariance
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+module
+
+public import Boltzmann.Molecule.LayerCutAssociatedMotion
+public import Boltzmann.Molecule.Definition73AssembledClockCovariance
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
 
 /-!
 # Actual associated cut geometry with the same closed local history
@@ -16,6 +18,8 @@ trajectory on the original occurring-line carrier, including empty lines.
 No target reduction, history equality or selected-flow identity is assumed.
 Identification with a different source-piece carrier remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

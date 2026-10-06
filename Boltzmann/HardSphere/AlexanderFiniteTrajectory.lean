@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKTrajectoryNormalization
-import Boltzmann.HardSphere.FreeFlight
-import Mathlib.Topology.Algebra.Order.Floor
+module
+
+public import Boltzmann.HardSphere.BFKTrajectoryNormalization
+public import Boltzmann.HardSphere.FreeFlight
+public import Mathlib.Topology.Algebra.Order.Floor
 
 /-!
 # Actual trajectories reconstructed from finite physical collision data
@@ -13,6 +15,8 @@ by straight free flight, without a further terminal event.
 This constructor does not assert a governing collision/overlap rule or
 existence of the finite physical data. Those are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

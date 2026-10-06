@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
-import Boltzmann.HardSphere.Section5ActualResidualFamilyIteration
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
-import Boltzmann.Main.Proposition518Equation570CumulantFamilyConstructor
+module
+
+public import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
+public import Boltzmann.HardSphere.Section5ActualResidualFamilyIteration
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
+public import Boltzmann.Main.Proposition518Equation570CumulantFamilyConstructor
 
 /-!
 # The actual initial coherent tensor expansion with zero residual
@@ -15,6 +17,8 @@ L1 and disjoint tensor L1 producers give every coefficient L1 by induction.
 This constructs the initial input of the actual Chapter 5 recurrence; no
 initial expansion, residual bound or local Penrose identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

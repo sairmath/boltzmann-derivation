@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudX1Child
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudX1Child
 
 /-!
 # Original X1 childless atoms inject into original ov-components
@@ -9,6 +11,8 @@ Its one-child hypothesis is proved for fixed original X1 by actual port
 geometry. Thus the possible X1 charges inject into the original components
 appearing in Proposition 13.13, without an assumed counting certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

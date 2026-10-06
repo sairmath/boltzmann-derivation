@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedWordMatcher
-import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
+module
+
+public import Boltzmann.Molecule.Section15PrescribedWordMatcher
+public import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
 
 /-!
 # The deterministic prescribed matcher depends only on the closed history
@@ -14,6 +16,8 @@ germ is deliberately excluded, including at actual terminal collisions.
 No governing oracle, layer index, total finite-history assumption or AE
 specialization is present. The legacy zeroLayer_empty field is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

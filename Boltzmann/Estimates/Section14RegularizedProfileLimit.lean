@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleRootProfileLimit
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+module
+
+public import Boltzmann.Molecule.Section14SingleRootProfileLimit
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
 
 /-!
 # Original single-root profiles target the actual regularized density
@@ -12,6 +14,8 @@ inverse free transport and full Q remain. This is the original-source
 limit input for (14.28)/P6.1, not a profile limit on independently varied
 copied fixed ends or a native terminal-composition theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

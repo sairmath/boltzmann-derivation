@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.Section5ActualComponentFlow
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.Section5ActualComponentFlow
 
 /-!
 # The actual full flow in a full molecule's own particle chart
@@ -10,6 +12,8 @@ actual causal chart covariance identifies the independently selected
 representatives on one physical input conull set, for all times. No BODY
 event, reduction, certificate or trajectory equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

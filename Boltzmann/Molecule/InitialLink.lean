@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Layering
-import Mathlib.Data.Sym.Sym2
+module
+
+public import Boltzmann.Molecule.Layering
+public import Mathlib.Data.Sym.Sym2
 
 /-!
 # Initial links of molecule particle lines
@@ -17,6 +19,8 @@ condition `ellLo = 1` when a link exists, are kept in a separate
 well-formedness certificate. Empty ends remain valid endpoints because they
 are members of `RawIncidence.BottomEnd` by convention.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

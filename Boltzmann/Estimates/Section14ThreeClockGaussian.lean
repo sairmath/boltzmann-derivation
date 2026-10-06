@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ThreeBottomAngularNormal
-import Boltzmann.Estimates.Section14ThreeTopAngularNormal
-import Boltzmann.Estimates.Section14SupportedCausalNormal
+module
+
+public import Boltzmann.Estimates.Section14ThreeBottomAngularNormal
+public import Boltzmann.Estimates.Section14ThreeTopAngularNormal
+public import Boltzmann.Estimates.Section14SupportedCausalNormal
 
 /-!
 # Ordinary Three Gaussian integration preserves the original clock test
@@ -13,6 +15,8 @@ projected strict-clock domain with the SAME P9.8 prefactor in14.28/P6.1.
 No independent time-window replacement or whole physical source identity
 is asserted. Both fixed orientations and C/O signs are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

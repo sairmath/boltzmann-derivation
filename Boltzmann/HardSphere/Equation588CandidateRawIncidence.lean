@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalPortRedirection
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalPortRedirection
 
 /-!
 # Equation (5.88): candidate raw incidence and exact arity boundary
@@ -13,6 +15,8 @@ The construction deliberately stops before line-path well-formedness.  It
 does not yet define layer data or a molecule and therefore does not assert
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Independent actual union residual-Dirac measure
@@ -26,6 +28,8 @@ actual measure identity, not by extending weak convergence to indicators.
 This is not the independent FF/FX/X native mixed-fixed operator join, an
 arbitrary original-fixed-parameter law, or an unrestricted Delta theory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

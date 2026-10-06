@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # One native complementary top coordinate at every literal fixed-top tuple
@@ -21,6 +23,8 @@ EXISTING retained kernel. No actual singular source marginal is replaced
 by product volume. No terminal C surface formula, mixed fixed-bottom
 disintegration, unrestricted Delta, or global Proposition 8.14 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

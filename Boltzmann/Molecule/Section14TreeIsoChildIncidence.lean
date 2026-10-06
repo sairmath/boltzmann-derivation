@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14TreeIsoChildSlots
-import Boltzmann.Molecule.Section14DescendantIsoCarriers
-import Boltzmann.Molecule.Section14TreeRawIsoExtension
+module
+
+public import Boltzmann.Molecule.Section14TreeIsoChildSlots
+public import Boltzmann.Molecule.Section14DescendantIsoCarriers
+public import Boltzmann.Molecule.Section14TreeRawIsoExtension
 
 /-! # Proposition 14.4: a whole-tree isomorphism induces the original child isomorphism -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

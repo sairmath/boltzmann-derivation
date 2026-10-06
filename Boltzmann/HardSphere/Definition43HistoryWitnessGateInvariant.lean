@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43EmptyEventGate
-import Boltzmann.HardSphere.Definition43PositiveHistoryGateInvariant
+module
+
+public import Boltzmann.HardSphere.Definition43EmptyEventGate
+public import Boltzmann.HardSphere.Definition43PositiveHistoryGateInvariant
 
 /-!
 # The existing Definition 4.3 gate depends only on a noncollision history
@@ -19,6 +21,8 @@ history. It is not proved for every history or every time in this module.
 No witness is constructed, and no reduction oracle or selected-map
 measurability is assumed or established.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

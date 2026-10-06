@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedReductionFrontierRightGerm
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionFrontierRightGerm
 
 /-!
 # Actual successor-frontier positions equal the incoming event positions
@@ -16,6 +18,8 @@ The argument includes zero and terminal-window events because the
 certificate is global and the right filter on nonnegative time is
 nontrivial. No later in-window query or separation premise is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

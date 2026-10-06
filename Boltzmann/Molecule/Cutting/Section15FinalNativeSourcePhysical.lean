@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativeSource
-import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativeSource
+public import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
 
 /-!
 # Actual prescribed data removes the NoTwo and orientation inputs
@@ -17,6 +19,8 @@ internal same-E realization and independent pointwise subsystem BFK input
 are unchanged. This is not the unrestricted source proposition or the
 exact-root equation (3.20) / Proposition 6.3 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

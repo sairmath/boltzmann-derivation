@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCyclePotential
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLinearBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCyclePotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLinearBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
 
 /-!
 # The actual upper cycle bound telescopes on the same fixed-hull trace
@@ -11,6 +13,8 @@ by the pair count of its literal full list. Its own suffix supplies the
 next no-single and upper terminal conditions. Induction over the original
 LargeTrace adds these bounds and cancels the intermediate potentials.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

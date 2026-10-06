@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ZeroOrderCarriers
-import Boltzmann.HardSphere.ExactDefinition320TFinite
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderCarriers
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
 
 /-!
 # The original zero-order source has at most one class
@@ -8,6 +10,8 @@ Use all five original carriers, their incidence and layer data, and the
 literal root label to identify any two actual zero-order T representatives.
 This supplies the multiplicity step for the physical free term in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

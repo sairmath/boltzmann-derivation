@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentSingletonShapes
-import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentSingletonShapes
+public import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 
 /-!
 # Original selected Two pieces produce their actual native analytic bound
@@ -13,6 +15,8 @@ presentation and native schedule precedes analytic parameters. Empty
 components remain in the original free output. This is one actual piece,
 not arbitrary measurable sharp tests or full cut-tree composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

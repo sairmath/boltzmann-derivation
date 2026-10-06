@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Native phase volume for the actual general-cut incidence
@@ -14,6 +16,8 @@ This is ordinary coordinate volume, not a singular contact-measure or
 whole-domain identity. New fixed phases, O factors, component outputs and
 the full ordered associated operator still require their own exact bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

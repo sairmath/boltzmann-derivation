@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
-import Boltzmann.Molecule.Cutting.ToyRefinementCounts
-import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
+public import Boltzmann.Molecule.Cutting.ToyRefinementCounts
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
 
 /-!
 # Goodness counts on the actual nested main-algorithm outputs
@@ -10,6 +12,8 @@ carrier and reader-image support. Its goodness predicate is proved
 pointwise equivalent to the existing ambient thirty-three predicate,
 before list counts and then macro counts are added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

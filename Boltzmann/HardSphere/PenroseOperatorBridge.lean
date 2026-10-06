@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.AssociatedTransport
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.AssociatedTransport
 
 /-!
 # Exact operator bridges for Definition 5.7(2)
@@ -28,6 +30,8 @@ construction (5.29).  Equation (5.14) still necessarily uses the named
 disconnected-union realization boundary because the molecule core has no
 carrier-level disjoint-union constructor.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
 
 /-!
 # Fixed-top mixed C/O cut composition (Stage B): statement
@@ -51,6 +53,8 @@ statements `MixedFixedRootCompositionTopFixedStatement` and
 assumed anywhere. No signed, `L¹`, positive/negative or forest/class
 statement is made, and no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

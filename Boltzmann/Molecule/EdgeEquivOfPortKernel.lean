@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LinePath
-import Mathlib.Logic.Equiv.Set
+module
+
+public import Boltzmann.Molecule.LinePath
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Full edge carriers from exact port-edge kernels and empty-edge carriers
@@ -17,6 +19,8 @@ and port-free empty edges. No total cardinality comparison is used. In
 particular this construction does NOT infer fixed/free end status from
 port counts, or assert an edge-form or complete-incidence isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

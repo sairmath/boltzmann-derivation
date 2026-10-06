@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTopCNativeGeometry
-import Boltzmann.Molecule.ActualTopCSourceAngular
-import Boltzmann.Molecule.ActualFreeChildClassPreservation
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeGeometry
+public import Boltzmann.Molecule.ActualTopCSourceAngular
+public import Boltzmann.Molecule.ActualFreeChildClassPreservation
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 
 /-!
 # Actual copied top anchor on the own free regular source
@@ -13,6 +15,8 @@ actual free-child class theorem connects that boundary to the actual copied
 class anchor. Only regular contact of the SAME free source turns this finite
 class relation into a phase equality. No weighted or ambient AE is transferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.SlotTreePlaneEncoding
-import Mathlib.Data.Finset.Preimage
+module
+
+public import Boltzmann.Combinatorics.SlotTreePlaneEncoding
+public import Mathlib.Data.Finset.Preimage
 
 /-!
 # Exact reconstruction of a fixed-slot tree from its finite path domain
@@ -10,6 +12,8 @@ construction is by strictly decreasing domain cardinality, and recovers
 the original domain exactly. Its genuine vertex count is the original
 domain cardinality; no depth cutoff or size estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

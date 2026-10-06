@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWord
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
-import Boltzmann.Molecule.Section15CausalPhysicalWordBranch
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWord
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+public import Boltzmann.Molecule.Section15CausalPhysicalWordBranch
 
 /-!
 # Actual physical source coverage for the causal collision-history rule
@@ -18,6 +20,8 @@ measurable flow or the physical error identity (3.20). In particular no
 certificate is assigned to a bad initial configuration. Finiteness and
 AE certificate existence remain explicit independent upstream inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

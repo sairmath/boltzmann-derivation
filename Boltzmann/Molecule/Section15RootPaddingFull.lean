@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPaddingWord
-import Boltzmann.Molecule.Section15ComponentQualification
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingWord
+public import Boltzmann.Molecule.Section15ComponentQualification
 
 /-!
 # Fullness of the actual root-padded collision source
@@ -12,6 +14,8 @@ preserves its exact original edge forms. Thus its padded source is full
 without assuming fullness or identifying a nonfull free cut with a full
 molecule. This is not a general nonfull Proposition 15.1 reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

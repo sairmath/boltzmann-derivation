@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PhysicalSourceDeletionSupport
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSourceDeletionSupport
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
 
 /-!
 # Actual source activity on the existing normalized orbit representatives
@@ -16,6 +18,8 @@ The physical source boundary remains an input. Neither an arbitrary class
 identification nor static literal-forest coverage is assumed or concluded.
 No orbit-sum cancellation argument or new operator is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

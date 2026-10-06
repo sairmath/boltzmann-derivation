@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Every supplied mixed Two tuple is read back by its genuine native source
@@ -12,6 +14,8 @@ including singular tuples. Consumer: supported Two reverse integration
 with the original Section14 allocation on route14.28/P6.1. No native-volume
 AE identity is traced to an inherited boundary measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

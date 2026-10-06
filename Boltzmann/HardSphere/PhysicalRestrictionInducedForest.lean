@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRestrictionSelection
-import Boltzmann.Combinatorics.RootedPenroseInducedChosenRegime
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionSelection
+public import Boltzmann.Combinatorics.RootedPenroseInducedChosenRegime
 
 /-!
 # Constructing an actual physical local forest from an original forest
@@ -14,6 +16,8 @@ physical local selection-range member, not a postulated local forest.
 The same capacity and original raw-edge identities are retained. No
 Case-2 deletion locality or dynamical factor identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

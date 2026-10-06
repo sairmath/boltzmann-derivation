@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
 
 /-!
 # Persistence through the recorded single-component DOWN operations
@@ -13,6 +15,8 @@ statements. For the original large carrier, component containment also
 proves that every atom outside it remains present. No new run is selected,
 and no preservation of upper port forms or upper degrees is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

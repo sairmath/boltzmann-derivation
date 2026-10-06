@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
-import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
+public import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
 
 /-!
 # Regularity of the actual sparse physical owner forest
@@ -23,6 +25,8 @@ O-joined retained component nor constructs local associated transport,
 semantic restriction closure, or a complete local retained boundary. The
 existing physical split/retained link remains an explicit input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

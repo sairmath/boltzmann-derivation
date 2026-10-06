@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
 
 /-!
 # Physical labels on the exact restricted deletion comparison
@@ -14,6 +16,8 @@ This constructs a physical labeled-molecule isomorphism from the proved
 data isomorphism and its literal ambient line reader. It introduces no
 label-coherence hypothesis and asserts no prescribed-flow compatibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

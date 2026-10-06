@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeCapsBridge
-import Boltzmann.Estimates.Prop97Section15CapsProducer
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeCapsBridge
+public import Boltzmann.Estimates.Prop97Section15CapsProducer
 
 /-!
 # Section 15 trees: the class statement (cc)
@@ -20,6 +22,8 @@ at least the DOWN threshold `section15GammaThreshold d`.
 Nonclaims: nothing about the Section 9.2 rate, Proposition 6.3 or equation
 (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

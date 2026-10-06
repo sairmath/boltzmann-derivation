@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.BackwardIsoSource
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+module
+
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.BackwardIsoSource
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
 
 /-!
 # Every-input retained-top transport: integration step
@@ -12,6 +14,8 @@ empty-cut incidence isomorphism and its literal finite alignment. Every fixed
 tuple and the complete arbitrary measurable test remain; no joint-volume AE
 assertion is restricted to a fixed slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeFixedTopComplementSplit
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+module
+
+public import Boltzmann.Molecule.Definition73NativeFixedTopComplementSplit
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
 
 /-!
 # The retained fixed-top chart is the actual two-line live chart
@@ -17,6 +19,8 @@ on contact support and not a substituted source marginal. All dimensions
 and empty remaining/spectator carriers are included. There is no volume,
 contact, clock, Markov, source reconstruction or conditional-density claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

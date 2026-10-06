@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72TruncationLineIncidenceRecovery
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationLineIncidenceRecovery
 
 /-!
 # Recover every original truncation lifespan from complete cut coordinates
@@ -8,6 +10,8 @@ from the actual local line maps and root marks. They determine both stored
 endpoints, including the exceptional top's root sentinel. No endpoint or
 root-preservation conclusion is supplied as a premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

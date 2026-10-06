@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ActualChildTreeClass
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Section14ActualChildTreeClass
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-! # Definition 14.1: intrinsic serial branch order at the original root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationShapes
-import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
 
 /-!
 # Whole second-free-output shapes in the original chronological state
@@ -10,6 +12,8 @@ fixed-output incidence transport and the existing nested-piece theorems
 then identify the whole second free output with the original predicates
 at `Aᶜ, B`. Every fixed end produced by the first operation is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

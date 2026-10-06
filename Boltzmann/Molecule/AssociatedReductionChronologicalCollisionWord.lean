@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
 
 /-!
 # Actual reductions supply bounded chronological collision words
@@ -23,6 +25,8 @@ This is one-way coverage by genuine chronological branches, not a converse
 governing-rule characterization, disjoint partition, selected-flow
 measurability statement, or full transport integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

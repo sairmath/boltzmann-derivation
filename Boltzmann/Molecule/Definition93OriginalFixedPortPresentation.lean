@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Literal fixed-port anchoring for a whole {33} molecule
@@ -21,6 +23,8 @@ No unique-bond, no-empty, seven-edge, atom-kind, orientation, source-law,
 measure or analytic premise is introduced. This is a concrete choice of
 literal port coordinates, not a claim of source equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

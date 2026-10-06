@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation588StructuralClassEquiv
-import Boltzmann.HardSphere.Equation588InitialForestRealizationCharacterization
+module
+
+public import Boltzmann.HardSphere.Section5Equation588StructuralClassEquiv
+public import Boltzmann.HardSphere.Equation588InitialForestRealizationCharacterization
 
 /-!
 # Independently selected literal initial forests in the native (5.87) index
@@ -16,6 +18,8 @@ not by equality of outputs. This identifies the literal initial-forest part
 of the native source index; it does NOT yet identify the independently
 normalized piece-class summation or prove its operator weights invariant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14MixedInputProduct
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Molecule.Section14MixedInputProduct
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # Literal mixed-input compensation for the velocity-tail decomposition
@@ -10,6 +12,8 @@ same V and whole clock domain. Each input's Bol norm is unchanged when
 its exponent is reduced by alpha. This supplies the actual input family
 needed to apply the localized bounds to compensated velocity tails.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

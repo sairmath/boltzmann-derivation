@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainderActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveRemainderActual
 
 /-!
 # A completed primitive-pair first-cut branch on actual molecules
@@ -10,6 +12,8 @@ literal strong-pair tests; later outputs exclude four, thirty-three B and
 forty-four. This is the full-input structural branch, not the complete
 unqualified Proposition 15.1 or a native bad-component counting theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 
 /-!
 # Joint measurability on the literal solution time interval
@@ -22,6 +24,8 @@ solution notion, or phase-space almost-everywhere-to-pointwise upgrade is
 used. No time integrability is concluded, and no outside-interval values are
 constrained. Empty and singleton time intervals are allowed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

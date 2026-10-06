@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
-import Boltzmann.Molecule.GoverningSoundness
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+public import Boltzmann.Molecule.GoverningSoundness
 
 /-!
 # Support-restricted partial-to-molecule operator bridge
@@ -35,6 +37,8 @@ the final linear-operator theorem assumes universal summability of both
 displayed full-configuration flow maps.  No equality of the two bare flow
 maps or bare transport operators is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

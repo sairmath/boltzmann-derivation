@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
 
 /-!
 # One actual line and all original spectator coordinates
@@ -19,6 +21,8 @@ This is reference-volume coordinate splitting, NOT an assertion that a
 singular history/contact measure has independent phases or a normalized
 fiber. Actual anchored kernels and global cut gluing are separate steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

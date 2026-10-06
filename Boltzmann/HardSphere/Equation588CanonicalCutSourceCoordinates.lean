@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588LiteralSourceNoninjectivity
-import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+module
+
+public import Boltzmann.HardSphere.Equation588LiteralSourceNoninjectivity
+public import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 
 /-!
 # Original canonical-cut roots and literal forest
@@ -10,6 +12,8 @@ this is derived using the actual cut/source link and physical-label maps.
 The inherited-label kernel comes from the supplied admissible source input
 and is not asserted for an arbitrary regular representative sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

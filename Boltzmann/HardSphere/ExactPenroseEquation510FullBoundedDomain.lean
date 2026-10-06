@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
-import Boltzmann.Molecule.ODeletionFullNormalization
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
+public import Boltzmann.Molecule.ODeletionFullNormalization
 
 /-!
 # The full bounded one-layer domain of Section 5
@@ -29,6 +31,8 @@ quantify over the bounded domain in about twenty modules, and the Section-5
 exact-`F` carrier itself omits fullness, so that correction is a coordinated
 change to the shared carriers rather than an addition here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

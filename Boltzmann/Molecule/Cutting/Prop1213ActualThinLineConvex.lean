@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Remark105
+module
+
+public import Boltzmann.Molecule.Cutting.Remark105
 
 /-!
 # Line convexity in the actual thin molecule
@@ -9,6 +11,8 @@ order and the certified original particle-line traversal therefore prove
 line convexity of its thin intervals directly. No survivor convexity or
 all-layer forest certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

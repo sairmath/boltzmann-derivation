@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ActualBranchSourceReaders
-import Boltzmann.Molecule.Section14DescendantOriginalSource
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchSourceReaders
+public import Boltzmann.Molecule.Section14DescendantOriginalSource
 
 /-! # Proposition 14.4: actual branch source equals the original branch contribution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedSelection
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedSelection
 
 /-!
 # Actual Case-1 forbidden clauses under complete-component restriction
@@ -19,6 +21,8 @@ No forbidden predicate is redefined. The final theorem compares the
 existing Case-1 predicates at the SAME capacity. It does not assert
 Case-2 locality, an AL-prime identity or physical operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

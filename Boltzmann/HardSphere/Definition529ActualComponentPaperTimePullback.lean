@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairTimedEvent
-import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairTimedEvent
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
 
 /-!
 # Actual component pullback of given paper overlap times
@@ -16,6 +18,8 @@ fixed time. No time uniqueness, first-time property, choice independence,
 independent local flow, or certified-versus-paper order identification is
 assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

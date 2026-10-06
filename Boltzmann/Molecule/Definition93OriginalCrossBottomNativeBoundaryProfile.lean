@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
 
 /-!
 # The original cross-bottom profile on the native fixed boundary
@@ -24,6 +26,8 @@ atom-kind, finite-profile, source, marginal, RN or physical conditional
 law is assumed or asserted here. The original associated epsilon factor
 is not inserted: both unnormalized surface-radius factors remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

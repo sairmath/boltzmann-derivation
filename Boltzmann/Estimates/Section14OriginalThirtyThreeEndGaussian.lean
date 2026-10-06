@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualThirtyThreeSignedGaussian
-import Boltzmann.Estimates.Section14SupportedCausalNormal
-import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
-import Boltzmann.Molecule.Section14CausalSupportEnvelope
-import Boltzmann.Molecule.Section14CausalFarEnvelope
+module
+
+public import Boltzmann.Estimates.Section14ActualThirtyThreeSignedGaussian
+public import Boltzmann.Estimates.Section14SupportedCausalNormal
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
+public import Boltzmann.Molecule.Section14CausalSupportEnvelope
+public import Boltzmann.Molecule.Section14CausalFarEnvelope
 
 /-!
 # Original actual33A Gaussian integration at every copied boundary
@@ -14,6 +16,8 @@ before beta/tests retains its full joint law and supplies both normal
 and far gains at EVERY standard copied boundary.
 Consumer: the actual33A reverse-integration factor of14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

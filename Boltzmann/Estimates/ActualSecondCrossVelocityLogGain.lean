@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualSecondCrossVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualSecondCrossVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original C cross-pair velocity logarithmic gain
@@ -30,6 +32,8 @@ Other pairs, tube/position geometry, fixed orientations, ambient singular
 AE, unrestricted Delta, Proposition9.7 and Section6 assembly remain.
 Epsilon-varying tau needs a separate uniform bound for a fixed threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

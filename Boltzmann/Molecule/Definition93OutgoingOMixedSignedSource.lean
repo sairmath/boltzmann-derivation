@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedActualFreeSource
-import Boltzmann.Molecule.Definition93OutgoingOMixedCutoffProfile
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedActualFreeSource
+public import Boltzmann.Molecule.Definition93OutgoingOMixedCutoffProfile
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Signed transport for the literal mixed-boundary native slice
@@ -28,6 +30,8 @@ allow either G kind; their original mixed-fixed joint interpretation uses
 the separately proved G=O joint law. No every-physical-fiber or unrestricted
 Delta identity, source-law premise, positivity or analytic gain is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

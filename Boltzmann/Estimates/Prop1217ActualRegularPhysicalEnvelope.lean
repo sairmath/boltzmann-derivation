@@ -1,14 +1,18 @@
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 The actual187 join needs only the already fixed126 physical envelope.
 This exact defining declaration avoids importing its unrelated completed
 none-branch producer and colliding local instances into the some branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

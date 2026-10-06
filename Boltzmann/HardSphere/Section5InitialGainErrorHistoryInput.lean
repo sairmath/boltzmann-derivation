@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSource
-import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
-import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
-import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSource
+public import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
+public import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
+public import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
 
 /-!
 # The same corrected zero input in the actual exceptional splice
@@ -13,6 +15,8 @@ The isolated gain is the one gain scalar of the actual decorated whole;
 ordinary links retain their original boundary convention and distance.
 This is a pointwise finite-product identity, before any history integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

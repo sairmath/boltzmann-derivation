@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514MarkedClassFinite
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceSigmaEquiv
-import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
-import Boltzmann.HardSphere.Definition514SummableFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedClassFinite
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceSigmaEquiv
+public import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
+public import Boltzmann.HardSphere.Definition514SummableFlowFactorization
 
 /-!
 # Finiteness and separation of the original independent class choices
@@ -19,6 +21,8 @@ eligibility is the original existential predicate, not a substituted
 condition. No physical Penrose compatibility, raw-weight invariance or
 first-layer decoder injectivity follows from this finite class algebra.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

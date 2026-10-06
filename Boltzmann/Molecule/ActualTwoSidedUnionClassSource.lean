@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
-import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
+module
+
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
+public import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
 
 /-!
 # Actual first-side splitting of an arbitrary original union chain source
@@ -19,6 +21,8 @@ Empty class groups, empty complements and dimension zero are included.
 Untouched stars, physical events, contact/radial factors and arbitrary-tree
 source refinement are separate; this is the bounded original class source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

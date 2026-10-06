@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
 
 /-!
 # Full particle count for an exact regular source with arbitrary roots
@@ -15,6 +17,8 @@ proves the sharper bound |H| * (Lambda - 1) * Lambda, including Lambda = 0
 and Lambda = 1 without adding positivity assumptions. This supplies no
 enumeration or quotient identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

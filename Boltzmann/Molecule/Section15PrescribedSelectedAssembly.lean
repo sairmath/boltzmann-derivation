@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15FiniteAECanonicalSelection
-import Boltzmann.Molecule.Section15PrescribedAssembledCertificate
+module
+
+public import Boltzmann.HardSphere.Section15FiniteAECanonicalSelection
+public import Boltzmann.Molecule.Section15PrescribedAssembledCertificate
 
 /-!
 # Actual selected trajectories recover the original associated reduction
@@ -21,6 +23,8 @@ the zero-layer oracle, and is not inserted into moleculeReductionIndicator.
 Measurability and the remaining total-versus-AE indicator interface are
 separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
-import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
+public import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
 
 /-!
 # Original same-execution 2CONNUP and 2CONNDN pair gains
@@ -9,6 +11,8 @@ No splitting data or goodness predicate is used here, so an actual native
 execution can later be decoded and only then evaluated using the original
 physical D. Both gain bounds refer to the same constructed complete tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

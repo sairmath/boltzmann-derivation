@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
 
 /-!
 # The explicit s-finite kernel of a serial `{33B}` leaf
@@ -39,6 +41,8 @@ No source law, marginal identity, finiteness or estimate is claimed, and
 nothing is said about the printed Case 3. The kernel is a representation of
 the existing explicit densities only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

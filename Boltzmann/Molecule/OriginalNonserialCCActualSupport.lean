@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
 
 /-!
 # Original Case 3 support in the actual dependent partner coordinates
@@ -23,6 +25,8 @@ and hemisphere-frame parametrizations without changing Q. Hemisphere
 conditions are separate and are not inferred from original support.
 This pointwise implication does not assert a fixed-fiber measure law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

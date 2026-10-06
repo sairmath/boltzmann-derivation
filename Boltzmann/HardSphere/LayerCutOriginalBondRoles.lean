@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutOriginalBondCompression
-import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
-import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
+module
+
+public import Boltzmann.HardSphere.LayerCutOriginalBondCompression
+public import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
+public import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
 
 /-!
 # Original cross-layer bonds recover the exact compression role edges
@@ -16,6 +18,8 @@ the merge preceding (5.88), pages 57--58; and Definition 8.1(3), pages
 67--68. No original-to-candidate edge equivalence or role-port identity is
 assumed. The complete original path supplies the compression run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

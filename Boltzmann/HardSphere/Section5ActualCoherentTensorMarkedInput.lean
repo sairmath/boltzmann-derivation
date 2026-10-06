@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
+module
+
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
 
 /-!
 # The original tensor input in the actual marked molecule coordinates
@@ -9,6 +11,8 @@ At its native particle count the actual molecule uses every original
 particle label. Its literal line-label bijection reindexes the unchanged
 finite tensor sum into the original marked inputs of equation (5.42).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

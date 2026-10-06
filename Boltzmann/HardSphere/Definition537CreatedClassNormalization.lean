@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537PairRepresentativeNormalization
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
+module
+
+public import Boltzmann.HardSphere.Definition537PairRepresentativeNormalization
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
 
 /-!
 # The ambient normalization action on equation-(5.25) created classes
@@ -39,6 +41,8 @@ the choice-independence theorem, which identifies the forward map with the pair
 projection of every explicit split boundary, together with a proof that the
 relabeling of a split is again a split.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

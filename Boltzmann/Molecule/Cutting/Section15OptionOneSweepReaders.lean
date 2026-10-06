@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodActual
 
 /-!
 # Readers on the actual sweep remainder
@@ -8,6 +10,8 @@ its atomless edges, lines, and links, is retained with the literal composed
 reader. This complements the already constructed actual output readers.
 No reversal of the complete input or output molecule is used for DOWN.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

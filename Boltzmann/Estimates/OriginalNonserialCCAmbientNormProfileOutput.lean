@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCExplicitSignedProfileOutput
-import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCExplicitSignedProfileOutput
+public import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
 
 /-!
 # The original compact profile output with its own ambient input norm
@@ -21,6 +23,8 @@ input L1 premise is introduced. This remains the continuous compact,
 actual-upsilon, common-profile subclass, not arbitrary discontinuous
 physical inputs or every-prescribed-fiber convergence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

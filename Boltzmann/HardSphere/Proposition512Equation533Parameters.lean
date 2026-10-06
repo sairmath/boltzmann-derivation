@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Remark513Equation532Integral
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Integral
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Section-4 parameters and densities for Proposition 5.12
@@ -20,6 +22,8 @@ continuous-time evolution is asserted.
 No density symmetry, integrability, molecule expansion, recurrence identity,
 or error estimate is proved here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

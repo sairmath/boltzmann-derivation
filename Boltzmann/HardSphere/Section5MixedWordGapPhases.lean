@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ChronologicalMixedWord
-import Boltzmann.Molecule.FiniteTouchRank
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
-import Boltzmann.Molecule.ScheduledFrontierIndexCut
+module
+
+public import Boltzmann.HardSphere.Section5ChronologicalMixedWord
+public import Boltzmann.Molecule.FiniteTouchRank
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
+public import Boltzmann.Molecule.ScheduledFrontierIndexCut
 
 /-!
 # Mixed-word gap phases from the actual chronological prefix states
@@ -14,6 +16,8 @@ or the terminal state when there is none. The existing finite touch ranks
 identify both port readers. Only updates on the two participating particles
 are used; C and O events share this same construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

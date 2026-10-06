@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 
 /-!
 # Exact piece-bond reading through the actual free-output port map
@@ -8,6 +10,8 @@ it sees another selected atom. Both conditions pass through the same
 literal free-output maps, including after later selected deletions. Hence
 the bond/end distinction used in physical goodness witnesses is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

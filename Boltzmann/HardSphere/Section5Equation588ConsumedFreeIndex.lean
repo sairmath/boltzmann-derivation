@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
-import Boltzmann.HardSphere.LayerCutConsumedEndsFree
-import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
+module
+
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+public import Boltzmann.HardSphere.LayerCutConsumedEndsFree
+public import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
 
 /-!
 # The reversible native source domain over the ORIGINAL exact-F root fiber
@@ -14,6 +16,8 @@ this condition by the existing native crossing-bond theorem. There is no
 required-label kernel, inherited-label kernel or source-image premise.
 The literal weighted summation domain is not identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

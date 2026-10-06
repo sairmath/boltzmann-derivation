@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsActual
 
 /-!
 # Original lower-connection bound on the same DN action positions
@@ -10,6 +12,8 @@ free refinement, preserving original lower bonds, denominator ten and
 the printed ten-to-the-fifth coefficient. No physical good count or
 reversed actual output is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

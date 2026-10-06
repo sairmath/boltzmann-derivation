@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualForestPathConvexity
+module
+
+public import Boltzmann.Molecule.ActualForestPathConvexity
 
 /-!
 # Actual rooted blocks in an oriented forest
@@ -25,6 +27,8 @@ are unchanged and do not enter an atom carrier. This is not a construction
 of the complete alternating partition or an analytic source estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

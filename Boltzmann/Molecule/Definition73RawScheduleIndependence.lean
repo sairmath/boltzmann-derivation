@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ScheduledContactSupport
-import Boltzmann.Molecule.Definition73RegularStateFixedPoint
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledContactSupport
+public import Boltzmann.Molecule.Definition73RegularStateFixedPoint
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
 
 /-!
 # Schedule independence of the actual regular raw bottom-boundary kernel
@@ -30,6 +32,8 @@ windows, exclude grazing for actual trajectories, or identify the complete
 paper Delta or the physical indicator. The fixed family and original atom
 kinds, ordered readers, shared edges, and real-time coordinates are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

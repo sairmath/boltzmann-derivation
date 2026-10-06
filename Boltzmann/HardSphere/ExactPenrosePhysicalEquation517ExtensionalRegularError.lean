@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalSeries
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularError
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalSeries
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularError
 
 /-!
 # Paper-facing physical regular/error operator split
@@ -13,6 +15,8 @@ Both bijection boundaries, operator compatibility, and source pointwise
 summability remain explicit.  Concrete Penrose/error operators and the later
 Definition-3.3 averaging are not constructed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
 
 /-!
 # Original chronological refinement positions of MAINTRDN
@@ -10,6 +12,8 @@ recorded pre-state and ordered internal refinement. The following maps
 only change the incidence parameter of bookkeeping states; no physical
 data, source support, bond identity or phase coordinate is reversed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

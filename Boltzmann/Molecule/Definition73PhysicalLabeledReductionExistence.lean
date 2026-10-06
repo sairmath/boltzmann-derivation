@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73AlmostEverywhereReductionBottomEvent
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73AlmostEverywhereReductionBottomEvent
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
 
 /-!
 # Physical initial configurations admitting an actual labeled reduction
@@ -31,6 +33,8 @@ empty ends are retained. This is actual labeled reduction EXISTENCE, not
 the molecule-prescribed trajectory indicator (3.8), a governing-flow law,
 the printed-minus input-weight identity, or Proposition 7.5 itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

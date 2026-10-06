@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 
 /-!
 # Original later states on the same second standalone free output
@@ -9,6 +11,8 @@ part on that actual standalone fixed output. Every later deletion on the
 resulting standalone free molecule has the original surviving degree and
 C-fixed status. Both decoders remain the literal actual-output decoders.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

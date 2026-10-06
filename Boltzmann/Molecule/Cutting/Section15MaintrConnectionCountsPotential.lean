@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
-import Boltzmann.Molecule.Cutting.ToyMainPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
 
 /-!
 # The actual MAINTR core lower-potential telescope
@@ -12,6 +14,8 @@ and an unsplit cross pair or final three-singleton preserves potential.
 The near-proper reference, degrees and forest restriction are derived
 along the actual run, not stored as count or gain assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

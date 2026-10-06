@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # The initial Four cut in a full lower component
@@ -8,6 +10,8 @@ selected atom. The same exact singleton boundary law therefore creates
 the single-loss reference geometry after cutting that Four atom. This is
 the Stage 5 modification of Definition 13.12(8) for a full component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

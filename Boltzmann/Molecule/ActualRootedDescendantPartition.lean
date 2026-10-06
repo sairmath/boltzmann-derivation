@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Parent
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Molecule.Parent
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Actual rooted descendant partition
@@ -18,6 +20,8 @@ These finite identities prepare root-coordinate Fubini; no time-volume
 identity, projected-domain integral or molecule counting result is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

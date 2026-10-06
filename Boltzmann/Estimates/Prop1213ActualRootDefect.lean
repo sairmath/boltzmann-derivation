@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualComponentReflection
-import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
+module
+
+public import Boltzmann.Estimates.Prop1213ActualComponentReflection
+public import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
 
 /-!
 # Missing physical roots are charged to actual component splitting
@@ -9,6 +11,8 @@ Its SAME line survives the prefix and lies in a rooted current component
 which collapses to that original owner. Hence at least the original number
 of components remain rooted. Only the actual increase can be rootless.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
 
 /-!
 # Weak-three transport to actual common-source complete outputs
@@ -11,6 +13,8 @@ the same chronological list relation, and its reader is evaluated at the
 same original point as the current reader. No independent image-support
 interpretation is substituted for this cross-output dependence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

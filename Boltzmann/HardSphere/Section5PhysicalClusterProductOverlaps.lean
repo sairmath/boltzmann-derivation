@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Definition53EdgePrecollisionOverlapAE
-import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
-import Boltzmann.HardSphere.Section5PhysicalClusterProductPieces
-import Boltzmann.HardSphere.ReductionWitnessComparison
-import Boltzmann.HardSphere.Definition53EdgePrecollisionInteriorAE
-import Boltzmann.Molecule.AssociatedReductionPieceNeighborhood
+module
+
+public import Boltzmann.HardSphere.Definition53EdgePrecollisionOverlapAE
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductPieces
+public import Boltzmann.HardSphere.ReductionWitnessComparison
+public import Boltzmann.HardSphere.Definition53EdgePrecollisionInteriorAE
+public import Boltzmann.Molecule.AssociatedReductionPieceNeighborhood
 
 /-!
 # Original paper O-atoms are actual overlaps of the global cluster product
@@ -19,6 +21,8 @@ This proves actual overlap occurrences, embeds the original O-atom carrier
 and preserves its side-resolved incidences. The C-incidence and parent-order
 clauses of the complete mixed reduction are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

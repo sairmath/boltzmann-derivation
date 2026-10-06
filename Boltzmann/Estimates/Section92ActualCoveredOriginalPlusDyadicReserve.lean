@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Dyadic original-end Gaussian reserve on the actual capped PLUS source
@@ -20,6 +22,8 @@ cap, the payment of each shell remainder and the (9.75) fold are separate
 obligations. No Covered before-structure, word rate or full integral rate
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

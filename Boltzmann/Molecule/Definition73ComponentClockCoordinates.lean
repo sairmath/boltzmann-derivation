@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Independent clocks on actual complete molecule components
@@ -20,6 +22,8 @@ nullity or physical-indicator statement is asserted. In particular, this
 coordinate construction does not separate event times within one complete
 component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

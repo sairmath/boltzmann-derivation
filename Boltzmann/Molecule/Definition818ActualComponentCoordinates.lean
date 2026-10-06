@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Exact ordinary integration coordinates of actual complete components
@@ -14,6 +16,8 @@ original ordinary Lebesgue volume. Fixed parameters are not integrated;
 no singular contact-measure factorization or independent boundary law is
 inferred from this ordinary coordinate theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedHalfAxisGain
-import Boltzmann.Molecule.Definition93IncomingOMixedScaledHighSpeedGain
-import Boltzmann.Molecule.Definition93IncomingOMixedSmallAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedHalfAxisGain
+public import Boltzmann.Molecule.Definition93IncomingOMixedScaledHighSpeedGain
+public import Boltzmann.Molecule.Definition93IncomingOMixedSmallAxisGain
 
 /-!
 # Original incoming mixed-O branch assembly
@@ -26,6 +28,8 @@ No branch-case, contact, source law, profile measurability, AE, L1 or
 individual fixed-speed premise is supplied. This is a nonnegative native
 source bound, not a signed, every-physical-fiber or full P9.3 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

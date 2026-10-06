@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualTimedInteractionChart
+module
+
+public import Boltzmann.HardSphere.Section5ActualTimedInteractionChart
 
 /-!
 # Actual AE interaction transport across ambient particle numbers
@@ -8,6 +10,8 @@ the literal selected-coordinate projection. One original source-input
 conull set works before all target ambient inputs, full edge carriers,
 closed windows and original contact clocks.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

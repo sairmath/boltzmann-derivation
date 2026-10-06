@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ErrorProposition98
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.Section92ErrorProposition98
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # P9.8 on the genuine bounded error source
@@ -13,6 +15,8 @@ This is the source application of fixed-width P9.8. It neither removes the
 normal-three density factors nor proves the joint reordering (9.66), the
 velocity-image volume step (9.75), or a uniform-in-final-time leaf rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

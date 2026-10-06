@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualZeroComponentMark
-import Boltzmann.Estimates.Prop1215ActualOneAttachmentMark
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroCleanup
+module
+
+public import Boltzmann.Estimates.Prop1215ActualZeroComponentMark
+public import Boltzmann.Estimates.Prop1215ActualOneAttachmentMark
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroCleanup
 
 /-!
 # Actual zero-Four cleanup and its strong lower-component alternative
@@ -11,6 +13,8 @@ degrees to prove the one-attachment marks. Every remaining lower component
 has two attachments or one attachment and a degree-three atom. Keep every
 step, source component, retained port form and degree of that same run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

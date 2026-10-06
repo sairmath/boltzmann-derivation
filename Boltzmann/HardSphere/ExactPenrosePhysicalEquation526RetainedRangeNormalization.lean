@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
-import Boltzmann.Molecule.ODeletionIsoNormalization
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
+public import Boltzmann.Molecule.ODeletionIsoNormalization
 
 /-!
 # Necessary retained O-deletion domain of equation (5.26)
@@ -16,6 +18,8 @@ O-atom, equivalently to possess a complete O-deletion.  No converse range or
 surjectivity statement is asserted: deletion-domain membership supplies no
 bounded base, selection forest, chronological schedule, or creation ancestry.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

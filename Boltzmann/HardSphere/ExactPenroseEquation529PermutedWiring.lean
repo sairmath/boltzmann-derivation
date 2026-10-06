@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
-import Boltzmann.HardSphere.ExactPenroseEquation529UniformFactorizedWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
+public import Boltzmann.HardSphere.ExactPenroseEquation529UniformFactorizedWiring
 
 /-!
 # Wiring the permuted ambient coherence into the factorized realization
@@ -12,6 +14,8 @@ supplied `AL'(F)` family.  This replaces the corresponding wiring from
 the chart-free ambient coherence, whose label-side hypotheses are
 unsatisfiable for genuine non-root relabelings.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualSource
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 
 /-!
 # No upper two-connections along the actual Stage 4 execution
@@ -10,6 +12,8 @@ one original line, by uniqueness of an original port at an atom, side and
 line. Thus the original Definition 13.12(i) exclusion survives the same
 changing-carrier execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

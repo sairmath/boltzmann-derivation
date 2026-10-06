@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+module
+
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
 
 /-!
 # The actual native algebra for one history-prefix step
@@ -9,6 +11,8 @@ The exceptional history consumer supplies this input identity from its
 actual insert coordinates and preceding finite induction. No history or
 whole-Q estimate is an assumption of this algebraic step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

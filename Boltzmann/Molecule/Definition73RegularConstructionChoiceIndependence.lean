@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RawPresentationIndependence
-import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73RawPresentationIndependence
+public import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
 
 /-!
 # Choice independence of the actual regular construction
@@ -19,6 +21,8 @@ time. It concerns the raw unwindowed regular measure. It does not equate
 different chronological restrictions, identify the full paper Delta or
 arbitrary fixed-end distribution, or assert physical realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

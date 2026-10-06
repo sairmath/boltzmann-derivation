@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
 
 /-!
 # Exact time criterion for the retained original layer bound
@@ -31,6 +33,8 @@ change that certificate, choose a Footnote interface or validate an oracle.
 It also does not identify the incoming terminal continuation with an
 arbitrary future extension or assert a physical prescription indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

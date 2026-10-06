@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopCutStepLaw
+module
+
+public import Boltzmann.Molecule.Section14FixedTopCutStepLaw
 
 /-!
 # Geometry of a parentless single-atom fixed cut
@@ -26,6 +28,8 @@ site, copies at TOP ports). Proved here, from the actual ordered cut incidence:
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

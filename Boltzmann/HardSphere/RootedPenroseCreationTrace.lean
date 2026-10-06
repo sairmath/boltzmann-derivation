@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.RootedPenroseMolecule
-import Boltzmann.Molecule.OCreationDeletedClusterGraph
-import Mathlib.Data.List.NodupEquivFin
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import Boltzmann.HardSphere.RootedPenroseMolecule
+public import Boltzmann.Molecule.OCreationDeletedClusterGraph
+public import Mathlib.Data.List.NodupEquivFin
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Iterated O-creation for Proposition 5.10
@@ -19,6 +21,8 @@ No existence of such a trace is asserted here.  In particular, the carrier
 allocation and simultaneous-creation existence problem remains an explicit
 boundary rather than an implicit choice.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

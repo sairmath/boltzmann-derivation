@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftRecoveredChild
+module
+
+public import Boltzmann.Molecule.Section14GraftRecoveredChild
 
 /-! # Proposition 14.4: recovering a graft branch restores its complete original incidence -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

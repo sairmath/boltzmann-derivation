@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideAtoms
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideAtoms
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
 
 /-!
 # Directed fixed-end conditions on the actual outside outputs
@@ -11,6 +13,8 @@ monotonicity show that the relevant directed edges were never cut. A second
 free-side crossing can only create a free end. No output fullness, original
 line carrier, or unproved output condition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
 
 /-!
 # The one-step law of a two-sided `{33B}` cut with a leaf kernel
@@ -40,6 +42,8 @@ inherited bottoms and uses the exact Dirac/zero form of all raw laws.
 The incidence facts, the leaf kernels and their laws are produced
 separately; nothing here assumes them. No estimate and no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

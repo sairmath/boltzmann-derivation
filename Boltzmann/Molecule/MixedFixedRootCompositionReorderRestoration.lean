@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualDeletionContactReconstruction
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.ActualDeletionContactReconstruction
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The actual deletion clock restoration read on original states
@@ -26,6 +28,8 @@ restoration does at EVERY target state:
 
 No almost-everywhere statement, measure identity or estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

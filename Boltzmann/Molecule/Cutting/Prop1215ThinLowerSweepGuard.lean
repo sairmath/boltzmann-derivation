@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # The lower thin boundary keeps its DOWN guard through the inner sweep
@@ -10,6 +12,8 @@ A degree-two deletion on that boundary uses the original local erase
 lemma; a deletion elsewhere uses descendant closure. This supplies the
 isolated DOWN side condition through the actual degree-two sweep.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

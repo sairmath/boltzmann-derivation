@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition91ActualFullOneAtomNormalization
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomNormalization
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # The original full one-atom source in the printed angular order
@@ -24,6 +26,8 @@ explicit. Time/support restrictions stay inside Q. No physical indicator,
 unrestricted Delta, independent native cut composition, finite-support bound,
 or full Proposition 9.1/6.2 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

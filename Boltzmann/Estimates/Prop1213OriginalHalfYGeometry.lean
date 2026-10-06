@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfUpper
-import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
-import Boltzmann.Molecule.Cutting.Prop1213YForest
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfUpper
+public import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+public import Boltzmann.Molecule.Cutting.Prop1213YForest
 
 /-!
 # Original boundary selection supplies Y's physical position
@@ -10,6 +12,8 @@ avoidance. The H0 branch is the true first physical layer and its Y is
 empty; positive boundaries use the unchanged component crossing proof.
 No old positive-only selector or physical-location certificate is built.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

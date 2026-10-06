@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72ActualAdjacentLayerMatching
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualAdjacentLayerMatching
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Adjacent-layer matching costs on the original real scales
@@ -17,6 +19,8 @@ exponent depends only on dimension and the total layer count. This is one
 factor of Proposition 7.2; full decorated layer-graph encoding remains
 separate, as do the other three molecule families in its final sentence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

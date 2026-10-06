@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14FirstLayerInputBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14FirstLayerInputBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-! # Equation (14.13): signed positive-radius inputs in the first-layer frame -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

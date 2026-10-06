@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalComponentBranchAnchoring
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentBranchAnchoring
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Intrinsic nonserial geometry of an original complete {33B} component
@@ -23,6 +25,8 @@ OriginalNonserialCCPaperBoxProfileOutput; an arbitrary valid schedule and
 all analytic parameters/tests remain downstream. No source covariance,
 reflection, physical trace or analytic output theorem is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

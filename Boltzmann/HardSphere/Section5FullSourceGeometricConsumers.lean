@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullSourceDeletion
-import Boltzmann.HardSphere.Section5OriginalPieceWholeGeometricSupport
-import Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator
+module
+
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
+public import Boltzmann.HardSphere.Section5OriginalPieceWholeGeometricSupport
+public import Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator
 
 /-!
 # Original full-source geometric consumers with deletion supplied
@@ -11,6 +13,8 @@ are constructed once by existing full-molecule normalization. Both results
 keep the same original support, selected geometric dynamics, clocks and
 shears. Reverse support and removal of the piece indicator remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Estimates.Section14ExactTGaussianClock
-import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Estimates.Section14ExactTGaussianClock
+public import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
 
 /-!
 # The actual T prefactor for compensated localization pieces
@@ -11,6 +13,8 @@ all-velocity localization, absorbing both its cost and the preceding tail
 compensation on every original fixed-root fiber. No density, collision
 flux or clock measure is replaced, and no second flux is inserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

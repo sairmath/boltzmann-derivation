@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
-import Boltzmann.Molecule.Cutting.Prop123Count
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
-import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
+public import Boltzmann.Molecule.Cutting.Prop123Count
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
 
 /-!
 # Literal original links as the actual retained-charge identity carrier
@@ -15,6 +17,8 @@ and bottom-end equivalences. Both reached original endpoints construct an
 internal whole-cut Link and then a link of its actual free restriction.
 This supplies the link membership needed by the same-half charge consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

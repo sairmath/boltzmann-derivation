@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHistorySound
-import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
-import Boltzmann.Estimates.Prop1217ActualFreeOvRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHistorySound
+public import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
+public import Boltzmann.Estimates.Prop1217ActualFreeOvRefinement
 
 /-!
 # Refining the next nonprimitive pair in the actual legal history
@@ -11,6 +13,8 @@ history. The next two-subcase refinement preserves existing corrected
 good components through a strictly increasing index map, while creating
 a good component at the chosen index. Same initial gain identities remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

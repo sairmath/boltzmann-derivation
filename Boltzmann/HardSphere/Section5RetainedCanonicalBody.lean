@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalContacts
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalContacts
 
 /-!
 # The retained molecule's BODY factor on the original component indices
@@ -7,6 +9,8 @@ The exact retained-cluster equivalence restricts the original creation-trace
 component enumeration. All BODY events use the already proved actual
 restricted-cluster comparison, including atom-free and empty cases.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

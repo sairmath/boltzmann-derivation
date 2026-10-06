@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixNamingExtensions
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentTransport
-import Boltzmann.Molecule.LineTraversalTransport
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixNamingExtensions
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentTransport
+public import Boltzmann.Molecule.LineTraversalTransport
 
 /-!
 # Constructor-level transport into the actual prescribed-prefix incidence
@@ -10,6 +12,8 @@ under the fixed carrier maps. Total extensions are used only on retained
 objects, and their proved injectivity transports both literal nodup lists.
 No target path, end form, coverage or well-formedness premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

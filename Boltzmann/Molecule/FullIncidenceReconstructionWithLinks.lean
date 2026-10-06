@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
+module
+
+public import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
 
 /-!
 # Full incidence reconstruction with the original links
@@ -14,6 +16,8 @@ This is raw incidence reconstruction. Layer and initial-link ENDPOINT
 compatibility must still be proved when constructing a molecule-data
 isomorphism; a link-carrier equivalence alone does not prove them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

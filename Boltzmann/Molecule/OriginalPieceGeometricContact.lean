@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 
 /-!
 # Consume a canonical original-piece test in its actual physical certificate
@@ -14,6 +16,8 @@ and physical precollision are explicit inputs to be derived from the
 existing whole/piece supported history. It does not assert support transfer
 or add a new dynamics law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

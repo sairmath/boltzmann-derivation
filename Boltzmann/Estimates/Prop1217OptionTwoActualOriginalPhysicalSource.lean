@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
 
 /-!
 # Original pre-deletion physical source supplies the actual weak-branch gain
@@ -11,6 +13,8 @@ phase, retained clock/layer and original initial link is read exactly;
 the weak branch then gives (12.11) at the original M density. There is no
 free choice of target physical data and no external history premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

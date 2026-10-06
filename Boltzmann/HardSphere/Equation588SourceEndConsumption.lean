@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
 
 /-!
 # Equation (5.88): exact source-end consumption
@@ -20,6 +22,8 @@ This file constructs no final bottom- or top-end selector and proves no
 layer data, link data, molecule, representative, or equation-(5.88)
 identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

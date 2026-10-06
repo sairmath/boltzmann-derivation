@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Layering
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Definition 7.3: local vector-Dirac factors
@@ -15,6 +17,8 @@ atoms, the global associated distribution, the operator `I_M`, equation
 (7.15), and Proposition 7.5 are not asserted here.  In particular, the
 flux-weighted kernel below is not the complete distribution `Delta_n`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

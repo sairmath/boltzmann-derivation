@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCMeasurableSignedOutput
-import Boltzmann.Molecule.OriginalNonserialCCSharpBoundaryProfileLimit
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCMeasurableSignedOutput
+public import Boltzmann.Molecule.OriginalNonserialCCSharpBoundaryProfileLimit
 
 /-!
 # Explicit signed output of the original sharp-time compact profile test
@@ -26,6 +28,8 @@ Only the strict-time indicator is allowed to be discontinuous here; this
 does not claim an arbitrary measurable physical-input profile limit or
 an every-prescribed-fiber/Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

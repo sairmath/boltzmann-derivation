@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition75DynamicLowerScheduledStateKernel
+module
+
+public import Boltzmann.Molecule.Definition75DynamicLowerScheduledStateKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixMolecule
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixMolecule
 
 /-!
 # A constructed Definition 8.1 atom-submolecule realization
@@ -13,6 +15,8 @@ This is the explicit AMBIENT-layer completion. It is not a physical
 time-prefix reduction: its bounds are unchanged, and no event-time or
 maximal-trajectory-piece correspondence is asserted or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

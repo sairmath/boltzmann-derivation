@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
-import Boltzmann.HardSphere.Section5FullErrorSourceGeometricIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
+public import Boltzmann.HardSphere.Section5FullErrorSourceGeometricIntegral
 
 /-!
 # The actual exceptional endpoint consumes the complete lower PAPER sum
@@ -11,6 +13,8 @@ its history integral almost everywhere. The existing exceptional prior
 transport then reads the same whole-history majorant. Only after the
 finite PAPER sum is justified are its terms bounded by the appended whole Q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

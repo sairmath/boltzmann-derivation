@@ -1,8 +1,10 @@
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Boltzmann.Estimates.LipschitzBallAverage
+module
+
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Boltzmann.Estimates.LipschitzBallAverage
 
 /-!
 # Jointly measurable spatial Lipschitz representatives
@@ -27,6 +29,8 @@ parameter continuity, original pointwise equality, or propagated ordinary
 Bol norm is assumed. The parameter-space generality alone does not assert
 that any new time-dependent representative solves the original equation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

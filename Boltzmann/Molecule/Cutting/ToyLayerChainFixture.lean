@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
 
 /-!
 # Complete particle-line paths for the numerical layer-route fixture
@@ -7,6 +9,8 @@ All path constructors below use the actual serial port incidences and bonds
 from ToyLayerChainCore. The path lists retain chronological order and every
 original edge identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

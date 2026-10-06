@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.RootDescent
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.RootDescent
 
 /-!
 # Literal-label interface for root descent
@@ -19,6 +21,8 @@ than being hidden by the pullback implementation.
 No dependent sequence, adjacent-layer identification, gluing construction,
 quotient equivalence, or equation-(5.88) reconstruction is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

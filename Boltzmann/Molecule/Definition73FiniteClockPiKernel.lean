@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OverlapClockKernel
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # The literal finite product of the original O clock measures
@@ -16,6 +18,8 @@ The complete observable can depend jointly on the original parameter and
 every signed clock. No independence from the parameter, chronology removal,
 physical acceptance, or complete cut-source correspondence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

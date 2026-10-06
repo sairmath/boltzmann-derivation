@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnSelect2
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnSelect2
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
 
 /-!
 # MAINTRDN SELECT2 survivors on the original whole current carrier
@@ -11,6 +13,8 @@ and degree three/four are conclusions on the actual outer surviving state.
 The no-top condition is the dual source input, not no-bottom on an
 unrelated reversed complete molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

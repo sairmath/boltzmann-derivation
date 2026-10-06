@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section14IncomingMixedNativeSeam
-import Boltzmann.Estimates.Section14IncomingMixedCopiedBoundary
-import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
-import Boltzmann.Molecule.ActualOneFixedTopSource
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Estimates.Section14IncomingMixedNativeSeam
+public import Boltzmann.Estimates.Section14IncomingMixedCopiedBoundary
+public import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
+public import Boltzmann.Molecule.ActualOneFixedTopSource
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # The original incoming mixed source on its genuine native cut word
@@ -15,6 +17,8 @@ free outer source; the independently defined mixed O source is the fixed
 tail at the SAME standard copied tuple. Original phase and clock readers
 stay literal. Consumer: incoming33A SAME-Q source in14.28/P6.1.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

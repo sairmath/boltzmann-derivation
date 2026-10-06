@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualHistoryWordBranch
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+module
+
+public import Boltzmann.Molecule.ActualHistoryWordBranch
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
 
 /-!
 # History-filter branches in the original physical configuration coordinates
@@ -15,6 +17,8 @@ The joint map theorem reuses the existing physical word's forward map,
 which is independent of its restriction. No all-pair open-gap source or
 causal cap rule is substituted for the supplied history rule.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

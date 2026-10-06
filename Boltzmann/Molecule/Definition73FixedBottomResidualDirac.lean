@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Independent strict fixed-bottom residual-Dirac pullback
@@ -26,6 +28,8 @@ All bottom phases, real diameters, dimensions and empty atom cases remain.
 This does not yet identify physical indicators, grazing or time endpoints,
 arbitrary fixed ends, or the full associated Delta of the paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

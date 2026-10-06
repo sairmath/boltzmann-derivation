@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
-import Boltzmann.Molecule.PhysicalCollisionWordNullImage
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
+public import Boltzmann.Molecule.PhysicalCollisionWordNullImage
 
 /-!
 # Null images of actual source-piece prefix maps
@@ -9,6 +11,8 @@ with identity on every complementary coordinate, preserves outer-null
 images. The pointwise finite-word cover and stationary exceptional
 fallback give this for each genuine geometric selected source-piece update.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

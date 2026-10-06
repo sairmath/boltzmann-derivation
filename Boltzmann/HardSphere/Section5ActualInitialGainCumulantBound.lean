@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualInitialCumulantLocalGraph
-import Boltzmann.HardSphere.Section5InitialGainForestWeight
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCumulantLocalGraph
+public import Boltzmann.HardSphere.Section5InitialGainForestWeight
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
 
 /-!
 # The genuine initial cumulant and the corrected initial forest weight
@@ -12,6 +14,8 @@ and pairwise separated hit isolated vertices. Only those isolated vertices
 consume the existing equation-(5.82) coverage estimate. The original
 partition normalization and all inverse factorials are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

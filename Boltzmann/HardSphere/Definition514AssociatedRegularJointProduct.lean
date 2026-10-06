@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssociatedRawBottomFiberProduct
-import Boltzmann.HardSphere.Definition514AssociatedBottomVolume
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedRawBottomFiberProduct
+public import Boltzmann.HardSphere.Definition514AssociatedBottomVolume
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
 
 /-!
 # The actual singular regular joint measure over all component parts
@@ -22,6 +24,8 @@ every bottom/empty end, arbitrary real diameter and empty parts are retained.
 This is the unwindowed regular joint measure, not a general fixed-end
 associated integral, a full Delta identification, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

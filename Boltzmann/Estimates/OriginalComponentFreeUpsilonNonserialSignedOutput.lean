@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
-import Boltzmann.Estimates.OriginalFreeUpsilonActualSignedRNPairing
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
+public import Boltzmann.Estimates.OriginalFreeUpsilonActualSignedRNPairing
 
 /-!
 # Original complete-component nonserial output at every printed exponent
@@ -25,6 +27,8 @@ are conclusions, without finite source mass or global Q-L1 assumptions.
 No profile convergence, arbitrary physical trace, unrestricted Delta,
 four-case dispatcher or full Proposition9.3 closure is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

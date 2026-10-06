@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
 
 /-!
 # A legal word's original integral as a sum of extended co-spine integrals
@@ -39,6 +41,8 @@ degenerate atom or atom pair) → HUB's
 No estimate, no signed statement; the `{33B}` step laws are an explicit
 named argument here, produced in a separate file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailOriginalHeadBudget
-import Boltzmann.Estimates.Prop1217ActualChoiceOneSelectedComponentNormalTally
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestTree
-import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
-import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
-import Boltzmann.Molecule.ActualThinComponentOwner
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition818FinitePiDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailOriginalHeadBudget
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneSelectedComponentNormalTally
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestTree
+public import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
+public import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
+public import Boltzmann.Molecule.ActualThinComponentOwner
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition818FinitePiDensity
 
 /-!
 # Choice1's atomic normal-tail budget with the shared EMPTY factor cancelled
@@ -27,6 +29,8 @@ measure-preservation, phase-constancy or positive-box-mass premise is used.
 This file compares one actual component with its actual head; identifying
 it with a part of a union-selected cut remains a separate geometry step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

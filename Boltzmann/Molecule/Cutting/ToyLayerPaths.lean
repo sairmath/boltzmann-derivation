@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerIncidence
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerIncidence
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Particle-line connectivity inside selected layer intervals
@@ -9,6 +11,8 @@ parent bond. Layer monotonicity keeps every intermediate atom between its two
 endpoint layers. In particular, line occurrence is never replaced by the
 existence of an atom at an arbitrary layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

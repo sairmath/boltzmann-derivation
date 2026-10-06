@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationWord
-import Boltzmann.Estimates.Prop97BlueprintInterface
+module
+
+public import Boltzmann.Molecule.ActualOperationWord
+public import Boltzmann.Estimates.Prop97BlueprintInterface
 
 /-!
 # Actual cutting-phase legality, including atom-free sources
@@ -13,6 +15,8 @@ This supplies the legality field for the actual Prop 9.7 word assembly.
 It keeps the complete real carrier and its EMPTY coordinates; it does not
 identify the atom-free scheduled tree with the simultaneous cut tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

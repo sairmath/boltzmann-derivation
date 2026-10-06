@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.IndependentRegularStateEdgeVelocities
-import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
-import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.AssociatedReductionResidualContact
+module
+
+public import Boltzmann.Molecule.IndependentRegularStateEdgeVelocities
+public import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
+public import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
 
 /-!
 # Genuine independent Definition-5.3 edge velocities at almost every initial point
@@ -31,6 +33,8 @@ This theorem does not itself assert order-factor identification or (5.59).
 Source: Definitions 3.7--3.8, 5.1(3), 5.3 and 7.3, Remark 5.4 and the local
 calculation (7.15) of the locked arXiv:2408.07818v3 paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

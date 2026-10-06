@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AffineTubeJointLogVolume
-import Boltzmann.Molecule.Definition93ActualCOutputContactTube
+module
+
+public import Boltzmann.HardSphere.AffineTubeJointLogVolume
+public import Boltzmann.Molecule.Definition93ActualCOutputContactTube
 
 /-!
 # Actual C output contacts in the original angular velocity measure
@@ -17,6 +19,8 @@ stays in the radius; it is not silently bounded. The zero-axis branch is
 separate, not discarded as a null set. No independent physical two-atom
 source law, flux estimate, Q factorization, or unrestricted Delta is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

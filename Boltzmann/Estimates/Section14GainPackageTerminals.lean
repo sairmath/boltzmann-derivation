@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14GainPackage
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+module
+
+public import Boltzmann.Molecule.Section14GainPackage
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
 
 /-!
 # Terminal shapes and order of a Section 14.3 gain package
@@ -15,6 +17,8 @@ steps lie in strictly earlier terminal components. Both facts are read from
 the package's tally by the existing generic tally lemmas; they are the
 terminal-level inputs of the ordered native integration of (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

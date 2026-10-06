@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOrderedNativeElimination
-import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
+module
+
+public import Boltzmann.Molecule.ActualOrderedNativeElimination
+public import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 
 /-!
 # The actual copied anchor is an earlier spectator at joint zero
@@ -22,6 +24,8 @@ source application, not a restriction of ambient volume to a zero slice.
 All terminal components and unselected root tags remain in the carriers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

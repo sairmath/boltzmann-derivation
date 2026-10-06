@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
-import Boltzmann.HardSphere.Section15CausalLineGap
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
+public import Boltzmann.HardSphere.Section15CausalLineGap
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
 
 /-!
 # Every genuine gap of the actual canonical causal word is admitted
@@ -17,6 +19,8 @@ are retained. The query may be a collision: its incoming state is not
 updated. Only enabled pairs are excluded. No no-terminal assumption,
 cap invariant, AE strengthening or extra trajectory realization is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

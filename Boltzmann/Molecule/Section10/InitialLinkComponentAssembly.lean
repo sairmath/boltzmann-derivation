@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialLinkReplacementSigma
-import Boltzmann.Molecule.Section10.InitialLinkOriginalSupport
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementSigma
+public import Boltzmann.Molecule.Section10.InitialLinkOriginalSupport
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Returning componentwise replacement paths to the original support
@@ -13,6 +15,8 @@ are preserved. Original supported forest components have at least two
 vertices; this follows from actual incident old links, not a new assumption.
 All constructions allow empty original support and an empty component family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

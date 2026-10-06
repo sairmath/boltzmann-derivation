@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneShortenedTallyTransport
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneShortenedTallyTransport
 
 /-!
 # Literal nested-head readers on the actual current Choice1 source
@@ -20,6 +22,8 @@ from Prop1217ActualChoiceOneNormalRestCurrentTransport. The new proof is its
 factorization through the second actual free cut. This is the necessary
 reader dependency for recursively applying that module's final-Three budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

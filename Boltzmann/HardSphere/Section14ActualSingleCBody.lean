@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section14ActualSingleCContact
-import Boltzmann.HardSphere.Section5TopologicalComponentHistory
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73AssembledFreeTail
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCContact
+public import Boltzmann.HardSphere.Section5TopologicalComponentHistory
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
 
 /-!
 # The original sole-C state and its actual topological BODY
@@ -19,6 +21,8 @@ is then transported to the actual truncated subset trajectory.
 The event below is Definition 5.3's main topological condition. No ungated
 Footnote 7 clause, operator identity or prescribed reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedRawRecovery
-import Boltzmann.Molecule.Definition317EndDecoration
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
-import Boltzmann.HardSphere.Definition322GeometricOperatorNaturality
-import Boltzmann.HardSphere.Definition322EndDecoration
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedRawRecovery
+public import Boltzmann.Molecule.Definition317EndDecoration
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+public import Boltzmann.HardSphere.Definition322GeometricOperatorNaturality
+public import Boltzmann.HardSphere.Definition322EndDecoration
 
 /-!
 # Geometric cut/source matching with the original end decorations
@@ -15,6 +17,8 @@ geometric governing equality for the ORIGINAL cut and source piece.
 This does not assert that these original objects are isomorphic or in the
 same Definition-3.3 class, and does not remove source-fiber multiplicities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

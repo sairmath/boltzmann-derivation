@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateAllSubsets
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateAllSubsets
 
 /-!
 # Fixed-scale threshold for the ambient equation-(5.79) coverage boundary
@@ -30,6 +32,8 @@ through dimension four in the current library.  No forest sum, cumulant
 estimate, Proposition 5.18, zero-time correlation rate, or Theorem 1
 conclusion is claimed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

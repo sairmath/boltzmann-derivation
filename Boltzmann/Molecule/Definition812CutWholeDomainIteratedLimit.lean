@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812CutCanonicalLimit
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.Molecule.Definition812CutCanonicalLimit
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # Canonical profiles and the original whole-domain ordered cut limit
@@ -22,6 +24,8 @@ single-scale claim, arbitrary fixed-end singular composition, unrestricted
 Delta, general O-segment surgery or Proposition 8.14 closure. SAME Q and
 outer-dependent fixed parameters are retained. See docs/CANONICAL_CUT_DOMAIN_C545.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

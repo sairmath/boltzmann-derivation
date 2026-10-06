@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320SizeBound
+module
+
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
 
 /-!
 # Gate B1 for the truncation-error family: all raw particle lines
@@ -26,6 +28,8 @@ This file proves the line half only.  It proves no atom, port, edge or link
 bound, no finiteness of any truncation-error root fiber, no enumeration, and
 no Proposition 3.25 statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
-import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
-import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
-import Boltzmann.Molecule.Cutting.ToyCutUpActual
-import Boltzmann.Molecule.Cutting.ToyCutDownActual
-import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
+public import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
+public import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
+public import Boltzmann.Molecule.Cutting.ToyCutUpActual
+public import Boltzmann.Molecule.Cutting.ToyCutDownActual
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
 
 /-!
 # Exact actual-output shape transport for the final TRANS sweeps
@@ -13,6 +15,8 @@ The A/B distinction is transported through the actual free-output map,
 including the additional singleton deletion in its definition. The maps
 are produced by the existing cut executor, not supplied output certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

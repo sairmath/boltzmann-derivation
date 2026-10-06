@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
 
 /-!
 # Independent reduced prefixes with selected overlap clocks deferred
@@ -22,6 +24,8 @@ with two consumed branches contributes one deferred clock, not two. All real
 radii, natural dimensions and bounded prefix lengths, including zero, remain.
 No physical restriction, classwise composition or fixed-end Delta is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

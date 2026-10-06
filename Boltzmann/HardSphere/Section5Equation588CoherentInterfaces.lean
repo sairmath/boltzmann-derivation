@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation588TerminalAnchoring
-import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
+module
+
+public import Boltzmann.HardSphere.Section5Equation588TerminalAnchoring
+public import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
 
 /-!
 # Genuine coherent interfaces for the equation-(5.88) native merge
@@ -12,6 +14,8 @@ labels fixed. It is not defined by equality of candidate images. The
 native global isomorphism is a theorem. This is a structural interface;
 identification with the literal weighted paper summation remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

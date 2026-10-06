@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.Data.Fintype.Perm
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Proposition 7.5: all chronological schedules and the null tie boundary
@@ -24,6 +26,8 @@ Lebesgue nullity through a contact Dirac measure or a contact kernel.
 This still does not construct the state-dependent chronological composition
 of the `Delta_n` kernels and therefore does not prove Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

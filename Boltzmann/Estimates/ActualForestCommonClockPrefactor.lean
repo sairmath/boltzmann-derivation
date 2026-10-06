@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualForestProjectedClockProduct
-import Boltzmann.Estimates.ForestClockPrefactorCancellation
+module
+
+public import Boltzmann.Molecule.ActualForestProjectedClockProduct
+public import Boltzmann.Estimates.ForestClockPrefactorCancellation
 
 /-!
 # The same forest Gaussian prefactor in the original clock estimate
@@ -25,6 +27,8 @@ prefactor alignment premise. No velocity, momentum, source measure,
 recollision removal, multilayer estimate or full Proposition9.8 is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

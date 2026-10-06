@@ -1,4 +1,6 @@
-import Boltzmann.Main.SpatialLipschitzRepresentative
+module
+
+public import Boltzmann.Main.SpatialLipschitzRepresentative
 
 /-!
 # Spatial Lipschitz representatives at every velocity
@@ -20,6 +22,8 @@ and full spatial support. Selection of the spatial functions is not
 asserted to be jointly measurable here; normalized ball averages can
 address that separate implication. No ordinary Bol-norm claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

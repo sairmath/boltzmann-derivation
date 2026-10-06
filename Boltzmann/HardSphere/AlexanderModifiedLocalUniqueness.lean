@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Local uniqueness for arbitrary certified modified dynamics
@@ -15,6 +17,8 @@ This is a local uniqueness kernel, not the global almost-everywhere
 uniqueness theorem. Crossing ordinary event times and iterating along a
 finite constructed history are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

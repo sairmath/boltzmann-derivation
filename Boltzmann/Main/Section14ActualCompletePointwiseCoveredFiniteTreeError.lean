@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredLeadingResidual
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredSubleadingWholeQ
-import Boltzmann.Main.Section14ActualFullSourceLeadingRegularReadback
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredLeadingResidual
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredSubleadingWholeQ
+public import Boltzmann.Main.Section14ActualFullSourceLeadingRegularReadback
 
 /-!
 # The complete covered step compared with its original finite tree
@@ -17,6 +19,8 @@ covered layer factors. The nonnegative masses may be infinite; numerical
 rates remain separate producers. No whole-volume AE equality is restricted
 to a fixed root, and no fiber integrability or target budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

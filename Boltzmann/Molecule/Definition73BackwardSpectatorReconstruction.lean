@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
 
 /-!
 # Reconstruct every original spectator in a restricted backward history
@@ -18,6 +20,8 @@ independent target measure mapped by the explicit extension. No inverse,
 support, marginal or measure equality is assumed. No positivity, fullness,
 probability normalization or nonzero-mass premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

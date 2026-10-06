@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderExceptionalSet
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
 
 /-!
 # The actual velocity reversal preserves configuration volume
@@ -9,6 +11,8 @@ volume law follows from coordinatewise negation, not from a claimed
 time-reversal symmetry of an already constructed hard-sphere flow. The
 literal nonoverlap carrier is fixed because positions are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

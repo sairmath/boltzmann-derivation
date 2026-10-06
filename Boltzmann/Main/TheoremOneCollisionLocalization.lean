@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneDecreasingWeight
-import Boltzmann.Estimates.AECollisionOperatorLocalization
+module
+
+public import Boltzmann.Main.TheoremOneDecreasingWeight
+public import Boltzmann.Estimates.AECollisionOperatorLocalization
 
 /-!
 # Actual Theorem-1 collision localization with the explicit decreasing weight
@@ -21,6 +23,8 @@ premise is explicit. The single factor `A`, factor two for gain plus loss,
 full-sphere Gaussian coefficient and actual dyadic neighborhood sum remain
 unchanged. No density propagation, pointwise upgrade or full (A.5) is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

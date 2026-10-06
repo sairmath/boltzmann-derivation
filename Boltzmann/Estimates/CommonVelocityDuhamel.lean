@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DuhamelCharacteristicContinuity
-import Mathlib.Topology.Bases
+module
+
+public import Boltzmann.Estimates.DuhamelCharacteristicContinuity
+public import Mathlib.Topology.Bases
 
 /-!
 # One velocity event for every admitted Duhamel time and position
@@ -22,6 +24,8 @@ ALL positions, not an every-velocity equation. The time interval may be
 a singleton, and dimension zero is included. No candidate equation,
 collision time continuity, or time-integrability hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

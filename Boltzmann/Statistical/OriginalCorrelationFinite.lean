@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.HardSphereEvolution
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.Statistical.HardSphereEvolution
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Finite factorial moments of the original grand-canonical evolution
@@ -14,6 +16,8 @@ All estimates retain the literal factorials and correlation rescaling. The
 conclusion is almost-everywhere finiteness, not pointwise finiteness of the
 chosen marginal representatives. No Theorem 1 rate estimate is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

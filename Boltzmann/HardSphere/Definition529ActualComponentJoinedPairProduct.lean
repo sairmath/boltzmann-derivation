@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
 
 /-!
 # The complete actual component joined-pair interaction product
@@ -18,6 +20,8 @@ The certified individual-O-atom order factor, its literal paper-time
 identification, independent local prescribed flows, and the physical
 operator identities (5.14)/(5.59) remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

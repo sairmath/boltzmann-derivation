@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
 
 /-!
 # Later deletion inside an actual selected cut
@@ -14,6 +16,8 @@ selected owner are needed. The owner need not survive the later deletion.
 For the second Stage 3 cut this compares N1 to N0; transport from N0 to
 the original molecule across already-dead segments remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

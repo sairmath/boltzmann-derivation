@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalHistoryGoverning
-import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
-import Boltzmann.Molecule.Cutting.Section15BadPrefixWord
+module
+
+public import Boltzmann.HardSphere.Section15CausalHistoryGoverning
+public import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixWord
 
 /-!
 # Actual finite collisions obey the causal guard and preserve both caps
@@ -24,6 +26,8 @@ horizon. It does not construct a global realization, specialize an AE law
 to arbitrary initial data, use the old layered oracle, or identify the
 original Definition-4.8 error or equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

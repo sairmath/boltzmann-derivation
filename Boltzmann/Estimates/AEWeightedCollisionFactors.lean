@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.AEPairedGaussian
+module
+
+public import Boltzmann.Estimates.AEPairedGaussian
 
 /-!
 # Individual weighted collision-factor bounds at the exact AE scope
@@ -16,6 +18,8 @@ and velocity-pair AE quantifiers into the actual integration order. There
 is no all-position or all-velocity upgrade, no spatial-diagonal restriction,
 and no positivity, finite-density, integrability, or mass assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

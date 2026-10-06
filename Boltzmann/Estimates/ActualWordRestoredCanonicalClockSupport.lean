@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
 
 /-!
 # Original physical clock support in the actual restored word frame
@@ -14,6 +16,8 @@ Consumer: the prescribed C primitive's clock support in (9.78). This gives
 no source integral identity or AE density replacement for a new payload;
 those belong to the actual amplitude estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

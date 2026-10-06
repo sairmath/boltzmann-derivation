@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14UniqueThreeFirstPair
-import Boltzmann.Molecule.Section14ReferenceNearFar
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Section14UniqueThreeFirstPair
+public import Boltzmann.Molecule.Section14ReferenceNearFar
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # The first pair of a one-three cluster supplies a good piece in both subcases
@@ -10,6 +12,8 @@ Use their existing recorded free-reference witnesses, NoTwo separation,
 and regular-contact equality on each original ov-segment. The established
 Definition 9.4 near/far theorem then counts a good piece in the same run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

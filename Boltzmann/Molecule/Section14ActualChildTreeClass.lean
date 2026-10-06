@@ -1,9 +1,13 @@
-import Boltzmann.Molecule.Section14RootBoundaryTreeFamily
-import Boltzmann.Molecule.Section14DescendantClassMembership
-import Boltzmann.Molecule.Section14DescendantRootedMolecule
-import Boltzmann.Molecule.Section14OriginalBinarySplit
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryTreeFamily
+public import Boltzmann.Molecule.Section14DescendantClassMembership
+public import Boltzmann.Molecule.Section14DescendantRootedMolecule
+public import Boltzmann.Molecule.Section14OriginalBinarySplit
 
 /-! # Definition 14.1: actual child classes and their strict smaller orders -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

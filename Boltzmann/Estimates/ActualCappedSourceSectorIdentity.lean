@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualCappedSectorConsumer
+module
+
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
 
 /-!
 # Literal source-sector identification for the original clock-volume consumer
@@ -10,6 +12,8 @@ This is the matching step needed to apply the produced clock-volume bound
 to each actual source sector, without a matching-law premise or a spatial
 cover assertion. No sum is moved through an unweighted native word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14NextCutNativePhysicalIntegral
+module
+
+public import Boltzmann.Estimates.Section14NextCutNativePhysicalIntegral
 
 /-!
 # Canonical original all-fixed source to the actual next native cut
@@ -10,6 +12,8 @@ no new source law or kernel compatibility input is assumed. This is
 used by the original weighted second-cut source for physical14.28,
 Proposition6.1 and Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

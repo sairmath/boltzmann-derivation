@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+module
+
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 
 /-!
 # Genuine timed pair interaction on unchanged physical labels
@@ -12,6 +14,8 @@ The time is not reselected, minimized or assumed unique. This is neither
 choice independence of paper overlap times nor an identification with a
 full-set certified overlap schedule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

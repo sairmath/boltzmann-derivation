@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualCorrelationSymmetry
+module
+
+public import Boltzmann.HardSphere.Section5ActualCorrelationSymmetry
 
 /-!
 # Original actual marginals under equivalent finite particle coordinates
@@ -7,6 +9,8 @@ An equivalence of finite particle labels proves equality of their counts.
 After this equality is eliminated, the already proved actual marginal and
 correlation symmetry applies. No density representative is substituted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

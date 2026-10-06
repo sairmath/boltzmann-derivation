@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LocalHistoryFreeContinuationPointwiseFlight
-import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
+module
+
+public import Boltzmann.HardSphere.LocalHistoryFreeContinuationPointwiseFlight
+public import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
 
 /-!
 # Constructing a cutoff certificate from genuinely local governing laws
@@ -22,6 +24,8 @@ this does NOT turn local AdmissibleTrajectoryOn into global admissibility.
 There is no initial-data existence, selected-map measurability, finite-word
 source equivalence or original-flow claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

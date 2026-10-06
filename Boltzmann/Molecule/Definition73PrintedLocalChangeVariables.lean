@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PrintedLocalJacobian
+module
+
+public import Boltzmann.Molecule.Definition73PrintedLocalJacobian
 
 /-!
 # Actual phase-and-time change of variables for the printed residuals
@@ -19,6 +21,8 @@ Every real diameter and natural dimension remains. No global residual-Dirac
 comparison, grazing-null claim, fixed-end disintegration or physical-indicator
 identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

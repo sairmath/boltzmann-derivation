@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
 
 /-!
 # Exact actual native A-position and Bad counts for the growth execution
@@ -11,6 +13,8 @@ The A-position count is a SHAPE count and is deliberately not renamed Good.
 All conclusions retain full original carrier, original native connectedness
 and structural NoTwo. No generic final score or tree is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerSourceDeletedEdge
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
 
 /-!
 # Literal physical owner line embedding and source-edge ownership
@@ -16,6 +18,8 @@ supplied original source map agrees with a creation-trace serial edge.
 The existing physical split link stays explicit. No local dynamics,
 independent associated transport or complete local boundary is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

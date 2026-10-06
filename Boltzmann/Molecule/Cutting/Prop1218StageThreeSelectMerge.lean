@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectPath
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectPath
 
 /-!
 # One actual shortest merge in Definition 13.10
@@ -20,6 +22,8 @@ This is one genuine merge, not the complete SELECT iteration. Initial
 component realization, the finite trace, terminal separation, the actual
 cut and Proposition 13.11's geometric conclusions remain subsequent work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

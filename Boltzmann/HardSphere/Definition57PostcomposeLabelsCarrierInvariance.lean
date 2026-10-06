@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
+module
+
+public import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailSubsets
 
 /-!
 # Carrier invariance under ambient label postcomposition
@@ -32,6 +34,8 @@ action produces, and does not descend the action to the retained quotient.
 Those steps remain open, and the aggregate covariance hypothesis
 `subset_eq_normalized` is untouched.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

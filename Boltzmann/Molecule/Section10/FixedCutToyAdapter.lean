@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.FixedCutFullComponents
-import Boltzmann.Molecule.Cutting.ToyCutFixedFullComponents
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
-import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
+module
+
+public import Boltzmann.Molecule.Section10.FixedCutFullComponents
+public import Boltzmann.Molecule.Cutting.ToyCutFixedFullComponents
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+public import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
 
 /-!
 # Remark 10.6 and the existing standalone C-cut output
@@ -18,6 +20,8 @@ The general O-atom result is the preceding cut-state theorem; this module
 does not claim that the C-cut assembler realizes whole-ov-segment cutting
 in the presence of O-atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

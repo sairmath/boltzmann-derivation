@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
 
 /-!
 # Comparing the two cluster bond graphs
@@ -21,6 +23,8 @@ an exact cluster is exactly the circuit rank of the corresponding component
 subgraph.  Definition 5.7's per-cluster recollision bound therefore discharges
 the hypothesis of the molecule layer's collision bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

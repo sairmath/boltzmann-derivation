@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
 
 /-!
 # Definition 9.4 ports of a block against the ports of its peel node
@@ -45,6 +47,8 @@ readings at the ports of a singleton block.
 Nonclaims: no estimate, no measure statement; no claim about blocks that are
 not singletons, and no claim about the second block of a `{33A}` component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

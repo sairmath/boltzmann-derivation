@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopBoundarySource
-import Boltzmann.Molecule.Definition93OriginalCrossTopActualDensityGain
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopBoundarySource
+public import Boltzmann.Molecule.Definition93OriginalCrossTopActualDensityGain
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The original cross-top weighted native boundary marginal
@@ -22,6 +24,8 @@ domain, or every-prescribed physical conditional-fiber law is assumed.
 The RN identification is native-volume almost everywhere; the explicit
 density estimate itself holds at every native boundary tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

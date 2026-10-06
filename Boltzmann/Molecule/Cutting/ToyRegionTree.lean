@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRegionSigma
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRegionSigma
 
 /-!
 # Section 11: the exact localized sigma value for the selected tree
@@ -6,6 +8,8 @@ import Boltzmann.Molecule.Cutting.ToyRegionSigma
 The original internal bonds are mapped to the actual induced graph edges.
 `NoTwoOvSegments` proves injectivity before the tree cardinal identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledAdmissibility
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73AssembledAdmissibility
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Exact collision occurrences of the assembled regular C-trajectory
@@ -22,6 +24,8 @@ This is the event-carrier part of a future topological reduction, not a
 maximal-piece correspondence, layer-band proof, prescribed governing
 rule, physical-indicator equality, or Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

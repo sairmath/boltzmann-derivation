@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricComponentProductNullImage
-import Boltzmann.HardSphere.Section5TopologicalAmbientComponentOperator
+module
+
+public import Boltzmann.HardSphere.Section5GeometricComponentProductNullImage
+public import Boltzmann.HardSphere.Section5TopologicalAmbientComponentOperator
 
 /-!
 # Lemma 5.6 with the actual geometric prescribed component flows
@@ -11,6 +13,8 @@ set before all densities, with absolute summability proved on both sides.
 This is the original closed-window (5.7)--(5.8) factorization; it does not
 assert the separate edge-noninteraction product (5.5) or later averaging.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

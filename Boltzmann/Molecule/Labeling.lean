@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Classification
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.GroupTheory.Perm.Basic
+module
+
+public import Boltzmann.Molecule.Classification
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.GroupTheory.Perm.Basic
 
 /-!
 # Particle-line labels and non-root relabeling
@@ -22,6 +24,8 @@ two labelings exactly when their pointwise assignments on root particle lines
 agree.  The resulting relation forgets non-root label assignments but never
 forgets which label belongs to which root line.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixHistoryFreeContinuation
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # The actual completed-before prefix reads its actual assembled history
@@ -26,6 +28,8 @@ event is incoming and excluded from the selected atom set. There is no
 C-only premise, grazing-regularity assertion, shortened layer assignment,
 prefix reduction oracle, prescribed flow or physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

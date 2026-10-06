@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.Prop1217ActualComponentThreeMeasurableBound
 
 /-!
 # Normal Three measurable-test bounds on the exact actual terminals
@@ -10,6 +12,8 @@ bound hold for measurable supported tests, including cell indicators. The
 input B is a pointwise bound, never an arbitrary Borel raw essential norm.
 Whole-source fixed-continuation composition is not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

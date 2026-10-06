@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
 
 /-!
 # Original empty inputs are counted by unselected actual terminals
@@ -24,6 +26,8 @@ prescribed edge-count law is assumed. The subsequent F/G coordinate count
 and covering estimate of Proposition9.9 are separate consumers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

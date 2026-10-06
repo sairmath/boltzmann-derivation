@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionFirstSourceSplit
-import Boltzmann.Molecule.ActualNestedParentClassSplit
-import Boltzmann.Molecule.ActualNewChildSource
+module
+
+public import Boltzmann.Molecule.ActualUnionFirstSourceSplit
+public import Boltzmann.Molecule.ActualNestedParentClassSplit
+public import Boltzmann.Molecule.ActualNewChildSource
 
 /-!
 # Actual second-free allocation on the original union class carrier
@@ -20,6 +22,8 @@ Original labels and empty fixed complements are retained. These allocation
 and per-class normalization facts do not yet assemble the whole nested
 source, the untouched empty-edge volume, or its contact/radial factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

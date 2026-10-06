@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCDistinctLayerGain
-import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
-import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCDistinctLayerGain
+public import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
+public import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform original C-source logarithmic gain for different original layers
@@ -31,6 +33,8 @@ Cstar and native volume/sphere normalizations are unchanged. Ambient
 essential-norm transfer, other orientations and physical Delta remain
 separate; no supplied endpoint speed or L1 hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

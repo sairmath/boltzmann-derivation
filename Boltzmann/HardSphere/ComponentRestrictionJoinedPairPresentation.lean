@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
 
 /-!
 # Actual restriction gives both possible joined-pair presentation orders
@@ -14,6 +16,8 @@ mapping the cluster-owner pair would not suffice for this conclusion.
 This does not yet transport the represented reconstructed raw edges or
 their physical interaction witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

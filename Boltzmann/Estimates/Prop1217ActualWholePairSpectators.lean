@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # Literal empty spectators of the actual whole pair
@@ -11,6 +13,8 @@ produces its unique literal edge, zero atoms and fullness. These are the
 geometric inputs to the original normalized empty-box mass and joint-L1
 consumer; no spectator shape or source-law conclusion is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

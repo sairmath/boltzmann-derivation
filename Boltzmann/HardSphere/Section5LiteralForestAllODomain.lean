@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
-import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
+module
+
+public import Boltzmann.HardSphere.Section5StructuralSpliceAllOExistence
+public import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
 
 /-!
 # Exact complete-O-deletion condition on the original literal-forest domain
@@ -12,6 +14,8 @@ condition on the original input. It does not infer that condition from
 static forest, root descent or exact-F membership, and adds no restriction
 to the LiteralInitialForestIndex carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

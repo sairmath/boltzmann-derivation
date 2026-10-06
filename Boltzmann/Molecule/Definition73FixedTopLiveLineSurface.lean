@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # Actual two-line reverse contact with a fixed top anchor and spectators
@@ -18,6 +20,8 @@ carriers cause no exception. No spectator source law, independent marginal,
 null-fiber conditioning, Markov normalization, mixed prescribed bottom/top
 kernel, or global Proposition 8.14 claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

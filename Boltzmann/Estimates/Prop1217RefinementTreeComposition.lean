@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualHistoryRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHistoryRefinement
 
 /-!
 # Joining the actual finite Lemma 12.6 continuations
@@ -7,6 +9,8 @@ This is the branch composition needed to run the actual two-subcase local
 refinement repeatedly. The same cuts and support cells are retained.
 No cutting conclusion or analytic estimate is an input to these identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

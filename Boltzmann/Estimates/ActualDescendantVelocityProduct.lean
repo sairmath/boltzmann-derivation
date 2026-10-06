@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualAncestorWeightSummability
-import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
-import Mathlib.Analysis.MeanInequalitiesPow
-import Mathlib.Analysis.Complex.Exponential
+module
+
+public import Boltzmann.Molecule.ActualAncestorWeightSummability
+public import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+public import Mathlib.Analysis.MeanInequalitiesPow
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Actual descendant velocity product
@@ -24,6 +26,8 @@ edge velocities. No assumed product estimate, tree encoding, time-volume
 formula, measure/source law, or physical error replacement is introduced.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

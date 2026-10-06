@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.PLAscentBase
-import Boltzmann.Molecule.Cutting.Prop1215Counting
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.LineTraversalAtomOrder
-import Boltzmann.Molecule.Clusters
+module
+
+public import Boltzmann.Molecule.Cutting.PLAscentBase
+public import Boltzmann.Molecule.Cutting.Prop1215Counting
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.LineTraversalAtomOrder
+public import Boltzmann.Molecule.Clusters
 
 /-!
 # Remark 10.5: line convexity, and the two consequences printed from it
@@ -191,6 +193,8 @@ witness, so bond-ness of the interior edges is part of the path certificate
 already.  This is why every theorem below that produces a bond path takes
 `M.LinePathWellFormed`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

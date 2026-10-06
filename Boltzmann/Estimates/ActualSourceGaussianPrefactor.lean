@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualProposition98RealScale
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualProposition98RealScale
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # The original P9.8 common prefactor on its genuine scheduled joint source
@@ -21,6 +23,8 @@ a completed (9.68)/(9.74) application. No extra flux is inserted into the
 already flux-weighted original source. Fixed and empty edges are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

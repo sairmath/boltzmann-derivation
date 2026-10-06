@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneAbsorbedTally
-import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneAbsorbedTally
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
 
 /-!
 # One actual tally with the original numerical Four cost and near/far gain
@@ -9,6 +11,8 @@ actual tally that supplies the joint good/far density and physical far
 product. The full original rho, physical splitting data, actual history,
 and boundary convention are unchanged. Neither final count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

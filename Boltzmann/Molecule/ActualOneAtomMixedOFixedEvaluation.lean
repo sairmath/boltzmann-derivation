@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
-import Mathlib.Probability.Kernel.MeasurableIntegral
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
+public import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Exact evaluation on the original mixed fixed O carrier
@@ -26,6 +28,8 @@ empty components elsewhere. No finiteness, source integrability, physical
 Delta, grazing-contact, independent conditional uniqueness or global
 mixed-fixed cutting claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

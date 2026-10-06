@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
-import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
-import Boltzmann.HardSphere.AlexanderConcreteRegularSet
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+public import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
+public import Boltzmann.HardSphere.AlexanderConcreteRegularSet
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
 
 /-!
 # Actual finite trajectories at rational checkpoints
@@ -13,6 +15,8 @@ word domain checks every branch at the state actually reached. Observing
 the trajectory exactly at a collision retains the incoming value: the
 final free transport reaches that event without applying its reflection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

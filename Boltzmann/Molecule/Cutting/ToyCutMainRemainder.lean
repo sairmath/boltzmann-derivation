@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # No complete component remains after the same complete actual main run
@@ -12,6 +14,8 @@ edge-component carrier of the same remainder. No conclusion about empty
 components is inferred from atom count alone, and no different execution
 or output list is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

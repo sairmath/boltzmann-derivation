@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardWholeBottomTime
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Section14BackwardWholeBottomTime
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Proposition 14.2: every literal fixed-top tuple
@@ -10,6 +12,8 @@ is held pointwise throughout. Apply the proved whole backward bottom/time
 identity inside this literal finite-product split. No new kernel or
 conditional law is constructed and no AE-to-pointwise upgrade is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

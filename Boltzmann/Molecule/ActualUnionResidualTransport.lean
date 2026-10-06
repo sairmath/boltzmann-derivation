@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTailResidualTransport
-import Boltzmann.Molecule.ActualUnionStepTransport
+module
+
+public import Boltzmann.Molecule.FiniteTailResidualTransport
+public import Boltzmann.Molecule.ActualUnionStepTransport
 
 /-!
 # Actual original-union residual transport on every measurable strict event
@@ -24,6 +26,8 @@ contact, diagonal, local transport, injectivity, causality or Jacobian law
 is supplied by the caller. No density division, ambient AE restriction,
 printed-flux cancellation or profile-limit conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

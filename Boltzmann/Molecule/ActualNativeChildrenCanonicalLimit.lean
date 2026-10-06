@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFreeConsumedClockPairing
-import Boltzmann.Molecule.ActualNativeFixedCanonicalLimit
+module
+
+public import Boltzmann.Molecule.ActualFreeConsumedClockPairing
+public import Boltzmann.Molecule.ActualNativeFixedCanonicalLimit
 
 /-!
 # Actual free and fixed child partial laws in the SAME canonical joint limit
@@ -15,6 +17,8 @@ are used to transfer the existing single common-scale limit.
 This is not a classical kernel at every fixed tuple or an arbitrary legal
 operation-sequence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

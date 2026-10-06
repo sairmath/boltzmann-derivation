@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15PrescribedWordHistory
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedWordHistory
 
 /-!
 # A total history-based prescribed rule computed from the actual finite word
@@ -15,6 +17,8 @@ property carrier. It does not assert all admissible histories are finite,
 identify the legacy zeroLayer_empty oracle, resolve Footnote 6's first-band
 annotation, or assert a selected-flow/indicator theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

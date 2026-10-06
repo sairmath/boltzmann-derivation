@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopReflectedSupport
-import Boltzmann.Molecule.Definition93WindowedCrossBottomDensityGain
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopReflectedSupport
+public import Boltzmann.Molecule.Definition93WindowedCrossBottomDensityGain
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # The original reflected Case 2 native boundary density gain
@@ -23,6 +25,8 @@ is separately derived when Q is measurable. No source/marginal/RN equality,
 positive reflected-domain substitution or physical fixed-fiber law is
 assumed or asserted by this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

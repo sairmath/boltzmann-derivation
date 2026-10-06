@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.ConfigurationAppend
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # Original particle readers for configurationwise trajectory concatenation
@@ -11,6 +13,8 @@ predicate and outgoing limit below is transported by literal function
 equality. No collision-time separation, non-overlap or admissibility is
 assumed or concluded in this foundational module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

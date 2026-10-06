@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualGammaMultilayerGaussianClock
-import Boltzmann.Estimates.ActualCrossingRhoBudget
-import Boltzmann.Estimates.ActualLayerRecollisionBudget
+module
+
+public import Boltzmann.Estimates.ActualGammaMultilayerGaussianClock
+public import Boltzmann.Estimates.ActualCrossingRhoBudget
+public import Boltzmann.Estimates.ActualLayerRecollisionBudget
 
 /-!
 # Original Definition7.1 rho in the simultaneous Gaussian and clock bound
@@ -26,6 +28,8 @@ the original parameter recollisionCap. No logarithmic parameter comparison
 or claim of the final printed (9.85) is made here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

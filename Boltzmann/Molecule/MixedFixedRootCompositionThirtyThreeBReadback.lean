@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Molecule.MixedFixedRootCompositionPlus
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Molecule.MixedFixedRootCompositionPlus
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Reading a recovered parent state back through its cut
@@ -28,6 +30,8 @@ and returns the free state of EVERY recovered pair
 
 No measure-theoretic identity beyond these readbacks; no regularity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

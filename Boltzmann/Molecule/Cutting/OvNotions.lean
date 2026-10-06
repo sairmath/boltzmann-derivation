@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OvSegment
-import Boltzmann.Molecule.Recollision
-import Boltzmann.Molecule.Cutting.Degree
-import Mathlib.Data.ENat.Basic
+module
+
+public import Boltzmann.Molecule.OvSegment
+public import Boltzmann.Molecule.Recollision
+public import Boltzmann.Molecule.Cutting.Degree
+public import Mathlib.Data.ENat.Basic
 
 /-!
 # Definition 8.4: ov-adjacency, ov-connectedness and ov-distance
@@ -35,6 +37,8 @@ formalized here with the intermediate atoms ranging over the ambient
 molecule, which is the reading clause (2) prints and the only one under
 which clause (3) type-checks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

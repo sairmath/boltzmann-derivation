@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftTraversal
-import Boltzmann.Molecule.Section14GraftAtomValence
+module
+
+public import Boltzmann.Molecule.Section14GraftTraversal
+public import Boltzmann.Molecule.Section14GraftAtomValence
 
 /-! # Proposition 14.4: extend the original root-particle path to the new root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutCollisionLive
-import Boltzmann.Molecule.Definition73LiveLineRestriction
+module
+
+public import Boltzmann.Estimates.Section14FirstCutCollisionLive
+public import Boltzmann.Molecule.Definition73LiveLineRestriction
 
 /-!
 # The actual original C reverse step in the first mixed-cut remainder
@@ -11,6 +13,8 @@ The original reverse contact law, epsilon and signed clock are unchanged.
 This local EACH-input source step feeds the SAME physical14.28 comparison;
 the mixed O pin/compatibility and full cut-source graph remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

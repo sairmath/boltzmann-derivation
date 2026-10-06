@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Connecting the page-62 estimate to equation (1.18)
@@ -22,6 +24,8 @@ required.  The theorem preserves `CorrelationError.absoluteDifference`'s
 convention at infinity by using finiteness only on the almost-everywhere set
 where the comparison with a real absolute value is made.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

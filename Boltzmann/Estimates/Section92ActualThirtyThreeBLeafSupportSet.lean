@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ThirtyThreeBStepKernelMass
-import Boltzmann.Estimates.Section92ActualThirtyThreeBPrefixSeparation
+module
+
+public import Boltzmann.Estimates.Section92ThirtyThreeBStepKernelMass
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBPrefixSeparation
 
 /-!
 # The Proposition 9.3(2) support set of a `{33B}` leaf and the step-kernel mass
@@ -22,6 +24,8 @@ kernel's mass of its reader preimage, with the leaf's epsilon factor
 Nonclaims: no density bound is proved here; the leaf-kernel bound is the
 hypothesis `leafMass`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

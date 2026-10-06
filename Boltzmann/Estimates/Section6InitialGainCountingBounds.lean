@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Estimates.Proposition72ProfileUnionPowerBound
-import Boltzmann.Estimates.Proposition72LayeredCodeGeometry
+module
+
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Estimates.Proposition72ProfileUnionPowerBound
+public import Boltzmann.Estimates.Proposition72LayeredCodeGeometry
 
 /-!
 # Original numerical bounds for the corrected actual source profile
@@ -13,6 +15,8 @@ in particular, gain is not paid for by increasing an auxiliary rho.
 Only positive root sets, as required by the remaining positive-particle
 Chapter 6 estimates, are used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

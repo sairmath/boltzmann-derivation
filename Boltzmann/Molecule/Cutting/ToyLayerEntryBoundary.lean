@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryWalks
-import Boltzmann.Molecule.LayerTraversalGapBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryWalks
+public import Boltzmann.Molecule.LayerTraversalGapBoundary
 
 /-!
 # A direct entry when a line has no middle atom
@@ -8,6 +10,8 @@ The existing consecutive-layer-block theorem exposes the original bond
 between the lower and top atom blocks. A line occurring without an upper
 atom does not satisfy this theorem's upper-incidence input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

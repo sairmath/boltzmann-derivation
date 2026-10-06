@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Exact initial-link incidence and complete support in the temporal cut
@@ -15,6 +17,8 @@ Diagonal pairs, shared endpoints and all original link identities remain
 unchanged. No forest, matching, representative, or target-WF premise is
 introduced and no conclusion is obtained from an aggregate count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

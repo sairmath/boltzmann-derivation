@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualComponentClusterRank
+module
+
+public import Boltzmann.Estimates.ActualComponentClusterRank
 
 /-!
 # The actual component's cyclic-cluster criterion
@@ -17,6 +19,8 @@ zero-rank clusters remain present. It supplies the classification used
 by the existing pure thin-index construction on the actual cut; no
 zero-layer preservation, full P12.9 or chapter closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

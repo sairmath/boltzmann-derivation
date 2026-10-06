@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalNormalFormCriterion
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalOrientedWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalNormalFormCriterion
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalOrientedWiring
 
 /-!
 # Equation (5.15) from the all-O normal-form criterion
@@ -12,6 +14,8 @@ specialization.
 The selected deletions, label hypotheses, relabel covariance, rule
 equivariance, flow-map conjugacy, and `AL'(F)` naturality remain visible.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517ErrorExpansionBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517ErrorExpansionBoundary
 
 /-!
 # Conditional physical assembly toward equation (5.17)
@@ -18,6 +20,8 @@ error blocks, every localized complementary equation-(5.6) boundary, every
 regular pair factorization, and every error domination witness still require
 physical instantiation.  No declaration below constructs those inputs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

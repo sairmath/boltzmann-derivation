@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomRetainedSource
-import Boltzmann.Molecule.Definition93MixedTwoContactDependentReversal
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomRetainedSource
+public import Boltzmann.Molecule.Definition93MixedTwoContactDependentReversal
 
 /-!
 # Forward F contact in the actual oriented retained-top source
@@ -24,6 +26,8 @@ at every fixed F.bottom0, the two actual cut-output kernels, or the full
 mixed-fixed identity (9.26). The explicit oriented/no-empty geometry is
 unchanged; neither independent bond sampling nor a source law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

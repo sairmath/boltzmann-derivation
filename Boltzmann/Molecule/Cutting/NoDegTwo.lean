@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Identity121
-import Boltzmann.Molecule.Cutting.OvAdjacentIn
+module
+
+public import Boltzmann.Molecule.Cutting.Identity121
+public import Boltzmann.Molecule.Cutting.OvAdjacentIn
 
 /-!
 # Proposition 12.2(3): no `{33A}` molecule forces no `{2}` molecule
@@ -28,6 +30,8 @@ The argument is recast here as an invariant: as long as no pair is cut, every
 surviving atom keeps degree at least 3, because a single cut that produced a
 degree-2 atom would have been an illegal step of Definition 12.1(3).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ClassSizeBounds
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+module
+
+public import Boltzmann.Estimates.Prop97ClassSizeBounds
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
 
 /-!
 # Section 15 artificial-root carrier atom bound
@@ -11,6 +13,8 @@ cap 2 Gamma. The positive-layer recurrence gives the exponent B15 without
 changing parameters or epsilon. This is a raw carrier bound, not an Output
 producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

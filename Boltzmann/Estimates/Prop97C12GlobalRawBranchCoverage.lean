@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97C12RhoReduction
+module
+
+public import Boltzmann.Estimates.Prop97C12RhoReduction
 
 /-!
 # The numerical branch cover preceding the original Reduction 1 split
@@ -9,6 +11,8 @@ recollision threshold. The small-root, non-gain-dominant clauses use the
 published corrected-to-linked rho bridge and the original layer-selection
 inputs. This is the raw branch cover for the later common-constant assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

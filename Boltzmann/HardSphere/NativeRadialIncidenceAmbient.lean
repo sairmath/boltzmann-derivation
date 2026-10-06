@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.ActualOutputNormal
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Native radial incidence weight in ambient coordinates
@@ -12,6 +14,8 @@ are retained. This consumes the existing genuine native polar map law.
 The direction at zero is totalized explicitly, but the open positive
 radius domain excludes it. No finite integral or conditional law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

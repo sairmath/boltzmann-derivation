@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterSourceTargetEdge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterSourceTargetEdge
 
 /-!
 # Line ownership transport for post-deletion edges
@@ -12,6 +14,8 @@ transport.
 
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

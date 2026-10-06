@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Pointwise nondegeneracy supplies the original serial support gaps
@@ -20,6 +22,8 @@ splitting algorithm selects such cells, replace the invariant by legacy
 existential goodness, or negate a support-wide existential quantifier.
 There is no arbitrary-exponent, measure, source-density, or profile claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

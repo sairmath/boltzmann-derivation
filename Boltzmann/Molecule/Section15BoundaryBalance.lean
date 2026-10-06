@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15BoundaryLines
+module
+
+public import Boltzmann.Molecule.Section15BoundaryLines
 
 /-!
 # Section 15: exact original top/bottom boundary balance
@@ -10,6 +12,8 @@ have distinct original incident edges. Removing the same internal bonds
 from both incident-edge sets proves equality of the boundary counts.
 This is a finite incidence argument, not a reversed physical trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

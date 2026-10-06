@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Incoming-endpoint closure of actual particle free flight
@@ -13,6 +15,8 @@ These are particle-local lemmas: other particles may collide within the
 interval or at either endpoint. No future trajectory is invented, and no
 outgoing terminal germ is substituted for the incoming observation value.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
-import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+public import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 
 /-!
 # Actual nongrazing, no-tie C/O reduction existence at the original bottom
@@ -29,6 +31,8 @@ declared injective, and no grazing or tie stratum is discarded. This is
 NONGRAZING, NO-TIE existence, not the molecule-prescribed physical indicator,
 an unrestricted physical measure, a nullity claim or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

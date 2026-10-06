@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
-import Boltzmann.Molecule.Definition73AssembledFreeTail
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # Global physical conjugacy of both actual C-target assemblies
@@ -12,6 +14,8 @@ composition through all original layer lines, including empty lines.
 No target reduction, endpoint continuity, phase alignment or new dynamics
 hypothesis is supplied. No original roots or initial links are changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # Actual component port fibers and current degrees
@@ -7,6 +9,8 @@ import Boltzmann.Molecule.Cutting.Elementary
 The original atom and port equivalences transport each filtered port fiber.
 Current degrees and fixed-end directions follow at each individual atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

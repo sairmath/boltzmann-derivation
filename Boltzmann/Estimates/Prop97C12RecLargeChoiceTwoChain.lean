@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoComponent
-import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessCounts
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoComponent
+public import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessCounts
+public import Mathlib.Data.List.OfFn
 
 /-!
 # Choice 2 on several layer components: certified chains and the tree (cc, P12.11)
@@ -24,6 +26,8 @@ Proposition 12.2(4) into two sub-cases for every cyclic cluster.
 Nonclaims: no word, leaf, inherited gain, count of Four beyond the chain sum,
 or payment statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

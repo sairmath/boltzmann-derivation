@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
-import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
-import Boltzmann.Molecule.ActualThreeComplementStrand
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+public import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
+public import Boltzmann.Molecule.ActualThreeComplementStrand
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # The actual complementary O row has either no coordinate or one unit-volume residual
@@ -21,6 +23,8 @@ This finite-coordinate converse is proved below, not inferred from support.
 No regular-contact source change, common-profile limit, or kernel-composition
 law is asserted. The actual profile-integral consumer uses this source chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

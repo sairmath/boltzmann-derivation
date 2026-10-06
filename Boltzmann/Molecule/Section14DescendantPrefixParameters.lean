@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DescendantPrefixCounts
+module
+
+public import Boltzmann.Molecule.Section14DescendantPrefixCounts
 
 /-!
 # Proposition 14.4: parameters at the actual inherited prefix positions
@@ -7,6 +9,8 @@ The child reads only the original parameter entries at its inherited
 positions. The previous-prefix and current-step readers agree literally,
 so the original finite recursion can be compared without a permutation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

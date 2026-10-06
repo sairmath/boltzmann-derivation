@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MaxwellianDensity
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
 
 /-!
 # From the corrected `Bol` norm to the `L^1` norm
@@ -12,6 +14,8 @@ ball-volume factor retained explicitly.
 Coverage is an explicit interface here and is proved for every dimension
 in `LatticeBallsCoverDimension`; it is no longer a dimension restriction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

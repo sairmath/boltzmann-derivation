@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalComponentBranchAnchoring
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentBranchAnchoring
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Original complete-component geometry of the reflected Case 2
@@ -13,6 +15,8 @@ and their common atom, before any branch presentation is chosen.
 Genuine fixed-port anchoring and intrinsic seriality force bond slots1/1.
 No reflected-case substitution or source-law assertion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

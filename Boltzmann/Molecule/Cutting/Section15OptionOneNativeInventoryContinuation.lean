@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
 
 /-!
 # Continue an actual cut tree on its exact final saved reader
@@ -8,6 +10,8 @@ Only the last fixed leaf is refined. Every previously emitted free leaf
 keeps its identity and position. This is a generic actual-cut operation,
 not a replacement by isomorphic data or an assumed output history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

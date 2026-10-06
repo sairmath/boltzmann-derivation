@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+module
+
+public import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 
 /-!
 # The original selected Y has the same component meaning in the actual free band
@@ -10,6 +12,8 @@ reflection for the convex closed band transfers component closure. The
 Definition 12.13 adapter supplies both properties from the original Y.
 No new Y is selected on the output molecule and no segment-zone record is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

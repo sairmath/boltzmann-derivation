@@ -1,14 +1,16 @@
-import Boltzmann.HardSphere.Section14ActualMixedBodyReduction
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
-import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
-import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Section14CanonicalInputTransport
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.HardSphere.Section14ActualMixedBodyReduction
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
+public import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
+public import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # The actual mixed orbit as a masked original regular-joint integral
@@ -21,6 +23,8 @@ Off this support the integrand is zero; no converse from regular source to
 BODY is used.  The complete all-bottom input, original root and epsilon
 factor are retained.  These are the masked source terms in the I3 residual.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14PositiveInputDifference
-import Boltzmann.Estimates.Section14TreeClassPositiveInput
+module
+
+public import Boltzmann.Estimates.Section14PositiveInputDifference
+public import Boltzmann.Estimates.Section14TreeClassPositiveInput
 
 /-! # Equation (14.13): original signed tree input replacement with finite numerical bounds -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

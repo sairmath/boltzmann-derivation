@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
-import Boltzmann.Molecule.EmptyLineMolecule
+module
+
+public import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
+public import Boltzmann.Molecule.EmptyLineMolecule
 
 /-!
 # Definition 5.7 does not exclude an atom-free root
@@ -13,6 +15,8 @@ an adjacent interface whose two source ends are empty.  Thus the current
 sequence interface does not imply the nonemptiness premise required by the
 naive one-bond-per-interface construction before equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

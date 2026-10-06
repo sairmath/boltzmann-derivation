@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualErrorSplit
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
 
 /-!
 # The original exceptional class average consumes complete lower sources
@@ -9,6 +11,8 @@ The proved finite PAPER prior comparison is pulled through the same root
 chart and summed with the unchanged inverse factorial. This is the actual
 class consumer before the separate target reindexing and orbit comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

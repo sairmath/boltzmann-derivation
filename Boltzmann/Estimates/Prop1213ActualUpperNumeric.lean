@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualComponentGrowth
+module
+
+public import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 
 /-!
 # Actual selected upper thin components satisfy the printed numerical bound
@@ -9,6 +11,8 @@ original Reduction 1 inputs. Positive fibers use their current physical R;
 zero fibers use their proved physical-component injection. Target Clause
 (1b), complete Refinement.WellFormed and a final count oracle are unnecessary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

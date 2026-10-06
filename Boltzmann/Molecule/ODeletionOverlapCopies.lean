@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition75RetainedAtomPresentation
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.ODeletionOverlapPhaseDescent
+module
+
+public import Boltzmann.Molecule.Definition75RetainedAtomPresentation
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.ODeletionOverlapPhaseDescent
 
 /-!
 # Actual O-deletion preserves all ordered overlap phase copies
@@ -19,6 +21,8 @@ radial, C-normal, time, source measure or fixed-top conditioning hypothesis.
 This is the pointwise invariant for an actual deletion, not an existence
 claim for every proposed deletion or a full paper Q/Delta source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

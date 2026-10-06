@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability
 
 /-!
 # Canonical paper-root physical actual-error joint L1
@@ -24,6 +26,8 @@ remains explicit.  The result concerns only the canonical normalized subset
 and placement.  It asserts no transport to an arbitrary subset or placement,
 no orbit constancy, and no support coverage.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

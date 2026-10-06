@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
 
 /-!
 # A uniform local component cap from the literal real source scales
@@ -22,6 +24,8 @@ epsilon and molecule. Only the threshold depends on Gamma.
 This supplies the scalar input to the local-block clock consumer; it does
 not assert a global atom bound or the full Proposition9.8 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

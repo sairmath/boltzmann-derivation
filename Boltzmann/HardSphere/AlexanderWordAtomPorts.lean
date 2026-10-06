@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordIncidence
+module
+
+public import Boltzmann.HardSphere.AlexanderWordIncidence
 
 /-!
 # Exact atom ports of a literal collision-word molecule
@@ -8,6 +10,8 @@ side. Uniqueness is proved through the actual particle/visit/side carriers,
 not imposed as an arity hypothesis. This includes repeated unordered pairs
 at different word positions without identifying their atoms or ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

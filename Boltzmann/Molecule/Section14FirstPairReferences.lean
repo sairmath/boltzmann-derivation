@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14RecordedFreeReference
-import Boltzmann.Molecule.Section14RootReferenceGeometry
-import Boltzmann.Molecule.Section14RootSegmentAnchors
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
+module
+
+public import Boltzmann.Molecule.Section14RecordedFreeReference
+public import Boltzmann.Molecule.Section14RootReferenceGeometry
+public import Boltzmann.Molecule.Section14RootSegmentAnchors
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
 
 /-!
 # Both first-pair fixed ends have actual earlier references
@@ -12,6 +14,8 @@ creator. The two references are on distinct output ov-segments: two
 initial fixed ends are excluded by original NoTwo; a root reference is
 local to the removed root; two created references use the pair's live bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

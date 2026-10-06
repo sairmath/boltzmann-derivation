@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # The whole raw bond rank of an actual temporal layer cut
@@ -21,6 +23,8 @@ No target rank, connectivity, equivalence, forest or counting premise is
 supplied. This is the Section9 layer-rank consumer, not an enumeration.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

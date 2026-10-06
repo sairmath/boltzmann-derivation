@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFreeRawCutChart
-import Boltzmann.Molecule.Definition814TerminalFixedRawReconstruction
-import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeRawCutChart
+public import Boltzmann.Molecule.Definition814TerminalFixedRawReconstruction
+public import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
 
 /-!
 # Genuine terminal-cut backward-fiber factorization
@@ -21,6 +23,8 @@ mass normalization premise is assumed. The all-C and actual terminality
 hypotheses are explicit. This singular FIBER comparison does not yet
 integrate native complementary tops and is not general Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

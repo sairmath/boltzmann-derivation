@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputGoodHistory
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputGoodHistory
 
 /-!
 # Physical GoodThree witnesses retain the original D and history
@@ -10,6 +12,8 @@ O-atom's comparison with a prior piece are retained, including the prior
 port versus the current fixed port. All phases use the established actual
 convex free reader and all earlier pieces use their literal images.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
-import Boltzmann.Molecule.Cutting.ToyRegionSigma
-import Boltzmann.Molecule.Cutting.ToyProper
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
+public import Boltzmann.Molecule.Cutting.ToyRegionSigma
+public import Boltzmann.Molecule.Cutting.ToyProper
 
 /-!
 # Proposition 15.6: the literal restricted sigma state
@@ -11,6 +13,8 @@ this restricted potential; the cutting run still uses its original ambient
 remaining carrier. The equality of actual degrees is proved from the fact
 that an already cut upper partner has no surviving neighbor in `A`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

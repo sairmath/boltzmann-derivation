@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainGoodScales
-import Boltzmann.Molecule.Cutting.ToyLayerChainInput
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainGoodScales
+public import Boltzmann.Molecule.Cutting.ToyLayerChainInput
 
 /-!
 # The same fixed scales on an actual literal-Q split branch
@@ -20,6 +22,8 @@ criterion; no positivity or nonvanishing assumption is added. The complement
 branch, collision kernels, physical trajectories, and nonzero integral
 contributions are not conclusions of this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

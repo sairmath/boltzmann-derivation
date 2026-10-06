@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Equation589NonrootLineDecomposition
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Equation589NonrootLineDecomposition
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Product-volume change of variables for the first carrier in (5.89)
@@ -20,6 +22,8 @@ uses its proved all-line lifespan coverage, including atom-free lines.
 No gluing of a prescribed piece sequence, full equation (5.90), epsilon
 factor, flow composition, or input-factor identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
 
 /-!
 # Actual port fibers and valence of the all-line raw atom prefix
@@ -22,6 +24,8 @@ obligation. No target path, full molecule well-formedness, layer, lifespan,
 initial-link endpoint, omitted fixed-end preservation or history-oracle
 identification is assumed or concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

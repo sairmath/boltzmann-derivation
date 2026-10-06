@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalBody
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBody
 
 /-!
 # The retained factor uses its own complete original paper weight
@@ -7,6 +9,8 @@ The retained canonical molecule supplies BODY, joined interactions and the
 full original O order. The original selected-interaction product is already
 one on this ordered support. Its sign is the retained O-atom sign.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

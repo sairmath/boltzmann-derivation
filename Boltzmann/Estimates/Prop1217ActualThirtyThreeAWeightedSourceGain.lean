@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeKernelGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeKernelGain
 
 /-!
 # Full original 33A source gains with arbitrary measurable boundary weights
@@ -13,6 +15,8 @@ native-volume AE statement on an arbitrary singular boundary law.
 Actual ancestor joint-source and canonical fixed-tail identification are
 still separate obligations; no such source identity is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

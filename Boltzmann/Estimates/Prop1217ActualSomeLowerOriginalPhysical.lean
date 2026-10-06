@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSomeLowerPhysicalEquation
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSomeLowerPhysicalEquation
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
 
 /-!
 # Both some-lower cases use the original pre-deletion physical source
@@ -11,6 +13,8 @@ clock, layer and initial-link readers are exposed alongside (12.11).
 There is no weak-count case or RemainingAlternative premise. The original
 physical Reduction 1 on the current N remains the standing reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

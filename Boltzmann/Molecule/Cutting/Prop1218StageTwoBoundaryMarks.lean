@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeLoop
 
 /-!
 # Actual degree-three changes along the original large-carrier execution
@@ -15,6 +17,8 @@ marks on the fixed original H are the previously constructed Z0. These are
 actual counting identities for the produced run, not the positive potential
 bound of Proposition 13.7 or the still needed exact removed closure B.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

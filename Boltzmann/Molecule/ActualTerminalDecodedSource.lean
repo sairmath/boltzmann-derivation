@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalRetainedTransport
-import Boltzmann.Molecule.ActualTerminalScheduleCoordinates
-import Boltzmann.Molecule.ActualMaskHistoryPacking
+module
+
+public import Boltzmann.Molecule.ActualTerminalRetainedTransport
+public import Boltzmann.Molecule.ActualTerminalScheduleCoordinates
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
 
 /-!
 # Own-source decoder recovery in actual complete-tree coordinates
@@ -12,6 +14,8 @@ AE set before every fixed and time choice. No new source, diagonal or
 recovery premise is supplied. This is the original-profile limit consumer
 bridge, not terminal contact-kernel or full operation-sequence closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

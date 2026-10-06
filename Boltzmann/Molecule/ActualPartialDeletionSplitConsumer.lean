@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
-import Boltzmann.Molecule.ActualTerminalLiteralIntegral
-import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+module
+
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+public import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+public import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 
 /-!
 # The actual literal input through partial deletion, splitting and cutting
@@ -22,6 +24,8 @@ depending on a removed clock is not dropped or asserted to descend.
 Native terminal-kernel identification and the complete algorithm's operation
 sequence still have to be supplied for full P8.18; no parent closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

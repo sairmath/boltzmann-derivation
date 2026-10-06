@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpActual
-import Boltzmann.Molecule.Cutting.Section15TransCentralCount
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
-import Boltzmann.Molecule.Cutting.ToyReverseComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpActual
+public import Boltzmann.Molecule.Cutting.Section15TransCentralCount
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+public import Boltzmann.Molecule.Cutting.ToyReverseComponents
 
 /-!
 # Actual TRANSUP central correspondence and original count bounds
@@ -18,6 +20,8 @@ of the source rank is proved using the same bond identities and the
 atom-preserving component equivalence. Structural no-two remains an
 explicit source premise, and A-type shape is not physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

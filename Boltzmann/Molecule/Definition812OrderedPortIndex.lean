@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812OrderedCutIncidence
+module
+
+public import Boltzmann.Molecule.Definition812OrderedCutIncidence
 
 /-!
 # Exact bond/side and atom/side coordinates for the ordered cut ports
@@ -13,6 +15,8 @@ This is the finite index component of the original-port bridge. The actual
 M.Port identities are supplied separately by the bond orientation and the
 already proved indexed original atom endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

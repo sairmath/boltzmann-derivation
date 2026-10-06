@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExtendedWordSuffixIdentity
+module
+
+public import Boltzmann.HardSphere.Section15ExtendedWordSuffixIdentity
 
 /-!
 # Genuine E-word identity on the original ordered event positions
@@ -13,6 +15,8 @@ statement. A separate theorem discharges them on one initial AE set. No
 arbitrary trajectory inherits an AE assertion, and no physical error bound
 or bad-domain converse is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

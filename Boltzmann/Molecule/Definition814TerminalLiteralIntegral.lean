@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalMeasurableIntegral
-import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
+module
+
+public import Boltzmann.Molecule.Definition814TerminalMeasurableIntegral
+public import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
 
 /-!
 # The paper's literal input under the actual terminal cut
@@ -14,6 +16,8 @@ that L1 condition and bounds the actual normalized iterated cut integral.
 Only the terminal singleton all-C regular-source case is asserted. The
 positive-time analytic estimate and physical event identity remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

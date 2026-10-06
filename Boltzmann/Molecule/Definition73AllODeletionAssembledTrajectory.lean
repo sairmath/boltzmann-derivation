@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Complete all-O deletion preserves the actual assembled trajectory
@@ -24,6 +26,8 @@ construct such a deletion for sources with unsupported fixed-end sites,
 or identify prescribed dynamics, exceptional sets, singular measures,
 shortened Footnote 6 layers, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
-import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
+module
+
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
+public import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
 
 /-!
 # Zero-time boundary on the literal initial-sector series
@@ -33,6 +35,8 @@ dependencies, or establish a positive-time or full Theorem 1 conclusion.  It
 applies only to the generated original evolution and makes no claim about an
 arbitrary external hard-sphere evolution.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

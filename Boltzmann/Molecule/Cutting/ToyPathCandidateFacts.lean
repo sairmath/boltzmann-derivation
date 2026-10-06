@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.Molecule.Cutting.ToyPathCandidateForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateForest
 
 /-!
 # Concrete structural facts of the native two-piece path candidate
@@ -9,6 +11,8 @@ literal original carrier counts, labels, full C-structure, and every
 single-layer bond forest. The line-label statement uses the actual terminal
 occurrence equivalence. No physical input or additional cap is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

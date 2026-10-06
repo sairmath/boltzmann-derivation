@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualMaskedOrderedJointLimit
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import Boltzmann.Molecule.ActualMaskedOrderedJointLimit
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # Canonical normalized mixed C/O one-cut joint limit
@@ -26,6 +28,8 @@ compact joint tests. No all-C, fullness, supplied source law, separate L1,
 or pointwise mixed-fixed-fiber hypothesis is used. It is not a recursive
 cut-tree theorem, an extension to physical Q, or full Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

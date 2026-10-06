@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
 
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # Ordinary Three angular integration after the original flux absorption
@@ -14,6 +16,8 @@ partner Gaussian integration then costs a finite constant times the
 original window width, with no logarithmic factor per normal Three.
 This local estimate does not assert whole mixed fixed-spine composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

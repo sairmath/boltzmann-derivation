@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialLinkPathProduct
-import Boltzmann.Molecule.Section10.InitialLinkForestDeletion
-import Boltzmann.Molecule.Section10.InitialLinkCloseComponent
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkPathProduct
+public import Boltzmann.Molecule.Section10.InitialLinkForestDeletion
+public import Boltzmann.Molecule.Section10.InitialLinkCloseComponent
 
 /-!
 # The pointwise replacement majorant for one original initial-link tree
@@ -12,6 +14,8 @@ component-sorted path. The final inequality compares the genuine original
 edge product and the new unordered-pair product, with arbitrary explicit
 boundary conventions on both sides. No normalization oracle is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

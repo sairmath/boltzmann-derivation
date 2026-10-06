@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14PositiveSignedInputBol
-import Boltzmann.Estimates.Section14NormalizedInputLimit
-import Boltzmann.Molecule.Section14TreeTimeInputTransport
+module
+
+public import Boltzmann.Estimates.Section14PositiveSignedInputBol
+public import Boltzmann.Estimates.Section14NormalizedInputLimit
+public import Boltzmann.Molecule.Section14TreeTimeInputTransport
 
 /-! # Equation (14.13): actual positive-radius tree input replacement -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

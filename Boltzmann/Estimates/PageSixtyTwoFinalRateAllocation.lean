@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
-import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
-import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
+public import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 
 /-!
 # Allocating the five final-layer rate contributions
@@ -15,6 +17,8 @@ This module only packages stated scalar bounds. It does not construct the
 unprinted epsilon-smallness thresholds, prove the terminal Step-3/5 gates,
 derive the Step-2 hierarchy, or assert a uniform-time theorem.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

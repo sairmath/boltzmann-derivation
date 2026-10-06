@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
 
 /-!
 # Canonical-chart identity for chart-conjugated equation (5.32)
@@ -13,6 +15,8 @@ This identity is the baseline for migrating the physical-chart orbit and
 Proposition-5.12 consumers.  It does not identify an arbitrary physical
 `j |-> j - 1` chart with the canonical internal chart.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

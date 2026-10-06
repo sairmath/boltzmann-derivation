@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalHistoryWeightedTransfer
-import Boltzmann.HardSphere.Section5CanonicalAmbientPaperWeight
-import Boltzmann.HardSphere.Section5RetainedNativeContraction
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalHistoryWeightedTransfer
+public import Boltzmann.HardSphere.Section5CanonicalAmbientPaperWeight
+public import Boltzmann.HardSphere.Section5RetainedNativeContraction
 
 /-!
 # Joint L1 of the original native paper kernel
@@ -11,6 +13,8 @@ L1 has already been proved. Integrating the unchanged complement returns
 the original native kernel with the same complete chronological weight.
 No separate-section L1 inference or geometric measurability premise is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

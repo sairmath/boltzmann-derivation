@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ProfiledCodeRecovery
+module
+
+public import Boltzmann.HardSphere.Proposition72ProfiledCodeRecovery
 
 /-!
 # Actual injection of original fixed-size/rho classes into finite codes
@@ -9,6 +11,8 @@ whole finite union. Equal codes reconstruct a labeled isomorphism and hence
 equality in the ORIGINAL predicate's setoid. No invariance of the chosen
 code or auxiliary quotient substitution is required or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualInitialCumulantLocalSeries
-import Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound
-import Boltzmann.Molecule.Cutting.ToyConfigurationSeparation
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCumulantLocalSeries
+public import Boltzmann.HardSphere.Section5InitialGainLocalPenroseBound
+public import Boltzmann.Molecule.Cutting.ToyConfigurationSeparation
+public import Mathlib.Data.Nat.Choose.Sum
 
 /-!
 # The actual local initial polynomial on its finite physical graph
@@ -11,6 +13,8 @@ overlaps. These are literal complements of the original closed nonoverlap
 condition. The subset polynomial is then regrouped by the support of its
 finite edge set, before any absolute value or tail integral is taken.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

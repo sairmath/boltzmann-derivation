@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingRawSmooth
-import Boltzmann.HardSphere.AlexanderMatchingStableSectors
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingRawSmooth
+public import Boltzmann.HardSphere.AlexanderMatchingStableSectors
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
 
 /-!
 # Actual fixed-mask backward reconstruction on a matching window
@@ -25,6 +27,8 @@ event ordering, nonsimultaneity, or supplied inverse-law premise. Disjoint
 roots may coincide and the empty matching remains physical free motion
 on its actual strict-separation domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

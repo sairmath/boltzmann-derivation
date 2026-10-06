@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullCost
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerComponentFinish
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFaithfulSource
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeRhoGain
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullCost
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerComponentFinish
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFaithfulSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeRhoGain
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
 
 /-!
 # Completing the lower layer with its actual full-component budget
@@ -18,6 +20,8 @@ The final consumers append this remaining lower execution and the existing
 upper UP tally to the original large-carrier run, preserving its piece list
 and gain. All degrees and fullness are measured in the whole cut state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

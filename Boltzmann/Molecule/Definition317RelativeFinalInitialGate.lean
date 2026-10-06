@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativeEnabledPast
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEnabledPast
 
 /-!
 # Literal layer location of the remaining initial-atom gate alternative
@@ -10,6 +12,8 @@ original event-time lower bound and the author-corrected terminal band
 force it to be exactly that final layer. Positive grid endpoints and the
 partial first layer use the same unique physical count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

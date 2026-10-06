@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedPhysicalNormalForm
-import Boltzmann.Molecule.ComponentRestrictionNaturality
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedPhysicalNormalForm
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
 
 /-!
 # Exact physical comparison of restricted terminal components
@@ -19,6 +21,8 @@ lines require no additional hypotheses.
 This does not identify the target finset with a separately chosen original
 cluster, and asserts no prescribed-flow or truncated-order compatibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

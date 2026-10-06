@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # A compact-bottom bound for the actual inverse-coordinate tests
@@ -26,6 +28,8 @@ continuity of the inverse-coordinate test, profile, dominated-limit result,
 or physical-indicator identity is asserted. The printed and radial fluxes
 are not identified away from contact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

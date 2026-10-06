@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
 
 /-!
 # Every-top backward raw-source covariance under the literal incidence isomorphism
@@ -13,6 +15,8 @@ identity nor an integrated source law is assumed. Every supplied top tuple,
 arbitrary real epsilon, dimension zero and all empty/spectator coordinates remain.
 This is the backward-kernel step, not retained-top integration or general Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

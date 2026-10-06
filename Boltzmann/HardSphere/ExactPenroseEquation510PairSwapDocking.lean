@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PairDocking
-import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PairDocking
+public import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 
 /-!
 # Swapped joined-pair docking for equation (5.10)
@@ -21,6 +23,8 @@ transported across relabeling and molecule isomorphisms, then reversed using
 giving the target-event/pulled-source-event equivalence required by the
 permuted coherence boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

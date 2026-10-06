@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 
 /-!
 # Actual free UP pieces give original chronological runs and source costs
@@ -12,6 +14,8 @@ still present. The Four count is unchanged and is paid by the original
 selected carrier's component count. Every pair remains 33A. This is a
 source producer for the UP blocks of Option 1, not a grouped count record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

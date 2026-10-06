@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.OrdinaryMixedCrudeJointBound
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
-import Boltzmann.Estimates.StrongCloseNormalizedVolume
+module
+
+public import Boltzmann.Estimates.OrdinaryMixedCrudeJointBound
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+public import Boltzmann.Estimates.StrongCloseNormalizedVolume
 
 /-!
 # The actual ordinary-mixed whole-{44} strong-close joint bound and gain
@@ -35,6 +37,8 @@ all-edge velocity and strict-time support remain explicit. This proves
 the ordinary-mixed regular-joint orientation, not all orientations or a
 physical Delta identification or the complete Proposition9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

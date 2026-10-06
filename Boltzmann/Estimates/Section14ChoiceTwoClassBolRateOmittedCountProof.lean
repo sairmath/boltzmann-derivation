@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
 
 /-!
 # The omitted clocks of a gain branch (node B5, item 3)
@@ -23,6 +25,8 @@ the terminals that are not `{3}` leaves, and the gain terminals `g i`.
   `nonThreeAtoms pkg` (`card_atoms_nonThree_le`); the gain terminals number at
   most `|I|`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

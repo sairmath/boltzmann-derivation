@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
-import Boltzmann.Molecule.Definition73ODeletionParentOrder
-import Boltzmann.HardSphere.Section14TErrorCounting
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+public import Boltzmann.Molecule.Definition73ODeletionParentOrder
+public import Boltzmann.HardSphere.Section14TErrorCounting
 
 /-!
 # The Proposition 9.8 clock prefactor of a `T^err` representative (node B6b)
@@ -34,6 +36,8 @@ O-deletion `M → S` of its generation:
 
 `section14_error_clock_prefactor` is the result for every `T^err` generation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

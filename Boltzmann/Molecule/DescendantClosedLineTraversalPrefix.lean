@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.LineTraversalAtomOrder
-import Boltzmann.Molecule.LineTraversalRestriction
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.LineTraversalAtomOrder
+public import Boltzmann.Molecule.LineTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact original line prefixes selected by descendant-closed atoms
@@ -30,6 +32,8 @@ remaining original line for the subsequent all-line raw construction.
 No assertion identifies a completed atom set with a history-reduction
 oracle, changes Footnote 6, or proves prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

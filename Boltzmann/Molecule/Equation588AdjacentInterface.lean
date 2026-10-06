@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.RootDescentLabels
+module
+
+public import Boltzmann.Molecule.RootDescentLabels
 
 /-!
 # Adjacent one-layer interfaces for equation (5.88)
@@ -19,6 +21,8 @@ No quotient of end carriers, bond insertion, incidence pushout, lifespan
 gluing, or multi-layer molecule is constructed here.  The equivalences are
 the typed interface that any future gluing construction must consume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

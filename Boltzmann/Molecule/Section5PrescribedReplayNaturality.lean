@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
-import Boltzmann.Molecule.GoverningGateNaturality
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
+public import Boltzmann.Molecule.GoverningGateNaturality
 
 /-!
 # Actual finite prescribed replay under a molecule-data isomorphism
@@ -13,6 +15,8 @@ coherence, reduction-view equality, or flow conjugacy is assumed.
 This does not identify the replay with the paper's relative topological
 reduction or establish the full prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

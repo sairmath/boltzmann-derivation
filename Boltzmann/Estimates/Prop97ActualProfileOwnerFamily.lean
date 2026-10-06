@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97PrimitiveExceptionFamily
-import Boltzmann.Estimates.ActualCompletedLayerCaps
+module
+
+public import Boltzmann.Estimates.Prop97PrimitiveExceptionFamily
+public import Boltzmann.Estimates.ActualCompletedLayerCaps
 
 /-!
 # The full owner family of the SAME finished profile
@@ -9,6 +11,8 @@ Orient this complete family without truncating its cardinality or selecting
 another tally, refiner, profile or physical state. Completion transports the
 original Gamma caps independently of the profile and of any reference point.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

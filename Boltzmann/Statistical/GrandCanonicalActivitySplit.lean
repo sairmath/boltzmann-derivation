@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Exact Boltzmann--Grad activity split behind equation (5.82)
@@ -31,6 +33,8 @@ partition function `Z`, or connect the independent real factorial tail to
 cumulant, Proposition-5.18, or zero-time estimate, and it is not a proof of
 equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

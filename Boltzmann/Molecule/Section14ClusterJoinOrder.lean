@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.DeletedClusterGraphComponents
-import Boltzmann.Molecule.Cutting.Proposition125
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+module
+
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
+public import Boltzmann.Molecule.Cutting.Proposition125
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
 
 /-!
 # Point 5: Choice 2 on the original exact T clusters
@@ -13,6 +15,8 @@ both connectedness and the auxiliary forest. The latter proves, rather
 than assumes, that every later cluster has exactly one earlier joining
 O-atom. The cut execution and its degree counts are subsequent consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

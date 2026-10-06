@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkComponentGraph
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkComponentGraph
+public import Mathlib.Data.Fintype.Sigma
 
 /-!
 # Disjoint union of actual replacement components
@@ -10,6 +12,8 @@ Every edge here is an actual unordered pair on the disjoint vertex carrier.
 The edge equivalence preserves each new pair identity and gives exact
 product factorization, including an empty family of components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Actual collision locality strictly before a history endpoint
@@ -17,6 +19,8 @@ an arbitrary supplied predicate. The strict endpoint inequality is essential.
 No terminal-event locality, maximal-piece reconstruction, reduction oracle,
 governing-flow existence or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

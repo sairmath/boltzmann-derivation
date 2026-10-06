@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
-import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
-import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
+module
+
+public import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
+public import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
 
 /-!
 # Exact next-event matching after an actual E-event
@@ -27,6 +29,8 @@ exclusion is not inferred from finite event counts or open gaps. This is
 one next-event step, not global classification, uniqueness, a selected-flow
 measurability claim, or a converse realization theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

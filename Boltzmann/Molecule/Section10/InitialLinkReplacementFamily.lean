@@ -1,11 +1,13 @@
-import Mathlib.Data.Sym.Sym2
-import Mathlib.Data.Finset.Sym
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Nat.Factorial.Basic
+module
+
+public import Mathlib.Data.Sym.Sym2
+public import Mathlib.Data.Finset.Sym
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Nat.Factorial.Basic
 
 /-!
 # The position-independent family in Proposition 10.1
@@ -16,6 +18,8 @@ unordered distinct pairs on the exact supported vertex carrier. Every
 vertex has one or two incident pairs. This full candidate family is
 independent of positions and includes the empty carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

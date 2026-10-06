@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
-import Boltzmann.Molecule.Cutting.Section15TransCentralActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
+public import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 
 /-!
 # Shape and NoTwo transport through the original MAINTRUP core executor
@@ -11,6 +13,8 @@ a greedy triple. Full source wrappers derive the initial port invariant
 from actual preprocessing and component selections. No source NoTwo or
 physical goodness conclusion is inferred from an output-shape name.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

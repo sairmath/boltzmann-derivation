@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 
 /-!
 # Current C-two geometry and source reconstruction
@@ -16,6 +18,8 @@ The source constructions below retain the original causal prefix, current
 free history, copied boundary and signed clocks. Native own-volume estimates
 are not substituted for an ancestor source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

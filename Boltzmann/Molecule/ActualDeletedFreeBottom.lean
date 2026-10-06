@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
 
 /-!
 # Actual bottom carriers of the deletion/cut square
@@ -12,6 +14,8 @@ Both new empty replacement edges remain explicit bottom coordinates.
 This supplies the finite Pi carrier for the same-source integral comparison,
 not an equality of singular measures or an assumed incidence isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

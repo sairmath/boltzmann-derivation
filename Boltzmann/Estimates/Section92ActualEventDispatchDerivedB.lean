@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeATransferB
-import Boltzmann.Estimates.Section92ActualGoodFourTransferB
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATransferB
+public import Boltzmann.Estimates.Section92ActualGoodFourTransferB
 
 /-!
 # The per-leaf event cost of the extended fold, with the derived transfers
@@ -30,6 +32,8 @@ inputs (the `{44}` shape certificate needs the regularity after fixing of
 both free ends, which Definition 9.4(3d) does not give; see the report of
 this module's author); no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215OriginalVComponents
+module
+
+public import Boltzmann.Estimates.Prop1215OriginalVComponents
 
 /-!
 # The exact original G counts Option 2 free components
@@ -8,6 +10,8 @@ range. Every V component has a boundary bond to the retained target, so
 not having exactly one boundary bond means having at least two. This is
 the printed original G, with its original component and bond identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

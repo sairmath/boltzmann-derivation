@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73InputMeasurability
+module
+
+public import Boltzmann.Molecule.Definition73InputMeasurability
 
 /-!
 # Definition 7.3 Lebesgue time carrier and strict-domain integration
@@ -46,6 +48,8 @@ integrability predicate on the paper carrier.
 This module does not define any associated distribution `Delta_n`, their
 product, `I_M`, equation (7.10), or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

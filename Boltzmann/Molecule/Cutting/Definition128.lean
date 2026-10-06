@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.Lemma127Cycle
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.Lemma127Cycle
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Definition 12.8 as a construction, and Proposition 12.9(1)-(5)
@@ -241,6 +243,8 @@ below carries `hacyclic : M.ParentAcyclic` where it used to carry the
 cycle-extraction assumption: a certificate that every molecule of Definition
 3.1 already has, in place of an unproved input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

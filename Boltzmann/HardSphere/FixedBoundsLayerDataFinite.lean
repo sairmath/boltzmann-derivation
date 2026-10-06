@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
 
 /-!
 # Layer data over fixed layer bounds is finite
@@ -17,6 +19,8 @@ It does not prove any Definition-3.20 root fibre finite.  That still needs
 bounds for the five raw counts of a Definition-3.20 representative, which are
 not available here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

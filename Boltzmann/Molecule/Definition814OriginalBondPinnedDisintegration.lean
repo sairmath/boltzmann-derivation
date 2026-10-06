@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
-import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
+module
+
+public import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
+public import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
 
 /-!
 # Exact disintegration of the original chain at any original bond
@@ -24,6 +26,8 @@ support equality and does not equate the lowest-C outgoing anchor with
 the paper's external bottom phase. A chosen original bond requires a
 nonempty carrier; no fictitious root is introduced for an empty segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

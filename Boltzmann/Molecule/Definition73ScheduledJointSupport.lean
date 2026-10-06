@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledContactSupport
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledContactSupport
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Actual joint-measure support on all regular-contact constraints
@@ -17,6 +19,8 @@ mass. No chronological window, physical indicator, general fixed-end
 parameter distribution, or identification with the paper's global Delta
 is supplied by this support theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialGainLinkForest
-import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
+module
+
+public import Boltzmann.HardSphere.Equation571InitialGainLinkForest
+public import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
 
 /-!
 # Relabeling the complete corrected initial forest
@@ -9,6 +11,8 @@ Isolated vertices are consequently retained, rather than reconstructed from
 link support. The realization reader uses the same physical-line map as
 the original representative change.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

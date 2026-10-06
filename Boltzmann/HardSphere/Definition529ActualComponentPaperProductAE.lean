@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
-import Boltzmann.HardSphere.Definition529TotalPaperProductNonzeroRelativeVelocity
+module
+
+public import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
+public import Boltzmann.HardSphere.Definition529TotalPaperProductNonzeroRelativeVelocity
 
 /-!
 # Almost-everywhere actual-component paper-time and product identities
@@ -22,6 +24,8 @@ These statements retain the actual truncated dynamics, physical labels and
 original initial configurations. They do not identify PAPER and CERTIFIED
 order or prove independent-component configuration locality or (5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

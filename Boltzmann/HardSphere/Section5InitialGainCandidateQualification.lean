@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # Actual corrected regularity of the native glued source
@@ -10,6 +12,8 @@ ordinary-edge forest conditions. At the bottom, retain the original full
 previous-label root descent and transport its link-or-gain support. All
 higher-layer root-descent clauses reuse the existing native proof unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

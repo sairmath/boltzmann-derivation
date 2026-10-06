@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPrefixClusterRank
-import Boltzmann.Molecule.ActualOffLayerClusterRank
+module
+
+public import Boltzmann.Molecule.ActualPrefixClusterRank
+public import Boltzmann.Molecule.ActualOffLayerClusterRank
 
 /-!
 # Original exact-cluster ranks and caps through any actual deletion prefix
@@ -16,6 +18,8 @@ No IsExactLayerRefining, target cap, forest, fullness, successful completed
 block or whole-layer rank premise is added. Complete component caps and
 the final finite-layer thin-index assembly remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

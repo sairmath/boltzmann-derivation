@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
-import Boltzmann.Molecule.Definition73ODeletionTimeCells
-import Boltzmann.Molecule.Definition73ODeletionParentOrder
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionPhaseDescent
+public import Boltzmann.Molecule.Definition73ODeletionTimeCells
+public import Boltzmann.Molecule.Definition73ODeletionParentOrder
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
 
 /-!
 # An actual O-deletion preserves the assembled physical trajectory
@@ -26,6 +28,8 @@ alignment premise or an arbitrary matching of global linear pieces.
 Iteration, prescribed dynamics, shortened Footnote 6 layers, singular
 measure identities and Proposition 7.5 are not asserted in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

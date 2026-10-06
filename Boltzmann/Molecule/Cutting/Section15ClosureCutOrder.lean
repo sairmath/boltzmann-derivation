@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutLocal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutLocal
 
 /-!
 # A qualified two-sided closure-cleanup order
@@ -10,6 +12,8 @@ activated on the original carrier. This is an explicitly qualified
 two-sided cleanup, not an identification with the printed instruction
 "starting from the lowest ones" for the entire mixed closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

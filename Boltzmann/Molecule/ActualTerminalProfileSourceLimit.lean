@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalTerminalMaskedProfileSourceLimit
-import Boltzmann.Molecule.ActualTerminalSourceFactors
+module
+
+public import Boltzmann.Molecule.OriginalTerminalMaskedProfileSourceLimit
+public import Boltzmann.Molecule.ActualTerminalSourceFactors
 
 /-!
 # The actual complete terminal product has the original joint limit
@@ -15,6 +17,8 @@ This discharges the original-L1/common-limit input to ordered pairing.
 It does not identify every canonical terminal conditional kernel or close
 deletion/splitting and the full Section 9 operation-sequence consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

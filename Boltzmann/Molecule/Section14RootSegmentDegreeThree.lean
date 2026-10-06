@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentDownBoundary
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentDownBoundary
 
 /-!
 # The root ov-segment produces actual degree-three atoms
@@ -9,6 +11,8 @@ towards the actual root top. Every such top port becomes fixed in Point 4.
 The proved three-or-four degree classification therefore gives degree
 three. This is used to rule out full components in Point 5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

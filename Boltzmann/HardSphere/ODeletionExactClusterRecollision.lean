@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Exact cluster recollision transport under O-deletion
@@ -11,6 +13,8 @@ bond equivalences to one exact deleted cluster and packages them as an
 isomorphism of the cluster bond multigraphs.  Bond identities, loops,
 parallel bonds, endpoint slots, and clusters without C-atoms are all retained.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

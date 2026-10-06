@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnBlockConstruction
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnBlockConstruction
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
 
 /-!
 # Construct the selectively repaired MAINTRDN tree on original data
@@ -12,6 +14,8 @@ endpoint is preserved. Earlier-time coverage and unmarked-base exclusion
 are proved inductively, and each counted action has a same-reader witness.
 No native inventory, final count or reversed physical profile is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

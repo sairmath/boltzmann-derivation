@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.Molecule.ActualCollisionWordBranch
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.Molecule.ActualCollisionWordBranch
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # Actual unrestricted collision-word coverage for any finite modified history
@@ -26,6 +28,8 @@ preserving the incoming path value. No associated reduction, Alexander
 input, quantitative collision bound, governing-rule measurability,
 trajectory existence, word-source converse, or flow partition is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

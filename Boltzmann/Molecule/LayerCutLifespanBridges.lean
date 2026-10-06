@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutLayerData
-import Boltzmann.Molecule.Labeling
+module
+
+public import Boltzmann.Molecule.LayerCutLayerData
+public import Boltzmann.Molecule.Labeling
 
 /-!
 # Exact lifespan and root-carrier bridges for actual temporal layers
@@ -13,6 +15,8 @@ Actual local root identities are explicitly equivalent to the ORIGINAL
 crossing-line subtype. The equivalence uses fixed line naming and its
 inverse, not external labels or only a cardinality coincidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

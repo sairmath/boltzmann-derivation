@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
 
 /-!
 # Identity (12.1) on a recorded DOWN run (shared by nodes B5 and B6b)
@@ -28,6 +30,8 @@ For the Point 4 regularized molecule of a single-root input,
 recorded run without `{4}` has `#{2} + #{33A} = rho`; in particular, for
 `rho = 1`, exactly one `{2}` or `{33A}` piece. No estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

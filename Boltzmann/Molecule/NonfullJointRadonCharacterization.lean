@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Mathlib.Topology.UrysohnsLemma
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+module
+
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Mathlib.Topology.UrysohnsLemma
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 /-!
 # Radon characterization of the actual nonfull regular joint measure
@@ -29,6 +31,8 @@ input convergence, an ambient essential-norm trace theorem, or a
 prescribed fixed-fiber law. It introduces no sharp-domain restriction,
 fullness, all-C, time-window, normalization or physical-input premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

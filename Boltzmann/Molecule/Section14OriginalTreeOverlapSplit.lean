@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14OriginalBinarySplit
-import Boltzmann.Molecule.Section14DescendantSubmolecule
+module
+
+public import Boltzmann.Molecule.Section14OriginalBinarySplit
+public import Boltzmann.Molecule.Section14DescendantSubmolecule
 
 /-! # Proposition 14.4: the original overlap sign at the actual binary split -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

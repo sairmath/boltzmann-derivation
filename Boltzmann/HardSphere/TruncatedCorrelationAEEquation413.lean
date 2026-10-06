@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation411
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation411
 
 /-!
 # Equations (4.9), (4.13) and (4.16) on almost-everywhere realizations
@@ -18,6 +20,8 @@ repaired records in the same form as the present ones.  Not claimed: no
 realization is constructed, (4.9) is not proved, and Propositions 4.5 and
 4.7 are not proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

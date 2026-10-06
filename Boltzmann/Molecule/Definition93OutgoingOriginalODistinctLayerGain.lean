@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
-import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
-import Boltzmann.Molecule.Definition93ActualDistinctLayerOOutputSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerOOutputSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Different original layers give the legal outgoing O source gain
@@ -28,6 +30,8 @@ fixed-phase speed or alignment premise is supplied. Arbitrary original
 fixed tuples and G kind remain; other orientations, physical Delta,
 general Proposition 9.3 and Section 6 are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

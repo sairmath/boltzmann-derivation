@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelFiber
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelFiber
 
 /-!
 # The bottom-sided fixed-leaf step law of a fixed-top source
@@ -26,6 +28,8 @@ native top law. Proof:
 
 Not claimed: a leaf with fixed ends on both sides, any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

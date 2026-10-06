@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 
 /-!
 # Original velocity-pair identities on every actual fixed-top source
@@ -24,6 +26,8 @@ are retained; no singleton, top-shape, finite-mass, test-function or L1
 premise is needed. These are source-AE equalities, not new integral bounds,
 pointwise identities off contact, or full Proposition 9.2/Section 6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.EndpointDecorationReduction
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.EndpointDecorationReduction
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # Geometric prefixes retain their truth under end redecoration
@@ -10,6 +12,8 @@ restoring them requires the actual retained-edge equivalence. Both relative
 witnesses are constructed on the same physical history and all particle
 lines. This is not a molecule-data isomorphism or a source-class quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

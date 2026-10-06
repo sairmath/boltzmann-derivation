@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathRootAlternativesEndpoints
-import Boltzmann.Molecule.Cutting.ToyPathRootCycle
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathRootAlternativesEndpoints
+public import Boltzmann.Molecule.Cutting.ToyPathRootCycle
 
 /-!
 # Every original path root satisfies the literal closed-prefix alternative
@@ -10,6 +12,8 @@ empty continuations. The main root meets the actual native-candidate cycle;
 the two extra roots meet each other at their original lower isolated atom.
 No upper-atom premise, new cycle definition or physical realization is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

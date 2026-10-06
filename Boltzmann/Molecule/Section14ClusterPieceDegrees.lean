@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14JoiningDegree
+module
+
+public import Boltzmann.Molecule.Section14JoiningDegree
 
 /-!
 # Exact degrees in every non-root Choice 2 piece
@@ -7,6 +9,8 @@ Combine the literal C/O assignment with the actual degree proofs: the
 unique joining O-atom has degree three and every other selected atom is
 C with degree four. No C-bottom fixed end is created in this piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

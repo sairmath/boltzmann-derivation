@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
-import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
+public import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # The scalar closure boundary for the final page-62 budget
@@ -33,6 +35,8 @@ exact-root-fiber context is extended to legacy enumeration data, no consumer
 view is promoted to Formulae, and no aggregate budget inequality is inverted
 into bounds for individual terms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

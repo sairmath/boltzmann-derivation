@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
 
 /-!
 # Original two-fixed-top O scaled-high-speed gain
@@ -27,6 +29,8 @@ There is no extra contact, time-window, profile-measurability, source-law,
 AE or integrability premise. No fixed flag, original time tuple or full
 test is replaced. This is not a full P9.3 or unrestricted Delta theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

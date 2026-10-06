@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Automatic positive/signed paper-root post-L1 projections
@@ -14,6 +16,8 @@ family, realizations, and conclusions remain literal.  This module does not
 construct any of those inputs or alter the paper-root support, majorant, or
 full-flow data stored in the assembly.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

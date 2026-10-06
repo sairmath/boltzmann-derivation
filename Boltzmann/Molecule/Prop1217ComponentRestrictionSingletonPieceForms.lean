@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # The actual erased-singleton piece in a complete-component restriction
@@ -17,6 +19,8 @@ here is the erased-singleton auxiliary piece. No general SeesAtom
 transport, target shape, target degree, absence of empty edges or successful
 cutting run is supplied. Other source components remain in the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

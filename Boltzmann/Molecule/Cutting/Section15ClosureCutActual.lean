@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutRun
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutRun
 
 /-!
 # Actual complete outputs of qualified closure cleanup
@@ -10,6 +12,8 @@ two-molecule, and the exact final original carrier is preserved. The
 global-lowest source-order identification and physical goodness are not
 asserted by these statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalPresentationLift
+module
+
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
 
 /-!
 # One original family for all selected actual terminal presentations
@@ -17,6 +19,8 @@ finite choice is made before any observable Q, for the simultaneous normal
 independence, or simultaneous angular-extraction claim is made here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WeakCharge
-import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakCharge
+public import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
 
 /-!
 # Original cut chronology for Option 1 weak charging
@@ -11,6 +13,8 @@ coverage. Equal ranks of distinct atoms force a common nonsingleton cut;
 thus a charged singleton is genuinely later than its other weak-pair end.
 No physical goodness or numerical good-output conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

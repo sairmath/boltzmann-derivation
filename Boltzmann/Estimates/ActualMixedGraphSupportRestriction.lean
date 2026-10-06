@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualMixedGraphVelocityImage
-import Boltzmann.Molecule.ActualMixedGraphClockDomain
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Estimates.ActualMixedGraphVelocityImage
+public import Boltzmann.Molecule.ActualMixedGraphClockDomain
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Actual fixed-normal literal trace restricted to T times Y
@@ -16,6 +18,8 @@ therefore integrates only over T times the flattened velocity image.
 No new support or matching premise, source-AE transfer, density division,
 native-kernel reordering, supremum movement or domain-volume product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

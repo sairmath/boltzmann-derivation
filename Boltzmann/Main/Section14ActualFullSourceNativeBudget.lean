@@ -1,9 +1,11 @@
-import Boltzmann.Main.Section14ActualFullSourcePositiveLeadingResidualBudget
-import Boltzmann.Main.Section14ActualFullSourceSubleadingWholeQBudget
-import Boltzmann.Main.Section14ActualFullSourceLeadingRegularReadback
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Section14ActualAtomFreeOrbit
-import Boltzmann.Molecule.Section14ZeroOrderClass
+module
+
+public import Boltzmann.Main.Section14ActualFullSourcePositiveLeadingResidualBudget
+public import Boltzmann.Main.Section14ActualFullSourceSubleadingWholeQBudget
+public import Boltzmann.Main.Section14ActualFullSourceLeadingRegularReadback
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Section14ActualAtomFreeOrbit
+public import Boltzmann.Molecule.Section14ZeroOrderClass
 
 /-!
 # The complete original native source's local whole-Q budget
@@ -20,6 +22,8 @@ supplies the free term with its original permutation multiplicity. The
 remaining two finite slices retain the leading signed residual and the
 subleading absolute whole-Q bound. Their class sums may be infinite.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

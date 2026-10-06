@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeOutputs
-import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeOutputs
+public import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
 
 /-!
 # Complete primitive cut inventory, including its final residual
@@ -9,6 +11,8 @@ order. Every leaf retains the same actual data, common-source reader and
 original endpoint provenance. In particular the final residual is not
 deleted or identified merely by its atom count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5NormalizedAnchorSectors
-import Boltzmann.HardSphere.Section5RetainedRepresentativePhysical
+module
+
+public import Boltzmann.HardSphere.Section5NormalizedAnchorSectors
+public import Boltzmann.HardSphere.Section5RetainedRepresentativePhysical
 
 /-!
 # Full original placement families with a fixed physical molecule
@@ -9,6 +11,8 @@ in every containing sector. Fullness is unchanged, and the existing chosen
 native representative is physically isomorphic to this fixed molecule, with
 exactly the original Definition 5.11 particle count.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

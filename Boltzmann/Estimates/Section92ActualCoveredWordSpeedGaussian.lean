@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
-import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
-import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
-import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtoms
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
+public import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtoms
 
 /-!
 # One original speed budget in the actual weighted word
@@ -20,6 +22,8 @@ This module supplies the actual bounded-velocity sector consumer. It does
 not assert finite mass of the remaining CPS kernels, the high-velocity
 tail, lattice summability, or the full word rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

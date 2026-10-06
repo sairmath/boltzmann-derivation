@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentSees
-import Boltzmann.Molecule.Cutting.ToyLayerComponentDegrees
-import Boltzmann.Molecule.Cutting.ToyLayerComponentSmallShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentSees
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentDegrees
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentSmallShapes
 
 /-!
 # Actual bonded-pair shapes in a native component cutting state
@@ -11,6 +13,8 @@ outward SeesAtom relations. Exact pair-set transport and pointwise degrees
 then identify the existing thirty-three, forty-four, and elementary shapes.
 Every statement retains the original removed set B and next cut T.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

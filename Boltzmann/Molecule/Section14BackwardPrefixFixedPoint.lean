@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardLocalFixedPoint
-import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
+module
+
+public import Boltzmann.Molecule.Section14BackwardLocalFixedPoint
+public import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
 
 /-!
 # Exact mass of the existing backward history on its contact locus
@@ -9,6 +11,8 @@ including their mass. Induction on the existing finite backward recursion
 uses the original strict contacts and exact local reversal. Every consistent
 prefix is recovered as its Dirac measure at its actual live boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

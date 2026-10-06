@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutInternalBottom
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.LineTraversalRestriction
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInternalBottom
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.LineTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Original C ranks below a pending first-cut internal O input
@@ -12,6 +14,8 @@ other C atom. A nonselected C sharing that original line lies in the
 strictly earlier prefix. This is the finite spectator address used to
 preserve the pending O pins during the physical backward C recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

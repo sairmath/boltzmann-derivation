@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualPairSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopNormalization
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualPairSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopNormalization
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
 
 /-!
 # Original normalized two-top O source in unreflected angular coordinates
@@ -22,6 +24,8 @@ be infinite; no support, contact, profile-measurability, integrability or
 source-law premise is added. This is not an analytic gain, a change of fixed
 flags, a molecule-wide reversal or an unrestricted Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

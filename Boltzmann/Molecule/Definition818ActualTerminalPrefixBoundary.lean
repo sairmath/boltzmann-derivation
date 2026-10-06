@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Actual terminal fixed parameters descend measurably to the earlier prefix
@@ -14,6 +16,8 @@ does not depend on this auxiliary choice. No future physical state is
 sampled, no fixed value is replaced, and no source or measure law is assumed.
 This is prefix descent, not a global flattened integration theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

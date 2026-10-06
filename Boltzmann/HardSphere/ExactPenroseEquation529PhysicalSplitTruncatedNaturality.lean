@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedSupportRelativeNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedSupportRelativeNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
 
 /-!
 # Truncated-factor naturality on the regular physical split image
@@ -28,6 +30,8 @@ No associated-flow covariance, `AL'(F)` covariance, static exact-`F`
 coverage, or stability of the physical split image under arbitrary retained
 relabelings is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

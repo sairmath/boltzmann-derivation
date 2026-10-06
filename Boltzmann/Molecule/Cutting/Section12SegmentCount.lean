@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.FourCount
+module
+
+public import Boltzmann.Molecule.Cutting.FourCount
 
 /-!
 # A maximal ov-segment has one more atom than it has bonds
@@ -18,6 +20,8 @@ ov-segment and the asymmetry of the bottom-to-top edge order.  The unique atom
 of a segment with no segment bond below it plays the role of the lowest atom
 `n−` of Definition 8.3(2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

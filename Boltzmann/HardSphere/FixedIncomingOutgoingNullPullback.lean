@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Collision
-import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
+module
+
+public import Boltzmann.HardSphere.Collision
+public import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
 
 /-!
 # Fixed-incoming first-outgoing null-set pullback
@@ -19,6 +21,8 @@ subsequently handles arbitrary AE predicates. Every dimension is allowed,
 including the empty collision sphere in dimension zero. No density bound,
 phase regularity, norm estimate, or Appendix-A conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

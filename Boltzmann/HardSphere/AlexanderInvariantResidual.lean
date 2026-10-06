@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalTwoSidedSplice
-import Boltzmann.HardSphere.AlexanderTwoSidedRegularSet
-import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalTwoSidedSplice
+public import Boltzmann.HardSphere.AlexanderTwoSidedRegularSet
+public import Boltzmann.HardSphere.AlexanderOriginalInvariantCarrier
 
 /-!
 # Residuality of the unchanged actual original invariant carrier
@@ -17,6 +19,8 @@ then passes upward to the EXISTING integer-past core. That core is neither
 redefined nor restricted to contact-free points. Quotient-category and
 smooth-atlas statements remain separate from this ambient-subtype result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

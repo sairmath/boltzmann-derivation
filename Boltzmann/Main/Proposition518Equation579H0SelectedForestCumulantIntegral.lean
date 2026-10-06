@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral
-import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral
+public import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
 
 /-!
 # Actual cumulant integration through the selected-forest majorant
@@ -46,6 +48,8 @@ bridge, the excluded-overlap term, printed equation (5.81), complete equation
 (5.82), full equation (5.79), Proposition 5.18, the missing `B0` estimate, and
 Theorem 1 remain downstream.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

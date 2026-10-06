@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
-import Boltzmann.HardSphere.Proposition512Equation538TailShift
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
+public import Boltzmann.HardSphere.Proposition512Equation538TailShift
 
 /-!
 # Class-first shifted reindexing of the integrated physical source
@@ -28,6 +30,8 @@ normalization.  No Penrose factorization, subset-covariance construction,
 complement-flow `L1` argument, equation-(5.32) identification, or orbit
 equality is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # The same complete lower tally with its original physical goodness
@@ -9,6 +11,8 @@ original carrier imply Definition 9.4 goodness of every actual 33B output
 under the same splitting data D. The original trace, complete tally and
 Four budget are retained; 44 outputs are excluded by the actual shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

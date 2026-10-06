@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
-import Mathlib.Topology.OpenPartialHomeomorph.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
+public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 
 /-!
 # Exact local measure restriction through a genuine partial homeomorphism
@@ -16,6 +18,8 @@ measures. Their inclusion embeddings and the actual source-target
 homeomorphism supply measurability. No regularity of the partial map's
 total off-source extension or an incoming-state section is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

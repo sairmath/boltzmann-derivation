@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Section 15: valence and one-step transversal closure
@@ -9,6 +11,8 @@ two original ports on that side. This finite-incidence fact is the reason
 that closure atoms have no remaining child, respectively parent, outside
 the region that activated them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutHistoryCoordinates
-import Boltzmann.Estimates.Section14FirstCutFrozenLines
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+module
+
+public import Boltzmann.Estimates.Section14FirstCutHistoryCoordinates
+public import Boltzmann.Estimates.Section14FirstCutFrozenLines
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
 
 /-!
 # Actual C update through the first mixed-cut live reader
@@ -12,6 +14,8 @@ original live changes. Thus the actual C two-coordinate update commutes
 with the same first-cut reader, without a global old-line injection.
 Consumer: the C reverse step in the SAME physical14.28 source comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

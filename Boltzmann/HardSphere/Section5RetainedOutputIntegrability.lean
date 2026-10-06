@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
-import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
+public import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
 
 /-!
 # Actual regular retained output is L1 from original input L1
@@ -9,6 +11,8 @@ the canonical geometric output theorem. The unchanged full complementary
 T operator is L1 by its actual subset law. Consequently every complete
 regular retained term is L1, including the full regular quotient carrier.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

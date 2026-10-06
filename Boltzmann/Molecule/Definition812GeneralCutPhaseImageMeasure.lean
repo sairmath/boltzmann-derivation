@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
-import Mathlib.Topology.Homeomorph.Defs
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
+public import Mathlib.Topology.Homeomorph.Defs
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Exact phase-image equivalence and a measure-equality criterion
@@ -24,6 +26,8 @@ criterion. In particular, a support computation alone does not establish
 the recovered marginal. The implemented endpoint-complete anchor is not
 identified with the paper's external-bottom prescription.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

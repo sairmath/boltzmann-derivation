@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
 
 /-!
 # Explicit outgoing mixed kernel from the actual free source
@@ -15,6 +17,8 @@ and actual cutoff readback, tested on measurable indicators. It does not
 restrict any outer null set to a fiber or identify an arbitrary ancestor
 with an independent tail law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

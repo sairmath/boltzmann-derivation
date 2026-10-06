@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
 
 /-!
 # Signed exact-error physical integration bridge for equation (5.39)
@@ -33,6 +35,8 @@ cross-placement termwise identification, any outer Definition-5.11 class
 sum, orbit normalization, global equation-(5.39) boundary, or Proposition
 5.12.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

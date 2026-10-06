@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCWeightedSupport
-import Boltzmann.Molecule.ActualTopCFreeBottom
+module
+
+public import Boltzmann.Molecule.ActualTopCWeightedSupport
+public import Boltzmann.Molecule.ActualTopCFreeBottom
 
 /-!
 # Complete actual top-C cut readers on the genuine weighted source
@@ -12,6 +14,8 @@ retained-TOP native source consumer, not assumed reader identifications.
 All AE statements remain under the one-flux weighted source. No assertion
 is transferred to the unweighted product or arbitrary fixed fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

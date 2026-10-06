@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2ProperDegrees
-import Boltzmann.Molecule.Cutting.Section15Select2RankBound
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2ProperDegrees
+public import Boltzmann.Molecule.Cutting.Section15Select2RankBound
 
 /-!
 # Proposition 15.8: the actual SELECT2 output is a proper forest
@@ -13,6 +15,8 @@ state. The standard structural no-two-ov-segments assumption is explicit.
 This file combines the independently proved original constant-10 bound
 with properness and preservation of the forest left after removing `Y`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

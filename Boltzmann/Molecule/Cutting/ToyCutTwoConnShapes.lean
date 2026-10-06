@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnRun
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnRun
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Actual Model III outputs through the existing main cut executor
@@ -15,6 +17,8 @@ The actual outputs have the same elementary, four, and thirty-three shapes
 as the nonempty original records, in order. The encoded actions need not
 form a ToyMainRun, and no replacement run or numerical bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

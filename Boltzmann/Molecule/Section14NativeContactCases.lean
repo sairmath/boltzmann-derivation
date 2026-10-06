@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Cutting.Prop122FourTree
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
 
 /-!
 # Actual copied contact support and the Choice 2 near/far integrals
@@ -11,6 +13,8 @@ image by measurable equations. Every actual native fixed-root measure is
 supported there. The finite near/far partition therefore decomposes the
 actual integral exactly, including zero and infinite values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

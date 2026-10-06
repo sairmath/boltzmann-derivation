@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SerialOutputNativeBoundary
-import Boltzmann.Molecule.Definition73SerialBoundaryProfileMeasurable
-import Boltzmann.Molecule.Definition73NativeBoundaryClockOrder
+module
+
+public import Boltzmann.Molecule.Definition73SerialOutputNativeBoundary
+public import Boltzmann.Molecule.Definition73SerialBoundaryProfileMeasurable
+public import Boltzmann.Molecule.Definition73NativeBoundaryClockOrder
 
 /-!
 # Actual serial source with the native boundary phase outside both clocks
@@ -20,6 +22,8 @@ No source-almost-everywhere restriction, profile/finiteness premise, singular
 fiber law or every-fixed conditional assertion is introduced. The full test
 and profiles may take the value infinity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

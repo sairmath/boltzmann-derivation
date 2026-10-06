@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderBFKEuclideanFlow
-import Boltzmann.HardSphere.AlexanderFiniteWindowLocalDiffeomorphism
-import Boltzmann.HardSphere.AlexanderFiniteWindowShiftPhysical
-import Boltzmann.HardSphere.AlexanderQuotientBorelFlow
-import Boltzmann.HardSphere.AlexanderQuotientHausdorff
+module
+
+public import Boltzmann.HardSphere.AlexanderBFKEuclideanFlow
+public import Boltzmann.HardSphere.AlexanderFiniteWindowLocalDiffeomorphism
+public import Boltzmann.HardSphere.AlexanderFiniteWindowShiftPhysical
+public import Boltzmann.HardSphere.AlexanderQuotientBorelFlow
+public import Boltzmann.HardSphere.AlexanderQuotientHausdorff
 
 /-!
 # External Alexander/BFK conclusions in the finite equal-sphere Euclidean scope
@@ -35,6 +37,8 @@ No Deng internal proposition is a completion requirement or is certified
 here. No trajectory, regularity, measure or external theorem certificate
 is an input to the source aggregations below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

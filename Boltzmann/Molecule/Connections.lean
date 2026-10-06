@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Recollision
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Recollision
 
 /-!
 # Particle-line connections through atom sets
@@ -10,6 +12,8 @@ only when the particular induced component it intersects has positive
 recollision number; cycles in other components do not suffice.  Initial-link
 incidence is read from the unique bottom end of the selected line.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

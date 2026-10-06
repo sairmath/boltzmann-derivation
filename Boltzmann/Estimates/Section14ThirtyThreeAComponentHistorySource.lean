@@ -1,19 +1,21 @@
-import Boltzmann.Estimates.Section14OrientedCutRetainedTopSource
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
-import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Estimates.Section14OrientedCutRetainedTopSource
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
+public import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # The actual 33A head supplies its own atom-component history law
@@ -32,6 +34,8 @@ consumers below recover the complete raw source and native spectator volume
 without deleting any original coordinate. External remainder source composition
 and whole physical estimates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14BackwardPairSlots
+module
+
+public import Boltzmann.Molecule.Section14BackwardPairSlots
 
 /-!
 # Section 14: the literal angular draw in either original branch slot
@@ -8,6 +10,8 @@ ordered backward output, signed time and single incoming flux. It is not
 a kernel. Its free velocity has the original angular velocity norm, even
 for C's velocity reversal; original signed clocks stay explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

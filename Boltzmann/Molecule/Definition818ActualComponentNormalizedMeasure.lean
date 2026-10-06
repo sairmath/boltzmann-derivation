@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
-import Boltzmann.Molecule.Definition818ActualComponentProfileMeasure
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
+public import Boltzmann.Molecule.Definition818ActualComponentProfileMeasure
 
 /-!
 # Each actual complete component carries its own printed normalization
@@ -15,6 +17,8 @@ Empty and atom-free components remain in the product. This is a finite
 profile measure identity with arbitrary fixed-end orientations, not a
 native singular contraction, limit interchange or unrestricted Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

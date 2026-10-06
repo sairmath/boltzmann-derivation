@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
 
 /-!
 # The actual later first-error L1 bound on its finite whole-source image
@@ -14,6 +16,8 @@ The final consumer supplies the bounded prior and all L1/expansion data
 from the same actual constructed state. No geometric measurability, finite
 geometric integral, target estimate, or induction hypothesis is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

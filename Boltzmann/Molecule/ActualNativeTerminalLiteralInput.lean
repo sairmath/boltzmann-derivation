@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeTerminalCanonicalPairing
-import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+module
+
+public import Boltzmann.Molecule.ActualNativeTerminalCanonicalPairing
+public import Boltzmann.Molecule.ActualTerminalLiteralIntegral
 
 /-!
 # The actual ordered native terminal pairing and original literal input
@@ -19,6 +21,8 @@ This is the actual native partial-law word's literal-input realization,
 not an unweighted classical contact-kernel word or the complete legal
 deletion/splitting statement of P8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

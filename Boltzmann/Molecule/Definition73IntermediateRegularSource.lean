@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73IntermediatePrefixJoint
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition73IntermediatePrefixJoint
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Actual regular source at every intermediate original frontier
@@ -23,6 +25,8 @@ genuine fiber masses are never normalized. This concerns the existing
 ALL-bottom-integrated regular source, not arbitrary fixed-end parameters,
 unrestricted Delta, physical acceptance, or the global cut identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

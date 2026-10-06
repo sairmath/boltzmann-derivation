@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualDeletedRegularExtensions
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualDeletedRegularExtensions
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Actual deleted free-output source, including every new empty phase
@@ -15,6 +17,8 @@ No independent mass/source/normal-three or link-isomorphism premise is used.
 This is the actual free-output source product needed by the native-word
 consumer, not yet the whole original ordered operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

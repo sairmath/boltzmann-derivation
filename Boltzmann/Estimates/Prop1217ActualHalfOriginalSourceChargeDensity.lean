@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop1217ActualHalfOriginalSourceChargeTally
-import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop1217ActualHalfOriginalSourceChargeTally
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
 
 /-!
 # Original-source density on the same corrected half tally
@@ -15,6 +17,8 @@ avoidance and prefix-step debts. Select the source-charge tally once,
 before every dimension and physical state, and retain its literal inherited
 gain, links, Four regions and allowed shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

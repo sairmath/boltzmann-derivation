@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNewChildFamilyCut
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualNewChildFamilyCut
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Actual new-child family: signed native-root transport
@@ -11,6 +13,8 @@ assumed measurability of an arbitrary test. The inner translated-copy law
 evaluates at the SAME selected assignment. Empty families and dimension zero
 are retained. No general kernel, contact measure or whole-tree law is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

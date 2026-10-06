@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
 
 /-!
 # Equation (5.88): candidate mixed endpoint forms
@@ -21,6 +23,8 @@ This module does not fold source traversal segments or compression bonds,
 prove ordered-list or owned-edge coverage, construct a `LineTraversal`, prove
 `LinePathWellFormed`, add layer or molecule data, or assert equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

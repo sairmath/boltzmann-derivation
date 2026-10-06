@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
-import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
+public import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
 
 /-!
 # Same actual inner chronology with the original numerical Four budget
@@ -9,6 +11,8 @@ half-open-band ascent bound on the same source N. Its same actual
 component DOWN sequence has exactly original G Four pieces; its same
 terminal UP adds at most 10 C5^-1 rhoThird. No native cost is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

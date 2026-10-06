@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # The central TRANSDN loop on the original incidence carrier
@@ -16,6 +18,8 @@ every legal step. It does NOT assert that the needed lower degree bound is
 preserved, nor implement the final UP/DOWN calls of Definition 15.5(4).
 In particular this is not a proof of Proposition 15.6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOnePositiveClusterRank
-import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
-import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
-import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Molecule.ActualODeletionNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOnePositiveClusterRank
+public import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
+public import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Molecule.ActualODeletionNoTwo
 
 /-!
 # Choice3 on the same owner J1 fibers and physical cell
@@ -21,6 +23,8 @@ program, with the literal physical restriction and optional remainder.
 
 This module supplies counts and Runs, not fees, a gain comparison or Output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

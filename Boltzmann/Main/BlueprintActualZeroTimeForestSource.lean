@@ -1,9 +1,11 @@
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
-import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
+public import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # The actual zero-time initial-series forest source
@@ -19,6 +21,8 @@ This source supplies the forest integral plus the original excluded-overlap
 integral. It does not estimate those forest integrals, absorb their counting
 costs, choose the final epsilon rate, or assume a desired correlation bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

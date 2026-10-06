@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
-import Boltzmann.HardSphere.Definition514NormalizedOuterClassProduct
-import Boltzmann.HardSphere.Definition514IndependentComponentClassProduct
+module
+
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
+public import Boltzmann.HardSphere.Definition514NormalizedOuterClassProduct
+public import Boltzmann.HardSphere.Definition514IndependentComponentClassProduct
 
 /-!
 # Conditional later-layer separation of the original marked class sum
@@ -25,6 +27,8 @@ from 1, retains the original existential eligibility and factorial-normalized
 class orbit weights, and does not claim Proposition 5.16 or the first-layer
 class decomposition. No raw representative weight replaces a class average.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

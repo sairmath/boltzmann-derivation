@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedComplementCreation
-import Boltzmann.HardSphere.RootedPenroseRetainedNaturality
-import Boltzmann.Molecule.ComponentRestrictionNaturality
+module
+
+public import Boltzmann.HardSphere.Section5RetainedComplementCreation
+public import Boltzmann.HardSphere.RootedPenroseRetainedNaturality
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
 
 /-!
 # Intrinsic component recovery after complementary creation
@@ -10,6 +12,8 @@ The retained components are exactly those owning a physical label in
 the complementary components can own one. Physical target isomorphisms
 preserve this criterion, so the new trace recovers the literal summands.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

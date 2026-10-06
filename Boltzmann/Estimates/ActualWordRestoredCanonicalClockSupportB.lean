@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordComponentFrameB
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordComponentFrameB
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original physical clock support in the actual restored extended word frame
@@ -19,6 +21,8 @@ Consumer: the prescribed C primitive's clock support in (9.78) on the
 extended co-spine. This gives no source integral identity or AE density
 replacement for a new payload; no `NoThirtyThreeB` is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

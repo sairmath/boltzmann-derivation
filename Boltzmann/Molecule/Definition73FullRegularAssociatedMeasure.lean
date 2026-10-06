@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
+module
+
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
 
 /-!
 # Regular associated measure on the original full real source carrier
@@ -27,6 +29,8 @@ explicit hypothesis; every real epsilon, natural dimension, real atom
 time and empty atom case is retained. The observable remains a function
 on the original full real associated carrier throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

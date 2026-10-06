@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootedRigidity
+module
+
+public import Boltzmann.Molecule.Section14RootedRigidity
 
 /-!
 # Proposition 14.2: the unchanged original shape beneath the C/O labels
@@ -14,6 +16,8 @@ The shape class is the common reference for a kind-independent artificial
 ordering. No pointed molecule quotient, extra labeling convention, modified
 sum multiplicity, selector or class-sum cancellation is introduced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

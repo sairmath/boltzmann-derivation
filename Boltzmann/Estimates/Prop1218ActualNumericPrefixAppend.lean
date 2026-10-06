@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Append the same actual Four-charged inner prefix
@@ -8,6 +10,8 @@ the selected original-D tail literally and retain its full good count,
 exact additive Four cost and good 33B pieces. Its proven 20 C5^-1 rho cost
 is paid explicitly in the resulting gain; it is never treated as zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

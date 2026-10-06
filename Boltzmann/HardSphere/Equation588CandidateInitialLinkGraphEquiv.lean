@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Initial-link graph transport for the equation-(5.88) candidate
@@ -16,6 +18,8 @@ and transport the forest predicate in both directions.  This theorem does
 not provide a source forest certificate.  The independent line-incidence
 iff supplies the bottom clause-(1d) transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

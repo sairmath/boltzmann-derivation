@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedSelectedOrder
-import Boltzmann.Molecule.OriginalSelectedAdjacentPorts
+module
+
+public import Boltzmann.Molecule.ActualDeletedSelectedOrder
+public import Boltzmann.Molecule.OriginalSelectedAdjacentPorts
 
 /-!
 # Literal port-index transport through actual O deletion
@@ -10,6 +12,8 @@ by decoding the SAME port atom. Strict order and empty selected intervals
 then transport for real ports, including classes which cease to be affected.
 This supplies the actual fiber comparison, not a measure or anchor identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

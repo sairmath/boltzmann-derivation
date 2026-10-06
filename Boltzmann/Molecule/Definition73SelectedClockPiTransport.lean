@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native finite selected-clock product transport and insertion
@@ -11,6 +13,8 @@ clock law, including zero laws and empty old selections. No probability,
 normalization, independence from other history data, or chronology claim
 is assumed. The test identities retain an arbitrary complete observable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

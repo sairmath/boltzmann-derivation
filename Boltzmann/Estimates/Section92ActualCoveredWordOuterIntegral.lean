@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Estimates.Section92ActualWordVelocityImage
-import Boltzmann.Molecule.ActualMixedClockPartnerVolume
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Estimates.Section92ActualWordVelocityImage
+public import Boltzmann.Molecule.ActualMixedClockPartnerVolume
 
 /-!
 # Original end radii and the same complete word's outer integral
@@ -14,6 +16,8 @@ omitted clocks remain on their original carriers. This is an outer integral
 producer; no sharp cost absorption, tail or complete two-family rate is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

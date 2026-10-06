@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingSectors
-import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingSectors
+public import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
 
 /-!
 # Raw smooth fixed-mask matching formulas
@@ -22,6 +24,8 @@ In particular, nondegenerate zero-root values remain in the analytic
 regions. Empty matchings and all-free masks remain unconstrained free
 transport on the entire finite Euclidean configuration space.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

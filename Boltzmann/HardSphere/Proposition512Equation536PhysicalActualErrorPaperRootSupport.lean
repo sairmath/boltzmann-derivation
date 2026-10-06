@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
 
 /-!
 # Paper-root realized support for a physical actual-error sector
@@ -13,6 +15,8 @@ When the premise is available, the literal retained class enters the
 support-indexed equation-(5.17) factorization layer.  When it is unavailable,
 the physical source operator vanishes at that retained class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

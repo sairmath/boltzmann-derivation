@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section5ActualLayerTrajectory
-import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerTrajectory
+public import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
 
 /-!
 # One original initial-volume set for every actual selected layer replay
@@ -20,6 +22,8 @@ initial/query preservation law is assumed. The conclusion remains for
 C-only source reductions; mixed sources require their actual all-O deletion
 correspondence. No statement at every fixed root is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

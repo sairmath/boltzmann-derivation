@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairCurrentSource
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairCurrentSource
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # CURRENT top C-Two through its genuine first reverse fiber
@@ -18,6 +20,8 @@ same independently constructed free source and the actual backward-first
 kernel. No current-source identity, reader success or native own-volume
 substitution is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

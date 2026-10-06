@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
-import Boltzmann.Molecule.MeasurablePartialEquivRestriction
-import Boltzmann.HardSphere.AlexanderSignedRepresentativeCongruence
-import Boltzmann.Kinetic.Mass
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
+public import Boltzmann.Molecule.MeasurablePartialEquivRestriction
+public import Boltzmann.HardSphere.AlexanderSignedRepresentativeCongruence
+public import Boltzmann.Kinetic.Mass
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Signed pairing on the actual single-C contact branch
@@ -19,6 +21,8 @@ This is the signed branch used by the actual single-C paper/native row
 readback in I3. Only active-source null images are needed. No statement
 about the collision totalizer away from strict contact is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

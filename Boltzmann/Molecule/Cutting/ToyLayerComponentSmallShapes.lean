@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentDegrees
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentDegrees
 
 /-!
 # Exact small-shape transport for a native layer component
@@ -8,6 +10,8 @@ witnesses. Current-state degree and fixed-side identities then preserve
 the original elementary predicates, with the same removed and cut sets.
 No cardinality equality constructs an atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

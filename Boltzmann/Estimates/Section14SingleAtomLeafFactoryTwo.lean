@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
-import Boltzmann.Estimates.Section14ActualTwoEndGaussian
+module
+
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
+public import Boltzmann.Estimates.Section14ActualTwoEndGaussian
 
 /-!
 # Explicit-kernel single-atom whole-{2} leaf bounds: one-sided and pinned O (node B5r, part b)
@@ -29,6 +31,8 @@ end) is covered for B4's pinned kernel `pinnedOKernel` by
 kernel of a TOP0/BOTTOM1 family at every tuple. Not claimed: the joint-law disintegration
 conjunct of the published statement; leaves with three or four fixed ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
 
 /-!
 # Contact weights on the original recorded region prefix
@@ -20,6 +22,8 @@ They neither choose new contacts nor request a capacity certificate from
 the caller. In particular, a legal internal pair can still carry three
 contacts; no individual pair capacity two is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

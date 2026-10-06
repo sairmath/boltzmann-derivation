@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.DeletedClusterGraph
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.DeletedClusterGraph
 
 /-!
 # Exact cluster bounds for paper Definition 5.7
@@ -24,6 +26,8 @@ cluster to their complete component, zero particles outside their own line,
 and circuit rank zero.  No identification with the legacy C-atom-only
 carrier is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

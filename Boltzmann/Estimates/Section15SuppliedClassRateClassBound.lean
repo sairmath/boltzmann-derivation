@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateCandidateBound
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateCandidateBound
 
 /-!
 # Section 15 supplied class rate: one supplied whole class at the class rate
@@ -16,6 +18,8 @@ the candidate sum (`wholeClassPLUS_le_candidate_sum`); each candidate is at the 
 
 Nonclaims: the constants are not chosen here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

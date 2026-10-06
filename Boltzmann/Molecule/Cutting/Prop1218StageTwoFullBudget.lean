@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
-import Boltzmann.Molecule.Cutting.SegmentSaturation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+public import Boltzmann.Molecule.Cutting.SegmentSaturation
 
 /-!
 # Section 13.5, Stage 2: the original full-component budget for UP
@@ -17,6 +19,8 @@ maximal ov-segment incident to its atoms, so its degrees are unchanged. This
 is proved directly for general C/O incidence; no all-C hypothesis or
 additional numerical budget is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

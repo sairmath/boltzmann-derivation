@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Complete-component allocation retains empty initial gains
@@ -9,6 +11,8 @@ the original selected gain set by that component partitions all literal
 epsilon factors, including atom-free empty components. This is the payment
 identity consumed by the existing actual component integral estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

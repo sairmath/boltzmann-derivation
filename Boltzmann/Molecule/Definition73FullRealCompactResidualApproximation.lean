@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73JointCompactResidualApproximation
-import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
-import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
+module
+
+public import Boltzmann.Molecule.Definition73JointCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
 
 /-!
 # Actual full-real ordinary-volume compact residual approximation
@@ -33,6 +35,8 @@ star-edge chart. Empty carriers and every real atom-time coordinate remain.
 No physical or whole-domain indicator, arbitrary fixed-end disintegration,
 noncompact-test limit, unrestricted paper Delta or Proposition 7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

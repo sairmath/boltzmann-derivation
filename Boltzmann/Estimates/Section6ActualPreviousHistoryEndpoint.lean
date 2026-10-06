@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section6ActualTruncationPreviousCorrelationSource
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
-import Boltzmann.HardSphere.Section5GeometricSupportAssembly
-import Boltzmann.HardSphere.Section5GeometricSupportHistory
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousCorrelationSource
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
+public import Boltzmann.HardSphere.Section5GeometricSupportAssembly
+public import Boltzmann.HardSphere.Section5GeometricSupportHistory
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual preceding PAPER histories at the same current endpoint
@@ -24,6 +26,8 @@ endpoint; no rooted output is identified with an initial configuration.
 This is the first endpoint input for the positive-layer P6.3 splice, not
 the full splice or a small-rate estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

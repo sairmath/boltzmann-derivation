@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section4ActualGrandCanonical
+module
+
+public import Boltzmann.HardSphere.Section4ActualGrandCanonical
 
 /-!
 # The original positive correlations for the actual Chapter 4 construction
@@ -11,6 +13,8 @@ and identify their real values with the signed series on a retained-volume
 conull set. In particular, the actual decomposition (3.14) uses these
 positive correlations and the original signed error (4.18).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

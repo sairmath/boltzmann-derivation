@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
-import Boltzmann.Molecule.PortAtAtomEdgeInjective
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
+public import Boltzmann.Molecule.PortAtAtomEdgeInjective
 
 /-!
 # Literal original ports of every selected forest edge
@@ -10,6 +12,8 @@ edge belongs to one of the two actual ranked endpoints. Original acyclicity
 then makes the port at the parent unique. These facts supply the concrete
 port incidences needed by the decorated-forest decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

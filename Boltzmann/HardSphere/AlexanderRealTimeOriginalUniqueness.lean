@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalBackwardUniqueness
-import Boltzmann.HardSphere.AlexanderOriginalUniqueness
-import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalBackwardUniqueness
+public import Boltzmann.HardSphere.AlexanderOriginalUniqueness
+public import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
 
 /-!
 # Uniqueness of literal original trajectories on the whole real line
@@ -10,6 +12,8 @@ Backward source uniqueness compares times before it. Both comparisons
 use genuine restricted original paths, including incoming endpoint states;
 no separately supplied reversible-flow certificate is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

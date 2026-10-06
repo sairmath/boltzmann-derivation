@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14TerminalInputGaussian
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Estimates.Section14TerminalInputGaussian
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # The original Gaussian budget on the complete actual terminal word
@@ -15,6 +17,8 @@ Gaussian factors directly from (14.29), with all other original factors
 retained. This is pointwise Gaussian allocation at actual contacts;
 native source identification and weighted native integrations remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

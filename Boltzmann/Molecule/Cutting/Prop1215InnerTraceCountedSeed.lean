@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceBondSurvival
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceBondSurvival
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 
 /-!
 # Original counted components supply lower seeds after the actual traces
@@ -11,6 +13,8 @@ the original one, contradicting its two original boundary bonds. Upper
 retention and exact forms then carry that same endpoint through the same
 cleanup. No reachability, surviving-seed or component-count input is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

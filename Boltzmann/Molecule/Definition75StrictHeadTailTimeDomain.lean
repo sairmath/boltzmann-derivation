@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomTimeBridge
 
 /-!
 # Proposition 7.5: the strict original-source head/tail time domain
@@ -20,6 +22,8 @@ strict external lower bound remains. These are pointwise and measurable-set
 identities, with no closed-endpoint replacement, null-set assertion,
 ambient-volume identification, or singular-kernel recursion claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

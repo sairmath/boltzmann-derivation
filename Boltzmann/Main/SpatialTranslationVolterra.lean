@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
-import Boltzmann.Estimates.SpatialTranslationDuhamel
-import Boltzmann.Main.SpatialTranslationTimeKernel
-import Boltzmann.Estimates.InitialSpatialTranslationBound
-import Boltzmann.Estimates.IntegralEssSup
+module
+
+public import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
+public import Boltzmann.Estimates.SpatialTranslationDuhamel
+public import Boltzmann.Main.SpatialTranslationTimeKernel
+public import Boltzmann.Estimates.InitialSpatialTranslationBound
+public import Boltzmann.Estimates.IntegralEssSup
 
 /-!
 # Actual-source spatial translation comparison on the physical time interval
@@ -26,6 +28,8 @@ bound supplies the initial translation modulus under its explicit lattice
 cover. This does not upgrade the original density representative to spatial
 continuity, prove ordinary Bol-norm propagation, or assert all of (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

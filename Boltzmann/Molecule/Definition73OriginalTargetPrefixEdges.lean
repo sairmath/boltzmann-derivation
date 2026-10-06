@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixLineChronology
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
-import Mathlib.Data.List.NodupEquivFin
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixLineChronology
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Actual strict-word gaps and original all-line prefix edges
@@ -21,6 +23,8 @@ RawIncidenceIso, uncapped layer equality or semantic oracle acceptance
 is asserted. The original raw prefix retains its original link carrier;
 the word has no links. No source fullness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

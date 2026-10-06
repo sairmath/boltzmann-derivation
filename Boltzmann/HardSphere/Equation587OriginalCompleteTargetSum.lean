@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalTargetCoverage
-import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalTargetCoverage
+public import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Complete original target indexing with every source fiber retained
@@ -10,6 +12,8 @@ target root fiber. The existing exact finite grouping and canonical-weight
 comparison therefore hold over this whole target carrier. Inner sums keep
 all original preimages and coefficients; no unit target weight is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

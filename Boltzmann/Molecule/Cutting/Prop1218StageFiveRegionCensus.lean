@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionRestoration
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionRestoration
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointSigma
 
 /-!
 # The exact census on the same upper two-mark region Run
@@ -11,6 +13,8 @@ atoms and otherwise degree four, so its signed endpoint difference is two.
 Consequently the actual Two pieces in A plus the actual internal 33A pieces
 in A number exactly one on this same recorded execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

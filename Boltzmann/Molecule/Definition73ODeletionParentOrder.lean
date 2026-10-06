@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 
 /-!
 # Actual O-deletion reflects parents and preserves strict time order
@@ -24,6 +26,8 @@ injectivity, phase, regular-contact, fullness or horizon premise is used.
 This does not yet prove time-cell inclusion, trajectory preservation,
 prescribed dynamics, a measure identity or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

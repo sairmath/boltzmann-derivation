@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.HardSphere.TruncatedDynamics
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # A zero-atom remainder without empty edges has no complete components
@@ -13,6 +15,8 @@ port and therefore an atom, a contradiction. Quotient induction then
 eliminates the complete component carrier. No C-only or link assumption
 is needed, and no carrier is replaced using an equality of counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

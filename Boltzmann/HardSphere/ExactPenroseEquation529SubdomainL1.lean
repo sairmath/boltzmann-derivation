@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
-import Boltzmann.HardSphere.Definition514MarkedEquation542IntegrableAE
-import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
-import Boltzmann.HardSphere.Proposition45
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
+public import Boltzmann.HardSphere.Definition514MarkedEquation542IntegrableAE
+public import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
+public import Boltzmann.HardSphere.Proposition45
 
 /-!
 # Integrability of the (5.29) operator output, and the (5.42) integrand
@@ -19,6 +21,8 @@ preserves `L^1`, which is Proposition 4.5(4) for the prescribed dynamics of
 the molecule.  This file records that reduction and feeds it to the
 almost-everywhere integrability premise of the marked (5.61) chain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # The exact restored sigma census on a recorded region prefix
@@ -17,6 +19,8 @@ actual refinement witness, which need not list the action's selected atom
 first. No detached molecule, replacement Run, endpoint estimate, or bound on
 remote contact fibers is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
 
 /-!
 # Selected maximal classes and actual segment atoms
@@ -17,6 +19,8 @@ Only original Raw path and acyclicity are required. No regularity,
 valence, output-class certificate or original execution is assumed.
 Later-deletion and original fixed-remainder transport are separate work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

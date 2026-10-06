@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCFixedState
-import Boltzmann.Molecule.ActualTopCWeightedReadback
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualTopCFixedState
+public import Boltzmann.Molecule.ActualTopCWeightedReadback
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual top-C source through its native retained-TOP decoder
@@ -11,6 +13,8 @@ weighted source and C2287/C2290's actual complete readers discharge the
 source/state matching premises; one flux, original radius and signed clocks
 remain. This is the immediate native TOP kernel consumer input for (9.65).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

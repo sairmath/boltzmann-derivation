@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsLocal
 
 /-!
 # A-repair creates no exceptional B or FortyFour leaves
@@ -9,6 +11,8 @@ one genuinely good A-piece or a genuinely good Three followed by Two.
 These concrete alternatives, not elementary status alone, exclude B
 and FortyFour. No physical goodness of unrepaired B-pieces is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

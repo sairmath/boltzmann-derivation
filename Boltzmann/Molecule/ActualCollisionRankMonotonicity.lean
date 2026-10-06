@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
 
 /-!
 # Actual C-only collision rank inside the all-atom collision graph
@@ -15,6 +17,8 @@ result is only consumed here; no new structural counting argument is
 introduced. No forest, all-C or supplied rank inequality is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

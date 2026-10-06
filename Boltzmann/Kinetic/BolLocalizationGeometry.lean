@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.BolNorm
-import Mathlib.Analysis.Normed.Module.RCLike.Real
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Mathlib.Analysis.Normed.Module.RCLike.Real
 
 /-!
 # Geometry of the author-corrected Bol localization cells
@@ -9,6 +11,8 @@ For closure arguments its open carrier uses the same radius in positive
 dimension. In dimension zero the whole one-point space is open, so radius
 one supplies an open presentation of that same closed carrier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

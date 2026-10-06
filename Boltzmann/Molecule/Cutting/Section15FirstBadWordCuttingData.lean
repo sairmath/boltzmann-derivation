@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
-import Boltzmann.Molecule.Cutting.Section15WordLiteralPartition
-import Boltzmann.Molecule.Section15WordComponentBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
+public import Boltzmann.Molecule.Cutting.Section15WordLiteralPartition
+public import Boltzmann.Molecule.Section15WordComponentBounds
 
 /-!
 # The SAME first-bad component before and after the midpoint presentation
@@ -15,6 +17,8 @@ events, move layers, or identify only aggregate graph ranks.
 This is an original-data equality. It supplies no exact-root representative,
 spectator padding, time splice, or equation-(3.20) factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

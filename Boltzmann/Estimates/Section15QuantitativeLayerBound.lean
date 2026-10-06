@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
-import Boltzmann.Estimates.Section15QuantitativeClassSum
-import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
+public import Boltzmann.Estimates.Section15QuantitativeClassSum
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
 
 /-!
 # Section 15: one truncation layer of (3.20) on FRONT's whole classes
@@ -71,6 +73,8 @@ the definitional bridge is not stated here.
   the sum over the `L` prior sectors and the error term `Err((ℓ−1)τ)` are not
   treated, and no uniform-in-time statement is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

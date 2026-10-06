@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317CandidateSourceLocalIncidence
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceLocalIncidence
 
 /-!
 # The full physical line map agrees with the actual incidence realization
@@ -9,6 +11,8 @@ reader, and the original relative witness identifies the same physical line.
 Rebasing to the actual original temporal molecule then preserves the full
 local line naming as well. No desired line alignment is an extra premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

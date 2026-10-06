@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # Actual ordered atom presentations on the all-line raw prefix
@@ -25,6 +27,8 @@ layer, lifespan, initial-link endpoint or history-oracle premise is needed.
 Synthetic empty edges have no presented ports. This constructs actual
 local coordinates, not a physical reduction or prescribed trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

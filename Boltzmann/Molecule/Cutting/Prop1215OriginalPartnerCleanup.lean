@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
-import Boltzmann.Molecule.Cutting.EntryExitSimpleWalk
-import Boltzmann.Molecule.Cutting.Prop1215IndexedPartner
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
+public import Boltzmann.Molecule.Cutting.EntryExitSimpleWalk
+public import Boltzmann.Molecule.Cutting.Prop1215IndexedPartner
 
 /-!
 # Original separated partner endpoints supply an attached cleanup bond
@@ -18,6 +20,8 @@ certificate or new cleanup run is supplied. Original S3 endpoint/selection
 production, direct-thin-U and cycle/stem branches, and the final good-
 connection/injection/rhoThird bound remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

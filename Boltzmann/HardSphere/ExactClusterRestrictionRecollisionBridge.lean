@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Exact-cluster recollision bridge for component restriction
@@ -17,6 +19,8 @@ loop is not proved by collapsing its two slots and parallel bonds are never
 quotiented.  Circuit-rank invariance then identifies the two recollision
 numbers exactly.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

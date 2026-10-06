@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # The actual original empty-component leaf with literal near/far weight
@@ -18,6 +20,8 @@ The near-closed weight is explicitly named; no identification with a
 physical initial-link weight is asserted. No other original component,
 including another empty component, is deleted or integrated out here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

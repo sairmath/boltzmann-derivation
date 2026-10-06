@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320TError
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.Definition320TError
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Corrected error tree class in Definition 3.20(3)
@@ -15,6 +17,8 @@ The creation relation itself is the certified, label-preserving
 edges are distinct, one O-atom is inserted, and every target-line label is
 the pullback of its source-line label along the creation line equivalence.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

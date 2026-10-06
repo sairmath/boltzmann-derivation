@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullCost
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullCost
 
 /-!
 # Original full-component budget through actual lower deletions
@@ -8,6 +10,8 @@ component, not merely contained in one. Thus the full-component carriers
 form a subset under arbitrary actual deletions. Deleting an atom from an
 original full component removes that entry, paying one actual Four cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Original mixed-fixed outgoing normalization from literal carriers
@@ -22,6 +24,8 @@ selected F top slot, a schedule, nor a source or contact identity is
 needed for this scalar normalization. No cardinality is supplied as a
 premise, and no broader molecule enumeration or physical claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

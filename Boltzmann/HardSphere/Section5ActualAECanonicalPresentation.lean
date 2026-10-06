@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
-import Boltzmann.HardSphere.Section5TopologicalPaperWeight
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Definition33Bridge
-import Boltzmann.Molecule.ODeletionGlobalConfluence
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+public import Boltzmann.HardSphere.Section5TopologicalPaperWeight
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Definition33Bridge
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
 
 /-!
 # Existing canonical docking on actual physical created targets
@@ -16,6 +18,8 @@ The actual molecule-event theorem then identifies the literal cluster factor.
 The body cluster factor uses the same docking and actual body witness map.
 No new deletion, restriction or normal-form comparison is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

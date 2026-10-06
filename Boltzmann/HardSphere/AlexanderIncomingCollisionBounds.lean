@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
 
 /-!
 # Truncation bounds on actual particle and collision-time components
@@ -16,6 +18,8 @@ C-molecule bond components. The particle-count rule remains distinct from the
 printed atom-count variant, and no terminal collision is silently discarded
 when comparing a different, closed time carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

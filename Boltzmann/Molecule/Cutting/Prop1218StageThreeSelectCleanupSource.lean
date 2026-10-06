@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLossSource
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLossSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
 
 /-!
 # The same SELECT source followed by actual upper cleanup
@@ -23,6 +25,8 @@ This theorem does not execute DOWN on the removed SELECT set, append
 the cleanup to the old tally, or claim the complete Stage 3 tally. Its
 cleanup run is the separately recorded actual upper degree-two run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

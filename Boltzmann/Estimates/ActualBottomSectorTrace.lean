@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualBottomGaussianCompensation
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.ActualBottomGaussianCompensation
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # Actual one-sector literal input in the SAME retained native word
@@ -13,6 +15,8 @@ input is dominated by its SAME summable coefficient times the unit test.
 No global spatial coverage, source-AE transfer, tail deletion, changed
 epsilon normalization, or native local gain is inferred here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

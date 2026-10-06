@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderRegularRealization
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.AlexanderRegularRealization
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Reuse a regular-domain realization through the existing AE interface
@@ -10,6 +12,8 @@ fallback. The resulting flow equality is pointwise, including exceptional
 inputs, so it can be used inside literal physical fibers without an
 invalid replacement based only on almost-everywhere map equality.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Mono
-import Boltzmann.Molecule.Cutting.PostCutAdjacency
+module
+
+public import Boltzmann.Molecule.Cutting.Mono
+public import Boltzmann.Molecule.Cutting.PostCutAdjacency
 
 /-!
 # Actual parent bonds in the fixed current state
@@ -14,6 +16,8 @@ The bound is independent of a choice of parent carrier, atom kinds, and
 NoTwo.  It is a local input for selecting a region, not a DOWN execution or
 a quantitative gain statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

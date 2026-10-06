@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFreeConsumedBranchEquiv
+module
+
+public import Boltzmann.Molecule.ActualFreeConsumedBranchEquiv
 
 /-!
 # Consumed free rows on their OWN actual STAR input
@@ -10,6 +12,8 @@ the same original class labels. This is the literal residual identity needed
 to interpret the stable selected chain as the child's own consumed rows.
 No diagonal/contact/support hypothesis, clock restriction or source law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

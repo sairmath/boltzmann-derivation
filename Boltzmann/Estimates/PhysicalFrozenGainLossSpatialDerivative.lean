@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FrozenGainLossSpatialDerivative
-import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
-import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+module
+
+public import Boltzmann.Estimates.FrozenGainLossSpatialDerivative
+public import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
+public import Boltzmann.Estimates.PhysicalFrozenGainLossStep
 
 /-!
 # Genuine spatial derivative of the actual physical frozen step
@@ -23,6 +25,8 @@ step and the exact nonnegative-density representation have the same
 displayed derivative. This does not prove an invariant weight schedule,
 Cauchy convergence, a current-solution derivative, or full (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

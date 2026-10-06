@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514ProjectedTrajectory
-import Boltzmann.Molecule.TopologicalReduction
-import Boltzmann.Molecule.TrajectoryPieceEmbedding
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedTrajectory
+public import Boltzmann.Molecule.TopologicalReduction
+public import Boltzmann.Molecule.TrajectoryPieceEmbedding
 
 /-!
 # Carrier primitives for projected Definition 5.14 components
@@ -13,6 +15,8 @@ together with the corresponding overlap transport theorem.
 All carriers retain their complete data: maximal pieces keep their global
 time sets, and overlap occurrences keep both the time and unordered pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

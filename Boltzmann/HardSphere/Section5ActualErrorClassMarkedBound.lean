@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorNativeMarkedExpansion
-import Boltzmann.HardSphere.Section5ErrorMarkedPositivePhysical
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorNativeMarkedExpansion
+public import Boltzmann.HardSphere.Section5ErrorMarkedPositivePhysical
 
 /-!
 # The original error-class orbit consumes the previous marked expansion
@@ -16,6 +18,8 @@ keep their original zero branches. Input L1 and the previous (5.40) identity
 are the induction hypotheses; current output L1 and geometric measurability
 are not premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

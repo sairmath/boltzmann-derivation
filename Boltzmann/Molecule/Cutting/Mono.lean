@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.DegThree
+module
+
+public import Boltzmann.Molecule.Cutting.DegThree
 
 /-!
 # Proposition 12.2(1): the monotonicity property (MONO)
@@ -16,6 +18,8 @@ its proof: a cut creates a new fixed end at a C-atom only along a maximal
 ov-segment that was intact, and the side of the new fixed end records whether
 the cut atom lay below or above.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

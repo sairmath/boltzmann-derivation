@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAllocatedSingleOrbit
-import Boltzmann.HardSphere.Section5ActualMarkedAnchorProducts
+module
+
+public import Boltzmann.HardSphere.Section5ActualAllocatedSingleOrbit
+public import Boltzmann.HardSphere.Section5ActualMarkedAnchorProducts
 
 /-!
 # The allocated retained and single factors on the original root carrier
@@ -14,6 +16,8 @@ The pointwise component-coordinate readers below identify the original
 anchor's actual product with those literal root arguments before applying
 the phase AE statements. No root slice is inferred from an ambient AE set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

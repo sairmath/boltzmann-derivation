@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
-import Boltzmann.Molecule.ActualTerminalEpsilonProduct
-import Boltzmann.Molecule.Definition814ActualCutKernelScaling
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
+public import Boltzmann.Molecule.ActualTerminalEpsilonProduct
+public import Boltzmann.Molecule.Definition814ActualCutKernelScaling
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
 
 /-!
 # Actual terminal epsilon factors inside the same dependent update word
@@ -20,6 +22,8 @@ No source law, independence, finite mass or measurable-test premise is used.
 This is normalization algebra, not angular extraction or general source
 coverage, and does not claim (9.66), Proposition 8.18 or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

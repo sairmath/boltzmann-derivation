@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation536CurrentSignedSector
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentSignedSector
 
 /-!
 # The grand-canonical full-flow series before equation (5.36)
@@ -14,6 +16,8 @@ to which equation (5.17) applies.  No equation-(5.17) molecule expansion,
 integral/series interchange, retained-subset normalization, or equation
 (5.36) is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionDisjointSiteTransport
+module
+
+public import Boltzmann.Molecule.ODeletionDisjointSiteTransport
 
 /-!
 # Exact comparison of edge-disjoint double O-deletions
@@ -10,6 +12,8 @@ isomorphic as molecule data and constructs a line-coherent terminal diamond
 from one terminal completion. It does not assert existence of the second
 deletion targets or of normalization.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

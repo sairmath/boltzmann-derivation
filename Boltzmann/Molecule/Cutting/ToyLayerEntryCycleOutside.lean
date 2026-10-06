@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # A cyclic actual component cannot be contained in an induced forest
@@ -10,6 +12,8 @@ injection, constructed with its original preimages. No equivalence is inferred
 from cardinality. A component's forest is obtained directly from these maps,
 without inferring individual component properties from a total rank sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

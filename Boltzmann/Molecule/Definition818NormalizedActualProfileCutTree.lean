@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ActualCutKernelScaling
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutKernelScaling
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Each actual cut-tree leaf carries its own printed epsilon factor
@@ -23,6 +25,8 @@ Positive epsilon, finite profiles, empty carriers and signed clocks are
 handled explicitly. No native singular contraction or leafwise limit is
 asserted, and no new tree or hypothetical cutting execution is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

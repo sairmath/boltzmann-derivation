@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalLayerComponentGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+public import Boltzmann.Molecule.Cutting.Prop122Three
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

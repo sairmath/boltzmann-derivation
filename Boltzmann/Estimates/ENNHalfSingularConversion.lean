@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Finite ENNReal half-singular integral conversion
@@ -14,6 +16,8 @@ Source context: the exact half-singular Volterra comparison following (A.10)
 on the completely read locked Appendix A, printed pages 188--189. No actual
 density propagation or ordinary Bol-norm bound is asserted by this conversion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

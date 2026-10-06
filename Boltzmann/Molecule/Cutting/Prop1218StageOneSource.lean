@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
 
 /-!
 # Section 13, Stage 1: the two distinct lower witnesses in the source set
@@ -28,6 +30,8 @@ of arbitrary incidence carriers is claimed here.
 This file transports a supplied source-set smallness bound through a proved
 set equality.  It does not prove that smallness bound or Proposition 12.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

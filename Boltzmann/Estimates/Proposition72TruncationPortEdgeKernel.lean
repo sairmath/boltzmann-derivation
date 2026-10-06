@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72TruncationCrossLayerEdgeRecovery
-import Boltzmann.HardSphere.LayerCutPortEdgeReflectionBasics
-import Boltzmann.HardSphere.LayerCutPortEdgeKernel
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationCrossLayerEdgeRecovery
+public import Boltzmann.HardSphere.LayerCutPortEdgeReflectionBasics
+public import Boltzmann.HardSphere.LayerCutPortEdgeKernel
 
 /-!
 # Complete original port-edge kernel from actual truncation codes
@@ -10,6 +12,8 @@ ports of one original edge force an oriented bond by its true port fibers;
 the actual cross-layer recovery then applies. Reversing the common-code
 primitive maps gives the converse. No whole edge map is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

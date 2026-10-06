@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalFreeGap
-import Boltzmann.Molecule.Section15CausalLineWordLabels
+module
+
+public import Boltzmann.HardSphere.Section15CausalFreeGap
+public import Boltzmann.Molecule.Section15CausalLineWordLabels
 
 /-!
 # Actual causal free intervals in the unchanged original line coordinates
@@ -15,6 +17,8 @@ These are pointwise conclusions for a supplied causal certificate and a
 regular horizon. They do not construct a trajectory, assert an E gate,
 certify exceptional initial data, or specialize an AE theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestAddresses
-import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
+module
+
+public import Boltzmann.Combinatorics.RankedForestAddresses
+public import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
 
 /-!
 # The exact finite path domains of actual ranked-forest addresses
@@ -10,6 +12,8 @@ the forward paths over each root contain every prefix, and the finite
 slot-tree reconstruction has exactly that domain. No closure or tree
 realization is an extra assumption on the actual forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

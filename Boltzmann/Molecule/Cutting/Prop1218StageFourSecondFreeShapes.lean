@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePair
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePair
 
 /-!
 # Original elementary shapes and exact Four status of actual later pieces
@@ -8,6 +10,8 @@ Two singletons and ThirtyThreeA pairs supply its original classification.
 Injectivity of that decoder reflects singleton carriers, giving an exact
 Four equivalence rather than only a one-sided Four implication.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

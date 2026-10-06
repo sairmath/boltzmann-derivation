@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
 
 /-!
 # Exponentially tilted Gaussian first velocity moment
@@ -17,6 +19,8 @@ at b/2. Only b > 0 is required; c is an arbitrary real number. Finiteness
 is proved for the actual nonnegative extended-real integral, before any
 conversion to a real integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

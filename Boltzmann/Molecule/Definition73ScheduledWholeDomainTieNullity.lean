@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ScheduledJointPrefixDomination
-import Boltzmann.Molecule.Definition73DisjointStoppedTieNullity
-import Boltzmann.Molecule.Definition73FiniteScheduledTieCover
-import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledJointPrefixDomination
+public import Boltzmann.Molecule.Definition73DisjointStoppedTieNullity
+public import Boltzmann.Molecule.Definition73FiniteScheduledTieCover
+public import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
 
 /-!
 # Actual regular joint time-tie nullity on the original whole domain
@@ -30,6 +32,8 @@ time-injectivity premise is supplied. Dimension and radius positivity are
 the existing local analytic hypotheses. The result concerns the actual
 REGULAR joint measure intersected with the original whole real domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

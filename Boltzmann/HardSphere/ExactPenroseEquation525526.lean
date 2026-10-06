@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
+module
+
+public import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
 
 /-!
 # Exact reindexing boundaries for equations (5.25) and (5.26)
@@ -23,6 +25,8 @@ Neither bijection is asserted unconditionally.  Equation (5.25) needs the
 paper's uniqueness statement, while equation (5.26) needs a global choice
 of exact retained/discarded restrictions satisfying the displayed split.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

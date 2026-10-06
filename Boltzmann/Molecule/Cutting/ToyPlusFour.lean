@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPlusPotential
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusPotential
 
 /-!
 # Degree-four events and the original components of X
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, Proposition 11.14, proof part 3.
 Each marker is its actual removed atom. The original upper tree prevents
 an empty-candidate four-degree phase after `X` has been removed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

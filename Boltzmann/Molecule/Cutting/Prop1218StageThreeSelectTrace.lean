@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectInitial
 
 /-!
 # Finite current-state SELECT iteration
@@ -20,6 +22,8 @@ budget. The source application still must identify current whole-state
 adjacency with the intended lower-carrier serial-O paths. No raw distance,
 post-cut properness, broken-segment charge or later-stage gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

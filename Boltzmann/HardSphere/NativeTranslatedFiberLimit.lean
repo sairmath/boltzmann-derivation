@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.MeasurableNormalReflection
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+module
+
+public import Boltzmann.HardSphere.MeasurableNormalReflection
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 /-!
 # The zero-translation limit of the actual native perpendicular fibers
@@ -24,6 +26,8 @@ valid from the positive side. No measurable-profile, finite-integral,
 domination, source, equator reciprocity or Jacobian premise is supplied.
 The actual unit reference normal is the only dimension requirement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OrientedActualOriginalAlternativeGain
-import Boltzmann.Molecule.Definition93OrientedActualNestedEndpointSpeed
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualOriginalAlternativeGain
+public import Boltzmann.Molecule.Definition93OrientedActualNestedEndpointSpeed
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # A uniform logarithmic gain for the actual original-test nested source
@@ -32,6 +34,8 @@ an identification of every original mixed-fixed fiber, an ambient ess-sup
 transfer, a physical weak-contact indicator, or complete Proposition 9.3.
 The explicit oriented geometry and original support remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

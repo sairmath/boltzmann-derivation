@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RetainedSpatialSupport
-import Boltzmann.Molecule.Section14OriginalTreeCoordinates
+module
+
+public import Boltzmann.Molecule.Section14RetainedSpatialSupport
+public import Boltzmann.Molecule.Section14OriginalTreeCoordinates
 
 /-!
 # Section 14: original root spatial support from the original whole D
@@ -10,6 +12,8 @@ all original parent constraints. The retained source then transfers the
 input root-bottom localization and velocity cutoff to the transported
 root phase for EVERY supplied root input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15CanonicalExtendedWord
-import Boltzmann.HardSphere.Section15CausalCapGoodAgreement
-import Boltzmann.HardSphere.Section15ComponentCapsTransport
-import Boltzmann.Molecule.PhysicalOpenGapCountableWordChoice
+module
+
+public import Boltzmann.HardSphere.Section15CanonicalExtendedWord
+public import Boltzmann.HardSphere.Section15CausalCapGoodAgreement
+public import Boltzmann.HardSphere.Section15ComponentCapsTransport
+public import Boltzmann.Molecule.PhysicalOpenGapCountableWordChoice
 
 /-!
 # The measurable bad source of literal physical E collision words
@@ -18,6 +20,8 @@ measurability. Canonical E coverage is pointwise for a supplied finite E
 history, including empty words and terminal incoming values. It does not
 specialize any AE rigidity result to an arbitrary initial configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

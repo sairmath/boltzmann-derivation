@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
+module
+
+public import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
 
 /-!
 # Reindex the complete actual full marginal sums by original tail fibers
@@ -9,6 +11,8 @@ supported exactly on that image. Finite original carriers justify the two
 sigma sums. This changes summation coordinates only, without interchanging
 an integral and a series.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Actual bounded child fibers for the layer spanning forest
@@ -11,6 +13,8 @@ decodes to the same literal raw edge. Thus the bounded branching needed
 by the existing plane-tree count is derived on the actual graph, with
 both C and O atoms, without a degree or orientation oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

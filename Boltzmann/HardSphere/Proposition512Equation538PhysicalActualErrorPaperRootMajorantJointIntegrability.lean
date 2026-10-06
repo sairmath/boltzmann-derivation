@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Joint integrability of physical actual-error paper-root majorants
@@ -19,6 +21,8 @@ and measurability or integrability of the complete upper sum does not imply
 measurability of each nonnegative summand.  No signed marginal, cancellation,
 or exchange of an integral with a series is used to manufacture that input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentOrder
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixCutBonds
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentOrder
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixCutBonds
 
 /-!
 # Genuine parent bonds survive between retained endpoint atoms
@@ -10,6 +12,8 @@ the existing induced-form relation forces its named target form to remain
 bond. Actual side incidences then preserve and reflect ParentVia on this
 same edge. No target path or prefix-validity certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

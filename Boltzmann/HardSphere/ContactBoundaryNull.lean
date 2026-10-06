@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The contact boundary of `D_N` is a null set
@@ -16,6 +18,8 @@ union over pairs.  Consequently almost every point of `D_N` is strictly
 separated, and the flow-map half of Proposition 4.5(2) holds almost
 everywhere on the paper's domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

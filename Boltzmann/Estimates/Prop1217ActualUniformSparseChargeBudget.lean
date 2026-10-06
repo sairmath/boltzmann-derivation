@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
-import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
-import Boltzmann.Estimates.Prop1217ActualFreeUnarySingleGainBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
+public import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
+public import Boltzmann.Estimates.Prop1217ActualFreeUnarySingleGainBudget
 
 /-!
 # Sparse initial charges on the SAME certified uniform output
@@ -15,6 +17,8 @@ The original retained unaries use the other half of that one actual
 free-output gain factor. No separate refinement tree, identification of
 old and new bad counts, or successful count budget is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532BoundedRawIncidenceFiniteCode
-import Boltzmann.HardSphere.Remark513Equation532FixedCountNormalizationFinite
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532BoundedRawIncidenceFiniteCode
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountNormalizationFinite
 
 /-!
 # Finite dependent codes above bounded raw incidence
@@ -9,6 +11,8 @@ constructs finite codes for single-layer `LayerData`, `InitialLinkData`, and
 natural-number `LineLabeling` with fixed normalized image.  No C-atom or
 recollision bound is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

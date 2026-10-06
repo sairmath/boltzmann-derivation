@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutputLedger
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutputLedger
 
 /-!
 # The same-Q law at the actual qualified PLUS observable
@@ -38,6 +40,8 @@ start times).
 No (9.51) estimate is used or produced, no F^err assumption is added, and no
 signed statement is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

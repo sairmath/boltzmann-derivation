@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 
 /-!
 # Physical particle labels induced by an actual prescribed reduction
@@ -22,6 +24,8 @@ All particles, including isolated original lines, are retained. No trajectory
 identity, new prescribed reduction, history oracle, zero-band convention,
 measurability or almost-everywhere claim is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

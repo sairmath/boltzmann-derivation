@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14CyclicClusterRecordedGood
-import Boltzmann.Molecule.Section14CurrentFreeContact
-import Boltzmann.Molecule.Section14GoodCountRestriction
-import Boltzmann.Molecule.Section14RootSegmentAnchors
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14CyclicClusterRecordedGood
+public import Boltzmann.Molecule.Section14CurrentFreeContact
+public import Boltzmann.Molecule.Section14GoodCountRestriction
+public import Boltzmann.Molecule.Section14RootSegmentAnchors
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 
 /-!
 # Cyclic cluster goodness on the actual original copied support
@@ -12,6 +14,8 @@ under root copying and the literal current fixed-then-free reader. Contact
 on that support is proved from the original equations; restriction keeps
 the same counted execution, tally, reference edges and good count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

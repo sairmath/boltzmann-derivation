@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
-import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
+public import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Actual first regular sources after attaching the literal initial forest
@@ -18,6 +20,8 @@ and its support. The final representative change uses the existing actual
 choice/forest transport. This regular consumer keeps precisely the original
 root-descent condition; it makes no restriction or claim about error marks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

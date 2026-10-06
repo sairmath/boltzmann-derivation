@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
-import Boltzmann.Molecule.Definition73AssembledCollision
+module
+
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+public import Boltzmann.Molecule.Definition73AssembledCollision
 
 /-!
 # Genuine admissibility of the assembled regular C-trajectory
@@ -22,6 +24,8 @@ of the paper's partial-order domain. No same-component tie-nullity,
 maximal-piece or topological-reduction equivalence, prescribed governing
 rule, physical-indicator equality, or Proposition 7.5 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
-import Boltzmann.HardSphere.ProfilePostCollisionExtension
-import Boltzmann.HardSphere.SeparatedProfileFirstTime
+module
+
+public import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
+public import Boltzmann.HardSphere.ProfilePostCollisionExtension
+public import Boltzmann.HardSphere.SeparatedProfileFirstTime
 
 /-!
 # Exact closed fragments of the actual profile collision sequence
@@ -24,6 +26,8 @@ already proved collision partition. This construction does not extend
 the selected table to a two-sided incoming germ at its first time,
 or assume/prove any BFK bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

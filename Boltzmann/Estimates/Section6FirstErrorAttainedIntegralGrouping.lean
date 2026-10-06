@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualErrorAtomLowerBound
-import Boltzmann.HardSphere.Section5ActualFirstErrorWholeBound
+module
+
+public import Boltzmann.Estimates.Section6ActualErrorAtomLowerBound
+public import Boltzmann.HardSphere.Section5ActualFirstErrorWholeBound
 
 /-!
 # Count only the attained full sources of the actual first error
@@ -14,6 +16,8 @@ No physical input, initial forest, target integral, or exceptional threshold
 is changed. In particular, this finite grouping supplies neither a whole-Q
 rate nor a Proposition 6.2 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

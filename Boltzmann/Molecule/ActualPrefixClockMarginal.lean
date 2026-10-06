@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPrefixJointDensity
-import Boltzmann.Molecule.ActualPrefixFreshness
+module
+
+public import Boltzmann.Molecule.ActualPrefixJointDensity
+public import Boltzmann.Molecule.ActualPrefixFreshness
 
 /-!
 # The actual next original clock outside the retained spectator source
@@ -15,6 +17,8 @@ source shape consumed by C2079. This is only the original clock/source
 assembly: no new angular variable, contact limit or finite induction is
 claimed. Ignored source-only draft; ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Exact initial-link identities and line pairs in a temporal layer
@@ -20,6 +22,8 @@ removed. Injectivity follows from the original actual endpoint map and
 the original bottom-end/line equivalence, not a chosen forest or labels.
 No target layer data, endpoint data, or target molecule is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

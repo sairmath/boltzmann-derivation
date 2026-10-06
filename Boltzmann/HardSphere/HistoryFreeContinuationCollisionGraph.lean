@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
-import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
+public import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
 
 /-!
 # Exact physical collision graph of the literal incoming free continuation
@@ -20,6 +22,8 @@ continuation. No original closed-event graph or original gate is thereby
 identified with a strict graph. No reduction existence, oracle soundness,
 governing compatibility, new event choice or AE assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

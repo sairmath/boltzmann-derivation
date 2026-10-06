@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Prop1217ComponentRestrictionRegular
-import Boltzmann.Molecule.Prop1217ComponentRestrictionSingletonPieceForms
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+module
+
+public import Boltzmann.Molecule.Prop1217ComponentRestrictionRegular
+public import Boltzmann.Molecule.Prop1217ComponentRestrictionSingletonPieceForms
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 
 /-!
 # Seven edges in the actual complete component of a native whole {33A} pair
@@ -23,6 +25,8 @@ successful cutting run is supplied. All other original components,
 including empty spectators, remain in the source. This is a structural
 component result; it constructs no new source integral or gain estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

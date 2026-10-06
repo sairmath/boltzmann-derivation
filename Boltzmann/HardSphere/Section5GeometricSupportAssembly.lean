@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricSpliceInitialReadback
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSpliceInitialReadback
 
 /-!
 # Original global reductions from actual ordered source-piece supports
@@ -8,6 +10,8 @@ source-piece geometric prefix trajectories assemble into a genuine reduction of
 the original global molecule. The construction recovers the original
 initial state and labels, retaining every original C/O atom clock.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

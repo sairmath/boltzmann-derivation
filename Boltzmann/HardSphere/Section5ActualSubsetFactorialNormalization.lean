@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
+module
+
+public import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetNormalization
 
 /-!
 # Original subset factorials for the complete actual marginal terms
@@ -9,6 +11,8 @@ Use the existing binomial count and inverse-factorial identity to obtain
 the original coefficients, retaining the nonroot factorial normalization
 and the complete placement numerator.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

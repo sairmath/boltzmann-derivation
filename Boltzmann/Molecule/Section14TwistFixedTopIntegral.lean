@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TwistJointMeasure
-import Boltzmann.Molecule.Section14TwistFreeEnds
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+module
+
+public import Boltzmann.Molecule.Section14TwistJointMeasure
+public import Boltzmann.Molecule.Section14TwistFreeEnds
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 
 /-!
 # Proposition 14.2: actual fixed-top regular integrals agree almost everywhere
@@ -18,6 +20,8 @@ times, so it may include the complete strict time domain. The exceptional
 set can depend on this test. No new conditional law, physical-flow identity,
 every-root assertion or quotient class cancellation is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalRawTransferIntegral
-import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
+module
+
+public import Boltzmann.HardSphere.Section15CausalRawTransferIntegral
+public import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
 
 /-!
 # Density algebra on the actual causal physical output fibers
@@ -17,6 +19,8 @@ integral laws, not an assumed error bound or molecule enumeration. AE
 certificate selection and finite histories remain explicit dynamical
 inputs; no certificate is asserted at an exceptional initial state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

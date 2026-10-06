@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualDistinctLayerIncomingSourceGain
-import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerIncomingSourceGain
+public import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
 
 /-!
 # Distinct original layers for the legal O second output
@@ -21,6 +23,8 @@ first-output assertion is introduced. Original physical clock realization,
 native mixed-fixed cut9.26, physical indicators, essential/Delta and full
 Proposition9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

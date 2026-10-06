@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPointwise
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPointwise
 
 /-!
 # A scheduled modified certificate constructed from finite physical data
@@ -12,6 +14,8 @@ This realizes explicit examples. It neither certifies the truncated rule
 nor asserts total existence on singular initial states. Euclidean dimension
 at least two and positive physical diameter remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

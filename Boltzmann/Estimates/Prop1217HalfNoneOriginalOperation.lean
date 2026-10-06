@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NoneOriginalCombinatorialCore
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
+module
+
+public import Boltzmann.Estimates.Prop1217NoneOriginalCombinatorialCore
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
 
 /-!
 # Original O-prefix followed by the same actual none-branch cutting
@@ -10,6 +12,8 @@ the very same complete tally. Retain original phase/clock/link readers,
 actual cut history and original full-rho gain for every OWN candidate.
 The native good relation stays explicit; original initial links are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

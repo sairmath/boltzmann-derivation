@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentSpec
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentNoTwo
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentSpec
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentNoTwo
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateActual
 
 /-!
 # Section 15: actual preprocessing followed by literal componentwise selection
@@ -18,6 +20,8 @@ all componentwise DOWN outputs and atomless remainders. This module does
 not assert elementary/good/bad counts, complete MAINTR terminal sweeps,
 the remaining proper-state aggregation, or Proposition 15.1/15.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

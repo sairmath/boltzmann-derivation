@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15WeakSplitting
-import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
-import Boltzmann.Molecule.Section15ActivationEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakSplitting
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
+public import Boltzmann.Molecule.Section15ActivationEndpoints
 
 /-!
 # Section 15: actual weak cells imply goodness outside Y1
@@ -14,6 +16,8 @@ The final theorem applies to every actual state-relative 33B piece inside
 the unmarked base. Proving that a particular MAINTR output has that location
 is a separate structural obligation, not part of this goodness predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

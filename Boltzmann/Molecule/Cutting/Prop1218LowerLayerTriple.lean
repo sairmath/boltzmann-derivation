@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerCut
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerCut
 
 /-!
 # Priority-aware distance-two repair with the upper carrier retained
@@ -10,6 +12,8 @@ old endpoint, and pair priority handles neighbours of the changed endpoint.
 The same connected-cut induction therefore preserves the geometric
 single-loss invariant after removing exactly this triple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Actual first-serial velocity proximity controls the incoming flux
@@ -27,6 +29,8 @@ This is the regular-source C-only {1,3} branch, not its invalid O-atom
 analogue, all velocity pairs, perpendicular/tube geometry, ambient-AE
 transport, unrestricted Delta or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
-import Boltzmann.Estimates.PageSixtyTwoTerminalRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+public import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 
 /-!
 # Legacy-to-common terminal-rate bridge
@@ -40,6 +42,8 @@ or Theorem 1 conclusion.  Its three lexical imports are the direct owners of
 the common quantities, the legacy quantities, and the supplied legacy-context
 projection used below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

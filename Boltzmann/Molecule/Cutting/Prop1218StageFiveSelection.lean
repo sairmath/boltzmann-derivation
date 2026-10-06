@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
 
 /-!
 # The first actual two-mark region for Stage 5's 3COMPUP
@@ -9,6 +11,8 @@ atom has at most one live bottom port under the C-top condition, including
 O-atoms by their regular serial geometry. The resulting connected region
 contains exactly two marks and is closed under current surviving children.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Executions of UP as operation sequences
@@ -21,6 +23,8 @@ the existing shape predicates `PieceIs*` read, so the counts of `{2}`, `{3}`,
 `{4}` and `{33}` pieces of an execution are the counts of the corresponding
 elementary components of the operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

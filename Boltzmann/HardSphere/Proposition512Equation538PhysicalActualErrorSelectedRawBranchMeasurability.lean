@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurabilityProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurabilityProvenance
 
 /-!
 # Measurability of the selected raw equation-(5.25) branch
@@ -26,6 +28,8 @@ This module constructs none of the remaining geometric measurability data.
 It does not infer full measurability from summability, integrability,
 almost-everywhere strong measurability, or a Definition-1.6(7) estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

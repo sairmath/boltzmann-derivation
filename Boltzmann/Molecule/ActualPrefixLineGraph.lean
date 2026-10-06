@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # The actual all-line prefix has the literal selected line graph
@@ -11,6 +13,8 @@ including the lines represented by synthetic empty edges. Its atom edges
 are exactly the original selected atoms, read through the existing inverse
 finite naming. No component, cycle or rank conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

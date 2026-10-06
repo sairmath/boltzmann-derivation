@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Proposition1210
-import Boltzmann.Molecule.Cutting.Proposition1211
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210
+public import Boltzmann.Molecule.Cutting.Proposition1211
 
 /-!
 # P12.10 actual-run accounting at the P12.11 interface
@@ -8,6 +10,8 @@ This module records only consequences of the existing, legal UP run.  In
 particular, the output counts below are defined from *all* steps of that run.
 No claim that a run on the marked proper subset `Y` exists is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

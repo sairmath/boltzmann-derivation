@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentPaperProductAE
-import Boltzmann.HardSphere.Definition529PaperTimeSupportPartition
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperProductAE
+public import Boltzmann.HardSphere.Definition529PaperTimeSupportPartition
 
 /-!
 # Total actual-component PAPER multiplier factorization almost everywhere
@@ -20,6 +22,8 @@ Certified/full-trajectory order remains separate, as does independent
 configuration locality and the physical operator formula (5.59). This
 result concerns the PAPER-side multiplier only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

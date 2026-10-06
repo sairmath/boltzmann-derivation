@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
-import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
+module
+
+public import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
+public import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
 
 /-!
 # Actual pair-swap interaction without a rule-equivariance premise
@@ -19,6 +21,8 @@ The public identity-subset rule lemma is reused directly. These statements
 concern reversal of actual molecule and edge slots only, not identification
 with any separately indexed joined pair or certified overlap order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationOccurrenceRecovery
-import Boltzmann.Molecule.LayerCutAtomPortRecovery
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationOccurrenceRecovery
+public import Boltzmann.Molecule.LayerCutAtomPortRecovery
 
 /-!
 # Recover original truncation atoms and ports from the actual complete code
@@ -9,6 +11,8 @@ The already proved physical-layer atom and port sums then recover every
 original atom and port, preserving kinds, layers, sides and port incidence.
 No top regularity, global primitive map or whole isomorphism is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateSourceState
-import Boltzmann.Molecule.SingleLayerPrescribedAssembly
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceState
+public import Boltzmann.Molecule.SingleLayerPrescribedAssembly
 
 /-!
 # Actual prescribed geometry on the unfinished final source layer
@@ -14,6 +16,8 @@ incidence, particle owners and event clocks. Its endpoint is query minus
 the layer start, including a first layer whose time has not reached tau.
 No local time-domain, target regularity or desired history is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

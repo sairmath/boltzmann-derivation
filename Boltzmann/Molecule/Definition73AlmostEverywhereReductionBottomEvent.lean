@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73BottomWholeDomainTimeInjectivity
-import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
-import Boltzmann.Molecule.Definition73ActualReductionBottomEvent
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+module
+
+public import Boltzmann.Molecule.Definition73BottomWholeDomainTimeInjectivity
+public import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
+public import Boltzmann.Molecule.Definition73ActualReductionBottomEvent
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
 
 /-!
 # Almost-everywhere actual reduction existence without tie or grazing restrictions
@@ -35,6 +37,8 @@ trajectory indicator in (3.8). No governing-flow identity, printed-minus
 input-weight bridge, unrestricted physical Delta, or Proposition 7.5
 conclusion is asserted by these results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

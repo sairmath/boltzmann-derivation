@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
+module
+
+public import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
 
 /-!
 # Actual strict C-contact sends outer-null input sets to outer-null output sets
@@ -21,6 +23,8 @@ This is a genuine one-contact forward-null theorem. It does not construct
 a finite collision-word decomposition of a selected prescribed flow, prove
 that flow's integral law, or cover unrecorded collision accumulation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

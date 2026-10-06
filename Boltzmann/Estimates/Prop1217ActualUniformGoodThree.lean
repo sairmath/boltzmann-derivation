@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualWitnessPorts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWitnessPorts
 
 /-!
 # A uniform actual three-witness satisfies Definition 9.4
@@ -8,6 +10,8 @@ The time and prior-port cases obtain their earlier live component from
 the actual tally.  The supplied context must read the original epsilon
 and original links; no field of D is replaced to obtain that agreement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

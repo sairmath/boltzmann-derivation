@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
-import Boltzmann.Estimates.Section92OriginalBottomDensityAE
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
+public import Boltzmann.Estimates.Section92OriginalBottomDensityAE
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # The same Covered factors in the original PLUS source
@@ -15,6 +17,8 @@ through the real PLUS free-transport shift, before any cut or fixed fiber.
 Original support masks and every other original multiplier may stay inside
 this same source integral. This does not select a new solution or kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

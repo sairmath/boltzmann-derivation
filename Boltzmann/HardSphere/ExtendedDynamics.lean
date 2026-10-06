@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Extended hard-sphere dynamics
@@ -17,6 +19,8 @@ realizations remain explicit data here, and the unproved almost-everywhere and
 separation conclusions are exposed as named propositions rather than assumed
 facts.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

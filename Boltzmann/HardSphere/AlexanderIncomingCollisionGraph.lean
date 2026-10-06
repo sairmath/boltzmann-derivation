@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderClusterGraphTransport
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
-import Boltzmann.HardSphere.AlexanderBackwardWordExistence
+module
+
+public import Boltzmann.HardSphere.AlexanderClusterGraphTransport
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+public import Boltzmann.HardSphere.AlexanderBackwardWordExistence
 
 /-!
 # The actual incoming collision graph
@@ -15,6 +17,8 @@ event equivalence. Neither cardinality nor the cluster bounds identify edges.
 Finiteness is an explicit parameter of the generic finite graph; the concrete
 truncated-certificate application derives it from the physical collision law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

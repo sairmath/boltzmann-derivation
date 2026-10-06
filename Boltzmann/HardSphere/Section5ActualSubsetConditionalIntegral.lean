@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
 
 /-!
 # Actual subset mass preservation at fixed frozen coordinates
@@ -8,6 +10,8 @@ Its literal fibers reduce to the native selected-particle T fibers at each
 fixed complement. Original joint input L1 gives AE integrable sections, and
 the accepted actual Chapter 4 law removes T in each such selected integral.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

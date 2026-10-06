@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
-import Boltzmann.Estimates.OriginalTwoTopStrongCloseJointBound
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
+module
+
+public import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
+public import Boltzmann.Estimates.OriginalTwoTopStrongCloseJointBound
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
 
 /-!
 # The original whole-{44} two-top strong-close joint bound
@@ -29,6 +31,8 @@ the original JOINT estimate in this two-top orientation, not a physical
 Delta identification or the completed {44} estimate in every orientation.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

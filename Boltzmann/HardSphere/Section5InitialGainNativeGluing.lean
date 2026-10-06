@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # Initial gains in the actual equation-(5.88) gluing
@@ -9,6 +11,8 @@ Transport the selected gain ends along that map. The existing endpoint formula
 reflects link incidence, so the image gains remain unlinked. Their exact labels,
 cardinality and one initial weight are preserved throughout the full gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

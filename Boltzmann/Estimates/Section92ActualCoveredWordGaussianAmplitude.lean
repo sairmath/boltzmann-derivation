@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
 
 /-!
 # The weighted Covered source on the same actual word graph
@@ -15,6 +17,8 @@ The coefficient retains the original lineCount. This is the weighted-Q
 amplitude for the actual primitive and whole-J integral consumer, not a
 line-count payment, a whole word rate, or a new source measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

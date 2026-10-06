@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
-import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
+public import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
 
 /-!
 # Nonempty connected free pieces of original layer components
@@ -11,6 +13,8 @@ transported by the native layer-cut atom naming map, restricted using
 actual adjacency closure, then transported through the existing free-piece
 bond graph isomorphism. No cardinality or forest argument is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

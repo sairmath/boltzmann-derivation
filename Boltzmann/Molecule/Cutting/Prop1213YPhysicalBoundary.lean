@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1213YComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YComponents
 
 /-!
 # Actual Y lies below the selected physical upper layer
@@ -10,6 +12,8 @@ physical layer, its first crossing bond would have to belong to the same
 selected line, contradicting its avoidance. Hence every Y-to-upper bond
 crosses the original physical boundary and belongs to its crossing set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

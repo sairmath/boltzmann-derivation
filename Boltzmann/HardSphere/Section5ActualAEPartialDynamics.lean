@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CausalAEComponentComparison
+module
+
+public import Boltzmann.HardSphere.Section5CausalAEComponentComparison
 
 /-!
 # Actual partial dynamics and the literal Definition 5.3 molecule event
@@ -14,6 +16,8 @@ condition on the selected trajectory, not an assertion that every truncated
 trajectory satisfies that condition. No initial-configuration partition,
 interaction multiplier, or total certified realization is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualFamilyBound
-import Boltzmann.Estimates.Section6ActualTruncationTopClassCount
-import Boltzmann.Estimates.Section6ActualResidualOrbitEpsilonPayment
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualFamilyBound
+public import Boltzmann.Estimates.Section6ActualTruncationTopClassCount
+public import Boltzmann.Estimates.Section6ActualResidualOrbitEpsilonPayment
 
 /-!
 # The actual previous-residual orbit coefficient
@@ -10,6 +12,8 @@ The top clause bounds each molecule's non-root particle count by
 coefficient into a finite class count and its worst epsilon weight.  The
 class count is then paid for by the quantitative normalized top code.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

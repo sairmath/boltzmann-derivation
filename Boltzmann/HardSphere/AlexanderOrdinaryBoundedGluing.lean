@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderCollisionQuotientClosedMap
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientClosedMap
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
 
 /-!
 # A genuine bounded reflection chain and a closed ordinary projection
@@ -21,6 +23,8 @@ actual one-step closure. The independent closed-contact reflection kernel
 then proves the actual quotient projection is closed. No separation,
 closed-map, bounded-chain or normal-form certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

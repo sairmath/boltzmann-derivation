@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
-import Boltzmann.Molecule.Definition73FixedBottomFluxRatio
-import Mathlib.Topology.Algebra.Support
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+public import Boltzmann.Molecule.Definition73FixedBottomFluxRatio
+public import Mathlib.Topology.Algebra.Support
 
 /-!
 # Actual compact tests in literal residual coordinates
@@ -29,6 +31,8 @@ analytic prerequisite, not a removal of the strict-support cutoff, a singular
 nullity argument, an approximate-identity limit, or the full paper Delta
 identity. No measure or flux normalization is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

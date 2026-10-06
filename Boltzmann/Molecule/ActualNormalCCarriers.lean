@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.ActualCutCreatedSimplePair
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.ActualCutCreatedSimplePair
 
 /-!
 # Actual pendant-C carriers of a co-singleton normal-three cut
@@ -19,6 +21,8 @@ an omitted O atom, contradicting the actual C kind. No pendant geometry,
 source equality, owner alignment or absence of original empty components
 is assumed. This is finite geometry only, not the C source insertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

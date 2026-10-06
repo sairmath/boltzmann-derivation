@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93DistinctLayerShortTime
+module
+
+public import Boltzmann.Molecule.Definition93DistinctLayerShortTime
 
 /-!
 # Reflected local windows from the unchanged original real-time domain
@@ -19,6 +21,8 @@ Original layer zero and real subtraction in its lower endpoint are
 retained. No negated tuple is asserted to belong to D, no original causal
 order is changed, and no source, AE, contact or full gain is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

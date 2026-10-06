@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 
 /-!
 # Literal transport of an original selected bond family
@@ -8,6 +10,8 @@ to the same actual free output. Both original ports and both original
 endpoints are read exactly. The original bottom-port edge reader proves
 the lifted family injective, without needing convexity of the selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ActualChoiceTwoTree
-import Boltzmann.Molecule.Section14ClusterGoodTree
-import Boltzmann.Molecule.Section14NativeContactCases
+module
+
+public import Boltzmann.Estimates.Section14ActualChoiceTwoTree
+public import Boltzmann.Molecule.Section14ClusterGoodTree
+public import Boltzmann.Molecule.Section14NativeContactCases
 
 /-!
 # Actual Choice 2 integrals retain all cyclic-cluster gains
@@ -14,6 +16,8 @@ component list. Their native integrals sum exactly at every fixed root.
 This connects the combinatorial certificates to the analytical subcases
 needed for (14.28), without assuming singular cut-kernel composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

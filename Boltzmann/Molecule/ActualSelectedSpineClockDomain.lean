@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSelectedParameterCoordinates
-import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+module
+
+public import Boltzmann.Molecule.ActualSelectedParameterCoordinates
+public import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
 
 /-!
 # The actual selected graph and literal input retain the projected clocks
@@ -19,6 +21,8 @@ almost-everywhere statement is transferred to an angular trace. This is
 pointwise support for the next actual T/Y consumer, not a domain-volume
 bound, a simultaneous velocity image, or general cut-tree coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

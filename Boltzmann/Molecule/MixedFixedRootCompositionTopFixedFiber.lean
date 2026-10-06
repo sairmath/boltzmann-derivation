@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
 
 /-!
 # The childless fixed cut at every top configuration
@@ -22,6 +24,8 @@ fixed backward law at the copied boundary, with the complete original state
 recovered (`topFiber`). Every fixed tuple is used; no almost-everywhere
 statement is restricted to a fiber, and no Liouville step is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

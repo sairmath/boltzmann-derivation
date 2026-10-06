@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementResidualImage
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.ActualComplementResidualImage
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # The actual complementary residual as a strict measurable embedding
@@ -21,6 +23,8 @@ No volume transport, ambient AE restriction, source law or contact premise
 is supplied or asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

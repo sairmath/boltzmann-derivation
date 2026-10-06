@@ -1,7 +1,9 @@
-import Mathlib.Data.NNReal.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-import Mathlib.MeasureTheory.Function.Floor
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Mathlib.Data.NNReal.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+public import Mathlib.MeasureTheory.Function.Floor
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Joint measurable reconstruction from exact integer-horizon histories
@@ -14,6 +16,8 @@ outside that same initial null set. No collision-word selection is used.
 The dynamical application discharges the truncation identity from actual
 sorted histories; the generic lemma adds no external dynamics assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

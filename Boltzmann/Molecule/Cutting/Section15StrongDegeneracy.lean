@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # The literal strong-pair test and good forty-four predicate
@@ -16,6 +18,8 @@ The first-cut theorem will derive that shape separately from fullness.
 These are atomic-shape and actual-reader predicates. Original empty ends
 retained by the complete free cut are not erased or declared good by them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualLayerForestShape
-import Boltzmann.Combinatorics.RankedForestPlaneDecoding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualLayerForestShape
+public import Boltzmann.Combinatorics.RankedForestPlaneDecoding
 
 /-!
 # The actual counted forest shape reconstructs its original graph
@@ -14,6 +16,8 @@ This decodes the selected forest, not the complete decorated molecule.
 Original atom/port/end decorations, extra bonds, lines, layers and root
 labels must still be assembled before counting molecule classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

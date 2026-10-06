@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12ErrorFinaleExport
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97C12ErrorFinaleExport
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: the large-root UP word
@@ -18,6 +20,8 @@ Twins, in the namespace `Proposition97Qualified.NoOBorn`, of
 with the same proofs and the trace conjunct
 `∀ β, (output.word.trace β).SplicesNoEmptyEnd` added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

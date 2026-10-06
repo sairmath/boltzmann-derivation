@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutNativeCopyFactor
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+module
+
+public import Boltzmann.Molecule.ActualCutNativeCopyFactor
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
 
 /-!
 # Actual original vector source with native fixed-boundary copy factors
@@ -16,6 +18,8 @@ integrates nor changes contact/radial factors or the original epsilon power.
 Those factors can remain inside the same measurable test, but their native
 kernel and common-limit identification is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

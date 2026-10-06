@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
-import Boltzmann.Molecule.Cutting.ToyPolygonGroupTimes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
+public import Boltzmann.Molecule.Cutting.ToyPolygonGroupTimes
 
 /-!
 # Original coordinates and pair times in their explicit polygon group
@@ -11,6 +13,8 @@ crossing time is consequently exactly that group time. The velocity-sum
 coefficient is expressed in the same principal group angle, with its sign
 retained. No sorting-rank or perturbation-preservation conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

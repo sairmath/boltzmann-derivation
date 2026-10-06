@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Parent-time order on the original literal input support
@@ -17,6 +19,8 @@ No scheduled/artificial reader, physical realization, new Q definition,
 or equality between the separately defined plus/minus inputs is used.
 This does not establish the exact-root equation (3.20) consumer bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

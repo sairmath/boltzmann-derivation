@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # The normalized original one-fixed-bottom angular formula
@@ -21,6 +23,8 @@ every parameter value. The exact four-edge shape excludes extra empty-edge
 spectators. This is an identity for the existing regular retained source,
 not unrestricted Delta, native cut composition or Proposition 6.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Main.TimeJointSpatialRepresentative
-import Boltzmann.Estimates.DuhamelAECongruence
+module
+
+public import Boltzmann.Main.TimeJointSpatialRepresentative
+public import Boltzmann.Estimates.DuhamelAECongruence
 
 /-!
 # An actual-source time-joint representative with AE Duhamel dynamics
@@ -26,6 +28,8 @@ slices are not upgraded to pointwise identities. This is not a classical
 solution equivalence, an assertion about original exceptional values,
 or an ordinary Bol-norm propagation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

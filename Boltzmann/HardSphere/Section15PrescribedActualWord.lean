@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
-import Boltzmann.HardSphere.Section15CausalCollisionCaps
-import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
+module
+
+public import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
+public import Boltzmann.HardSphere.Section15CausalCollisionCaps
+public import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
 
 /-!
 # A genuine prescribed certificate has a successful original finite replay
@@ -18,6 +20,8 @@ certificate; the constructed finite selector already supplies it. Neither
 an associated reduction nor the geometric Definition-3.17 oracle is
 assumed or concluded by this finite-history computation.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

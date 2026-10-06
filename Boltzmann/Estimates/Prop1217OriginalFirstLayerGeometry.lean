@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
 
 /-!
 # The genuine first-physical-layer branch retains all lower thin fibers
@@ -9,6 +11,8 @@ and their T(p), and consequently the literal Y, are empty. The entire
 physical M1 is not declared empty: the lower region is exactly the union
 of its earlier original thin fibers, including index zero when present.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBondCensus
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBondCensus
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # A region potential on the actual whole-state execution
@@ -17,6 +19,8 @@ telescopes the single-cut inequality along the literal steps of an
 original partial Run. Its degree-three branch hypothesis is intended to be
 produced from the source's negative pair tests by the quantitative caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

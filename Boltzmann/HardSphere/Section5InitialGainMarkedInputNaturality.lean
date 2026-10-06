@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainForestWeightRelabeling
-import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainForestWeightRelabeling
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
 
 /-!
 # The corrected initial input on the actual selected first source
@@ -10,6 +12,8 @@ The first-source injection supplies precisely these data. A fixed original
 edge boundary convention then transports the tensor, every link factor,
 and the single isolated-vertex gain through the existing (5.42) input map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

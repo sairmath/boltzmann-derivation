@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Exact ordinary integral transport for the printed residual test
@@ -28,6 +30,8 @@ empty atom carrier and empty strict stratum is retained. This does not take
 a mollifier limit, remove the support cutoff, identify physical indicators
 or complete the unrestricted associated Delta of Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

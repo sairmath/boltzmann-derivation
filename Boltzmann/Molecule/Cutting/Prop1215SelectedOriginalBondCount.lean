@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBond
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBond
 
 /-!
 # Distinct original S3 lines give distinct original candidate bonds
@@ -9,6 +11,8 @@ image has exactly the original S3 cardinality and therefore the original
 printed 0.8 rhoThird lower count. The count concerns source candidates;
 post-cleanup UD membership is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

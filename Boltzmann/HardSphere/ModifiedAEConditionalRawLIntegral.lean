@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
-import Boltzmann.Molecule.RawFiberPartitionLIntegral
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
+public import Boltzmann.Molecule.RawFiberPartitionLIntegral
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Nonnegative actual raw-transfer integration using the existing partition
@@ -10,6 +12,8 @@ law to the nonnegative fiber theorem. Only finite selected histories and
 actual map AE measurability are required. No finite weight, integrability,
 countable-fiber assumption or new Liouville argument is introduced.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,14 +1,16 @@
-import Boltzmann.Estimates.Prop97ActualProfileOwnerChoice13Gain
-import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCost
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCostSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualProfileOwnerChoice13Gain
+public import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCost
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCostSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # Full-J gain on the literal actual Word leaf
@@ -18,6 +20,8 @@ entire native profile family. Original source forests/caps and actual
 completion feed the existing full-family executor. All target full,
 noTwo, segment-constant and epsilon readers are produced internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

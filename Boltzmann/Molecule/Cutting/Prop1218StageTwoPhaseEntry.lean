@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
 
 /-!
 # Entering a later fixed-focus phase in the original region
@@ -14,6 +16,8 @@ same phase invariant as before, using the current no-reverse and lower
 no-bottom conditions. No new two-mark region or canonicality is assumed.
 The focus is fixed in the displayed current state before this first cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

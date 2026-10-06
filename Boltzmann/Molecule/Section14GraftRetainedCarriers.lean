@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftChildSlots
-import Boltzmann.Molecule.Section14GraftSourceCoverage
+module
+
+public import Boltzmann.Molecule.Section14GraftChildSlots
+public import Boltzmann.Molecule.Section14GraftSourceCoverage
 
 /-! # Proposition 14.4: the cut branch carriers are exactly the original source carriers -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

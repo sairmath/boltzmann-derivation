@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Printed normalization across the actual complete-component partition
@@ -12,6 +14,8 @@ integer exponents and product of real factors. The components are not
 replaced by atom subsets or assumed to contain atoms. This is the scalar
 part of the final-component refinement, not a singular kernel identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

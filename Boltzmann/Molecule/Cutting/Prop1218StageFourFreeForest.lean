@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # Forests and UD structure on the actual Stage 4 free complement
@@ -11,6 +13,8 @@ of those edges, then use the existing exact-edge forest reflection theorem.
 Together with the native partition, direction and degree laws this proves
 the complete UD predicate on the genuinely new free-output carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

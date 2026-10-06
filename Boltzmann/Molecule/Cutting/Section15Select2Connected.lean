@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15Select2Complete
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2Complete
 
 /-!
 # SELECT2 keeps connected, disjoint sets on the actual atom carrier
@@ -9,6 +11,8 @@ for the initial components and preserved along the actual original-bond
 paths of every legal step. No simple-graph connectivity statement is used
 to infer a multigraph cycle-rank equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
-import Boltzmann.HardSphere.Equation588CandidateMixedEndpointForms
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
+public import Boltzmann.HardSphere.Equation588CandidateMixedEndpointForms
 
 /-!
 # Equation (5.88): ordered raw traversal fold endpoints
@@ -22,6 +24,8 @@ This module does not prove global owned-edge coverage, edge or atom nodup for
 the full fold, `FormsOrientedLinePath`, `LinePathWellFormed`, layer or
 molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

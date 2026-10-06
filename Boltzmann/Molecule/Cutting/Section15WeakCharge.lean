@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WeakMarksExact
-import Boltzmann.Molecule.Cutting.ToyComponentMerge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakMarksExact
+public import Boltzmann.Molecule.Cutting.ToyComponentMerge
 
 /-!
 # Section 15: charging weak marks to later original atoms
@@ -12,6 +14,8 @@ neighbors. No physical goodness or final numerical output bound is assumed.
 Equal ranks are retained explicitly: ruling them out for a singleton output
 belongs to the actual disjoint-cut chronology bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

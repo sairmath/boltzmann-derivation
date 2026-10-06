@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RadialTimeRadiusInversion
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition73RadialTimeRadiusInversion
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Definition 7.3: radius inversion with the actual incoming spatial parameter
@@ -16,6 +18,8 @@ surface coefficient in this identity and no second ordinary time measure
 inside the singular time fiber. This is an aggregate identity in radius,
 not a fixed-radius disintegration or the global associated Delta product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

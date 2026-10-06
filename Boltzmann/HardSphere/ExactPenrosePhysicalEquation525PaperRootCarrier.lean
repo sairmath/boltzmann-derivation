@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
 
 /-!
 # Paper-root physical carrier for equation (5.25)
@@ -13,6 +15,8 @@ whose intrinsic base-root set is not `[s]`.  It therefore diagnoses the
 missing carrier field only; it is not a counterexample to the paper-facing
 statement on the subtype defined here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

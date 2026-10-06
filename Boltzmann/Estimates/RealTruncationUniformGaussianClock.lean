@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.RealTruncationGaussianClock
-import Boltzmann.Estimates.Section10RealScaleTruncationSize
-import Boltzmann.Estimates.ActualCrossingLogThreshold
-import Boltzmann.Estimates.ActualRhoLogAbsorption
+module
+
+public import Boltzmann.Estimates.RealTruncationGaussianClock
+public import Boltzmann.Estimates.Section10RealScaleTruncationSize
+public import Boltzmann.Estimates.ActualCrossingLogThreshold
+public import Boltzmann.Estimates.ActualRhoLogAbsorption
 
 /-!
 # Uniform original real truncation Gaussian and clock estimates
@@ -19,6 +21,8 @@ B/D clause, regular-F membership, supplied size/count estimate, changed
 rho or analytic conclusion is assumed. This is a Gaussian/clock supplier,
 not the full geometric associated-integral estimate or Proposition 6.3.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
-import Boltzmann.Estimates.Prop1217InitialGainActualNearFarTally
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
+public import Boltzmann.Estimates.Prop1217InitialGainActualNearFarTally
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
 
 /-!
 # The unchanged actual Four budget for corrected initial source data
@@ -11,6 +13,8 @@ Clause B and auxiliary forests. The natural core keeps the same prefix,
 thin fibers, selector, Reduction 1 and numerical parameters. The existing
 corrected ExactF entry projects these facts into that one proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

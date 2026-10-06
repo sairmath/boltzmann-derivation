@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingForestCarrier
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingForestCarrier
 
 /-!
 # The actual molecule remainder links as an endpoint forest
@@ -47,6 +49,8 @@ zero-time conclusion, or epsilon threshold is proved.  The final
 almost-everywhere statement retains the exact-contact boundary issue of the
 weighted initial-link factor.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

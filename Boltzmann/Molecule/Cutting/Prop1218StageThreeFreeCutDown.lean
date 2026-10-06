@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
-import Boltzmann.Molecule.Cutting.Prop122Down
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
+public import Boltzmann.Molecule.Cutting.Prop122Down
 
 /-!
 # Counted native DOWN on the actual SELECT parts
@@ -13,6 +15,8 @@ MONO. The initial remaining carrier is A, on the original atom type.
 This does not yet transport the execution to an original-state Run or
 establish elementary shapes, Four bounds or later-deletion comparisons.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFinitePrefixSuccessor
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixSuccessor
 
 /-!
 # The SAME actual whole source through every finite native polar prefix
@@ -12,6 +14,8 @@ The full actual execution is obtained by choosing m equal to its length.
 This remains a positive-profile identity. The common contact-profile limit
 and canonical singular operator interpretation are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

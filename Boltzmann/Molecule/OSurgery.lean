@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.OvSegment
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.OvSegment
 
 /-!
 # Certified one-step O-atom surgery
@@ -25,6 +27,8 @@ invented choice of how to split an edge, name fresh carriers, or orient two
 new strands.  `MoleculeDataIso` is used for the separate notion of a result up
 to carrier renaming; no quotient of molecule data is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

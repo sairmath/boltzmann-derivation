@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.Definition818FinitePiDensity
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.Definition818FinitePiDensity
 
 /-!
 # Same-input ordinary profile measure on actual complete components
@@ -15,6 +17,8 @@ This is an ordinary finite-profile statement. No singular limit interchange,
 physical Q convergence, native mixed-fixed contraction or linked-source
 disjoint-union identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

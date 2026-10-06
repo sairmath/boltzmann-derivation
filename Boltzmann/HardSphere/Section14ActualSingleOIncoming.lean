@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualSingleOContact
-import Boltzmann.HardSphere.AlexanderFirstEvent
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOContact
+public import Boltzmann.HardSphere.AlexanderFirstEvent
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Strict incoming contact for the original single-O physical input
@@ -14,6 +16,8 @@ relabeling retains the paper's physical labels. The existing actual
 single-O ordered-contact reader then supplies the physical event on that
 same ordinary input volume; no singular contact or fixed-end slice is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

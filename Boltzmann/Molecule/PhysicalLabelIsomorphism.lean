@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Physical-label-preserving molecule isomorphisms
@@ -21,6 +23,8 @@ stated in the corresponding `target = source` direction.  No quotient used
 by an equation from Section 5 is introduced here; this is only the
 foundational isomorphism and its setoids.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

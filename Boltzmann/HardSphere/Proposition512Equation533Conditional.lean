@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
-import Boltzmann.HardSphere.Remark513Equation532PhysicalChartedDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalChartedDefinition511
 
 /-!
 # Conditional assembly of equation (5.33)
@@ -27,6 +29,8 @@ All missing structural and analytic inputs remain hypotheses.  In
 particular, the theorem below does not construct the integrated boundary and
 does not close Proposition 5.12.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

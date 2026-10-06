@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.InteractionIndicators
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
 
 /-!
 # Reduction-witness independence of the Definition-5.3 indicators
@@ -18,6 +20,8 @@ proved for every context by
 `ReductionWitnessComparison`; it remains a named interface so consumers
 state exactly which independence they use.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

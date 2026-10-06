@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
-import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+public import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Actual backward growing-prefix law at count zero
@@ -23,6 +25,8 @@ ones used by the actual forward-prefix construction. No positive-time
 backward recursion, physical source acceptance, unrestricted Delta or
 source/cut gluing equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

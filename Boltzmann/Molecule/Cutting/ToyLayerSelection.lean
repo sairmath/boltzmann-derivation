@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Layering
-import Boltzmann.Molecule.Recollision
-import Mathlib.Algebra.Order.Field.Power
-import Mathlib.Data.Finset.Max
-import Mathlib.Tactic
+module
+
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Molecule.Recollision
+public import Mathlib.Algebra.Order.Field.Power
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Tactic
 
 /-!
 # Section 11.6: exact layer-selection thresholds and atom carriers
@@ -21,6 +23,8 @@ a crossing reaches the threshold, the top crossing does not, and the bottom
 connection count reaches its threshold. This file does not derive those inputs
 from Proposition 10.4. In particular it does not claim Proposition 10.4 closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

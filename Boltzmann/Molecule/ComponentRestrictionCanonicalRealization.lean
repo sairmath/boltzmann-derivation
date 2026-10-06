@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
-import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
+public import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # The canonical component-restriction realization
@@ -14,6 +16,8 @@ canonical restriction target, the previously interface-only existence of a
 
 Everything here is proved; no boundary is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

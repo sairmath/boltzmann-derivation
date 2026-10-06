@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14TreeClassInvolution
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Section14TreeClassInvolution
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Definition 14.1: the actual tree has n+1 original particle lines
@@ -12,6 +14,8 @@ rank. Complete molecule connectivity makes that line graph have exactly one
 component, including the atom-free one-line case. No particle-count identity
 or replacement graph-rank certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

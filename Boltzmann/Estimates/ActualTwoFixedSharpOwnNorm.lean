@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 
 /-!
 # Same-side original two-fixed sources use the SAME sharp test's own norm
@@ -26,6 +28,8 @@ assumed identified by definition. All natural dimensions and real epsilon
 are retained. No physical Delta, grazing-contact, whole Proposition9.1,
 general cutting or pointwise profile-limit assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

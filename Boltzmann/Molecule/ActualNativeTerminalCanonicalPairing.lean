@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTerminalNativeOrderedPairing
-import Boltzmann.Molecule.ActualTerminalPairingMeasurability
-import Boltzmann.Molecule.ActualTerminalDistributionRealization
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeOrderedPairing
+public import Boltzmann.Molecule.ActualTerminalPairingMeasurability
+public import Boltzmann.Molecule.ActualTerminalDistributionRealization
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # Actual native terminal word with the SAME original compact joint limit
@@ -19,6 +21,8 @@ This removes the ordered native partial-law substitution premise. It does
 not identify a different printed bottom anchor, complete arbitrary legal
 operation-tree carriers, or prove the Section 9 operator bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

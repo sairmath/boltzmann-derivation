@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStagesForward
-import Boltzmann.HardSphere.Section5SourcePieceReverseSupport
-import Boltzmann.HardSphere.Section5ActualSourcePieceSupport
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStagesForward
+public import Boltzmann.HardSphere.Section5SourcePieceReverseSupport
+public import Boltzmann.HardSphere.Section5ActualSourcePieceSupport
 
 /-!
 # Original mixed support on the actual ordered source-piece inputs
@@ -10,6 +12,8 @@ prefix inputs, using their proved whole-trajectory reader and the genuine
 AllO physical relabeling. Together with the reverse construction this
 retains the original mixed molecules and all of their C/O clocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

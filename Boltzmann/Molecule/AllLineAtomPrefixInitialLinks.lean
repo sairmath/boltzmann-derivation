@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
-import Boltzmann.Molecule.InitialLink
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+public import Boltzmann.Molecule.InitialLink
 
 /-!
 # All original initial links on the actual all-line atom prefix
@@ -24,6 +26,8 @@ not Footnote 6's shortened layer convention. No equality of old and new
 raw end edges, supplied target certificate, history oracle, prescribed
 dynamics or physical-indicator identification is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

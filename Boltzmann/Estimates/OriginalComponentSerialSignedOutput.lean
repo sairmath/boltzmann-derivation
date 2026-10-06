@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentSerialGeometry
-import Boltzmann.Estimates.OriginalSerialSignedRNPairing
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentSerialGeometry
+public import Boltzmann.Estimates.OriginalSerialSignedRNPairing
 
 /-!
 # Original complete-component Case 1 signed boundary output
@@ -24,6 +26,8 @@ No reflected-time law, prescribed physical fiber or unrestricted Delta
 identity is supplied. The existing Case1 analytic theorem and generic
 positive-weight pairing are reused without another analytic premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

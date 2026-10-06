@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FixedVelocityLossLocalization
-import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
-import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
+module
+
+public import Boltzmann.Estimates.FixedVelocityLossLocalization
+public import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
+public import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 
 /-!
 # Actual integrated gain localization for every fixed incoming velocity
@@ -24,6 +26,8 @@ assumed collision-integrability premise is needed. The Euclidean cover,
 weight comparison and positive time gap remain explicit. The conclusion
 is not an every-position bound or the nonlinear propagation claim (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Connections
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Molecule.Connections
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # Section 12.4: layer selection (Definition 12.12 and Proposition 12.13)
@@ -209,6 +211,8 @@ predicate `Proposition1213Bounds`.
   also sums `R_l'` only over `l' >= 1`, while `layerSelectionRho` sums it over
   every physical layer of `LayerBounds`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

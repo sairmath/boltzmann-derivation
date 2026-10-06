@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionEndDecoration
-import Boltzmann.HardSphere.Definition322EndDecoration
+module
+
+public import Boltzmann.Molecule.AllODeletionEndDecoration
+public import Boltzmann.HardSphere.Definition322EndDecoration
 
 /-!
 # Actual mixed C/O operators under transported end retagging
@@ -11,6 +13,8 @@ signed/unsigned operators and integrals are unchanged. The comparison
 uses the transported chain, not an assumption that distinct choices of
 terminal deletion targets have pointwise equal exceptional fallbacks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Mathlib.Probability.Kernel.WithDensity
 
 /-!
 # Jointly measurable ordinary profile operators at the original fixed tuple
@@ -18,6 +20,8 @@ The source may be nonfull and have either fixed-end orientation. Epsilon
 is real, dimensions and carriers may be zero. These are ordinary PROFILE
 kernels, not native singular mixed-fixed kernels or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

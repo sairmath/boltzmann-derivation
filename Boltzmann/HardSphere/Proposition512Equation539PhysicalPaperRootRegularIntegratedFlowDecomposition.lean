@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement
 
 /-!
 # Integrated-flow decomposition of the regular supported-placement seam
@@ -22,6 +24,8 @@ No pointwise complementary-flow removal, arbitrary-linear-operator
 continuity, finite-cardinality replacement, orbit constancy, or aggregate
 cancellation is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

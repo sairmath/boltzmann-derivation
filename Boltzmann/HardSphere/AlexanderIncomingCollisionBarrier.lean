@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingMaximalFlight
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingMaximalFlight
 
 /-!
 # A genuine incoming collision is a one-sided barrier to free flight
@@ -10,6 +12,8 @@ the genuine velocity discontinuity. The incoming zero-time convention is
 included. Consequently any top approach of that same flight must be at a
 strictly earlier time. No collision count or realization premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

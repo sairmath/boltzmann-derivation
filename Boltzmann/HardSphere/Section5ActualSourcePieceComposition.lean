@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
-import Boltzmann.Molecule.Section5ActualLifespanShears
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
+public import Boltzmann.Molecule.Section5ActualLifespanShears
 
 /-!
 # The actual source-piece AllO composition in equation (5.94)
@@ -8,6 +10,8 @@ The maps below use the supplied genuine AllO deletion of each original
 source piece and update precisely its complete occurrence carrier. The
 outer T1 and T2 are those of the original structural splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

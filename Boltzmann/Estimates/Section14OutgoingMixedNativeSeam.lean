@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
-import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
+public import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
 
 /-!
 # The actual outgoing mixed free/fixed source seam
@@ -14,6 +16,8 @@ pairs are retained. This is the coordinate step consumed by the actual
 mixed33A native source composition in14.28/P6.1; no independent source or
 fixed-volume almost-everywhere statement is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

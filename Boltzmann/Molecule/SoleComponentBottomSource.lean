@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.RetainedBottomIsoSource
-import Boltzmann.Molecule.RetainedBottomStarFiber
+module
+
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.RetainedBottomIsoSource
+public import Boltzmann.Molecule.RetainedBottomStarFiber
 
 /-!
 # The genuine retained-bottom source of the actual sole component
@@ -18,6 +20,8 @@ all-fixed restriction of the SAME original input. No source, alignment,
 all-C, fullness, positivity, finiteness, or ambient-AE premise is introduced.
 This is a sole-component source and boundary result, not a tree executor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

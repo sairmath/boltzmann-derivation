@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadCarrier
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadCarrier
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # Physical signed-Q gain on the same actual Choice1 head carrier
@@ -17,6 +19,8 @@ coefficient, including the complete spectator box mass. This estimate is
 on the actual free pair output. It does not reconstruct an integral over
 the entire original ambient molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

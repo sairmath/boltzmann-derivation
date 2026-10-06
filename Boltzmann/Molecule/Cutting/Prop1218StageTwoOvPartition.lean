@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Partitioning the actual restricted ov-component quotient
@@ -12,6 +14,8 @@ Changing the current state preserves the component count when it
 preserves adjacency between all atoms of the same allowed carrier. Both
 statements retain the carrier-restricted path convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

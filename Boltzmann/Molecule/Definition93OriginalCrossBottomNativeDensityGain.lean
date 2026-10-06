@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomActualSupport
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeCoefficient
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomActualSupport
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeCoefficient
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # Actual original Case 2 native boundary density gain
@@ -26,6 +28,8 @@ profile is handled before scalar absorption. No measurability of Q,
 finite B, supplied transformed support, density/source law, L1 or
 physical conditional-fiber assertion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyFixedReadback
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
-import Boltzmann.Molecule.RetainedBottomIsoSource
-import Boltzmann.Molecule.RetainedBottomStarFiber
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedReadback
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+public import Boltzmann.Molecule.RetainedBottomIsoSource
+public import Boltzmann.Molecule.RetainedBottomStarFiber
 
 /-!
 # Actual empty-cut inherited fixed-bottom boundary
@@ -18,6 +20,8 @@ isomorphism. No source, AE, contact, all-C, fullness, smallness, positivity,
 mass or alignment premise is used. This is only the empty-selection current
 boundary bridge, not a kernel identity or a general bottom cut theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

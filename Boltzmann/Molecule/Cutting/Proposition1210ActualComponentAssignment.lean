@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Proposition1210PhaseForest
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedSubset
-import Boltzmann.Molecule.Cutting.Proposition1210CycleRealization
-import Boltzmann.Molecule.LineCollisionGraph
-import Mathlib.Data.List.Chain
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210PhaseForest
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedSubset
+public import Boltzmann.Molecule.Cutting.Proposition1210CycleRealization
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Mathlib.Data.List.Chain
 
 /-!
 # Actual cyclic-component assignment for Proposition 12.10
@@ -13,6 +15,8 @@ of this same numbered UP run. No configuration-level forest or final count is
 added as an assumption.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

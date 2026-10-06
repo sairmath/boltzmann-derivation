@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCAlternativeGain
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCAlternativeGain
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual outgoing all-bottom crude source bound
@@ -17,6 +19,8 @@ absolute lower integral and the signed bound are conclusions, not inputs.
 This is this literal regular retained source, not physical Delta or all P9.3.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

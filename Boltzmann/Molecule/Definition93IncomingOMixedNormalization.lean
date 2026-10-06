@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Literal original incoming mixed normalization
@@ -23,6 +25,8 @@ equality is assumed. In particular G.bottom1 is not replaced by G.top1.
 This is scalar normalization of the literal diagram, not a counting
 algorithm or an identification of physical fibers/unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

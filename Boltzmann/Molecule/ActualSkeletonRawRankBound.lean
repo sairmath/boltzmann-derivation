@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.CollisionEventClusterRank
-import Boltzmann.Molecule.ActualLayerClusterRankBudget
-import Boltzmann.Molecule.ActualLineSkeletonBondCount
-import Boltzmann.Molecule.ActualCollisionRankMonotonicity
+module
+
+public import Boltzmann.Molecule.CollisionEventClusterRank
+public import Boltzmann.Molecule.ActualLayerClusterRankBudget
+public import Boltzmann.Molecule.ActualLineSkeletonBondCount
+public import Boltzmann.Molecule.ActualCollisionRankMonotonicity
 
 /-!
 # Actual skeleton rank bounded by the original whole bond rank
@@ -20,6 +22,8 @@ supplied rank budget, or component-count hypothesis is used. This is the
 WHOLE-incidence comparison; identification with the sum of exact layer
 cluster ranks and with a raw induced-layer rank remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

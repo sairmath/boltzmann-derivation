@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
-import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
 
 /-!
 # Equation (5.88): ordered adjacent source-traversal splice
@@ -27,6 +29,8 @@ full raw edge-fiber coverage for the spliced traversal,
 `LinePathWellFormed`, layer or link data, a molecule or representative, or
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

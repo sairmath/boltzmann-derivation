@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Estimates.LayerErrorIteration
-import Boltzmann.Estimates.TensorDifference
+module
+
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Estimates.LayerErrorIteration
+public import Boltzmann.Estimates.TensorDifference
 
 /-!
 # Steps of the page-62 assembly
@@ -42,6 +44,8 @@ Step 3 has the same shape but is better off: its arithmetic is complete, and
 what the source adds is only the judgement that the resulting bound is
 `O_{L^1}(eps^theta)`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

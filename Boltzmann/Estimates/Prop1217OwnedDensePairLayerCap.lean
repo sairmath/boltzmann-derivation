@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # The actual owned dense pair layer lies in the completed original range
@@ -10,6 +12,8 @@ same original cutoff. The existing completed-layer theorem then supplies
 the original Gamma cap, including the actual native Choice3 rank. The
 zero-bad branch needs no dense layer and is handled separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

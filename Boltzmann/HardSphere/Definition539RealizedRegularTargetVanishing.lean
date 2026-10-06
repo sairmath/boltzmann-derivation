@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
 
 /-!
 # Off-support vanishing of the regular target term, reduced to the integrand
@@ -32,6 +34,8 @@ What this module does is therefore a change of shape only: the residual
 assumption no longer mentions a finite sum, an inverse factorial, a root
 rescaling, or an integral.  Nothing is proved unconditionally.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

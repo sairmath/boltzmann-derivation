@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedComplementSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualDeletedComplementSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Original literal input on the actual complement source and all empty phases
@@ -16,6 +18,8 @@ historical clock block restores the removed signed clock before evaluating
 the original test and event. This does not replace that observable by target
 Q_M, assume singleton Extra, or identify a canonical remaining native word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

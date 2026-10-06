@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSelectedReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSelectedReadback
 
 /-!
 # Co-spine composition with `{33B}` leaves
@@ -34,6 +36,8 @@ The `{33B}` step laws are produced in separate files; nothing here assumes
 them except as the named per-leaf obligation `LawfulB`. No estimate and no
 signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

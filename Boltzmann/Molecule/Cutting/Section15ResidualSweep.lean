@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # Native-component emptiness of actual complete-sweep residuals
@@ -13,6 +15,8 @@ sweep on a nonempty atom carrier performs such a cut. Combining this
 fact with its proved zero atom count eliminates the native component
 carrier; atom count alone is never used to discard a residual.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

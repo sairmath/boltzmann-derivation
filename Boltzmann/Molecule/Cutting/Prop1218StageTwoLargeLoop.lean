@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionReselect
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionCycle
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionReselect
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionCycle
 
 /-!
 # Repeated actual region cycles exhausting the original large carrier
@@ -16,6 +18,8 @@ All degrees and port forms remain whole-state quantities. This produces
 the full actual H execution with its actual Four and 33A counters, but no
 Proposition 13.7 positive gain or quantitative Stage 2 branch decision.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

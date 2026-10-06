@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainSourceScales
-import Boltzmann.Molecule.Cutting.ToyLayerChainSourceClauses
-import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainSourceScales
+public import Boltzmann.Molecule.Cutting.ToyLayerChainSourceClauses
+public import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
 
 /-!
 # A single finite source-interface boundary at the original chosen scales
@@ -34,6 +36,8 @@ physical layer interval remains [1,2]; the later parameter L is a cap height.
 No collision-supported trajectory, nonzero kernel contribution, good
 complement branch, or complete analytic constant hierarchy is supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

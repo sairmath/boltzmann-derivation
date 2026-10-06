@@ -1,5 +1,7 @@
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+module
+
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
 
 /-!
 # A scalar count for the actual previous-residual orbit
@@ -8,6 +10,8 @@ The count is a pure natural-number inequality.  Its recollision cap is fixed
 before epsilon is chosen, so its base and exponent are fixed multiples of the
 actual particle budget.  No analytic or molecular estimate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

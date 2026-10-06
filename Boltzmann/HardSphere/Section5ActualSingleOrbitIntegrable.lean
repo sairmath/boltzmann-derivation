@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
-import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+module
+
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
+public import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 
 /-!
 # L1 of the original actual single class scalar
@@ -14,6 +16,8 @@ root chart, and the finite original orbit then give the T-class scalar L1.
 Only input L1 and the probability density used by the accepted contraction
 are premises; no local-output L1 or integral identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

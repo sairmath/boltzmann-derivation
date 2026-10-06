@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Estimates.Prop97InitialGainLeafLedger
-import Boltzmann.Estimates.Prop97LargeRootSplitChart
-import Boltzmann.Estimates.Prop97LargeRootGoods
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Estimates.Prop97InitialGainLeafLedger
+public import Boltzmann.Estimates.Prop97LargeRootSplitChart
+public import Boltzmann.Estimates.Prop97LargeRootGoods
 
 /-!
 # Proposition 12.3, large root: the legal operation word and its leaves
@@ -49,6 +51,8 @@ Nonclaims: no `ρ`, constant, `ε` threshold or leaf-count numeric is used; this
 is not `ActualLargeRootProducer` and not Proposition 9.7. The final wrapper
 waits for the interface decision on the two structural premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

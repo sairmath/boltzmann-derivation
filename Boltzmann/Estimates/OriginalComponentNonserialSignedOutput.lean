@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # Original complete-component Case 3 signed native boundary output
@@ -19,6 +21,8 @@ No actual source law, Jacobian, finite source mass or global Q-L1 is
 assumed. This weaker native marginal endpoint makes no common-profile
 limit or every-prescribed physical conditional-fiber assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

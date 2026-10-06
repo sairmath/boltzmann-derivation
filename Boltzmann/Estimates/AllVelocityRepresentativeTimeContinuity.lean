@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Characteristic continuity of an all-velocity spatial representative
@@ -22,6 +24,8 @@ target-continuity premise, or common uncountable spatial AE event is assumed.
 Both endpoints and the singleton physical interval are retained. Nothing is
 asserted about outside-time dynamics or original exceptional spatial values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingLinearContactTube
-import Boltzmann.Molecule.Definition93AffineAxisScaledSpeedTimeGain
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingLinearContactTube
+public import Boltzmann.Molecule.Definition93AffineAxisScaledSpeedTimeGain
 
 /-!
 # Actual incoming-contact time volume with the relative-speed constant
@@ -22,6 +24,8 @@ projection. All fixed phases and the original angular normal are retained.
 The incoming j=2 branch is legal for both C and O. No source integral,
 angular integration, mixed-fixed cutting identity or full P9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

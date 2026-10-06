@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualBothChildSourceFactors
-import Boltzmann.Molecule.OriginalUnionMaskedProfileSourceLimit
+module
+
+public import Boltzmann.Molecule.ActualBothChildSourceFactors
+public import Boltzmann.Molecule.OriginalUnionMaskedProfileSourceLimit
 
 /-!
 # Actual either-child output factors in the original joint source limit
@@ -18,6 +20,8 @@ regular/nonfull joint targets are retained; the separate independent
 child-chain product and chronological source insertion are not asserted
 by this native union-source statement. It is not full P8.18 by itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

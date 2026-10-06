@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
 
 /-!
 # Original complete-molecule growth execution from the Figure 68 chain
@@ -14,6 +16,8 @@ The two-sided cleanup is a legal existential alternative, not the printed
 global-lowest algorithm's identity. No physical-goodness, subcase count,
 or unrestricted original Proposition 15.1 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewiseLabeledCandidateIso
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseLabeledCandidateIso
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
 
 /-!
 # Exact prescribed-root-fiber equality under compatible actual piece maps
@@ -21,6 +23,8 @@ It does not prove qualifying-input existence, interface compatibility from
 bare source classes, a universal kernel, reverse coverage, finite root
 fibers, the full (5.71) summation, or the full (5.88) sum/integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

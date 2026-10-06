@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
 
 /-!
 # A total conditional paper indicator for equation (5.10)
@@ -16,6 +18,8 @@ keeps the two unresolved mathematical inputs visible: independence of the
 literal order predicate from that selection, and support-relative
 compatibility with the certified full associated reduction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
 
 /-!
 # The literal selected-component fiber of joined cluster-edge pairs
@@ -17,6 +19,8 @@ proves the desired image equality. O-atom witnesses do not add multiplicity.
 This is a generic exact carrier equivalence, not a local forest or physical
 interaction statement. Empty selections require no additional hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

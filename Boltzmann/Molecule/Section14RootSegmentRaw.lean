@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.Cutting.ToyCutLinePath
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.Cutting.ToyCutLinePath
 
 /-!
 # The literal bond split in Section 14.3, Point 4
@@ -13,6 +15,8 @@ This is the raw incidence for the paper's special regularization, before
 actual serial-component relining. No molecule well-formedness or operator
 identity is asserted by this constructor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

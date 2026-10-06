@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceTraversal
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceTraversal
 
 /-!
 # The full line-path certificate of a lower-closed free toy piece
@@ -7,6 +9,8 @@ Each nonempty line is the actual lower prefix of its original traversal.
 The proof uses the original identity maps for coverage and nodup, including
 the precise free endpoint at a crossing bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

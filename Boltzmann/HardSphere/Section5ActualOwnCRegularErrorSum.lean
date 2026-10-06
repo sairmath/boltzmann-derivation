@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
-import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+public import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
 
 /-!
 # Actual regular/error pair expansion with each discarded molecule's own C operator
@@ -9,6 +11,8 @@ using actual forward null images. The unchanged finite realized-pair
 carrier gives the full original truncated operator and its error bound.
 Collapse of the discarded-class fibers is not asserted here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

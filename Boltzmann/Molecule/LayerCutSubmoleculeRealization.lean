@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # The literal temporal cut is an actual atom-submolecule realization
@@ -12,6 +14,8 @@ the already proved literal layer-cut readers.
 No chosen target incidence, missing-carrier bijection, or relative witness
 is assumed. This structural constructor has no physical-history premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

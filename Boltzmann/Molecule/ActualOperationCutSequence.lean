@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOperationObservable
+module
+
+public import Boltzmann.Molecule.ActualOperationObservable
 
 /-!
 # Literal target comparison, unsplit sequences and whole-molecule cuts
@@ -14,6 +16,8 @@ of complete terminal orders. Each actual tree uses its own proved native
 ordered realization; full terminal-chart transport compares the source-side
 functionals and retains every atom-free component's phase variables.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

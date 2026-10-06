@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation561CompleteFiberOrder
-import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
-import Boltzmann.HardSphere.Definition514AssembledRetainedMarkedRecovery
+module
+
+public import Boltzmann.HardSphere.Section5Equation561CompleteFiberOrder
+public import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
+public import Boltzmann.HardSphere.Definition514AssembledRetainedMarkedRecovery
 
 /-!
 # The genuine order-preserving retained orbit isomorphism for (5.61)
@@ -11,6 +13,8 @@ The source retains its encoded component permutation. The complete-line
 order theorem upgrades this particular isomorphism to the printed (5.15)
 relabeling class; it does not assert arbitrary-data covariance.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

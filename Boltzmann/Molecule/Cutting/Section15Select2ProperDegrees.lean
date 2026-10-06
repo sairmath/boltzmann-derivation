@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2ProperPaths
-import Boltzmann.Molecule.Cutting.ToyPlusElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2ProperPaths
+public import Boltzmann.Molecule.Cutting.ToyPlusElementary
 
 /-!
 # Section 15: the actual degree effect of SELECT2
@@ -11,6 +13,8 @@ surviving atom loses at most one port. The source no-bottom-fixed-end and
 no-degree-two assumptions, with all original degree-three atoms selected,
 then imply Definition 11.3 properness. No properness premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

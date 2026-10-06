@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
-import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
+public import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # Exact-sector bridge to normalized physical equation (5.15)
@@ -24,6 +26,8 @@ would be needed to replace the exact sector by a larger common cap.  The
 current `Definition48GrandCanonicalDynamics` supplies separate data in every
 sector but contains no cross-`N` stabilization or locality field.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

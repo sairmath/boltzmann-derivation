@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualPrefixGoodnessMetadata
-import Boltzmann.Estimates.Prop1217ActualOutputGoodnessMetadata
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPrefixGoodnessMetadata
+public import Boltzmann.Estimates.Prop1217ActualOutputGoodnessMetadata
 
 /-!
 # Original metadata discharges the actual goodness-context readers
@@ -9,6 +11,8 @@ Read it through its SAME actual deletion prefix and free or fixed cut.
 Every resulting link and layer is proved to be that of the actual output
 data.  No output alignment or replacement initial-link field is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

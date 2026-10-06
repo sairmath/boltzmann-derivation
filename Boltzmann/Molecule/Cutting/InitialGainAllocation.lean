@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.InitialGainGoodness
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Molecule.Cutting.InitialGainGoodness
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # Exact payment of selected bottom-end gains under cutting
@@ -15,6 +17,8 @@ These identities are the gain ledger required by the corrected good
 clauses used in Propositions 10.4(8), 12.15 and 12.17. They do not assert
 any complete operation-sequence or physical integral bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

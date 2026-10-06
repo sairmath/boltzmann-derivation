@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedPenroseCoverage
-import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedPenroseCoverage
+public import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
 
 /-!
 # Independent tensor carrier for one fixed Penrose output around equation (5.79)
@@ -42,6 +44,8 @@ Any later interpretation of the printed tensor must supply an explicit
 equality `H = H0` or `H = H1`; the former additionally requires a separate
 support and union bridge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

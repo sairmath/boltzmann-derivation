@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionCollisionContact
-import Boltzmann.Molecule.Definition73SerialClockOrigin
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.AssociatedReductionCollisionContact
+public import Boltzmann.Molecule.Definition73SerialClockOrigin
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Actual associated-reduction serial outputs on both clocks
@@ -20,6 +22,8 @@ is supplied. These pointwise output equations do not establish that an
 arbitrary coordinate state is physically realizable or that the complete
 physical indicator equals the singular kernel product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

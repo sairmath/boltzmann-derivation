@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualGainLossEquation
+module
+
+public import Boltzmann.Estimates.Section14ActualGainLossEquation
 
 /-! # Proposition 14.4: the actual series equation in the joint comparison measure -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

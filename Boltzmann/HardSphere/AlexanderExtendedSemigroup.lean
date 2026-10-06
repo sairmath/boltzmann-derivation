@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedTimeShift
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedTimeShift
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
 
 /-!
 # The actual extended-flow semigroup and an invariant regular domain
@@ -19,6 +21,8 @@ fallback and is not falsely supplied with hard-sphere certificates.
 Measurability, injectivity, volume preservation and transfer-operator laws
 remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

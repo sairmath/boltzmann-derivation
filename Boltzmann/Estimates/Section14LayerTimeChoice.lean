@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14SameRepresentativeLayer
+module
+
+public import Boltzmann.Estimates.Section14SameRepresentativeLayer
 
 /-! # One large layer count supplies the actual Section 14 comparison budget -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

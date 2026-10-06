@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14FirstPairReferences
-import Boltzmann.Molecule.Section14ReferenceNearFar
+module
+
+public import Boltzmann.Molecule.Section14FirstPairReferences
+public import Boltzmann.Molecule.Section14ReferenceNearFar
 
 /-!
 # Root-first first-pair data produce the actual two-case good count
@@ -7,6 +9,8 @@ import Boltzmann.Molecule.Section14ReferenceNearFar
 Instantiate both reference producers and the Definition 9.4 split on the
 copied regular-contact support. This assembly keeps the given record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

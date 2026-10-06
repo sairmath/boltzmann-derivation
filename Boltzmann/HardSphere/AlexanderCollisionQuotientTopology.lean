@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CollisionQuotient
-import Mathlib.Topology.Constructions
+module
+
+public import Boltzmann.HardSphere.CollisionQuotient
+public import Mathlib.Topology.Constructions
 
 /-!
 # The actual topology of Alexander's ordinary collision quotient
@@ -10,6 +12,8 @@ are removed. Its inherited Euclidean subtype topology is pushed forward by
 the genuine elastic-gluing quotient projection. No indiscrete topology,
 new equivalence relation, smooth atlas or residual-set assertion is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

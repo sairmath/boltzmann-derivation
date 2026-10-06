@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualEventTransfersB
-import Boltzmann.Estimates.Section92ActualEventSectorB
-import Boltzmann.Estimates.Section92ActualLinkMajorantB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventTransfersB
+public import Boltzmann.Estimates.Section92ActualEventSectorB
+public import Boltzmann.Estimates.Section92ActualLinkMajorantB
 
 /-!
 # The weighted extended fold and the initial-link split at a kept node
@@ -70,6 +72,8 @@ the event of `Section92ActualIsolatedGoodEventMass`), and no link of a leaf is
 assigned to a node. No (9.78) product, (9.54) absorption or Proposition 9.7 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

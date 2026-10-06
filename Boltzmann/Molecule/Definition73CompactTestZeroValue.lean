@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
 
 /-!
 # The actual compact-test value at zero is the residual-Dirac integral
@@ -24,6 +26,8 @@ not by this exact point-value identity. Empty atom carriers, empty strict
 images and every natural dimension remain included. This identifies neither
 the unrestricted paper Delta nor a critical-fiber completion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

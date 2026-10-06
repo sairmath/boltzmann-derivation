@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CollisionBounds
+module
+
+public import Boltzmann.HardSphere.CollisionBounds
 
 /-!
 # Monotonicity of the original Section 15 collision constants
@@ -9,6 +11,8 @@ in `HardSphere.CollisionBounds`; no enlarged or replacement bound is used.
 These lemmas justify replacing the number of active particles by its upper
 bound `q`. They do not assert a dynamics restriction theorem or BFK itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

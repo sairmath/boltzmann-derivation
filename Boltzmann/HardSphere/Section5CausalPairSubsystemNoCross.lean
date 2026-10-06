@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section4CausalSubsystemFlow
+module
+
+public import Boltzmann.HardSphere.Section4CausalSubsystemFlow
 
 /-!
 # No ambient cross-block collision from independent pair subsystems
@@ -11,6 +13,8 @@ pair certificate, where the supplied actual no-cross condition gives a contradic
 
 This module does not construct certificates or migrate legacy Section 5 records.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

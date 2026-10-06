@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
-import Boltzmann.Molecule.Section14RootSegmentData
+module
+
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+public import Boltzmann.Molecule.Section14RootSegmentData
 
 /-!
 # The actual Section 14 cases satisfy every terminal support condition
@@ -14,6 +16,8 @@ contact, clock, spatial and velocity hypotheses of the existing local
 terminal estimates. No converse domain equality or source composition is
 asserted, and the full original D remains part of the actual test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

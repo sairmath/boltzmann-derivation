@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeTimeInputTransport
+module
+
+public import Boltzmann.Molecule.Section14TreeTimeInputTransport
 
 /-!
 # The full-layer endpoint of the actual input in (14.1)
@@ -9,6 +11,8 @@ redundant at the layer endpoint, and their original test equals exactly
 the paper's signed Q_M. This is used to read the established finite-tree
 comparison as the retained integral expression in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSubsetCClass
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetCClass
 
 /-!
 # The literal ambient C-class sum for actual subset dynamics
@@ -8,6 +10,8 @@ raw predecessor at one ambient output. The frozen complement and density
 are quantified afterwards. Thus the subset expansion is a sum of genuine
 ambient molecule-event operators, not merely unnamed chart terms.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

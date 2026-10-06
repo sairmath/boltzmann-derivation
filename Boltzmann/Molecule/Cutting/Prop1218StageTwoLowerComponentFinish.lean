@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
 
 /-!
 # Finishing one actual lower component with its exact Four cost
@@ -21,6 +23,8 @@ The full branch's initial Four is retained explicitly; only its later DOWN
 suffix has a ComponentDownTrace. No whole-stage completion or rho gain is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

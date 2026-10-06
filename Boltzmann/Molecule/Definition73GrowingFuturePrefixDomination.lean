@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Future growing histories lose, but cannot add, earlier-prefix mass
@@ -26,6 +28,8 @@ past-time absolute continuity, first-tie nullity or physical claim is
 assumed. In particular the inequality is not replaced by equality when
 future zero fibers remove mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

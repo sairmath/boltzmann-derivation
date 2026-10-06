@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMacro
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutInitialState
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMacro
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutInitialState
 
 /-!
 # Actual macro-first execution along original main actions
@@ -12,6 +14,8 @@ remainder. The returned final correspondence identifies the actual final
 atoms with the original surviving carrier. This does not yet prove the
 shape or goodness of every emitted molecule or the Model I filter counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

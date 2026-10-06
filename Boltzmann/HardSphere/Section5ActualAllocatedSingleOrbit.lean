@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRetainedOrbitRow
-import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
-import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedOrbitRow
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
+public import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
 
 /-!
 # Actual single factors at the original allocation permutations
@@ -13,6 +15,8 @@ single part. Its full signed native integral is then read by the existing
 single scalar consumer. No covariance, single integral, or product identity
 is a hypothesis. All marking is auxiliary to the tensor presentation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

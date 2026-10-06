@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
+module
+
+public import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
 
 /-!
 # Actual regular/error expansion on the complete realized pair image
@@ -9,6 +11,8 @@ sum is bounded by the actual unsigned retained/discarded operators. All
 sums retain the original pair image; complementary C-dynamics summation
 and passage to the broader printed pair carrier remain separate steps.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

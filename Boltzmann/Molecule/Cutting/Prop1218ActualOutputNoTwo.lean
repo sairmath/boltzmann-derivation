@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # No two distinct ov-segments after the actual general cut
@@ -10,6 +12,8 @@ actual cut. A nonselected atom on a segment with another atom has a live
 bond port; the affected-bond selection theorem forces that original class
 to be untouched. Thus actual cutting preserves the original NoTwo property.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

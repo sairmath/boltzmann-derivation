@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Initial-layer normalized source integrability for the literal regular input
@@ -21,6 +23,8 @@ The source initial-value clause, not a positive-time solution identity,
 provides the normalized density. No unrestricted Delta, physical-event
 identification or complete Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

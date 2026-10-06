@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
 
 /-!
 # The literal paper first-contact joint after native perpendicular negation
@@ -20,6 +22,8 @@ The normalized-difference readback is asserted only off zero output
 displacement. No source law, contact, fixed-flag change, global reversal,
 measure-preserving premise or singular conditional identity is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

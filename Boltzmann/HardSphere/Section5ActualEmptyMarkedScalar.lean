@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
+module
+
+public import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
 
 /-!
 # The actual original empty-root scalar equals one
@@ -10,6 +12,8 @@ empty nonroot phase measure has mass one. The complete original orbit and
 factorial are retained, and the existing class readback returns to the
 unchanged raw cumulant sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

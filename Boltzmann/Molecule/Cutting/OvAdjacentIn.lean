@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutDirection
+module
+
+public import Boltzmann.Molecule.Cutting.CutDirection
 
 /-!
 # Two atoms of one intact maximal ov-segment are ov-adjacent in the state
@@ -18,6 +20,8 @@ the comparability of two edges of one segment together with the fact that an
 ov-chain can only turn at an O-atom, which therefore has both of its segment
 ports available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

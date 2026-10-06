@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ReferenceNearGain
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearGain
 
 /-!
 # One logarithmic cap for the actual C/O near gain
@@ -8,6 +10,8 @@ retained. Both original C/O bounds fit the common power used for the
 selected terminal product before (14.28)/P6.1. The source is still chosen
 before q and its actual causal boundary. No integral estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

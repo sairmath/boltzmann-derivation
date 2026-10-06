@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14ChildIsoOriginalCarriers
+module
+
+public import Boltzmann.Molecule.Section14ChildIsoOriginalCarriers
 
 /-! # Proposition 14.4: a child isomorphism restores original crossing bonds -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

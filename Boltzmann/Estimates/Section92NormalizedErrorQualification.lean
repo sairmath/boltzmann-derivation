@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92NormalizedRegularQualification
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Molecule.InitialGainTruncationRepresentative
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Section92NormalizedRegularQualification
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Molecule.InitialGainTruncationRepresentative
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Actual Proposition 10.1 candidates for both error classes
@@ -17,6 +19,8 @@ below is proved on these candidates, not assumed on the original source.
 This is static qualification for a normalized-error I2 consumer, not the
 production of its operation word, estimate (9.51), or an integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
 
 /-!
 # Actual original causal prefix coordinates for one fixed scheduled mask
@@ -29,6 +31,8 @@ identification is asserted. In particular an arbitrary history is not
 declared compatible, and no incoming pair or future completion is supplied
 independently of the actual earlier history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CoherentFullPlacementFamily
-import Boltzmann.HardSphere.Section5ActualSectorNormalization
+module
+
+public import Boltzmann.HardSphere.Section5CoherentFullPlacementFamily
+public import Boltzmann.HardSphere.Section5ActualSectorNormalization
 
 /-!
 # Original normalized sector terms on the coherent complete permutation family
@@ -9,6 +11,8 @@ residual sum with the unchanged permutation family. Each full branch is the
 coherent full class in that containing sector; a nonfull anchor contributes
 zero. Both original factorials remain, with no constancy assumption.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

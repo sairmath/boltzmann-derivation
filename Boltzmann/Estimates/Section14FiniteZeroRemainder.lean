@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14FiniteApproximationDiameter
-import Boltzmann.Estimates.Section14ActualTreeBolSeries
-import Boltzmann.Estimates.Section14ActualQuadraticSeries
+module
+
+public import Boltzmann.Estimates.Section14FiniteApproximationDiameter
+public import Boltzmann.Estimates.Section14ActualTreeBolSeries
+public import Boltzmann.Estimates.Section14ActualQuadraticSeries
 
 /-! # P14.4: split the actual convergent series into its finite approximation and tail -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

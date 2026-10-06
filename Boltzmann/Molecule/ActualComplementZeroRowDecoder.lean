@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
-import Boltzmann.Molecule.ActualNativeBottomRootPair
-import Boltzmann.Molecule.ActualTerminalPresentationLift
-import Boltzmann.Molecule.Definition73RegularStateFixedPoint
+module
+
+public import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
+public import Boltzmann.Molecule.ActualNativeBottomRootPair
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
+public import Boltzmann.Molecule.Definition73RegularStateFixedPoint
 
 /-!
 # The actual complementary zero row decodes the native O update
@@ -25,6 +27,8 @@ The distinct-coordinate residual chart supplies a zero row to this decoder;
 its scalar-one transport and earlier-terminal preservation are separate.
 No singular measure is inferred from this pointwise identity. Used by the actual complementary-row ordered elimination consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

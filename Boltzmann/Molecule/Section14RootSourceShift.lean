@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootPhaseShift
-import Boltzmann.Molecule.ActualTerminalClassStarSource
+module
+
+public import Boltzmann.Molecule.Section14RootPhaseShift
+public import Boltzmann.Molecule.ActualTerminalClassStarSource
 
 /-!
 # Root translation on the actual mixed tree source
@@ -12,6 +14,8 @@ pairing at a translated root is the pairing of the shifted SAME test.
 This is the source covariance needed to localize the existing joint limit
 at the single original root before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedForwardCarrier
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedForwardCarrier
 
 /-!
 # Assembly interface for forward associated component reductions
@@ -14,6 +16,8 @@ ambient local-window admissibility into projected local-window admissibility.
 Later ambient event transport proves that cover; it is not silently inferred
 from aggregate event counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

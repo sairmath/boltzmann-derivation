@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualBottomLogEnergy
-import Boltzmann.Estimates.ActualLiteralCapEvent
+module
+
+public import Boltzmann.Estimates.ActualBottomLogEnergy
+public import Boltzmann.Estimates.ActualLiteralCapEvent
 
 /-!
 # Exact bottom-cap partition of the original literal source
@@ -13,6 +15,8 @@ The signed clock domain, literal input, initial-link factor, all bottom
 ends and original epsilon factor remain unchanged. No spatial cover,
 high-velocity estimate or complete cutting classification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
+module
+
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
 
 /-!
 # Actual trajectory uniqueness after the induced particle reindexing
@@ -29,6 +31,8 @@ the same physical initial configuration alone is NOT substituted for the
 same original line-indexed bottom: distinct induced labelings may read
 different original bottom tuples from that configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

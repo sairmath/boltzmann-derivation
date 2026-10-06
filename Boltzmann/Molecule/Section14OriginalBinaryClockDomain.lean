@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalChildren
-import Boltzmann.Molecule.ActualRootClockDomain
+module
+
+public import Boltzmann.Molecule.Section14OriginalChildren
+public import Boltzmann.Molecule.ActualRootClockDomain
 
 /-!
 # Proposition 14.4: the original D_t splits at the root time
@@ -9,6 +11,8 @@ with the domains of the occupied original bottom branches. The upper
 endpoint of each child domain is the actual root clock. The existing
 Chapter 9 root-domain theorem is reused, including all parent inequalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CompatibleCutVelocityImage
-import Boltzmann.Estimates.ActualSelectedSourceContraction
+module
+
+public import Boltzmann.Estimates.CompatibleCutVelocityImage
+public import Boltzmann.Estimates.ActualSelectedSourceContraction
 
 /-!
 # One measurable velocity image for genuine original selected sources
@@ -24,6 +26,8 @@ P9.9 image estimate. It does not establish a bare selected-only assignment
 theorem, identify a physical Delta operator or apply the result to Q_M.
 Only the selected normals are fixed; no all-node normal data are added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualPenroseExpansion
+module
+
+public import Boltzmann.HardSphere.Section5ActualPenroseExpansion
 
 /-!
 # The original regular Penrose forest sum as a graph sum
@@ -10,6 +12,8 @@ The resulting graph sum contains only actual interaction indicators and
 root-component sizes; it does not depend on the order used to select a tree.
 The same finite raw operator has this weight, with no change to the error.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

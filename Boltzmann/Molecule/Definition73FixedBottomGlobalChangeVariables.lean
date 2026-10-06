@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Actual fixed-bottom global printed change of variables
@@ -26,6 +28,8 @@ Every real diameter, natural dimension, actual bottom end and empty-atom
 case is retained. No global residual-Dirac comparison, physical indicator,
 grazing nullity or associated Delta identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

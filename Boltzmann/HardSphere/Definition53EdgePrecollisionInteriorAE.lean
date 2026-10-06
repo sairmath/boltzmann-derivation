@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
-import Boltzmann.HardSphere.Definition53EdgePrecollisionOverlapAE
+module
+
+public import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
+public import Boltzmann.HardSphere.Definition53EdgePrecollisionOverlapAE
 
 /-!
 # Actual edge pre-collisions avoid the closed-window endpoints
@@ -10,6 +12,8 @@ physical AE quantifier, which precedes all actual reduction witnesses.
 Every actual edge pre-collision therefore lies in the original OPEN window.
 The original event times are unchanged; no endpoint restriction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

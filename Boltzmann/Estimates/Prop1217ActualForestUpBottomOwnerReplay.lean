@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualForestUpOOwnerDegree
-import Boltzmann.Estimates.Prop1217ActualFixedForestUpReplay
-import Boltzmann.Estimates.Prop1217ActualRetainedBottomSegment
+module
+
+public import Boltzmann.Estimates.Prop1217ActualForestUpOOwnerDegree
+public import Boltzmann.Estimates.Prop1217ActualFixedForestUpReplay
+public import Boltzmann.Estimates.Prop1217ActualRetainedBottomSegment
 
 /-!
 # The actual owner of a retained original bottom end in forest UP
@@ -12,6 +14,8 @@ forest execution therefore gives degree at least three at that own cut.
 The literal native port and atom decoders transport this fact to the
 original recorded tally, without choosing another UP execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

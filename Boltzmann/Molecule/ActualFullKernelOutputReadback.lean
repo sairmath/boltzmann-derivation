@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedFullKernelSource
+module
+
+public import Boltzmann.Molecule.ActualNestedFullKernelSource
 
 /-!
 # Literal actual output stars of the independent full FF/FX kernels
@@ -19,6 +21,8 @@ first-fixed source fiber still reads the WHOLE reconstructed parent-free block.
 No singleton-lowest-C printed-bottom anchor identification or physical Delta
 operator composition is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
 
 /-!
 # Intrinsic rigidity criterion for exact-error residual faithfulness
@@ -17,6 +19,8 @@ links do not themselves supply root-fixed automorphism rigidity.  The result
 does not use a cardinal equivalence as physical transport and makes no
 constancy assertion about the nonconstant Remark-5.13 orbit summand.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

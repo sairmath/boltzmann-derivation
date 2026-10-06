@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalCaps
-import Boltzmann.HardSphere.ODeletionExactClusterRecollision
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomChain
-import Boltzmann.HardSphere.AlexanderExactClusterExcess
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalCaps
+public import Boltzmann.HardSphere.ODeletionExactClusterRecollision
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomChain
+public import Boltzmann.HardSphere.AlexanderExactClusterExcess
 
 /-!
 # Original printed cluster bounds imply canonical terminal caps
@@ -12,6 +14,8 @@ isomorphism. Thus every original error or regular representative's printed
 cluster bounds supply the canonical geometric-history caps, independently
 of whether the representative lies in a creation-image carrier.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

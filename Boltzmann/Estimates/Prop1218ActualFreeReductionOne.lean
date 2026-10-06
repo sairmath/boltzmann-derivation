@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1218ActualFreeGoodAReflection
+module
+
+public import Boltzmann.Estimates.Prop1218ActualFreeGoodAReflection
 
 /-!
 # Original Reduction 1 holds on the actual physical free output
@@ -9,6 +11,8 @@ its Good33A branch. Lift its actual witnesses through the same selected
 ports and physical phase reader. Thus native Reduction 1 is derived from
 the prescribed original D, rather than supplied as a separate oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

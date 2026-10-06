@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUniformGoodPairA
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformGoodPairA
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
 
 /-!
 # Actual permitted tally shapes in the analytic goodness context
@@ -9,6 +11,8 @@ make every actual component good, normal or bad for any support context.
 The actual number of four components is exactly the recorded Four count.
 These are properties of the same tally, with no replacement cutting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

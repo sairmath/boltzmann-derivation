@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
 
 /-!
 # Exact saved-reader identities for actual Option 2 tree continuation
@@ -10,6 +12,8 @@ the actual complete molecule or its stored reader. These identities let a
 later native cut tree continue at the exact saved leaf, not a same-data
 leaf with an unrelated coordinate function.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllOne
-import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllOne
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
 
 /-!
 # Definition 11.17(5): every complete cleanup of one-mark components
@@ -10,6 +12,8 @@ the original suffix is used for the induction. Thus arbitrary legal choices
 retain precisely the existing carrier of components with at least two
 marked atoms. No replacement execution or output certificate is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

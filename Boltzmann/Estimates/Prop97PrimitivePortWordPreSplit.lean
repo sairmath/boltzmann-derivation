@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessOriginalSplit
-import Boltzmann.Estimates.Prop97WordRealization
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessOriginalSplit
+public import Boltzmann.Estimates.Prop97WordRealization
 
 /-!
 # Insert the actual primitive-port split before the same original word
@@ -13,6 +15,8 @@ This constructor inserts one E split. It supplies neither a good-count
 estimate nor a whole-word gain or case budget. Later refinements restrict
 these same original cells, so their none-code certificate stays available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

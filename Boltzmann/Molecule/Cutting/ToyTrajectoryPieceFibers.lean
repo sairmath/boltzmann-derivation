@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendPieces
-import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslatePieces
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendPieces
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslatePieces
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
+public import Mathlib.Logic.Equiv.Basic
 
 /-!
 # Original particle fibers and full maximal-piece assembly
@@ -12,6 +14,8 @@ are preserved. The full edge map is the existing sigma-fiber assembly of
 the supplied actual line-fiber maps; it is not selected from cardinalities.
 All carriers remain the original global maximal trajectory pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

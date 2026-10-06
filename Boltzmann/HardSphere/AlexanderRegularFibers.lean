@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+module
+
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
 
 /-!
 # Countable fibers of the actual regular-domain modified flow
@@ -11,6 +13,8 @@ stationary exceptional fallback. This does not make the global E-flow
 injective, and it does not assert measurable branch selection or the
 transfer-operator integral identity for arbitrary governing properties.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

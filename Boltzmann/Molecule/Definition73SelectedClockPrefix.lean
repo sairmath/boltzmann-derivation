@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
 
 /-!
 # Literal selected-clock prefix indices and actual historical incoming pairs
@@ -19,6 +21,8 @@ history. Restoring selected times changes none of these pairs. These are
 pointwise coordinate identities, not assumptions about source measures,
 clock independence, physical acceptance or Markov normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

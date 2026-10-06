@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroConclusion
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroConclusion
 
 /-!
 # Section 15: exact post-SELECT2 degrees in the outer current state
@@ -9,6 +11,8 @@ after selecting original atoms `B` is the degree in the actual outer state
 `S \\ B`. The proof uses the existing portwise nested-cut identity and the
 constructed incidence map, retaining inherited free and fixed boundaries.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

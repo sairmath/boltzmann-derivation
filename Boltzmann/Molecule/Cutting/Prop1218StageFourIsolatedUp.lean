@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Stage 4(i): an actual UP operation on an isolated upper subset
@@ -9,6 +11,8 @@ port-local equivalence of the actual free component with its original
 remainder. A single terminal UP trace then runs legally on that component,
 preserving the fixed complement and producing elementary outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

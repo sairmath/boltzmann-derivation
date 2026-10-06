@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualGeometricAbsorption
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
+module
+
+public import Boltzmann.HardSphere.Section5ActualGeometricAbsorption
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
 
 /-!
 # Exact free tail of the supported genuine geometric trajectory
@@ -12,6 +14,8 @@ flight law then integrates to the exact common free shear at every later
 time, with all original particles and the original endpoint retained.
 This is conditional on actual support and does not construct that support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

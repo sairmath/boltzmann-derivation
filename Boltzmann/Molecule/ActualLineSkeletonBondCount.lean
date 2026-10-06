@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact skeleton-bond counting on each original particle line
@@ -19,6 +21,8 @@ including O-only lines and original isolated empty lines, have no bonds.
 No terminal O-deletion, supplied counting equality, global parent
 acyclicity, or exclusion of parallel bonds or empty lines is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

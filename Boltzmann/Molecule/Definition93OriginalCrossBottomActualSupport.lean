@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
-import Boltzmann.Molecule.Definition93ActualCrossBottomZetaSeparation
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
+public import Boltzmann.Molecule.Definition93ActualCrossBottomZetaSeparation
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original Case 2 support on the actual native incidence fiber
@@ -23,6 +25,8 @@ cutoff are assumed. No transformed gap, contact, alignment, measurable
 profile, source, AE, L1 or finiteness hypothesis is introduced. This is
 a pointwise original-support theorem, not a conditional-measure law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

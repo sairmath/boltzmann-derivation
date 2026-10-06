@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The genuine initial maximal piece of an assembled particle line
@@ -26,6 +28,8 @@ explicit. No maximality, phase-alignment, velocity-jump, global
 admissibility, edge-to-piece equivalence, or Proposition 7.5 conclusion
 is assumed or silently substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

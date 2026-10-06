@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Adjacent-edge piece ordering inside one topological reduction
@@ -14,6 +16,8 @@ step of the Remark-3.9 uniqueness argument.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
-import Boltzmann.HardSphere.ExactAssociatedTransportAECongruence
+module
+
+public import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
+public import Boltzmann.HardSphere.ExactAssociatedTransportAECongruence
 
 /-!
 # Automatic AE congruence for the exact supported associated operators
@@ -20,6 +22,8 @@ measurability, integrability or L1-preservation theorem. It does not remove
 the molecule indicator or assert that every selected trajectory reduces
 to this fixed molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

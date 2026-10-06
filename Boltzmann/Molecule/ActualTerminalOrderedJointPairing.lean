@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalOrderedSource
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Signed joint pairing in the actual complete-terminal order
@@ -15,6 +17,8 @@ the signed original-source identity and finite ordered absolute integral.
 The profile consumer must discharge the explicit original L1 premise.
 No native terminal contact-kernel or full P8.18 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

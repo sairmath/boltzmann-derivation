@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
 
 /-!
 # Actual C cross-pair velocity proximity and its perpendicular volume bound
@@ -27,6 +29,8 @@ zero-radius cases. A small epsilon gain requires dimension at least two
 and is separate. This is not the position/tube cases, other fixed
 orientations, ambient-AE transport, unrestricted Delta or complete P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

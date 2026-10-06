@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEPenroseSource
-import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
-import Boltzmann.HardSphere.ExactPenroseEquation527CanonicalBoundary
-import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPenroseSource
+public import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
+public import Boltzmann.HardSphere.ExactPenroseEquation527CanonicalBoundary
+public import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
 
 /-!
 # Actual source with the original Penrose AL(F) multiplier
@@ -16,6 +18,8 @@ weight. Its nonzero support consumes the actual closed geometric history.
 No arbitrary replacement multiplier, external context builder or initial
 partition producer is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

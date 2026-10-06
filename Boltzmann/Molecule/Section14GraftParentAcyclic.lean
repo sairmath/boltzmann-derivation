@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftParentIncidence
+module
+
+public import Boltzmann.Molecule.Section14GraftParentIncidence
 
 /-! # Proposition 14.4: parent acyclicity of the literal original-branch graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

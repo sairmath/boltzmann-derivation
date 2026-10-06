@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
-import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
+module
+
+public import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
+public import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
 
 /-!
 # The original full truncation correlation reaches all actual whole classes
@@ -13,6 +15,8 @@ root epsilon scale, inverse tail factorials and physical width are unchanged.
 This is the actual source predecessor of Proposition 6.3, not its numerical
 rate or an unconditional construction of the I1 integral-rate contract.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

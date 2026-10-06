@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeClassRootIntegrable
-import Boltzmann.Estimates.Section14ActualTreeSeries
+module
+
+public import Boltzmann.Estimates.Section14TreeClassRootIntegrable
+public import Boltzmann.Estimates.Section14ActualTreeSeries
 
 /-! # Proposition 14.4: finite original-class sums commute with the physical root integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

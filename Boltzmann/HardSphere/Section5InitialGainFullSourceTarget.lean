@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness
-import Boltzmann.HardSphere.Section5InitialGainCandidateQualification
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+module
+
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness
+public import Boltzmann.HardSphere.Section5InitialGainCandidateQualification
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
 
 /-!
 # Actual full corrected sources inject into the gain-preserving target
@@ -13,6 +15,8 @@ entire source. The resulting finite-image reindexing has coefficient one.
 Only a weight already defined on the target classes is reindexed here;
 no coordinate function or integral is assumed to descend to that quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

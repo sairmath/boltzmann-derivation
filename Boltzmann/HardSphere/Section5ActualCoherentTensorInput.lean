@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
-import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
+module
+
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+public import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
 
 /-!
 # The actual finite coherent tensor input on the original particle labels
@@ -10,6 +12,8 @@ coherent cumulant on H and one-particle factors on its complement. Its
 permutation invariance reindexes this same sum, including the empty set.
 No expansion of the actual previous correlation is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

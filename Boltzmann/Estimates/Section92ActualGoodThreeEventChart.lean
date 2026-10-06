@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualGoodThreeEventVolume
-import Boltzmann.Molecule.ActualTopCAngularVariables
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodThreeEventVolume
+public import Boltzmann.Molecule.ActualTopCAngularVariables
 
 /-!
 # The slot phases of the fold's `{3}` chart and the good-`{3}` chart events
@@ -34,6 +36,8 @@ is enlarged by `‖s‖ ≤ ε`.
 
 Nonclaims: pure chart algebra; no molecule, chart parent, support or mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

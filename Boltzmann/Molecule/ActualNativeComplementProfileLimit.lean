@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualComplementPrintedFluxTransport
-import Boltzmann.Molecule.ActualJointComplementPrintedFluxTransport
-import Boltzmann.Molecule.ActualResidualSliceJointLimit
+module
+
+public import Boltzmann.Molecule.ActualComplementPrintedFluxTransport
+public import Boltzmann.Molecule.ActualJointComplementPrintedFluxTransport
+public import Boltzmann.Molecule.ActualResidualSliceJointLimit
 
 /-!
 # Native complementary profile approximation with the original printed flux
@@ -26,6 +28,8 @@ are retained. The conclusion concerns native complementary coordinates,
 not the original hybrid vector reader, a physical Q or a full Delta law.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

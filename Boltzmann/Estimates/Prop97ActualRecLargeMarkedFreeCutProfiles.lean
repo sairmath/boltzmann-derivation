@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeEdgeCarrier
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeEdgeCarrier
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
 
 /-!
 # The actual cut profiles of the same marked free carrier
@@ -9,6 +11,8 @@ The maps come from the fixed original marked selection and its full edge
 and port decoders. Local seriality transports the O chains used by cuts;
 no initial-link or whole particle-line isomorphism is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

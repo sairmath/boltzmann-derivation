@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
-import Boltzmann.Estimates.Prop1217ActualThreeCoupledNormalBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
+public import Boltzmann.Estimates.Prop1217ActualThreeCoupledNormalBound
 
 /-!
 # Actual Four source and normal estimate for complete coupled joint tests
@@ -13,6 +15,8 @@ epsilon factor. Both atom kinds and any original scheduled index remain.
 No whole-source integrability, numeric bound, source law, physical support
 or independent canonical fixed-tail identity is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

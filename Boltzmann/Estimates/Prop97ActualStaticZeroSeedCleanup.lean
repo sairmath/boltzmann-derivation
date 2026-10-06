@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
-import Boltzmann.Molecule.Cutting.Prop1218StageOne
-import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOriginalPowerConstants
-import Boltzmann.Molecule.Cutting.Prop133NativePairGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageOne
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOriginalPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop133NativePairGain
 
 /-!
 # The actual zero-seed SELECT continuation for an empty physical support
@@ -17,6 +19,8 @@ source. Their literal original run has zero Four cost, retains the actual
 UD/proper/no-top source, and pays only the real Z0 connection loss. This is
 the static predecessor for the empty-support raw terminal continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

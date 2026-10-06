@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
-import Boltzmann.Molecule.LineCollisionGraph
-import Mathlib.Data.List.NodupEquivFin
+module
+
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Actual indices of an original line traversal
@@ -15,6 +17,8 @@ At atom index `i`, the lower edge is edge `i` and the upper edge is edge
 `i + 1`. This is the original bottom-to-top traversal direction. The list
 length identity supplies only the two index bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

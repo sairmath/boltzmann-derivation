@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalSourceFactors
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.ActualTerminalSourceFactors
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Each actual terminal retains its own original epsilon normalization
@@ -11,6 +13,8 @@ The literal inherited terminal profile product is normalized one terminal
 at a time. This is the scalar input to the actual joint-profile consumer,
 not a singular kernel identity by itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

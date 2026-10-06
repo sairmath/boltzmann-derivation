@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutNativePins
-import Boltzmann.Estimates.Section14FirstCutInitialPins
-import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
+module
+
+public import Boltzmann.Estimates.Section14NextCutNativePins
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
+public import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
 
 /-!
 # Actual continued standard tuple reads ALL target fixed coordinates
@@ -11,6 +13,8 @@ fixed TOPs use the original ALL-fixed chart and the same free anchor.
 All private readback/pin inputs are discharged by actual ancestors in
 public. This supplies physical14.28/P6.1/Theorem1 OWN remainder gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequence
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequence
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
 
 /-!
 # Structural tagged lines and compatibility with the original pushout
@@ -10,6 +12,8 @@ carrier is explicitly equivalent to the old pushout on the identical
 source lines and labels; equality of unrelated labels is not a gluing rule.
 This isolates a compatibility check, not a final representative theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

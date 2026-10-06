@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 
 /-!
 # The first exceptional source in the original geometric piece product
@@ -11,6 +13,8 @@ the original marked source input and literal forest. The existing nonroot
 coordinate map and one-point product volume then give the SAME whole-Q
 majorant. No geometric measurability or finite-integral premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
-import Boltzmann.Molecule.Section10.Section12Consumers
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
+public import Boltzmann.Molecule.Section10.Section12Consumers
 
 /-!
 # Section 12 piece shapes without an independent physical hypothesis
@@ -12,6 +14,8 @@ the unchanged structures. The no-double-ov-segment hypothesis is no longer
 an input, and positive mass is not assumed. The literal UP execution,
 fullness and the original physical assembly parameters remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

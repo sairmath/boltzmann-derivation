@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The original outgoing pair retains the incoming relative-velocity bound
@@ -25,6 +27,8 @@ The exact translated-ball coefficient, unnormalized sphere and zero-radius
 cases remain. Other pairs and fixed orientations, position/tube geometry,
 unrestricted Delta and complete Proposition 9.2 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

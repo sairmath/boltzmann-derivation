@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderReductionLineParticles
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderReductionLineParticles
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Physical endpoints of a represented collision
@@ -15,6 +17,8 @@ pair. This is pointwise endpoint commutation, not an assumption of global
 line-particle injectivity. Both collision orientations and normals are
 retained, as is the existing incoming-value convention at time zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

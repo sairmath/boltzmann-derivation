@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # O-deletion normalization on the exact splice-admissible domain
@@ -19,6 +21,8 @@ maps show that the condition reflects through every deletion. It is therefore
 also necessary for a complete all-O deletion. Fullness remains a sufficient,
 but stronger, hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

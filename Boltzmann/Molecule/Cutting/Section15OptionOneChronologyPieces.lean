@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyWeak
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyWeak
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateDegree
 
 /-!
 # Option 1: port-form-based original piece transport at every record
@@ -10,6 +12,8 @@ port forms, rather than cardinality agreement, identify every original
 piece degree and three shape. Thus earlier recorded atoms have a genuine
 positive original piece degree for the weak time-goodness criterion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

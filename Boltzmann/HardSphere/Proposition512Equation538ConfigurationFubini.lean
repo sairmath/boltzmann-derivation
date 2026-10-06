@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Product Fubini and the integrated complement-flow step in equation (5.38)
@@ -21,6 +23,8 @@ It does not interchange an infinite molecule or particle-number series with
 an integral, identify a retained projection fiber with a label subset, or
 assert the complete equations (5.38)--(5.39).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

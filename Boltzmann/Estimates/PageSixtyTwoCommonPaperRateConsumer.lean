@@ -1,14 +1,16 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
-import Boltzmann.Estimates.PageSixtyTwoCommonPaperRateThreshold
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
+public import Boltzmann.Estimates.PageSixtyTwoCommonPaperRateThreshold
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Consume the canonical common allocation at selected final time
@@ -47,6 +49,8 @@ upper-dimensional or lattice-cover premise.  The real Maxwellian amplitude
 remains under `ENNReal.ofReal`; no sign or actual-bound identification is
 manufactured.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

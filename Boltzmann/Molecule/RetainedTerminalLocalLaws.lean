@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SoleComponentFixedBoundary
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Molecule.SoleComponentFixedBoundary
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Actual retained terminal laws at their literal current boundary
@@ -18,6 +20,8 @@ completed free tuple. No profile law, vector-only law, per-terminal epsilon
 scalar, new tree, or source/AE/matching premise is introduced. These kernels
 have the exact dependent input type of the existing finite update executor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

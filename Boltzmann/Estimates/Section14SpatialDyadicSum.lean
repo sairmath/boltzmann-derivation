@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DyadicGaussianSummability
-import Boltzmann.Estimates.Section14SpatialBallBolBound
+module
+
+public import Boltzmann.Estimates.DyadicGaussianSummability
+public import Boltzmann.Estimates.Section14SpatialBallBolBound
 
 /-!
 # Proposition 14.3: finite spatial count after velocity-tail summation
@@ -9,6 +11,8 @@ summed against the published dyadic Gaussian coefficients. Its finiteness
 is proved using the existing affine-polynomial Gaussian summability.
 The subsequent paper-specific logarithmic parameter bound is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

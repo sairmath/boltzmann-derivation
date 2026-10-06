@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15WeakCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakCharge
 
 /-!
 # Section 15: the weak-degeneracy alternatives of good-three
@@ -14,6 +16,8 @@ All end witnesses and all support-wide inequalities retain their original
 identities. In particular a weak velocity test is not silently changed to
 an inequality between arbitrary edges or to pointwise varying witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ODeletionInitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionInitialLinkFactor
 
 /-!
 # The literal equation-(7.8) bottom weight under actual O-deletion
@@ -21,6 +23,8 @@ No fullness, epsilon positivity, density nonnegativity, link boundary
 selection, observable-descent premise or physical realization is added.
 This is a pointwise weight identity, not an unrestricted Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

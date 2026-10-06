@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors
 
 /-!
 # Canonical-H0 finite signed sum for the concrete unordered Penrose output
@@ -43,6 +45,8 @@ termwise statement is inferred from an aggregate equality.  Proposition
 5.18, its estimate (5.71), the complete passage through (5.80)--(5.82), the
 zero-time correlation bound, and Theorem 1 remain unproved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

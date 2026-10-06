@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Local-clock edge phases of an actual associated reduction
@@ -31,6 +33,8 @@ Definition-7.3 configuration. No outgoing germ, strict contact coefficient,
 physical-indicator factorization, or reverse trajectory construction is
 claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

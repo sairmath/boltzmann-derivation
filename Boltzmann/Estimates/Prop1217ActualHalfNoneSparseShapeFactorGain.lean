@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeNumeric
-import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeNumeric
+public import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 
 /-!
 # Original full-rho gain and permitted shapes on ONE actual cutting
@@ -11,6 +13,8 @@ sparse original-witness and far-factor gain through the original full
 pre-deletion rho/C11 bound. No second tally supplies the shape facts;
 this is the same constructive cutting throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

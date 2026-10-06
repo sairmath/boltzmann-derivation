@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.Molecule.LayerCutLabeledMolecule
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
 
 /-!
 The actual selected cut of an arbitrary candidate retains the source piece's
@@ -18,6 +20,8 @@ ends. If a consumed original endpoint was fixed, its status is not restored
 by that cut. These stored-layer and label laws neither assume away that
 separate form boundary nor assert a complete cut isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

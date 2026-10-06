@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # The simultaneous phase shift used to localize the single original root
@@ -11,6 +13,8 @@ be translated between root phases. This is the local algebra required to
 localize the existing mixed joint source limit at one retained root in
 Section 14, before (14.28)/P6.1. No pointwise source identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

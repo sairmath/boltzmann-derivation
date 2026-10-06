@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.LayerCutEdgeForms
-import Boltzmann.HardSphere.Equation588GlobalPortRedirection
-import Boltzmann.HardSphere.LayerCutCompressionBoundary
-import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
+module
+
+public import Boltzmann.Molecule.LayerCutEdgeForms
+public import Boltzmann.HardSphere.Equation588GlobalPortRedirection
+public import Boltzmann.HardSphere.LayerCutCompressionBoundary
+public import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
 
 /-!
 # Actual port-edge recovery retains original nonempty end status
@@ -18,6 +20,8 @@ Source: Definition 3.1(1b), printed pages 25--26; (5.87)--(5.88), pages
 fixed/free cutting operation in Definition 8.3. No end status is inferred
 from a port count, and no full edge equivalence or reverse kernel is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

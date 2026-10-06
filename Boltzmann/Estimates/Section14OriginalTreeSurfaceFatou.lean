@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
-import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
+public import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
 
 /-!
 # Proposition 14.4: the original zero-radius source from positive radii
@@ -10,6 +12,8 @@ and the finite flux stay fixed. Fatou's lemma is applied to the existing
 finite product of native angular measures and the proven positive-radius
 retained-source identity; no replacement kernel is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

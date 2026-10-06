@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSaltationDeterminant
+module
+
+public import Boltzmann.HardSphere.AlexanderSaltationDeterminant
 
 /-!
 # Product block determinants
@@ -7,6 +9,8 @@ These finite-dimensional identities retain the arbitrary off-diagonal block.
 They are used for the actual collision derivative and the free-flight shears;
 neither identity assumes that the map itself is block diagonal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

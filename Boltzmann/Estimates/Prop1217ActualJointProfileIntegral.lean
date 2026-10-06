@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualJointProfileSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualJointProfileSplitting
 
 /-!
 # Original signed integral decomposition with quantitative profile cost
@@ -9,6 +11,8 @@ explicit exponential atom-plus-support bound. This provides actual branch
 L1 and exact scaled summation on the unchanged source measure. Integrating
 the cutting factors and uniform existential good witnesses remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

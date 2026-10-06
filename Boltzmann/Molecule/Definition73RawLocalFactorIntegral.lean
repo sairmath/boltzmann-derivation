@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Actual state updates as literal radial and vector-factor integrals
@@ -20,6 +22,8 @@ identification remain separate. No positivity, finite mass, Markov law,
 physical indicator, exceptional-set removal or chronological restriction
 is assumed or concluded here. All real diameters and dimensions remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

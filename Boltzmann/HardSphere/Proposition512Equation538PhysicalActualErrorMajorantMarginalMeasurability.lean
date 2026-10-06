@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssemblyCrossTail
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssemblyCrossTail
 
 /-!
 # Marginal measurability of the majorant factorial tail term
@@ -24,6 +26,8 @@ measurability on the ambient configuration space is exactly what the finite
 inverse-branch reduction produces.  The signed actual-term family is
 unchanged and is still per-root, and no measurability is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

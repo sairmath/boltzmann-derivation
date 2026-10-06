@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: Case B of Proposition 12.11
@@ -17,6 +19,8 @@ the namespace `Proposition97Qualified.NoOBorn`, of
 `c12_recLarge_caseB_producer_export` (with the original heartbeat budget), with
 the same proofs and the trace conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

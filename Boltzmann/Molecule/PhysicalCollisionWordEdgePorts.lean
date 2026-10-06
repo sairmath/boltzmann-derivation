@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Actual edge-port fibers of a physical collision word
@@ -16,6 +18,8 @@ bond arity, one-port nonempty ends and port-free empty ends. Untouched
 physical particles retain their empty edge. No line-path certificate,
 layer data, trajectory, terminal convention or reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

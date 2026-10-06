@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly
 
 /-!
 # Generic physical Tonelli assembly from paper-root provenance
@@ -27,6 +29,8 @@ is not inferred from the realized enumeration and does not identify the two
 carriers.  No surjectivity, placement coverage, orbit constancy, or new
 `FullFlow` premise is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

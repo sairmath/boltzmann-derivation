@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
+module
+
+public import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 
 /-!
 # Actual whole union source with retained fixed-side chains
@@ -13,6 +15,8 @@ This is a vector-source identity for the SAME jointly measurable test.
 Original fixed parameters are glued unchanged. It does not infer contact
 measure composition from support or assert a whole cut-tree profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

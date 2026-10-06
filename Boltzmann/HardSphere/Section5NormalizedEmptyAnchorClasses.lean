@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5NormalizedAnchorSectors
-import Boltzmann.HardSphere.Section5ActualSectorNormalization
+module
+
+public import Boltzmann.HardSphere.Section5NormalizedAnchorSectors
+public import Boltzmann.HardSphere.Section5ActualSectorNormalization
 
 /-!
 # Original class contributions vanish when the minimal anchor is absent
@@ -9,6 +11,8 @@ the proved unchanged-anchor construction puts it in the minimal sector.
 Consequently absence at the minimal sector makes every original normalized
 placement fiber empty. Oversized classes retain their existing zero branch.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

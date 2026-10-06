@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
-import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
+public import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
 
 /-!
 # Literal factor products from the whole general cut to its outputs
@@ -23,6 +25,8 @@ fixed anchor, singular measure, sharp integration domain, initial-link
 factor, SAME-Q operator identity, or factorization of an arbitrary global
 profile is asserted. Cross-side initial links remain in the whole data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

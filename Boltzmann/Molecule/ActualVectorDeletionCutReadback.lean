@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.ActualVectorJointCutReadback
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.ActualVectorJointCutReadback
 
 /-!
 # Original vector-source readback through a partial deletion prefix and cut tree
@@ -19,6 +21,8 @@ fixed-top conditional distribution is assumed. Radial factors, flux, physical
 Q/Delta identification and realization of general operation syntax remain
 outside this pointwise/readback result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

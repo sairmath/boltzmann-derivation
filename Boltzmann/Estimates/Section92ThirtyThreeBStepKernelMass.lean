@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLaws
 
 /-!
 # The mass of the `{33B}` step kernel through its leaf kernel
@@ -19,6 +21,8 @@ is how the pointwise Proposition 9.3(2) bound of the leaf kernel pays the
 
 Nonclaims: no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

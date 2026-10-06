@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotential
-import Boltzmann.Molecule.Cutting.ToyProper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotential
+public import Boltzmann.Molecule.Cutting.ToyProper
 
 /-!
 # Model II: the actual carriers after one-mark component cleanup
@@ -8,6 +10,8 @@ Every surviving old marked atom belongs to a retained component: that
 component also contains its distinct newly marked boundary atom. Removing
 whole other components leaves all degrees in the retained carrier unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

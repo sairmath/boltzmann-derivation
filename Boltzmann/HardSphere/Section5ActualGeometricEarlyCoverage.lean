@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
-import Boltzmann.HardSphere.Section5ActualGeometricPrefix
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
+public import Boltzmann.HardSphere.Section5ActualGeometricPrefix
 
 /-!
 # Arbitrary whole geometric witnesses retain every genuinely earlier layer
@@ -10,6 +12,8 @@ SAME closed history; their early-layer coverage then returns to the
 original mixed history. No global admissibility is inferred merely from
 an original associated reduction's local admissibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

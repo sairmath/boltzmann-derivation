@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original cross-velocity gain at an actual fixed top
@@ -34,6 +36,8 @@ law, readback, finite-source mass, L1 or ambient-AE trace is assumed.
 Other pairs, logarithmic/own-norm consumers, unrestricted Delta and full
 Proposition9.2/Section6 closure remain outside this elementary estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

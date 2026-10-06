@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217EffectivePartnerCharges
-import Boltzmann.Estimates.Prop1217OriginalHalfInitialSupport
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Estimates.Prop1217EffectivePartnerCharges
+public import Boltzmann.Estimates.Prop1217OriginalHalfInitialSupport
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # Actual injective endpoint charges for retained initial-link alternatives
@@ -13,6 +15,8 @@ the actual initial-link-within alternatives and derive the exceptional
 partner bound from this injectivity and the replacement's OWN pair degree.
 The size of the initial-link exception set still needs Proposition 12.9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

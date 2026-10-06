@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14InputTwist
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+module
+
+public import Boltzmann.Molecule.Section14InputTwist
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
 
 /-!
 # The literal (14.1) input decreases after deleting the extra error O
@@ -12,6 +14,8 @@ actual retained input on every regular original contact state, including
 signed densities. This is the concrete test used in the fixed-root
 error deletion comparison; no observable-descent hypothesis is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

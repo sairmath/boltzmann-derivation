@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5DiscardedCanonicalBase
-import Boltzmann.HardSphere.Section5ActualMoleculeChartComparison
+module
+
+public import Boltzmann.HardSphere.Section5DiscardedCanonicalBase
+public import Boltzmann.HardSphere.Section5ActualMoleculeChartComparison
 
 /-!
 # Original C components in the exact restricted physical chart
@@ -8,6 +10,8 @@ The old complete canonical-restriction flattening supplies the component
 isomorphisms. The subset normalization changes only physical coordinates;
 the original component decoder and all of its particle labels remain.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

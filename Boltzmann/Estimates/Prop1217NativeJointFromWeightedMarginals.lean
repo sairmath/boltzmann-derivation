@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
+module
+
+public import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
 
 /-!
 # Weighted native marginals identify the complete joint source
@@ -12,6 +14,8 @@ not the false claim that arbitrary sigma-finite measures agreeing on all
 rectangles must agree. No finite boundary marginal or independent-source
 assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySortedGhost
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedGhost
 
 /-!
 # The actual adjacent swap at one simple affine event
@@ -10,6 +12,8 @@ permutation. Neither adjacency nor the permutation relation is an input.
 These statements concern finite sorting at an event; they do not assume or
 conclude a physical collision law or a temporal right limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

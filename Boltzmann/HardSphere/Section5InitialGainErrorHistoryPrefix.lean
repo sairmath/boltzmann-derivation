@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryRaw
-import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5NativeGeometricPrefixStep
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryRaw
+public import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5NativeGeometricPrefixStep
 
 /-!
 # The corrected actual prefix inside its appended exceptional whole
@@ -10,6 +12,8 @@ actual appended whole. The sole new finite induction keeps the unchanged
 terminal birth factor as a complementary factor, and reuses the proven
 native insert-step algebra. Its zero input is the complete corrected leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

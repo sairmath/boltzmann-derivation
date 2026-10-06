@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TErrorGeometry
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Section14TErrorGeometry
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # The same fixed root and complementary top volume after error deletion
@@ -12,6 +14,8 @@ to the complementary top lines of the two paper root-boundary molecules.
 Its phase chart preserves native volume with coefficient one. Both top
 charts keep the supplied root phase, for every value of that phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

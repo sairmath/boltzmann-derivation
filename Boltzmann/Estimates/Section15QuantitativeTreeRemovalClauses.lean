@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
 
 /-!
 # Section 15 tree, file 9: Definition 3.20(4) for `M°`
@@ -21,6 +23,8 @@ corrected lower clause (1d).
 Nonclaims: the particle-large trigger is not produced here (it comes from
 FRONT's same-E provenance); nothing about Proposition 9.7 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

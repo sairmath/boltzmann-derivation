@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGreedy
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGreedy
 
 /-!
 # Definitions 11.4 and 11.13: the main toy cutting state machines
@@ -13,6 +15,8 @@ the lower atom's internal removal first, as the paper prescribes.
 These are legal-operation definitions. They contain no assumed elementarity,
 properness-preservation theorem, or global count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

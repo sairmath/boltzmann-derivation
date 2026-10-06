@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
-import Boltzmann.Estimates.Prop97LargeRootSplitChart
-import Boltzmann.Molecule.Section14RecordedOperation
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
+public import Boltzmann.Estimates.Prop97LargeRootSplitChart
+public import Boltzmann.Molecule.Section14RecordedOperation
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # The Choice 2 word on a deletion target (cc, P12.11)
@@ -45,6 +47,8 @@ The once-only gain ledger follows from `gainPaidOnce_of_legal` and
 Nonclaims: no Case A complement, no `ρ`, constant, threshold, leaf-count
 bound or (9.51) estimate, and no `Output` is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

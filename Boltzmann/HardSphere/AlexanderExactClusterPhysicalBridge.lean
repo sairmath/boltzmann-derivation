@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExactClusterExcess
-import Boltzmann.HardSphere.AlexanderReductionCollisionGraphIso
+module
+
+public import Boltzmann.HardSphere.AlexanderExactClusterExcess
+public import Boltzmann.HardSphere.AlexanderReductionCollisionGraphIso
 
 /-!
 # Exact source clusters and actual physical incoming clusters
@@ -16,6 +18,8 @@ event carrier; it is not silently applied at an actual collision time. This
 module assumes neither a truncation bound nor an unproved source history
 oracle, and does not identify the printed atom-count and particle-count gates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

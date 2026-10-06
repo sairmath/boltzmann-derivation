@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerProperSingle
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerProperSingle
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
 
 /-!
 # The general C/O single-loss geometry for Lemma 13.14
@@ -9,6 +11,8 @@ one four-to-three change in each actual current ordinary component. This
 is a geometric invariant, containing no execution or output counts. The
 first actual singleton cut constructs it from original properness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

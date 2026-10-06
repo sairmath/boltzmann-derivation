@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Every backward growing history satisfies all visited original contacts
@@ -26,6 +28,8 @@ restricted to a fixed fiber; no new kernel or support assumption is used.
 Mixed fixed-bottom/top conditioning, unrestricted Delta and the complete
 fixed-end/star operator of Proposition 8.14 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

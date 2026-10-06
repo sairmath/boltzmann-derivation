@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyForest
 
 /-!
 # Definitions 11.4 and 11.13: the lower greedy cuts
@@ -10,6 +12,8 @@ recorded. The surviving ambient state changes by the whole macro carrier.
 The internal degrees are read on the existing ambient cut-state carrier,
 as in the existing `PieceIsThirtyThreeA` definition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

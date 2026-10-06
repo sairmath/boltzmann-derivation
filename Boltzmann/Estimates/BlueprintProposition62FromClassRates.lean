@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.BlueprintClassIntegralRateContract
-import Boltzmann.Estimates.Section6ActualCumulantIntegralSum
-import Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum
-import Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum
-import Boltzmann.Estimates.Section6RegularDoubleSum
-import Boltzmann.Estimates.Section6ErrorDoubleSum
-import Boltzmann.Estimates.BlueprintUniformClassRateSums
+module
+
+public import Boltzmann.Estimates.BlueprintClassIntegralRateContract
+public import Boltzmann.Estimates.Section6ActualCumulantIntegralSum
+public import Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum
+public import Boltzmann.Estimates.Section6ActualFirstLayerErrorIntegralSum
+public import Boltzmann.Estimates.Section6RegularDoubleSum
+public import Boltzmann.Estimates.Section6ErrorDoubleSum
+public import Boltzmann.Estimates.BlueprintUniformClassRateSums
 
 /-!
 # The actual Proposition 6.2 consumer of I1
@@ -17,6 +19,8 @@ summation. No whole Q is identified across arbitrary quotient classes.
 The uniform scalar adapter is the remaining prerequisite for a threshold
 independent of the selected positive time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

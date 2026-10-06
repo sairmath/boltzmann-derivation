@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition73PrintedResidualDirac
-import Mathlib.MeasureTheory.Group.MeasurableEquiv
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition73PrintedResidualDirac
+public import Mathlib.MeasureTheory.Group.MeasurableEquiv
 
 /-!
 # Native complementary O residuals with the original radial Jacobian
@@ -19,6 +21,8 @@ determinant or ordinary-volume identity is restricted to a singular zero slice.
 The weight is radial flux, not the printed epsilon-normal flux away from
 contact. No global history/source transport or profile limit is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Isomorphism naturality of associated-integral coordinates
@@ -16,6 +18,8 @@ root and non-root coordinates commutes exactly with a molecule-data
 isomorphism.  No statement about physical natural-number labels or a Penrose
 operator is made here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

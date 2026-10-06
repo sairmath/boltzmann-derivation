@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 
 /-!
 # Exact edge fibers and structural hypotheses of a free toy piece
@@ -6,6 +8,8 @@ import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 All fiber counts are consequences of the actual port projection. The
 no-parallel-ov-segment condition remains an explicit source assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

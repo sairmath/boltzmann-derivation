@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
+module
+
+public import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
 
 /-!
 # Actual boundary sweeps preserve segments spanning both boundaries
@@ -9,6 +11,8 @@ guard and degree-two count would make that same intact port fixed. The
 O-case uses the actual serial partner. Induct over the exact boundary sweep
 while deriving its two guards, without an Opt1Geometry premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

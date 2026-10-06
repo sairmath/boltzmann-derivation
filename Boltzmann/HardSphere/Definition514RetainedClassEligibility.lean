@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514CanonicalResidualRootDescent
-import Boltzmann.HardSphere.Definition514SingleComponentExactT
-import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactorization
-import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalResidualRootDescent
+public import Boltzmann.HardSphere.Definition514SingleComponentExactT
+public import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactorization
+public import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
 
 /-!
 # Retained-class eligibility for equations (5.61) and (5.69)
@@ -28,6 +30,8 @@ literal previous-label set is made.  The canonical normalized residual is a
 witness.  No ambient-molecule/class-family bijection, summand factorization,
 or Proposition 5.16 recurrence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

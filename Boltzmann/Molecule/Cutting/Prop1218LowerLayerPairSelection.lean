@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerPairSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerPairSelection
 
 /-!
 # Actual fewest-bonds selection within the lower repair carrier
@@ -8,6 +10,8 @@ are measured in the whole current state. The existing literal segment
 constructor and the minimum of actual bond-edge counts select the pair.
 Upper marked pairs are not candidates for MAINUD (4).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

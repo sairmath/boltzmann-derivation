@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
-import Mathlib.Data.Sym.Card
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
+public import Mathlib.Data.Sym.Card
 
 /-!
 # Fixed-count raw-carrier reduction for Remark 5.13
@@ -21,6 +23,8 @@ conditions and well-formed incidence:
 No collision-atom estimate is asserted or constructed here.  In particular,
 the final premise is a sufficient uniform bound, not a theorem of the paper.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

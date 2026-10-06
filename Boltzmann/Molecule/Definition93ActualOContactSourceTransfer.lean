@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The legal O second-output contact branch under the actual retained source
@@ -24,6 +26,8 @@ remain unchanged, and no integrability or source identity is assumed.
 This module does not assert the forbidden O j=3 contact gain, a two-atom
 mixed-fixed cut identity, unrestricted Delta or full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

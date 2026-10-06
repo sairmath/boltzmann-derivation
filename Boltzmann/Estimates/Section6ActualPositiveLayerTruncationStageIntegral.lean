@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.Section5SourcePieceOperators
-import Boltzmann.Molecule.RawComposedFiberEquivalence
-import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.Section5SourcePieceOperators
+public import Boltzmann.Molecule.RawComposedFiberEquivalence
+public import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
 
 /-!
 # Original source-piece causal stages preserve complete joint input mass
@@ -14,6 +16,8 @@ predecessor sums retain every initial point. This is the mass law consumed
 by the supported geometric-to-causal comparison for Proposition 6.3;
 no unconditional equality of the two governing rules is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalSequenceSections
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSequenceSections
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
 
 /-!
 # Encode every actual regular sequence in the original recursive carrier
@@ -10,6 +12,8 @@ recursive choice is the original piece class with its actual previous
 root subset, and the leaf is the supplied complete realizing forest.
 The resulting realized sequence is literally the input sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

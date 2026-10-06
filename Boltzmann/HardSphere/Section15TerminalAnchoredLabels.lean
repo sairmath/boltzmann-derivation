@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
 
 /-!
 # A genuine pushout labeling preserving EVERY actual terminal label
@@ -18,6 +20,8 @@ Transport of their intermediate root indices, initial-link factors and
 integrals remains a separate obligation; a molecular majorant does not
 follow from this labeling construction alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

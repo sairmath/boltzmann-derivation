@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathForest
-import Boltzmann.Molecule.Cutting.ToyPathLayer
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathForest
+public import Boltzmann.Molecule.Cutting.ToyPathLayer
 
 /-!
 # Literal-label root descent of the alternating path
@@ -10,6 +12,8 @@ layer descends into the complete previous label set by the existing
 membership alternative of Definition 5.14. No directed ancestry or
 positive-layer premise is added to this undirected structural condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

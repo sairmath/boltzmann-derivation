@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OrientedFirstReversePairReadback
-import Boltzmann.Molecule.Definition93OrientedRetainedTopPairIntegral
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition93OrientedTopAssemblyReadback
+module
+
+public import Boltzmann.Molecule.Definition93OrientedFirstReversePairReadback
+public import Boltzmann.Molecule.Definition93OrientedRetainedTopPairIntegral
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition93OrientedTopAssemblyReadback
 
 /-!
 # The oriented two-atom retained-top source in native contact coordinates
@@ -27,6 +29,8 @@ This remains a retained-TOP source formula: it does NOT condition the
 original fixed F.bottom0, identify the two actual cut-output raw kernels,
 or establish the full mixed-fixed cutting identity (9.26).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

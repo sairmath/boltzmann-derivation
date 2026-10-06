@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
-import Boltzmann.Molecule.Section14ThreePortExclusions
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
+module
+
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
+public import Boltzmann.Molecule.Section14ThreePortExclusions
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
 
 /-!
 # The near gain of a sided `{3}` leaf (helper of the proof of `TallyNearStatement`)
@@ -29,6 +31,8 @@ nonnegative on regular contact), the radius of the localization is absorbed in t
 position exponent `Cx` of the factory, and the factory's log exponent is at most
 `(d+1) max 0 Cv + 3` for `d ≥ 2`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

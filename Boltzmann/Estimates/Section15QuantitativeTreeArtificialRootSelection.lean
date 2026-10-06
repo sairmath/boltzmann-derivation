@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # Section 15 tree, file 10: choosing the artificial roots
@@ -23,6 +25,8 @@ never chosen.
 Nonclaims: nothing about the qualification of the artificial-root molecule
 is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

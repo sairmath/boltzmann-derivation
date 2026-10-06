@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
-import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
+public import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 /-!
 # The genuine initial cumulant as a local signed tail series
@@ -12,6 +14,8 @@ sum may be put inside the particle-number sum and the tail integral using
 the already proved native absolute convergence and section L1 statements.
 No ambient equation-(5.79) summand is identified with a local cumulant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

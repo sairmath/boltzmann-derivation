@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
-import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
 
 /-!
 # Actual realized original entry for the same partial deletion prefix
@@ -11,6 +13,8 @@ NoTwo property through existing physical theorems. These original facts
 then propagate along the same actual prefix. No original or target NoTwo,
 target regularity, phase alignment, or all-C completion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

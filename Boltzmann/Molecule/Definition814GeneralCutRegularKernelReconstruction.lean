@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Exact reconstruction by the actual cut regular-contact kernel
@@ -28,6 +30,8 @@ is asserted here. In particular, no target contact, diagonal, fullness,
 fixed-end disintegration, or unit-mass premise is added to the actual
 source-kernel and source-joint consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

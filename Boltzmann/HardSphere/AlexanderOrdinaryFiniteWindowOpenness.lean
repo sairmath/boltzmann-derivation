@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
-import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
+public import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
 
 /-!
 # Openness of the entire literal ordinary finite-window existence domain
@@ -17,6 +19,8 @@ or nonsimultaneous sufficient subdomain. The local gluing helper accepts
 internal interval-transition witnesses; the final openness theorem
 constructs both from the given original and assumes no such certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

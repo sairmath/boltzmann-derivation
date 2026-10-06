@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
+module
+
+public import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
 
 /-!
 # Actual complete-deletion chains for the Definition-5.14 components
@@ -19,6 +21,8 @@ the actual single-root components, including empty residuals and atom-free
 lines. It supplies neither prescribed-flow compatibility nor the physical
 operator identity (5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

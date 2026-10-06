@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14DescendantSubmolecule
-import Boltzmann.Molecule.AllLineAtomPrefixBranchPresentation
-import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmolecule
+public import Boltzmann.Molecule.AllLineAtomPrefixBranchPresentation
+public import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
 
 /-!
 # Proposition 14.4: literal branch lines and ordered ports
@@ -9,6 +11,8 @@ These are coordinate readers for the already constructed actual child.
 They reuse its existing prefix and component restriction, without choosing
 another submolecule or assuming an alignment of the local collision inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

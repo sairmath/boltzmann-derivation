@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeComposite
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeTransport
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeComposite
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeTransport
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 
 /-!
 # Section 15 tree, file 12: the particle-large branch producer
@@ -24,6 +26,8 @@ The producer's root cap is `s ≤ Λℓ`; FRONT's cap `s ≤ A_L` gives it by (1
 Nonclaims: GAIN's caps producer is a premise here, not a result; no class
 rate, time integration or (6.4)-type estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

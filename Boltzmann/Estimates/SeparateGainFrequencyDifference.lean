@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
+module
+
+public import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
 
 /-!
 # Separate physical gain and loss-frequency difference bounds
@@ -17,6 +19,8 @@ The pointwise density-difference bound remains explicit generic data.
 No spatial regularity, time continuity, reserve, norm, iteration invariant,
 or convergence is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeClassInputIntegral
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
+module
+
+public import Boltzmann.Estimates.Section14TreeClassInputIntegral
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
 
 /-! # Proposition 14.4: the actual original class terms inherit the paper's uniform tree bound -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

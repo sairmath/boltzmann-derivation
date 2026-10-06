@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualRefinedBadPairFamily
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRefinedBadPairFamily
 
 /-!
 # Actual singleton bad33A geometry
@@ -10,6 +12,8 @@ produces near position, near velocity and equal-layer witnesses. This is
 not the invalid inference from not-uniform-far to uniform-near on an
 arbitrary support; the singleton identity is proved from the actual run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

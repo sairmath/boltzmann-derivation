@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCarrierBridges
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCarrierBridges
 
 /-!
 # Target-side equivalences of the canonical cluster reconstruction
@@ -15,6 +17,8 @@ naming lemmas.
 Everything here is proved; the remaining commuting laws and the
 source-quotient equivalences are later stages.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

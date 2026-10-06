@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualEquation56
-import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualEquation56
+public import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
 
 /-!
 # Actual equation (5.6) on any literal subset with frozen complement
@@ -9,6 +11,8 @@ original subset chart. The existing extended-to-partial fiber proof applies
 to actual representatives. One ambient output conull set precedes every
 full density, including the empty subset and arbitrary frozen coordinates.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

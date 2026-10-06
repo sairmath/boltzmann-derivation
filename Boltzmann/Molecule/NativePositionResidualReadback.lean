@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativePositionResidualDerivative
-import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
+module
+
+public import Boltzmann.HardSphere.NativePositionResidualDerivative
+public import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
 
 /-!
 # The actual two-partner joint realizes the signed position residual
@@ -22,6 +24,8 @@ No normal-alignment, contact, support or residual equation is assumed.
 These are pointwise identities, not injectivity, a source transformation,
 a fixed-boundary conditional law or a physical Delta statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

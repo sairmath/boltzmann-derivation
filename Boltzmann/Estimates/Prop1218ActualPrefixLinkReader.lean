@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
 
 /-!
 # Actual original initial links through a partial O-deletion prefix
@@ -8,6 +10,8 @@ of original bottom ends is carried to the literal target pair, including
 empty ends and diagonal links. Membership in the original link collection
 is preserved and reflected; no new link relation is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

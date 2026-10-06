@@ -1,6 +1,8 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate
-import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRate
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate
+public import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRate
 
 /-!
 # Raw-aggregate generated zero-time rate
@@ -59,6 +61,8 @@ printed equation (5.81) or the complete equation (5.82), supply the missing
 `B0` estimate, or establish the positive-time part of Proposition 5.18.
 Accordingly they do not prove Proposition 5.18 in full or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

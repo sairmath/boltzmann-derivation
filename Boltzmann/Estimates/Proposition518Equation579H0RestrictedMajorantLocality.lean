@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
 
 /-!
 # Locality of the canonical-`H0` selected and weighted majorants
@@ -53,6 +55,8 @@ made.  The module does not construct molecule data, `L1`, an endpoint forest,
 or the complete `L1 union L2`; prove full signed (5.79), the complete displayed
 (5.82), Proposition 5.18, the zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

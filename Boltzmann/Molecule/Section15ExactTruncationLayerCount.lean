@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
-import Boltzmann.Molecule.LayerCutRawParentAcyclic
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+public import Boltzmann.Molecule.LayerCutRawParentAcyclic
 
 /-!
 # Original induced-bond counting for a genuine temporal layer
@@ -13,6 +15,8 @@ plus the ORIGINAL induced-atom recollision number. No all-C assumption,
 simple-graph approximation, rank correspondence hypothesis or final
 truncation-enumeration conclusion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

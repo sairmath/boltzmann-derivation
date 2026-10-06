@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
 
 /-! # Section 14: the original finite surface flux is finite at every diameter -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Recovering the actual source from independent native terminal outputs
@@ -13,6 +15,8 @@ This permits substitution at a singular current copied boundary. The
 terminal singleton/all-C/top-fixed scope is unchanged. All empty coordinates,
 signed clocks and infinite nonnegative tests are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

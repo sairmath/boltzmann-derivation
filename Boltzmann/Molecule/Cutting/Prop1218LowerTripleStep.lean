@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperTriple
-import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperTriple
+public import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
 
 /-!
 # The intermediate state of the distance-two triple repair
@@ -9,6 +11,8 @@ the first endpoint therefore leaves the other endpoint and its segment to
 the center unchanged, while the center drops from four to three. The two
 literal steps have shapes Three then 33, and no intermediate degree two.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

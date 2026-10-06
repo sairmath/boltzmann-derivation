@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5ActualReductionHistoryGate
-import Boltzmann.HardSphere.Section5AppendStrictCollisionGraph
+module
+
+public import Boltzmann.Molecule.Section5ActualReductionHistoryGate
+public import Boltzmann.HardSphere.Section5AppendStrictCollisionGraph
 
 /-!
 # Original atom-time computation of the composed pair gate
@@ -9,6 +11,8 @@ strict-past atom graphs. Its cap/rank predicate is a finite measurable
 partition in both original time tuples. All particles and parallel events
 remain, and the incoming query convention is unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

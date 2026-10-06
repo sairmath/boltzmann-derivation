@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
-import Boltzmann.Molecule.Definition93ActualThirtyThreeASharpDomainProfileLimit
-import Mathlib.Algebra.Order.Group.MinMax
+module
+
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeASharpDomainProfileLimit
+public import Mathlib.Algebra.Order.Group.MinMax
 
 /-!
 # Signed compact sharp-domain profile limit on the original whole33A source
@@ -20,6 +22,8 @@ is added for Q. The profiles retain their existing nonnegative compact
 unit-mass scope. This is a joint regular-source limit, not a physical
 Delta identity or a pointwise conditional law at every fixed parameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicCarriers
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicCarriers
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Actual historical/direct B edge carriers on their atomic restrictions
@@ -16,6 +18,8 @@ atom-bearing component proof; original ALL EMPTY is still exterior once.
 This does not yet identify physical endpoint layers, internal links or
 canonical source measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

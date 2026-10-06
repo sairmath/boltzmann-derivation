@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedSelection
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedSelection
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # The regular Penrose construction uses only componentwise edge order
@@ -14,6 +16,8 @@ This is the order-locality step needed before applying physical relabeling.
 It is not a global order-isomorphism assumption, and it makes no Case-2
 claim. No dynamics or raw-fiber almost-everywhere conclusion occurs here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

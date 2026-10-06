@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 
 /-!
 # Actual Definition-5.14 owners of realized Penrose graph components
@@ -24,6 +26,8 @@ actual trace preimage in the original base. It neither constructs nor
 assumes the separate possible-overlap edge-position/pair adapter, and it
 asserts no operator factorization or Case-2 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

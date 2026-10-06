@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
 
 /-!
 # No degree-four pair in actual MAINTRUP core outputs
@@ -8,6 +10,8 @@ use exact shape transport. The actual greedy-triple first refinement has
 one atom by its literal two-stage decoders, and the second refinement is
 the actual fixed thirty-three output. No atomless data is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Definition73BackwardRawTopReadback
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Definition73BackwardRawTopReadback
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native three-top chart for the incoming mixed-fixed O orientation
@@ -27,6 +29,8 @@ use these coordinates without a new coordinate-alignment premise.
 No source law, contact condition, time reversal or analytic gain is proved
 or assumed here. The selected incident F.bottom slot is also unnecessary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

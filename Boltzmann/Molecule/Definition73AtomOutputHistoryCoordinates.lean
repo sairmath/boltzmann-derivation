@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
 
 /-!
 # Exact bottom and atom-output history coordinates
@@ -20,6 +22,8 @@ There is no volume identity, history measure, factorization of distributions,
 time restriction, physical realization, or identification of the paper's
 Delta product or associated operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

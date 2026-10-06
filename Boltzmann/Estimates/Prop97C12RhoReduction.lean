@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Estimates.Prop1213OriginalRhoReduction
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Estimates.Prop1213OriginalRhoReduction
 
 /-!
 # The rho bridge and Reduction 1's layer-selection inputs on the small-root branch
@@ -31,6 +33,8 @@ The recollision clause is not derived from the small-root hypothesis: it is the
 condition of one branch of a genuine dichotomy, the other branch being
 returned explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

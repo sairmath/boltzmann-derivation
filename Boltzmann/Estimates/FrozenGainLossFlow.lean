@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 /-!
 # Positive frozen gain--loss evolution on a closed time interval
@@ -16,6 +18,8 @@ its differential equation, and uniqueness include the zero-length interval.
 No spatial differentiation, iteration, fixed point, or signed clipping is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
-import Boltzmann.Molecule.ActualOneFixedOPresentation
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
 
 /-!
 # The complete local root volume of an actual one-fixed O terminal
@@ -19,6 +21,8 @@ Unselected terminals, clocks and the rest of a global test are not integrated
 out here. In particular normality is not used to discard the same-tag case.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
 
 /-!
 # Smoothness of the actual branch on its raw nonzero region
@@ -21,6 +23,8 @@ computed roots; only zero discriminant and zero actual relative-speed
 square are excluded. No nonoverlap, contact, label-distinctness, dimension
 lower bound, incoming sign or candidate-realization premise is inserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

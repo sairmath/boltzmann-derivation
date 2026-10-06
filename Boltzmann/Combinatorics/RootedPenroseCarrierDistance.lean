@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierIso
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierIso
 
 /-!
 # Actual graph distances under ordered rooted-carrier renaming
@@ -14,6 +16,8 @@ The root-distance consumer compares the existing independently defined
 rooted data and graphAt constructions through the same primitive CarrierIso.
 No distance, reachability, parent-choice or algorithm conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

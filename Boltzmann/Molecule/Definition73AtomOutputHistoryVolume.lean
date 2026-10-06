@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
 
 /-!
 # Definition 7.3: exact ambient volume in atom-output history coordinates
@@ -25,6 +27,8 @@ singular regular joint measure by volume. It does not identify the product
 of the paper's Delta distributions, integrate arbitrary fixed-end parameters,
 discard time endpoints, or prove a physical-indicator formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

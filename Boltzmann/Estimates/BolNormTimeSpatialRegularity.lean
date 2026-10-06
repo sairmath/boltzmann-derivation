@@ -1,10 +1,12 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.FreeTransport
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Mathlib.Analysis.Normed.Module.RCLike.Real
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.FreeTransport
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Topology.Semicontinuity.Basic
 
 /-!
 # Ordinary Bol-norm lower semicontinuity from spatial and characteristic regularity
@@ -24,6 +26,8 @@ assumption. Separate continuity is never promoted to joint continuity.
 These conditional regularity bridges do not prove evolved spatial regularity
 or add a field to the solution predicate, and do not assert (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

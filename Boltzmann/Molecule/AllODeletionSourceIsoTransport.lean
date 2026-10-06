@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+module
+
+public import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 
 /-!
 # Actual complete-deletion transport across a source isomorphism
@@ -20,6 +22,8 @@ public construction independently of the private helper inside the proved
 global-confluence argument. It does not construct a deletion chain when
 none has been supplied, or assert a component-restriction surgery square.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

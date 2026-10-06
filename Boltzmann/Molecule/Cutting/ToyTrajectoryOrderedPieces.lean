@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryIncomingEndpoint
-import Boltzmann.Molecule.Cutting.ToyTrajectoryIntervalPieces
-import Mathlib.Data.Finset.Max
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryIncomingEndpoint
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryIntervalPieces
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Original maximal pieces from an actual ordered collision schedule
@@ -11,6 +13,8 @@ window point of an arbitrary original maximal piece identifies its interval
 via the least original cut above that point. The resulting equivalence is
 built from this specific interval-extension map, not from cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

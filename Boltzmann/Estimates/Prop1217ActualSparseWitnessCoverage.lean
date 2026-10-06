@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessRealization
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessRealization
 
 /-!
 # Actual sparse witnesses capture the first k genuine good steps
@@ -9,6 +11,8 @@ gives actual finite witnesses for each. The proved sparse realization and
 finite maximum then yield at least min(k, actual goodCount) valid distinct
 witnesses, while the slot count is automatically at most k.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

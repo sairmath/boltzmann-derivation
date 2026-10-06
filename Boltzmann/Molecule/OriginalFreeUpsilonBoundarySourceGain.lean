@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # Whole original source gain at every printed exponent
@@ -19,6 +21,8 @@ normalization remain unchanged. No termwise estimate follows from an
 aggregate identity: each branch is bounded before exact finite addition.
 Logarithmic absorption, signed/RN and physical-fiber laws remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

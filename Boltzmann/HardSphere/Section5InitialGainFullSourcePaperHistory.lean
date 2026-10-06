@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullSourcePaperHistory
-import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
-import Boltzmann.HardSphere.Section5InitialGainForestIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistory
+public import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
+public import Boltzmann.HardSphere.Section5InitialGainForestIntegrable
 
 /-!
 # The corrected full source in the actual PAPER history
@@ -16,6 +18,8 @@ therefore apply to the complete preceding joint input. Integrability is
 proved from the original one-particle L1 assumptions; it is not an output
 premise. The final reader retains the original terminal-label chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

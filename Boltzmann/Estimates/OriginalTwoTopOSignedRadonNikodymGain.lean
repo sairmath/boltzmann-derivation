@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original two-top O signed boundary RN logarithmic gain
@@ -20,6 +22,8 @@ F is O and G has either kind. The exact O threshold, strict upsilon range, origi
 epsilon factor and logarithmic exponent p+2 are unchanged. This does not prove
 physical Delta correspondence or complete Proposition9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

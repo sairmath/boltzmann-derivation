@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SubleadingInputGain
+module
+
+public import Boltzmann.Estimates.Section14SubleadingInputGain
 
 /-!
 # Point 3: absorb the prescribed P9.8 Gaussian into the actual input
@@ -9,6 +11,8 @@ each selected-input Gaussian, half of each other-input Gaussian, and the
 entire root and other-top weights. The result is on every original retained
 root fiber and is consumed by the original T velocity/clock prefactor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SubleadingMaxwellian
-import Boltzmann.Estimates.Section14AllVelocityLocalization
+module
+
+public import Boltzmann.Estimates.Section14SubleadingMaxwellian
+public import Boltzmann.Estimates.Section14AllVelocityLocalization
 
 /-!
 # Gaussian absorption for the constructed all-velocity localization pieces
@@ -10,6 +12,8 @@ velocity tails and the prescribed gamma cost of Proposition 9.8. Each
 piece therefore keeps the four required Gaussian factors on every original
 fixed-root fiber. Its epsilon gain remains in the external coefficients.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Definition83GeneralCutRegular
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
 
 /-!
 # Regularity of the actual standalone general-cut outputs
@@ -19,6 +21,8 @@ outputs are covered, including empty components. These are regularity
 theorems only: internal-link restriction does not supply a linked
 disjoint-union isomorphism, and no operator or integral identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

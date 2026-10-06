@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfOriginalGainChargeCounts
-import Boltzmann.Estimates.Prop1217ActualHalfInitialGainCoverageClauses
-import Boltzmann.Estimates.Prop1217ActualHalfLinkedPartnerDebt
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfOriginalGainChargeCounts
+public import Boltzmann.Estimates.Prop1217ActualHalfInitialGainCoverageClauses
+public import Boltzmann.Estimates.Prop1217ActualHalfLinkedPartnerDebt
 
 /-!
 # Actual retained-source count on one corrected-good half tally
@@ -12,6 +14,8 @@ partners. Old goodness embeds into corrected goodness on the same actual
 physical tally. The resulting source count has coefficient twenty and
 keeps the next-avoidance and prefix-step debts explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualRhoGammaLocalCapClock
-import Boltzmann.Estimates.ActualRealScaleLocalCap
-import Boltzmann.Estimates.ActualRhoLogAbsorption
-import Boltzmann.Estimates.ActualCrossingLogThreshold
+module
+
+public import Boltzmann.Estimates.ActualRhoGammaLocalCapClock
+public import Boltzmann.Estimates.ActualRealScaleLocalCap
+public import Boltzmann.Estimates.ActualRhoLogAbsorption
+public import Boltzmann.Estimates.ActualCrossingLogThreshold
 
 /-!
 # Original real-scale simultaneous estimates (9.84)--(9.85)
@@ -26,6 +28,8 @@ The dimension hypothesis is exactly the paper's d >= 2. The proof only
 uses its consequence 1 <= d for the previously proved real-scale local cap.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualWordComponentDispatch
+module
+
+public import Boltzmann.Estimates.Section92ActualWordComponentDispatch
 
 /-!
 # The (9.78) per-component epsilon factors on the actual refined word
@@ -25,6 +27,8 @@ remainder is exactly `epsilon ^ (upsilon d * #good - (d - 1) * #bad)` of
 bookkeeping producer: it supplies no integral bound, no operator norm and
 no rate by itself, and it never assumes `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

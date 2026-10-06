@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NestedOriginalClassDisintegration
+module
+
+public import Boltzmann.Molecule.NestedOriginalClassDisintegration
 
 /-!
 # The actual child split of one first-affected original class
@@ -25,6 +27,8 @@ Both fixed complements may be empty, and all natural dimensions remain.
 These are per-original-parent-class laws, not whole-family nested source
 disintegration, conditional fixed-bottom laws or a profile-limit exchange.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

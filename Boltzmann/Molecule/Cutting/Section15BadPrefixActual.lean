@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
-import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
+public import Boltzmann.HardSphere.CanonicalCollisionWordHorizonPrefix
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # First bad prefix of the same actual E collision history
@@ -18,6 +20,8 @@ This does not prove the error-domain-to-violation bridge, construct the
 prescribed molecule of the selected closed prefix, or remove any terminal
 event from an independently supplied closed history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

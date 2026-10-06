@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition45
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.HardSphere.Proposition45
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Forward null images from the existing raw-transport integral law
@@ -22,6 +24,8 @@ The existing integral-preservation property remains an EXPLICIT hypothesis.
 This file does not establish it for general prescribed dynamics, construct a
 new realization, or replace an actual raw flow by a different partial flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

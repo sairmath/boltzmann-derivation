@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryResidual
-import Boltzmann.Molecule.Definition73PrintedLocalDifferentiability
-import Boltzmann.Molecule.Definition73HistoryLinearCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryResidual
+public import Boltzmann.Molecule.Definition73PrintedLocalDifferentiability
+public import Boltzmann.Molecule.Definition73HistoryLinearCoordinates
 
 /-!
 # Regularity of the actual global printed-history map
@@ -25,6 +27,8 @@ There is no schedule, positive diameter, positive dimension, regularity
 certificate, Jacobian value, measure identity, physical nullity, existence,
 or global Delta assumption or conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

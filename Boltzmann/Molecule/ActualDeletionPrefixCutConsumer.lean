@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
-import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
+public import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
 
 /-!
 # Original literal Q_M indicator through actual deletion, splitting and cutting
@@ -22,6 +24,8 @@ test is NOT the target's literal Q_M, and the terminal positive measure is
 NOT silently identified with a canonical native-kernel composition.
 General legal words, physical acceptance, (9.77) and full P8.18 remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

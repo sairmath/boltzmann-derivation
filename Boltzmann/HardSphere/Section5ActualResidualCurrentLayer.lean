@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317ResidualActiveLines
-import Boltzmann.Molecule.AllODeletionCurrentLayerLines
-import Boltzmann.HardSphere.Section5ActualGeometricGateNormalForm
+module
+
+public import Boltzmann.Molecule.Definition317ResidualActiveLines
+public import Boltzmann.Molecule.AllODeletionCurrentLayerLines
+public import Boltzmann.HardSphere.Section5ActualGeometricGateNormalForm
 
 /-!
 # Whole geometric residual pairs in original mixed current-layer coordinates
@@ -12,6 +14,8 @@ O-deletion line map transports occurrence back, and its literal count chart
 recovers the SAME original unordered physical pair. No selected support or
 residual absence is a premise, and no candidate restriction is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

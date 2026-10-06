@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92HistoricalFixedPrefix
-import Boltzmann.Estimates.Section92HistoricalTerminalLeafReadback
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicReaders
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.Estimates.Section92HistoricalFixedPrefix
+public import Boltzmann.Estimates.Section92HistoricalTerminalLeafReadback
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicReaders
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # The produced historical B carrier is an original native terminal
@@ -21,6 +23,8 @@ The tree here is calculated from the same tally. Binding a produced
 LegalWord leaf and its deletion trace to this tree remains a separate
 actual combinatorial input, not an equality assumed in these proofs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

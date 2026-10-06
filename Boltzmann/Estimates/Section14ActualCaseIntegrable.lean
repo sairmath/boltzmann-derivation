@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualLocalizedNativeCases
-import Boltzmann.Estimates.Section14LocalizedNativeIntegrable
+module
+
+public import Boltzmann.Estimates.Section14ActualLocalizedNativeCases
+public import Boltzmann.Estimates.Section14LocalizedNativeIntegrable
 
 /-!
 # Actual Choice 2 cases with genuine finite signed integrals
@@ -12,6 +14,8 @@ Its lower-integral density identity becomes an exact finite sum of ordinary
 integrals at every observation phase. No integrability, source or target
 estimate is supplied by the caller. Consumer: (14.28), P6.1 and Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

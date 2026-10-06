@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusElementary
-import Boltzmann.Molecule.Cutting.ToyMainTermination
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusElementary
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
 
 /-!
 # Termination of the actual model-I-plus algorithm
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Definition 11.13. The source comparison
 `rho >> 1` is used here through its exact consequence `0 < rho`, which
 supplies an original cross bond and connectedness of the whole molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

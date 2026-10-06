@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
 
 /-!
 # The `{33A}` fold plumbing: `{2}` contact support and the distinct-layer near window
@@ -48,6 +50,8 @@ Nonclaims: no tube/volume estimate of the contact event (the far half of
 (9.22) and the first alternatives of (9.47) are not treated here), no
 `{2}` kernel mass identity, no fold over a whole word, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

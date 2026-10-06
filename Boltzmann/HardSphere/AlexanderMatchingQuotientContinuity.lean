@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingSectorGluing
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingSectorGluing
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
 
 /-!
 # Joint quotient continuity on a genuine matching window
@@ -16,6 +18,8 @@ The target is the existing canonical ordinary collision quotient; no
 Hausdorff or Baire assumption, incoming-section homeomorphism, or equality
 with a separately constructed original flow is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

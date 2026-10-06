@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Definition 7.1 bookkeeping and an auxiliary natural-cap counting candidate
@@ -24,6 +26,8 @@ other fixed physical data and imposes sufficiently-small epsilon.
 This candidate is NOT a frozen or proved literal Proposition 7.2.
 No old/corrected F identification or quantitative theorem is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

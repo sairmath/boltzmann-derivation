@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812SelectedDownArity
+module
+
+public import Boltzmann.Molecule.Definition812SelectedDownArity
 
 /-!
 # Derived edge forms and port arities of the ordered cut model
@@ -12,6 +14,8 @@ top boundary and internal simple-pair members remain free.
 The source ports still exclude inherited ends. These theorems supply local
 arity/orientation facts, not the full incidence data of a global molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

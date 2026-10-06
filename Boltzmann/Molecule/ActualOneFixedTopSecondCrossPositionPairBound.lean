@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound
-import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound
+public import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
 
 /-!
 # Actual fixed-top second cross-position source bound
@@ -18,6 +20,8 @@ and no extra enlargement of rho. Dimension d>=2 and the original scale
 condition are retained. This is C-only, not an O serial gain, arbitrary
 pair union, unrestricted Delta, or full P9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

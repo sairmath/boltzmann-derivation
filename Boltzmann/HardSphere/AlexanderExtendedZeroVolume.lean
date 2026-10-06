@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderExtendedZeroChronology
-import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
-import Boltzmann.HardSphere.AlexanderRegularFibers
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedZeroChronology
+public import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+public import Boltzmann.HardSphere.AlexanderRegularFibers
 
 /-!
 # The actual E-flow measure law on its open free-flight chronology
@@ -18,6 +20,8 @@ domain. The asserted measure equality is exact; no pointwise equality of
 this target with a raw exceptional-modified image is asserted. This is
 one actual chronology patch, not the global signed integral theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

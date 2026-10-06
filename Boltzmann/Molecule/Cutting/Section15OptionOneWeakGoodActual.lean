@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroCounts
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodPullback
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroCounts
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodPullback
 
 /-!
 # The printed weak gain on the actual central-UP complete outputs
@@ -11,6 +13,8 @@ with every current and prior output reader. Forgetting readers gives
 the same complete molecules, in order, not a same-cardinality surrogate.
 The predicate remains the sufficient weak part of (9.46), not full good3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

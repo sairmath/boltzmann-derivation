@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalPieceCutAllOComparison
-import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
-import Boltzmann.Molecule.Definition317ResidualSourcePieceGate
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceCutAllOComparison
+public import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
+public import Boltzmann.Molecule.Definition317ResidualSourcePieceGate
 
 /-!
 # The actual original-piece geometric test from a whole residual
@@ -16,6 +18,8 @@ This supplies the original-piece witness-transfer step. Matching that
 history and pair to the selected supported piece trajectory and consuming
 the physical contact equivalence remain separate support consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

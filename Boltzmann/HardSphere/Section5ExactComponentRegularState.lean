@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ExactComponentStateCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ExactComponentStateCoordinates
 
 /-!
 # Genuine component states glue the original regular contacts and clocks
@@ -9,6 +11,8 @@ restriction identities then give the reverse global implications. Parent
 bonds stay in one actual complete component by the existing closure
 theorem. No global regularity or time-domain premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

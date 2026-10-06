@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AmbientSummableIndicatorFactorization
-import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIndicatorFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientSummableIndicatorFactorization
+public import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIndicatorFactorization
 
 /-!
 # Actual labeled associated flow factorization for Definition 5.14
@@ -18,6 +20,8 @@ prescribed realizations and their zero-one support indicators. Accordingly no
 equation-(5.59), equation-(5.60), or
 Proposition-5.16 identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

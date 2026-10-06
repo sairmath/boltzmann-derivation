@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentData
-import Boltzmann.Molecule.Section14RootBoundaryConvention
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentData
+public import Boltzmann.Molecule.Section14RootBoundaryConvention
 
 /-!
 # Apply Point 4 to the original Section 14 root-boundary molecule
@@ -10,6 +12,8 @@ The actual no-link, single-layer input therefore produces a well-formed
 regular molecule. No independently chosen output or target certificate is
 introduced. Its native operator comparison remains a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNormalThreeNativeState
-import Boltzmann.Molecule.ActualNormalThreeFixedFirst
-import Boltzmann.Molecule.ActualNormalThreeClockSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeNativeState
+public import Boltzmann.Molecule.ActualNormalThreeFixedFirst
+public import Boltzmann.Molecule.ActualNormalThreeClockSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual normal-three source insertion into the native fixed child
@@ -15,6 +17,8 @@ tuple. Complete state recovery is consumed here, not left as a matching
 premise. The O top clock is unchanged; no fiber is normalized to mass one.
 This is the co-singleton normal-three node, not an arbitrary remaining word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

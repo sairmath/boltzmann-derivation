@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
 
 /-!
 # Actual terminal edge counts for Proposition 9.9
@@ -30,6 +32,8 @@ constant. This file does not remove coordinates, construct the contraction
 matrix P, prove its exploration termination, or claim Proposition9.9.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

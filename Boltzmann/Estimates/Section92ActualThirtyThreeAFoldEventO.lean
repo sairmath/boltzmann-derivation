@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
+module
+
+public import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
 
 /-!
 # The normal O `{3}` kept step with an event indicator
@@ -32,6 +34,8 @@ identity at an O atom).
 Nonclaims: no estimate of the event chart integral, no choice of `E`, no
 whole-word fold or rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

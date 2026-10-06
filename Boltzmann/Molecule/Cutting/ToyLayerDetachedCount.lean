@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
 
 /-!
 # Original lower components without a bond to the upper slab
@@ -10,6 +12,8 @@ it, and line-path connectivity makes these chosen lines distinct for distinct
 components. The resulting count can pay for actual component cuts; it does
 not change the original counted-line carrier in Proposition 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

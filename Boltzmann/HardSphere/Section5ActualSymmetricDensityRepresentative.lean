@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
+module
+
+public import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
 
 /-!
 # Actual density symmetry without pointwise covariance of selected flows
@@ -9,6 +11,8 @@ AE symmetry. Its one-based pullback has the same property. A density can
 then be set to zero on its invariant null set of nonsymmetric orbits, giving
 a pointwise symmetric representative equal to the original density AE.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

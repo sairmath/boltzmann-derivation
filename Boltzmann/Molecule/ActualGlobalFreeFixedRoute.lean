@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
-import Boltzmann.Molecule.ActualFixedCreationInjection
+module
+
+public import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
+public import Boltzmann.Molecule.ActualFixedCreationInjection
 
 /-!
 # Actual terminal free origins and their injective created-fixed route
@@ -23,6 +25,8 @@ global route, rank, termination certificate or energy inequality. The
 same-decoded-source phase transport and consume-once energy step remain
 separate; no singleton incoming anchor is identified with an external end.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

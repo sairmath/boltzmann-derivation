@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
-import Boltzmann.Molecule.ActualSingletonClockReadback
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
+public import Boltzmann.Molecule.ActualSingletonClockReadback
 
 /-!
 # Actual incoming-contact reconstruction of deleted clocks
@@ -11,6 +13,8 @@ otherwise.  Consequently restoration evaluates the SAME arbitrary original
 observable at a deterministic reconstruction, with a contact indicator.
 No event descent or constancy in a deleted clock is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonAdmissible
-import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
-import Boltzmann.Molecule.Cutting.ToyTwoParticleTrajectory
-import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslate
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
-import Boltzmann.Molecule.Cutting.ToyConfigurationSeparation
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonAdmissible
+public import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
+public import Boltzmann.Molecule.Cutting.ToyTwoParticleTrajectory
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslate
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
+public import Boltzmann.Molecule.Cutting.ToyConfigurationSeparation
 
 /-!
 # An actual polygon trajectory with a separated two-particle component
@@ -19,6 +21,8 @@ The conclusions are the original local admissibility and global-in-time
 configuration non-overlap predicates. This file does not construct an
 associated topological reduction or assert any density or kernel support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

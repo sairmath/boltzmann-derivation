@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycle
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycle
 
 /-!
 # The bottom connection identity from exact source layer clauses
@@ -8,6 +10,8 @@ Root descent and ascent use original line identities. If the two ascending
 routes return to the same root, the separated-slab cycle theorem supplies
 the cycle in that root's actual component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

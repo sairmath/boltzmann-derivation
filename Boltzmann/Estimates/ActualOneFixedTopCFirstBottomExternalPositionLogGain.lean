@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopCFirstBottomExternalPositionBound
-import Boltzmann.Estimates.NormalPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopCFirstBottomExternalPositionBound
+public import Boltzmann.Estimates.NormalPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual fixed-top C first-bottom external-position logarithmic gains
@@ -28,6 +30,8 @@ additional logarithm. No separate fixed-speed, source law, finite-source,
 L1 or own-norm premise is added. No O branch, arbitrary-center measurability,
 other position index, full Proposition 9.2 or Section 6 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

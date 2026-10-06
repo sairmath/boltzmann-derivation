@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Exact closed-horizon collision partition by actual profiles
@@ -21,6 +23,8 @@ consequence of finiteness or of ordinary BFK. A real-valued B preserves
 the Appendix's numerical normalization without a ceiling or an extra cell.
 No subcollection BFK theorem or final G0 collision bound is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

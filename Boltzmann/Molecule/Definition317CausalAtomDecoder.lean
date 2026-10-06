@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
+module
+
+public import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 
 /-!
 # Causal decoding of intrinsic collision pairs into original atoms
@@ -16,6 +18,8 @@ No atom matching, trajectory, history oracle, prefix acceptance, outside-
 ambient classification, or Footnote-6 uniqueness premise is supplied. Actual
 collision-word correctness is a separate consumer of this finite decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedSeparationFinite
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationFinite
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
 
 /-!
 # Arbitrary-start E separation from actual-event third-contact exclusion
@@ -29,6 +31,8 @@ actual-event exclusion remain explicit deterministic inputs. No AE law,
 stronger Alexander field, all-contact matching, no-grazing hypothesis,
 trajectory existence or conclusion-shaped separation premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

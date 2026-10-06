@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryTwo
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryThree
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
+module
+
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryTwo
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryThree
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
 
 /-!
 # The far `{33A}` pair on sided leaves: localized leaf factors and the `{2}` contact bound
@@ -30,6 +32,8 @@ at which the factor is nonzero, i.e. with regular contact and the strict clocks;
 contact makes the two fixed-end lines meet (`regular_lines_meet`). The window `T` only has to
 dominate the leaf's clock domain, `max 1 ellHi * τ ≤ T`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

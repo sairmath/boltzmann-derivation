@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutDirection
+module
+
+public import Boltzmann.Molecule.Cutting.CutDirection
 
 /-!
 # Cutting one atom as free
@@ -17,6 +19,8 @@ atom by at most one, and the piece that is cut off is a single atom whose degree
 is exactly the degree it had in the state it was cut from.  These are the two
 facts that drive every step of Definition 12.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

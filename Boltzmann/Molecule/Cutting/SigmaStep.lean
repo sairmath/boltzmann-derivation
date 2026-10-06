@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.SigmaCount
-import Boltzmann.Molecule.Cutting.Prop122
+module
+
+public import Boltzmann.Molecule.Cutting.SigmaCount
+public import Boltzmann.Molecule.Cutting.Prop122
 
 /-!
 # The increment of the counting functional along the algorithm UP
@@ -16,6 +18,8 @@ single cut of an atom of degree `d` changes `σ` by `3 − d`; and a pair cut
 changes it by `+1`, because the second atom of the pair has degree 2 once the
 first has been cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

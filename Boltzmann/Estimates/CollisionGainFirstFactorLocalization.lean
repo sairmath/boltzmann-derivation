@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionWeightFactorization
-import Boltzmann.Estimates.BolCollisionLocalization
+module
+
+public import Boltzmann.Estimates.CollisionWeightFactorization
+public import Boltzmann.Estimates.BolCollisionLocalization
 
 /-!
 # Actual gain localization with the first outgoing factor bounded
@@ -18,6 +20,8 @@ All identities and inequalities retain extended values. No AE bound is
 promoted to pointwise, no velocity regularity is assumed, and neither
 finite Bol norm nor (A.5) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

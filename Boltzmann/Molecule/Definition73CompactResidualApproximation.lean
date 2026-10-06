@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualIntegralTransport
-import Boltzmann.Molecule.Definition73CompactTestZeroValue
-import Mathlib.MeasureTheory.Integral.PeakFunction
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualIntegralTransport
+public import Boltzmann.Molecule.Definition73CompactTestZeroValue
+public import Mathlib.MeasureTheory.Integral.PeakFunction
 
 /-!
 # A genuine ordinary-volume approximation of the actual residual Dirac
@@ -32,6 +34,8 @@ carriers and zero-dimensional output spaces remain included. No volume or
 flux normalization is changed, and no new analytical premise stands for a
 missing Jacobian, inverse, contact solution or limiting assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

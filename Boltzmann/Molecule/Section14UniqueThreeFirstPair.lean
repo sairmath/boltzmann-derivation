@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DownFirstPair
-import Boltzmann.Molecule.Section14RecordedFreeReference
+module
+
+public import Boltzmann.Molecule.Section14DownFirstPair
+public import Boltzmann.Molecule.Section14RecordedFreeReference
 
 /-!
 # The first pair of a one-three cluster has no initially fixed end
@@ -10,6 +12,8 @@ already require two original degree-three atoms and is impossible. Thus
 every fixed end at the first pair was created by an earlier free cut.
 This is the free-reference input for actual Choice 2 cluster goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

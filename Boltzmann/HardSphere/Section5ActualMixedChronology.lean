@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualOverlapSchedule
-import Boltzmann.HardSphere.Section5MixedContactTimeSeparation
+module
+
+public import Boltzmann.HardSphere.Section5ActualOverlapSchedule
+public import Boltzmann.HardSphere.Section5MixedContactTimeSeparation
 
 /-!
 # Complete actual C/O chronology on the original selected overlap set
@@ -11,6 +13,8 @@ conclusions are on one input conull set before every witness and selection.
 This supplies the event data for the literal mixed word; it does not yet
 assert realization by a mixed molecule or its original creation trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

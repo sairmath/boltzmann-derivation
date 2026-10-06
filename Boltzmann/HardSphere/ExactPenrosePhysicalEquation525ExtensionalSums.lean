@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSource
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
 
 /-!
 # Paper-facing strict summation transport for equation (5.25)
@@ -14,6 +16,8 @@ The boundary remains uninhabited.  This is still the raw all-physical-label
 stage of Proposition 5.10, not the later Definition-3.3 quotient and its
 non-root-label averaging convention.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

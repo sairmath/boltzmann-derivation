@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
-import Boltzmann.Estimates.ActualForestGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
+public import Boltzmann.Estimates.ActualForestGaussianProduct
 
 /-!
 # Literal subquadratic velocity product on the actual forest blocks
@@ -24,6 +26,8 @@ before dimension and velocities, with no supplied partition or analytic
 bound. Recollision deletion and the multilayer assembly remain separate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

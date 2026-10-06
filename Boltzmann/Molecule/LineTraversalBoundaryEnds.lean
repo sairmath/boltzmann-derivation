@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Actual nonempty boundary ends from parent acyclicity
@@ -12,6 +14,8 @@ excludes an empty boundary because its recorded incidence has a real port.
 Arity and a nodup edge list alone do not replace this acyclicity argument.
 No line-end or line-path well-formedness certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

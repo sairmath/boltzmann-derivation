@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73CrossBottomForwardAngularSource
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73CrossBottomForwardAngularSource
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
 
 /-!
 # The actual second C source with the complete first-output profile
@@ -18,6 +20,8 @@ The positive flux and unnormalized epsilon^(d-1) sphere factor are retained.
 This does not assume a profile measurability or source identity, condition
 an ambient AE law on a singular slice, or establish a physical Delta limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

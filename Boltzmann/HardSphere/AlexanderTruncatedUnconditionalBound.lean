@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedPhysicalBounds
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedPhysicalBounds
 
 /-!
 # Truncated collision bounds without a regular-initial-state premise
@@ -15,6 +17,8 @@ The hypothesis is an actual physical certificate for the computed history
 rule, not existence at every singular initial state. The source C-molecule
 comparison and truncated integral theorem remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

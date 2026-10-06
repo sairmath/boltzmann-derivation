@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
-import Boltzmann.Estimates.MaxwellianDensity
+module
+
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+public import Boltzmann.Estimates.MaxwellianDensity
 
 /-!
 # Almost-everywhere Gaussian control along interval characteristics
@@ -15,6 +17,8 @@ conclusion is for almost every characteristic and almost every time, never
 for every characteristic. The resulting finite time integral controls the
 density itself, not the collision term in Duhamel's formula.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

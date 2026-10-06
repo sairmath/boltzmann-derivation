@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NoneForestEntry
-import Boltzmann.Estimates.Prop1215ActualFreeYComponents
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+module
+
+public import Boltzmann.Estimates.Prop1217NoneForestEntry
+public import Boltzmann.Estimates.Prop1215ActualFreeYComponents
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
 
 /-!
 # The original none-selection generates its actual retained forest source
@@ -12,6 +14,8 @@ Original selected-component closure, upper forest and unique attachment
 then derive the retained forest and no-top condition on this same output.
 There is no output Y reselection or absent-layer emptiness assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

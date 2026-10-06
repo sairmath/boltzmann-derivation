@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OptionTwoActualWeakCountGain
-import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
+module
+
+public import Boltzmann.Estimates.Prop1217OptionTwoActualWeakCountGain
+public import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
 
 /-!
 # Actual Option 2 weak branch with the original net gain
@@ -10,6 +12,8 @@ from its actual steps. The printed small-G and large-weak-count case,
 together with the unchanged original hundredth powers, gives (12.26).
 No good-count, net-coefficient or history hypothesis is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

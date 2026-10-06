@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
-import Boltzmann.Molecule.ActualODeletionZeroExpansion
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+public import Boltzmann.Molecule.ActualODeletionZeroExpansion
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Actual deleted-source free-output phase pairing
@@ -16,6 +18,8 @@ carrier, including the new empty parameters. No contact measure is inferred
 from support, no independent root volume is introduced, and no native word
 or Proposition 8.18 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

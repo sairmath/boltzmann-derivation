@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCFreeBottomFiber
-import Boltzmann.Molecule.ActualNormalCFreeRawAngular
+module
+
+public import Boltzmann.Molecule.ActualTopCFreeBottomFiber
+public import Boltzmann.Molecule.ActualNormalCFreeRawAngular
 
 /-!
 # Actual top-C source disintegration over the complete free raw source
@@ -15,6 +17,8 @@ The same original Q sees every restored edge, clock and earlier history.
 The first reverse fiber is based on the literal free BOTTOM tuple, not
 the terminal top anchor of the separate bottom-C construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodReadRun
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodReadRun
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
 
 /-!
 # DOWN certificates on the original actual complete-output reader chain
@@ -10,6 +12,8 @@ step relation and its live-set invariant. All maps, cuts, complete outputs,
 and readers in this theorem belong to the ORIGINAL unreversed incidence
 and complete molecule. No reversed complete output is substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

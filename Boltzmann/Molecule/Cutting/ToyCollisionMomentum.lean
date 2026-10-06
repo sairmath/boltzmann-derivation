@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Mathlib.MeasureTheory.Measure.Support
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Momentum of the original C/O serial rules and local kernels
@@ -16,6 +18,8 @@ existing vector, flux-vector, and strict-incoming regular-contact kernels.
 Their no-strict-contact zero branch is only the existing totalization; no
 physical grazing-null or complete Delta_n assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

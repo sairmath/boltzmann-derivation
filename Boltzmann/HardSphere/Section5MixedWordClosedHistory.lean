@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MixedWordTimeDomain
-import Boltzmann.Molecule.ChronologicalStrictPastPrefix
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordTimeDomain
+public import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 
 /-!
 # Closed history of the actual mixed chronological word
@@ -9,6 +11,8 @@ EVERY closed-window query. The original scheduled-frontier incidence bounds
 supply its actual gap and time cell, including both endpoints. Selected O
 events merely refine these gaps; no history alignment is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

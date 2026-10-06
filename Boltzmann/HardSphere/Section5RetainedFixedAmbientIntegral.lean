@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedAmbientPenroseWeight
-import Boltzmann.HardSphere.Section5ActualRetainedComplementIntegral
+module
+
+public import Boltzmann.HardSphere.Section5RetainedAmbientPenroseWeight
+public import Boltzmann.HardSphere.Section5ActualRetainedComplementIntegral
 
 /-!
 # The complete retained marginal uses one fixed ambient presentation
@@ -9,6 +11,8 @@ weight by its identical fixed-sector presentation. The genuine forward
 null-image law removes every exceptional weight predecessor, so no
 pointwise covariance assumption is used in the original raw operator.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

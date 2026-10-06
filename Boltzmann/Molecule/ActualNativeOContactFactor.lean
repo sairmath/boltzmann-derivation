@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedNativeContinuation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedNativeContinuation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Actual native O outputs lie in the recovered local-root image
@@ -19,6 +21,8 @@ whole cut-factor identity is claimed. This is the missing actual contact
 output readback used by the retained one-fixed source formula.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

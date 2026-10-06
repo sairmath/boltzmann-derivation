@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15PrescribedWordBranch
+module
+
+public import Boltzmann.Molecule.Section15PrescribedWordBranch
 
 /-!
 # Prescribed history decisions ignore only collision-pair orientation
@@ -8,6 +10,8 @@ Equal such pasts therefore give identical future history filters. Appending
 the same unordered event preserves that equality at the original position;
 no reordering or deletion of repeated events is allowed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

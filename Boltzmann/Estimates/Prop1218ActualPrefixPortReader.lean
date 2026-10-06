@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
 
 /-!
 # Literal retained ports of the actual prefix
@@ -8,6 +10,8 @@ Every final port retains its original owner and side, while its target edge
 is the actual composite quotient of that same original port edge. Reading a
 regular state at a retained port therefore gives the original physical phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

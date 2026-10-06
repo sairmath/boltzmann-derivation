@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
 
 /-!
 # Equation (5.88): exact global port-target collisions
@@ -19,6 +21,8 @@ identity.
 This module does not prove edge disjointness, traversal nodup,
 `LinePathWellFormed`, layer or molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

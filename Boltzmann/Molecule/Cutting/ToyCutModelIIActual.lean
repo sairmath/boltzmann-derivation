@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIInitial
-import Boltzmann.Molecule.Cutting.ToyCutModelIILower
-import Boltzmann.Molecule.Cutting.ToyCutModelIIUpper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIInitial
+public import Boltzmann.Molecule.Cutting.ToyCutModelIILower
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIUpper
 
 /-!
 # Both actual branches of the supplied Model II cutting sequence
@@ -17,6 +19,8 @@ one Four, and exactly the upper trace's ThirtyThree count, which is at least
 the original number of components of X divided by ten. This file selects
 no new run and assumes no well-formedness certificate for an output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

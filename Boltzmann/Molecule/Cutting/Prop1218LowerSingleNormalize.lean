@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
 
 /-!
 # One full source-produced cycle of Definition 13.12(8)
@@ -9,6 +11,8 @@ their literal concatenation are retained. The complete cycle strictly
 decreases the carrier, ends proper, costs no Four, and allows general
 33A/33B output with the original reference fixed throughout its repair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
-import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+public import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
 
 /-!
 # Actual certificate transport and finite-history covariance for replay dynamics
@@ -19,6 +21,8 @@ specified query horizon. Incoming endpoints and zero are retained.
 The rule remains the constructed finite-replay rule; this is not closure of
 the geometric Footnote-6 interpretation of Definition 3.17 or AE flow covariance.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

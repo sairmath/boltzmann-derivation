@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93DistinctLayerShortTime
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+module
+
+public import Boltzmann.Molecule.Definition93DistinctLayerShortTime
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
 
 /-!
 # Original distinct-layer short gaps bound the same retained source
@@ -27,6 +29,8 @@ second clock remains separate, as does the native mixed-fixed cutting
 measure identity (9.26). No contact-law, physical-indicator, essential-
 supremum or full Proposition 9.3 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopPhaseDisintegration
-import Boltzmann.Molecule.Definition93OrientedOriginalTestNestedSource
-import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryReadback
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopPhaseDisintegration
+public import Boltzmann.Molecule.Definition93OrientedOriginalTestNestedSource
+public import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryReadback
 
 /-!
 # Original boundary-weighted tests in the actual nested cut sources
@@ -25,6 +27,8 @@ it does not fix the integrated free bottom phase. Both F bottom phases
 remain integrated. No every-input mixed-fixed disintegration, normalization,
 finite mass, contact support or full (9.26) identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

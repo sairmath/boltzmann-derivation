@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
 
 /-!
 # Literal mixed fixed boundary of the actual outgoing fixed tail
@@ -11,6 +13,8 @@ a fixed flag nor replaces the actual fixed output by an O-deleted strand.
 Empty original edges remain on the actual free side. No source law or
 pointwise conditional identity is assumed or concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

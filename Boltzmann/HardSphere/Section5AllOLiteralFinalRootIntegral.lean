@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
-import Boltzmann.HardSphere.Section5AllOReplayIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
+public import Boltzmann.HardSphere.Section5AllOReplayIntegral
 
 /-!
 # The existing literal (7.8) regular functional in actual FINAL root coordinates
@@ -18,6 +20,8 @@ full regular functional. Its finiteness is an explicit premise, not a new
 estimate. No new associated integral, density, measure or realization is
 defined, and the printed-minus weight is not identified with (3.13).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

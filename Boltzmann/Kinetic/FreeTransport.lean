@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.CollisionOperator
+module
+
+public import Boltzmann.Kinetic.CollisionOperator
 
 /-!
 # Free transport on one-particle phase space
@@ -25,6 +27,8 @@ product, so the proof exchanges the two factors, applies the skew-product
 lemma with translation invariance of Lebesgue measure on positions, and
 exchanges back.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyDown
-import Boltzmann.Molecule.Cutting.ToyModelIILower
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyDown
+public import Boltzmann.Molecule.Cutting.ToyModelIILower
 
 /-!
 # Pointwise original-atom accounting for native component DOWN
@@ -11,6 +13,8 @@ and cuts every atom outside that component zero times. This is proved for
 each original atom before any aggregate count, using the existing singleton
 trace conservation theorem and the actual inverse atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

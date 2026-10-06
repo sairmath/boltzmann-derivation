@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainWeight
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.InitialGainWeight
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Original initial gains on exact complete-component restrictions
@@ -9,6 +11,8 @@ empty ends. It is not the set of vertices which become isolated after
 restriction. Exact bottom, line, layer and link transport certify the same
 initial-gain decoration on the native component source used in Section 9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

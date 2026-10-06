@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
-import Boltzmann.Molecule.AllLineAtomPrefixTraversal
-import Boltzmann.Molecule.ActualOriginalProjectedClockBound
-import Boltzmann.Molecule.ActualForestRootedBlocks
-import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalLayers
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversal
+public import Boltzmann.Molecule.ActualOriginalProjectedClockBound
+public import Boltzmann.Molecule.ActualForestRootedBlocks
+public import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 
 /-!
 # Literal surviving forest blocks and their projected clocks
@@ -34,6 +36,8 @@ multiple layers. Alternating block coverage, the ancestor-oriented
 estimate, source kernels and general Proposition9.8 are not asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

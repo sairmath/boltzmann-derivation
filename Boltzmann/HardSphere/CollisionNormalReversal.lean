@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SphereReflection
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.HardSphere.SphereReflection
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # Reversing the normal alone, and what it does to a collision
@@ -25,6 +27,8 @@ against the same outgoing product, and the collision map then turns that into
 the loss integrand.  The integral assembly is not done here; these are the
 pointwise facts it will use.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

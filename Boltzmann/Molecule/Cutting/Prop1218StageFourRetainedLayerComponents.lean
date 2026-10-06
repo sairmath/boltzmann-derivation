@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 
 /-!
 # Retained components inside an ambient layer
@@ -9,6 +11,8 @@ layer, it supplies the label of removed atoms. If it is outside the layer,
 there are no crossing bonds inside the layer, so any retained label works.
 This is the additional restriction needed for the upper-component budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

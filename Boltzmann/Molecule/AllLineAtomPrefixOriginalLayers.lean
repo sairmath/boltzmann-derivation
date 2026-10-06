@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
-import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
-import Boltzmann.Molecule.Layering
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
+public import Boltzmann.Molecule.Layering
 
 /-!
 # Actual all-line prefix layers with the FULL ORIGINAL bounds
@@ -24,6 +26,8 @@ These are ORIGINAL-BOUNDS data, not a shortened prefix layer convention.
 This does not assign initial links or identify Footnote 6's terminal
 bands, a prefix reduction, history oracle or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

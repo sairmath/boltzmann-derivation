@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Literal descendant clock domains and the root cap
@@ -21,6 +23,8 @@ No product measure, clock-volume formula, projected-domain bound, source
 law, tree encoding or time-order enumeration is assumed or proved here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

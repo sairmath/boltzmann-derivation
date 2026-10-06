@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeBody
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeBody
 
 /-!
 # Actual BODY on the all-O physical source
@@ -14,6 +16,8 @@ This proves the BODY factor used in the all-O signed source. The
 ordered O-contact and allowed-pair factors remain separate original
 physical factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

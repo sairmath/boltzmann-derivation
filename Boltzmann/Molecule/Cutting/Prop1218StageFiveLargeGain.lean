@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeSource
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargePotential
 
 /-!
 # Original Stage 5 source produces the actual fixed-hull μ/10 gain
@@ -10,6 +12,8 @@ original marked-component lower bound and the telescoped bounds of those
 same cycles sandwich the potential drop. This proves the μ/10 gain for
 the actual 33A count of Q and E. Forest is ordinary source geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyChildBound
-import Boltzmann.Molecule.Cutting.ToyThreeCompUp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyChildBound
+public import Boltzmann.Molecule.Cutting.ToyThreeCompUp
 
 /-!
 # Lemma 11.16 on an actual surviving carrier
@@ -8,6 +10,8 @@ The selection uses the existing surviving descendant sets. No-top closure
 keeps each intermediate ancestor in the surviving carrier, so all paths
 used in the selection are genuine paths in that carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

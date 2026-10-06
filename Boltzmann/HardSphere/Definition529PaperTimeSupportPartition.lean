@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
-import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
 
 /-!
 # Exact actual-component partition of paper-time support
@@ -24,6 +26,8 @@ local pair carriers and the residual component are included. No equality
 between independently chosen time functions, certified/paper order bridge,
 independent local configuration dependence or equation (5.59) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

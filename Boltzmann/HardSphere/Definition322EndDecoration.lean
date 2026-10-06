@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317EndDecoration
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+module
+
+public import Boltzmann.Molecule.Definition317EndDecoration
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
 
 /-!
 # Actual C-molecule transport and end decorations
@@ -12,6 +14,8 @@ operators, including their exceptional fallback; it does not erase classes
 or justify dropping any source term in (5.87). It does not assert that a
 particular input has nonzero weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

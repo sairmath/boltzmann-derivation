@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Literal retained and single-root qualification after allocation
@@ -10,6 +12,8 @@ previous marking. These are proved on the existing literal relabelings:
 no component recovery, label alignment or additional qualification
 hypothesis is supplied. Empty retained molecules are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCutNumericProfile
-import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutNumericProfile
+public import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
 
 /-!
 # A finite complete layer-code carrier with original numerical indices
@@ -10,6 +12,8 @@ predicates, never additional counted witnesses. The fixed canonical line
 carrier is the same one used by the proved decoder, and its cardinal is
 uniformly bounded for EVERY member of this ambient code carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

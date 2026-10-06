@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
-import Boltzmann.HardSphere.Definition317GeometricDynamicsNaturality
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
+public import Boltzmann.HardSphere.Definition317GeometricDynamicsNaturality
 
 /-!
 # Canonical ambient updates under physical molecule isomorphism
@@ -8,6 +10,8 @@ Pull the existing geometric-dynamics naturality theorem through the actual
 physical projection. Every ambient coordinate is compared, including the
 unchanged complement. No BODY support or discarded presentation is needed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # Actual component-coordinate locality before physical factorization
@@ -22,6 +24,8 @@ signed-fiber summability/Fubini still have to be proved to obtain (5.14),
 linear operators commute with one another. An empty residual is retained;
 its scalar multiplier need not equal one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

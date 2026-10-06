@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
 
 /-!
 # Literal O-composite support and the SAME sharp input norm
@@ -24,6 +26,8 @@ This is the continuous compact sharp-input subclass, not an excluded O
 serial pair, arbitrary physical Q, unrestricted Delta/profile identity
 or complete Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

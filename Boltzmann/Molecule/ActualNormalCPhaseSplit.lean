@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCSourceReadback
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualNormalCSourceReadback
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Scalar-one actual normal-C phase split and complete free-prefix source
@@ -20,6 +22,8 @@ This is still a prefix-source theorem. The last-C step, actual raw-cut
 reader and copied-fixed parameters remain downstream; no original raw
 source insertion or complete (9.66) is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Integrability of a genuinely summable signed branch series
@@ -8,6 +10,8 @@ The physical finite-fiber argument will supply pointwise summability.
 This analytic lemma proves integrability, not just an equality of Bochner
 integrals that could otherwise use the nonintegrable-to-zero convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

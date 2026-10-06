@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCSharpUnitProfileOutput
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCSharpUnitProfileOutput
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 
 /-!
 # Original sharp-time profile output with its own ambient input norm
@@ -24,6 +26,8 @@ not an arbitrary discontinuous physical-input profile limit, an every-fixed
 conditional trace, or an unrestricted Delta identity. All original fixed
 labels, signed clocks and actual upsilon remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

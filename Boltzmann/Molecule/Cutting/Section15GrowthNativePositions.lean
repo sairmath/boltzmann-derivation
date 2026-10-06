@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativeInventory
-import Mathlib.Data.Fintype.Fin
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativeInventory
+public import Mathlib.Data.Fintype.Fin
 
 /-!
 # Genuine component-position counts for growth shapes
@@ -10,6 +12,8 @@ component. Counting a {33A} shape here does NOT assert that it is Good.
 The conversion to leaf positions is proved using one-component qualification,
 not by replacing actual components with a list length.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

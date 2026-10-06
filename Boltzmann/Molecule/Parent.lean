@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ParticleLine
-import Mathlib.Logic.Relation
-import Mathlib.Order.WellFoundedSet
+module
+
+public import Boltzmann.Molecule.ParticleLine
+public import Mathlib.Logic.Relation
+public import Mathlib.Order.WellFoundedSet
 
 /-!
 # Oriented bonds and the parent order
@@ -15,6 +17,8 @@ The raw incidence type does not force a bond to have one port on each side.
 `BondOrientationWellFormed` is therefore an explicit certificate, separate
 from the two-port arity certificate in `Incidence.lean`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

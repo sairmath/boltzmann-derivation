@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ReferenceNearTerminal
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearTerminal
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual near reference pair supplies the SAME word's selector
@@ -10,6 +12,8 @@ chosen normal/near source word, with that word's own singleton clock label
 and unique fixed port. No second native source is selected or identified.
 Consumer: actual near branches in the original Q word for14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

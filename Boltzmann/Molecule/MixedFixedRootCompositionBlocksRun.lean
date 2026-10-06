@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.PieceShape
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.PieceShape
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Refined co-spine blocks, I: the run output read chronologically
@@ -44,6 +46,8 @@ and every validity theorem assumes that no component is `{33B}`. A good
 ends on both sides at one C atom, which is not available here. Nothing about
 measures, kernels or integrals is stated in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

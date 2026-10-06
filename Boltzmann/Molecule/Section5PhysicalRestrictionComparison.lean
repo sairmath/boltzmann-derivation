@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5ComponentRestrictionComparison
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
+module
+
+public import Boltzmann.Molecule.Section5ComponentRestrictionComparison
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
 
 /-!
 # Exact comparison of physical complete-component presentations
@@ -10,6 +12,8 @@ through an actual physical ambient isomorphism. The canonical restriction
 is only an intermediate object. Both the line and raw-edge reader are
 proved; equality of labels is not used to infer equality of edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

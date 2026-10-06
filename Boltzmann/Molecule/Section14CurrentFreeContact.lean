@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # Regular contact on the actual current cluster free output
@@ -9,6 +11,8 @@ Read the original state through the literal fixed output for the current
 state, then its selected free output. Both contact transports reuse the
 existing general-cut prescription and actual output realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualComplementCausalReadback
-import Boltzmann.Molecule.ActualComplementResidualImage
-import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.ActualComplementCausalReadback
+public import Boltzmann.Molecule.ActualComplementResidualImage
+public import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Actual scheduled complementary residual rows and radial weights
@@ -24,6 +26,8 @@ kind and mask is retained in all dimensions and at every real epsilon.
 No source, contact, diagonal, causality or measure-transport premise is added.
 This is not the finite measure induction or a printed-flux identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

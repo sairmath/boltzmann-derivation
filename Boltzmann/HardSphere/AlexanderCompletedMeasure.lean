@@ -1,5 +1,7 @@
-import Mathlib.Dynamics.Ergodic.MeasurePreserving
-import Mathlib.MeasureTheory.Measure.NullMeasurable
+module
+
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
+public import Mathlib.MeasureTheory.Measure.NullMeasurable
 
 /-!
 # Preservation of completed measures by the actual almost-everywhere measurable map
@@ -13,6 +15,8 @@ The type tags `NullMeasurableSpace` expose the completed source and target
 sigma-algebras. This theorem deliberately makes no assertion that f is
 measurable for the original uncompleted sigma-algebras.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

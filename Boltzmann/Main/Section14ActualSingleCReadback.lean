@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualSingleCOrbit
-import Boltzmann.Main.Section14ActualSingleCPaperRow
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCOrbit
+public import Boltzmann.Main.Section14ActualSingleCPaperRow
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 /-!
 # The same original actual single-C tensor and paper row
@@ -17,6 +19,8 @@ product and the original epsilon factor. Their proved L1 laws identify
 the rows on physical phase volume. No prescribed retained slice, inverse
 flow, row-equality premise or extra density bound is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

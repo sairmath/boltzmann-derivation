@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73PhysicalInitialLabeledUniqueness
-import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73PhysicalInitialLabeledUniqueness
+public import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
 
 /-!
 # The original regular assembly on the weak BODY support
@@ -25,6 +27,8 @@ mixed inverse-origin assembly and the actual physical cluster product on
 the closed one-layer interval. This does not assert the ordered-O or ALprime
 factors, an insertion qualification, or the residual estimate (5.85).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

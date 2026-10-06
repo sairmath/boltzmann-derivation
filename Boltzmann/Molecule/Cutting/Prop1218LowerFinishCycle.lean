@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerSingleNormalize
-import Boltzmann.Molecule.Cutting.Prop1218LowerFullNormalize
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerSingleNormalize
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFullNormalize
 
 /-!
 # Source selection and one actual complete lower finishing cycle
@@ -10,6 +12,8 @@ The trace records the selected source atom, the initial singleton, and
 the actual priority-respecting repair. Its complete Run strictly shrinks
 the carrier and pays its Four cost from the actual full-component budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

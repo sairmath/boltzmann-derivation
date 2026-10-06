@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
-import Boltzmann.Molecule.Definition75SmallestOAtomClosedTimeDomainReindex
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
+public import Boltzmann.Molecule.Definition75SmallestOAtomClosedTimeDomainReindex
 
 /-!
 # Proposition 7.5: original-source times for a kind-neutral smallest atom
@@ -21,6 +23,8 @@ the deletion certificate remains on the retagged source. No collision or
 overlap kernel, strict-endpoint replacement, trajectory indicator, equation
 (7.15), or Proposition 7.5 conclusion is transported here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransSigmaState
-import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransSigmaState
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
 
 /-!
 # Proposition 15.6: restricted sigma conservation on the actual prefix
@@ -11,6 +13,8 @@ in the sigma potential restricted to `A` is zero, not the full ambient
 increment one. The identity below keeps that distinction explicit and
 counts the source's actual recorded pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

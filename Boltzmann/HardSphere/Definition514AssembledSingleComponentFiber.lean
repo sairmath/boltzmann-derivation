@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssembledDiscardedRootEquiv
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledDiscardedRootEquiv
 
 /-!
 # Actual single-component fibers in the independent finite assembly
@@ -19,6 +21,8 @@ is supplied.  Atom-free lines, empty retained slots and arbitrary component
 orders are preserved.  This proves the line fiber, not a standalone
 five-carrier restriction isomorphism or component-class recovery.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

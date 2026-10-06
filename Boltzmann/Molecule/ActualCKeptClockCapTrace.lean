@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+module
+
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
 
 /-!
 # Eliminate one actual kept C block while retaining the free clock/cap trace
@@ -13,6 +15,8 @@ zero. Monotonicity and finite-scalar homogeneity retain the complete next
 word, its choices, angles, current kernels and normalization factors.
 The remaining free indicator is never replaced by unrestricted leaf mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

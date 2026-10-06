@@ -1,8 +1,10 @@
-import Boltzmann.Basic.Measure
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.Gradient.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import Mathlib.Topology.Order.LiminfLimsup
+module
+
+public import Boltzmann.Basic.Measure
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Topology.Order.LiminfLimsup
 
 /-!
 # A measurable spatial gradient representative with arbitrary parameters
@@ -25,6 +27,8 @@ No gradient Bol-norm bound or differentiated collision/Duhamel equation is
 asserted. The limsup field is not asserted to be a derivative at points where
 the original function fails to be differentiable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

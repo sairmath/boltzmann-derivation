@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
-import Boltzmann.Molecule.Cutting.CutDirection
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+public import Boltzmann.Molecule.Cutting.CutDirection
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # The port charge `2·#fixed + #bond` after cutting, for (9.54)
@@ -38,6 +40,8 @@ bond of `σ` below it.
 No estimate is asserted; deletion, the initial bound and the elementary values
 are in `Section92Eq954MonovariantB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMaskPrefixCoordinates
+module
+
+public import Boltzmann.Molecule.ActualMaskPrefixCoordinates
 
 /-!
 # Packing one fixed scheduled mask into the original causal history
@@ -25,6 +27,8 @@ No arbitrary-history right inverse, volume or source identification,
 Jacobian, kernel, contact, positivity, atom-kind or mask-provenance claim
 is made here. Original fixed and isolated empty bottom ends remain present.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Pointwise original-state readback for actual all-C cuts
@@ -15,6 +17,8 @@ original bottom. These are coordinate identities needed to compare the
 existing inverse history charts. No source identity, contact, positivity,
 fixed-end status, or fullness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

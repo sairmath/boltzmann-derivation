@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderSourceClusterInvariant
-import Boltzmann.HardSphere.AlexanderObservationGate
+module
+
+public import Boltzmann.HardSphere.AlexanderSourceClusterInvariant
+public import Boltzmann.HardSphere.AlexanderObservationGate
 
 /-!
 # Actual word bounds on the original observation view
@@ -14,6 +16,8 @@ The word bound is explicit in this generic transport lemma. The next module
 derives it from the original truncated certificate at the original STRICT
 incoming terminal, without imposing it as a final theorem premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

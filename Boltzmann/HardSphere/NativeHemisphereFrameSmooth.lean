@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.ActualOutputNormal
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Local smoothness of the actual native frame on an opposite hemisphere
@@ -22,6 +24,8 @@ Dimension two retains its native perpendicular sphere. No derivative
 bound, Jacobian estimate, source law, support implication, physical
 boundary trace or unrestricted Delta conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

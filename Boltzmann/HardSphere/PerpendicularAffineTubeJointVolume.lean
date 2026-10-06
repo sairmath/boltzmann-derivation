@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PerpendicularAffineTubeVelocitySlice
-import Boltzmann.HardSphere.CollisionPolarDyadicSlices
+module
+
+public import Boltzmann.HardSphere.PerpendicularAffineTubeVelocitySlice
+public import Boltzmann.HardSphere.CollisionPolarDyadicSlices
 
 /-!
 # Actual joint sphere and velocity volume of a perpendicular affine tube
@@ -21,6 +23,8 @@ auxiliary eta is absent from both the joint set and the final constants.
 Zero radii and N=0 are retained. This is not an epsilon/log asymptotic,
 a two-atom source identity, or complete Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

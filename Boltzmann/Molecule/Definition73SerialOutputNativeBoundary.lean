@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SerialOutputClockOrder
-import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
-import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+module
+
+public import Boltzmann.Molecule.Definition73SerialOutputClockOrder
+public import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # Native original boundary position in the actual serial output source
@@ -19,6 +21,8 @@ volume, using its null singletons. No contact-source almost-everywhere
 restriction, finite-profile premise, singular-fiber identification or
 every-fixed conditional law is used. Both signed clocks are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

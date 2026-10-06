@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
-import Boltzmann.HardSphere.Section5ActualComplementFiberOperator
-import Boltzmann.HardSphere.Section5ArbitrarySubsetNullImages
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetTransferIntegral
+public import Boltzmann.HardSphere.Section5ActualComplementFiberOperator
+public import Boltzmann.HardSphere.Section5ArbitrarySubsetNullImages
 
 /-!
 # Joint output integrability for actual disjoint partial flows
@@ -10,6 +12,8 @@ subset updates. Existing finite raw fibers justify exact operator composition;
 existing subset null images justify its null-image law. The new subset L1
 law then gives joint L1 and the exact integral with only input L1 assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

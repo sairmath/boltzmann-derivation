@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedWordTerminalComparison
-import Boltzmann.Molecule.Definition73ODeletionTimeCells
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordTerminalComparison
+public import Boltzmann.Molecule.Definition73ODeletionTimeCells
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
 
 /-!
 # Exact original edge recovery after deleting the mixed word
@@ -9,6 +11,8 @@ The existing one-step inclusion of edge time cells is iterated along the
 actual deletion. Its same particle and clock readers then identify an
 original base edge by the established uniqueness of a cell on each line.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ChronologicalMixedWord

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualForestPathConvexity
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+module
+
+public import Boltzmann.Molecule.ActualForestPathConvexity
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
 
 /-!
 # Actual line intervals of connected forest blocks
@@ -14,6 +16,8 @@ No target path certificate, supplied interval or original-end form is
 assumed. Lines disjoint from the selected atoms remain separate empty
 lines in the existing all-line construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

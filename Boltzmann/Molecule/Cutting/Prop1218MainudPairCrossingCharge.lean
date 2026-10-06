@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLostCrossingCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLostCrossingCharge
 
 /-!
 # Adjacent lower atoms share crossing capacity
@@ -10,6 +12,8 @@ through two ov-adjacent lower atoms has at most three original edges.
 This local geometric charge keeps O atoms and original edge identities;
 it does not assert the outstanding global MAINUD five/one estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualEmptyFixedSource
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedSource
 
 /-!
 # Literal free-before-fixed native composition for the empty selection
@@ -9,6 +11,8 @@ edge arity derive its Dirac law. The surviving FIXED law is the independent
 kernel identified by C2370 at the SAME actual current boundary. This is the
 empty-node step for recursion on the existing actual CutTree, not tree closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

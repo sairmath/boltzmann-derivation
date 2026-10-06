@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+module
+
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
 
 /-!
 # The original errors of the actual constructed residual family
@@ -8,6 +10,8 @@ iteration and its unchanged second error. The actual state specification
 supplies every L1 and expansion premise of the existing two-error split.
 These are the error functions used by the final Chapter 5 family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

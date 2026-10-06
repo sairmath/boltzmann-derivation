@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportStatement
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportStatement
 
 /-!
 # Section 15 tree, file 11: relayering certified deletion prefixes
@@ -20,6 +22,8 @@ proved here.
 
 Nonclaims: no word or output is transported here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

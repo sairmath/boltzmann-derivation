@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132PendingTwoConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132PendingTwoConnections
 
 /-!
 # Exact actual completion accounting for original M2 edges
@@ -8,6 +10,8 @@ Original P2 edges are all pending at loop entry, and no edge is pending
 when no original crossing label remains intact. Cleanup steps with no
 label loss also have no completed edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

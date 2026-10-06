@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
 
 /-!
 # The per-piece numerics of the (14.28) assembly (node B5, item 4)
@@ -27,6 +29,8 @@ the width `Delta = T/L`), Definition 1.6 (constants `C` independent of `L`;
   `max(1, L/T, n) ≤ |log eps|^{s(L)}` (`atomCount_succ_le_log_pow` and
   `L/T ≤ |log eps|`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

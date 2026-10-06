@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionExactLayerClusterRank
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Setoid.Basic
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerClusterRank
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Setoid.Basic
 
 /-!
 # Actual occupied-component growth in one layer-refining deletion
@@ -16,6 +18,8 @@ The target's own positive-cluster inventory is identified using the proved
 individual rank transport, not an assumed count or a total-rank identity.
 This is only the one-step count; prefix induction and its budget are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

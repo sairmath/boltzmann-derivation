@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
 
 /-!
 # Pull back the recorded original Three through the actual fixed branch
@@ -7,6 +9,8 @@ This is the recursive shape step for the actual Section 14 tally. The
 remaining original state and its singleton are pulled through the literal
 atom equivalence; no native Three hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

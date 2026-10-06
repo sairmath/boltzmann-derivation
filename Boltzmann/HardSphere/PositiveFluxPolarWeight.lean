@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The literal positive-flux radial weight
@@ -14,6 +16,8 @@ for the SAME measurable nonnegative velocity test, allowing infinity.
 It does not yet identify the perpendicular collision source or its
 varying-normal kernel, and does not assert a fixed-output singular trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

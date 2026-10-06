@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
-import Boltzmann.HardSphere.AlexanderExtendedSignedIntegral
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
+public import Boltzmann.HardSphere.AlexanderExtendedSignedIntegral
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Equation (4.11) on the actual original partition domain
@@ -20,6 +22,8 @@ error is a separate consequence of the two actual L1 transport theorems.
 This uses the particle-cap interpretation already explicit in the
 original-domain comparison; it does not identify particle and atom counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

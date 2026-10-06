@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Uniqueness of genuine complete-component restriction realizations
@@ -10,6 +12,8 @@ preserves every primitive incidence map, both end statuses, layer data,
 and the exact unordered initial-link pairs. This will compare actual
 interaction-boundary component presentations, not merely their cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

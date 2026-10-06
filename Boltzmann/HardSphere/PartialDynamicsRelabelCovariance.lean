@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamics
+module
+
+public import Boltzmann.HardSphere.PartialDynamics
 
 /-!
 # Relabel covariance of a partial-dynamics realization
@@ -15,6 +17,8 @@ a genuine named premise on the chosen realization.  It is the common
 root of the flow-map conjugacy and of the permuted ambient coherence of
 the canonical carrier boundaries; no inhabitant is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

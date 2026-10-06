@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.SmallBottomCutStep
-import Boltzmann.Molecule.SoleComponentBottomSource
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+module
+
+public import Boltzmann.Molecule.SmallBottomCutStep
+public import Boltzmann.Molecule.SoleComponentBottomSource
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
 
 /-!
 # Bottom-fixed geometry at the actual terminal components
@@ -24,6 +26,8 @@ proves only actual terminal geometry; presentation covariance and local
 angular source substitution are separate consumers. No source, matching,
 all-C, fullness, positivity, or additional shape premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

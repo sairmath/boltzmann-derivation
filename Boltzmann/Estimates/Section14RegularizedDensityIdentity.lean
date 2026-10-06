@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14RegularizedLocalizedBol
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+module
+
+public import Boltzmann.Estimates.Section14RegularizedLocalizedBol
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
 
 /-!
 # The actual regularized density equals the original retained expression
@@ -9,6 +11,8 @@ its operation trees act after Point 4. The existing native recovery law
 identifies these two actual density expressions at every supplied phase,
 with the full original observable and integer epsilon normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

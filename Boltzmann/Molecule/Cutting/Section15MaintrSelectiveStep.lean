@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrNonupperGoodness
-import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrNonupperGoodness
+public import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
 
 /-!
 # Selective actual upper-pair repair on one original combined cell
@@ -17,6 +19,8 @@ Proposition 15.1. The actual preceding-time coverage is consumed and
 preserved by the repaired branch. Unchanged-macro coverage and recursion
 are separate constructions, not assumed here as final count premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

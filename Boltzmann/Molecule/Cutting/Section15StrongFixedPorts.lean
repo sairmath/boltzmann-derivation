@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
-import Boltzmann.Molecule.Cutting.Prop122
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
+public import Boltzmann.Molecule.Cutting.Prop122
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # The exact two fixed ports of a current thirty-three pair
@@ -12,6 +14,8 @@ original fullness those ports were free in the first free cut of the pair.
 This is the structural bridge needed to compare the later pair with the
 original strong-degeneracy tests, not an assumed output-goodness criterion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

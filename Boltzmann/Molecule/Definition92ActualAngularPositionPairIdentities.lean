@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+module
+
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
 
 /-!
 # Exact remaining angular position-pair norms
@@ -17,6 +19,8 @@ These pointwise identities alone give no source measure identity or
 integrability statement. Actual-source AE transport is a separate proved
 step required before using them in integrals. Time remains signed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

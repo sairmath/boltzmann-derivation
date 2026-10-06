@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderInvariantQuotientLocalMatching
-import Boltzmann.HardSphere.AlexanderLocalActionContinuity
+module
+
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientLocalMatching
+public import Boltzmann.HardSphere.AlexanderLocalActionContinuity
 
 /-!
 # Joint continuity of the actual invariant quotient flow
@@ -17,6 +19,8 @@ continuity, incoming-section homeomorphism, local realization or source
 extension premise is added. This is topological flow continuity, not a
 claim about smoothness on the possibly nonopen invariant carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

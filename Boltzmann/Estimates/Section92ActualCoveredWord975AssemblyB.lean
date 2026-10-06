@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraphB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraphB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The (9.75) word-rate assembly on the capped sector, for every output
@@ -76,6 +78,8 @@ No uncapped sector, no velocity tail, no dyadic end-radius reserve, no (9.53)
 or (9.54) rate, and no producer of `ThirtyThreeBSeparatedOnRestrictionCore` are
 given here; the (9.66) identity is not restated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

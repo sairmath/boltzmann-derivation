@@ -1,7 +1,9 @@
-import Mathlib.LinearAlgebra.Matrix.SchurComplement
-import Mathlib.LinearAlgebra.Determinant
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.SchurComplement
+public import Mathlib.LinearAlgebra.Determinant
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Tactic
 
 /-!
 # Determinant of the collision-time correction
@@ -13,6 +15,8 @@ the finite-dimensional rank-one determinant identity needed to account for
 the time correction. Identification with the derivative of the explicit
 one-collision branch is a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

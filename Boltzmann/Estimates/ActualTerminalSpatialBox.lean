@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # The actual leaf unit integral is finite in fixed spatial/velocity boxes
@@ -17,6 +19,8 @@ edge remains a bottom coordinate, and an empty bottom carrier remains its
 genuine empty product. The exact leaf epsilon factor is never cancelled.
 In particular, this is finiteness, not sharp epsilon/logarithmic (9.77).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

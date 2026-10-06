@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ReferenceCausalNearGain
-import Boltzmann.Estimates.Section14ReferenceCausalFarGain
-import Boltzmann.Estimates.Section14DistinctGainTerminals
+module
+
+public import Boltzmann.Estimates.Section14ReferenceCausalNearGain
+public import Boltzmann.Estimates.Section14ReferenceCausalFarGain
+public import Boltzmann.Estimates.Section14DistinctGainTerminals
 
 /-!
 # One actual distinct terminal family with causal gain indicators
@@ -13,6 +15,8 @@ gain. The envelopes are chosen before fixed parameters and other terminal
 inputs. Consumer: retaining earlier events in reverse integration for
 (14.28)/P6.1. No whole-source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

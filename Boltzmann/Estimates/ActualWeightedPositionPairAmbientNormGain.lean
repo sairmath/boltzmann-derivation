@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Original weighted position-pair output with its own sharp ambient norm
@@ -20,6 +22,8 @@ kernel measurability gives the normalized output's native essential bound.
 No source-L1 premise, supplied bound B, finite source, other fixed
 orientation or unrestricted Delta interpretation is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

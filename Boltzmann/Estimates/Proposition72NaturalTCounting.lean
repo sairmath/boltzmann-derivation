@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section14TErrorCounting
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.Section14TErrorCounting
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Section 14.3 class counts on the natural caps
@@ -38,6 +40,8 @@ The two main theorems are stated in the literal form of the counting heads
 
 No analytic bound, rate or class sum is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

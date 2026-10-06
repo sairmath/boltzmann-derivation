@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # The spatial density bound from the Maxwellian bound
@@ -28,6 +30,8 @@ is often what a caller has, and it implies the other.
 The Gaussian mass is separated from the bound that uses it, so that the value
 computation and the estimate can be read independently.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

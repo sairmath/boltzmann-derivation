@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderWordParentOrder
-import Mathlib.Data.List.FinRange
+module
+
+public import Boltzmann.HardSphere.AlexanderWordParentOrder
+public import Mathlib.Data.List.FinRange
 
 /-!
 # Literal ordered line carriers and their actual serial steps
@@ -9,6 +11,8 @@ its actual visited atoms. Consecutive local visits supply the precise
 serial incidences and oriented parent bond. This is the input for a future
 full `LineTraversal`; the remaining endpoint/path certificate is not assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordCMoleculeCandidate
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordCMoleculeCandidate
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Canonical original C-reductions on one genuine initial full-volume set
@@ -26,6 +28,8 @@ strict D, noGrid, measurable flow, whole-data uniqueness or semantic oracle
 is used. The trajectory reduced remains the incoming free continuation,
 not the unrestricted future of the original trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

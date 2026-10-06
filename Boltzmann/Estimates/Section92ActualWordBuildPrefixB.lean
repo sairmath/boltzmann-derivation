@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBWord
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBWord
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Actual free-build frames on the extended co-spine
@@ -23,6 +25,8 @@ all-edge position box descends through the walk.
 
 Nonclaims: no estimate, no measure statement and no new kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

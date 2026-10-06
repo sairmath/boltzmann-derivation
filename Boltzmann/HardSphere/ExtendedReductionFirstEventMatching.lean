@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
-import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
+public import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 
 /-!
 # First-event matching for an actual E-reduction and an open-gap word
@@ -28,6 +30,8 @@ recursive uniqueness beyond the first event, outgoing-endpoint regularity,
 grazing exclusion, converse E-realization, selected-flow measurability or
 disjoint partition of ordered collision words is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

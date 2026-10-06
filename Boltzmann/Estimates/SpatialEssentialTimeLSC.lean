@@ -1,11 +1,13 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.FreeTransport
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.Topology.Sequences
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.FreeTransport
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Topology.Sequences
+public import Mathlib.Topology.Semicontinuity.Basic
 
 /-!
 # Spatial-essential cell lower semicontinuity in time
@@ -28,6 +30,8 @@ No ordinary-norm equality, finite lattice norm, or evolution bound is
 asserted. In particular an essential spatial supremum is not replaced by
 an ordinary spatial supremum or a phase-space essential supremum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

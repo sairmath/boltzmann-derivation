@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition322GeometricOperatorNaturality
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
-import Boltzmann.Molecule.AssociatedInputQNaturality
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.HardSphere.Definition322GeometricOperatorNaturality
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+public import Boltzmann.Molecule.AssociatedInputQNaturality
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Signed and unsigned geometric integral covariance
@@ -19,6 +21,8 @@ not asserted. The unsigned ENNReal result includes infinite values and
 makes no finiteness premise. Neither result compares geometric dynamics
 with the old replay or constructs a physical equation-(5.25) source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

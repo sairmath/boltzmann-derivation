@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Prop122DownOne
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # Counted DOWN on the actual standalone SELECT output
@@ -13,6 +15,8 @@ remaining set is the whole actual atom carrier. Existing native DOWN then
 produces a counted terminating execution and preserves its invariants at
 every reachable state. No native initial-state certificate is requested.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

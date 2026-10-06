@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnActual
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCrossCapacity
-import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnActual
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCrossCapacity
+public import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
 
 /-!
 # The literal weighted gain of the supplied actual Model III run
@@ -18,6 +20,8 @@ with the unique Four's full dimension loss retained. The large-rho
 corollary states an explicit sufficient threshold for the paper's
 asymptotic comparison. It makes no assertion about Proposition 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

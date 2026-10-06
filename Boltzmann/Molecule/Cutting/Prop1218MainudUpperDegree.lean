@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperPairShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperPairShape
 
 /-!
 # A MAINUD upper atom meeting lower cannot have degree two
@@ -9,6 +11,8 @@ At an O-parent, deleting the child loses exactly one degree, while regularity
 keeps every surviving O-atom at degree at least two. This handles both atom
 kinds without an all-C reduction or an assumed selected-degree bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
-import Boltzmann.Molecule.ActualTerminalOrderedSource
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Insert own-native copies into the SAME actual original source observable
@@ -18,6 +20,8 @@ assumed observable descent or a free-standing triple-integral interface.
 No contact/radial source law or completed native single-atom kernel is
 claimed. Ignored draft; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

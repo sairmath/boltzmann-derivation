@@ -1,8 +1,10 @@
-import Mathlib.SetTheory.Cardinal.Finite
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Boltzmann.Molecule.Core
-import Mathlib.Data.Finite.Prod
-import Mathlib.Data.Finite.Sigma
+module
+
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Boltzmann.Molecule.Core
+public import Mathlib.Data.Finite.Prod
+public import Mathlib.Data.Finite.Sigma
 
 /-!
 # Finite codes for bounded raw-incidence carriers
@@ -15,6 +17,8 @@ finite sigma over those fixed-count codes.
 The bounded theorem is the justified replacement for the invalid inference
 that a family is finite merely because every individual carrier is finite.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

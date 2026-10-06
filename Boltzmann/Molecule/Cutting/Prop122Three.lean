@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # Proposition 12.2(3): the `{33A}` molecules of UP
@@ -45,6 +47,8 @@ the ov-connectivity already used in Proposition 12.2(2), shown here to give a
 single bond component.  Every `{33}` molecule cut by UP is a `{33A}` molecule
 by Proposition 12.2(1), so the counts below are stated for `{33}` pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

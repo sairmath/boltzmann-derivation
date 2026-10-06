@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
 
 /-!
 # Actual general-cut star/time chart commutation
@@ -27,6 +29,8 @@ already the first projection of nonfullFixedCoordinateMeasurableEquiv.
 Its measurability also follows directly from the existing measurable
 definition73RestrictStarPhase and the two product projections.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

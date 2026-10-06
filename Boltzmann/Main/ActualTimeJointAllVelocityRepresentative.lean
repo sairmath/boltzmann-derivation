@@ -1,7 +1,9 @@
-import Boltzmann.Main.ActualAllVelocityBolRepresentative
-import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
-import Boltzmann.Estimates.AllVelocityRepresentativeTimeContinuity
-import Boltzmann.Main.TheoremOneMassNormalization
+module
+
+public import Boltzmann.Main.ActualAllVelocityBolRepresentative
+public import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
+public import Boltzmann.Estimates.AllVelocityRepresentativeTimeContinuity
+public import Boltzmann.Main.TheoremOneMassNormalization
 
 /-!
 # One actual-source time-joint all-velocity representative family
@@ -33,6 +35,8 @@ Duhamel formula, original exceptional-point equality, gradient Bol bound,
 complete (A.5), or Theorem 1 conclusion is asserted. Both endpoints and
 the singleton physical interval are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

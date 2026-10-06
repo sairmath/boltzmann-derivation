@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
+module
+
+public import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 
 /-!
 # Deterministic consumption of the original physical collision word
@@ -14,6 +16,8 @@ uses nor changes the legacy zeroLayer_empty oracle. The first-band layer
 annotation ambiguity in Footnote 6, and identification of a selected
 history oracle with this computation, remain separate source obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

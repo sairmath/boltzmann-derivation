@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
 
 /-!
 # Bounded fixed-count fibers for the equation-(5.32) upper class sum
@@ -20,6 +22,8 @@ No field of `Definition48CorrelationAnalyticBoundary` is used.  Its
 tail series from Definition 4.8.  A reindexing by particle count alone cannot
 turn that signed series into the unsigned class sum in equation (5.32).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

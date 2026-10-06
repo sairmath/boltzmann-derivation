@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Ordinary joint volume in the exact nonfull fixed-coordinate chart
@@ -17,6 +19,8 @@ the singular regular joint measure with this volume or with a product of a
 star/time measure and fixed-parameter volume. In particular it supplies no
 pointwise fixed-parameter disintegration or source/cut measure equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

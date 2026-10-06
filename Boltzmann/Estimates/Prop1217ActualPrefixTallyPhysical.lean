@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # Original pre-deletion physical data with the actual target tally history
@@ -11,6 +13,8 @@ bottom-end links are read exactly. The target history is constructed
 from its actual tree and recorded cut-time port forms. This exposes the
 source correspondence rather than choosing new physical variables.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

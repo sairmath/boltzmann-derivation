@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Estimates.ActualInitialLinkSingleMajorant
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Estimates.ActualInitialLinkSingleMajorant
 
 /-!
 # Actual original initial-link endpoints at the retained source weight
@@ -16,6 +18,8 @@ No earlier-component order, independent external center, native product law,
 physical F-representative realization or good-count estimate is asserted.
 Verification evidence and scope are recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

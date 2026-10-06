@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneDecreasingWeight
-import Boltzmann.Estimates.FreeTransportBolNorm
+module
+
+public import Boltzmann.Main.TheoremOneDecreasingWeight
+public import Boltzmann.Estimates.FreeTransportBolNorm
 
 /-!
 # The actual initial free-transport term for the repaired Theorem-1 inputs
@@ -22,6 +24,8 @@ including both `t = 0` and `T = 0`, are covered. No solution regularity,
 Maxwellian bound, collision estimate or evolved-density estimate is used.
 This proves the actual free term, not the nonlinear propagation claim (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

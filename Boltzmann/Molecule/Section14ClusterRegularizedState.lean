@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterSegmentOrder
-import Boltzmann.Molecule.Section14RegularizedDown
+module
+
+public import Boltzmann.Molecule.Section14ClusterSegmentOrder
+public import Boltzmann.Molecule.Section14RegularizedDown
 
 /-!
 # Literal cluster states after the actual root-segment regularization
@@ -8,6 +10,8 @@ Project actual output segments through the proved original-port map. The
 Choice 2 order leaves every port segment of the current cluster intact,
 so its state port forms retain exactly their initial output forms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

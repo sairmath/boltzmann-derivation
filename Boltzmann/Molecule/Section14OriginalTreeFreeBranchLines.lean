@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTopPrefixFreshness
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
+module
+
+public import Boltzmann.Molecule.Section14OriginalTopPrefixFreshness
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
 
 /-!
 # Proposition 14.4: the original free top belongs to its descendant branch
@@ -9,6 +11,8 @@ For an atom in a child subtree its original free line cannot be the entering
 parent-bond line. This follows from the original schedule and top-end
 freshness, and is needed when that entering line becomes the child root.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

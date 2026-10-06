@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalGeometricHistory
-import Boltzmann.HardSphere.Section5RetainedCanonicalFlow
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalGeometricHistory
+public import Boltzmann.HardSphere.Section5RetainedCanonicalFlow
 
 /-!
 # The retained molecule's geometric update in the full physical space
@@ -8,6 +10,8 @@ Use the existing injected geometric flow with the literal physical inclusion.
 The old closed history comparison and retained-only component comparison give
 the desired update on one original input conull set.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

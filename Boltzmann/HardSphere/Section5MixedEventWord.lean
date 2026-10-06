@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualMixedChronology
-import Boltzmann.HardSphere.Section5ChronologicalMixedWord
-import Mathlib.Data.Fintype.Sort
+module
+
+public import Boltzmann.HardSphere.Section5ActualMixedChronology
+public import Boltzmann.HardSphere.Section5ChronologicalMixedWord
+public import Mathlib.Data.Fintype.Sort
 
 /-!
 # Literal physical word of the original merged C/O event catalog
@@ -11,6 +13,8 @@ the physical pair list with exact event readers. Repeated particle pairs
 remain distinct events. The full mixed-word incidence and actual complete
 O deletion are supplied by the existing word construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

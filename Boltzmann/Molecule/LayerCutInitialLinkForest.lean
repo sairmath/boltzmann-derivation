@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutInitialLinkGraph
+module
+
+public import Boltzmann.Molecule.LayerCutInitialLinkGraph
 
 /-!
 # Exact initial-link forest status at every temporal cut
@@ -12,6 +14,8 @@ The empty-edge branches are proved by an actual ranked forest certificate
 with all vertices retained. Isolated vertices are not discarded and no
 claim follows from adjacency alone. No target forest certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

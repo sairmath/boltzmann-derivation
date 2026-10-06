@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
 
 /-!
 # Sparse original witnesses count actual support-wide good components
@@ -11,6 +13,8 @@ index.  Its witness gives Definition 9.4 goodness there, and slot
 distinctness makes the index map injective.  Thus the sparse count is
 bounded by the actual analytic good-component count of this SAME tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

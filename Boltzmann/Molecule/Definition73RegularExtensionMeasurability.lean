@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Measurable bottom data admitting a constrained regular extension
@@ -28,6 +30,8 @@ real diameters and all dimensions are preserved. No global probability
 claim, physical realization, grazing-null theorem, arbitrary fixed-end
 integral, or identification of the complete paper Delta is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Canonical construction of complete-component restrictions
@@ -16,6 +18,8 @@ edge identities are retained before renaming, hence loops and parallel edges
 remain distinct.  The final section exposes the exact remaining certificate
 needed to package the constructed data as a fully well-formed molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

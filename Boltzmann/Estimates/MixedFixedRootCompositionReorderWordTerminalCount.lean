@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordCount
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordCount
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
 
 /-!
 # The unselected terminals of an actual word leaf
@@ -27,6 +29,8 @@ The proof:
 
 No estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

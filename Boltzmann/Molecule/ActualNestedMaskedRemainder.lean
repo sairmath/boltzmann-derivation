@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedMaskedProfiles
+module
+
+public import Boltzmann.Molecule.ActualNestedMaskedProfiles
 
 /-!
 # Literal three-output factors on the original union-copy equations
@@ -13,6 +15,8 @@ This is the finite factor step in the p.74 iteration. The explicit
 union-copy equations must still be supplied by its own coherent source;
 no source measure is inferred from these equations or their support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

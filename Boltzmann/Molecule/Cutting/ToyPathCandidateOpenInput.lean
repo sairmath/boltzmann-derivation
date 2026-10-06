@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderGoodness
-import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderInput
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderGoodness
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderInput
 
 /-!
 # A genuine source-Q branch around an actual good reduction reader
@@ -13,6 +15,8 @@ No singleton is used as the selected cell. No assertion of positive mass
 for a collision-supported measure, nonzero associated integral, or equality
 with an independently prescribed flow is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreSource
 
 /-!
 # Same-output original shape correspondence for MAINTRDN's central core
@@ -11,6 +13,8 @@ refinements. Original pre-states, selected atoms and every internal fixed
 output of a greedy triple are retained. No reversed complete molecule or
 arbitrary output correspondence is supplied as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeGraphB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeGraphB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual restored extended word's weighted Covered Gaussian
@@ -20,6 +22,8 @@ state, including empty components. The weighted PrefixJoint consumer uses
 this pointwise bound in the canonical primitive (9.78); no integral or rate
 is asserted, and no `NoThirtyThreeB` is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

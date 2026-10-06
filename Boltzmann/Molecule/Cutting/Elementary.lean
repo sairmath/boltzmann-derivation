@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutSingle
+module
+
+public import Boltzmann.Molecule.Cutting.CutSingle
 
 /-!
 # Definition 8.11: elementary molecules
@@ -28,6 +30,8 @@ leaves `n` carrying exactly the ports it carries in the piece `{n}` cut from the
 state `S.erase m`, because in both cases every port of `n` that faced `m` along
 a maximal ov-segment has become a fixed end and no other port has changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

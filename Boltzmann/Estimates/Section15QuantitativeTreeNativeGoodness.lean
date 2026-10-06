@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeRun
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeRun
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
 
 /-!
 # Section 15 trees: native goodness is legacy goodness
@@ -32,6 +34,8 @@ Definition 9.4 for the legacy component:
 Nonclaims: no word, classification of a whole leaf, count or estimate is
 assembled here, and nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

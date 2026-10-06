@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14CanonicalShapeTransport
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
-import Boltzmann.Molecule.Section14TwistStateIntegral
+module
+
+public import Boltzmann.Molecule.Section14CanonicalShapeTransport
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+public import Boltzmann.Molecule.Section14TwistStateIntegral
 
 /-!
 # Proposition 14.2: natural ordered original branch presentations
@@ -12,6 +14,8 @@ indices, retaining the actual serial top partners. The proved direct-or-
 simultaneous-swap dichotomy gives uniqueness, so the resulting original
 presentations commute with both labeled isomorphisms and C/O twists.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

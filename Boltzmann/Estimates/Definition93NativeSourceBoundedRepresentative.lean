@@ -1,7 +1,9 @@
-import Mathlib.MeasureTheory.Measure.WithDensity
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-import Mathlib.MeasureTheory.Order.Group.Lattice
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+module
+
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+public import Mathlib.MeasureTheory.Order.Group.Lattice
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 /-!
 # A bounded representative intrinsic to the given source measure
@@ -19,6 +21,8 @@ In particular, this result does not restrict an ambient-volume exceptional
 set to a singular source, impose finiteness on the source, or identify a
 physical measure or a prescribed conditional fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

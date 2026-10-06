@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
-import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+public import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
 
 /-!
 # Actual current-state free pieces for nested toy refinements
@@ -8,6 +10,8 @@ The existing free-piece incidence carrier is reused literally. Only its
 edge forms are updated for original segments already broken in the current
 state. All atom, port, side, edge and line maps remain the existing maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

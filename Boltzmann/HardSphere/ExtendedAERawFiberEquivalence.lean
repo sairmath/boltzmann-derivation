@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
-import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
-import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
+public import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
 
 /-!
 # Exact almost-everywhere raw E-fibers and their genuine branch fibers
@@ -23,6 +25,8 @@ fiber. Those require separate analytic arguments. In particular the
 arbitrary-fallback AE equality is not used to infer a null-image law:
 the raw selected map here has its specific identity fallback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

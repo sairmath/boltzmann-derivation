@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualIntervalRegion
+module
+
+public import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 
 /-!
 # Literal trimmed band intervals are actual ascent regions
@@ -9,6 +11,8 @@ atom set through the immediately preceding physical layer. Only literal
 membership and adjacent layer indices are used, with no fiber forests,
 refinement well-formedness, or assumed trimmed-set geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Truncated hard-sphere dynamics
@@ -29,6 +31,8 @@ The same-component threshold is written over `Int` as
 `rho(M_i) <= (Gamma : Int) - 1`.  Thus `Gamma - 1` is the paper's integer
 subtraction, never truncated natural subtraction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

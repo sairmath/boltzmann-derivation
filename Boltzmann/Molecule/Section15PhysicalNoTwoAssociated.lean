@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PhysicalNoTwo
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.Section15PhysicalNoTwo
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Pointwise NoTwo on the original shifted associated-reduction support
@@ -13,6 +15,8 @@ substitute, almost-everywhere specialization or combinatorial realization
 claim occurs. A nonzero equation-(3.8) reduction indicator supplies exactly
 the existing associated-reduction certificate used by the final wrapper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

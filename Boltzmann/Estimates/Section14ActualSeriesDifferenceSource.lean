@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14ActualSeriesGaussianBound
-import Boltzmann.Estimates.Section14PrescribedRootEquation
+module
+
+public import Boltzmann.Estimates.Section14ActualSeriesGaussianBound
+public import Boltzmann.Estimates.Section14PrescribedRootEquation
 
 /-! # Proposition 14.4: polarization of the actual series/prescribed-solution root difference -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

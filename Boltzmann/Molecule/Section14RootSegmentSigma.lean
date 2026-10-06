@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14RootSegmentStar
-import Boltzmann.Molecule.Cutting.Prop122Down
-import Boltzmann.Molecule.Cutting.Prop122Three
-import Boltzmann.Molecule.Cutting.UpSigma
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentStar
+public import Boltzmann.Molecule.Cutting.Prop122Down
+public import Boltzmann.Molecule.Cutting.Prop122Three
+public import Boltzmann.Molecule.Cutting.UpSigma
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # The actual root-segment split preserves the DOWN counting potential
@@ -14,6 +16,8 @@ original atom connectivity its value is minus the original recollision
 number. This supplies the positive-rho 33A witness in Point 5 through the
 published DOWN counting identity, without assuming a cycle survives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

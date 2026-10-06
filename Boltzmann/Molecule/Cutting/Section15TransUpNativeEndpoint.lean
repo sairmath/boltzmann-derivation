@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeOriginal
-import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeOriginal
+public import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
 
 /-!
 # Exact original-data saved reader of TRANSUP
@@ -11,6 +13,8 @@ carriers agree with the extracted original records, hence both the saved
 molecule and its common-source reader are identical. Control reversal
 does not reverse layers, phases, support or the associated trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

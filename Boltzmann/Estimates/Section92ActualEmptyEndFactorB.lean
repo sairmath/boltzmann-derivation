@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
 
 /-!
 # The restored Gaussian test factorizes in the atom-free empty ends (B chain)
@@ -54,6 +56,8 @@ empty-end coordinates with the others; it is kept as an explicit indicator
 `≤ 1`. No integral, Tonelli swap or link-factor payment is performed here; the
 initial-link factor is not part of `G` (it lives in the weighted payload).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

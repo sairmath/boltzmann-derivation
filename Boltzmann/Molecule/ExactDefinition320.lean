@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
 
 /-!
 # Exact layer clusters for paper Definition 3.20
@@ -23,6 +25,8 @@ identity.  Its two endpoints are the clusters of the two serial branches
 selected by the intrinsic bottom-port pair.  Thus loops and parallel O-atoms
 are retained rather than collapsed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

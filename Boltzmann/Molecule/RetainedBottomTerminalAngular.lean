@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The actual current bottom terminal law in angular coordinates
@@ -16,6 +18,8 @@ The structural whole-{3} consumer must derive one/bottom_shape/fixed_shape;
 these are not a replacement source-identity assumption. General mixed source
 coverage and extraction of multiple selected operators are separate steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

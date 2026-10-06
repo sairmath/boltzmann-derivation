@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCFullSuffix
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+module
+
+public import Boltzmann.Molecule.ActualTopCFullSuffix
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
 
 /-!
 # The complete actual first-C source with its genuine free suffix
@@ -15,6 +17,8 @@ claim, source identity or compatible-bottom premise is supplied.
 This is the source pairing used before the scalar-one phase split and the
 native top-C angular substitution in (9.65)--(9.66), not their final assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Exact raw/star reconstruction on every top-only retained fixed fiber
@@ -19,6 +21,8 @@ source law, product volume on a fixed slice, or ambient-AE restriction.
 No fullness, terminality, all-C, positive dimension, positive epsilon or
 mass normalization is required. Empty carriers and signed clocks remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

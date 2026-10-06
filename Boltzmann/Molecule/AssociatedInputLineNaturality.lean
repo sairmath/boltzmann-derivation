@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Naturality of the actual line factors in associated input Q
@@ -19,6 +21,8 @@ no desired weight equality, analytic integrability, sign, scaling or
 well-formedness premise is introduced. This does not compare initial-link
 factors or claim full Q/transport/integral covariance.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

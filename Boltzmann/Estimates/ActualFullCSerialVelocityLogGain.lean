@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullCSerialVelocityGain
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullCSerialVelocityGain
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original full-source C serial-velocity logarithmic gain
@@ -23,6 +25,8 @@ source law, fixed-end retagging, integrability or ambient-AE premise is
 assumed. Cx/Cv remain arbitrary real numbers. Only these C serial pairs
 are covered, not O serial pairs, unrestricted Delta, or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

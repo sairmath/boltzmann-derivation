@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedCAlternativeGain
-import Boltzmann.Molecule.Definition93OutgoingOMixedCDistinctLayerGain
-import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedCAlternativeGain
+public import Boltzmann.Molecule.Definition93OutgoingOMixedCDistinctLayerGain
+public import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Finite bounded mixed-fixed C-slice gain under either paper hypothesis
@@ -32,6 +34,8 @@ native phase and sphere measures, signed clocks and SAME Q are preserved.
 No global fixed-volume L1, every physical mixed fiber, unrestricted Delta
 or full Proposition 9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

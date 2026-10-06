@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Original full-source C serial velocity gain
@@ -21,6 +23,8 @@ normalization then yields genuine unscaled-source L1 before the signed
 bound. This is not an incoming delta^d volume gain, a logarithmic consumer,
 an O-serial assertion, or complete Proposition 9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

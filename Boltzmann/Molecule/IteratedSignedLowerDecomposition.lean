@@ -1,4 +1,6 @@
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Signed iterated integral from its two finite nonnegative lower integrals
@@ -15,6 +17,8 @@ The original-source consumer must derive all three integrability inputs
 from its already proved actual-kernel estimates. This lemma alone is not
 a physical-source identity or an unconditional collision estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeClockCausalNearGain
-import Boltzmann.Estimates.Section14NormalClockWord
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockCausalNearGain
+public import Boltzmann.Estimates.Section14NormalClockWord
 
 /-!
 # Supported normal and near factors retain one original clock test
@@ -10,6 +12,8 @@ branches. Near branches use its actual amplitude bound by one; normal
 Three branches retain their original Lebesgue clock coordinate.
 Consumer: reserved near gains and the original clock budget in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

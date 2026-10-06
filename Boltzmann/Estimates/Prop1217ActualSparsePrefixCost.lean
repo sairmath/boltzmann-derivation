@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseSourceCost
-import Boltzmann.Estimates.Prop1213ActualHalfWitnessBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseSourceCost
+public import Boltzmann.Estimates.Prop1213ActualHalfWitnessBudget
 
 /-!
 # Sparse actual classifier cost in the original pre-deletion carriers
@@ -10,6 +12,8 @@ transport preserves the original initial support cardinal exactly. The
 concrete sparse/far classifier cost is therefore paid entirely by the
 pre-deletion molecule's atoms and H0, with no substituted carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

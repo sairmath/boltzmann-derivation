@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # M0 spike: finite molecule representation
@@ -6,6 +8,8 @@ import Mathlib
 This finite incidence structure tests executable data and well-founded parent
 relations. It is not yet paper Definition 3.1 or any later molecule variant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Spikes
 

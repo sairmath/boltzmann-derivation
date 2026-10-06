@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Root-line transport and full line coverage of the actual finite assembly
@@ -12,6 +14,8 @@ label carrier and the recorded label square, not from a cardinality count.
 The results retain empty summands and atom-free lines and make no assertion
 about component ownership or canonical discarded-root classification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

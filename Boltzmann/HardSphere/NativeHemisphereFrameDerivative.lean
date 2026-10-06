@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativeHemisphereFrameSmooth
+module
+
+public import Boltzmann.HardSphere.NativeHemisphereFrameSmooth
 
 /-!
 # Quantitative derivative of the actual opposite-hemisphere frame
@@ -16,6 +18,8 @@ The native perpendicular-sphere specialization retains its ambient unit
 vector, including dimension two. This file proves no determinant bound,
 injectivity, source transformation, boundary trace or Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

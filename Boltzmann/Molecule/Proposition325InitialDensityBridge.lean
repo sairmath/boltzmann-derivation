@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Initial-density representation in equation (3.16)
@@ -36,6 +38,8 @@ prove an initial cumulant, Proposition 5.18, or a zero-time correlation
 estimate.  No representation equivalence, aggregate-to-termwise inference,
 parameter choice, hierarchy estimate, or additional normalization is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

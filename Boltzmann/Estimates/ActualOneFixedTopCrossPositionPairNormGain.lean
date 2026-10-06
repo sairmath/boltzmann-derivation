@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopCrossPositionPairLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopCrossPositionPairLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-top C cross-position gain uses the SAME sharp own norm
@@ -26,6 +28,8 @@ There is no separate numerical B, source-L1/finiteness/law premise,
 ambient-AE trace, selected-test norm, other-pair union, unrestricted Delta,
 or full Proposition9.2/Section6 claim. Norm zero needs no division.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

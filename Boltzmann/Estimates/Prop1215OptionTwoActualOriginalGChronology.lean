@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1215OptionTwoTraceDecisionBalance
-import Boltzmann.Estimates.Prop1215OptionTwoFirstOriginalDecisionCount
-import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoTraceDecisionBalance
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstOriginalDecisionCount
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # The actual Option 2 inner chronology with original G
@@ -13,6 +15,8 @@ The component DOWN Four sum is exactly unchanged original G, by the
 proved per-step decrement and the literal first-output component reader.
 The terminal UP budget here is still expressed on its native carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

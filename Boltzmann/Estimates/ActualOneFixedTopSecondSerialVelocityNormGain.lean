@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopSecondSerialVelocityLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopSecondSerialVelocityLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-top second serial-velocity gain uses the SAME sharp own norm
@@ -27,6 +29,8 @@ fixed-speed premise, bottom-source identification, ambient-AE singular
 trace, arbitrary Borel own-norm, other pair/union, unrestricted Delta or
 full Proposition9.2/Section6 claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

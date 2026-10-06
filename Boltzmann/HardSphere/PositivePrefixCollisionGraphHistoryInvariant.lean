@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+module
+
+public import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
 
 /-!
 # Physical collision-graph invariants of equal actual closed histories
@@ -25,6 +27,8 @@ Definition-3.13 bond recollision number is NOT identified with that rank.
 There is no full molecule isomorphism, reconstruction, governing-rule
 invariance, T-map measurability, or existence claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
 
 /-!
 # The same initial gain at the actual exceptional geometric terminal
@@ -9,6 +11,8 @@ birth input. The terminal remains exceptional. The initial gain occurs
 once in the input and once in the identical whole-Q output definition;
 no regular-terminal replacement or geometric integrability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

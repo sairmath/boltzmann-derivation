@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.Isomorphism
-import Mathlib.Logic.Equiv.Fin.Rotate
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.Isomorphism
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Disjoint unions of molecules
@@ -15,6 +17,8 @@ The raw construction and its exact computation laws are independent of
 well-formedness.  Layer and label data are added only under their necessary
 compatibility hypotheses.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

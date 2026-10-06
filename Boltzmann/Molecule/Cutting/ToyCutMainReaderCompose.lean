@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # Precomposition of the existing actual execution readers
@@ -8,6 +10,8 @@ output molecule and its order. Every emitted reader and the saved final reader
 are precomposed by the same map. The existing residual, macro and main
 executors are used throughout; no new execution or output carrier is defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

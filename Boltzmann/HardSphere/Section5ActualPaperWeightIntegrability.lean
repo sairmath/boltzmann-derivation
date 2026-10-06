@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualInteractionMeasurability
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
-import Boltzmann.HardSphere.Section5ActualBodyWeightedIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5ActualInteractionMeasurability
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+public import Boltzmann.HardSphere.Section5ActualBodyWeightedIntegrability
 
 /-!
 # Measurability and input integrability of the complete actual paper weight
@@ -12,6 +14,8 @@ proves measurability and L1 input weighting for all three factors of (5.10).
 This does not assert an infinite-sector interchange or the remaining
 whole-to-piece reverse support theorem.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

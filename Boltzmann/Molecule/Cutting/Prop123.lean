@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.NoDegTwo
-import Boltzmann.Molecule.Cutting.TreeCount
+module
+
+public import Boltzmann.Molecule.Cutting.NoDegTwo
+public import Boltzmann.Molecule.Cutting.TreeCount
 
 /-!
 # Proposition 12.2(3): the counts of a counted execution
@@ -16,6 +18,8 @@ This module connects a counted execution to the two clauses of Proposition
 produces a `{4}` molecule comes from a full molecule, and it produces at most
 one of them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

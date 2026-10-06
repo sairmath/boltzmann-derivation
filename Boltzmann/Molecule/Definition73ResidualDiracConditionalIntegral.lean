@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracRawBoundary
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracRawBoundary
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Independent residual Dirac and the actual conditional integral
@@ -25,6 +27,8 @@ measure only: no physical indicator, exceptional grazing or endpoint
 nullity, arbitrary fixed-end disintegration, replacement of singular
 prefix measures by incoming volume, or full Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

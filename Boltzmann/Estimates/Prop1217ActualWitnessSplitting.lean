@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualGoodWitness
-import Boltzmann.Estimates.Prop1217FiniteMeasurableWitness
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodWitness
+public import Boltzmann.Estimates.Prop1217FiniteMeasurableWitness
 
 /-!
 # Actual measurable cells with one uniform original goodness witness
@@ -10,6 +12,8 @@ its atom/port identities and all original physical inequalities throughout
 the cell. Absence means the original piece is not good. This closes the
 pointwise-versus-uniform-witness gap for one specified actual step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

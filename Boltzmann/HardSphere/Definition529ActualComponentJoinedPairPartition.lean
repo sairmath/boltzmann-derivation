@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairFiber
-import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairFiber
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
 
 /-!
 # Actual component partition of the original joined-pair carrier
@@ -17,6 +19,8 @@ the existing component-restriction embedding. The final theorem reindexes
 an arbitrary real factor; no physical interaction, certified order factor,
 local forest, or operator-factorization assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
 
 /-!
 # The same inherited current boundary for the terminal free output
@@ -14,6 +16,8 @@ No source law, support, almost-everywhere, contact, no-empty-edge, all-C,
 dimension, epsilon, or normalization premise is used. The selection is the
 literal singleton of the last atom in the supplied schedule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

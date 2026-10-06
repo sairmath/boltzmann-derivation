@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
 
 /-!
 # Composite strict physical reindexing for equations (5.25)--(5.26)
@@ -15,6 +17,8 @@ summand compatibility statements remain hypotheses.  The result is still at
 the strict all-physical-label presentation layer and does not perform the
 later Definition-3.3 non-root-label averaging.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

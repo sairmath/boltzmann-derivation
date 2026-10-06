@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveMajorant
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveMajorant
 
 /-!
 # Original far-factor payment on actual reached OWN identities
@@ -10,6 +12,8 @@ positive and at most one, so the actual reached product is bounded by
 the far value to this exact finite cardinality. This supplies scalar far
 payment while keeping the original physical D and equality conventions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

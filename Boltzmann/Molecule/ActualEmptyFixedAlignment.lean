@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
 
 /-!
 # Literal alignment for the actual empty-cut fixed output
@@ -10,6 +12,8 @@ literal, and the actual ordered presentation family equals transport under
 the SAME inverse incidence isomorphism.  There is no alignment assumption,
 branch swap, newly chosen schedule, source identity or kernel theorem here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
 
 /-!
 # Canonical-H0 ambient integration of the equation-(5.79) coefficient series
@@ -44,6 +46,8 @@ identified with all paper forests.  This module constructs no cumulant
 identity, no complete forest sum, no full equation (5.79), no estimates
 (5.81)--(5.82) from printed page 56, and no proof of Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
-import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
+public import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 
 /-!
 # Every terminal of the refined co-spine of an actual word leaf is elementary or empty
@@ -30,6 +32,8 @@ The proof:
 
 No estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

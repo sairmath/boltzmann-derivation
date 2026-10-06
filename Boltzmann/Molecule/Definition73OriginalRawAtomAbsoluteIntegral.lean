@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalRawAtomFiberBound
+module
+
+public import Boltzmann.Molecule.Definition73OriginalRawAtomFiberBound
 
 /-!
 # Exact absolute integral on the original raw atom fiber
@@ -18,6 +20,8 @@ holds in every dimension and for every real epsilon. It is not an equality
 for an arbitrary kernel, does not assert outer-volume integrability, and
 does not alter or cancel the original molecule's epsilon prefactor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

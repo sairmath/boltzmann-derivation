@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 /-!
 # Native sphere cones in normal/perpendicular polar coordinates
@@ -23,6 +25,8 @@ density (1-s^2)^((d-3)/2), remain to be proved. No prescribed-height
 conditional identity, Dirac-as-function formula, or collision-source
 identification is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

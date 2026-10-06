@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalTreePaperBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreePaperBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proposition 14.3: the literal signed bottom-input product
@@ -11,6 +13,8 @@ integrability at EVERY root phase and the signed Bol norm bound. No
 target bound or integrability is assumed. Physical IN from (14.2) remains
 a separate identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

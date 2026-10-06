@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The original branch coordinates of the actual single-O orbit pair
@@ -18,6 +20,8 @@ at the same real time. This is the coordinate bridge from the actual I3
 orbit row to its original fixed-top contact source; no measure, signed
 integral or kernel equality is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

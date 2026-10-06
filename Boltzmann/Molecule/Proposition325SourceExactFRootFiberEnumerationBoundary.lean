@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320LifespanCoverageGap
-import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+module
+
+public import Boltzmann.Molecule.Definition320LifespanCoverageGap
+public import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 
 /-!
 # Source-exact regular-F root-fiber boundary for Proposition 3.25
@@ -24,6 +26,8 @@ the regular `F` class; Definition 3.23 and Proposition 3.25 start on printed
 page 33; and equation (3.17), printed page 34, retains the literal condition
 `r(M) = H` with `H ⊆ [A_ell]`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

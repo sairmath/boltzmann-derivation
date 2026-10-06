@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessRank
-import Boltzmann.Molecule.Cutting.Section15TransUpCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessRank
+public import Boltzmann.Molecule.Cutting.Section15TransUpCounts
 
 /-!
 # Actual MAINTRDN preprocessing with the original lower two-connection set
@@ -12,6 +14,8 @@ degree-two cleanup after the ORIGINAL `XMinusZero`. The complete-molecule
 cut sequence, fixed state maps, source readers and atom layers are all
 constructed on the original data. No reversed output molecule is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

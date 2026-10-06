@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
-import Boltzmann.HardSphere.Section5ActualSubsetFactorialNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
+public import Boltzmann.HardSphere.Section5ActualSubsetFactorialNormalization
 
 /-!
 # Actual finite-sector equation-(5.37) expansion
@@ -11,6 +13,8 @@ factorials, placement averages and the unchanged actual error are retained.
 Retained-term L1 remains an explicit analytic domain; no infinite sector
 interchange, original (5.34) identification or chapter closure is claimed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

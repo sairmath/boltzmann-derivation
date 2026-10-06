@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition529PaperMultiplierPullbackProduct
-import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
-import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
-import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
+module
+
+public import Boltzmann.HardSphere.Definition529PaperMultiplierPullbackProduct
+public import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
+public import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
+public import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
 
 /-!
 # Actual component total paper products on an explicit nonzero-velocity locus
@@ -24,6 +26,8 @@ explicit original reference-piece velocity inequalities. This neither
 identifies certified order with paper order, proves independent local
 configuration dependence, nor closes the physical operator formula (5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionForwardNullImage
-import Boltzmann.Molecule.Definition73TwoLineRegularUpdate
+module
+
+public import Boltzmann.Molecule.ActualCollisionForwardNullImage
+public import Boltzmann.Molecule.Definition73TwoLineRegularUpdate
 
 /-!
 # Actual two-line C-contact forward-nullity in the entire line configuration
@@ -22,6 +24,8 @@ measurable choice of contact times is assumed.
 This remains one actual update, not a construction of an entire selected
 prescribed flow, a finite collision-word cover, or its integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualEdgeContactMeasurability
-import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
+module
+
+public import Boltzmann.HardSphere.Section5ActualEdgeContactMeasurability
+public import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
 
 /-!
 # Measurability of the original actual overlap and no-overlap events
@@ -11,6 +13,8 @@ times reduces to the already proved measurable-query contact event.
 The complementary no-overlap clause retains both original BODY witnesses.
 The truncation-guard clause is not identified with no-overlap.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Molecule.Section14FixedTopSpineLeafKinds
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Molecule.Section14FixedTopSpineLeafKinds
 
 /-!
 # The leaf certificates of the tally sided spine: proof (node B5)
@@ -28,6 +30,8 @@ one line.
 
 No law or estimate beyond the definitions of the leaf kernels is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

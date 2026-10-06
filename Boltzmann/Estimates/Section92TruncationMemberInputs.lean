@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92TruncationMemberPerLeaf
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberPerLeaf
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
 
 /-!
 # The per-leaf (9.81) sector input for every source with the facts, and for `F^trc.err`
@@ -54,6 +56,8 @@ needs `IsFull`; `1 ≤ source.definition71Rho`; the `PerLeafCore` Output with th
 separation, no O-born empty end and the (9.54) counts) are unchanged and are not
 produced here for truncation sources.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

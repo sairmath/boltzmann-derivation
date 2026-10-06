@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Literal (7.8) domination after an actual partial O-deletion prefix
@@ -23,6 +25,8 @@ This is the regular-only full-molecule lower-integral input for the actual
 deletion/splitting/CutTree consumer. It does not drop an arbitrary event
 depending on deleted clocks or identify unrestricted Delta/physical Q_M.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
+module
+
+public import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
 
 /-!
 # Literal particle restriction and physical subsystem events
@@ -9,6 +11,8 @@ cross-boundary collision outside the isolated window can leave exactly one
 restricted velocity discontinuity. Actual internal collisions, however,
 correspond exactly, with both orientations and outgoing limits retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

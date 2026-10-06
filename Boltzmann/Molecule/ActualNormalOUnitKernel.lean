@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual normal-O kept kernel on the original clock/cap unit test
@@ -12,6 +14,8 @@ supplies fixed coordinates; STAR recovery supplies the original speed cap.
 The original strict clocks, signed child time and all free empty components
 remain. This is one kept-block estimate for (9.77), not a word norm product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

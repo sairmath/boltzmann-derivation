@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
 
 /-!
 # Printed coordinates with the actual bottom phases fixed as a parameter
@@ -26,6 +28,8 @@ mass, a Jacobian, volume transport, or a global Delta identity. All real
 diameters, dimensions, stored times and bottom ends, including empty ends,
 are retained, including empty-atom and empty-stratum cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

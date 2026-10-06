@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCutLineDecoding
-import Boltzmann.Molecule.LayerInducedEmptyRoots
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutLineDecoding
+public import Boltzmann.Molecule.LayerInducedEmptyRoots
 
 /-!
 # The full actual cut empty-edge count is charged to original layer roots
@@ -10,6 +12,8 @@ such line into the original layer crossing carrier. Consequently the
 extra empty-edge count in the actual incidence code is at most the original
 s_layer, including zero, with no omitted atom-free carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

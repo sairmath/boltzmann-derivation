@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoConnectedPrefixes
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoConnectedPrefixes
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # The whole-state sigma endpoint of a connected region
@@ -22,6 +24,8 @@ The hypothesis is restricted ov-connectivity in S. No whole maximal segment
 is required to lie in the region or lower. The numerical two-mark endpoint
 and its application to the original recorded census are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

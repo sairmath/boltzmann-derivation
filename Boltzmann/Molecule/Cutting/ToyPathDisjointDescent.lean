@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathDisjointRoots
-import Boltzmann.Molecule.RootDescentLabels
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathDisjointRoots
+public import Boltzmann.Molecule.RootDescentLabels
 
 /-!
 # Native disjoint-union transport of literal root descent
@@ -9,6 +11,8 @@ Definition-5.14 witnesses then transport summand by summand, retaining the
 distinct-root alternative and the equality alternative for empty lines.
 The target labels are the union of the two original target sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualVectorCutRoute
-import Boltzmann.Molecule.FixedClockVectorJointSource
+module
+
+public import Boltzmann.Molecule.ActualVectorCutRoute
+public import Boltzmann.Molecule.FixedClockVectorJointSource
 
 /-!
 # Exact O-copy and cut-route readback under the original vector joint source
@@ -20,6 +22,8 @@ original clock-domain restrictions, mixed-fixed operator composition and
 the full physical Q_M application remain separate. No unconditioned raw
 source is relabeled as an arbitrary fixed-end fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

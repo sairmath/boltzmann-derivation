@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537ForwardMapNormalizationNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
+module
+
+public import Boltzmann.HardSphere.Definition537ForwardMapNormalizationNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
 
 /-!
 # Transport of realized paper-root support along the ambient action
@@ -30,6 +32,8 @@ condition it replaces: it lives at equations (5.25)--(5.26), where the paper has
 content, rather than at a `Set.range` in the (5.37) layer.  The assumption count
 does not go down.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

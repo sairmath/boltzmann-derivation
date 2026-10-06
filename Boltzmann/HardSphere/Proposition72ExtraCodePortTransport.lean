@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72ActualDecoratedExtraBondCode
-import Boltzmann.HardSphere.Proposition72SelectedForestPortTransport
-import Boltzmann.Combinatorics.DecoratedExtraBondCodeTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualDecoratedExtraBondCode
+public import Boltzmann.HardSphere.Proposition72SelectedForestPortTransport
+public import Boltzmann.Combinatorics.DecoratedExtraBondCodeTransport
 
 /-!
 # Full extra-bond code equality transports both original endpoint ports
@@ -12,6 +14,8 @@ agrees with the code's genuine-node/local-slot transport. Consequently
 both original side ports of every extra edge map to those of the original
 target extra edge at the corresponding index.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

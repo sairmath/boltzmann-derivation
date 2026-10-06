@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
 
 /-!
 # Actual event identities of an arbitrary geometric relative prefix
@@ -14,6 +16,8 @@ This applies to every supplied full relative geometric realization, not
 only to the canonical actual completed subset. It does not identify two
 ambient embeddings, prove descendant closure, or equate their gates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

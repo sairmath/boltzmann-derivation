@@ -1,5 +1,7 @@
-import Boltzmann.Main.ReservedSpatialEssentialVolterra
-import Boltzmann.Estimates.WeightedLatticeLimit
+module
+
+public import Boltzmann.Main.ReservedSpatialEssentialVolterra
+public import Boltzmann.Estimates.WeightedLatticeLimit
 
 /-!
 # Removing localization from the actual-source spatial-essential density bound
@@ -23,6 +25,8 @@ identify ordinary spatial suprema with spatial ESS, regularize every
 original point value, propagate the actual gradient, prove full (A.5),
 or prove Theorem 1. No finite unweighted sum is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

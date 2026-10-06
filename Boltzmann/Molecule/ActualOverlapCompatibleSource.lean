@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOverlapSelectedReadback
-import Boltzmann.Molecule.CompatibleRouteLinearSpace
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualOverlapSelectedReadback
+public import Boltzmann.Molecule.CompatibleRouteLinearSpace
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # Original overlap-copy sources in the selected compatible linear space
@@ -17,6 +19,8 @@ energy inequality or contraction is added. The copy locus still needs
 its exact associated-variable/source realization for the full paper
 application; arbitrary finite profiles are not asserted to satisfy it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

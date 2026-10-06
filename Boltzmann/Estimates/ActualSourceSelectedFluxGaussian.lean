@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualSourceGaussianPrefactor
+module
+
+public import Boltzmann.Estimates.ActualSourceGaussianPrefactor
 
 /-!
 # Selected literal cross sections under the original source Gaussian
@@ -21,6 +23,8 @@ no unweighted angular AE assertion or remaining-operator normalization.
 The dyadic all-end decomposition and full (9.68)--(9.74) are not asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

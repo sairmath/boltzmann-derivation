@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
 
 /-!
 # Uniform actual original witnesses on bounded-cost sparse cells
@@ -9,6 +11,8 @@ the whole cell with SAME tally history. Distinctness prevents double
 counting. Its occupied count dominates min(k, actual goodCount) at every
 cell state, so the quantitative selection has genuine support-wide meaning.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

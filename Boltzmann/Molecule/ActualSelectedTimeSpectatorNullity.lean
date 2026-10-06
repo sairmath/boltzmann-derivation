@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionContactSelector
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualCollisionContactSelector
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # A spectator contact at the genuine selected collision time is null
@@ -26,6 +28,8 @@ distinct line labels, transporting through actual prefixes, and one
 exceptional set uniform over all events remain separate obligations.
 No all-trajectory separation or Alexander conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

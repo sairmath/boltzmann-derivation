@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Nonprimitive refinement on the actual recorded component list
@@ -16,6 +18,8 @@ convention or refinement outcome is an input.
 Original-source primitivity transport, later-history gain preservation,
 the exceptional pair budget and C12 absorption remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

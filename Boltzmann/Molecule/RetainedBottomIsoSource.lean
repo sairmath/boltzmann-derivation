@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Every-boundary retained-bottom source transport
@@ -21,6 +23,8 @@ This is the transport step needed by the actual emptyFixedIso.symm consumer,
 not an EMPTY-cut current-boundary identification, TOTAL-cut composition or
 bottom fixed-tree recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

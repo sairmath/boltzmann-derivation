@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualBottomSectorTrace
-import Boltzmann.Estimates.ActualLiteralCapEvent
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Estimates.ActualBottomSectorTrace
+public import Boltzmann.Estimates.ActualLiteralCapEvent
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Actual covered spatial source and its retained complement
@@ -12,6 +14,8 @@ integrals. This is the direct consumer of a finite original-sector sum;
 no all-dimensional lattice-ball cover, disjointness, cap removal or small
 uncovered-tail assertion is used. Original clocks and epsilon remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

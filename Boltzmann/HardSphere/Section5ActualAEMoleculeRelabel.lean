@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Actual molecule trajectories and events under physical relabeling
@@ -11,6 +13,8 @@ Every field of the genuine molecule witness, including Footnote 7 and
 the complete original reduction, is transported. No total realization,
 event identity or covariance is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

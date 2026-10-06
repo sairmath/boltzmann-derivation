@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CompletedCandidateLargerHorizonPieces
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+module
+
+public import Boltzmann.Molecule.CompletedCandidateLargerHorizonPieces
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 
 /-!
 # Genuine geometric candidate extension along its own literal free tail
@@ -15,6 +17,8 @@ This constructs a genuine candidate and a genuine relative witness. It
 does not assert that the original trajectory is free beyond the old query,
 cross a final-layer band, or transfer a whole witness to a source piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
 
 /-!
 # Append actual retained-forest UP to the same chronological prefix
@@ -10,6 +12,8 @@ into that tail or already has a genuine prior cut in this SAME full tally.
 Both branches produce actual good pieces with the original physical data
 and generated full-tally history. No prior-piece or first-shape oracle is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814CompressedPrefixIntertwining
-import Boltzmann.Molecule.Definition814ActualRegularClockBlock
+module
+
+public import Boltzmann.Molecule.Definition814CompressedPrefixIntertwining
+public import Boltzmann.Molecule.Definition814ActualRegularClockBlock
 
 /-!
 # The original regular source through compressed phases and original clocks
@@ -20,6 +22,8 @@ These equalities concern the existing constructed regular measure. They do
 not substitute native independent root marginals, assert unrestricted Delta,
 or close physical acceptance or the mixed fixed-end Proposition 8.14 law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

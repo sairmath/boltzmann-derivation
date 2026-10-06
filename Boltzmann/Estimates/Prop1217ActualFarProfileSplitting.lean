@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
-import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
+public import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 
 /-!
 # A finite measurable splitting by the actual reached far identities
@@ -10,6 +12,8 @@ identities. Exact distance transport identifies it with the existing
 native far set. Every profile cell is measurable, and its finite code
 therefore supplies an actual Definition 8.9 classifier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

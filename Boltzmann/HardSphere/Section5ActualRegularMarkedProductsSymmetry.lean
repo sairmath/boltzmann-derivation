@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTensorClassMarkedProducts
-import Boltzmann.HardSphere.Section5ActualNativeRegularMarginal
+module
+
+public import Boltzmann.HardSphere.Section5ActualTensorClassMarkedProducts
+public import Boltzmann.HardSphere.Section5ActualNativeRegularMarginal
 
 /-!
 # Root symmetry of the original complete regular marked-product sum
@@ -10,6 +12,8 @@ epsilon factor. The accepted filtered graph/marginal covariance applies
 to that genuine symmetric integrable tensor input, and finite regrouping
 returns the original class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

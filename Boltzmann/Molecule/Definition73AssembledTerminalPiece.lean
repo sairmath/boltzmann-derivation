@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
-import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+public import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The genuine terminal maximal piece of an assembled particle line
@@ -28,6 +30,8 @@ last atom must be regular and C. Time injectivity and strict parent order
 remain explicit. No supplied maximality, jump, phase alignment, global
 admissibility, piece equivalence or Proposition 7.5 claim is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

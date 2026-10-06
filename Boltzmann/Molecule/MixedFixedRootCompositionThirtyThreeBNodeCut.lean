@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFacts
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFacts
 
 /-!
 # The bottom-end bookkeeping of a two-sided `{33B}` cut, keyed on its ends
@@ -19,6 +21,8 @@ original-state recovery.
 
 No measure statement; the seven facts are produced separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

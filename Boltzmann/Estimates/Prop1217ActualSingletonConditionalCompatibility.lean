@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualTerminalOutputUniqueness
-import Boltzmann.Estimates.Prop1217ActualNativeORestSource
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Definition73RawPresentationIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTerminalOutputUniqueness
+public import Boltzmann.Estimates.Prop1217ActualNativeORestSource
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Definition73RawPresentationIndependence
 
 /-!
 # Complete native singleton state inside the actual original conditional law
@@ -18,6 +20,8 @@ the original raw kernel's proved presentation independence. All original
 state dependence in a joint test remains; the fiber mass is unnormalized.
 This is conditional compatibility, not an independent fixed-tail source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

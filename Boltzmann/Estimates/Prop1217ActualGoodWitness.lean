@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # Literal finite witnesses for the original good-piece alternatives
@@ -11,6 +13,8 @@ its validity retains the original physical data and actual prior-cut
 history. Existence is equivalent to the original IsGoodPiece predicate.
 This supplies genuine fixed witnesses for later support-wide splitting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

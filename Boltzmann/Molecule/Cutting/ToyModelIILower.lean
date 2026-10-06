@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
-import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+public import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
 
 /-!
 # Model II: DOWN inside the lower piece cut as free
@@ -12,6 +14,8 @@ then gives only `{3}` and `{4}` pieces, with exactly one `{4}`. Atom
 accounting is pointwise on the original retained identity, not inferred from
 an aggregate total.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

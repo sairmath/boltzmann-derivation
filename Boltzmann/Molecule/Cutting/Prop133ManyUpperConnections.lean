@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
 
 /-!
 # Proposition 13.3 Part 2 from actual preprocessed general C/O 2CONNDN
@@ -7,6 +9,8 @@ The original Reduction 2 full-upper budget, few lower components and many
 original upper M2 atoms imply (12.26) for the same D and rho3, using the
 actual detached-UP prefix followed by the generated complete dual tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

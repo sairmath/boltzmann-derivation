@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOriginalEdgeEnergy
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.ActualOriginalEdgeEnergy
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Proposition 14.3: velocity decomposition on the actual retained source
@@ -11,6 +13,8 @@ The published Gaussian dyadic inequality therefore decomposes the actual
 retained integral into velocity-cutoff inputs, with explicit decaying
 coefficients. No ambient-AE restriction to a fixed slice is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

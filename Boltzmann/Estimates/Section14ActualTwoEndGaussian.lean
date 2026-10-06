@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ActualThreeEndGaussian
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedReadback
-import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+module
+
+public import Boltzmann.Estimates.Section14ActualThreeEndGaussian
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedReadback
+public import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 
 /-!
 # Actual Two terminals retain the allocated beta/8 factor at coefficient one
@@ -13,6 +15,8 @@ by one and its actual native normalized absolute/signed bound costs one.
 Consumer: the Two factors in the complete original (14.29) allocation on
 the route to (14.28)/P6.1. Whole mixed source composition remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

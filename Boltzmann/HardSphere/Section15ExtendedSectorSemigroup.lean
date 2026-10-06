@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15ExtendedFiniteSemigroup
-import Boltzmann.HardSphere.Section15ExtendedSectorAlgebra
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.Molecule.RawComposedFiberEquivalence
+module
+
+public import Boltzmann.HardSphere.Section15ExtendedFiniteSemigroup
+public import Boltzmann.HardSphere.Section15ExtendedSectorAlgebra
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.Molecule.RawComposedFiberEquivalence
 
 /-!
 # Actual E raw-fiber semigroup on the original sector density
@@ -13,6 +15,8 @@ absolute convergence and the original-point-preserving composed-fiber
 equivalence then justify the nested sum. No pointwise bundle equality,
 supplied semigroup or legacy Definition-4.3 context is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

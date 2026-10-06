@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
 
 /-!
 # Original full-region budgets after convex free materialization
@@ -10,6 +12,8 @@ component. Free materialization preserves degrees on the whole selected
 output, so that component is full in the source whole molecule. This
 injects the native full-component family into the original one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Physical labels under actual canonical restriction flattening
@@ -16,6 +18,8 @@ The flattened component set is the actual component map constructed in
 `canonicalComponentRestrictionFlatteningComponents`.  No label coherence,
 alternative component selection or recovery isomorphism is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

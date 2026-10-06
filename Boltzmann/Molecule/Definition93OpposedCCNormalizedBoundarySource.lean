@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointBoundaryPhase
-import Boltzmann.Molecule.Definition93OpposedCCNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointBoundaryPhase
+public import Boltzmann.Molecule.Definition93OpposedCCNormalization
 
 /-!
 # Original normalized opposed C/C native boundary source
@@ -14,6 +16,8 @@ signed clocks, perpendicular volumes and real inverse weights remain.
 Infinite nonnegative tests are allowed. This is a normalized whole-source
 identity, not an every-fixed conditional law or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

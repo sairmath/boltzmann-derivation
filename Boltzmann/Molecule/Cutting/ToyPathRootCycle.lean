@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.Molecule.Cutting.ToyPathCompressionExists
-import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
-import Boltzmann.Molecule.Cutting.ToyLineCycleOwner
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.Molecule.Cutting.ToyPathCompressionExists
+public import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
+public import Boltzmann.Molecule.Cutting.ToyLineCycleOwner
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
 
 /-!
 # The original main root meets a cycle in the closed path prefix
@@ -13,6 +15,8 @@ original line labels ensure that the rank-one traversal avoids this
 rank-zero bond. The resulting conclusion is the existing line-cycle
 predicate on the unchanged closed prefix `[1,2]`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

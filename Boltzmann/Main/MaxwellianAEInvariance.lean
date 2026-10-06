@@ -1,4 +1,6 @@
-import Boltzmann.Main.ConcreteModel
+module
+
+public import Boltzmann.Main.ConcreteModel
 
 /-!
 # Exact Maxwellian essential-bound invariance under time-slice AE equality
@@ -13,6 +15,8 @@ carrier. The exceptional set may depend on time. No pointwise Gaussian
 replacement, velocity exception upgrade, weight loss, measurability or
 finiteness premise is used. Ordinary pointwise Bol norms are not compared.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

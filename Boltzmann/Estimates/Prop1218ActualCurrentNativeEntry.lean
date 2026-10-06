@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
 
 /-!
 # Direct native entry from the same already-cleaned current partition
@@ -9,6 +11,8 @@ its strong lower alternative. Materialize that partition directly through
 the literal fixed cut, keeping its numerical budget and lower component
 count. No second cleanup or replacement partition is selected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

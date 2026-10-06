@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFlowProjection
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFlowProjection
 
 /-!
 # Simultaneous component coordinates and product-flow conjugacy
@@ -22,6 +24,8 @@ the final theorem is the exact conditional product-flow bridge needed before
 flow-fiber factorization; it is not an unconditional equation (5.59),
 Definition 5.14, or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

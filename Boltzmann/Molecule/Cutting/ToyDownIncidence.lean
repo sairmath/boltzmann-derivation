@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyUpCriterion
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpCriterion
 
 /-!
 # Actual direction reversal for the toy DOWN algorithm
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, Definition 11.10 and Proposition 11.12,
 printed pages 108--110.  Every incidence carrier and ownership map is
 retained literally; only the local top / bottom side is exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

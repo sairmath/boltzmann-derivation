@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryConnections
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryConnections
 
 /-!
 # Concrete continuation paths for the cycle branch
@@ -8,6 +10,8 @@ continuation. A connection from the originating middle component to a
 different middle component supplies a first entry and an avoiding tail.
 These are path constructions on the original selected carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

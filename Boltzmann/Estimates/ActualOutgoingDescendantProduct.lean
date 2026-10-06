@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
 
 /-!
 # Energy-only outgoing descendant velocity product
@@ -20,6 +22,8 @@ This is a pointwise estimate on the actual incidence and its original edge
 velocities. It introduces no source law, momentum premise, assumed product
 estimate, physical weight replacement, or complete Proposition9.8 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

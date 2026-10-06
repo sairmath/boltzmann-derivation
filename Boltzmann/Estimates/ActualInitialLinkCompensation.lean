@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualBottomGaussianCompensation
+module
+
+public import Boltzmann.Estimates.ActualBottomGaussianCompensation
 
 /-!
 # Actual Gaussian compensation with the original initial-link factor retained
@@ -14,6 +16,8 @@ physical goodCount, integral conclusion or sharp whole-word gain is assumed.
 Zero/infinite local weights and empty bottom carriers are allowed.
 UNCOMPILED scratch draft; ROOT is the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

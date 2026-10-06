@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # The actual fixed-side copy law is its own O-class boundary product
@@ -17,6 +19,8 @@ free tuple, not merely an ambient AE set or a chosen contact support.
 This is the native vector-copy part of (8.6)/(9.64); the remaining contact
 profiles and the whole-tree selected-spine coverage are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLineTraversalIndices
-import Mathlib.Order.Fin.Tuple
-import Mathlib.Data.NNReal.Basic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLineTraversalIndices
+public import Mathlib.Order.Fin.Tuple
+public import Mathlib.Data.NNReal.Basic
 
 /-!
 # Actual traversal events between the original time endpoints
@@ -14,6 +16,8 @@ atom `i` joins the two gaps at that atom's actual time.
 No traversal, atom ordering, or edge carrier is replaced by a cardinality
 argument, and no collision or free-flight property is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoCoreReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoPrefixReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoCoreReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoPrefixReaders
 
 /-!
 # Complete actual MAINTRUP Option 2 with indexed common-source readers
@@ -10,6 +12,8 @@ decorated in their original order. Every inner residual and the final
 complete remainder is retained. A reader belongs to each output position,
 even when two positions contain equal complete-molecule values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

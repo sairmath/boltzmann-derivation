@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderMatchingSectors
-import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderMatchingSectors
+public import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
 
 /-!
 # Genuine collision gluing of a matching sector branch
@@ -19,6 +21,8 @@ endpoint. There is no ordering of roots, nonsimultaneity, or whole-future
 trajectory premise. Joint continuity is left to a separate closed-cover
 assembly after this exact geometric gluing theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
-import Boltzmann.HardSphere.PenroseClasses
+module
+
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
+public import Boltzmann.HardSphere.PenroseClasses
 
 /-!
 # The normalized class carries the normalized tail subset
@@ -34,6 +36,8 @@ representatives, not yet transported through the retained-class projection, so
 the placement-fiber bijection is not yet available.  The aggregate covariance
 hypothesis `subset_eq_normalized` is untouched.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

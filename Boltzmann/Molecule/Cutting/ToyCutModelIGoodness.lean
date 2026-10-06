@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainRunGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
-import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainRunGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainRunShapes
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
 
 /-!
 # Good actual Model I outputs and the original quantitative bound
@@ -10,6 +12,8 @@ entry. The literal composed readers transport this fact to the same actual
 macro-first output list. Only then are good outputs counted. The lower
 bound has the original coefficient and uses one chosen complete run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

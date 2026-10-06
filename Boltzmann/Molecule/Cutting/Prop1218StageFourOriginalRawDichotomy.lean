@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteRawSource
-import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRawComplete
-import Boltzmann.Molecule.Cutting.Prop1218StageSixOriginalRawBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteRawSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRawComplete
+public import Boltzmann.Molecule.Cutting.Prop1218StageSixOriginalRawBounds
 
 /-!
 # Both terminal branches replay through one geometric Stage 4 execution
@@ -13,6 +15,8 @@ lower carrier. This geometric theorem has no splitting-data premise. The
 small branch satisfies the original five/one and rho/35 bounds, derived
 from the unrounded budget of this same Stage 4 execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

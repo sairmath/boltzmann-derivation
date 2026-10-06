@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
-import Mathlib.Data.List.TakeDrop
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+public import Mathlib.Data.List.TakeDrop
 
 /-!
 # Definition 7.3: exact regular-contact support of the literal schedule
@@ -28,6 +30,8 @@ vacuously: no contact existence, nonzero mass, mass-one normalization, or
 physical grazing-null assertion follows. The results impose no chronological
 window and do not identify the global Delta or a physical indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

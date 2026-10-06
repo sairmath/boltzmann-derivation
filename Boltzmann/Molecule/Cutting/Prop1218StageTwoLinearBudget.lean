@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoContactBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoContactBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoEndpointBudget
 
 /-!
 # The linear pair budget on the original region cycle
@@ -21,6 +23,8 @@ nonnegative, so the paper bound also holds on the original full cycle's
 literal step list, and on any existing Run with that list. No Run,
 contact assignment, region choice, or trace is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

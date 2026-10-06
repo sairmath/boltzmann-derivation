@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSupportedGate
-import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSupportedGate
+public import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
 
 /-!
 # Genuine geometric gate compatibility at all original source-piece inputs
@@ -11,6 +13,8 @@ Each actual C-reader is fixed before its local query, pair and history.
 The closed local horizon is the literal single-layer width, including zero
 and the terminal endpoint. Whole/piece support transfer is not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

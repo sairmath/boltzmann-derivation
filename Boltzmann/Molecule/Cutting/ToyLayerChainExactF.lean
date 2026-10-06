@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerFiniteCaps
-import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerFiniteCaps
+public import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
 
 /-!
 # Exact finite F membership of the layer-route diagnostic
@@ -11,6 +13,8 @@ Definition 3.20 representative predicate. This is a statement about that
 implemented finite family; no physical phase-space goodness certificate or
 counterexample to the complete physical proposition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

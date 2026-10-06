@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
+module
+
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
 
 /-!
 # Original full-source history coordinates in the geometric piece product
@@ -10,6 +12,8 @@ retain its literal boundary labels and each original nonroot line. The
 pointwise prefix calculation uses the existing full-coordinate piece-fiber
 readback; no geometric integral is exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

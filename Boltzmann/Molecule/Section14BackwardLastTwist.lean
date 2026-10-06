@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardPrefixTwist
-import Boltzmann.Molecule.Section14BackwardFixedSpectators
+module
+
+public import Boltzmann.Molecule.Section14BackwardPrefixTwist
+public import Boltzmann.Molecule.Section14BackwardFixedSpectators
 
 /-!
 # Proposition 14.2: cancel the last visited atom in the actual backward recursion
@@ -11,6 +13,8 @@ Every other top line remains fixed. A parentless highest atom can be put
 last by Section14LastAtomSchedule, making this the full history recursion.
 No physical prescribed-flow or quotient-integral realization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

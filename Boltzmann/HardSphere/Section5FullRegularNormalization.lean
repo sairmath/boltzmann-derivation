@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RegularSplitOperatorNormalization
-import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
-import Boltzmann.HardSphere.Definition537RegularNormalizedRetainedProjection
+module
+
+public import Boltzmann.HardSphere.Section5RegularSplitOperatorNormalization
+public import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
+public import Boltzmann.HardSphere.Definition537RegularNormalizedRetainedProjection
 
 /-!
 # Actual regular operators descend through the normalized full quotient
@@ -10,6 +12,8 @@ Equality in the original quotient supplies its physical identification;
 the genuine relabelled split supplies the recomputed selection forest and
 the complete signed operator. No new creation coverage is needed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

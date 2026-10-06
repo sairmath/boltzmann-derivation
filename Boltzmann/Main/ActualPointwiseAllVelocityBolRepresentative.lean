@@ -1,6 +1,8 @@
-import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
-import Boltzmann.Estimates.SpatialGradientAE
-import Boltzmann.Main.OriginalPointwiseDuhamel
+module
+
+public import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
+public import Boltzmann.Estimates.SpatialGradientAE
+public import Boltzmann.Main.OriginalPointwiseDuhamel
 
 /-!
 # One actual all-velocity Bol representative satisfying pointwise Duhamel
@@ -30,6 +32,8 @@ gradient Bol norm, or the differentiated equation. Original exceptional
 point values are not identified with q, and full (A.5), the general
 source solution-class equivalence and Theorem 1 are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

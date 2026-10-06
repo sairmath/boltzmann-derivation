@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
-import Boltzmann.Molecule.Cutting.ToyTwoConnCompleteGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+public import Boltzmann.Molecule.Cutting.ToyTwoConnCompleteGain
 
 /-!
 # Proposition 11.22 and equation (11.17)
@@ -8,6 +10,8 @@ All counts refer to the original two-phase execution. The existence theorem
 constructs such an execution; the result for any execution proves its output
 shapes, unique degree-four output, and the exact two-to-one lower bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

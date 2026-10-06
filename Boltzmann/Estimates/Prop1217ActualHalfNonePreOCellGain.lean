@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
-import Boltzmann.Estimates.Prop1217ActualPreOCellContextCounts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
+public import Boltzmann.Estimates.Prop1217ActualPreOCellContextCounts
 
 /-!
 # Same-cut full-rho gain on each precise original support cell
@@ -13,6 +15,8 @@ full-rho/C11 factor gain. Regular contact and Reduction1 remain explicit
 physical conditions at the tested original state; no integral bound is
 assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

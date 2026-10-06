@@ -1,6 +1,8 @@
-import Mathlib.Data.Fin.Tuple.Sort
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Continuity of sorted coordinates on their original finite labels
@@ -12,6 +14,8 @@ permutations; it never constructs a correspondence from equal cardinalities.
 This gives continuous ordered coordinates even when the sorting permutation
 changes at a crossing. It makes no assertion about velocity continuity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

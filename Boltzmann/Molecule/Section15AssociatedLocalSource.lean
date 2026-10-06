@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15LocalLayerRenumbering
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Section15LocalLayerRenumbering
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # The original associated history on exact local layers
@@ -16,6 +18,8 @@ band. It does not infer E dynamics from a prescribed or admissible source.
 Its purpose is to reuse proved event geometry with the actual shifted
 associated clock and with label agreement derived from that same reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

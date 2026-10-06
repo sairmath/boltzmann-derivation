@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualLemma56
-import Boltzmann.HardSphere.Section5TopologicalPairNoninteraction
+module
+
+public import Boltzmann.HardSphere.Section5ActualLemma56
+public import Boltzmann.HardSphere.Section5TopologicalPairNoninteraction
 
 /-!
 # The complete actual edge weight in equation (5.6)
@@ -10,6 +12,8 @@ off component support. The proved (5.5) identifies this full weight with
 the original conditions, and actual null images transfer that identity
 to every geometric output fiber before all densities are quantified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

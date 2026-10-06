@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LinePath
-import Mathlib.Order.Preorder.Finite
+module
+
+public import Boltzmann.Molecule.LinePath
+public import Mathlib.Order.Preorder.Finite
 
 /-!
 # Overlap segments
@@ -15,6 +17,8 @@ data. No ov-segment carrier or partition is added to molecule data. In
 particular, distinct parallel edge identities remain distinct, and the single
 edge of an empty particle line forms one singleton maximal ov-segment.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

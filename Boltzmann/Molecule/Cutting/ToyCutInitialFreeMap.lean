@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
 
 /-!
 # The actual first free output on its original free-piece carrier
@@ -10,6 +12,8 @@ Specialize the public current-state free map at the original initial map.
 The same map retains the literal original source reader and atom layers.
 Its edge map is only an embedding; no inverse all-edge reader is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

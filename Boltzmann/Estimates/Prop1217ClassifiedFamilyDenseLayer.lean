@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
-import Mathlib.Data.Finset.Max
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalFreeBirth
-import Boltzmann.Molecule.ActualInternalCopyRoute
+module
+
+public import Boltzmann.Molecule.ActualTerminalFreeBirth
+public import Boltzmann.Molecule.ActualInternalCopyRoute
 
 /-!
 # All created free labels route injectively to their actual fixed copies
@@ -27,6 +29,8 @@ ends by using the actual created-label carrier. It proves no recursive
 exploration, terminal energy accounting, source law or global contraction.
 All other edges, empty components and arbitrary selections remain intact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

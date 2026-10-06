@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPaperRootCarrier
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootRealizedRange
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPaperRootCarrier
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootRealizedRange
 
 /-!
 # Actual equation-(5.26) expansion on the free-ended realized pair carrier
@@ -11,6 +13,8 @@ As in (5.26), the term is still the COMPLETE created-molecule operator of
 the pair's unique preimage. Operator factorization is a separate (5.28)
 step; no broad pair coverage or factorization is inferred from reindexing.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixTraversal
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversal
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
 
 /-!
 # Exact phase paths under actual traversal transport
@@ -24,6 +26,8 @@ ordering, nonnegative-time, regular-contact, C-kind, schedule, target
 well-formedness, layer assignment, global flow or history-oracle claim is
 made. This is an implementation bridge for one actual recorded walk.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

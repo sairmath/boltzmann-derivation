@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The whole strict real time domain under actual O-deletion
@@ -26,6 +28,8 @@ empty final atom carrier remain literal. These are exact time-domain
 and injectivity statements, not shortened Footnote 6 layers, a clock
 invariance of a fixed D, a measure identity or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

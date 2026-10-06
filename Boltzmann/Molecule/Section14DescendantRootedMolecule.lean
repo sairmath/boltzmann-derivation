@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
-import Boltzmann.HardSphere.SingleLayerRerooting
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
+public import Boltzmann.HardSphere.SingleLayerRerooting
 
 /-!
 # Proposition 14.4: the original child bond determines the child root
@@ -10,6 +12,8 @@ using the existing rerooting operation. The intrinsic root atom of this
 labeled molecule is proved to be the original child. Incidence, original
 atom layers, start layers and initial links are kept by that operation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

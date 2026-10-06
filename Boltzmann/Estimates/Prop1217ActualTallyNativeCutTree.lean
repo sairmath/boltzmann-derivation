@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
-import Boltzmann.Estimates.Prop1217OriginalTallyActualFixed
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
+public import Boltzmann.Estimates.Prop1217OriginalTallyActualFixed
 
 /-!
 # The same original tally constructs an actual tree with allowed leaves
@@ -11,6 +13,8 @@ and the induction continues on that shorter SAME list. Empty terminal
 remainders remain actual leaves with all their edge components intact.
 This is a structural tree producer, not a native measure composition law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

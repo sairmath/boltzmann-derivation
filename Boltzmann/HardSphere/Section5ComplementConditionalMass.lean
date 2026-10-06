@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSubsetConditionalIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetConditionalIntegral
 
 /-!
 # Actual complementary T mass in the original retained subset coordinates
@@ -7,6 +9,8 @@ The literal selected and complementary carriers swap by exact label
 identities. Transport the proved actual conditional T mass law through
 these measure-preserving finite-label charts, retaining the original merge.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

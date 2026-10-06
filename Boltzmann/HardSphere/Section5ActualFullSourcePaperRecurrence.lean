@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # Flatten the actual next PAPER row on the original source carrier
@@ -10,6 +12,8 @@ restricted to its original full pieces. The previously proved last-step
 reader identifies each actual PAPER integral. The unrelated gluing-to-target
 bijection and all analytic integral arguments are reused elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

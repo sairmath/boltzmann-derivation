@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
 
 /-!
 # Qualified closure cleanup after the genuine activation pair
@@ -10,6 +12,8 @@ lower-highest cleanup and proves its exact actual two-count and survivors.
 The mixed-closure printed global-lowest instruction is not identified
 with this qualified order. No physical-goodness conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAESourceNullImage
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ActualAESourceNullImage
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
 
 /-!
 # Complete actual source weights on a common geometric output domain
@@ -18,6 +20,8 @@ Identification with Definition 3.22 or the full Penrose expansion needs the
 separate original mixed-support proof. No source integrability or infinite
 source-class interchange is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

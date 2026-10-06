@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
-import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssemblyRate
-import Boltzmann.Estimates.Section92Eq954InputsB
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
+public import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssemblyRate
+public import Boltzmann.Estimates.Section92Eq954InputsB
 
 /-!
 # Section 9.2 and Theorem 1 from the terminal theorem of the matched empty ends
@@ -42,6 +44,8 @@ assembled from one statement, the terminal theorem `MatchedEmptyTerminalWTargetB
 `MatchedEmptyTerminalWTargetB` is a hypothesis here; neither of the two named
 producers outside Section 9.2 is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

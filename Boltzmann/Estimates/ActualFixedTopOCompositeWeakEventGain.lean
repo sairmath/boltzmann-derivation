@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualOCompositeWeakEventGain
-import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
-import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
-import Boltzmann.Estimates.ActualFixedTopOPositionEventGain
-import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
+module
+
+public import Boltzmann.Estimates.ActualOCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
+public import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
+public import Boltzmann.Estimates.ActualFixedTopOPositionEventGain
+public import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
 
 /-!
 # All four literal O-legal (9.14) alternatives on the actual fixed-TOP0 source
@@ -32,6 +34,8 @@ ambient-AE trace or own-norm premise is supplied. This is the legal O
 pointwise-test regular-source composite estimate, not an excluded serial
 case, own-norm/profile identification or full Proposition9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

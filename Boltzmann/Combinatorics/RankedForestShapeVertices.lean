@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestPathDomain
-import Boltzmann.Combinatorics.RankedForestAddressIncidence
+module
+
+public import Boltzmann.Combinatorics.RankedForestPathDomain
+public import Boltzmann.Combinatorics.RankedForestAddressIncidence
 
 /-!
 # Recovering original vertices from the complete root slot trees
@@ -10,6 +12,8 @@ such path has one original vertex. This constructs the vertex equivalence,
 proves its address readback, and reconstructs the literal forest edges.
 No vertex/edge correspondence or reconstruction oracle is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

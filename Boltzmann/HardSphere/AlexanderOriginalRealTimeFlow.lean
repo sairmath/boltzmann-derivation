@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOriginalInvariantFlow
-import Boltzmann.HardSphere.AlexanderRealTimeEquivExtension
-import Boltzmann.HardSphere.AlexanderRealTimeLocalRealization
-import Boltzmann.HardSphere.AlexanderRealTimeOriginalUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalInvariantFlow
+public import Boltzmann.HardSphere.AlexanderRealTimeEquivExtension
+public import Boltzmann.HardSphere.AlexanderRealTimeLocalRealization
+public import Boltzmann.HardSphere.AlexanderRealTimeOriginalUniqueness
 
 /-!
 # The actual all-real-time original flow on a conull invariant carrier
@@ -16,6 +18,8 @@ literal real-time path, not merely against the selected construction.
 The finite equal-sphere Euclidean scope is explicit. This module asserts
 neither reflecting-wall dynamics nor the full infinite-system thesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

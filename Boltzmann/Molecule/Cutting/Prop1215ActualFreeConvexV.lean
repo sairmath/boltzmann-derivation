@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
 
 /-!
 # Definition 12.14's V has the exact literal reader on a convex free band
@@ -10,6 +12,8 @@ Together with the original-to-native construction this identifies V on
 both sides of the actual free cut. In particular both membership tests
 needed for transporting the bottom segment zone refer to the same V.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

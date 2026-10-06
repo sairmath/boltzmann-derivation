@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ExactForestCycleEnds
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Estimates.Prop1217ExactForestCycleEnds
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Cycle endpoints on the actual free thin band
@@ -11,6 +13,8 @@ reflects its bonds and strict detour to the source, where exact forest
 seriality already proves the endpoints are C-atoms. No free-output forest
 or target CycleEnds certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
-import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+module
+
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+public import Boltzmann.HardSphere.Equation571CanonicalInitialForest
 
 /-!
 # Exact existence and uniqueness domain of the literal initial forest
@@ -22,6 +24,8 @@ arbitrary qualified molecule, descend gluing to source quotient classes,
 prove reverse layer coverage, enumerate a root fiber, or prove either full
 summation identity (5.71) or (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

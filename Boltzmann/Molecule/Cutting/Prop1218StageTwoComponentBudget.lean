@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleSurvival
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleEntry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleSurvival
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleEntry
 
 /-!
 # Actual component balance after the original region and single-component cuts
@@ -17,6 +19,8 @@ All components use surviving ordinary bonds and the actual lower carrier.
 The good closure retains its existing restricted marked-seed convention.
 No component bijection, count balance or potential inequality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

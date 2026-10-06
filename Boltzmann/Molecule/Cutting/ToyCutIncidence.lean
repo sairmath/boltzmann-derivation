@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutRawSerial
-import Boltzmann.Molecule.Cutting.ToyCutLinePath
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRawSerial
+public import Boltzmann.Molecule.Cutting.ToyCutLinePath
 
 /-!
 # Complete cut incidence with its actual new particle lines
@@ -9,6 +11,8 @@ of the actual cut edges. The path certificate below is proved from the
 original molecule's certificate and parent acyclicity; it is not an input.
 Atom and port identities remain literal throughout this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

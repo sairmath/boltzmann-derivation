@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14FixedBottomGaussian
-import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14FixedBottomGaussian
+public import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The actual regular 33A original Gaussian needs no fixed-bottom payment
@@ -13,6 +15,8 @@ atom and its serial law cancels the fixed end. Actual terminal geometry
 supplies the anchored presentation and no-empty condition internally.
 Consumer: the original undamped 33A factor in (14.28)/Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

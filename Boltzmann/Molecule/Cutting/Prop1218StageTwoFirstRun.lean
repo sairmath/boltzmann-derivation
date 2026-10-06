@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstMono
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstMono
 
 /-!
 # Recording the first selected lower cut in the original run
@@ -13,6 +15,8 @@ Only the first cut is produced. Its local MONO property uses the surviving
 part of the original live focus. No cleanup, complete restricted sweep,
 canonical remainder, or positive 3COMPDN gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

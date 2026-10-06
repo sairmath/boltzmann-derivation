@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PairCollisionTrajectory
-import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.Definition73PairCollisionTrajectory
+public import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Full admissibility of the specified-pair collision trajectory
@@ -20,6 +22,8 @@ discontinuity set is exactly the singleton event, including an event at
 time zero. No governing property, multi-event gluing, topological reduction
 or physical-indicator equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

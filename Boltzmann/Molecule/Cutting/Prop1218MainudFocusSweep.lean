@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
 
 /-!
 # The actual finite frozen-focus sweep in MAINUD (6)
@@ -9,6 +11,8 @@ upper atom, constructs its own new MONO geometry and restores lower
 properness. Cardinal induction constructs the complete chronological Run.
 Only its first, anchor cycle can contribute a degree-four charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
-import Boltzmann.HardSphere.Proposition72NumericalProfiles
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
+public import Boltzmann.HardSphere.Proposition72NumericalProfiles
 
 /-!
 # Read the complete original truncation code at its actual numerical profile
@@ -10,6 +12,8 @@ carrier. The original real source supplies its line bound. This constructs
 the actual reader and its exact readbacks, not yet a whole-molecule class
 injection: reconstruction across an exceptional top remains separate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1213ActualUpperRegions
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213ActualUpperRegions
 
 /-!
 # Actual recLarge component charge uses only the upper tail
@@ -12,6 +14,8 @@ fibers consume only original greater-than-one recollisions. The existing
 PL ascent recursion is unchanged; no totalRecSmall or successful count is
 an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

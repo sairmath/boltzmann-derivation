@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition814TerminalFreeTopInheritance
-import Boltzmann.Molecule.Definition73LiveLineRestriction
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition814TerminalFreeTopInheritance
+public import Boltzmann.Molecule.Definition73LiveLineRestriction
 
 /-!
 # Actual terminal free-line embedding and genuine local reverse law
@@ -21,6 +23,8 @@ No fullness, contact, positive dimension/radius, prescribed source law or
 independent native measure is assumed. Native cut-source composition and
 reconstruction of discarded original coordinates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # Exact residence time of a real affine phase difference
@@ -19,6 +21,8 @@ the bound to zero. No positive physical dimension, supplied covering
 interval, layer width, source measure, integrability, collision indicator,
 or full Proposition 9.3 conclusion is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

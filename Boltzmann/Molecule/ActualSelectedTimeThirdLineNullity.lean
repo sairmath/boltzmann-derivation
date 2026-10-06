@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
 
 /-!
 # Actual selected-time third-line contacts are null in full original volume
@@ -26,6 +28,8 @@ membership nor a velocity sign for the third line is needed; off-domain
 selector values have no physical interpretation. No Alexander field or
 universal finite-collision separation claim is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

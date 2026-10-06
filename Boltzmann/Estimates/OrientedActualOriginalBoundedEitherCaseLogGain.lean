@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OrientedActualOriginalEitherCaseLogGain
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalEitherCaseLogGain
 
 /-!
 # Finite bounded incoming tests under either original paper hypothesis
@@ -25,6 +27,8 @@ norm premise is used. This is a bounded actual nested-source consumer;
 the separate original RN representative bridge and other physical-source
 identifications are not asserted by this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

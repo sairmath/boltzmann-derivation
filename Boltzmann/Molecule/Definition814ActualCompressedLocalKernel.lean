@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
 
 /-!
 # Actual compressed local laws retain exactly the unconsumed branches
@@ -17,6 +19,8 @@ or independent-phase premise. The separate finite original clock block
 will restore one radial/flux factor and signed time per selected O atom.
 No full contact law or future killing mass is normalized here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

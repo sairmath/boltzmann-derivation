@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
 
 /-!
 # Actual supported geometric histories and the physical replay reader
@@ -11,6 +13,8 @@ geometric piece prefix identify the complete closed local histories with
 that reader. Induction then identifies all actual ordered prefix states.
 This proves no unconditional identity of geometric and causal dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

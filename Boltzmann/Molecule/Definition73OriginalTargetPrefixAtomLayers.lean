@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
-import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
+module
+
+public import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+public import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
 
 /-!
 # Actual original-target atoms and clipped positive-prefix layers
@@ -35,6 +37,8 @@ changed. No original/word boundary, port or line realization, oracle
 acceptance, zero-layer first-band repair or terminal-germ invariance is
 claimed. The cutoff remains strict, including at a terminal collision.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

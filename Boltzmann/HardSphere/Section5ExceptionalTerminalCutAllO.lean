@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
-import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
+public import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
 
 /-!
 # Actual O-deleted cut comparison for the exceptional terminal splice
@@ -10,6 +12,8 @@ reads every original piece line and tagged initial link through the two
 independently supplied genuine deletion chains. Neither terminal regularity
 nor a target gate, history agreement or target isomorphism is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

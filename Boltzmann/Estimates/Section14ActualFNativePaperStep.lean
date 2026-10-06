@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.Molecule.Section14CanonicalInputTransport
-import Boltzmann.Molecule.Section14RootBoundaryConvention
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
+public import Boltzmann.Molecule.Section14RootBoundaryConvention
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The full one-root F sum with the literal Section 14 native kernel
@@ -17,6 +19,8 @@ comparison with the retired exact-root-fiber package.
 Measurability and AE identification with the actual Chapter 5 operator are
 separate producer obligations. Defining this step does not prove them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

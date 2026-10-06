@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Recollision
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.Recollision
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # The induced bond multigraph for recollision number
@@ -10,6 +12,8 @@ that its circuit rank is the existing `RawIncidence.recollisionNumber`.
 Loops and parallel bonds remain in the edge carrier; only connectivity
 forgets their identities.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

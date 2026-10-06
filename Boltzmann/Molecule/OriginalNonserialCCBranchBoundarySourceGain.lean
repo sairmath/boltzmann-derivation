@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
-import Boltzmann.Molecule.NativeTwoFluxClockWindowBound
-import Boltzmann.Molecule.OriginalNonserialCCBranchSharedIntegral
-import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
+public import Boltzmann.Molecule.NativeTwoFluxClockWindowBound
+public import Boltzmann.Molecule.OriginalNonserialCCBranchSharedIntegral
+public import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # One original nonserial C/C branch: the normalized boundary source gain
@@ -26,6 +28,8 @@ Only one raw sign branch is estimated here. The four-branch sum, logarithmic
 absorption, signed/RN consequences and physical fixed-fiber identification
 are not asserted. The threshold precedes all geometry and tests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

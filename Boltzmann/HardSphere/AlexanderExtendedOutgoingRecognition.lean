@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedIncomingRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedIncomingRecognition
 
 /-!
 # Recognizing the actual outgoing E flight on its open chronology
@@ -9,6 +11,8 @@ event would be reached by the selected outgoing affine flight. The genuine
 enabled-contact exclusion contradicts that event. Overlaps and transparent
 outgoing contacts of other pairs remain permitted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

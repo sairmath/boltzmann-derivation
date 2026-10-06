@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoForestDown
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoForestDown
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 
 /-!
 # Option 2 free tree: actual output and its original DOWN
@@ -9,6 +11,8 @@ Cut the supplied original connected forest as free. Literal atom and bond
 transport proves that this exact output is a full tree. Its one constructed
 DOWN execution has precisely one Four and otherwise only Three pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

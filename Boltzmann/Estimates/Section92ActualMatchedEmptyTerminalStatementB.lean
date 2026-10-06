@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkLedgerTransfersB
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkLedgerTransfersB
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
 
 /-!
 # The terminal integration of the matched empty ends at witness choices: statement
@@ -42,6 +44,8 @@ and the per-leaf hypotheses under which it is to be proved.
 
 `MatchedEmptyTerminalWTargetB` is not proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

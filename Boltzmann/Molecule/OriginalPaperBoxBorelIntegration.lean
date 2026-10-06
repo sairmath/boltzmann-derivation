@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
-import Boltzmann.Molecule.OriginalPaperSupportCompactness
+module
+
+public import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
+public import Boltzmann.Molecule.OriginalPaperSupportCompactness
 
 /-!
 # Actual source L1 from the printed phase boxes, without continuity
@@ -18,6 +20,8 @@ splitting cell, convergence of profiles on arbitrary Borel tests, or a
 native mixed-fixed cutting identity. Every original fixed end, empty edge
 and signed clock is retained on the actual all-edge/time carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

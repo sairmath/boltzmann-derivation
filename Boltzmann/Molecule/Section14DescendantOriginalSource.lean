@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14ZeroTreeInputSource
-import Boltzmann.Molecule.Section14DescendantSurfaceRootBackground
-import Boltzmann.Molecule.Section14DescendantNativeTimeDomain
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeInputSource
+public import Boltzmann.Molecule.Section14DescendantSurfaceRootBackground
+public import Boltzmann.Molecule.Section14DescendantNativeTimeDomain
 
 /-! # Proposition 14.4: actual child source in original parameters and clock domain -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

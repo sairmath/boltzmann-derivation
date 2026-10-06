@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
-import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
 
 /-!
 # Genuine finite chronological concatenation with free endpoint germs
@@ -18,6 +20,8 @@ realization and concatenates them. No realization certificate is assumed
 for that aggregate theorem, and the empty word's unrestricted domain is
 not declared physically realizable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

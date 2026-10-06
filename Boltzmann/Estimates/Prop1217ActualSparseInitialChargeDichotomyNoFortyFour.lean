@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakChargedBand
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakChargedBand
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
 
 /-!
 The actual no44 sparse-cell dichotomy used by the SAME sparse-before-owner
@@ -14,6 +16,8 @@ execution. These four original declarations retain their exact natural
 point/cell and tally proof; no later source selector or refinement budget
 is imported from the larger charged-physical-runs producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

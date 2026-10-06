@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop124
-import Boltzmann.Molecule.Cutting.RunHistory
+module
+
+public import Boltzmann.Molecule.Cutting.Prop124
+public import Boltzmann.Molecule.Cutting.RunHistory
 
 /-!
 # Proposition 12.2(4) along an execution of UP
@@ -121,6 +123,8 @@ molecules over a whole execution.  No count is formed here: the theorems below
 exhibit, in each sub-case, one named piece that is good, which is what the
 printed proof actually produces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualRefiningPrefixCount
+module
+
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
 
 /-!
 # The actual terminal component's cluster-sum budget
@@ -13,6 +15,8 @@ This is a bound for the literal target CLUSTER SUM. Identifying that sum
 with the actual component recollision number is a separate restriction
 theorem, not an assumption or a conclusion of this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourceContactEvaluation
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryAngular
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourceContactEvaluation
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryAngular
 
 /-!
 # The actual normalized angular density with strict G contact evaluated
@@ -27,6 +29,8 @@ paper's weak/grazing collision indicator, unrestricted Delta, or an
 every-original-mixed-fixed-fiber identity. The original no-empty and
 oriented two-atom geometry remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

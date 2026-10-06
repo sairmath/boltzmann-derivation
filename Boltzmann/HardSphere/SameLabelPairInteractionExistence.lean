@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
-import Boltzmann.HardSphere.SameLabelPairSwapInteraction
+module
+
+public import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
+public import Boltzmann.HardSphere.SameLabelPairSwapInteraction
 
 /-!
 # Existence of genuine pair-interaction contexts on unchanged physical labels
@@ -15,6 +17,8 @@ without a rule-equivariance, prescribed-flow or presentation-alignment
 premise. They do not yet identify any independently chosen joined-pair
 boundary presentation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TallyThreeTerminal
-import Boltzmann.Molecule.Section14FixedExternalPortPullback
-import Boltzmann.Molecule.Section14FreeTerminalExternalPort
+module
+
+public import Boltzmann.Estimates.Section14TallyThreeTerminal
+public import Boltzmann.Molecule.Section14FixedExternalPortPullback
+public import Boltzmann.Molecule.Section14FreeTerminalExternalPort
 
 /-!
 # The original external port is admissible at the SAME tally terminal
@@ -9,6 +11,8 @@ The original Three's nonfixed, nonserial port is retained through each
 actual fixed cut and then its actual free terminal. The native exclusion
 is derived from the original remaining state, not assumed for the gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

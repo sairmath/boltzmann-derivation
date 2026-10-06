@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualWitnessSplitting
-import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
-import Boltzmann.Estimates.Prop1217ActualWitnessPorts
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualWitnessSplitting
+public import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
+public import Boltzmann.Estimates.Prop1217ActualWitnessPorts
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
 
 /-!
 # Actual 33B credit on the same nonweak band's witness cells
@@ -23,6 +25,8 @@ no support-wide all-good predicate, and does not identify this lower-to-upper
 band with the lowest-to-upper half-band. Final refinement, NEWbad and the
 single initial-gain factor are subsequent consumers of the same tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutSingle
+module
+
+public import Boltzmann.Molecule.Cutting.CutSingle
 
 /-!
 # Proposition 10.4(2): the same-particle-line case
@@ -77,6 +79,8 @@ that: `Prop124Run.lean`, inside `prop124Run_not_sameMaximalOvSegment`, applies
 `h104` directly to two edges with no same-line relation available, so the
 same-line theorem below cannot replace it there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

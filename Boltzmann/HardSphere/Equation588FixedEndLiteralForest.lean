@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588FixedEndExactSequence
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+module
+
+public import Boltzmann.HardSphere.Equation588FixedEndExactSequence
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
 
 /-!
 # The genuine empty initial-forest factor for the fixed-end sequence
@@ -14,6 +16,8 @@ unchanged forest factor in (5.87)--(5.88), pages 57--58. No forest,
 realization, support, or label-kernel premise is introduced. No full sum
 identity or arbitrary source-class descent follows from this source input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

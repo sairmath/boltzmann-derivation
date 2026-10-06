@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
 
 /-!
 # Actual collision occurrences of concatenated trajectories
@@ -10,6 +12,8 @@ particle in the other. The explicit time-preserving map is bijective by
 the original block collision laws and actual discontinuity-set union.
 No cardinality or spatial-separation argument supplies this equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

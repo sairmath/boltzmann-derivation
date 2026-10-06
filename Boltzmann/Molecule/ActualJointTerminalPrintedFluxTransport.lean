@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualJointTerminalResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualJointTerminalResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Joint printed-flux transport on the actual complete-tree complement
@@ -28,6 +30,8 @@ phases, fixed/empty ends, remaining coordinates, signed clocks and natural
 dimensions remain. Integrability is only an equivalence, not a universal
 claim. This is not a rough-test limit, physical acceptance or P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

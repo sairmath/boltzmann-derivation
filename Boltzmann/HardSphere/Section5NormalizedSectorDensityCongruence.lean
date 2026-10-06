@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRetainedDensityCongruence
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedDensityCongruence
 
 /-!
 # Original normalized sector terms depend only on the input AE class
@@ -7,6 +9,8 @@ Keep the original finite placement fibers, original factorials and zero
 oversized branches. Null-image density congruence and original tail slicing
 transport the complete normalized regular/error terms to an AE-equal input.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

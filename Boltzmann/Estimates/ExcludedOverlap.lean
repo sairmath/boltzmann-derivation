@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.SymmetricDensity
+module
+
+public import Boltzmann.Statistical.SymmetricDensity
 
 /-!
 # The excluded-overlap error of the page-62 assembly
@@ -40,6 +42,8 @@ The source's constant is written `C` under the Definition 1.6(2) convention,
 that is, an unspecified constant depending only on `(d, t_fin, beta, A, B)`.  It
 is a parameter here, not a chosen value.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

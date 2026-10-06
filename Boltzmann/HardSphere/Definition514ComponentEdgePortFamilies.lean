@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # Exact source edge and port families in the canonical component partition
@@ -15,6 +17,8 @@ realizations. Initial links are deliberately separate: their two endpoints
 may require a further same-slot law. No full ambient reassembly, initial-link
 coverage, outer injectivity or Penrose factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

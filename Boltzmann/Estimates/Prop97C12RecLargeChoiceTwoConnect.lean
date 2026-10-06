@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoDegree
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoDegree
 
 /-!
 # Choice 2 on one layer component: every piece is ov-connected (cc, P12.11)
@@ -19,6 +21,8 @@ through segments intact in that state, with every path vertex in the piece
 
 Nonclaims: no cut, run, good, Four or count statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

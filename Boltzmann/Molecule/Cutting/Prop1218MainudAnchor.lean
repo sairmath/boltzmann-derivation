@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMono
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMono
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
 
 /-!
 # The actual MAINUD lowest anchor and its current upper descendant focus
@@ -10,6 +12,8 @@ restricted at its endpoints to the current upper carrier. A lowest legal
 anchor has no other candidate in its focus, so all other focus atoms have
 degree four and avoid the fixed labels responsible for lower-cut effects.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
 
 /-!
 # The actual local invariant of a fixed-focus lower phase
@@ -12,6 +14,8 @@ The first-cut theorem supplies the local fixed-end conditions. No
 canonical remainder, global lower no-bottom condition, or ambient
 ancestor characterization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

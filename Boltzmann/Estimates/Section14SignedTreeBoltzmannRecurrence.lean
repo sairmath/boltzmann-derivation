@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14OriginalTreeBoltzmannRecurrence
-import Boltzmann.Estimates.Section14SignedBranchIntegral
-import Boltzmann.Molecule.Section14OriginalTreeOverlapSplit
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeBoltzmannRecurrence
+public import Boltzmann.Estimates.Section14SignedBranchIntegral
+public import Boltzmann.Molecule.Section14OriginalTreeOverlapSplit
 
 /-! # Equation (14.20): actual signed single-tree recurrence -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

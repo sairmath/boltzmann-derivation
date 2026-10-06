@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # Full-molecule associated coordinates with all real atom times
@@ -21,6 +23,8 @@ does not remove bottom or empty ends. These are coordinate and ordinary
 volume identities only, not a new joint measure, associated operator,
 singular Delta identity, physical conclusion or endpoint replacement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

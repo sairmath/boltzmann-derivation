@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
-import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
+public import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # Equality-cutoff signed profile for the original mixed-fixed outgoing slice
@@ -25,6 +27,8 @@ singleton. Original Q, all original phases and signed clocks are unchanged.
 No outer integrability, gain, source identification, physical indicator,
 every-original-mixed-fiber equality or general Proposition 9.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

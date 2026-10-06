@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualOriginalEdgePositionTube
+module
+
+public import Boltzmann.Estimates.ActualOriginalEdgePositionTube
 
 /-!
 # A fixed original-clock radius for the actual one-sector spatial tube
@@ -17,6 +19,8 @@ the SAME original alpha centers and a state-independent radius. There is no
 replacement of an absolute clock by one layer width, no new horizon premise,
 and no claim of free-reader transport or finite native-word mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

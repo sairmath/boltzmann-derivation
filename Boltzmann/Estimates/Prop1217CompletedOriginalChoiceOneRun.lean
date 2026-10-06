@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.ActualGeneralFreeFullness
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
 
 /-!
 # The same Choice1 tally as a literal original Run
@@ -11,6 +13,8 @@ original initial FortyFour geometry. Replay the same tally's literal
 list, retaining the original complement and its zero Four count.
 The native operation witness remains attached to that generating tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

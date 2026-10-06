@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainInvariant
-import Boltzmann.Molecule.Cutting.ToyCrossEffects
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainInvariant
+public import Boltzmann.Molecule.Cutting.ToyCrossEffects
 
 /-!
 # Lower-state invariant of the main toy algorithm
@@ -10,6 +12,8 @@ proper reference state with at most one degree loss in each current lower
 component. The reference is existentially retained, never replaced by an
 assumed properness conclusion at an intermediate greedy step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

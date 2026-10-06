@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualUnionResidualRows
-import Boltzmann.Molecule.ActualUnionLocalResidualTransport
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.PiCoordinateEventTransport
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualRows
+public import Boltzmann.Molecule.ActualUnionLocalResidualTransport
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.PiCoordinateEventTransport
 
 /-!
 # One actual scheduled original-union residual substitution
@@ -29,6 +31,8 @@ dimensions and real epsilon are retained. No source, diagonal, local-map
 law or image-measurability premise is supplied. This proves one actual
 step, not the whole finite induction or a global physical/Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
-import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
-import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
+module
+
+public import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
+public import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
+public import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
 
 /-!
 # SAME original Q at each actual native first-cut input
@@ -11,6 +13,8 @@ the root tuple and actual free complementary coordinates. The remainder
 keeps the SAME standard tuple and its genuine backward source. This is
 the pointwise input to the physical14.28/P6.1/Theorem1 native integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

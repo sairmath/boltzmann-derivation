@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RegularPairRealization
-import Boltzmann.HardSphere.Section5EmptyCComplement
-import Boltzmann.HardSphere.Section5ActualRetainedImage
+module
+
+public import Boltzmann.HardSphere.Section5RegularPairRealization
+public import Boltzmann.HardSphere.Section5EmptyCComplement
+public import Boltzmann.HardSphere.Section5ActualRetainedImage
 
 /-!
 # Every full regular retained class belongs to the actual image
@@ -10,6 +12,8 @@ collision word on its missing physical labels. The original selected
 creation and split then recover the molecule. Thus coverage of the full
 regular outer domain is proved, rather than assumed as an image condition.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

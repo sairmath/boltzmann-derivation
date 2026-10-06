@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeepCopiedClassRoot
-import Boltzmann.Molecule.ActualTerminalStarBlocks
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualDeepCopiedClassRoot
+public import Boltzmann.Molecule.ActualTerminalStarBlocks
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Deep copied STAR factors at the actual inherited boundary
@@ -17,6 +19,8 @@ This is the concrete vector-copy factor needed before inserting the retained
 contact kernels in (9.64). Coverage of all earlier-owned STAR blocks by actual
 events and identification of radial/clock/contact factors remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

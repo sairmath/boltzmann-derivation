@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
 
 /-!
 # Equation (5.88): first and last nonempty line occurrences
@@ -22,6 +24,8 @@ raw-incidence line ends or traversals, and makes no `LineEndWellFormed` or
 `LinePathWellFormed` claim.  It defines no layers, molecule, representative,
 or equation-(5.88) identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

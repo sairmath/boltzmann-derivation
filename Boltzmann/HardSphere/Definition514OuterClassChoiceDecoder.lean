@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
 
 /-!
 # The actual outer marked-quotient class-choice decoder
@@ -20,6 +22,8 @@ This gives a genuine quotient lift from the original outer marked class.
 It does not assert an inverse, injectivity, an allocation equivalence or
 the weighted identity (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

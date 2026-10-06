@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original C-output weighted source at the exact half-axis threshold
@@ -28,6 +30,8 @@ No contact-projection measurability, source law, ambient-AE restriction,
 integrability, time rescaling or cancellation is assumed. Mixed-fixed cut
 (9.26), essential bounds, unrestricted Delta and full P9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

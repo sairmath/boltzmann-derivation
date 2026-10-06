@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # An actual-source compact-support bound for one full atom
@@ -22,6 +24,8 @@ strictly positive. No L1 input, source identity premise, fixed retagging,
 implicit probability normalization, coefficient-one logarithmic estimate,
 ambient essential-supremum transfer, or unrestricted Delta is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

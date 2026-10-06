@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 
 /-!
 # The certified small-root Output (DRAFT for co-signature with GAIN)
@@ -35,6 +37,8 @@ A leaf without `{33B}` pieces instead carries that fact.
 This file only fixes types. No `CertifiedOutput` is produced, no branch is
 selected and `LowerNoWeakExport` is neither assumed nor derived here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

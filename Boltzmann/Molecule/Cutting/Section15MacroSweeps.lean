@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Original-carrier macro sweeps and MAINTR Option 1
@@ -16,6 +18,8 @@ Both MAINTRUP and MAINTRDN Option 1 have actual constructed executions
 and exact empty final atom carriers. This is not Proposition 15.10: no
 elementary-shape, good-output or quantitative conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

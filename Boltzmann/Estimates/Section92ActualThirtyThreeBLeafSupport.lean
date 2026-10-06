@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
 
 /-!
 # The leaf state of a `{33B}` node on the support of the extended fold
@@ -16,6 +18,8 @@ the `{33B}` node of the extended fold.
 
 Nonclaims: no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

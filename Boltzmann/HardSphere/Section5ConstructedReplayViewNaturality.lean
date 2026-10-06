@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
-import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
+public import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 
 /-!
 # Constructed finite-history views and decisions under actual coordinate maps
@@ -13,6 +15,8 @@ For actual trajectories, the explicit conjugacy describes a coordinate
 copy; no equality of independently selected prescribed flows is claimed.
 The geometric relative-prefix converse remains an independent obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

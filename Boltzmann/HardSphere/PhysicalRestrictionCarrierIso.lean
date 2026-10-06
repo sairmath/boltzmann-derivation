@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ComponentRestrictionPhysicalGraph
-import Boltzmann.HardSphere.PhysicalRestrictionOrders
-import Boltzmann.Combinatorics.RootedPenroseCarrierIso
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionPhysicalGraph
+public import Boltzmann.HardSphere.PhysicalRestrictionOrders
+public import Boltzmann.Combinatorics.RootedPenroseCarrierIso
 
 /-!
 # Actual physical restriction as an ordered rooted-carrier isomorphism
@@ -23,6 +25,8 @@ follow from the independently proved generic carrier-isomorphism API.
 No selection, distance, chosen-parent, forbidden-set, AL-prime, multiplier,
 or operator naturality is claimed by this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Basic.Measure
+module
+
+public import Boltzmann.Basic.Measure
 
 /-!
 # Configuration concatenation and relabeling
@@ -8,6 +10,8 @@ from `s` retained phase points and `n` integrated phase points.  This file
 fixes that concatenation map.  It also records the independent permutation
 action on labeled configurations used to state density symmetry.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

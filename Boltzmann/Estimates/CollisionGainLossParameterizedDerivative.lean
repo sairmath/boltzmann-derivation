@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionGainSpatialDerivative
-import Boltzmann.Estimates.CollisionLossFrequencySpatialDerivative
-import Boltzmann.Kinetic.CollisionJointMeasurable
+module
+
+public import Boltzmann.Estimates.CollisionGainSpatialDerivative
+public import Boltzmann.Estimates.CollisionLossFrequencySpatialDerivative
+public import Boltzmann.Kinetic.CollisionJointMeasurable
 
 /-!
 # Parameterized physical gain and frequency derivatives
@@ -23,6 +25,8 @@ No derivative continuity, velocity continuity, time iteration, evolved
 everywhere differentiability, or full (A.5) is asserted. The density and
 derivative Gaussian hypotheses remain explicit generic input data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

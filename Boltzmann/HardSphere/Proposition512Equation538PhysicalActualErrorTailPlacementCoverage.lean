@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
 
 /-!
 # Supported actual-error placement coverage
@@ -21,6 +23,8 @@ bridge; nothing below uses its order behaviour.  This module derives no
 Penrose-operator, density, source-term, integral, or orbit covariance from
 that choice.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualBandPLAscent
-import Boltzmann.Estimates.Prop1213ActualThinRangeCount
+module
+
+public import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+public import Boltzmann.Estimates.Prop1213ActualThinRangeCount
 
 /-!
 # Numerical count of the original half-open band
@@ -9,6 +11,8 @@ its exact ascent interval. The same genuine selected source budgets bound
 its four original terms by 10 C5^-1 rhoThird. This is the original region
 paying for the final Option 2 UP, not an assumed native output count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

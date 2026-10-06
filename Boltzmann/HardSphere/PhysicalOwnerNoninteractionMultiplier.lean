@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeFactorProduct
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeFactorProduct
 
 /-!
 # Actual fixed-part physical owner noninteraction multipliers
@@ -25,6 +27,8 @@ boundary, local associated transport, or complete operator identity is
 constructed, and the base C-restriction is not equated with its O-joined
 retained component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

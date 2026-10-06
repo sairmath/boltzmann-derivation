@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
-import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+public import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
 
 /-!
 # The isolated leaf law: a cut meeting no maximal ov-segment on both sides
@@ -24,6 +26,8 @@ Dirac/zero characterization:
 Not claimed: any law for a cut that breaks a bond or an ov-segment, any
 fixed-root (Section 14.3) source, or any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

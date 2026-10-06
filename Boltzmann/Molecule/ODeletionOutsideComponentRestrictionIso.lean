@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionSelectedAtomPortLineCarriers
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.ODeletionSelectedAtomPortLineCarriers
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # An outside O-deletion preserves the entire selected restriction
@@ -19,6 +21,8 @@ The restrictions are to complete unions, not assemblies of singleton
 components. No carrier bijection is inferred from cardinality. No inside
 deletion, complete-deletion square, normal-form or flow identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

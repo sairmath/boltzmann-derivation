@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentParentEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentParentEmbedding
 
 /-!
 # The first actual atom is the unique atom without a segment child bond
@@ -14,6 +16,8 @@ actual atom. Maximality and parent acyclicity are needed only for the
 existing exact cardinality theorem that excludes further exceptions.
 No general cut-output molecule or fixed-parameter anchor is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

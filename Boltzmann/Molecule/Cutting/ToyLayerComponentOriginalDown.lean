@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceShapes
-import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
-import Boltzmann.Molecule.Cutting.ToyLayerComponentAtomAccounting
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceShapes
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentAtomAccounting
 
 /-!
 # Original-identity output counters of actual component DOWN executions
@@ -10,6 +12,8 @@ proving its predicate equivalent at every entry. The complete execution
 then supplies original elementary outputs, exactly one Four, and pointwise
 coverage of every original component atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

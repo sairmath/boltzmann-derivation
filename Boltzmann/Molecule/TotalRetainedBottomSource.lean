@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAllSelectedSource
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.ActualAllSelectedSource
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Actual TOTAL free-output source at every retained bottom tuple
@@ -20,6 +22,8 @@ alignment, source-equality, almost-everywhere or finite-mass premises.
 This endpoint is the FREE source of the actual TOTAL two-child consumer;
 the actual inherited-boundary square and empty FIXED integral are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

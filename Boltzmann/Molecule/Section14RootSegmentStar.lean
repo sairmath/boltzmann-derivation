@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentLines
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentLines
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Original integration variables of the Section 14 root-segment split
@@ -10,6 +12,8 @@ an actual edge bijection, its native volume chart with unchanged clocks,
 and the unchanged integer-power prefactor of (7.6). It is the coordinate
 part of Point 4's source/output operator comparison, not that identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

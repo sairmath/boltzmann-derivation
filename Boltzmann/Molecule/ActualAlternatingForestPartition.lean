@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualForestRootedBlocks
-import Boltzmann.Molecule.ActualForestBlockBoundary
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+module
+
+public import Boltzmann.Molecule.ActualForestRootedBlocks
+public import Boltzmann.Molecule.ActualForestBlockBoundary
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
 
 /-!
 # Finite alternating partition of the actual forest atom carrier
@@ -27,6 +29,8 @@ product, volume bound, global end-boundary identity or counting encoding is
 introduced here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

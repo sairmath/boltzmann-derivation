@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringDomain
+module
+
+public import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringDomain
 
 /-!
 # The same open nonsimultaneous carrier is conull in the actual quotient
@@ -13,6 +15,8 @@ The displayed complement is closed and null in the COLLISION QUOTIENT.
 Incoming raw-phase topology and the exact OriginalHardSphereRegularityInput
 are not inferred from this quotient result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

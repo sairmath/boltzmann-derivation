@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCensusPotential
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPotentialSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCensusPotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPotentialSource
 
 /-!
 # The original large-carrier phase with its actual endpoint potential bound
@@ -15,6 +17,8 @@ count. It does not assert that the difference is positive, identify the
 restricted carrier convention with Definition 8.4, or finish the other
 original lower components or the complete Stage 2 obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

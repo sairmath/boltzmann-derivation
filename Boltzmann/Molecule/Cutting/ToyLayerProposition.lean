@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerFSource
-import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerFSource
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
 
 /-!
 # Source layer selection with an explicit upper-incidence bridge
@@ -14,6 +16,8 @@ hypothesis. Its derivation from the complete physical source is not proved
 here; this is consequently a conditional realization of Proposition 11.24,
 not an unconditional theorem about all exact F representatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

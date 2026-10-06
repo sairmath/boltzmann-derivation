@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SerialOutputProfileMeasurable
-import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
+module
+
+public import Boltzmann.Molecule.Definition73SerialOutputProfileMeasurable
+public import Boltzmann.Molecule.Definition73SerialOutputBoundaryChart
 
 /-!
 # Joint measurability of the actual weighted serial boundary profile
@@ -21,6 +23,8 @@ weights may be infinite. No measurable-family, finite-profile, source-law,
 clock-separation, radius-sign, dimension or every-fixed-fiber premise is
 introduced; only the supplied anchor and full test are assumed measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
-import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
 
 /-!
 # Actual selected lines supply intact native bottom segments
@@ -11,6 +13,8 @@ the chosen upper fiber, hence has a nonempty native line and bottom end.
 All atoms of that bottom segment below upper lie in the original Y, so
 the segment is intact after the prescribed outside-UP prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

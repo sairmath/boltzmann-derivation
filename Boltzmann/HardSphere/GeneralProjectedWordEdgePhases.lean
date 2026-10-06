@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
-import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
+public import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
 
 /-!
 # Actual inverse-clock edge phases under general component projection
@@ -27,6 +29,8 @@ certificate is supplied. Query-time collisions are not executed by either
 strict word. This does not identify independently prescribed local flow or
 prove semantic component restriction closure or an operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

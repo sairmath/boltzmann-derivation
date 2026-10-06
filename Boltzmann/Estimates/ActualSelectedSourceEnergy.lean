@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSourceReadback
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.InjectiveEnergyCancellation
+module
+
+public import Boltzmann.Molecule.ActualSelectedSourceReadback
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.InjectiveEnergyCancellation
 
 /-!
 # Actual selected energy cancellation on the genuine regular source
@@ -21,6 +23,8 @@ components remain. There is no supplied collision, energy, readback or
 contraction law. This proves the (9.111) inequality on genuine original
 regular-contact states, not on arbitrary selected-only P9.9 assignments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

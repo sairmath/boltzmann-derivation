@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
 
 /-!
 # The local MONO property after the first selected lower cut
@@ -14,6 +16,8 @@ by that partner.
 This is a local MONO statement.  It does not assert that the lower remainder
 is canonical, or that the selected live focus is an old ambient DOWN focus.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

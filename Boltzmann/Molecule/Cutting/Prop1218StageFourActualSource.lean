@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFullUpperBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFullUpperBudget
 
 /-!
 # Source-generated Stage 4 bound (13.20)
@@ -8,6 +10,8 @@ budget bounds its generated UD-boundary counter, and its generated Good
 loss proves (13.20) on that same terminal carrier. The same physical reader
 also carries absence of lower weak degeneracies to the terminal molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

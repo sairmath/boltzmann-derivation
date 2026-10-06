@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingGluing
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
+module
+
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingGluing
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
 
 /-!
 # Actual ordinary-quotient continuity with simultaneous disjoint contacts
@@ -15,6 +17,8 @@ an assumed continuity or gluing certificate is used.
 This is continuity in time for a given genuine trajectory. It is not an
 initial-data continuity theorem, a quotient atlas, or a residual-domain claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

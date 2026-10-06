@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Logic.Equiv.Sum
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Logic.Equiv.Sum
 
 /-!
 # Actual native candidate atoms and original polygon event indices
@@ -13,6 +15,8 @@ piece carrier. Both upper empty-line atom carriers are actually empty.
 All inverses preserve the original core atom index. No equivalence is
 chosen from a cardinality equality and no dynamical event is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

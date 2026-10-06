@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreePairShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreePairShapes
 
 /-!
 # Produce the whole actual free shape of an original allowed piece
@@ -9,6 +11,8 @@ therefore constructs its actual whole ThirtyThreeA shape. Together with
 the singleton bridges this covers every allowed piece of the SAME tally.
 All actual edge and empty-component carriers are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

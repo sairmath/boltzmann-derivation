@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderActiveContactEnumeration
-import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+module
+
+public import Boltzmann.HardSphere.AlexanderActiveContactEnumeration
+public import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
 
 /-!
 # Covering ordinary incoming states by genuine matching windows
@@ -24,6 +26,8 @@ statement uses the genuine incoming normal form and canonical projection.
 This is window coverage, not an open-image, homeomorphism, atlas, global
 existence or initial-data-continuity theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

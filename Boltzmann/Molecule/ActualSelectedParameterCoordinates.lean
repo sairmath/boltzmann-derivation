@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedSpineParameterReader
-import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineParameterReader
+public import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
 
 /-!
 # The actual selected parameter tuple has the selected original atom coordinates
@@ -14,6 +16,8 @@ uses only the literal free-reader time map. No contact, angular alignment,
 fullness, source equality or Y-cover premise is added. Product-volume and
 the eventual simultaneous Y-domain application are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

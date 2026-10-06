@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 
 /-!
 # Original lower location of 33B pieces in a given free-branch replay
@@ -8,6 +10,8 @@ Use the same native tally and the literal step list of its given original
 replay. Reflection of 33B identifies the native source piece, whose lower
 membership is read through the actual UD partition's literal atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

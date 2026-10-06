@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
-import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
-import Mathlib.Topology.Baire.Lemmas
+module
+
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
+public import Mathlib.Topology.Baire.Lemmas
 
 /-!
 # Free saturated witnesses in the full ordinary collision quotient
@@ -25,6 +27,8 @@ quotient is unchanged and still contains every ordinary collision stratum,
 including matching simultaneous contacts. This module does not identify
 the witness with the invariant carrier or establish a collision atlas.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

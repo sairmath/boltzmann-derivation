@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Cluster-molecule docking for the permuted coherence boundary
@@ -19,6 +21,8 @@ discharging it at the canonical family requires the compatibility of the
 per-molecule global-deletion choices with the relabeling, which is not
 constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

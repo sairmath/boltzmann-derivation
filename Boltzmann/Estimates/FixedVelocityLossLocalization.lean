@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionProductLocalization
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Estimates.CollisionProductLocalization
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Loss localization for every fixed incoming velocity
@@ -18,6 +20,8 @@ integrated over partner velocity and the full unnormalized sphere.
 No velocity or spatial regularity, density measurability, desired finite
 norm, or assumed collision-integrability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualCompositeWeakEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualCompositeWeakEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Actual composite-event output controlled by the SAME sharp ambient norm
@@ -20,6 +22,8 @@ No source-L1 or bounded-test constant is supplied. This is the continuous
 compact subclass, not arbitrary measurable representative trace; C-only,
 with fixed external parameters, not unrestricted Delta or full Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

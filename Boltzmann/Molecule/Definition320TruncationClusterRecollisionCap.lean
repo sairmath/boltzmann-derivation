@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Equation (3.7): the whole-layer recollision cap bounds every cluster
@@ -21,6 +23,8 @@ bond multigraph is therefore isomorphic to the bond multigraph induced on the
 layer's atoms, whose circuit rank is `ρ(M_ℓ)`; every other cluster has no
 C-atom and recollision number zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

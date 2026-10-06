@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedSingletonSlots
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.Molecule.ActualSelectedSingletonSlots
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # One simultaneous energy ledger for actual selected singletons
@@ -28,6 +30,8 @@ exploration cancellation, linear factorization or Proposition9.9 cover is
 asserted here. Velocity assignments may be arbitrary compatible terminal
 edge families; an actual original assignment is a later specialization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

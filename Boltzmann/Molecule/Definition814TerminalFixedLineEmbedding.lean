@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition814TerminalNewFixedTop
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition814TerminalNewFixedTop
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
 
 /-!
 # Actual retained-line embedding for a terminal all-C fixed output
@@ -17,6 +19,8 @@ prefix restriction. There is no inherited-bottom, source equality, fullness,
 contact, positivity or nonempty-carrier assumption. Kernel comparison and
 native cut-source assembly remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

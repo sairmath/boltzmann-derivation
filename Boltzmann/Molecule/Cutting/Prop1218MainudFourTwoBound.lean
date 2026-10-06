@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperTraceCrossings
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperTraceCrossings
 
 /-!
 # Four-and-two crossing bound on the same complete MAINUD execution
@@ -9,6 +11,8 @@ producer once, retaining exactly its P/L/T, potential and classifications.
 The result is four actual 33 pieces' units plus twice the original
 component budget; the general original five/one scope remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

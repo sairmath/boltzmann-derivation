@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Coordinatewise remainder profiles after selected O-vector constraints
@@ -25,6 +27,8 @@ The SAME arbitrary global Q remains a single joint factor; it is not
 replaced by independent component tests. No source-measure equality,
 singular-fiber restriction, or Proposition 8.14 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

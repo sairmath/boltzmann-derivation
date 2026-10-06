@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOneFixedTopSource
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSource
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # The original weak-velocity frontier is null at every retained fixed top
@@ -20,6 +22,8 @@ endpoint assumes finite source mass, a boundary law, ambient-AE transfer,
 profile convergence, or a physical fixed-fiber prescription. Only a C atom
 is treated, and the native zero-dimensional perpendicular case is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

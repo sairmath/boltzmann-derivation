@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualCorrelationCoherentRecurrence
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
-import Boltzmann.HardSphere.Section5ActualMarginalContraction
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Section5ActualCorrelationCoherentRecurrence
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
+public import Boltzmann.HardSphere.Section5ActualMarginalContraction
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # The actual propagated residual for the next iteration
@@ -15,6 +17,8 @@ of integrability, never to define or change the residual.
 This supplies the expansion and input L1 needed for another actual layer.
 It does not assert the separate error split or the final epsilon norm bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

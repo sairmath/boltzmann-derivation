@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.BFKFiniteTrajectory
-import Boltzmann.HardSphere.BFKEncounterGeometry
-import Boltzmann.HardSphere.BFKCollisionBlocks
-import Boltzmann.HardSphere.BFKPathShortcuts
-import Boltzmann.HardSphere.BFKCollisionInduction
-import Mathlib.Combinatorics.SimpleGraph.Finite
+module
+
+public import Boltzmann.HardSphere.BFKFiniteTrajectory
+public import Boltzmann.HardSphere.BFKEncounterGeometry
+public import Boltzmann.HardSphere.BFKCollisionBlocks
+public import Boltzmann.HardSphere.BFKPathShortcuts
+public import Boltzmann.HardSphere.BFKCollisionInduction
+public import Mathlib.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Closing the geometric BFK encounter-pair bound
@@ -13,6 +15,8 @@ changes of a Euclidean hard-sphere path. Each comparison uses the same
 unordered physical pair in two consecutive complete blocks. No collision
 count estimate is a field of the trajectory certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

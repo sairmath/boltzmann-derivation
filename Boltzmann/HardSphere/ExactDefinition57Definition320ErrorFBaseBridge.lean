@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # The error family: Definition 3.20(2) and Definition 5.7(3b) at layer one
@@ -29,6 +31,8 @@ over, which is the coverage question the finiteness result left open.
 Not claimed: the multi-layer identification of `F^err` classes with glued
 sequences, and anything about the sums themselves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

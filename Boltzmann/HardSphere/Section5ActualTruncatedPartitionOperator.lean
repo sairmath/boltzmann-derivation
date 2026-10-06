@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalNormalizedPartition
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalNormalizedPartition
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # The actual body partition inside the original truncated transfer operator
@@ -12,6 +14,8 @@ joint absolute summability and justify the class/preimage interchange.
 One output conull set works before ALL densities. No total dynamics
 certificate, finite class enumeration or operator-partition premise occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

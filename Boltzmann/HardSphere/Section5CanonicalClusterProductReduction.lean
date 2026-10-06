@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalClusterProductCollisionIncidence
-import Boltzmann.HardSphere.Section5PhysicalClusterProductOverlaps
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalClusterProductCollisionIncidence
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductOverlaps
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
 
 /-!
 # The actual canonical cluster product reduces to the original mixed molecule
@@ -17,6 +19,8 @@ No product reduction, incidence law, flow equality, support equality or
 prescribed total dynamics is assumed. This is the geometric reduction
 producer; the physical source operator identity is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

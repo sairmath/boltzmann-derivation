@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularStepIntegral
-import Boltzmann.Molecule.Section14OriginalTreeActiveIntegral
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularStepIntegral
+public import Boltzmann.Molecule.Section14OriginalTreeActiveIntegral
 
 /-!
 # Section 14: one actual finite angular recursion under the whole free-input volume
@@ -9,6 +11,8 @@ same-background angular step holds for every earlier free tuple. Tonelli
 then moves only the independent native angular triple outside the earlier
 inputs; the complete dependent backward-history kernel stays intact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

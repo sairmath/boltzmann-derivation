@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedJointBoundary
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedJointBoundary
 
 /-!
 # Native original ALL-fixed disintegration in the outgoing mixed-fixed O case
@@ -21,6 +23,8 @@ integrability or positive-radius premise is supplied. This is a genuine
 joint-test identity, not an asserted pointwise physical conditional law
 or an unrestricted Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

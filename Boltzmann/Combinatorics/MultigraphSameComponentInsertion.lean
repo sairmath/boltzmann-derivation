@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Literal affected-component carriers for a redundant edge insertion
@@ -18,6 +20,8 @@ theorem, not a cluster gate, a dynamics assertion, or an identification
 of a closed-history oracle with a pre-event graph. The distinct-component
 case and any governing-rule size bound are outside this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

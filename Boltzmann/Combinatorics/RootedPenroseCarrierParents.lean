@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierDistance
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierDistance
 
 /-!
 # Actual parent candidates and discovery order under carrier renaming
@@ -20,6 +22,8 @@ finset, not redefined by that image. This file stops before discovery rank,
 truncated reached sets, selection, forbidden/AL-prime, and physical
 multiplier/operator transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

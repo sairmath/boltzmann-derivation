@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutExactOwnerFibers
-import Boltzmann.HardSphere.LayerCutOneLayerMolecule
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+module
+
+public import Boltzmann.Molecule.LayerCutExactOwnerFibers
+public import Boltzmann.HardSphere.LayerCutOneLayerMolecule
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
 
 /-!
 # Exact component-root and numerical conditions of actual temporal cuts
@@ -13,6 +15,8 @@ are unchanged. Component-cluster and cluster-particle caps are transported
 only using already proved complete owner-fiber equivalences. Recollision,
 forest, full F qualification and reassembly are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

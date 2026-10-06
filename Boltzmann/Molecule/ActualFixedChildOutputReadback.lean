@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildKernels
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernels
 
 /-!
 # Side-local actual outputs of the fixed-child source
@@ -10,6 +12,8 @@ the existing coordinate reader; zero completion of the unread side is
 harmless by that proved locality, not a compatibility or support assumption.
 No old parent root is resampled and no source-measure assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

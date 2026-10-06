@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.RetainedTerminalLocalLaws
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
-import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.RetainedTerminalLocalLaws
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+public import Boltzmann.Molecule.Definition818FiniteIndependentUpdateIntegral
 
 /-!
 # Retained terminal updates at a leaf are the same ordered integral
@@ -16,6 +18,8 @@ a generic retained-source theorem: projecting an all-fixed tuple to its
 fixed-top subtuple does not assert any bottom-fixed readback. No smallness,
 topness, noEmpty, finite mass, or test measurability premise is needed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

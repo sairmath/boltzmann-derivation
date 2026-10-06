@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The actual residual-Dirac value at the genuine inverse zero coordinate
@@ -26,6 +28,8 @@ This identifies the actual point value needed by a later compact-test
 approximation; it proves no approximation limit, unrestricted critical-
 fiber completion, physical indicator or full associated-Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217CompletedChoiceThreeNumeric
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyActualFree
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedChoiceThreeNumeric
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyActualFree
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

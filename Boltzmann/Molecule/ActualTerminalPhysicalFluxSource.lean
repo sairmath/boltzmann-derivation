@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
-import Boltzmann.Molecule.ActualMixedFluxObservation
+module
+
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+public import Boltzmann.Molecule.ActualMixedFluxObservation
 
 /-!
 # Original physical selected product in terminal-named joint source coordinates
@@ -13,6 +15,8 @@ event, full real time domain, labels, density, links and epsilon factor.
 This is a weighted joint-source statement, not unweighted support or a
 chronological identification of the paper remainder R.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

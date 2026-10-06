@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedOuterB
-import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedOuterB
+public import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
 
 /-!
 # The (9.75) word-rate assembly on the capped sector from link-weighted sector bounds
@@ -41,6 +43,8 @@ is proved here; no uncapped sector, velocity tail, (9.78) product, (9.53)/(9.54)
 rate, producer of `ThirtyThreeBSeparatedOnRestrictionCore` or Proposition 9.7 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

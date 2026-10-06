@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CausalWordRigidityHead
-import Boltzmann.Molecule.Section15CausalHeadTimeMatching
-import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
+module
+
+public import Boltzmann.HardSphere.Section15CausalWordRigidityHead
+public import Boltzmann.Molecule.Section15CausalHeadTimeMatching
+public import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
 
 /-!
 # Rigidity of a candidate causal suffix after an actual event
@@ -18,6 +20,8 @@ The explicit post-collision boundary exclusion is precisely the pointwise
 condition of BareExtendedFiniteHistoryWordRigidity; it is not inferred
 from regularity or an AE input. No suffix length or output is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

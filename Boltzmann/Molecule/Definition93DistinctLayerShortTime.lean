@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # A fixed short-time window from two distinct original layers
@@ -21,6 +23,8 @@ identity, assumed covering interval, or endpoint-AE transport is required.
 This supplies only the time-window fact, not the two-atom integral (9.26)
 or the full bound of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
-import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
+public import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
 
 /-!
 # Section 14: actual free-owner updates in the original two-slot chart
@@ -8,6 +10,8 @@ The original tree itself selects the free owner and the other anchored
 slot. The chart formula holds for every complete background live tuple;
 no alignment is assumed and the actual branch presentation is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Fixed original scales and both literal sizes for the path candidate
@@ -11,6 +13,8 @@ same original real recurrences, both source-piece Lambda caps and a literal
 outer-label cap. The latter is deliberately stronger than the three-root
 cardinality cap needed for exact-F membership. No physical support is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

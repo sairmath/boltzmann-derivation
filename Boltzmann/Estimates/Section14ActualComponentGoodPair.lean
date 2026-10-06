@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
 
 /-!
 # The atom-bearing actual terminal of a good 33A leaf stays good
@@ -11,6 +13,8 @@ preserve the fixed ports, their phases, signed clocks and physical layers.
 The support is the image of the SAME source restriction. Empty components
 remain in the terminal carrier and are not assigned good-pair witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

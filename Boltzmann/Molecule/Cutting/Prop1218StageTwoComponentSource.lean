@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentBudget
 
 /-!
 # The original source execution with the actual component balance
@@ -10,6 +12,8 @@ balance theorem. The source producer is called once and retains every
 original output, including the preceding numerical good-component bound.
 No new execution or qualitative trace is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

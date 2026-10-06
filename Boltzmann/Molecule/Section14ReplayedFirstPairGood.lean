@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14RecordedClusterReplay
-import Boltzmann.Molecule.Section14ReplaySingletonDegrees
-import Boltzmann.Molecule.Section14RunPrefix
-import Boltzmann.Molecule.Section14RunFirstPairGood
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+module
+
+public import Boltzmann.Molecule.Section14RecordedClusterReplay
+public import Boltzmann.Molecule.Section14ReplaySingletonDegrees
+public import Boltzmann.Molecule.Section14RunPrefix
+public import Boltzmann.Molecule.Section14RunFirstPairGood
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
 
 /-!
 # The supplied native first pair gives a good original replay block
@@ -13,6 +15,8 @@ witnesses on the original run. Native degree four at the pair's initial
 atoms gives initially nonfixed original ports. Original contact phases
 then give original Definition 9.4 good counts in both subcases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

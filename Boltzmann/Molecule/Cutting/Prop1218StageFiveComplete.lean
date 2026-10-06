@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveUpperComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveUpperComplete
 
 /-!
 # One complete original Stage 5 tally from the actual physical lower cut
@@ -10,6 +12,8 @@ UP completion once. Their complete upper tally starts exactly where P
 ends, so literal concatenation gives a complete original UD tally. The
 same D proves every 33B good; its Four budget uses the original two layers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

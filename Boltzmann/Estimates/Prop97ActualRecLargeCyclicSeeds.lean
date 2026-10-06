@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
-import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
+public import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
 
 /-!
 # Genuine cyclic seeds on the SAME recLarge upper-only target
@@ -12,6 +14,8 @@ the exact induced rank identity. Distinct cluster indices may have the same
 complete owner; no spurious injectivity or component-count lower bound is
 asserted. This is the seed family required by the marked-cut execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

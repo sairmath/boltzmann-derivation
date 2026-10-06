@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Corrected first-layer selection and genuine zero-history exclusion
@@ -10,6 +12,8 @@ old before-tau-implies-zero and resulting unsoundness claims are retired.
 The strict-past collision locality proof below is independent of that
 mistake and is retained verbatim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

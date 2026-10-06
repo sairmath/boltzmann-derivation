@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Remark513NormalizedOrbit
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.Remark513NormalizedOrbit
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Transport of the fixed-carrier orbit in Remark 5.13
@@ -22,6 +24,8 @@ The covariance hypothesis below is deliberately stated only for supplied
 operator is asserted, and no function on the global Definition-5.11 quotient
 is defined here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

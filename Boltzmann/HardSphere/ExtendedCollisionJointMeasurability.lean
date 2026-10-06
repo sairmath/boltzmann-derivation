@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointHistory
-import Boltzmann.HardSphere.ExtendedCollisionJointReconstruction
-import Boltzmann.HardSphere.ExtendedCollisionJointEndpoint
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointHistory
+public import Boltzmann.HardSphere.ExtendedCollisionJointReconstruction
+public import Boltzmann.HardSphere.ExtendedCollisionJointEndpoint
 
 /-!
 # Joint AE measurability of actual E collision histories
@@ -19,6 +21,8 @@ then gives the actual strict-past count. No measurable word choice is an
 input. These are strict-past histories, including the empty history at zero;
 closed-count endpoints are treated separately by product-nullity and Fubini.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

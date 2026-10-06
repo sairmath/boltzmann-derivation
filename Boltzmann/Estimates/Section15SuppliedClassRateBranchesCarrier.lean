@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBranches
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBranches
 
 /-!
 # Section 15 supplied class rate: the artificial-root sequences at the class rate
@@ -26,6 +28,8 @@ The carrier's leaf count `C^m |log ε|^{C*ρ(C)}` is at most
 Nonclaims: the removal identity, the candidate decomposition and the class sum are not used
 here; nothing about Proposition 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

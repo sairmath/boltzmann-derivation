@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92Eq954InputsB
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+module
+
+public import Boltzmann.Estimates.Section92Eq954InputsB
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
 
 /-!
 # Section 15 exports: the (9.54) counts from a ledger lower bound
@@ -37,6 +39,8 @@ does not read the core's constants.
 Nonclaims: no per-leaf core is built from a Chapter 15 output here; no leaf
 count, separation or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

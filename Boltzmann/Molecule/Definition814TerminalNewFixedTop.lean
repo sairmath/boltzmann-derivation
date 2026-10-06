@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814AllCSegmentSingleton
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Definition814AllCSegmentSingleton
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # No new bottom end in the actual fixed output of a terminal all-C cut
@@ -15,6 +17,8 @@ an injective line projection, fullness, fixed-end status, or any measure
 identity. Empty edges remain allocated to the free output by the existing
 actual component allocation; no atom-free line is silently retained fixed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

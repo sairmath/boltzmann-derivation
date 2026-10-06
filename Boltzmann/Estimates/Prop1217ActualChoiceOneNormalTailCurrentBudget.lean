@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairShortening
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
-import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadIsoReaders
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalCTwoTopCurrentSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairShortening
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadIsoReaders
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalCTwoTopCurrentSource
 
 /-!
 # Normal Choice1 tails on their genuine CURRENT sources
@@ -26,6 +28,8 @@ composed along the actual co-singleton ancestry, with the entire retained
 reader identified pointwise with that isomorphism. Physical gain and
 whole-Q loss absorption remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

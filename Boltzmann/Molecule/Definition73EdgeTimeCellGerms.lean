@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Actual incidence-cell approaches at the two sides of an event
@@ -27,6 +29,8 @@ time injectivity, horizon bound or physical realization is assumed. All
 real event times are retained with their stated nonnegativity hypothesis.
 There is no converse incidence, piece equivalence or Proposition 7.5 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

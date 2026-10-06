@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.Cutting.FourCount
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.Cutting.FourCount
 
 /-!
 # Structural input discharged in the existing Section 12 consumers
@@ -17,6 +19,8 @@ hold more generally. The proofs do not construct the physical no-two input,
 change the algorithm, prove Proposition 12.2(3)--(4), or instantiate unavailable
 refined-layer interfaces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

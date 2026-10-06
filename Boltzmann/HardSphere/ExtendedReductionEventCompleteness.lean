@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
 
 /-!
 # Actual E-reductions enumerate every pre-collisional time
@@ -24,6 +26,8 @@ E-dynamics or a reduction, prove separation or E/O comparison, identify a
 post-collision frontier at its incoming left endpoint, or establish a
 governed chronological partition or selected-flow measurability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

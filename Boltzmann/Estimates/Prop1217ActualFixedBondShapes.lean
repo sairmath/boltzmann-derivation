@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedSingletonShapes
 
 /-!
 # Lift original live bonds into the same actual fixed branch
@@ -8,6 +10,8 @@ unaffected by the initial complement cut. Its actual segment carrier and
 visibility therefore agree literally. This gives the reverse bond bridge
 needed to construct paired pieces, without equating all O port forms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

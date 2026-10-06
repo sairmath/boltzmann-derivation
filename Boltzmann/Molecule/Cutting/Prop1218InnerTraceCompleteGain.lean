@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218InnerTraceOriginalNativeEntry
-import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
-import Boltzmann.Molecule.Cutting.Prop1218CleanupGoodGainComposition
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218InnerTraceOriginalNativeEntry
+public import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
+public import Boltzmann.Molecule.Cutting.Prop1218CleanupGoodGainComposition
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
 
 /-!
 # The actual inner trace terminal runs both original gain branches
@@ -14,6 +16,8 @@ D. Append the chosen tail to that cleanup and retain original (12.26),
 original power relations, thresholds, no-44 and original-D good 33B.
 The upstream Reduction 2 and original remaining alternative stay explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
-import Boltzmann.Molecule.Definition317RelativeLineSegment
-import Boltzmann.Molecule.SubmoleculeTraversalTransport
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
-import Mathlib.Data.List.Sort
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
+public import Boltzmann.Molecule.Definition317RelativeLineSegment
+public import Boltzmann.Molecule.SubmoleculeTraversalTransport
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+public import Mathlib.Data.List.Sort
 
 /-!
 # Literal atom identity and clocks throughout an earlier-anchored line
@@ -14,6 +16,8 @@ so the ordered lists agree pointwise. Actual C-event injectivity then fixes
 both the original atom identity and its candidate clock, even in the final
 clipped layer on that anchored line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

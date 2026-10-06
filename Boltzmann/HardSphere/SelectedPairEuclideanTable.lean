@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.EuclideanPairWallDerivative
-import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
+module
+
+public import Boltzmann.HardSphere.EuclideanPairWallDerivative
+public import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
 
 /-!
 # The actual Euclidean table of selected unordered physical pairs
@@ -24,6 +26,8 @@ pair still strictly overlaps. Zero time, transition cuts and all other
 cell endpoints are retained. No separation-persistence, finite-history,
 billiard-reflection or BFK collision-count premise is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

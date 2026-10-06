@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
 
 /-!
 # Actual collision correspondence for the original cluster product
@@ -11,6 +13,8 @@ injectivity, while the original particle partition and each actual cluster
 reduction give surjectivity. Every reconstructed C-atom retains its exact
 existing event time. No collision correspondence is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

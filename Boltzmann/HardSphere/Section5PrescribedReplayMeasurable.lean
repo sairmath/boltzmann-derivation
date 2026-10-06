@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PrescribedFlowMeasurable
-import Boltzmann.HardSphere.Section15PrescribedReplayFlowAgreement
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedFlowMeasurable
+public import Boltzmann.HardSphere.Section15PrescribedReplayFlowAgreement
 
 /-!
 # The same measurable extension represents the existing Chapter-5 replay flow
@@ -12,6 +14,8 @@ to ordinary initial volume and joint query/input measure. Original geometric
 Definition-3.17 identification and support-factorization questions remain
 separate; neither is inferred from equality of computed rules.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

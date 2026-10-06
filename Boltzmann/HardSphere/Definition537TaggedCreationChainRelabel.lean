@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537CreationChainPostcomposeLabels
-import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
+module
+
+public import Boltzmann.HardSphere.Definition537CreationChainPostcomposeLabels
+public import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
 
 /-!
 # Retagging a Penrose creation trace after an ambient relabeling
@@ -22,6 +24,8 @@ rather than a tagging of a prescribed chain.  That is what the equation-(5.25)
 created predicate consumes, since it asserts existence of a base, a forest and a
 realization, not a particular chain.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

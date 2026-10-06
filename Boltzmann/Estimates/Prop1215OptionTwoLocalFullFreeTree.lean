@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoForestDown
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoForestDown
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 
 /-!
 # The free tree branch only needs its own carrier to be full
@@ -11,6 +13,8 @@ may have fixed ends. Exact free-output degree decoding shows that fullness
 of the selected carrier alone suffices for the original free-tree DOWN:
 zero Two/pair counters, exactly one Four, and only singleton pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

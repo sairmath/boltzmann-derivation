@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514GeneralPrescriptionProjectedCertificate
-import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
-import Mathlib.Data.List.Sort
+module
+
+public import Boltzmann.HardSphere.Definition514GeneralPrescriptionProjectedCertificate
+public import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
+public import Mathlib.Data.List.Sort
 
 /-!
 # Exact general-prescription component strict timed words
@@ -30,6 +32,8 @@ establishes semantic restriction closure, or gives a flow/operator
 factorization. The four private list helpers are the shared implementation
 for the general consumer and the existing C-only consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

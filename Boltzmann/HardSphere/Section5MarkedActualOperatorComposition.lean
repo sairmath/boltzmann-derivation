@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualWeightLocality
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualWeightLocality
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
 
 /-!
 # Actual marked raw operators compose with every complete local multiplier
@@ -10,6 +12,8 @@ fiber composition then give the weighted operator product for arbitrary
 coupled signed densities. The original residual slot is included. The
 comparison with the original whole mixed update is a separate consumer.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

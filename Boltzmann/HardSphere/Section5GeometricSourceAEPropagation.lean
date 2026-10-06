@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 
 /-!
 # Propagation of prior AE equality through the actual mixed source step
@@ -10,6 +12,8 @@ The literal previous-H projection is quasi-measure-preserving, and the
 true root/nonroot product chart carries the conclusion to the original
 source marginal. One root conull set precedes all one-particle factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

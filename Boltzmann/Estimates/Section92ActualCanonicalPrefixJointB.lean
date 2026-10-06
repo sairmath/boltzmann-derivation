@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
-import Boltzmann.Estimates.Section92ActualWordPairingB
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+public import Boltzmann.Estimates.Section92ActualWordPairingB
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The same original masked Q through the actual extended build prefix
@@ -25,6 +27,8 @@ of its fixed output, exactly as a kept node.
 
 Nonclaims: no estimate; the analytic `{33B}` step is not used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

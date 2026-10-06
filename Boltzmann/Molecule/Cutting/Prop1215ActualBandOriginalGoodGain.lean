@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayGoodB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayGoodB
 
 /-!
 # The same outer band composition has goodness under the original D
@@ -11,6 +13,8 @@ The same original whole tally therefore has good 33B, and all the band's
 actual 33 pieces contribute to its original-D good counter, with the
 source-derived complementary Four charge and exact chronological lists.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

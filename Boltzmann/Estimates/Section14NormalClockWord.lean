@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ThreeClockGaussian
-import Boltzmann.Molecule.Section14TerminalWitnessReadback
-import Mathlib.MeasureTheory.Integral.Marginal
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockGaussian
+public import Boltzmann.Molecule.Section14TerminalWitnessReadback
+public import Mathlib.MeasureTheory.Integral.Marginal
 
 /-!
 # The supported normal word retains all its original Three clocks
@@ -12,6 +14,8 @@ each Three contributes its Gaussian mass and one Lebesgue coordinate.
 Consumer: the original projected-clock budget in14.28/P6.1. Identification
 with the physical source and mixed33A boundary payment are still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedPortIndices
-import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
-import Boltzmann.Molecule.ActualCutClassReflection
+module
+
+public import Boltzmann.Molecule.ActualDeletedPortIndices
+public import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
+public import Boltzmann.Molecule.ActualCutClassReflection
 
 /-!
 # Actual selected cut-port fibers before and after O deletion
@@ -12,6 +14,8 @@ affectedness or edge-alignment certificate is supplied: those are derived
 from literal readers and the original path certificates.
 This is the nonempty free-edge quotient input, not a source-measure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

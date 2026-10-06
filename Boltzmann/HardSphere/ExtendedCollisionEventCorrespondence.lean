@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
-import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
+module
+
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
+public import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
 
 /-!
 # Exact correspondence of collision-word events with actual sorted E events
@@ -18,6 +20,8 @@ exclusion then supplies one AE set before all genuine certificates,
 regular horizons, labelings and admitted words. No measurable word choice
 or desired event correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

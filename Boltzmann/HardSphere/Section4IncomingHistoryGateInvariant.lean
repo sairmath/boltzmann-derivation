@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
 
 /-!
 # Every actual incoming C-reduction reads the same original equation-(4.2) rule
@@ -24,6 +26,8 @@ query construction supplies a genuine reduction for each finite certified
 history. Neither that construction nor these theorems identify an auxiliary
 layered carrier with the fixed-width Footnote-6 carrier in its zero band.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

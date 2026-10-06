@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExtendedFiniteFibers
-import Boltzmann.HardSphere.AlexanderRegularTransfer
-import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedFiniteFibers
+public import Boltzmann.HardSphere.AlexanderRegularTransfer
+public import Mathlib.Topology.Algebra.InfiniteSum.Constructions
 
 /-!
 # The actual signed E fiber operator and its semigroup
@@ -15,6 +17,8 @@ These are algebraic statements for the same invariant physical raw flow
 representative used by the finite-fiber theorem. Measurability and the
 integral-preservation theorem are separate obligations, not inferred here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

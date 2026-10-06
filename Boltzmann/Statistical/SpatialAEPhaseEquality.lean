@@ -1,4 +1,6 @@
-import Boltzmann.Basic.Measure
+module
+
+public import Boltzmann.Basic.Measure
 
 /-!
 # Spatial-slice AE equality gives phase-space AE equality
@@ -14,6 +16,8 @@ slice supplies the latter premise without an uncountable intersection of
 spatial events. No pointwise equality, velocity continuity, finiteness,
 normalization, ordinary-norm invariance or quantitative bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

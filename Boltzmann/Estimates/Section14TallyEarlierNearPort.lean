@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalNearPorts
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+module
+
+public import Boltzmann.Molecule.Section14OriginalNearPorts
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
 
 /-!
 # Recorded original chronology supplies the actual external position witness
@@ -9,6 +11,8 @@ strictly ordered actual terminals. Existing literal port lifting and
 contact readback then supply the earlier position hypothesis of the C/O
 Three gain. No independently supplied terminal order is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

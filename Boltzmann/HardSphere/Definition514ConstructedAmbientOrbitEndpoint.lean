@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AmbientAllocationPermutationEquiv
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientAllocationPermutationEquiv
 
 /-!
 # Constructed ambient-orbit endpoint for equation (5.61)
@@ -12,6 +14,8 @@ product law.
 No pointwise law is inferred from an equality of finite sums, and no carrier
 equivalence is selected from a cardinality identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

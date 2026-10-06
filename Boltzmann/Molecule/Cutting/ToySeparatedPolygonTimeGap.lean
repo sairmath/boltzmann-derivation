@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
 
 /-!
 # Diameter-independent separation of the actual native event times
@@ -13,6 +15,8 @@ The perturbation bound is chosen after the size and layer width; the gap is
 chosen after that perturbation and before any later diameter. No index is
 chosen from a count and no collision-simplicity hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

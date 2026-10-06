@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedConsumedBranchEquiv
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualFixedConsumedBranchEquiv
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Actual fixed-child partial vector law on its own STAR and clock carrier
@@ -18,6 +20,8 @@ fixed inner substitution needed by the existing common joint profile limit.
 Every unconsumed vector/radial/contact factor stays inside the test; this
 partial measure alone is not the completed child operator or full P8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

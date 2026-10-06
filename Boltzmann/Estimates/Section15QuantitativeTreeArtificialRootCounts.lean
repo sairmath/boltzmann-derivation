@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootSelection
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootSelection
 
 /-!
 # Section 15 tree, file 10: the layers and counts of `M^{+j}`
@@ -27,6 +29,8 @@ literally the same object for `M^{+chosen}` and `M` (proof `rfl`).
 
 Nonclaims: no Definition 3.20 clause is assembled here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
 
 /-!
 # Joint original bond and atom order on an ov-segment
@@ -13,6 +15,8 @@ This is an incidence/order proof, not an inference from the path count.
 Only line-path well-formedness is needed; singleton ends, empty ends and
 inherited boundary ends are included. No cut-output assignment is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
-import Boltzmann.Estimates.ActualOverlapVelocityImage
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
+public import Boltzmann.Estimates.ActualOverlapVelocityImage
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual word's velocity image with ORIGINAL end radii, on the extended co-spine
@@ -31,6 +33,8 @@ are the parameters of `outputCoSpineBCore`). No gain/count estimate or whole
 (9.75)/(9.81) rate is asserted; original time/Q are unchanged and there is no
 alternate kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

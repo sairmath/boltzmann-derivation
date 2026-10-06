@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AllODeletionCompletedBeforeCollisionGate
-import Boltzmann.Molecule.Definition75HeadRemovalClockTransport
-import Boltzmann.Molecule.Definition75HeadRemovalRegularStateTransport
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
-import Boltzmann.Molecule.ODeletionCanonicalConsequences
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionCompletedBeforeCollisionGate
+public import Boltzmann.Molecule.Definition75HeadRemovalClockTransport
+public import Boltzmann.Molecule.Definition75HeadRemovalRegularStateTransport
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+public import Boltzmann.Molecule.ODeletionCanonicalConsequences
 
 /-!
 # Actual all-O collision enabling after canonical head removal
@@ -33,6 +35,8 @@ real time. Empty particle lines and an atom-free retained target remain.
 This is not history-oracle acceptance, prescribed governing-flow
 continuation, the physical-indicator recursion or full Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

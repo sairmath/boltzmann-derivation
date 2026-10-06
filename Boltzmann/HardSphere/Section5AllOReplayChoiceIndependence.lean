@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
-import Boltzmann.Molecule.ODeletionAtomLineTransport
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
 
 /-!
 # Selected AllO replay is independent of the actual deletion sequence
@@ -9,6 +11,8 @@ the same original particle lines. These proved carrier facts determine the
 causal replay, including empty lines. No full molecular normal-form or
 terminal-diamond assumption is needed, and no fixed end is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
 
 /-!
 # Actual-edge cycle closure for the bottom crossing argument
@@ -7,6 +9,8 @@ An edge whose endpoints remain connected after deleting that very edge lies
 in a component of positive circuit rank. Both deletion and component
 restriction retain literal edge identities, including parallel bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

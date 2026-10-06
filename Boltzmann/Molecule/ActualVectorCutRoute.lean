@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedClockVectorScheduleSupport
-import Boltzmann.Molecule.FixedClockVectorExecution
-import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
+module
+
+public import Boltzmann.Molecule.FixedClockVectorScheduleSupport
+public import Boltzmann.Molecule.FixedClockVectorExecution
+public import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
 
 /-!
 # Actual vector execution supplies its own cut-route copy equations
@@ -20,6 +22,8 @@ contact, flux, independent terminal product, physical Q or full Delta
 identification is supplied, and selected C equations are not inferred
 for a separately fixed normal family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

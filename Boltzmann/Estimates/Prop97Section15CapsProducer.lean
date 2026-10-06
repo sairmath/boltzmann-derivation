@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12ReductionOneExport
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+module
+
+public import Boltzmann.Estimates.Prop97C12ReductionOneExport
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 
 /-!
 # Proposition 9.7 at the Chapter 15 caps (cc)
@@ -38,6 +40,8 @@ Hence, with the published constants of `(L + 1, 2Γ)` and one threshold:
 Nonclaims: the error family at the Chapter 15 caps is not treated; nothing
 about the Section 9.2 rate, Proposition 6.3 or (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

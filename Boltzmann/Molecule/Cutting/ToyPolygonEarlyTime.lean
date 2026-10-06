@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
-import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
 
 /-!
 # A fixed early time before every original polygon event in the window
@@ -11,6 +13,8 @@ its strict separation from every original distinct-label pair whose
 perturbed time is in the closed two-layer window. Both this time and the
 bound are chosen without a sphere-diameter parameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

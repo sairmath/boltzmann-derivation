@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransCentralCount
-import Boltzmann.Molecule.Cutting.Section15TransFinalTerminal
-import Boltzmann.Molecule.Cutting.Section15TransExecution
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransCentralCount
+public import Boltzmann.Molecule.Cutting.Section15TransFinalTerminal
+public import Boltzmann.Molecule.Cutting.Section15TransExecution
 
 /-!
 # Proposition 15.6 counts on the full actual TRANSDN execution
@@ -15,6 +17,8 @@ internal structural prerequisite; this file does not derive it from bare
 paper admissibility, and does not classify it as a BFK/Alexander input.
 No physical-goodness assertion or TRANSUP count assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

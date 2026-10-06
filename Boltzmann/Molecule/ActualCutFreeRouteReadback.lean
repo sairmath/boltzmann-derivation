@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Phase readback for the SAME actual one-cut free route
@@ -18,6 +20,8 @@ not assume global node contact, independent terminal coordinates, an
 anchor injection, or equality of an incoming bond with an external end.
 Original fixed edges and isolated empty components remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

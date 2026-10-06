@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservation
 
 /-!
 # Equation (9.66) and its (9.75) graph form for an actual qualified word
@@ -37,6 +39,8 @@ original epsilon normalization; the deleted clocks are restored, not
 forgotten; no extra gain factor. Not claimed: leaves with `{33B}` components
 or any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

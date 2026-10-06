@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedOPresentation
-import Boltzmann.Molecule.ActualTerminalOriginalForms
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
+public import Boltzmann.Molecule.ActualTerminalOriginalForms
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # An actual terminal partner is one independent original root coordinate
@@ -19,6 +21,8 @@ This is a chart on the independent original root/vector-chain source.
 It is NOT a chart on an already angularized contact measure and does not
 assert a second O angularization or native kernel composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

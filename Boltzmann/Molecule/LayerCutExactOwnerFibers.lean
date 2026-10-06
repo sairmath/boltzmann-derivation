@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutExactQuotients
+module
+
+public import Boltzmann.Molecule.LayerCutExactQuotients
 
 /-!
 # Exact ownership fibers and counts for the actual temporal cut
@@ -10,6 +12,8 @@ equivalence in both directions.  Particle and cluster counts are transported
 only after these explicit fiber equivalences, with no aggregate-to-termwise
 inference and no omission of empty-line components or C-empty clusters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

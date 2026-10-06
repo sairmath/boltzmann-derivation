@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43PreEventGraphGateBounds
-import Boltzmann.HardSphere.ClosedCollisionFreeContinuationGraph
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.HardSphere.Definition43PreEventGraphGateBounds
+public import Boltzmann.HardSphere.ClosedCollisionFreeContinuationGraph
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # Actual terminal-component bounds from a supplied incoming-continuation gate
@@ -28,6 +30,8 @@ reduction is constructed; no source-converse, measurable selection or full
 trajectory cluster invariant is asserted. The original terminal edge is
 retained, and the post-event trajectory value itself remains incoming.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

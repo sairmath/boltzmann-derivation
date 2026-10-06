@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFeedbackWholeClock
-import Boltzmann.Molecule.ActualLayerFeedbackInputs
-import Boltzmann.Estimates.ActualLayerVelocityTransport
+module
+
+public import Boltzmann.Estimates.ActualFeedbackWholeClock
+public import Boltzmann.Molecule.ActualLayerFeedbackInputs
+public import Boltzmann.Estimates.ActualLayerVelocityTransport
 
 /-!
 # The common feedback prefactor on each actual original layer
@@ -27,6 +29,8 @@ velocity inputs. This is a per-layer consumer, not the multilayer product
 or final original-end Gaussian estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

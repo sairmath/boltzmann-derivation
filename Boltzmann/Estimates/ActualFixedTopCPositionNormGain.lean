@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The original C position-event output and the SAME sharp input norm
@@ -23,6 +25,8 @@ trace is assumed. This is not the selected test's own norm, an O result,
 a supported-unselected endpoint, a profile claim or full Proposition 9.2.
 The separate C module keeps the current scratch dependency closure intact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopOCompositeWeakEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOCompositeWeakEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Actual fixed-TOP0 O-composite output and the SAME sharp input norm
@@ -24,6 +26,8 @@ assumed; norm zero needs no division. This continuous compact sharp
 subclass is not arbitrary physical Q, an excluded O serial pair,
 unrestricted Delta/profile or full Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

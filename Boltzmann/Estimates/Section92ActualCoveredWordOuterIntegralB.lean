@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
-import Boltzmann.Estimates.Section92ActualWordVelocityImageB
-import Boltzmann.Molecule.ActualMixedClockPartnerVolume
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+public import Boltzmann.Estimates.Section92ActualWordVelocityImageB
+public import Boltzmann.Molecule.ActualMixedClockPartnerVolume
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original end radii and the same complete extended word's outer integral
@@ -61,6 +63,8 @@ Nonclaims: no sharp cost absorption, no velocity tail, no complete
 two-family rate, no producer of `ThirtyThreeBNodeMass`, and no
 `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

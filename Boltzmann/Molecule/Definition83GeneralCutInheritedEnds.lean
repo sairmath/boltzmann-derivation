@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition83GeneralCutLinePath
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutLinePath
 
 /-!
 # Exact inherited ends in the relined general cut
@@ -12,6 +14,8 @@ No particle-line bijection is asserted. Layer values, root sentinels and
 initial-link pairs are not inferred here; their later transport uses these
 exact inherited-end embeddings and the original endpoint data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

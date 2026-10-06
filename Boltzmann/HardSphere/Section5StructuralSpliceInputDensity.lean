@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
 
 /-!
 # Original birth-density factors on the actual structural splice
@@ -15,6 +17,8 @@ product is reindexed. No terminal regularity, top root descent, global
 same-label kernel, cardinality-based identification or given bijection is
 used. All birth times remain (k-1) tau and H0 retains time zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

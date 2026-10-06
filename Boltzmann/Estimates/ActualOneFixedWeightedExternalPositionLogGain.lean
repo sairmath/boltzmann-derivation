@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
-import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
+module
+
+public import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
+public import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
 
 /-!
 # Original one-fixed-bottom weighted external-position gain
@@ -30,6 +32,8 @@ regular retained-bottom-source weighted external-position case for d>=2,
 not other fixed orientations, ambient essential-supremum transfer,
 unrestricted Delta, complete Proposition 9.2/9.7 or Section 6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.NativeRadialSlabHeight
-import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.NativeRadialSlabHeight
+public import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Exact native unit-offset incidence in polar-height coordinates
@@ -21,6 +23,8 @@ paired test F. Its values and all integrals may be infinite. No prescribed
 height conditional law, ambient almost-everywhere restriction, source
 identity, extra profile hypothesis, epsilon, or clock gap is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

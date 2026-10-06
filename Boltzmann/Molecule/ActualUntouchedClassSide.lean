@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualBothChildNewClass
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Molecule.ActualBothChildNewClass
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # A tracked unaffected original bond class follows one actual child
@@ -19,6 +21,8 @@ it does not assert arbitrary-owner coverage or a source measure identity.
 Unrelated empty-edge components and supplied fixed carriers are unchanged.
 Uncompiled scratch; root owns the sole compiler and promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

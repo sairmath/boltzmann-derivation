@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.Molecule.ComponentRestrictionNaturality
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
 
 /-!
 # Marked exact-F relabeling for equation (5.61)
@@ -15,6 +17,8 @@ Definition-5.14 residual components and the discarded single-root index set.
 They do not assert covariance of the canonically named component restrictions
 or the equation-(5.61) sum reindexing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

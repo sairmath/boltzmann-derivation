@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeTwo
-import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeTwo
+public import Boltzmann.Molecule.Cutting.Prop1218LowerOriginalRun
 
 /-!
 # Replay of an actual free-output tally on its original input
@@ -11,6 +13,8 @@ retaining all atoms outside the selected free output. This constructs an
 original chronological run, with its exact endpoint and Four count.
 No new execution, goodness premise or numerical bound is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

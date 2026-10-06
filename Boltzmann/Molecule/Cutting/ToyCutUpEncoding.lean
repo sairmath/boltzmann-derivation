@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRunChronology
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRunChronology
 
 /-!
 # Encoding the actual UP cuts for the existing main cut executor
@@ -13,6 +15,8 @@ A supplied `ToyUpRun` yields a position-by-position action list with the same
 cut sets and final survivors. This does not assert a `ToyMainRun`: its
 selection rules differ. No cut executor or output molecule is defined here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

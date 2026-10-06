@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
-import Mathlib.Data.Fin.Embedding
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
+public import Mathlib.Data.Fin.Embedding
 
 /-!
 # Exact finite selected-clock restoration on the actual growing history
@@ -18,6 +20,8 @@ Empty selections, full selections, empty original ends and dimension zero
 are included. No clock law, product independence, physical acceptance,
 kernel mass or source-measure equality is asserted by this coordinate algebra.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

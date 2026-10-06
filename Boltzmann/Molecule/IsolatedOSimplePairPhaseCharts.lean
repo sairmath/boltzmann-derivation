@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.IsolatedOSimplePairOrientation
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.IsolatedOSimplePairOrientation
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Fixed and integrated coordinates for one O simple-pair convention change
@@ -18,6 +20,8 @@ from support, transfer ambient AE facts, assert a fixed-fiber disintegration,
 or identify the unrestricted Delta. Actual regular-source or vector-source
 applications must supply their already proved original copy equation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

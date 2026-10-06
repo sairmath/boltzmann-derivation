@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93AffineAxisTimeIntegral
+module
+
+public import Boltzmann.Molecule.Definition93AffineAxisTimeIntegral
 
 /-!
 # Native time gain with the original relative-speed comparison constant
@@ -15,6 +17,8 @@ the original far-time tail stays unchanged. No measure, time interval,
 real exponent, zero-axis treatment or arbitrary ENNReal V/C is changed.
 This is a native time estimate, not a physical source or cutting identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

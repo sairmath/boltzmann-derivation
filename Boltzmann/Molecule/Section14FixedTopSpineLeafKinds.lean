@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
-import Boltzmann.Molecule.Section14FixedTopSpineOfTally
-import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineOrderProof
+public import Boltzmann.Molecule.Section14FixedTopSpineOfTally
+public import Boltzmann.Molecule.Section14FixedTopOSiteGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Fixed-end sides and degrees of the terminals of a sided spine (node B5 geometry)
@@ -32,6 +34,8 @@ and Section 14.3 Point 5 (printed pp. 68--74, 176--177). Geometry used to prove
 
 No law and no estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

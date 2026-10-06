@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
-import Boltzmann.Molecule.Cutting.ToyLayerSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
+public import Boltzmann.Molecule.Cutting.ToyLayerSource
 
 /-!
 # The original successive layer choices for the native path candidate
@@ -10,6 +12,8 @@ original parameter record and two source caps. The canonical initial-link
 set and each layer recollision contribution vanish on their actual carriers.
 The two Definition 11.23 candidate sets are computed in their original order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

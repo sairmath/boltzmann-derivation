@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
+module
+
+public import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
 
 /-!
 The kept active slot reads the same coarse source, completed tally, sparse
@@ -7,6 +9,8 @@ program and selected native branch. Its forced replay has the same cuts as
 the final parent replay. Native lower data comes from the original whole
 coarse-cell atom and pair exclusions, before any parent lower export.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

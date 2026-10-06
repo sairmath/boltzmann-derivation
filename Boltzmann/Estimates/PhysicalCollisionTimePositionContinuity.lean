@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
+module
+
+public import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
 
 /-!
 # Actual gain and loss-frequency joint time-position continuity
@@ -20,6 +22,8 @@ both endpoints and T=0. No sign premise on T is needed: a negative T gives
 the empty domain. No mild/classical equation, derivative of the limit,
 ordinary Bol-norm bound or identification with another density is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

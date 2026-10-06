@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyActualFree
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyActualFree
 
 /-!
 # The same original J1 in one native free carrier
@@ -9,6 +11,8 @@ its literal J1 by original restricted-layer components, then read every fiber
 through the one actual free output. The atom capacity follows from distinct,
 disjoint endpoint pairs; it supplies no Choice2 gain or Gamma credit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.HardSphere.Remark513Equation532Definition511
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
 
 /-!
 # Physical-coordinate equation (5.32) on Definition-5.11 classes
@@ -26,6 +28,8 @@ families, carrier-exact equation (5.15), and density covariance all remain
 explicit inputs.  This file does not construct any of those inputs, prove
 summability, or assert equation (5.34).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

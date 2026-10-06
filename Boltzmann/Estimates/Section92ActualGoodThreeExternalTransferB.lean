@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualEventDispatchB
-import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventDispatchB
+public import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
 
 /-!
 # The external position branch of a good `{3}` at the fold's `{3}` node
@@ -34,6 +36,8 @@ Nonclaims: the initial-link branches `(e, e′) ∈ L`, `(ei, ej) ∈ L` of
 (3a) are not treated (they need the initial-link factor of the integrand);
 no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

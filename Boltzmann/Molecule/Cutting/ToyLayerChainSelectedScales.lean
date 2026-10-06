@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainFixedScales
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainFixedScales
 
 /-!
 # Simultaneous fixed scales and actual selected layers for the chain
@@ -14,6 +16,8 @@ predicate and literal incidence counts. It does not assert a physical
 trajectory, nonempty physical support, or a counterexample to the full
 physical paper statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

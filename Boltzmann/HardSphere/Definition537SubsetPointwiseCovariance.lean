@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
+module
+
+public import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
 
 /-!
 # Subset normalization from pointwise covariance
@@ -40,6 +42,8 @@ The source tail term depends on the tail configuration only through the
 appended ambient output, which both subsets share; the subsets differ only in
 which retained class indexes the operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

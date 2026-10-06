@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Section5FullSourcePaperHistory
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistory
 
 /-!
 # Original raw cumulant classes enter the native source-choice sum
@@ -18,6 +20,8 @@ induction. It does not assume or assert an initial-cumulant forest
 expansion, a first-piece forest realization, or an equality with the old
 unweighted geometric source sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

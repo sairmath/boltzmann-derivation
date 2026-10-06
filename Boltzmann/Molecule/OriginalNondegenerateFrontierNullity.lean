@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNondegenerateFrontier
-import Boltzmann.Molecule.OriginalTwoContactGapBoundary
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.OriginalNondegenerateFrontier
+public import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Actual source-null frontier of the original nondegenerate event
@@ -14,6 +16,8 @@ The native nonfull homeomorphism transports the entire frontier exactly.
 No ambient-AE restriction, finite-total-source assumption, fullness or
 every-prescribed-fixed-fiber assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

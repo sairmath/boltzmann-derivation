@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNearFarChargeDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNearFarChargeDensity
 
 /-!
 # One actual source tally carries both near gain and strict-far payment
@@ -8,6 +10,8 @@ original far-factor product bound. The SAME native physical D and tally
 supply goodness and chronological history. All next-avoidance and original
 recollision losses remain explicit; final numerical absorption is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

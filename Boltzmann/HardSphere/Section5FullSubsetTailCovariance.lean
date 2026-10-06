@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullPlacementTailNormalization
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+module
+
+public import Boltzmann.HardSphere.Section5FullPlacementTailNormalization
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
 
 /-!
 # Complete actual integrated subset covariance
@@ -9,6 +11,8 @@ equivalences. Actual physical covariance and tail-volume invariance identify
 the integrated terms; reindexing the complete fibers gives equality of the
 whole subset aggregates. No individual permutation term is assumed constant.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Exact original readers after the outgoing two-atom double update
@@ -19,6 +21,8 @@ These identities hold for arbitrary supplied local phase-time outputs.
 No C/O collision equation, O input-output equality, contact, time-domain,
 source law, atom schedule or integrability premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

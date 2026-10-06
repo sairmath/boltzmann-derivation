@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # One-atom sharp-domain profiles paired with the actual fixed-top output
@@ -22,6 +24,8 @@ specializes directly. Source and native-pairing L1 are derived. This is
 not every-fixed profile convergence, a weighted-profile theorem, an
 arbitrary measurable-input limit or an ambient-AE trace assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

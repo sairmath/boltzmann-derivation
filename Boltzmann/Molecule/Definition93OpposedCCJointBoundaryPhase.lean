@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SerialBoundaryPhaseSource
-import Boltzmann.Molecule.Definition93OpposedCCJointSurface
+module
+
+public import Boltzmann.Molecule.Definition73SerialBoundaryPhaseSource
+public import Boltzmann.Molecule.Definition93OpposedCCJointSurface
 
 /-!
 # Original opposed C/C source with native boundary phases outside clocks
@@ -15,6 +17,8 @@ exchanges are derived from the actual source and decoded profile.
 This unconditioned source formula neither retags fixed flags nor asserts
 a conditional identity at every prescribed physical boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

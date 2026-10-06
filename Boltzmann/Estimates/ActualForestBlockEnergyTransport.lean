@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Literal local energy and boundary energy on a selected forest block
@@ -34,6 +36,8 @@ an analytic theorem that needs it. No general alternating cover or
 Gaussian/product estimate is proved here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

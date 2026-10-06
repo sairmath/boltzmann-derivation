@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133ComponentContextShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ComponentContextShapes
 
 /-!
 # Same-list component replay with the other actual components retained
@@ -8,6 +10,8 @@ cut set unchanged. Relative intact-segment closure of the actual component
 proves elementary legality and exact Four/33A/33B/44 counters. Ambient
 segment closure is not assumed for these post-cut components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

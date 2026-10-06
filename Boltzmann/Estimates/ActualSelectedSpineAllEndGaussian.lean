@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualSelectedSpineGaussianConsumer
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineGaussianConsumer
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # All-original-end Gaussian for the actual finite selected spine
@@ -22,6 +24,8 @@ complete Q and selected epsilon power are retained. No new source/energy
 premise, singleton domain V/T, dyadic decomposition, native normalization,
 arbitrary C/fixed-subtree coverage or full (9.66)/P8.18 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

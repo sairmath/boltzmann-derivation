@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOrderedNativeElimination
+module
+
+public import Boltzmann.Molecule.ActualOrderedNativeElimination
 
 /-!
 # The actual simultaneous residual zero is the finite sequential elimination
@@ -14,6 +16,8 @@ do not create extra coordinates. This does not assert that an arbitrary
 list is a legal native operation sequence or identify its singular measure.
 Original fixed parameters and clocks are not modified by these root maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

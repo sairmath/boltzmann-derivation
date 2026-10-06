@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteFiber
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteFiber
 
 /-!
 # The O-site fixed-leaf step law of a fixed-top source (node B4)
@@ -25,6 +27,8 @@ recovery, is the source's native top law. Proof:
 
 Not claimed: any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

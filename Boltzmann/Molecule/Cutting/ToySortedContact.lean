@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToySortedRods
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
-import Boltzmann.Molecule.Cutting.ToyCollisionRodSwap
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedRods
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+public import Boltzmann.Molecule.Cutting.ToyCollisionRodSwap
 
 /-!
 # Original contact conditions for the constructed sorted trajectory
@@ -11,6 +13,8 @@ original ghost velocities are distinct. Outside the complete original-pair
 crossing set there are no physical contacts. These are contact statements;
 an outgoing limit and a velocity jump are still needed for `CollisionAt`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

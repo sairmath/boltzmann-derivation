@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
-import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
-import Boltzmann.HardSphere.Remark513Equation532Definition511
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
+public import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Chart-correct physical equation (5.32) on regular Definition-5.11 classes
@@ -28,6 +30,8 @@ operator to its normalized retained marginal, and the post-`L1` endpoint is
 identified directly with the orbit term defined here.  No equality with the
 older un-conjugated physical term is asserted or required.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

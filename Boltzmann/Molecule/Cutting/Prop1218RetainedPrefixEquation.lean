@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourDichotomy
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourDichotomy
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
 
 /-!
 # Equation (12.26) with the actual earlier original prefix charged
@@ -9,6 +11,8 @@ original prefix. Every prefix output is 2, 3, 4 or 33A, while the retained
 completion's 33B outputs are good under the same original D. The scalar
 hierarchy explicitly pays the prefix Four cost and all subsequent costs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

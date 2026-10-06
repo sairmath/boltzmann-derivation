@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
-import Boltzmann.HardSphere.ExactPenroseEquation510LocalGoverningEquivariance
-import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
+public import Boltzmann.HardSphere.ExactPenroseEquation510LocalGoverningEquivariance
+public import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
 
 /-!
 # Endpoint-local docking for bounded equation (5.10)
@@ -22,6 +24,8 @@ No event equivalence is stored in docking data, no assembled coherence is
 assumed, and no inhabitant of docking, deletion, or a normal-form criterion is
 constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

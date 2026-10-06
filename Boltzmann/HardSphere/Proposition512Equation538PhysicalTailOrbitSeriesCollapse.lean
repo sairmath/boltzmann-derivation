@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
 
 /-!
 # Finite-orbit series collapse after equation (5.38)
@@ -21,6 +23,8 @@ No class-level aggregate is copied once per permutation.  The convergence,
 covariance, and faithfulness data remain explicit, and the signed exact-error
 branch is not an actual or upper error statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

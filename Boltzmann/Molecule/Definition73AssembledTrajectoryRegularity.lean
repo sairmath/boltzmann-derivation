@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalRegularity
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalRegularity
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Three actual particlewise fields of the assembled trajectory
@@ -19,6 +21,8 @@ the original complete regular C-state and strict parent-time inequalities.
 No global velocity-discontinuity discreteness, collision law, admissibility,
 maximal-piece certificate, physical indicator or Proposition 7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

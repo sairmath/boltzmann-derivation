@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairTimedEvent
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairTimedEvent
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
 
 /-!
 # Exact timed interaction transport across equal physical restrictions
@@ -22,6 +24,8 @@ already proved cluster-support inclusion in the ambient physical subset.
 This constructs timed witnesses, not equality of arbitrary opaque selected
 time realizations or pointwise locality of the total choice-based product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

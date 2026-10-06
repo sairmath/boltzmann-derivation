@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 The literal original E witness produces a cardinality-preserving owner
@@ -14,6 +16,8 @@ before any state is read. The source-forest Choice1 executor below runs
 on the original molecule with the identity prefix; it does not claim that
 these original endpoints survived a different selected O-prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

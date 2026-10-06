@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalPieceResidualCollision
-import Boltzmann.HardSphere.Section5ResidualContactCoordinates
-import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceResidualCollision
+public import Boltzmann.HardSphere.Section5ResidualContactCoordinates
+public import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
 
 /-!
 # Actual whole geometric gate compatibility from original piece supports
@@ -14,6 +16,8 @@ gives geometric/actual gate equivalence at every physical precollision.
 This constructs the compatibility from piece supports, without assuming
 selected whole geometric support or the desired governing conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentTopInput
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentTopInput
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # The free copy of every split root bond reaches its actual top
@@ -10,6 +12,8 @@ the new free copy to an actual target top end. That top has the original
 root-line projection. This supplies the reverse contact reconstruction in
 Section 14.3 Point 4; no arbitrary line or source correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

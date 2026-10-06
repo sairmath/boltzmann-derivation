@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
-import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
+public import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
 
 /-!
 # Actual represented pieces lie in their original ov-segment time cells
@@ -28,6 +30,8 @@ injectivity, maximal-piece coverage premise or physical-flow identity is
 assumed or asserted. Times here are the literal LOCAL event times cast to
 real numbers, not the shifted absolute atom times.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

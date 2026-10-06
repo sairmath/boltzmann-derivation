@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Section5RegularMarkedClassReindexing
-import Boltzmann.HardSphere.Section5Equation561NonconstantSums
+module
+
+public import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Section5RegularMarkedClassReindexing
+public import Boltzmann.HardSphere.Section5Equation561NonconstantSums
 
 /-!
 # The actual class scalars in the outer equation-(5.61) sum
@@ -11,6 +13,8 @@ the single weights are the original empty-mark T class scalars. The finite
 covered decoder and the regular/marked class equivalence are the existing
 ones; no orbit constancy or pointwise equation-(5.15) certificate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

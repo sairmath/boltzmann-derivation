@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoTraceTallyComposition
-import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoTraceTallyComposition
+public import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
 
 /-!
 # Complete inner tally from the same actual Option 2 chronology
@@ -9,6 +11,8 @@ terminal UP. Recursive literal replay turns those same native tallies
 into one complete tally on the first actual free carrier, with unchanged
 G and the original upper-plus-whole-middle component charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

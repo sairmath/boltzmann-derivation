@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Left continuity and actual free-flight pieces of a traversed line
@@ -24,6 +26,8 @@ position-continuity results and is not silently discarded there. We do not
 claim any velocity jump, collision realization, whole-trajectory
 admissibility, maximal piece, topological reduction or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

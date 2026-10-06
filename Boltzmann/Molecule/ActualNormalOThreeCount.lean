@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeFixedFamily
-import Boltzmann.Molecule.ActualLowestOPortComparison
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeFixedFamily
+public import Boltzmann.Molecule.ActualLowestOPortComparison
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # The original remainder of a first actual normal O is a three
@@ -11,6 +13,8 @@ retained. One actual fixed copy per broken pair and the native unique
 fixed port give one original bottom fixed port and hence degree three.
 No earlier-record prefix, physical time restriction or goodCount is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordBranch
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordBranch
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 /-!
 # Jointly measurable actual chronological collision-word gates
@@ -28,6 +30,8 @@ These are chronological genuine-contact branches, not a proved partition
 or cover of a selected governed flow; no governing compatibility,
 trajectory uniqueness, or physical-flow measurability is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

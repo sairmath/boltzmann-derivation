@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ParameterizedPerpendicularProfile
-import Boltzmann.HardSphere.JointOutputNormalMeasurable
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+module
+
+public import Boltzmann.HardSphere.ParameterizedPerpendicularProfile
+public import Boltzmann.HardSphere.JointOutputNormalMeasurable
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
 
 /-!
 # Joint measurability of the complete slot-zero output profile
@@ -20,6 +22,8 @@ measurability, including the equality diagonal. No measurable-family,
 finite-profile, contact, source-law, dimension-positivity, radius-sign,
 standard-Borel or prescribed-output conditional-law premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

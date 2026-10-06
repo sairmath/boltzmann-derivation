@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMacro
-import Boltzmann.Molecule.Cutting.ToyCutOperationFour
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMacro
+public import Boltzmann.Molecule.Cutting.ToyCutOperationFour
 
 /-!
 # Whole shapes in an actual binary macro refinement
@@ -10,6 +12,8 @@ existing explicit maps and current-state cut predicates identify these
 whole output shapes with the original states `univ, B` and `Bᶜ, A \ B`.
 The macro's outer fixed remainder is never used as an inner input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

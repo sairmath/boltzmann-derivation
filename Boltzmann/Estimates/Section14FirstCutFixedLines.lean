@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutInternalBottom
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInternalBottom
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # All fixed inputs of the actual first remainder have distinct native lines
@@ -14,6 +16,8 @@ backward source used in the physical 14.28 cut word.
 Original fixed tops, every new bottom copy, signed clocks and empty lines
 are retained. No arbitrary mixed-source identity or source choice is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

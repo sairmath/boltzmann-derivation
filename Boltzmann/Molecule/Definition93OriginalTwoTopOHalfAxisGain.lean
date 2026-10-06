@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
 
 /-!
 # Original two-fixed-top O half-axis gain
@@ -26,6 +28,8 @@ function. No F.bottom1 speed, fixed-end speed, L1, profile-measurability,
 AE or source premise is added. No unrestricted Delta, change of fixed
 flags or completed Proposition 9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

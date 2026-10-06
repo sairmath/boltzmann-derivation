@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
-import Boltzmann.Estimates.Section14FiniteApproximationDiameter
-import Boltzmann.Estimates.Section14PaperOrderCutoff
+module
+
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+public import Boltzmann.Estimates.Section14FiniteApproximationDiameter
+public import Boltzmann.Estimates.Section14PaperOrderCutoff
 
 /-!
 # The actual Proposition 6.1 layer-induction skeleton on the covered factors
@@ -34,6 +36,8 @@ the sub-leading field is the remaining covered-minus-finite-tree
 numerical payment. This module is a skeleton: it claims no Proposition
 6.1 closure, no rate, and no tail estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

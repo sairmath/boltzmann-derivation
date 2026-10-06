@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySortedCollision
-import Mathlib.Tactic.FinCases
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedCollision
+public import Mathlib.Tactic.FinCases
 
 /-!
 # The isolated two-particle affine collision
@@ -9,6 +11,8 @@ admissible. The symmetric affine data collide at their specified time,
 with the original physical ranks zero and one and the original normal.
 This module does not append another trajectory or assert spatial separation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

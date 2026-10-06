@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Molecule.Cutting.CutOrder
-import Boltzmann.Molecule.Cutting.Splitting
+module
+
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Molecule.Cutting.CutOrder
+public import Boltzmann.Molecule.Cutting.Splitting
 
 /-!
 # Proposition 12.2(4): the two sub-cases that produce a good molecule
@@ -132,6 +134,8 @@ printed proof has in hand before the dichotomy, at least one of the two named
 pieces -- the single-atom piece and the `{33A}` piece -- is a good molecule in
 the sense of Definition 9.4, in every configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

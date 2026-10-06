@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
 
 /-!
 # Actual free-output connections through the unchanged lower layer
@@ -8,6 +10,8 @@ native bond. The lower atom equivalence and exact lower components then
 transport UD connections, connected-via-lower witnesses, and degree-three
 component witnesses on that same embedding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

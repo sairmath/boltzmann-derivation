@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.Data.Prod.Lex
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.Data.Prod.Lex
 
 /-!
 # A genuine atom schedule with nondecreasing original real times
@@ -22,6 +24,8 @@ The empty atom carrier is retained. The result does not perturb any time,
 assert a strict chronological sector, remove ties, or establish the future
 first-tie finite cover or any nullity assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

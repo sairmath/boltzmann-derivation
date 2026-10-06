@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532Integral
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Integral
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Paper coordinates for equation (5.32)
@@ -21,6 +23,8 @@ Remark-5.13 normalization and uses carrier-exact equation (5.15).  No change
 of arbitrary coordinate chart, construction of a Penrose family, summability,
 or equation (5.34) is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

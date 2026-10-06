@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
-import Boltzmann.Estimates.SeparateGainFrequencyDifference
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
+public import Boltzmann.Estimates.SeparateGainFrequencyDifference
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-!
 # One-schedule stability of the actual positive physical step
@@ -17,6 +19,8 @@ length t-s before it is multiplied by the gain. No product of arbitrary
 L1 functions, beta regularity, desired stability premise, contraction,
 Cauchy convergence, or current-solution derivative claim is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

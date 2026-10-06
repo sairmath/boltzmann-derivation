@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedCleanup
 
 /-!
 # Initial lower full-component budget for actual Stage 4 cleanup
@@ -8,6 +10,8 @@ one-step full-count inequality requires the UD direction condition. The same
 mixed trace therefore cannot increase its full lower-component count, which
 charges the final detached cleanup to the initial lower budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

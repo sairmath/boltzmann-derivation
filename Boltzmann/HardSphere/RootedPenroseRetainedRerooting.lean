@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseComponentExtraction
-import Boltzmann.HardSphere.SingleLayerRerooting
+module
+
+public import Boltzmann.HardSphere.RootedPenroseComponentExtraction
+public import Boltzmann.HardSphere.SingleLayerRerooting
 
 /-!
 # External-root realization for the retained Penrose molecule
@@ -15,6 +17,8 @@ restriction realization.  It does not assert that such a realization or a
 creation trace exists.  Deleted-cluster bounds and the forest condition are
 handled separately by the component-restriction graph transport layer.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

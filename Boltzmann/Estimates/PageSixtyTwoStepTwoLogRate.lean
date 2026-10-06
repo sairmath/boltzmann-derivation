@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 
 /-!
 # A conditional logarithmic boundary for the page-62 Step-2 budget
@@ -18,6 +20,8 @@ This module does not construct Definition 1.6's epsilon threshold, interpret
 the qualitative symbols `\gg` or `\ll` numerically, vary a fixed `tau` with
 epsilon, or provide an across-epsilon parameter family.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

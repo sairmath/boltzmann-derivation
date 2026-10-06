@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteLower
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteExceptional
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteLower
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteExceptional
 
 /-!
 # Source-attached structural layer selection
@@ -11,6 +13,8 @@ The source root gap and `K * (C')^ellHi ≤ C` give the exact component bound.
 Only the upper-forest assertion needs zero exceptional middle components.
 The separate paired-bond conclusion of Proposition 11.24 remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

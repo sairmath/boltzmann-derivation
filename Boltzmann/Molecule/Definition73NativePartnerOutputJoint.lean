@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SlotZeroAngularReadback
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroAngularReadback
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
 
 /-!
 # The complete native partner-output contact joint
@@ -21,6 +23,8 @@ conditional-fiber or fixed-end law. No contact or alignment premise is
 added. The supplied unit normal suffices in every dimension where it
 exists; the only radius condition is epsilon > 0 for the existing decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

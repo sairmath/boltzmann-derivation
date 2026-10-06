@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeSphereExactHeightLaw
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
-import Mathlib.Topology.Order.Compact
+module
+
+public import Boltzmann.HardSphere.NativeSphereExactHeightLaw
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+public import Mathlib.Topology.Order.Compact
 
 /-!
 # The actual native perpendicular-sphere profile at zero height
@@ -24,6 +26,8 @@ everywhere height disintegration at zero, a zero-offset incidence measure
 identity, or a physical conditional-source law. No such identity or
 integrability hypothesis is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

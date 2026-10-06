@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 
 /-!
 # Actual isolated DOWN pays the original Option 1 budget
@@ -9,6 +11,8 @@ execution. Literal current-fixed and selected-free port readers transport
 the source side guard; Definition 12.14 geometry then charges that potential
 to the original isolated family, including exclusion of removed neighbors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

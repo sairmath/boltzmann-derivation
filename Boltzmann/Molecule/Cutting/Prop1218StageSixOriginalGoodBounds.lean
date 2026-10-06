@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageSixOriginalRawBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageSixOriginalRawBounds
 
 /-!
 # Original Stage 6 (13.23) with the prescribed physical D
@@ -9,6 +11,8 @@ pieces use original Reduction 1 and its original-lower 33B pieces use the
 prescribed D's zero weak degeneracy. This proves both original (13.23)
 bounds without a new source comparison or native splitting datum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

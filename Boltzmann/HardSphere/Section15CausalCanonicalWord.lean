@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWordGaps
-import Boltzmann.Molecule.Section15CausalWordGate
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWordGaps
+public import Boltzmann.Molecule.Section15CausalWordGate
 
 /-!
 # The SAME actual canonical collision word satisfies the causal word gate
@@ -22,6 +24,8 @@ query-time collisions are included without exceptional-case assumptions.
 This is pointwise coverage for a supplied finite regular causal certificate,
 not AE existence, branch disjointness, a global flow or an error identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

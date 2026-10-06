@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopComplementChart
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopComplementChart
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
 
 /-!
 # Original two-fixed-top source at the serial first F branch
@@ -28,6 +30,8 @@ the theorem does not invent such a regularity assumption or an analytic
 gain for that excluded case. It is not a molecule-wide reversal, a
 fixed-flag retagging, or a complete Proposition 9.3 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

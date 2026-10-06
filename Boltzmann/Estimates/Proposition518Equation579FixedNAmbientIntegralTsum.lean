@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
 
 /-!
 # Ambient integration of the fixed-`n` equation-(5.79) coefficient series
@@ -27,6 +29,8 @@ This checkpoint does not resolve the printed `H` carrier, construct `H0` or a
 forest, restore the signed Penrose/cumulant sum or all of (5.79), prove (5.81)
 or (5.82), or close Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
-import Boltzmann.HardSphere.Section5OriginalForestClassOperator
-import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
+public import Boltzmann.HardSphere.Section5OriginalForestClassOperator
+public import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
 
 /-!
 # The complete physical source operator on the original component fibers
@@ -9,6 +11,8 @@ On nonzero full source weight, the old component BODY bridge applies.
 Both supported null-image laws transport that equality to all raw output
 fibers, before arbitrary densities. No factor or original preimage is dropped.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

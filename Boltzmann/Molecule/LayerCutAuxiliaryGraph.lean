@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutOAtomPorts
-import Boltzmann.Molecule.LayerCutExactQuotients
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.LayerCutOAtomPorts
+public import Boltzmann.Molecule.LayerCutExactQuotients
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Exact auxiliary multigraph of an actual temporal cut
@@ -16,6 +18,8 @@ Source: Definition 3.11, printed page 29; Definition 3.20(1c), pages
 31--32; and the merge around (5.88), pages 57--58, of the locked
 arXiv:2408.07818v3 paper. No full equation-(5.88) claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

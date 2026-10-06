@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainInvariant
-import Boltzmann.Molecule.Cutting.ToyUpCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainInvariant
+public import Boltzmann.Molecule.Cutting.ToyUpCount
 
 /-!
 # Actual ordered output counts of the main toy algorithms
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, printed pages 102--113, equations
 (11.3) and (11.7). The existing refinements are expanded into their actual
 successive surviving carriers. Counts use the existing `toyUpCount`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOffLayerRecollision
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+module
+
+public import Boltzmann.Molecule.ActualOffLayerRecollision
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 
 /-!
 # Actual off-layer complete-component recollision and cap preservation
@@ -16,6 +18,8 @@ component cap. No forest, fullness, target-F, rank correspondence, new
 graph, chosen target or successful trace is supplied. Original C-cluster
 rank transport and finite-prefix thin assignment remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

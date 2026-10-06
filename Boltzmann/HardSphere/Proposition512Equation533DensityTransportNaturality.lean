@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
-import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
 
 /-!
 # Transport naturality for the equation-(5.33) density
@@ -15,6 +17,8 @@ asserted.  Such equivariance requires a compatible choice of trajectories (or
 an existence-and-uniqueness theorem for the governing dynamics) and remains an
 explicit field below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

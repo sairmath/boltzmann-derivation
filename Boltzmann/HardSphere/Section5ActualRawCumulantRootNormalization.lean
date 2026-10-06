@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualMarkedOrderedRootTransport
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedOrderedRootTransport
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
 
 /-!
 # Increasing root normalization of the complete actual raw cumulant
@@ -11,6 +13,8 @@ and its original factorial. The actual ordered signed presentation theorem
 compares the corresponding terms. Finally the genuine eligible-class
 bijection reindexes the complete original raw sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

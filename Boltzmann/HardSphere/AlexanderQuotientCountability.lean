@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
-import Mathlib.Topology.Compactness.SigmaCompact
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
+public import Mathlib.Topology.Compactness.SigmaCompact
 
 /-!
 # Countability of the actual ordinary collision quotient
@@ -16,6 +18,8 @@ None of these arguments assumes Hausdorff separation or openness of the
 quotient projection. All structures below are explicit theorem values;
 no global instance selection or topology is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

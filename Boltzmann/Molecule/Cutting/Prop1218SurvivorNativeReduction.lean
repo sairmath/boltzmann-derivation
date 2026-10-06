@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedCanonical
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedCanonical
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
 
 /-!
 # Actual native Reduction 2 on the same cleanup survivor
@@ -11,6 +13,8 @@ forms. Its actual strong lower-component alternative supplies the native
 condition, while the original full-upper budget and good-UD source count
 survive. All four fields are derived on the same materialized survivor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # A measurable conditional source for the complete actual native step
@@ -27,6 +29,8 @@ Consumer: the complete measurable native recursion and its future own-root
 leading and subleading estimates. This file first supplies positive-atom sources;
 it does not identify the empty-atom backward kernel with an empty index block.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

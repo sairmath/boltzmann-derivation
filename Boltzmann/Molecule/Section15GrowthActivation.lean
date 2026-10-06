@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15GrowthChain
+module
+
+public import Boltzmann.Molecule.Section15GrowthChain
 
 /-!+# Genuine new-stage attachments in Proposition 15.1, case (1)
 
@@ -14,6 +16,8 @@ records the genuine intermediate carrier and its unique attaching bond.
 This is not yet the source cutting algorithm: no actual `{33A}` shape,
 goodness conclusion, subcase count or Proposition 15.1 inequality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

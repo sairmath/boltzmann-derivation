@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedOriginalTrajectory
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
-import Boltzmann.HardSphere.TruncatedDomainAE
-import Boltzmann.HardSphere.Proposition45
+module
+
+public import Boltzmann.HardSphere.ExtendedOriginalTrajectory
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+public import Boltzmann.HardSphere.TruncatedDomainAE
+public import Boltzmann.HardSphere.Proposition45
 
 /-!
 # Proposition 4.5(2) on the almost-everywhere E-realization
@@ -29,6 +31,8 @@ Finite collision histories are Proposition 4.5(5); they are taken as a
 hypothesis on the realization.  The paper's non-strict domain `D_N` differs
 from the strict domain by the contact boundary, which is not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualEmptyLinkTerminal
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Estimates.ActualEmptyLinkTerminal
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Keeping unspent original links under one actual empty-terminal update
@@ -10,6 +12,8 @@ dropped at most-one, while links with both owners elsewhere remain unchanged.
 No ordering, good-count, native source factorization or extra gain is assumed.
 Verification evidence is recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

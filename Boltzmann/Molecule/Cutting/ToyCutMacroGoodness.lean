@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMacroShapes
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMacroShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
 
 /-!
 # Same-support goodness for the two actual macro branches
@@ -11,6 +13,8 @@ molecule, not another free cut. Existing pointwise reader and incidence
 maps preserve the original Definition 9.4 witnesses and their support-wide
 inequalities. No goodness premise or factorization assertion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

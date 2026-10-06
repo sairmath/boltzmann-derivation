@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Gluing
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
-import Boltzmann.Molecule.DisjointUnionNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Gluing
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
+public import Boltzmann.Molecule.DisjointUnionNaturality
 
 /-!
 # Naturality of the equation-(5.26) gluing candidate
@@ -15,6 +17,8 @@ This proves that the glued-candidate construction descends to the strict
 physical pair quotient.  It is still only a structural reconstruction: no
 created-target predicate, selected forest, or O-creation trace is produced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

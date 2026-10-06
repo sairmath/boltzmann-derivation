@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # Actual scores of the same-cell replacement word
@@ -12,6 +14,8 @@ old analytic good components contribute to the actual corrected count.
 Four and EMPTY remain explicit. No execution, selector or successful
 gain estimate is chosen by these readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

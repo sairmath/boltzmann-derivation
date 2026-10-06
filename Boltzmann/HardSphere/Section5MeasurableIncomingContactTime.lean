@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Proposition104NoTwoOvSegments
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Proposition104NoTwoOvSegments
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # A measurable incoming-contact time with the original non-strict sign
@@ -11,6 +13,8 @@ a measurable inverse selector. Grazing contacts and time zero are retained.
 The selector is extended by zero off its graph, with no physical assertion
 there. No strict-incoming replacement or first-contact premise is imposed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

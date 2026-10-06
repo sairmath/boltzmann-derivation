@@ -1,9 +1,11 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Finset.Image
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Finset.Image
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-!
 # Scalar affine crossings on the original finite labels
@@ -18,6 +20,8 @@ The quadratic perturbation changes the intercept at each same original
 label and gives an exact pairwise time shift. These are scalar affine
 identities; they assert no physical collision, trajectory or molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

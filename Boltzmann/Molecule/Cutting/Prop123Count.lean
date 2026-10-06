@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop123Links
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Links
 
 /-!
 # Proposition 12.3: the counting of particle lines, (12.3) and (12.4)
@@ -29,6 +31,8 @@ hypotheses (`AtMostTwoLinksPerEnd`, `LinksLoopless`, `Prop104NineTop`), as
 they are properties of the molecule class `F_{Λ_ℓ}` of Definition 3.20 that
 the cutting analysis takes as input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

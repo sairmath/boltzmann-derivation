@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
+module
+
+public import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
 
 /-!
 # Exact physical word coverage for arbitrary selected finite histories
@@ -18,6 +20,8 @@ the corrected Alexander input satisfy this generic theorem. The T case
 does not assert the E-only open-gap condition, nor any governing-dependent
 source converse, measurable partition, finite fiber bound or integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

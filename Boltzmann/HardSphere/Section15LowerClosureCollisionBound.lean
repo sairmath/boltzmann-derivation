@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15UpperClosureCollisionBound
-import Boltzmann.Molecule.Section15LowerClosureBoundary
+module
+
+public import Boltzmann.HardSphere.Section15UpperClosureCollisionBound
+public import Boltzmann.Molecule.Section15LowerClosureBoundary
 
 /-!
 # Section 15: lower-closure G bound on the same original E history
@@ -15,6 +17,8 @@ explicit. Neither an AE conclusion nor a reversed physical trajectory is
 used. The upstream realization of source-supported molecules as this same
 E history remains a separate internal dependency, not an external axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

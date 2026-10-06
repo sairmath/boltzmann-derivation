@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
 
 /-!
 # Broad regular provenance from the paper-root class-first boundary
@@ -19,6 +21,8 @@ aggregate covariance supplies the broad regular subset covariance, and the
 paper-root shifted product-norm summability transports to the generic
 ambient `(n,class)` product through the exact lower-bound shift.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
 
 /-!
 # Full actual joint decoder for the incoming mixed33A source
@@ -13,6 +15,8 @@ from F. O serial equality is explicit here, before it is discharged by
 its genuine local support in the source consumer. No fixed flag, signed
 clock or coordinate is reversed. Consumer: incoming33A source in14.28/P6.1.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Section14IncomingMixedNativeSeam

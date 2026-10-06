@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Physical cluster events on the actual canonical reconstruction
@@ -17,6 +19,8 @@ from the supplied reconstruction presentation for this fixed deletion;
 it does not compare independent local/global deletions or factor the full
 truncated multiplier, pair interactions, or the paper's order condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualFullIncomingVelocityLogGain
-import Boltzmann.Estimates.ActualFullOutgoingVelocityLogGain
-import Boltzmann.Estimates.ActualFullOCrossVelocityLogGain
-import Boltzmann.Estimates.ActualFullCSerialVelocityLogGain
-import Boltzmann.Estimates.ActualFullCCrossVelocityLogGain
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Estimates.ActualFullIncomingVelocityLogGain
+public import Boltzmann.Estimates.ActualFullOutgoingVelocityLogGain
+public import Boltzmann.Estimates.ActualFullOCrossVelocityLogGain
+public import Boltzmann.Estimates.ActualFullCSerialVelocityLogGain
+public import Boltzmann.Estimates.ActualFullCCrossVelocityLogGain
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Canonically indexed original full-source velocity-pair logarithmic gain
@@ -30,6 +32,8 @@ This covers this original full one-atom velocity-pair family, not other
 fixed orientations, position/weighted cases, singular essential-supremum
 transport, unrestricted Delta or complete Proposition 9.2/9.7/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

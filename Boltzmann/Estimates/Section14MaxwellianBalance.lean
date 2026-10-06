@@ -1,6 +1,8 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # Proposition 14.3: the original Maxwellian energy adjustment (14.9)
@@ -16,6 +18,8 @@ them with the one-free-top-per-atom enumeration in a descendant tree is
 a separate combinatorial step. This energy identity is not the spatial
 decomposition, fixed-root integral bound (14.8), or Proposition 14.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

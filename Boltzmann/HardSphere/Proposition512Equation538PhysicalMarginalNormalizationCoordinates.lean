@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedNormalizationCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedNormalizationCoordinates
 
 /-!
 # Direct normalization coordinates for the physical marginal split
@@ -22,6 +24,8 @@ permutation.  Consequently the merge formula below uses its inverse.  All
 coordinate changes preserve finite-product phase volume exactly.  No density,
 flow, molecule, Penrose, or integrand covariance statement is made here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

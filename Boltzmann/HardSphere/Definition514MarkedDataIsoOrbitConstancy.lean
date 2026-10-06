@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
-import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
+public import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
 
 /-!
 # Marked isomorphisms without an order premise, and constancy of the (5.61) orbits
@@ -24,6 +26,8 @@ each Remark-5.13 orbit term of a marked representative equals the term of the
 representative itself.  The orbit is therefore constant, its sum is the
 factorial multiple of one term, and its Remark-5.13 average is that term.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

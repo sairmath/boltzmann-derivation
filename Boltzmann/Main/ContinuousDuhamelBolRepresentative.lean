@@ -1,8 +1,10 @@
-import Boltzmann.Main.TimeContinuousWeightedBolRepresentative
-import Boltzmann.Estimates.DuhamelAECongruence
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
-import Boltzmann.Estimates.CommonVelocityDuhamel
-import Boltzmann.Estimates.WeightedBolTimeKernel
+module
+
+public import Boltzmann.Main.TimeContinuousWeightedBolRepresentative
+public import Boltzmann.Estimates.DuhamelAECongruence
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
+public import Boltzmann.Estimates.CommonVelocityDuhamel
+public import Boltzmann.Estimates.WeightedBolTimeKernel
 
 /-!
 # One continuous Bol representative with genuine spatial AE Duhamel dynamics
@@ -31,6 +33,8 @@ exceptional values and ordinary norms are not identified with this
 candidate. No every-velocity Duhamel identity, outside dynamics, finite
 unweighted Bol norm, or complete (A.5) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

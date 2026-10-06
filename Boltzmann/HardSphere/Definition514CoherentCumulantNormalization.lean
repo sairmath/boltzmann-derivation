@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The Proposition-5.16 cumulant convention and its coherent refinement
@@ -22,6 +24,8 @@ cross-carrier premise.  No cumulant expansion, equation (5.40), recurrence,
 integrability statement, estimate, Proposition 5.16, or Proposition 3.25 is
 proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

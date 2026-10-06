@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionBondGraph
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionBondGraph
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # The actual atom-bearing component and the separate empty-edge carrier
@@ -18,6 +20,8 @@ no empty edge is silently deleted. In particular restriction does not turn
 fixed ends into free ends: fullness of the atom-bearing restriction is
 equivalent to fullness of its source when every atom is connected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

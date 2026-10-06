@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
-import Boltzmann.HardSphere.ExtendedAECommonMeasurableGoodDomain
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+public import Boltzmann.HardSphere.ExtendedAECommonMeasurableGoodDomain
 
 /-!
 # Constructed volume-preserving branch partitions for the guarded E-flow
@@ -22,6 +24,8 @@ Original word sources remain overlapping; only their priority restrictions
 are disjoint. The exceptional-domain loss still has to be removed from
 fixed-query raw fibers by the established null-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

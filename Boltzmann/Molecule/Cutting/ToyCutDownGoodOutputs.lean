@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownGoodness
-import Boltzmann.Molecule.Cutting.ToyCutDownShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutDownShapes
 
 /-!
 # Good actual DOWN outputs with the original exact counter
@@ -9,6 +11,8 @@ nonempty records. Original uniform goodness is applied to each legal cut
 before counting. Both the physical reader and the goodness predicate use
 the original incidence; only the DOWN control states have reversed order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAESourceGeometricFibers
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+module
+
+public import Boltzmann.HardSphere.Section5ActualAESourceGeometricFibers
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 
 /-!
 # Complete actual BODY-source weighted raw output fibers
@@ -10,6 +12,8 @@ cluster factor. The shared actual null-image and raw-fiber theorem applies
 directly, deriving one physical output conull set before every density.
 No stronger Footnote-7 event or target flow identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

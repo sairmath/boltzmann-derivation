@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Exact native full-leaf integration of measurable component products
@@ -14,6 +16,8 @@ is (1, state). No initial-link/event factorization, terminal classification,
 finite mass, integrability or sharp whole-word conclusion is assumed.
 UNCOMPILED scratch draft; ROOT is the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

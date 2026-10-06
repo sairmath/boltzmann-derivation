@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 
 /-!
 # Measurable pointwise-amplitude bounds on an actual whole Four component
@@ -15,6 +17,8 @@ This provides the raw native input needed for the complete coupled rest
 of an actual singleton terminal. The original inverse epsilon power,
 normalization, all centers and signed clock remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14BackwardPairSlots
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+module
+
+public import Boltzmann.Molecule.Section14BackwardPairSlots
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
 
 /-!
 # Section 14: actual backward-prefix angular step at either original slot
@@ -13,6 +15,8 @@ before the real previous-history kernel is evaluated. Both C/O kinds,
 every index, the complete current live tuple and full prior history remain.
 This supplies both possible orientations of the original tree free top.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

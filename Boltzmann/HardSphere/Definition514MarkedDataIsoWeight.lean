@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529DataEquation515
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529DataEquation515
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The (5.42) weight under a marked isomorphism that renames the roots
@@ -23,6 +25,8 @@ root-coordinate step replaced by the hypothesis that the two evaluation points
 correspond.  The Penrose input is the root-moving equation (5.15) of
 `ExactPenroseEquation529DataEquation515.lean` at the single pair involved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

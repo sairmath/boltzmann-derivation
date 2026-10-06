@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.Algebra.Polynomial.Roots
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Nullity of free-flight grazing states
@@ -10,6 +12,8 @@ plus a nonzero constant when the relative velocity is nonzero.  A dilation
 and Fubini argument proves that such a level set is null.  The zero-relative
 velocity case is instead contained in the initial contact sphere.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

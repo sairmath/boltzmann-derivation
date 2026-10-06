@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
 
 /-!
 # Incoming-endpoint-safe integration on actual original prefixes
@@ -15,6 +17,8 @@ the outgoing elastic update.
 These are supporting integration lemmas, not yet the complete comparison
 between the geometric chronology domain and an original-flow prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

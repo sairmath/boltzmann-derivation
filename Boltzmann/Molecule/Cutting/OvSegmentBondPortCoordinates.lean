@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
 
 /-!
 # Literal original bond-port coordinates
@@ -15,6 +17,8 @@ maximality, parent-acyclicity, atom-selection, or cut-output premise. Empty
 original bond carriers give empty original bond-port carriers. These are
 source incidence coordinates, not a standalone general-cut output molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

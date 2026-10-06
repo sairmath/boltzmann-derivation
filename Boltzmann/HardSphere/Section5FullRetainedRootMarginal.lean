@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
-import Boltzmann.HardSphere.Section5FullRegularComplementIntegral
-import Boltzmann.HardSphere.Section5FullErrorComplementIntegral
-import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
-import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
+public import Boltzmann.HardSphere.Section5FullRegularComplementIntegral
+public import Boltzmann.HardSphere.Section5FullErrorComplementIntegral
+public import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
+public import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
 
 /-!
 # Original full retained terms through the actual root marginal
@@ -12,6 +14,8 @@ marginal identity and actual complementary-T elimination then yield the
 complete native regular/error operators integrated over nonroot variables,
 at the original paper root point, with no analytic or coordinate oracle.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

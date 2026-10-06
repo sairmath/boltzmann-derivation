@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant
-import Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant
+public import Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain
 
 /-!
 # The original raw-branch terminal marginal at every printed exponent
@@ -26,6 +28,8 @@ The later outer scalar-flux, sphere, clock and endpoint integrations
 remain separate. The Haar transport reused in C1423 is the existing proved
 theorem; this file changes no existing source or proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

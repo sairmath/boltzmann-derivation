@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
 
 /-!
 # Original hundredth powers pay Proposition 13.3 Part 2
@@ -8,6 +10,8 @@ cFive=cFour^100 absorbs both the actual lower-component dual cost and
 the detached upper preprocessing cost. The hypothesis fixes only a
 sufficient dimension-dependent size of the source constant cTwo.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

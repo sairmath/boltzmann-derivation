@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseCreationTrace
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationTrace
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Reverse all-O deletion for Proposition 5.10 creation traces
@@ -16,6 +18,8 @@ C-molecule.  The Proposition-5.10 specialization supplies this fact from its
 fixed base C-molecule and hence yields an actual `AllODeletedCMolecule` whose
 terminal carrier is the base molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

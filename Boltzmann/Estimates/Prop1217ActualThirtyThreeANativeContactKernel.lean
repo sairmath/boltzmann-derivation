@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeJointKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeJointKernel
 
 /-!
 # A 33A native joint kernel supported on its exact original boundary
@@ -14,6 +16,8 @@ This selects a supported version of the native kernel; no equality to an
 independently defined physical conditional measure at singular ancestor
 boundaries or to a canonical fixed-tail law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

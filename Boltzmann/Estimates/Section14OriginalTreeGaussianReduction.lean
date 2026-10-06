@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalTreeTopEnergy
-import Boltzmann.Estimates.Section14TreeVelocityClock
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeTopEnergy
+public import Boltzmann.Estimates.Section14TreeVelocityClock
 
 /-!
 # Proposition 14.3: actual fixed-root Gaussian and whole-clock reduction
@@ -11,6 +13,8 @@ those free tops. The SAME prefactor is controlled by the original whole
 strict clock volume. The remaining phase/surface integration and spatial
 Bol-norm decomposition are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

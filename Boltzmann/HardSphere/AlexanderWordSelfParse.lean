@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderWordObservationMolecule
-import Boltzmann.HardSphere.AlexanderPrescribedWordParse
+module
+
+public import Boltzmann.HardSphere.AlexanderWordObservationMolecule
+public import Boltzmann.HardSphere.AlexanderPrescribedWordParse
 
 /-!
 # The actual finite word parses its own constructed source molecule
@@ -10,6 +12,8 @@ actual ports at their atom. These facts prove the EXISTING prescribed parse
 on the full atom carrier, without an ambient source or a parse premise.
 This allows reuse of the already proved physical prefix realization APIs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73NativeBoundaryClockOrder
+module
+
+public import Boltzmann.Molecule.Definition73NativeBoundaryClockOrder
 
 /-!
 # Native boundary-pair order for the cross-bottom source
@@ -15,6 +17,8 @@ integrals may be infinite; there is no dimension restriction, clock
 diagonal deletion, integrability, source or conditional-law premise.
 An actual source consumer derives this measurability from its full test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

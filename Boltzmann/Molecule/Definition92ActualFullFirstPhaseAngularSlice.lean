@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomAngular
 
 /-!
 # Original full-source angular slices at the first incoming phase
@@ -17,6 +19,8 @@ assumed. Nonnegative Tonelli includes infinite integrals. This supplies a
 literal first-phase slice identity, not a new gain estimate or full P9.2
 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

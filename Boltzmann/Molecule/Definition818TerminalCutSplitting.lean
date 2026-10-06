@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818RegularIntegralSplitting
-import Boltzmann.Molecule.Definition814FullTerminalNormalizedCut
-import Boltzmann.Molecule.Definition814TerminalMeasurableIntegral
+module
+
+public import Boltzmann.Molecule.Definition818RegularIntegralSplitting
+public import Boltzmann.Molecule.Definition814FullTerminalNormalizedCut
+public import Boltzmann.Molecule.Definition814TerminalMeasurableIntegral
 
 /-!
 # One actual support splitting followed by the terminal singleton cut
@@ -25,6 +27,8 @@ all-C kind and the actual terminal atom remain explicit. This is one
 splitting followed by one proved cut, not general Proposition 8.18,
 an arbitrary operation sequence, unrestricted Delta or a physical event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
-import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.Statistical.ConfigurationAppendTonelli
-import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
+public import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.Statistical.ConfigurationAppendTonelli
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 
 /-!
 # The actual positive prior placement tail reaches the same current correlation
@@ -23,6 +25,8 @@ rate is a hypothesis. All physical clocks, measures and root spectators
 are retained. The bad-current cover and corrected whole-class readback
 are separate actual predecessors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

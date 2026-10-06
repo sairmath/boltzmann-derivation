@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
-import Boltzmann.Molecule.Section14RetainedPhaseShift
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14RootBoundaryInput
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
+public import Boltzmann.Molecule.Section14RetainedPhaseShift
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14RootBoundaryInput
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # A NoTwo violation has zero retained fixed-top Section 14 mass at every root
@@ -31,6 +33,8 @@ every root phase, for every signed density, layer width and positive radius.
 No realizing trajectory, no time injectivity and no regularity premise is
 used; the original molecule, kernel, input and time domain are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

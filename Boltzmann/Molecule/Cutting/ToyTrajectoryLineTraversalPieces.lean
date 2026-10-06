@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLineTraversalPieceIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLineTraversalPieceIncidence
 
 /-!
 # Original traversal pieces for an arbitrary actual trajectory
@@ -15,6 +17,8 @@ This theorem does not specialize to a sorted trajectory or to one block of
 an appended trajectory. It does not assume an output equivalence, expected
 piece count, free-flight gap certificate, or oriented incidence conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

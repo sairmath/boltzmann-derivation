@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
-import Boltzmann.Molecule.Definition93OrientedRecoveredUpdatedBoundary
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
+public import Boltzmann.Molecule.Definition93OrientedRecoveredUpdatedBoundary
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original Q support gives the actual free-source contact support
@@ -26,6 +28,8 @@ premise is introduced. This transfers explicit original Q support to the
 constructed restricted regular source, not to a physical weak/grazing
 indicator, unrestricted Delta or an unidentified original mixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

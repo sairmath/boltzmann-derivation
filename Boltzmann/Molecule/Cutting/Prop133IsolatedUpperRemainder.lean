@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133DetachedUpperGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DetachedUpperGeometry
 
 /-!
 # The same source UD after removing an isolated upper carrier
@@ -7,6 +9,8 @@ Removing a segment-closed upper carrier changes no remaining port form or
 degree. Canonical geometry survives, the lower layer is literally unchanged,
 and the original source upper M2 family is exactly preserved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

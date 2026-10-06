@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Estimates.Prop97ClassSizeBounds
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Estimates.Prop97ClassSizeBounds
 
 /-!
 # Actual initial-gain carrier bounds for the original class parameters
@@ -11,6 +13,8 @@ author-corrected bottom support into the older Clause D. Bounded error
 membership supplies the original retained top caps. No ceiling parameters
 or logarithmic cap comparison are introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

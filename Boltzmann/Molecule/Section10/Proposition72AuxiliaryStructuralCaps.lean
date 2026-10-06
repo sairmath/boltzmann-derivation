@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # A proved auxiliary cap adapter for structural cut/reassembly only
@@ -13,6 +15,8 @@ The auxiliary epsilon is chosen only to instantiate the existing structural
 cut/reassembly API. It is NOT the source epsilon, is never substituted in a
 real-scale count or rho, and establishes no equality of the two families.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

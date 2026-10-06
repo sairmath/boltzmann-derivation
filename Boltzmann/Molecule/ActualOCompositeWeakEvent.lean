@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # The legal original one-O-atom composite weak event
@@ -17,6 +19,8 @@ external positions, and four permitted position pairs. The cross OR is
 retained inside one test, as in the existing actual O-cross provider.
 No global witness, disjointness, source law or collision premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

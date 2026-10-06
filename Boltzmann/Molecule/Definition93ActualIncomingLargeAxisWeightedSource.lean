@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingLargeAxisGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingLargeAxisGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original incoming one-fixed source on a large-axis event
@@ -28,6 +30,8 @@ factor remain literal. This is not the mixed-fixed two-atom cutting
 identity (9.26), an ambient essential-bound transfer, unrestricted Delta
 or full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.Cutting.CutSingle
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.Cutting.CutSingle
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Proposition 10.4(2): the Euclidean no-repeat kernel
@@ -28,6 +30,8 @@ Proposition 10.4(2) and footnote 11 (printed pages 96--97), and Remark 10.5
 (printed page 98).  The affine argument is specific to `R^d`; footnote 11
 warns that the torus statement requires modification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

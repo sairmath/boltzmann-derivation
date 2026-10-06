@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Molecule.ActualOperationWord
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Molecule.ActualOperationWord
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # A finite original-source primitive-port witness splitting
@@ -15,6 +17,8 @@ literal ALL-edge state carrier and performs no cuts.
 The large cells keep the witness's original ports outside the state quantifier.
 No rho threshold, exception-cardinality budget, or integral estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

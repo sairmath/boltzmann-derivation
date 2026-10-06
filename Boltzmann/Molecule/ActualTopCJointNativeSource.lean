@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCJointReadback
-import Boltzmann.Molecule.ActualTopCNativeSource
+module
+
+public import Boltzmann.Molecule.ActualNormalCJointReadback
+public import Boltzmann.Molecule.ActualTopCNativeSource
 
 /-!
 # Genuine joint free/original source through the copied top-C kernel
@@ -12,6 +14,8 @@ state, all spectators, signed clocks and true C scattering remain unchanged.
 This is the joint producer consumed by actual fixed-child refinement, not
 an assumed correspondence or a claim for arbitrary nonfull parents.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

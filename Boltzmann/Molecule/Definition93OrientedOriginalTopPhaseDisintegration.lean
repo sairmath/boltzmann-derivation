@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
 
 /-!
 # The original retained G top is its native phase volume
@@ -17,6 +19,8 @@ phase is still integrated here; this does not assert a mixed-fixed fiber
 identity, unrestricted Delta, or an ambient-AE restriction to the source.
 No atom count, bond, no-empty, source identity or alignment premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,12 +1,14 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
-import Boltzmann.Molecule.ActualKeptCFreeReadback
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualCFluxJointSource
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+public import Boltzmann.Molecule.ActualKeptCFreeReadback
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualCFluxJointSource
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # The (9.66) reordering, file 4: free readback and the observation induction
@@ -49,6 +51,8 @@ for every presentation family.
 
 Nonclaims: no kernel is reordered and no mass identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

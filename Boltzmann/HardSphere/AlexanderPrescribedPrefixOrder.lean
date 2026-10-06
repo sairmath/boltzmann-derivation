@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedWordParse
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedWordParse
 
 /-!
 # Source order of a parsed incoming atom prefix
@@ -12,6 +14,8 @@ on one source line, before constructing the prefix's edges or boundary.
 No arbitrary-history reduction certificate, parent acyclicity, layer index
 or physical collision-count bound is assumed. Empty prefixes are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

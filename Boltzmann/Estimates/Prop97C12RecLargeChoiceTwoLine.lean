@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Remark105
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Remark105
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Choice 2 on one layer: segments along a particle line (cc, P12.11)
@@ -23,6 +25,8 @@ several layers:
 
 Nonclaims: no cluster, state, degree, run, good or Four statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

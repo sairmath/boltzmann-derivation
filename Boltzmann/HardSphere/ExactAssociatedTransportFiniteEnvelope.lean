@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
-import Mathlib.Data.Set.Finite.List
-import Mathlib.Analysis.Normed.Group.InfiniteSum
-import Mathlib.Topology.Algebra.InfiniteSum.Order
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
+public import Mathlib.Data.Set.Finite.List
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+public import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # A finite physical-branch envelope for exact associated transport
@@ -29,6 +31,8 @@ are unchanged, and supported-series summability is derived. No raw-fiber
 finiteness, selected-flow integral law, paper quantitative estimate, or
 raw PAPER operator conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

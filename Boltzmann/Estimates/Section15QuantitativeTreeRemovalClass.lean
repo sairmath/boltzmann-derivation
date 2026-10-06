@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
-import Boltzmann.Molecule.ComponentRestrictionNaturality
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Section 15 tree, file 9: the removal is a class operation
@@ -19,6 +21,8 @@ naturality of canonical complete-component restrictions gives an isomorphism
 
 Nonclaims: no count and no integral statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

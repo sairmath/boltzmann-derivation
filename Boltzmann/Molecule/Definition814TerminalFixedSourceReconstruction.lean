@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
-import Boltzmann.Molecule.Definition814TerminalFixedBackwardKernel
+module
+
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+public import Boltzmann.Molecule.Definition814TerminalFixedBackwardKernel
 
 /-!
 # Full original-prefix reconstruction from the actual terminal fixed output
@@ -18,6 +20,8 @@ assumed. No positivity, fullness, fixed-end classification or mass
 normalization premise is added. Native cut-source composition remains a
 separate result; this module does not claim Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

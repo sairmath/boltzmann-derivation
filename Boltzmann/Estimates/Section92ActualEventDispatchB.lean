@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
-import Boltzmann.Estimates.Section92ActualEventSectorB
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+public import Boltzmann.Estimates.Section92ActualEventSectorB
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
 
 /-!
 # The per-leaf event cost of the extended fold, dispatched by the plan block
@@ -74,6 +76,8 @@ identification of the `{4}` piece and the link branches), and the `{44}`
 shape certificate, whose regularity after fixing is not a clause of
 Definition 9.4(3d). No terminal cost and no rate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

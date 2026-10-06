@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderBackwardWord
-import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
+module
+
+public import Boltzmann.HardSphere.AlexanderBackwardWord
+public import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
 
 /-!
 # Constructing backward words from the actual collision carrier
@@ -14,6 +16,8 @@ For every actual E-certificate the existing physical BFK proof supplies
 global finiteness and a uniform length bound. Thus the final E conclusion
 does not add a local-finiteness or exceptional-set premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
 
 /-!
 # Same-density restriction of the finite interval-classical solution
@@ -9,6 +11,8 @@ the same ambient density, initial function and physical collision values.
 No masking, outside-time assumption or sign restriction is needed. Empty
 negative intervals and the singleton zero interval are retained exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

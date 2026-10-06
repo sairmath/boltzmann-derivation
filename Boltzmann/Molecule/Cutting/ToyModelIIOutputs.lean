@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyModelIILower
-import Boltzmann.Molecule.Cutting.ToyThreeCompIteration
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIILower
+public import Boltzmann.Molecule.Cutting.ToyThreeCompIteration
 
 /-!
 # Section 11: the two actual output carriers of Model II
@@ -8,6 +10,8 @@ Lower outputs retain the realized free-piece state and atom identities;
 upper outputs retain the original 3COMPUP state and atom identities. The
 ordered sum records the lower DOWN phase before the upper 3COMPUP phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

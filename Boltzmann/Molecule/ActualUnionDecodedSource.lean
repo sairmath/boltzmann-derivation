@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.UnionScheduleCoordinates
-import Boltzmann.Molecule.ActualMaskHistoryPacking
+module
+
+public import Boltzmann.Molecule.UnionScheduleCoordinates
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
 
 /-!
 # The original union source in its actual decoded coordinates
@@ -25,6 +27,8 @@ affected classes have one root, and untouched, fixed and isolated empty
 coordinates are retained. No radial substitution, Jacobian, profile limit
 or equality with a nested cut source is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

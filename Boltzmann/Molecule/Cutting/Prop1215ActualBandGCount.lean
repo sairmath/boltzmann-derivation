@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
 
 /-!
 # The actual closed thin band's G is exactly original thin N's G
@@ -10,6 +12,8 @@ and convexity of the selected closed band. The exact component/boundary
 bijection then identifies Definition 12.14 G itself, with no native count
 assumption and no change of original regions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

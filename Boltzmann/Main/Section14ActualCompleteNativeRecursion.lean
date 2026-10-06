@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+module
+
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
 
 /-!
 # The complete actual native layer recursion
@@ -16,6 +18,8 @@ This proves measurable integrable recursion and its actual AE identity.
 It does not supply the extra-O residual's (5.85) estimate or a pointwise
 `bolNormReal` bound; those budgets require their separate source estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

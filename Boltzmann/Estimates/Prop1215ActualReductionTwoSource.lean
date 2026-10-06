@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
+module
+
+public import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
 
 /-!
 # One actual selected source constructs its own Reduction 2 cleanup
@@ -12,6 +14,8 @@ final upper bound or Reduction 2 is an upstream input to this producer.
 Original source Option 1 geometry, actual regularity/no-two-segment data,
 selector and original constant/reduction inputs remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 /-!
 # The scalar root-clock moment
@@ -19,6 +21,8 @@ No time-domain factorization, projected-volume estimate or tree identity
 is assumed or claimed by this scalar calculation.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

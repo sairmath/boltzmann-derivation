@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
-import Boltzmann.Molecule.ActualTerminalOrderedSource
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
 
 /-!
 # Recover the actual local roots without losing the complete continuation
@@ -15,6 +17,8 @@ This is the vector-source step needed before the Section 9 native contact
 operator call. No contact, flux, profile limit or factorization is assumed
 or concluded here. All local signed clocks are retained unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

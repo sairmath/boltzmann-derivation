@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
 
 /-!
 # Regular-domain realizations for Alexander's almost-everywhere theorem
@@ -17,6 +19,8 @@ trajectories, not just separately at each time.  Existence of this interface
 is proved equivalent to the existing `ModifiedDynamicsWellDefinedAE`
 statement; the equivalence does not prove that statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

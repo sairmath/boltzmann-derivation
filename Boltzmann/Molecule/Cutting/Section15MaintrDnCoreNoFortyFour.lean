@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
 
 /-!
 # Forty-four exclusion on actual MAINTRDN local outputs
@@ -10,6 +12,8 @@ use original shape transport; a greedy triple's first actual inner free
 output has one original atom, and its second actual fixed output is
 thirty-three. Both original decoders and all ordered outputs are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

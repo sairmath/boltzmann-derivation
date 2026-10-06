@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
-import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
-import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
+public import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
 
 /-!
 # Actual E-reductions supply bounded collision words with genuine open gaps
@@ -28,6 +30,8 @@ identify endpoint or grazing behavior, prove a converse E governing rule,
 construct a trajectory, or establish branch disjointness, selected-flow
 measurability, an E/O comparison, or the full Appendix A integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

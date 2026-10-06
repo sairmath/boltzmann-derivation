@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CausalReplayAETransport
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayAETransport
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Signed and nonnegative replay transport for the constructed Alexander flows
@@ -21,6 +23,8 @@ multipliers are still independent obligations. This is not full (5.15),
 P3.25 or chapter closure, and asserts no all-query output AE set or finiteness
 of arbitrary ENNReal-valued sums.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

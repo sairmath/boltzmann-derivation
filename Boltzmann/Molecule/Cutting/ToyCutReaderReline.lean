@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # Actual reader and support transport under C-cut relining
@@ -12,6 +14,8 @@ empty-edge coordinates are harmless because no mapped atomic port reads them.
 No line equivalence, integration measure equivalence, source-factor transport,
 initial-link factorization, or complete legal operation history is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

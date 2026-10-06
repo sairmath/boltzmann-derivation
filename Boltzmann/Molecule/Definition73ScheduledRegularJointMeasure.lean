@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # A joint measure for the actual regular scheduled construction
@@ -26,6 +28,8 @@ the physical-indicator recursion remain separate obligations. No time
 window, epsilon prefactor, probability normalization, positive dimension,
 or positive-radius assumption is inserted into this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

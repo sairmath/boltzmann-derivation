@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PairFactorization
-import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
+module
+
+public import Boltzmann.Estimates.PairFactorization
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
 
 /-!
 # Fixed-subset coordinate factorization toward equation (5.81)
@@ -31,6 +33,8 @@ Penrose or cumulant factor, prove Proposition 5.18, or give a zero-time rate.
 The candidate's closed `<=` convention is retained; it does not resolve the
 source's contact-branch or `z`-versus-spatial-position notation ambiguity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreePairShape
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreePairShape
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 
 /-!
 # Original partial Run from the actual SELECT-part execution
@@ -9,6 +11,8 @@ cutting. The original state retains atoms outside the selected part.
 Original piece shapes and the exact later degrees preserve every cut and
 its Four counter; no original DOWN priority reflection is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

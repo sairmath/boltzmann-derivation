@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
-import Boltzmann.Molecule.Cutting.ToyCutStateShapes
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutStateShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
 
 /-!
 # Uniform goodness on the actual outputs of a cut
@@ -10,6 +12,8 @@ atom maps. Nested refinement then reads the original state with exactly the
 same removed atoms. Goodness is inherited on the literal image of the original
 support; no independent output support or new goodness premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePiece
 
 /-!
 # Original incidence identities in a free toy piece
@@ -6,6 +8,8 @@ import Boltzmann.Molecule.Cutting.ToyFreePiece
 The projection laws identify each realized incidence with its original
 port. Local fibers are transported by these actual port maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

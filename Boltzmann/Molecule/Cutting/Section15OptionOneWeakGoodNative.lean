@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
-import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+public import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # The common-source native weak-good-three criterion
@@ -14,6 +16,8 @@ readings of the SAME source point. It is deliberately not a predicate on
 the current output's image support, which would lose the prior coordinate.
 This is a sufficient weak subcriterion, not a redefinition of all GoodThree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

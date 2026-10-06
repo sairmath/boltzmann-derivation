@@ -1,8 +1,10 @@
-import Boltzmann.Statistical.KnownSliceInitialRegularity
-import Boltzmann.Kinetic.IntervalClassicalTimeShift
-import Boltzmann.Main.TheoremOneClassicalLocalConstruction
-import Boltzmann.Main.LocalClassicalAEComparison
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Boltzmann.Statistical.KnownSliceInitialRegularity
+public import Boltzmann.Kinetic.IntervalClassicalTimeShift
+public import Boltzmann.Main.TheoremOneClassicalLocalConstruction
+public import Boltzmann.Main.LocalClassicalAEComparison
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # A uniform genuine spatial-differentiability restart for the same density
@@ -31,6 +33,8 @@ derivative, desired equality, derivative continuity, time-integrability
 or new reserve is assumed. Closed endpoints and the zero remaining
 interval are retained. Finite-grid continuation is a separate consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

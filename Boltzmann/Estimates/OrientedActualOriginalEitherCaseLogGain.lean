@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OrientedActualDistinctLayerOriginalLogGain
-import Boltzmann.Estimates.OrientedActualOriginalLogGain
+module
+
+public import Boltzmann.Estimates.OrientedActualDistinctLayerOriginalLogGain
+public import Boltzmann.Estimates.OrientedActualOriginalLogGain
 
 /-!
 # Both original hypotheses in the oriented Proposition9.3(1) gain
@@ -18,6 +20,8 @@ original-normalized estimates are retained verbatim. This still covers
 only the explicit oriented j=2 regular source, not all orientations,
 physical indicators or complete Proposition9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

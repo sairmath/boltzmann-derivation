@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Parent
+module
+
+public import Boltzmann.Molecule.Parent
 
 /-!
 # Oriented particle-line path certificates
@@ -15,6 +17,8 @@ from the bond's local ports. Exact equality with `edgesOfLine`, together with
 no repeated edges or atoms, rules out extra components, branches, and cycles;
 mere connectedness is never used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

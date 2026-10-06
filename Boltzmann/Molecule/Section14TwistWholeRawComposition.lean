@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TwistStateIntegral
+module
+
+public import Boltzmann.Molecule.Section14TwistStateIntegral
 
 /-!
 # Proposition 14.2: the whole actual raw composition retains the same measure
@@ -16,6 +18,8 @@ the original schedule is a special case. This is not yet the physical
 integral realization, a fixed-root conditional identity at every root
 value, or the cancellation over quotient molecule classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ZeroOrderReduction
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderReduction
 
 /-!
 # The original zero-order transport operator
@@ -7,6 +9,8 @@ Collapse the actual prescribed-flow preimage series using the unique
 inverse free trajectory and the proved original reduction indicator.
 This is the transport step of the physical free input in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

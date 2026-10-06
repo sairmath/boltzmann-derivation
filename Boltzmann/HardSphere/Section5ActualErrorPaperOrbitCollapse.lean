@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualErrorClassMarkedBound
-import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorClassMarkedBound
+public import Boltzmann.HardSphere.Section5ActualMarkedClassPaperBound
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
 
 /-!
 # The original error PAPER all-H average at its chosen representative
@@ -12,6 +14,8 @@ native PAPER covariance supplies the root AE equality. The original
 nonroot permutation cardinality then cancels its original factorial.
 Neither the propagated residual nor any geometric source weight is moved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

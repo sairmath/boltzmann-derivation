@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Identity-canonical paper-root full-product majorant
@@ -14,6 +16,8 @@ infer joint `L¹` control from fixed-head slices or from an already integrated
 signed marginal.  It also leaves every outer sum and every error-class and
 physical-support index unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

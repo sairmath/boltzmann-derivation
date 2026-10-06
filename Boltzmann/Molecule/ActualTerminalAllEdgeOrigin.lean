@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.Definition818ActualTerminalFixedOrigin
+module
+
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.Definition818ActualTerminalFixedOrigin
 
 /-!
 # One original coordinate for every actual terminal all-edge reader
@@ -21,6 +23,8 @@ coordinate projection. Empty edges and all actual components are retained.
 No selected compatible space, global free-route equality, contraction or
 Proposition9.9 source-compatibility conclusion is introduced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

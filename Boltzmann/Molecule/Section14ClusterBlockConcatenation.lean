@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ClusterChronology
-import Boltzmann.Molecule.Section14ClusterDownRun
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+module
+
+public import Boltzmann.Molecule.Section14ClusterChronology
+public import Boltzmann.Molecule.Section14ClusterDownRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 
 /-!
 # The actual cluster blocks concatenate through every original atom
@@ -10,6 +12,8 @@ Concatenate the supplied blocks with their exact lists, including an empty
 block when the selected root cluster has no atoms. The physical producer
 therefore gives one complete original run in the literal cluster order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OriginalNonserialCCNormalizedNativeDensity
-import Boltzmann.Molecule.OriginalNonserialCCPointwiseDensityBound
-import Boltzmann.Molecule.NativeOrderedDensityWindowBound
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCNormalizedNativeDensity
+public import Boltzmann.Molecule.OriginalNonserialCCPointwiseDensityBound
+public import Boltzmann.Molecule.NativeOrderedDensityWindowBound
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # A bounded explicit native density for the whole original nonserial source
@@ -24,6 +26,8 @@ used. The source and pointwise scales are combined before all geometry,
 tests, upper-speed radii and layer widths. No global L1 or finite mass is
 assumed; the pointwise unit bound and original physical support are explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

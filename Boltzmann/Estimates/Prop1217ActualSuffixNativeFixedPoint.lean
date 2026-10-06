@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+module
+
+public import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
 
 /-!
 # Exact actual future mass at a genuine complete suffix history
@@ -13,6 +15,8 @@ This supplies the forward half of exact intermediate-source mass, before
 comparing the correlated complement to a native fixed continuation. It
 does not normalize failed-contact fibers or infer measure laws from support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

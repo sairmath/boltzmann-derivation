@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualCurrentEquationSource
-import Boltzmann.Estimates.Prop1213ActualSelectorExistence
+module
+
+public import Boltzmann.Estimates.Prop1218ActualCurrentEquationSource
+public import Boltzmann.Estimates.Prop1213ActualSelectorExistence
 
 /-!
 # The same actual whole-equation source constructs its own selector
@@ -11,6 +13,8 @@ pure constant comparisons. No selector or terminal count oracle remains
 in this existence field. Geometry and the some/none downstream branches
 remain separate obligations; no original-M replay is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

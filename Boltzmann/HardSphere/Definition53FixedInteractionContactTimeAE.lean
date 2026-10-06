@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition53DisjointReductionEdgeVelocityAE
-import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
-import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
+module
+
+public import Boltzmann.HardSphere.Definition53DisjointReductionEdgeVelocityAE
+public import Boltzmann.HardSphere.EdgePrecollisionWitnessIndependence
+public import Boltzmann.HardSphere.Definition53EdgeContactTimeRigidity
 
 /-!
 # Almost-everywhere rigidity for every actual fixed-pair interaction context
@@ -22,6 +24,8 @@ order factors.
 Source: Definitions 5.1(3), 5.3 and 5.7, Remark 5.4 and the Euclidean
 two-contact argument in Proposition 10.4(2) of the locked paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

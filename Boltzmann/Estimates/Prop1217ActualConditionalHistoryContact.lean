@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
-import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
+public import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
 
 /-!
 # Contact support inside the actual conditional past and future kernels
@@ -16,6 +18,8 @@ boundary. All spectators, original bottom labels and signed clocks remain.
 Zero/infinite masses are retained; no future marginal is normalized, and
 no independent child source or general cut factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

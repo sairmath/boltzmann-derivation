@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15ActivationEndpoints
-import Boltzmann.Molecule.Section15TransversalClosure
+module
+
+public import Boltzmann.Molecule.Section15ActivationEndpoints
+public import Boltzmann.Molecule.Section15TransversalClosure
 
 /-!
 # Proposition 15.4 on the literal source closure
@@ -21,6 +23,8 @@ physical dynamics. Fullness, although part of the paper's ambient setting,
 is unnecessary for this stronger local graph theorem. No collision or
 cutting conclusion from another proposition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

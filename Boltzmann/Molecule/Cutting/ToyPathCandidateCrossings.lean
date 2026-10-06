@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
-import Boltzmann.HardSphere.Equation588CandidateParticleCaps
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+public import Boltzmann.HardSphere.Equation588CandidateParticleCaps
 
 /-!
 # Literal crossing carriers of the two-layer path candidate
@@ -12,6 +14,8 @@ connection to another distinct root in the same original component. The
 native layer-incidence bridge lifts that connection to the actual half-open
 slab `[1,2)`, so all bottom crossings belong to the original v-star carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

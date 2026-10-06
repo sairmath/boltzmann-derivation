@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
 
 /-!
 # Root-fixed carrier relabeling of strict equation-(5.26) fibers
@@ -27,6 +29,8 @@ Every result below is a pure carrier, quotient, or projection statement.
 In particular, no covariance of an individual equation-(5.26) retained
 operator is asserted or derived here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

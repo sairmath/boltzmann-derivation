@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LinePath
-import Boltzmann.Molecule.Classification
+module
+
+public import Boltzmann.Molecule.LinePath
+public import Boltzmann.Molecule.Classification
 
 /-!
 # Definition 8.1(2): the degree of an atom
@@ -21,6 +23,8 @@ Degree is the load-bearing notion for Definition 8.11's elementary types and
 for every algorithm of Sections 11--13, so it is isolated here with no
 dependence on layers, labels or initial links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SmallCutGeometry
-import Boltzmann.Molecule.ActualAllSelectedState
-import Boltzmann.Molecule.ActualTerminalCutClass
+module
+
+public import Boltzmann.Molecule.SmallCutGeometry
+public import Boltzmann.Molecule.ActualAllSelectedState
+public import Boltzmann.Molecule.ActualTerminalCutClass
 
 /-!
 # Whole-three geometry at the actual terminal owner of an original atom
@@ -16,6 +18,8 @@ uses noEmpty only for the existing empty-fixed incidence isomorphism and its
 descent. No terminal carrier is replaced or filtered. There is no dimension,
 epsilon, fullness, orientation, source-law or AE premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

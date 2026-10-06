@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralPositionContinuity
-import Boltzmann.Estimates.ActualBottomSectorTrace
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralPositionContinuity
+public import Boltzmann.Estimates.ActualBottomSectorTrace
 
 /-!
 # Original regular-contact positions stay in their original line tubes
@@ -17,6 +19,8 @@ This is a pointwise spatial producer, not a finite trace estimate. No atom
 clock is bounded by one layer width, no source-AE support is transferred,
 and no factorization through a first cut's free reader is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

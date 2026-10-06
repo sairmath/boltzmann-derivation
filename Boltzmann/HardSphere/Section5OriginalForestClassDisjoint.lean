@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalForestClassWeight
+module
+
+public import Boltzmann.HardSphere.Section5OriginalForestClassWeight
 
 /-!
 # No duplicate original forest in a physical created class
@@ -7,6 +9,8 @@ The proved all-O reconstruction recovers the base and selected forest.
 On one literal base, physical labels fix lines and path positions fix edges.
 Consequently two forest masks cannot count the same created class.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

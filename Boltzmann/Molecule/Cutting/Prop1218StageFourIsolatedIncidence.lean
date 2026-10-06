@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
 
 /-!
 # Literal original incidence and phase on a zero-boundary cut
@@ -9,6 +11,8 @@ no maximal original class is affected by its removal. The actual whole-cut
 edge carrier is exactly the untouched original carrier, including inherited
 ends, and its physical phase reader retains every original port phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

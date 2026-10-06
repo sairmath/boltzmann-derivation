@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosureTarget
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProof2B
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosureTarget
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProof2B
 
 /-!
 # The closure of Section 9.2
@@ -38,6 +40,8 @@ named producers outside Section 9.2.
 The covered Through producer of Proposition 6.1 and the Proposition 6.3 producer
 are not proved here; they remain the two hypotheses of Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

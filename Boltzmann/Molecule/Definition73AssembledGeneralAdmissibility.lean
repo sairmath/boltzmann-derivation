@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralPositionContinuity
-import Boltzmann.Molecule.Definition73AssembledOverlapContinuity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralPositionContinuity
+public import Boltzmann.Molecule.Definition73AssembledOverlapContinuity
 
 /-!
 # Actual global admissibility for complete regular C/O states
@@ -28,6 +30,8 @@ used for a future general reduction. No general piece/event equivalence,
 prescribed dynamics, physical indicator, singular tie-nullity or
 Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

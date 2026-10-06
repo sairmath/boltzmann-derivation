@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompTerminal
-import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompTerminal
+public import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
 
 /-!
 # Model II for every supplied empty-survivor execution
@@ -11,6 +13,8 @@ only those empty observations proves the result for the original supplied
 list. Lower DOWN still precedes upper 3COMPUP on their distinct actual
 carriers; no replacement execution or additional source premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

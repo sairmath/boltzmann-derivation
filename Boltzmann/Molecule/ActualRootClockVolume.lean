@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.RootClockMoment
-import Boltzmann.Molecule.ActualRootClockFubini
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.RootClockMoment
+public import Boltzmann.Molecule.ActualRootClockFubini
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # Exact volume of an actual descendant clock domain
@@ -24,6 +26,8 @@ clocks. It is not volume on the full clock carrier with unconstrained
 outside coordinates, nor a projected-domain estimate or a source law.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

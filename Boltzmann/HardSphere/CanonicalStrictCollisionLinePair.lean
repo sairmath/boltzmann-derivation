@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
+module
+
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 
 /-!
 # The same canonical actual event on the original line carrier
@@ -20,6 +22,8 @@ No E-specific rule, associated reduction, oracle, extra pair alignment,
 terminal exclusion, initial genericity or measurable event selection is
 assumed. This is a single-event helper, not a whole-word realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

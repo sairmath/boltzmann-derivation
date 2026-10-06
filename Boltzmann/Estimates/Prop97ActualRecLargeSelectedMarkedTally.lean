@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedUpTally
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Molecule.ActualODeletionNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedUpTally
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Molecule.ActualODeletionNoTwo
 
 /-!
 # The actual marked complete tally after recLarge thin selection
@@ -13,6 +15,8 @@ existing marked UP once, then retain the real recorded complete tally and
 its single operation branch. No seed-index cardinality is used as gain.
 The genuinely small-bottom alternative is retained for the cyclic consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

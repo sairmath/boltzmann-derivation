@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

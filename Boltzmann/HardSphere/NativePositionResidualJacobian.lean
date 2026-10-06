@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativePositionResidualDerivative
-import Boltzmann.HardSphere.NativeJacobianNearIdentity
+module
+
+public import Boltzmann.HardSphere.NativePositionResidualDerivative
+public import Boltzmann.HardSphere.NativeJacobianNearIdentity
 
 /-!
 # A determinant bound for the actual native position residual
@@ -20,6 +22,8 @@ relative-velocity conditions are retained. Real division keeps its
 existing totalization; no physical coincident-clock law, nonlinear
 injectivity, source identity or change-of-variables theorem is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

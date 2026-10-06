@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseForest
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseForest
 
 /-!
 # Capacity of the rooted and truncated Penrose exploration
@@ -16,6 +18,8 @@ the root singleton and there is no parent edge or last non-root vertex; the
   final theorem records that `ForbiddenCase2Data` is therefore empty at this
   parameter value, consistently with its explicit `2 <= Lambda` field.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

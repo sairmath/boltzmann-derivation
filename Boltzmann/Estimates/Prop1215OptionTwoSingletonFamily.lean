@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixedSingleton
-import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixedSingleton
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
 
 /-!
 # Every actual Option 2 component DOWN has only singleton pieces
@@ -11,6 +13,8 @@ Three/Four pieces with precisely one Four. All actual counted executions
 have zero Two and pair counters, and their actual Four sum is original G.
 This does not yet concatenate the component family in global chronology.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

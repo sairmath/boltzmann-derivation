@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnComplete
-import Boltzmann.Molecule.Cutting.ToyCutMainSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnComplete
+public import Boltzmann.Molecule.Cutting.ToyCutMainSource
 
 /-!
 # Exact original-source inputs for actual Model III
@@ -14,6 +16,8 @@ actual executor preserves zero links in every output and final remainder.
 The original Model III and uniform goodness hypotheses remain explicit.
 This wrapper does not prove Proposition 10.4 or the original 11.24 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

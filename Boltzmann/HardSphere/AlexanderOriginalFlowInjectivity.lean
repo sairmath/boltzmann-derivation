@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalBackwardUniqueness
-import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalBackwardUniqueness
+public import Boltzmann.HardSphere.AlexanderOriginalSemigroup
 
 /-!
 # Injectivity of the actual original forward flow
@@ -10,6 +12,8 @@ no inverse trajectory, backward existence, or invariant two-sided regular
 domain is presumed. In particular this result asserts no surjectivity on
 the forward-existence domain and no measure-preservation conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

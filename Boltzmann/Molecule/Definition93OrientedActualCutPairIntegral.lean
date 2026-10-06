@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomForwardRetainedSource
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutStateReadback
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomForwardRetainedSource
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutStateReadback
 
 /-!
 # The actual oriented cut pair in the original retained-top integral
@@ -27,6 +29,8 @@ This does not condition on F.bottom0, identify the mixed fixed-end source
 at every original fixed-bottom value, replace G by an independent law,
 or establish the whole printed (9.26), physical indicator or Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 
 /-!
 # Literal weak-event cells for one actual nonweak tally
@@ -17,6 +19,8 @@ reference tally's actual ThirtyThreeB exclusions transfer to its entire
 cell after attaching that SAME tally's literal history. No tally is
 selected here, and no source, integral or final budget is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
 
 /-!
 # The literal complementary residual slice of an actual cut
@@ -20,6 +22,8 @@ These are exact coordinate and own-source support statements. They assert
 neither scalar-one hybrid/history volume transport nor a radial Jacobian,
 profile limit, target contact law, or unrestricted Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

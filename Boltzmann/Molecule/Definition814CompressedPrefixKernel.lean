@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
-import Boltzmann.Molecule.Definition814ActualCompressedLocalKernel
+module
+
+public import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
+public import Boltzmann.Molecule.Definition814ActualCompressedLocalKernel
 
 /-!
 # Independent source recursion on literal unconsumed phase branches
@@ -16,6 +18,8 @@ Selected vector copies are the only phase coordinates removed. This file
 constructs the source and establishes its exact local fiber formula;
 the decoder pushforward comparison is proved separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

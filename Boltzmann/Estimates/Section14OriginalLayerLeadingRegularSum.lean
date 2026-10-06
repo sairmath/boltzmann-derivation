@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14FirstLayerLeadingEquivalence
-import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
-import Boltzmann.Estimates.Section14PaperLeadingRegularCutoff
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerLeadingEquivalence
+public import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
+public import Boltzmann.Estimates.Section14PaperLeadingRegularCutoff
 
 /-!
 # The original-layer leading sum after the actual clock change
@@ -12,6 +14,8 @@ this entire original sum equals the first-layer expression, hence the
 finite approximation already bounded at the actual real cutoff. The
 prescribed physical IN/retained identification remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

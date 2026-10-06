@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
-import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+public import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Native boundary coordinates for the actual serial output joints
@@ -19,6 +21,8 @@ This is an ordinary native coordinate identity after the original
 two-contact source substitution, not an every-fixed conditional law,
 an ambient restriction to a singular fiber, or a full P9.3 bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

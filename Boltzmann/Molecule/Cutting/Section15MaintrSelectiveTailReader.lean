@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryUpTree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryUpTree
 
 /-!
 # The selective MAINTRUP core ends at its genuine terminal reader
@@ -12,6 +14,8 @@ record endpoint. Transport preserves every ordered leaf and reader.
 No repaired core, output qualification or gain is assumed or constructed
 here; this is only the exact bounded continuation interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

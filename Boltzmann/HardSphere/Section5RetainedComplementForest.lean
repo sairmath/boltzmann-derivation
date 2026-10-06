@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedComplementRoots
-import Boltzmann.HardSphere.Section5ComplementBaseRestriction
-import Boltzmann.HardSphere.Section5RetainedForestRealization
+module
+
+public import Boltzmann.HardSphere.Section5RetainedComplementRoots
+public import Boltzmann.HardSphere.Section5ComplementBaseRestriction
+public import Boltzmann.HardSphere.Section5RetainedForestRealization
 
 /-!
 # Actual selection forest on the constructed complementary C-base
@@ -10,6 +12,8 @@ literal summand restriction. The supplied complementary C-molecule changes
 neither selected edge pairs nor the external roots. This constructs the
 ORIGINAL global selection-range witness needed for equation (5.25).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
 
 /-!
 # The Section 14 root convention on the original no-link isomorphism classes
@@ -9,6 +11,8 @@ after the paper's boundary convention. The no-initial-link hypothesis is
 the actual leading T-family condition; it eliminates its empty link field.
 No new representative relation or extra root pointing is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementResidualChart
-import Boltzmann.Molecule.Definition814MaskedVectorRemainder
+module
+
+public import Boltzmann.Molecule.ActualComplementResidualChart
+public import Boltzmann.Molecule.Definition814MaskedVectorRemainder
 
 /-!
 # Extract the actual unconsumed complementary O profile in the original source
@@ -21,6 +23,8 @@ profile, each original flux and SAME Q remain unchanged at the inverse chart.
 No singular source, profile limit, candidate measure, conditional kernel,
 or P8.18 conclusion is asserted. The actual ordered-elimination consumer retains the same source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

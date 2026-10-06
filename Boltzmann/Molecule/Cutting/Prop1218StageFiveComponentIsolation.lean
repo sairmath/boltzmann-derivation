@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
 
 /-!
 # Actual upper-region cuts remain in their original whole component
@@ -10,6 +12,8 @@ unchanged while only that component is cut, so whole-state degree-two
 cleanup also stays there. These facts extend to the entire region trace.
 All other components remain present in the actual whole state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

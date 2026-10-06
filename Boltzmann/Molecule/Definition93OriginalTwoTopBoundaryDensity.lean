@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Original two-top boundary density of the actual regular joint source
@@ -27,6 +29,8 @@ dimension/radius joint assembly. The original clocks and raw test are
 unchanged. No epsilon normalization is inserted, no arbitrary physical
 fiber or unrestricted Delta is identified, and RN equality is only AE.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

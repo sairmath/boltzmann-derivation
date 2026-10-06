@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCollision
-import Boltzmann.Molecule.Cutting.Section15WeakProfileRestriction
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCollision
+public import Boltzmann.Molecule.Cutting.Section15WeakProfileRestriction
 
 /-!
 # Original side and algorithm-threshold selection at the first crossing
@@ -13,6 +15,8 @@ profile to the actual entry base, with a proved common-cell inclusion.
 Only branch qualifications are selected here. This does not supply an
 executor's goodness, a source-history realization, or a subcase count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

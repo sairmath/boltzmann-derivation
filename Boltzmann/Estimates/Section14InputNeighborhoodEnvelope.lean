@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
-import Boltzmann.Estimates.BolLocalizationMultiplicity
-import Mathlib.Analysis.Normed.Group.FunctionSeries
+module
+
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
+public import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 /-! # Continuous input envelopes for the actual diameter comparison in P14.5 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

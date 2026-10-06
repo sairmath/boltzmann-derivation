@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # A norm-majorant constructor for the equation-(5.38) analytic boundary
@@ -14,6 +16,8 @@ The proof does not exchange an infinite sum with an integral.  It constructs
 the exact analytic boundary required by the existing interchange theorem;
 the interchange may only be used afterwards through that boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

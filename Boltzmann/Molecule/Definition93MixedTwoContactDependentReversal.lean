@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93TwoContactDependentJointReversal
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactDependentJointReversal
 
 /-!
 # Both actual first-contact kinds in the dependent two-contact reversal
@@ -18,6 +20,8 @@ it does not identify the original two-atom carrier/source, disintegrate
 at every fixed bottom phase, orient a general 33A molecule, replace
 singular measures by support, or prove the full mixed-fixed (9.26).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

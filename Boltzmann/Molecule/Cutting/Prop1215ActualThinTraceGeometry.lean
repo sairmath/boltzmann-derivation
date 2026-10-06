@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSourceForests
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
-import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpperBound
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSourceForests
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpperBound
 
 /-!
 # Original thin N supplies canonicality and full-upper cost of the actual trace
@@ -12,6 +14,8 @@ For its exact two inner traces, derive canonicality and bound full upper
 components by the original N upper thin-layer component count. Neither
 native canonicality nor a native full-component estimate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
-import Boltzmann.Molecule.ODeletionGlobalConfluence
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
 
 /-!
 # Canonical equation-(5.10) boundaries on the regular equation-(5.26) split image
@@ -17,6 +19,8 @@ For two regular split endpoints, proved global O-deletion confluence supplies
 the endpoint-local canonical docking witness.  This module makes no coverage
 claim for arbitrary static exact-`F` representatives.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

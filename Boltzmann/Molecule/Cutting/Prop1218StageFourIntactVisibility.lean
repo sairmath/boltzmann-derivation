@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 
 /-!
 # Intact visibility in the actual standalone fixed output
@@ -9,6 +11,8 @@ that segment before lifting them, and edge fibers are reflected only after
 intactness has been established. This gives actual outward visibility in
 both directions, including inherited ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

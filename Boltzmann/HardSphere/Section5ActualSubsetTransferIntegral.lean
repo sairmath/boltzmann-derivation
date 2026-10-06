@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTruncatedProductTransfer
-import Boltzmann.HardSphere.Section5ActualSubsetEquation56
+module
+
+public import Boltzmann.HardSphere.Section5ActualTruncatedProductTransfer
+public import Boltzmann.HardSphere.Section5ActualSubsetEquation56
 
 /-!
 # Output integrability for the original actual subset operator
@@ -9,6 +11,8 @@ chart preserves the original full volume. Pointwise conjugacy identifies
 ALL raw fibers with the actual T product, including exceptional fallbacks.
 Arbitrary joint input L1 therefore gives output L1 and its exact integral.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

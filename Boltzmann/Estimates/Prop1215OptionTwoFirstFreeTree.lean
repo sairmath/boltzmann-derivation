@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFree
-import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFree
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstConvex
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
 
 /-!
 # The free V branch after the actual Option 2 first selection
@@ -11,6 +13,8 @@ count, derive its forest and parent convexity, then construct its actual
 free output and original DOWN. It has exactly one Four and only Three/Four
 pieces, without any native geometry, final tally or count hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

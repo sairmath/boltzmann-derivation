@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredKernel
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredKernel
 
 /-!
 # The actual terminal-anchored regular source sequence
@@ -11,6 +13,8 @@ kernel and the original terminal H, without assuming any kernel for the
 original sequence. Intermediate auxiliary labels do change; their weight
 and source-index transport are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

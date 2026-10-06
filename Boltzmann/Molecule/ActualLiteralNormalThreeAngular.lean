@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularSource
-import Boltzmann.Molecule.ActualNormalThreeNormalization
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularSource
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Original literal normal-O input on the actual complement angular source
@@ -11,6 +13,8 @@ The source angular identity supplies one surface-radius factor. Actual cut
 normalization absorbs it into the genuine free-output prefactor, with no
 fixed-top/bottom restriction and no source or unit-mass premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

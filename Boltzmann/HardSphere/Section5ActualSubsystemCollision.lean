@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section4CausalSubsystemGate
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
-import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Section4CausalSubsystemGate
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+public import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # Reading an accepted physical pair in its actual truncated subsystem
@@ -12,6 +14,8 @@ subsystem guard theorem reads the ambient finite gate in that block, where
 the actual certificate produces the collision. Equality on a longer closed
 prefix supplies both outgoing germs when lifting the collision back.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

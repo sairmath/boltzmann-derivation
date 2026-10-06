@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveActualRefinement
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeTransport
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveActualRefinement
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeTransport
 
 /-!
 # Literal original atom times in the nested nonprimitive free output
@@ -9,6 +11,8 @@ composed with the existing current-state reader. The inner atom decodes
 through the same two actual selections to its original singleton. No
 independent image support or replacement trajectory is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

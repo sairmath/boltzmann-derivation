@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFeedbackClusterAlignment
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Mathlib.Logic.Equiv.Sum
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Molecule.ActualFeedbackClusterAlignment
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Mathlib.Logic.Equiv.Sum
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Exact cluster-rank addition on the original single layer
@@ -24,6 +26,8 @@ Existing exactLayerClusterRecollisionNumber_of_cEmpty already supplies
 the individual collision-free/empty-line zero contribution.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

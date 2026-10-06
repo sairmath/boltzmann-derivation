@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryEntries
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryEntries
 
 /-!
 # The actual isolated selection does not break retained intact segments
@@ -9,6 +11,8 @@ maximal ov-segment is connected by genuine original bonds, so it cannot
 meet both the isolated selection and a retained atom. This protects all
 retained ports from newly fixed ends in the actual isolated cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

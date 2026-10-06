@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
-import Boltzmann.Estimates.Prop1217ActualNearFarChargeDensity
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearFarTally
+module
+
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
+public import Boltzmann.Estimates.Prop1217ActualNearFarChargeDensity
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearFarTally
 
 /-!
 # One actual half-none tally with original isolated gain payments
@@ -11,6 +13,8 @@ whose endpoints inject into the ORIGINAL gain set. That original scalar
 is used once, together with the old physical link product. GoodCount stays
 the old literal goodCount; unary payments are never renamed good pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

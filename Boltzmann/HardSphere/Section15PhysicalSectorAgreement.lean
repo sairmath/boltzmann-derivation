@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalCapGoodAgreement
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.Section15CausalCapGoodAgreement
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Causal agreement in every original physical particle sector
@@ -21,6 +23,8 @@ E/T certificates and queries. They remove the auxiliary molecule and
 labeling parameters, but do not supply an existence or finiteness theorem,
 identify a grand-canonical error, or assert equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

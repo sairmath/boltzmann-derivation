@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Swap symmetry of Definition-5.3 edge interaction
@@ -23,6 +25,8 @@ physical label set, and the rule must read only that physical history and its
 unordered particle pair.  No Penrose carrier boundary or docking premise is
 used here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

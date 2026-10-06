@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Virtual phases of the actual one-collision maximal pieces
@@ -19,6 +21,8 @@ family measurability, prescribed dynamics, or physical-indicator claim is
 made. This is the piece-level coordinate bridge for Definitions 3.7--3.8
 and the associated virtual phases in Definition 7.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

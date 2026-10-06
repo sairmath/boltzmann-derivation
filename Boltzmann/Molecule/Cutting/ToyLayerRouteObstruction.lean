@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # A checked boundary of the current layer-route interfaces
@@ -21,6 +23,8 @@ yield the entry-route obligation in `toyPairedCrossBonds_count_of_entry_routes`.
 No extra requirement that every occurring line has an atom in every layer is
 added: that requirement is absent from Proposition 10.4(5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # Integrability without a strict-support cutoff
@@ -29,6 +31,8 @@ There is no assertion of continuity across the strict-image boundary, no
 critical-fiber nullity, no off-contact equality of printed and radial flux,
 and no unrestricted Delta or physical-indicator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

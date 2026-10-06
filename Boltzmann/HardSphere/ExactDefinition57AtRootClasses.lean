@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Boltzmann.HardSphere.PenroseClasses
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Boltzmann.HardSphere.PenroseClasses
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Arbitrary-root Definition-5.11 classes
@@ -21,6 +23,8 @@ particular, this module does not claim that a previous-layer label set carried
 by non-root lines is pointwise invariant on a coarse quotient class, and it
 constructs no dependent sequence or equation-(5.88) gluing map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

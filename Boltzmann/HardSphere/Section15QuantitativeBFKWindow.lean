@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKSubsystemWindow
-import Boltzmann.HardSphere.Section15SubsystemCollisionBound
-import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
+module
+
+public import Boltzmann.HardSphere.BFKSubsystemWindow
+public import Boltzmann.HardSphere.Section15SubsystemCollisionBound
+public import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
 
 /-!
 # Construction of the Section 15 subsystem/subinterval BFK input
@@ -34,6 +36,8 @@ retained particle count `K`. The printed Appendix A constant
 `extendedCollisionBound K = choose(K,2) * bFKCollisionBound K` follows for
 `K ≥ 2`; for `K ≤ 1` the restricted collision set is empty.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

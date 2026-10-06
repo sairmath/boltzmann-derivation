@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteEnds
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBCausal
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteEnds
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBCausal
 
 /-!
 # The copied boundary of a two-ends cut and its causality
@@ -28,6 +30,8 @@ For the actual cut of a FULL parent whose fixed output carries `TwoEndsData`
 Nonclaims: no measure, law or estimate; regularity of the free states is a
 hypothesis wherever it is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

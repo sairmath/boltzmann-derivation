@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section15ModifiedEventContactExclusion
-import Boltzmann.HardSphere.Section15CausalOutgoingExclusion
-import Boltzmann.HardSphere.Section15CausalWordRigidity
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.Molecule.Section15ModifiedEventContactExclusion
+public import Boltzmann.HardSphere.Section15CausalOutgoingExclusion
+public import Boltzmann.HardSphere.Section15CausalWordRigidity
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # One initial full-volume set gives actual causal word rigidity
@@ -27,6 +29,8 @@ AE regularity for a selected dynamics, all-admissible finiteness, a total
 flow realization, branch disjointness, or the physical error in (3.20).
 The actual regular witness is explicit for each supplied finite horizon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

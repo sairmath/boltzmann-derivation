@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
 
 /-!
 # The original nonserial opposed C/C joint source in two backward pairs
@@ -23,6 +25,8 @@ mass or L1 premise is added. This is not an every-fixed physical fiber
 law, a surface substitution, an equator coarea law or a physical Delta
 identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

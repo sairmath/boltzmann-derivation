@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Mathlib.Data.Fintype.Sort
-import Mathlib.Order.Extension.Linear
+module
+
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Mathlib.Data.Fintype.Sort
+public import Mathlib.Order.Extension.Linear
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

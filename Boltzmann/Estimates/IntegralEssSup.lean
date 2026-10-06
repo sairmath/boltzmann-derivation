@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ParameterizedEssSup
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.ParameterizedEssSup
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Integrating actual essential bounds over a parameter
@@ -20,6 +22,8 @@ actual Duhamel consumer must establish its time integrability separately.
 No ordinary supremum, spatial regularity, density bound, or desired
 translation modulus is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

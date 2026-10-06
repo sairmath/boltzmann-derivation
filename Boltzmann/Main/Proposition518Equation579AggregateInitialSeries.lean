@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
-import Boltzmann.Main.Proposition518Equation576FixedNInclusionExclusion
-import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
+public import Boltzmann.Main.Proposition518Equation576FixedNInclusionExclusion
+public import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Aggregate initial-series identity for equation (5.79)
@@ -69,6 +71,8 @@ Proposition 5.18, a zero-time rate, `B0`, nor Theorem 1.  The neutral theorem
 and its exact premise reduction are Lean-derived and are not printed
 verbatim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15: monotonicity of the actual induced multigraph rank
@@ -10,6 +12,8 @@ identities. Its elementary vertex/edge/component inequality proves the
 needed rank monotonicity, without collapsing parallel bonds or replacing
 the integer-valued Definition-3.13 recollision number.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

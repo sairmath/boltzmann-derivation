@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SubsetCRerooting
-import Boltzmann.HardSphere.Section5DiscardedCanonicalOperator
+module
+
+public import Boltzmann.HardSphere.Section5SubsetCRerooting
+public import Boltzmann.HardSphere.Section5DiscardedCanonicalOperator
 
 /-!
 # Exact original support of the actual complementary C-molecule
@@ -9,6 +11,8 @@ exactly the missing physical labels. On a fixed printed retained fiber its
 literal particle subset is constant. These statements concern the original
 actual molecules, including an empty complement.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

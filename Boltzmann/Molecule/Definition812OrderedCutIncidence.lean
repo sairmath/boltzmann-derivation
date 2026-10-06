@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812OrderedCutCarrier
-import Boltzmann.Molecule.Incidence
+module
+
+public import Boltzmann.Molecule.Definition812OrderedCutCarrier
+public import Boltzmann.Molecule.Incidence
 
 /-!
 # Incidence in the ordered bond-associated cut model
@@ -17,6 +19,8 @@ or to the top free boundary if they belong to the actual selected minimum.
 This is segment-local ordered incidence, not a standalone cut molecule or a
 global source-port equivalence. It asserts no singular-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

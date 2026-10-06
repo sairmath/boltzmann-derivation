@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFreeSelectedNeighborOrder
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualFreeSelectedNeighborOrder
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Actual free-child consumed-chain law on native STAR and clock coordinates
@@ -18,6 +20,8 @@ Full signed clocks and arbitrary real joint tests are retained by a measurable
 equivalence; no completed contact operator or separate fixed-parameter limit
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

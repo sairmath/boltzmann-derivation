@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # The actual singleton fixed-top source in native pair/seed coordinates
@@ -28,6 +30,8 @@ excludes empty top ends. No full-incidence, atom-kind, positive-dimension,
 positive-radius, normalization, source-law or alignment premise is added.
 This is a local retained-TOP identity, not a mixed-fixed cutting theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

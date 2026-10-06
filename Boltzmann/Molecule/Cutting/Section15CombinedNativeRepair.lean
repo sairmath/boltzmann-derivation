@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
 
 /-!
 # Actual nonprimitive pair repair chosen from the original finite cell
@@ -12,6 +14,8 @@ is supplied. Exact chronology, prior certificates, current-state reader
 laws and physical support time order are displayed internal integration
 requirements; this is not the final all-output counting theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

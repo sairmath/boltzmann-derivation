@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14NormalizedInputDifference
-import Boltzmann.Estimates.Section14DiameterComparisonConstant
-import Boltzmann.Molecule.Section14TreeParticleCount
+module
+
+public import Boltzmann.Estimates.Section14NormalizedInputDifference
+public import Boltzmann.Estimates.Section14DiameterComparisonConstant
+public import Boltzmann.Molecule.Section14TreeParticleCount
 
 /-! # The epsilon-half rate for the actual original tree integrals in P14.5 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionVelocityCancellation
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Estimates.CollisionVelocityCancellation
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # Whole-phase collision bounds linear in the total mass
@@ -20,6 +22,8 @@ No lattice cover or global velocity moment is required. No space-time
 integrability, propagation of spatial mass, full (A.5), or Theorem 1 is
 asserted. No exceptional position is upgraded to pointwise Gaussian control.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

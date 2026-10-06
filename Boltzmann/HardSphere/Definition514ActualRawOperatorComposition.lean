@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514OrderedRawComponentTransport
-import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
-import Boltzmann.HardSphere.Definition514CompleteComponentReplacement
-import Boltzmann.HardSphere.Definition514ArbitraryInputFlowFiberReindex
+module
+
+public import Boltzmann.HardSphere.Definition514OrderedRawComponentTransport
+public import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
+public import Boltzmann.HardSphere.Definition514CompleteComponentReplacement
+public import Boltzmann.HardSphere.Definition514ArbitraryInputFlowFiberReindex
 
 /-!
 # Actual ambient raw transport is the ordered component composition
@@ -22,6 +24,8 @@ The transport is raw: no reduction indicator or overlap sign is inserted.
 The truncated and AL-prime multipliers needed for the physical Penrose
 operator still require their own separate exact factorization bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualODeletionZeroExpansion
+module
+
+public import Boltzmann.Molecule.ActualODeletionZeroExpansion
 
 /-!
 # Exact retained-contact locus for one actual reference-clock O deletion
@@ -15,6 +17,8 @@ locus correspondence, not that measure equality: actual fixed mass and
 support for the reduced prefix must still be proved from its local kernels.
 Every original bottom, fixed end, and isolated empty edge is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # Original physical coordinates for two disjoint particle subsets
@@ -15,6 +17,8 @@ its full phase volume. No cardinality-based relabeling, discarded coordinate,
 additional measure hypothesis, dynamics comparison or almost-everywhere
 contact statement is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

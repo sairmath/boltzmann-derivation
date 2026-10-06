@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
-import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
 
 /-!
 # Option 1: the exact two-plus-A count on actual output molecules
@@ -10,6 +12,8 @@ The selected original UP run is replayed position by position. Its sigma
 identity therefore counts the actual complete output molecules, including
 the original two-type and A-subtype, without an assumed output count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

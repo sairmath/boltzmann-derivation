@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutArity
-import Boltzmann.Molecule.Definition83OriginalCutBondAncestor
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutArity
+public import Boltzmann.Molecule.Definition83OriginalCutBondAncestor
 
 /-!
 # Acyclicity from genuine original ancestor paths
@@ -10,6 +12,8 @@ Concatenation therefore transports any new parent cycle to an original one.
 No target acyclicity certificate and no false one-step bond reflection is
 used. The carrier is the exact global raw general-cut construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

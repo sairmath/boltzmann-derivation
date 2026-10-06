@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # One-sided fixed-leaf cut steps of a fixed-top source (Section 14.3, node B4)
@@ -54,6 +56,8 @@ the top steps).
 
 Not claimed here: any estimate, any signed/`L¹` statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

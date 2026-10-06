@@ -1,4 +1,6 @@
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Ordered integration of an unchanged joint nonnegative function
@@ -14,6 +16,8 @@ This applies within one component-refined leaf. It does not replace the
 dependent free/fixed composition BETWEEN cut-tree leaves by an independent
 product, nor does it assert a native singular measure or limit identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

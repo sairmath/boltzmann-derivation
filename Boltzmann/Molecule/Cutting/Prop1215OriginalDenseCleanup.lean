@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215OriginalSelectedYCleanup
-import Boltzmann.Molecule.Cutting.Prop1215ActualGoodConnectionDensity
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalSelectedYCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualGoodConnectionDensity
 
 /-!
 # Original selection generates one canonical cleanup with good UD density
@@ -9,6 +11,8 @@ its actual traces, retention, port forms and strong component alternative
 to the good-family density theorem. Every previous original-N cost and
 component bound remains attached to this same chronological run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

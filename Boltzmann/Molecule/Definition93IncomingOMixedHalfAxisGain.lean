@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
 
 /-!
 # Original incoming mixed half-axis gain for both C bond slots
@@ -30,6 +32,8 @@ is supplied. Original fixed flags and the full raw test are unchanged.
 No global reversal of D, physical conditional-fiber identity, unrestricted
 Delta or complete Proposition 9.3 estimate is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

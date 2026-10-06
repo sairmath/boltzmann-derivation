@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Exact finite Dirac targets for the printed residual coordinates
@@ -24,6 +26,8 @@ bridges only: no inverse pullback measure, Jacobian, volume substitution,
 contact-state existence, distribution product or global Delta identity is
 defined or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

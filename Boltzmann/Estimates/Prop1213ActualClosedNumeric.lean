@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualBandPLAscent
-import Boltzmann.Estimates.Prop1213ActualThinRangeCount
+module
+
+public import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+public import Boltzmann.Estimates.Prop1213ActualThinRangeCount
 
 /-!
 # Original closed-band numerical count on the same actual target
@@ -9,6 +11,8 @@ Its upper physical slice is counted by the actual thin-range estimate.
 The same genuine selector and original constants absorb these four printed
 terms into 10 C5^-1 rhoThird, without target Clause (1b) or full R.WellFormed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

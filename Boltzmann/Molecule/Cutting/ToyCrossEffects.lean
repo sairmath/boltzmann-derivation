@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyProper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyProper
 
 /-!
 # Exact lower effects of one upper cut
@@ -9,6 +11,8 @@ from the actual cross-bond fiber. Simultaneously cutting the upper and lower
 partners has exactly the same surviving lower degrees as cutting the lower
 partner alone; the original reference state is retained explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Equation588AdjacentInterface
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.Equation588AdjacentInterface
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Exact adjacent-interface naturality under supported label preservation
@@ -23,6 +25,8 @@ the incoming carrier equivalence itself. Bare Definition-3.3 equivalence
 does not supply the right incoming-label law. This is input-level naturality,
 not arbitrary source-class descent or the complete (5.88) identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

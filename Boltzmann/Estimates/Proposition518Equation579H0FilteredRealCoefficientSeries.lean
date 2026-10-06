@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum
 
 /-!
 # Canonical-H0 particle-number series for the real equation-(5.79) coefficient
@@ -48,6 +50,8 @@ algebra, but not an individual cumulant representation, full paper equation
 (5.79), estimate (5.71), printed (5.81), full printed (5.82), Proposition
 5.18, the zero-time correlation bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

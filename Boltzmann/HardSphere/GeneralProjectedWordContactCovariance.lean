@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.GeneralProjectedWordPorts
-import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordPorts
+public import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Literal atom-local contact and flux covariance of projected words
@@ -26,6 +28,8 @@ local-oracle agreement or future-flight hypothesis is introduced. The two
 weights are NOT identified off the contact surface. This is not a global
 Jacobian, product-measure transport, associated integral or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

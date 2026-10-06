@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PenroseSupportActualCreation
-import Boltzmann.HardSphere.RootedPenroseCanonicalDocking
+module
+
+public import Boltzmann.HardSphere.Section5PenroseSupportActualCreation
+public import Boltzmann.HardSphere.RootedPenroseCanonicalDocking
 
 /-!
 # The original creation trace reads the paper cluster indicator exactly
@@ -9,6 +11,8 @@ literally the canonical base component. Reindex its complete cluster
 product through the established cluster-component equivalence. This is the
 first paper factor on the actual body events, at every physical input.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

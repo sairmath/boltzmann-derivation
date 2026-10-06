@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
 
 /-!
 # Exact regular-contact and time-domain factorization over actual parts
@@ -19,6 +21,8 @@ C-only collision word with the original molecule, or assert that arbitrary
 physical events are nongrazing. These are pointwise equivalences on the
 regular locus, not singular-measure or associated-integral factorizations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

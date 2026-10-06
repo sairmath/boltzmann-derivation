@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
-import Boltzmann.Estimates.PageSixtyTwoCorrelationError
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
+public import Boltzmann.Estimates.PageSixtyTwoCorrelationError
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # The explicit final-layer estimate on page 62
@@ -28,6 +30,8 @@ definitionally equal under that lossless projection.  This constructs no
 legacy object from common or exact-root-fiber data, reconstructs no Formulae
 package from a consumer view, and performs no aggregate-to-termwise inference.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

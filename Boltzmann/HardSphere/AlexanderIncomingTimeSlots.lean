@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTraversalEdgeSlots
+module
+
+public import Boltzmann.HardSphere.AlexanderTraversalEdgeSlots
 
 /-!
 # Exhaustive incoming time slots on a literal line traversal
@@ -10,6 +12,8 @@ bond in the consecutive case. Neither cardinality matching nor an assumed
 slot-to-edge correspondence is used. Event chronology is not needed for
 this coverage lemma; the physical flight theorems retain it separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

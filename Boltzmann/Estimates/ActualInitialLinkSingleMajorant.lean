@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualInitialLinkSectorTrace
+module
+
+public import Boltzmann.Estimates.ActualInitialLinkSectorTrace
 
 /-!
 # One actual original link majorizes the retained full initial-link product
@@ -13,6 +15,8 @@ configuration as originalInitialLinkWeight. No canonical boundary equality,
 link factorization across cuts, external center or physical acceptance is
 introduced. UNCOMPILED scratch draft; ROOT is the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

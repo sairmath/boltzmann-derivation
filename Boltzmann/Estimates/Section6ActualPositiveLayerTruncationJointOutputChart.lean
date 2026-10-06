@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
 
 /-!
 # The original current/history output chart of the actual appended source
@@ -13,6 +15,8 @@ assembles the SAME appended candidate, without a birth-time shear. All maps
 preserve volume. This is a coordinate identity, not a dynamics or source-mass
 assumption; the original history and every original piece owner are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalClusterProductReduction
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalClusterProductReduction
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
 
 /-!
 # The literal total paper support produces the original mixed reduction
@@ -10,6 +12,8 @@ proved single physical-input AE set these produce a complete reduction of
 the SAME actual cluster product to the ORIGINAL mixed molecule. No certified
 full-union trajectory, flow equality or support comparison is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

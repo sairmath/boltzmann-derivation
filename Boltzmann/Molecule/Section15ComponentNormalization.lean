@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Proposition 15.4(1): normalize the actual transversal decomposition
@@ -9,6 +11,8 @@ move the remaining upper components to the lower set. The resulting
 decomposition is transversal, and each of its upper components has an
 actual parent bond into `A`. No connectivity or rank conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

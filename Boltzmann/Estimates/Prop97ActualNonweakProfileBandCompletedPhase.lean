@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 Complete the fixed complement of the same actual nonweak-profile free program.
@@ -11,6 +13,8 @@ The free phase is restaged once; a genuine original current UP/DOWN tally on
 its complement is appended at the final free-list offset.  This execution
 transport supplies the full final component list and its native history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

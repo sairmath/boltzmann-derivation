@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Literal physical possible pairs under complete-component restriction
@@ -24,6 +26,8 @@ AL-prime regimes, physical multipliers or operators. In a C-molecule the
 complete components are precisely its clusters; the general labeled helper
 retains complete components and does not claim that for arbitrary O-molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

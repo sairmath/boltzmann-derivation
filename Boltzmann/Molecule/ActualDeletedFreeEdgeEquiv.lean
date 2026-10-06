@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedSelectedPortFiber
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Molecule.ActualDeletedSelectedPortFiber
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Actual free-output edge carrier after deleting an unselected O site
@@ -16,6 +18,8 @@ empty summand, onto target free-output edges. Port incidence and both empty
 readers are literal. No edge-form, owner, anchor, link or measure equivalence
 is inferred from port fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

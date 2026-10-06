@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CoveredMarkedReassembly
-import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverageInvariance
+module
+
+public import Boltzmann.HardSphere.Definition514CoveredMarkedReassembly
+public import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverageInvariance
 
 /-!
 # The equation-(5.61) outer correspondence on link-covered classes
@@ -37,6 +39,8 @@ class weight, orbit average, integrability or Penrose compatibility is
 asserted, and the layer-one coverage condition is not derived from
 Proposition 5.18 here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

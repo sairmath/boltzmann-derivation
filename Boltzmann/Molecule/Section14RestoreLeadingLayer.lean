@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FirstLayerLeadingClasses
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerLeadingClasses
 
 /-!
 # Restoring the original layer of an actual leading representative
@@ -9,6 +11,8 @@ remain literal. Full well-formedness and actual leading T membership are
 proved, and normalization returns the original first-layer class. This
 supplies surjectivity of the class reindexing needed in (14.2)-(14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

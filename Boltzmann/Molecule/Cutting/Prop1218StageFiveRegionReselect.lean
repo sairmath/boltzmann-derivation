@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSurvivorMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSurvivorMarks
 
 /-!
 # Reselect a two-mark region in the fixed original upper hull
@@ -10,6 +12,8 @@ monotonicity. Terminal no-C-top geometry therefore supplies a current
 three-degree atom. Once single-three components have been removed, at least
 two marks remain in each surviving selected component, enabling selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

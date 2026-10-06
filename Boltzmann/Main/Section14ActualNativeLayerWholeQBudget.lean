@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualFullSourceNativeBudget
-import Boltzmann.Main.Section14ActualCompleteNativeRecursion
-import Boltzmann.Main.BlueprintActualTerminalContext
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceNativeBudget
+public import Boltzmann.Main.Section14ActualCompleteNativeRecursion
+public import Boltzmann.Main.BlueprintActualTerminalContext
 
 /-!
 # The whole-Q budget on the actual physical layer grid
@@ -16,6 +18,8 @@ equality with the unrounded real scale is claimed. Both original whole-Q
 sums are retained, including the leading residual coefficient and the complete
 subleading weights. Their numerical rates and the Bol induction are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

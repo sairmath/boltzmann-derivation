@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
 
 /-!
 # Original good and owner counts of the same supplied history
@@ -8,6 +10,8 @@ Read the native count and the original owner family from the same Word witness.
 The accepted same-history good reader transports only its native good positions.
 Choice 2 credit and classification of the optional complement remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

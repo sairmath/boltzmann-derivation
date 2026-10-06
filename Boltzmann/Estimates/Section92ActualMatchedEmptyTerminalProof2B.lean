@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProofB
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
-import Boltzmann.Estimates.Section92ActualEmptyEndFactorB
+module
+
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProofB
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
+public import Boltzmann.Estimates.Section92ActualEmptyEndFactorB
 
 /-!
 # The terminal integration of the matched empty ends at witness choices: proof
@@ -61,6 +63,8 @@ The suprema of the per-end factors are bounded through the inventory
 Nothing beyond `MatchedEmptyTerminalWTargetB` is claimed; in particular
 `MatchedEmptyTerminalB` (for every weight `H ≤ 1`) is not proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

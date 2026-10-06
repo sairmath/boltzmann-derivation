@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123
-import Boltzmann.Molecule.Cutting.CutOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123
+public import Boltzmann.Molecule.Cutting.CutOrder
 
 /-!
 # Which step created a fixed end
@@ -17,6 +19,8 @@ monotone along an execution, so a port that is not fixed at the start and is
 fixed at the end becomes fixed at exactly one step, and the atom cut there lies
 on the port's maximal ov-segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

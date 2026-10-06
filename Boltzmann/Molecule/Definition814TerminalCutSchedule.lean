@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputScheduleAlignment
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Mathlib.Order.Hom.Set
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputScheduleAlignment
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Mathlib.Order.Hom.Set
 
 /-!
 # Original-rank schedules on the actual terminal singleton cut
@@ -24,6 +26,8 @@ cut comparison. Original/cut line and fixed-top boundary classification,
 backward-kernel restriction, native volume and measure equality remain
 separate. No port, physical time, phase or source measure is changed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

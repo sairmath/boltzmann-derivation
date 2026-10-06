@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
-import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
-import Boltzmann.HardSphere.AlexanderPrescribedHistoryGate
+module
+
+public import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
+public import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
+public import Boltzmann.HardSphere.AlexanderPrescribedHistoryGate
 
 /-!
 # An incoming history as an EARLIER closed physical event window
@@ -17,6 +19,8 @@ supply finiteness by their proved rules, without an exceptional-set premise.
 The event equivalence fixes times and all oriented witnesses; it is not a
 claim that the two observation histories or their phase endpoints are equal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

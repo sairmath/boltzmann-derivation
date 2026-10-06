@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperSingleNormalize
-import Boltzmann.Molecule.Cutting.Prop1218UpperPairNormalize
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperSingleNormalize
+public import Boltzmann.Molecule.Cutting.Prop1218UpperPairNormalize
 
 /-!
 # One original MAINUD upper choice followed by lower repair
@@ -10,6 +12,8 @@ branch is followed by the constructed priority-respecting finite repair.
 The chronological trace retains the selected atom and the literal prefix;
 all costs and endpoints refer to that same original Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

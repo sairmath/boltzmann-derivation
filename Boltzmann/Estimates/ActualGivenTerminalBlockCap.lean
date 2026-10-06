@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualRefinedComponentBound
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
+module
+
+public import Boltzmann.Estimates.ActualRefinedComponentBound
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
 
 /-!
 # Component cap for the GIVEN completed actual layer block
@@ -17,6 +19,8 @@ The original cluster cap and forest remain explicit inputs; their
 transport from the initial molecule through earlier blocks is separate.
 No global thin-index or whole Proposition12.9 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

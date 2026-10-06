@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Regular associated integrals for the user-approved plus equation (7.8)
@@ -13,6 +15,8 @@ pointwise absolute values and initial-link factor remain unchanged.
 This is the active plus consumer; historical literal-minus results remain
 separate. Full physical support and unrestricted Delta are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

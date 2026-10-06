@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedDynamicsCertificate
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedDynamicsCertificate
 
 /-!
 # Generic projected certificates on the actual Definition-5.14 components
@@ -19,6 +21,8 @@ certificate does not identify an independently prescribed local dynamics.
 No deletion/restriction compatibility, oracle naturality, flow conjugacy, or
 Penrose-operator factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

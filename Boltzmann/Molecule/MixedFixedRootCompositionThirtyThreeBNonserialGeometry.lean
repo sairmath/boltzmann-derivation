@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
-import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
+public import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
 
 /-!
 # The nonserial `{33B}` leaf: geometry, threshold and separated set
@@ -35,6 +37,8 @@ No kernel, density, source law, fiber law or estimate is stated here. In
 particular the existing identity is NOT asserted for tests charging the
 complement of `Separated`, nor for `epsilon` above `nonserialThreshold d`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

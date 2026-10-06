@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Actual UP goodness from one original support
@@ -14,6 +16,8 @@ remainder retains the original atom layers and the literal composed reader.
 The result is pointwise Definition 9.4 equivalence on the same original
 support, with no assumption about goodness of later outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

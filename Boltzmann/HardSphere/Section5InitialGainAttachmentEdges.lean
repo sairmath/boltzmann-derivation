@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5InitialGainAttachmentBody
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainAttachmentBody
 
 /-!
 # The canonical owned-edge readers after first-layer attachment
@@ -9,6 +11,8 @@ though its molecule now has a different internal initial-link carrier.
 This is the actual canonical joined-pair reader used by the first PAPER
 factor; no invariance of an arbitrary cluster presentation is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderScatteringQuotientInvariant
-import Boltzmann.HardSphere.AlexanderScatteringQuotientMeasure
-import Boltzmann.HardSphere.AlexanderQuotientBorelFlow
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientInvariant
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientMeasure
+public import Boltzmann.HardSphere.AlexanderQuotientBorelFlow
 
 /-!
 # The physical measure-preserving group on the same open scattering domain
@@ -14,6 +16,8 @@ canonical uncompleted quotient volume by the subtype inclusion.
 These are quotient results. No nonsimultaneity of all points or closed
 exceptional set in the incoming raw phase space is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

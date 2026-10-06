@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
 
 /-!
 # Constructive ambient-permutation decomposition for equation (5.61)
@@ -29,6 +31,8 @@ reference block through its actual line labeling and the explicit label
 equivalence stored in the realization.  These charts make the inverse map
 from allocation-and-component permutations completely explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition715LocalContactIdentity
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
+public import Boltzmann.HardSphere.ModifiedDynamics
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

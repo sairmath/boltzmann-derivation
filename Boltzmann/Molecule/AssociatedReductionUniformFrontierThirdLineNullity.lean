@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
-import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+public import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # One physical initial AE set for all actual reduction frontiers
@@ -27,6 +29,8 @@ conditional statement about every actual finite reduction, not existence
 of such a reduction for every selected flow, uniform bounds on collisions,
 full E-trajectory regularity, an Alexander theorem, or separation persistence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

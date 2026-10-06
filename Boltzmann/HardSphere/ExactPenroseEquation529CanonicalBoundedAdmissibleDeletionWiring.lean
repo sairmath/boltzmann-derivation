@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionAdmissibleNormalization
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedProvedCriterionWiring
+module
+
+public import Boltzmann.Molecule.ODeletionAdmissibleNormalization
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedProvedCriterionWiring
 
 /-!
 # Conditional canonical bounded wiring from local O-deletion admissibility
@@ -19,6 +21,8 @@ equivalent to existence of a complete O-deletion chain by
 
 All dynamics, transport, and factor-family inputs remain explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

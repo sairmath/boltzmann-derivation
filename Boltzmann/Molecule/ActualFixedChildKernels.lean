@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNewChildFamilyCut
-import Boltzmann.Molecule.ActualFixedChildUntouchedSplit
-import Boltzmann.Molecule.ActualFixedChildOldCopySplit
+module
+
+public import Boltzmann.Molecule.ActualNewChildFamilyCut
+public import Boltzmann.Molecule.ActualFixedChildUntouchedSplit
+public import Boltzmann.Molecule.ActualFixedChildOldCopySplit
 
 /-!
 # Independent kernels for a cut in the actual fixed child
@@ -12,6 +14,8 @@ No root is resampled and no infinite factor is discarded. This supplies the
 fixed-side source seam for the already proved joint profile limit; the
 actual STAR readers and signed joint application are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.HardSphere.Remark513Definition511Average
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.HardSphere.Remark513Definition511Average
 
 /-!
 # Fixed-count Definition-5.11 fibers from normalized representatives
@@ -14,6 +16,8 @@ normalized representative carrier.  It does not select a canonical
 representative from a quotient, and it does not claim that an unbounded
 family of individually finite carriers is finite.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

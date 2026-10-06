@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section5ActualLayerReplayAE
-import Boltzmann.Molecule.Section5ActualLifespanShears
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerReplayAE
+public import Boltzmann.Molecule.Section5ActualLifespanShears
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 
 /-!
 # The actual ordered layer-flow composition with the literal outer shears
@@ -19,6 +21,8 @@ not inferred from the weaker atom-only lifespan law. This module retains
 the C-only actual source boundary and does not identify mixed sources,
 sharp-D operator sums or the unresolved Footnote-6 geometric oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationCutSequence
-import Boltzmann.Molecule.ActualDeletionContactReconstruction
+module
+
+public import Boltzmann.Molecule.ActualOperationCutSequence
+public import Boltzmann.Molecule.ActualDeletionContactReconstruction
 
 /-!
 # Proposition 8.18 with the same original observable and branch restriction
@@ -19,6 +21,8 @@ existing regular-source and joint-distribution interpretation.  It does
 not identify a physical grazing-null set, assert a classical fixed-fiber
 operator law, or replace the original Q by the target's own literal input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

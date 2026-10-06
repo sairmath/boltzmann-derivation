@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.OperationSequence
-import Boltzmann.Molecule.Cutting.Splitting
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.MeasureTheory.MeasurableSpace.Basic
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-import Mathlib.MeasureTheory.MeasurableSpace.Instances
+module
+
+public import Boltzmann.Molecule.Cutting.OperationSequence
+public import Boltzmann.Molecule.Cutting.Splitting
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.MeasureTheory.MeasurableSpace.Basic
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+public import Mathlib.MeasureTheory.MeasurableSpace.Instances
 
 /-!
 # branches of an operation tree as a splitting of the variable space
@@ -17,6 +19,8 @@ splitting of `t` is well formed the cells of the branches partition `V`, so the
 leaves of `t` form a `Splitting V` in the sense of Definition 8.9, with a
 measurable classifying map whenever the sub-case supports are measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

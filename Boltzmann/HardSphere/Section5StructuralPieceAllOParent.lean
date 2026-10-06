@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.Molecule.AllODeletionLayerParent
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.Molecule.AllODeletionLayerParent
 
 /-!
 # Actual C-parent correspondence after deleting O-atoms from a structural splice
@@ -13,6 +15,8 @@ private carrier argument below is reused from the structural error splice.
 The complete deletion sequences convert those actual paths to C-parent bonds.
 Consumed fixed ends and exceptional terminals remain allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualRootClockDomain
-import Boltzmann.Molecule.ActualRootClockVolume
+module
+
+public import Boltzmann.Molecule.ActualRootClockDomain
+public import Boltzmann.Molecule.ActualRootClockVolume
 
 /-!
 # Original rooted one-layer clock volume
@@ -19,6 +21,8 @@ coordinates, binary-child hypothesis, new layer assignment, projected
 domain or general forest reduction is introduced.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

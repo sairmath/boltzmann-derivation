@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutFrozenSpectators
-import Boltzmann.Estimates.Section14NextCutInitialPins
+module
+
+public import Boltzmann.Estimates.Section14NextCutFrozenSpectators
+public import Boltzmann.Estimates.Section14NextCutInitialPins
 
 /-!
 # Pointwise standard BOTTOM pins at the actual next native input
@@ -10,6 +12,8 @@ same actual free anchor. The exhaustive actual classification proves ALL
 next standard BOTTOM pins for EACH native free step, before a source law.
 This initializes the physical14.28/P6.1/Theorem1 OWN native remainder chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

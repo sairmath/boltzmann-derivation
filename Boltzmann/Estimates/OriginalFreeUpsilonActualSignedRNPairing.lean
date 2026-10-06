@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalFreeUpsilonActualLogMarginalGain
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OriginalFreeUpsilonActualLogMarginalGain
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # The actual signed native boundary pairing at every printed exponent
@@ -20,6 +22,8 @@ signed source, without a global source/Q integrability assumption.
 The conclusion is an essential bound and exact weak native pairing,
 not an every-fixed physical trace, unrestricted Delta or full P9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

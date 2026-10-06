@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Explicit total extensions of exact temporal carrier naming
@@ -13,6 +15,8 @@ Every edge of an actual traversal whose atoms lie in the layer meets
 that layer by a real recorded port. This discharges the edge-domain
 obligation before the total maps are used for a target traversal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

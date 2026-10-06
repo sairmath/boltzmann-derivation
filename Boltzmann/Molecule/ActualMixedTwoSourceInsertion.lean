@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
-import Boltzmann.Molecule.ActualMixedTwoStateRecovery
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
+public import Boltzmann.Molecule.ActualMixedTwoStateRecovery
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 Actual co-singleton mixed-two native insertion. The original full source
@@ -13,6 +15,8 @@ The structural one-atom/carrier data below are produced from this actual
 fixed output by exists_actual_mixed_two_family. This endpoint is an
 elementary mixed-two O deletion cut, not arbitrary Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentIsolation
 
 /-!
 # Exhaust a marked whole upper component by actual source UP phases
@@ -9,6 +11,8 @@ the proved region continuation exhausts the component. Component confinement
 identifies the exact endpoint as its complement in the original whole state.
 Every recorded shape and count belongs to the same original Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

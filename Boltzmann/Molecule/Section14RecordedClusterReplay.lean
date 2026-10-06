@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 
 /-!
 # Replay the supplied recorded cluster tally on the original current state
@@ -8,6 +10,8 @@ published free-tally and fixed-run replay maps to that supplied tally,
 retaining its exact chronology. No second DOWN execution or equality to
 an older auxiliary tally is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

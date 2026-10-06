@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyModels
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModels
 
 /-!
 # Structural phase splitting of actual 3COMPUP traces
@@ -10,6 +12,8 @@ and its one-mark sweeps is the actual `finishCleanup`. Later sweeps may
 have their own finish steps. No elementarity, gain, or potential statement
 is assumed in these structural decompositions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

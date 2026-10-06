@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualCompletedUniformExceptionRuns
-import Boltzmann.Estimates.Prop1217ActualSameBranchSparseBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualCompletedUniformExceptionRuns
+public import Boltzmann.Estimates.Prop1217ActualSameBranchSparseBudget
 
 /-!
 # Sparse charges and completed uniform Runs on one actual final branch
@@ -15,6 +17,8 @@ The large initial good count and small raw union both reach this final
 corrected-good count, and its own ordinary good count plus the SAME gain
 ends, through the already proved same-branch consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

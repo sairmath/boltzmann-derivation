@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfLower
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfLower
 
 /-!
 # Carry the corrected density through rhoPrime, rhoSecond and rhoThird
@@ -9,6 +11,8 @@ two, in addition to the newly approved factor two in (12.23). Thus the
 full scale is 4 C7^b C6^g C5^n. Transport back to the SAME pre-O source
 uses its full original rho, including H0, and an explicit C8 comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # Numerical consumers for the actual primitive exception split
@@ -9,6 +11,8 @@ The small-exception comparison uses the original hundredth powers C11 and
 C12. These are scalar consumers, not producers of a global Run, an
 exception bound or a physical estimate for the whole original test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

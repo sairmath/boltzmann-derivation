@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
 
 /-!
 # The boundary-certified middle multiplier for equation (5.28)
@@ -17,6 +19,8 @@ multiplier.  The full-reduction order schedule implies the paper's literal
 `1_prec` predicate, but its converse or redundancy on the other-factor
 support remains open and is not hidden by these algebraic theorems.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

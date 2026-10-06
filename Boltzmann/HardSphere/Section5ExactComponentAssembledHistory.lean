@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExactComponentClockInjectivity
-import Boltzmann.HardSphere.Section5TopologicalComponentHistory
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+module
+
+public import Boltzmann.HardSphere.Section5ExactComponentClockInjectivity
+public import Boltzmann.HardSphere.Section5TopologicalComponentHistory
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
 
 /-!
 # Original ambient associated history constructed from actual components
@@ -12,6 +14,8 @@ history reader and actual reduction recovery identify every component
 coordinate on the original CLOSED interval. This is a genuine assembled
 ambient history, not yet its identification with the selected full flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

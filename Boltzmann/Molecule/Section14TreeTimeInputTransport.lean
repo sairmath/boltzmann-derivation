@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14CanonicalInputTransport
+module
+
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
 
 /-! # Proposition 14.4: the whole original time-truncated input respects original isomorphisms -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

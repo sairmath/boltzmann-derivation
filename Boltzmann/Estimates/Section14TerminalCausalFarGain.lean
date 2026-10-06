@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
-import Boltzmann.Molecule.Section14CausalFarEnvelope
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
+public import Boltzmann.Molecule.Section14CausalFarEnvelope
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # The actual 33A native gain of its causal far envelope
@@ -11,6 +13,8 @@ and later-terminal substitutions leave it unchanged. The source precedes
 all envelope parameters. The paper upsilon, original smallness threshold
 and every-boundary source/readback law remain. Consumer: (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
 
 /-!
 # Actual provenance for the broad equation-(5.38) reindexing boundary
@@ -15,6 +17,8 @@ covariance, and ambient product-norm summability remain explicit inputs.  In
 particular, no realized-support regular boundary is silently upgraded to the
 broad placement/complement carrier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

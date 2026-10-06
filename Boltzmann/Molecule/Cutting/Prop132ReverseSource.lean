@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ReverseCanonical
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReverseCanonical
 
 /-!
 # Original source component and connection identities for 2CONNDN
@@ -8,6 +10,8 @@ component, and the general C/O degree theorem preserves its fullness.
 Actual crossing bonds and the original source upper-two-connection set
 are transported without replacing their identities or numerical counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

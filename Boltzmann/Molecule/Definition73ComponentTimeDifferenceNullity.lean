@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ComponentClockCoordinates
-import Boltzmann.Molecule.Definition73FixedEventTimeNullity
+module
+
+public import Boltzmann.Molecule.Definition73ComponentClockCoordinates
+public import Boltzmann.Molecule.Definition73FixedEventTimeNullity
 
 /-!
 # Fixed time differences between distinct complete components
@@ -25,6 +27,8 @@ Same-component ties, grazing, physical realization, initial-link weights
 and layer-domain invariance are not claimed. All real diameters, dimensions
 and actual bottom ends, including empty ends, remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

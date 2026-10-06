@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.IntervalUnitMassConsequences
+module
+
+public import Boltzmann.Estimates.IntervalUnitMassConsequences
 
 /-!
 # Actual solution versus free transport in whole-phase L1
@@ -23,6 +25,8 @@ This is an O(t) estimate for the existing finite interval-classical solution
 interface. It is not an epsilon-small estimate for the molecule remainder,
 a proof of (A.5), or a closure of Theorem 1 or Proposition 6.1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

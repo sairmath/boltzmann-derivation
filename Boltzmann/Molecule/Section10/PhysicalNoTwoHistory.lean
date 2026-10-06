@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
 
 /-!
 # Original regular histories exclude repeated segment intersections
@@ -12,6 +14,8 @@ reduction. The time-domain and injectivity hypotheses are exactly those of
 that construction, not new physical assumptions. No nonzero-measure or
 existence claim is inferred from an almost-everywhere statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

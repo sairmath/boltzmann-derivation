@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Mathlib.Topology.DiscreteSubset
+module
+
+public import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Mathlib.Topology.DiscreteSubset
 
 /-!
 # Genuine closed right extensions after an actual profile collision
@@ -21,6 +23,8 @@ reflection fragment must be extended past its last counted event.
 It does not supply an incoming left germ at a profile's first time,
 discard that first reflection, or assert any BFK bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

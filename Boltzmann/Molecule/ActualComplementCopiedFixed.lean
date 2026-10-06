@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
 
 /-!
 # Actual complement copied parameters after original-clock restoration
@@ -11,6 +13,8 @@ tuple for every extra phase and every restored time simultaneously.
 This is the fixed-boundary input for the normal-three native child pairing;
 no native kernel, remaining-word identity, or mass normalization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

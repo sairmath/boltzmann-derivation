@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14EmptyClusterSegments
+module
+
+public import Boltzmann.Molecule.Section14EmptyClusterSegments
 
 /-!
 # Earlier cluster segments have an actual removed atom
@@ -7,6 +9,8 @@ Before a later Choice 2 piece is cut, every segment of an earlier cluster
 contains a removed C-atom or its removed joining O-atom, unless it is the
 original root segment. C-empty clusters are included literally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

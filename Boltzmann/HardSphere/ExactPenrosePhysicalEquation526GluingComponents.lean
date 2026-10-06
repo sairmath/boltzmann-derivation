@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Gluing
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Gluing
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Component recovery for the equation-(5.26) gluing candidate
@@ -19,6 +21,8 @@ The existence of such a trace is not proved here.  Later recovery statements
 therefore retain the exact equation-(5.25) creation predicate as an explicit
 premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

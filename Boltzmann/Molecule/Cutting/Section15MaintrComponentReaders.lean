@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
 
 /-!
 # Index-preserving source readers on actual componentwise SELECT2 sweeps
@@ -10,6 +12,8 @@ its ordered output readers and full atomless remainder, and the next
 component receives the actual saved fixed-branch reader. Equal molecule
 values at different list positions are not identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

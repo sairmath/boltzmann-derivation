@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14PrescribedRootEquation
+module
+
+public import Boltzmann.Estimates.Section14PrescribedRootEquation
 
 /-! # Proposition 14.4: the prescribed solution's actual joint root integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

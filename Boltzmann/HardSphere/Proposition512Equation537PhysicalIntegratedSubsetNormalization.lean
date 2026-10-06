@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetTerms
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetTerms
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
 
 /-!
 # Conditional physical subset normalization in equation (5.37)
@@ -26,6 +28,8 @@ placement-orbit multiplicity is introduced or canceled.  This file contains
 no Penrose factorization, epsilon scaling, equation-(5.32) majorant, or orbit
 average.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

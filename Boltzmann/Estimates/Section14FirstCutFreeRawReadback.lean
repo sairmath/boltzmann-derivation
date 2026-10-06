@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeRawCutChart
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeRawCutChart
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Actual first-cut free raw output on the original contact diagonal
@@ -10,6 +12,8 @@ agrees with the actual selected-step chart, including empty spectators
 and the signed clock. This forward cut reader is needed to retain the
 original physical Q in 14.28/P6.1/Theorem1; it assumes no source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

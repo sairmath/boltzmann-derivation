@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTailNormalizationIntegral
-import Boltzmann.HardSphere.Section5FullErrorComplementNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ActualTailNormalizationIntegral
+public import Boltzmann.HardSphere.Section5FullErrorComplementNormalization
 
 /-!
 # Actual full regular and error tail-integral normalization
@@ -9,6 +11,8 @@ including their actual complementary dynamics. The root conull set precedes
 all signed densities. For a symmetric density the input pullback disappears;
 no equality at an unchanged ambient output is presumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

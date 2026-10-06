@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingCandidate
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCandidate
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
 
 /-!
 # Finite genuine boundary updates on an actual label matching
@@ -17,6 +19,8 @@ actual roots. Neither a quotient equality nor a realization certificate
 is supplied as a premise. No incoming sign is imposed: the same genuine
 reflection and quotient step apply on either nongrazing side.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

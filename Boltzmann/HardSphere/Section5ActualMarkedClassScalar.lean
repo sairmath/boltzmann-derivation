@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section5ActualOrderedRootNormalization
-import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
-import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
-import Boltzmann.HardSphere.Section5MarkedActualRootIntegralOrdered
-import Boltzmann.HardSphere.Section5MarkedActualInputProduct
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+module
+
+public import Boltzmann.HardSphere.Section5ActualOrderedRootNormalization
+public import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
+public import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
+public import Boltzmann.HardSphere.Section5MarkedActualRootIntegralOrdered
+public import Boltzmann.HardSphere.Section5MarkedActualInputProduct
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 
 /-!
 # Actual split presentation of a retained marked scalar
@@ -21,6 +23,8 @@ retained component to this presentation on the ORIGINAL component's root
 measure. This is the presentation/readback step for the nonconstant class
 scalar; no orbit has been collapsed and no class descent is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

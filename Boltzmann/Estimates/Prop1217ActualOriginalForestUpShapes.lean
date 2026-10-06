@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFixedForestUpReplay
-import Boltzmann.Estimates.Prop1217ActualRetainedBottomSegment
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedForestUpReplay
+public import Boltzmann.Estimates.Prop1217ActualRetainedBottomSegment
 
 /-!
 # Source-derived first bottom-segment shapes on the original complete tally
@@ -9,6 +11,8 @@ literally. The retained original bottom segment supplies its native end
 and exact atom carrier. Its degree-three lower bound excludes original
 Two pieces through the proved degree reader, on this same decoded tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

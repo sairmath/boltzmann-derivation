@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalMixedNativeCut
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Estimates.Section14OriginalMixedNativeCut
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # The literal original test through two actual fixed-child cuts
@@ -11,6 +13,8 @@ Both complete recoveries retain the same original test and signed clocks.
 Consumer: the physical source entry after Point4/1205 in14.28/P6.1.
 These are correlated raw laws; no terminal native identification is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Section14OriginalFixedChildCutWord

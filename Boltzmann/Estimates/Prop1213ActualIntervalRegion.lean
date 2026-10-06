@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualThinConvexity
+module
+
+public import Boltzmann.Estimates.Prop1213ActualThinConvexity
 
 /-!
 # Canonical actual ascent intervals
@@ -9,6 +11,8 @@ Every region law, including Remark 10.5, follows from actual parent-thin
 order and the empty deletion field. This will identify the trimmed band
 intervals consumed by the original component-count inequalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

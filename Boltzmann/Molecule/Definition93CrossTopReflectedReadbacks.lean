@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
-import Boltzmann.Molecule.Definition93TwoContactJointReversal
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
+public import Boltzmann.Molecule.Definition93TwoContactJointReversal
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
 
 /-!
 # Literal original fixed phases and signed clocks after two-contact reversal
@@ -22,6 +24,8 @@ by C1402, not contact/support or source-law assumptions. Proposed phase
 pairs and signed clocks are arbitrary, including dimension zero. No
 radius, collision kind, kernel-AE, physical fiber or gain claim is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

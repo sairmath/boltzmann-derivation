@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CompletedCandidateClosedPieceEquiv
-import Boltzmann.Molecule.TrajectoryPieceClosedHistoryGerms
-import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
+module
+
+public import Boltzmann.Molecule.CompletedCandidateClosedPieceEquiv
+public import Boltzmann.Molecule.TrajectoryPieceClosedHistoryGerms
+public import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
 
 /-!
 # Complete actual collision carrier and both-side candidate incidence
@@ -16,6 +18,8 @@ actual participation; exact closed-history carriers supply the side germs.
 No atom identity in an ambient embedding, original-source layer equality,
 candidate extension/restriction, or selected-support law is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

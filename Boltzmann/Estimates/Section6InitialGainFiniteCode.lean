@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Boltzmann.HardSphere.Equation571InitialGainForest
+module
+
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Boltzmann.HardSphere.Equation571InitialGainForest
 
 /-!
 # Initial gains in the original finite code budget
@@ -14,6 +16,8 @@ It therefore inhabits the existing initial-link choice carrier used by
 the actual whole-molecule injection. The numerical carrier is unchanged;
 there is no additional gain-cardinality index.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

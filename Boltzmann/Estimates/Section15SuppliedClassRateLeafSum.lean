@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92TruncationMemberInputs
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberInputs
 
 /-!
 # Section 15 supplied class rate: the per-leaf (9.81) leaf sum of a source with the facts
@@ -29,6 +31,8 @@ nor in bounded `F^err`, but their sizes are bounded by those of the truncation r
 
 No Output, export, removal identity or class rate is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

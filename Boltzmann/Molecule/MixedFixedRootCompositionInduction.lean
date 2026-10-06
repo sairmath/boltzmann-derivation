@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
 
 /-!
 # Co-spine composition by induction over the actual cut tree
@@ -21,6 +23,8 @@ Not claimed: the leaf laws of the two new kinds (separate producers),
 sources with fixed roots (Section 14.3), cut trees that are not co-spines,
 or any quantitative estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
 
 /-!
 # Complete candidate line-layer transport under compatible piece maps
@@ -23,6 +25,8 @@ isomorphism, or desired layer equality is assumed. Complete line and
 lifespan compatibility is not full molecule gluing naturality, root-label
 transport, source-class descent, reverse coverage, or the (5.88) identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

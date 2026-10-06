@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317ResidualLocalGeometricGate
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+module
+
+public import Boltzmann.Molecule.Definition317ResidualLocalGeometricGate
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 
 /-!
 # An actual whole residual gives a source-piece geometric next test
@@ -12,6 +14,8 @@ the compatibility proof internally. The input cut/piece isomorphism must
 be a complete data isomorphism; the constructed Figure-11 comparison is
 its intended source. This is not selected-dynamics identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

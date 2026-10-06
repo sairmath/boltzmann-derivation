@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
 
 /-!
 # Actual current-state ov-properness after SELECT
@@ -25,6 +27,8 @@ and component isolation reduce to the existing one-mark component bound.
 The final source consumes the same previously produced G and n exactly
 once. The maximal-segment charge of Proposition 13.11(2) remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

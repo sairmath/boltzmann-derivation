@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
-import Mathlib.MeasureTheory.Group.LIntegral
+module
+
+public import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
+public import Mathlib.MeasureTheory.Group.LIntegral
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

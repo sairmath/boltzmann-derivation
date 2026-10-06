@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
+module
+
+public import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
 
 /-!
 # Fixed-particle-number inclusion-exclusion for equations (5.76)--(5.77)
@@ -31,6 +33,8 @@ represent any individual cumulant.  It also does not prove an all-forest
 formula, the full equation (5.79), equations (5.81) or (5.82), Proposition
 5.18, or any quantitative convergence rate.
 -/
+
+@[expose] public section
 
 
 namespace Boltzmann.Main

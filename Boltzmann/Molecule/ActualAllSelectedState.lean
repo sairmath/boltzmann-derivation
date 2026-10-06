@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualDeletedFullSelection
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Molecule.ActualDeletedFullSelection
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # The actual all-selected free output and the whole original state
@@ -14,6 +16,8 @@ proved internally for every state. Existing serial and component covariance
 then give contact equivalence, with arbitrary genuine presentation families.
 No link isomorphism, source identity, contact or normalization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

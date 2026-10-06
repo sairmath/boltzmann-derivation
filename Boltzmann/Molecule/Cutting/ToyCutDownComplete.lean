@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownActual
-import Boltzmann.Molecule.Cutting.ToyCutDownGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownActual
+public import Boltzmann.Molecule.Cutting.ToyCutDownGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # Complete actual DOWN execution on the original molecule
@@ -16,6 +18,8 @@ edges and uniform source goodness. No final output certificate is assumed.
 This does not assert the cross-bond lower bound of Proposition 11.24 or
 perform the surrounding upper/lower layer-selection operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

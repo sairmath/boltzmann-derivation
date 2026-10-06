@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Mathlib.Logic.Equiv.Set
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Exact selected-line coordinates in ordinary all-line phase volume
@@ -23,6 +25,8 @@ This is REFERENCE volume factorization. It does not assert independence
 or absolute continuity of an actual live, history or contact measure,
 nor any four-line contact or simultaneous-time nullity application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

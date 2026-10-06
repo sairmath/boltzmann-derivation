@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionReductionPhases
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionReductionPhases
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Exact normalized bottom phases of the constructed single-C reduction
@@ -20,6 +22,8 @@ clock alignment premise is supplied. This is a result for the explicitly
 constructed example only; it does not resolve general reduction-label
 alignment, prescribed dynamics or a physical-indicator equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

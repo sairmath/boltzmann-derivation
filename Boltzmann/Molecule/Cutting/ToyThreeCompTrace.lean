@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompEquation
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompEquation
 
 /-!
 # Section 11: the recorded UP trace of an exact marked-closure loop
@@ -7,6 +9,8 @@ Resetting the bookkeeping anchor between empty-focus phases is transported
 through the actual next transition. Ordered pre-cut remaining carriers and
 cut sets are retained, including their nonempty output order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

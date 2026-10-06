@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Original-volume conull pullback through actual source-piece prefixes
@@ -10,6 +12,8 @@ source domains. Their countable cover pulls arbitrary conull predicates
 through a selected replay, including an untouched complementary particle
 configuration. This is applied to the full ordered source-piece updates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

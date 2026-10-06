@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14InputNeighborhoodEnvelope
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Boltzmann.Estimates.Section14InputNeighborhoodEnvelope
+public import Mathlib.Analysis.Calculus.MeanValue
 
 /-! # The actual spatial derivative controls the P14.5 input perturbation -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+module
+
+public import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 
 /-!
 # The exact terminal edge between closed and strictly-past event graphs
@@ -21,6 +23,8 @@ No admissibility, oracle, reduction, positive-time, dimension, diameter,
 AE exclusion or selected-map measurability hypothesis is used. In particular
 no fixed-query null set is evaluated at an input-dependent collision time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

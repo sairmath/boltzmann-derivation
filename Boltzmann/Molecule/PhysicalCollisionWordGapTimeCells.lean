@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLinePath
-import Boltzmann.Molecule.Definition73EdgeTimeCells
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLinePath
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
 
 /-!
 # Exact time cells of the original physical-word gaps
@@ -20,6 +22,8 @@ may be empty. Untouched particles have their genuine full time cell.
 This is a carrier and inequality reader, not a free-flight assertion,
 maximal-piece theorem, history continuation identity or reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

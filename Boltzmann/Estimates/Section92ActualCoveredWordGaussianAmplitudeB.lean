@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordGaussianAllocationB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordGaussianAllocationB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The bottom-to-terminal Gaussian allocation on the extended co-spine
@@ -12,6 +14,8 @@ extended-tree terminal allocation. This is the ENNReal wrapper of
 payload branch waits for the extended readback graph (a separate later
 producer). No `NoThirtyThreeB`, no integral bound and no rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

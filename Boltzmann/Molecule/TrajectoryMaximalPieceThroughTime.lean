@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
-import Mathlib.Order.Interval.Set.OrdConnectedComponent
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+public import Mathlib.Order.Interval.Set.OrdConnectedComponent
 
 /-!
 # A genuine global maximal piece through any time in the closed horizon
@@ -27,6 +29,8 @@ horizon, prescribed dynamics, or molecular alignment is assumed. The
 actual same-time maximal-piece theorem gives uniqueness, including a
 singleton at t and either endpoint of the closed horizon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

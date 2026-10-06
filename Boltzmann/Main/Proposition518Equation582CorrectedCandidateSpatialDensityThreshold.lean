@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation581CandidateSeriesAssembly
-import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTailThreshold
-import Boltzmann.Main.Proposition518Equation581CorrectedCandidateSpatialDensity
+module
+
+public import Boltzmann.Estimates.Proposition518Equation581CandidateSeriesAssembly
+public import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTailThreshold
+public import Boltzmann.Main.Proposition518Equation581CorrectedCandidateSpatialDensity
 
 /-!
 # All-dimensional nonempty corrected candidate threshold for equation (5.82)
@@ -48,6 +50,8 @@ cap proof, configuration, density, or spatial-density premise; merge this
 threshold with the remaining paper thresholds; prove Proposition 5.18 or a
 zero-time correlation estimate; or establish Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeEndpoint
-import Boltzmann.Molecule.Cutting.Section15TransUpProposition156
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
-import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
-import Boltzmann.Molecule.Cutting.Section15ResidualMacros
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeEndpoint
+public import Boltzmann.Molecule.Cutting.Section15TransUpProposition156
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
+public import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
+public import Boltzmann.Molecule.Cutting.Section15ResidualMacros
 
 /-!
 # Actual terminal leaves for native TRANSUP
@@ -15,6 +17,8 @@ membership, never for earlier-time witnesses. Every nonempty component
 leaf is elementary and has none of the Four, B or 44 shapes; residual
 leaves have genuinely empty component carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

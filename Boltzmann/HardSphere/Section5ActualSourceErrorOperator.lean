@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalUnsignedOperator
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalUnsignedOperator
 
 /-!
 # Actual complete source error bound through the retained molecule
@@ -8,6 +10,8 @@ is dominated by the actual unsigned retained operator followed by the
 original discarded C-block. Error AL-prime factors may involve discarded
 particles; they are bounded before the retained support is localized.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

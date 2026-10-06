@@ -1,5 +1,7 @@
-import Mathlib.Dynamics.Ergodic.MeasurePreserving
-import Mathlib.Logic.Equiv.PartialEquiv
+module
+
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Measurable extra-source restriction of a partial equivalence
@@ -19,6 +21,8 @@ gate. No arbitrary governing predicate is asserted measurable. No branch
 partition, branch coverage, dynamics existence, or global flow law follows
 from this module alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

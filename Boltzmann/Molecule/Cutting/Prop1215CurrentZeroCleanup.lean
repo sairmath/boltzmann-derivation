@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentTransport
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentTransport
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
 
 /-!
 # Finite actual cleanup of zero-attachment lower components
@@ -14,6 +16,8 @@ The same upper carrier is retained. This constructs a real zero-Four run,
 not a halt certificate. The actual Option 1 source supplies the initial
 marks separately; its partition is restricted, never recomputed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

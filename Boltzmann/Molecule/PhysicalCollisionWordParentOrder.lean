@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.PhysicalCollisionWordEdgePorts
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordEdgePorts
 
 /-!
 # Actual parent order of a physical collision-word incidence
@@ -15,6 +17,8 @@ traversal. Transitive parent paths strictly decrease the same index and
 cannot return to their starting atom. No path certificate, layers, event
 times, trajectory, or externally supplied ordering is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

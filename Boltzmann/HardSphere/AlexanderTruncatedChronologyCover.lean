@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyWord
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyWord
 
 /-!
 # Finite physical chronology coverage for the history-dependent rule
@@ -8,6 +10,8 @@ clock. The same certificate and its earlier word are retained, rather than
 restarting a truncated trajectory. Cardinalities are used only for termination
 of this induction, never to identify physical events or graphs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

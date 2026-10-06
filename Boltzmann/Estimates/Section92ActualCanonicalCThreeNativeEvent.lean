@@ -1,21 +1,23 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
-import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadback
-import Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent
-import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
-import Boltzmann.Estimates.Prop1217ActualWitnessAnalyticEvents
-import Boltzmann.Estimates.ActualWordCanonicalPrefixPhysicalLayers
-import Boltzmann.Molecule.ActualCStepOriginalFlux
-import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
-import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Boltzmann.Estimates.Section92ActualWordCanonicalPartnerBudget
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Definition818FinitePiDensity
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderKeptMass
-import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadback
+public import Boltzmann.Estimates.Section92ActualCoveredWeightedCanonicalThreeEvent
+public import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+public import Boltzmann.Estimates.Prop1217ActualWitnessAnalyticEvents
+public import Boltzmann.Estimates.ActualWordCanonicalPrefixPhysicalLayers
+public import Boltzmann.Molecule.ActualCStepOriginalFlux
+public import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
+public import Boltzmann.Estimates.Section92ActualOriginalKeptSpeedAtoms
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Estimates.Section92ActualWordCanonicalPartnerBudget
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Definition818FinitePiDensity
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderKeptMass
+public import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
 
 /-!
 # The actual canonical C-three head on its own native primitive law
@@ -25,6 +27,8 @@ The actual fixed/free readers of a recovered parent use the full copied
 boundary of that current free state on the OWN retained native law.
 No ambient almost-everywhere assertion is restricted to a fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

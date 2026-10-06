@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
-import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceInjection
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
+public import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceInjection
 
 /-!
 # The actual identity error endpoint and its original full sources
@@ -13,6 +15,8 @@ The existing whole-cut recovery first recovers the original error class;
 fixed-terminal prefix faithfulness then recovers the entire source.
 No forward whole isomorphism or new splice is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

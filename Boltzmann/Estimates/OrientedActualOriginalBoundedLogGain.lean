@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OrientedActualOriginalLogGain
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalLogGain
 
 /-!
 # Finite pointwise test bounds for the actual original nested logarithmic gain
@@ -19,6 +21,8 @@ Q and its real velocity-support exponent. B is a finite pointwise bound,
 not an ambient essential norm. This is a constructed actual nested-source
 estimate, not an every-original-mixed-fiber or physical Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

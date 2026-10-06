@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
 
 /-!
 # Original full-source C cross-pair velocity gain
@@ -26,6 +28,8 @@ perpendicular gain needs dimension at least two and is separate. This is
 not the full logarithmic consumer, other fixed orientations, unrestricted
 Delta, or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

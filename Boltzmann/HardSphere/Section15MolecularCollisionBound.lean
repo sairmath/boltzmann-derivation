@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15SubsystemCollisionBound
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.Section15BoundaryLines
-import Mathlib.Data.List.Chain
+module
+
+public import Boltzmann.HardSphere.Section15SubsystemCollisionBound
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.Section15BoundaryLines
+public import Mathlib.Data.List.Chain
 
 /-!
 # Proposition 15.2 on an actually E-realized C-molecule
@@ -26,6 +28,8 @@ input. It does not construct such a physical realization for every full
 combinatorial C-molecule and must not be registered as unconditional
 closure of the paper's Proposition 15.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.PageSixtyTwoCorrelationError
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCorrelationError
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Representation-neutral zero-time structural bridge
@@ -35,6 +37,8 @@ excluded-overlap integral literal.  It proves no aggregate estimate, extracts
 no individual cumulant or fixed-subset fact from the aggregate, constructs no
 formula package, and establishes neither Proposition 5.18 nor Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

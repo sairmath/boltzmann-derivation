@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Strictly completed atoms of an actual associated reduction
@@ -19,6 +21,8 @@ No prefix oracle, full governing gate or prescribed dynamics is claimed.
 For a prescribed C-molecule there are no O-atoms in the completed subset;
 the elementary order statements themselves also apply to general data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

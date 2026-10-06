@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstRemainderCollisionPins
-import Boltzmann.Estimates.Section14FirstCutInitialPins
+module
+
+public import Boltzmann.Estimates.Section14FirstRemainderCollisionPins
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
 
 /-!
 # The next actual cut initializes inherited fixed-bottom pins from its source
@@ -13,6 +15,8 @@ derived from the source, rather than imposed for independent tuple/live
 inputs. New-copy initialization and the continued prefix exchange remain
 separate consumers of this physical 14.28 interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

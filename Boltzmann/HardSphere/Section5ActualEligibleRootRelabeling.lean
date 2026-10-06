@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
-import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
+public import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
 
 /-!
 # Actual eligible marked classes under a change of literal roots
@@ -15,6 +17,8 @@ This permits a separately constructed order-preserving extension on a
 particular representative to read the same class as the chosen root extension.
 No weight, integral, or order invariance is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition75RetainedConditionalKernel
-import Boltzmann.Molecule.Definition75SourceHeadScheduleSplit
-import Boltzmann.Molecule.Definition75HeadPresentation
-import Boltzmann.Molecule.Definition75AssembledPresentationFamily
+module
+
+public import Boltzmann.Molecule.Definition75RetainedConditionalKernel
+public import Boltzmann.Molecule.Definition75SourceHeadScheduleSplit
+public import Boltzmann.Molecule.Definition75HeadPresentation
+public import Boltzmann.Molecule.Definition75AssembledPresentationFamily
 
 /-!
 # Proposition 7.5: exact original-head and conditional-tail recursion
@@ -30,6 +32,8 @@ or strict chronological domain, remove endpoint mass, identify a singular
 kernel with ordinary volume, construct the global associated Delta, or
 establish the physical-indicator recursion or full Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

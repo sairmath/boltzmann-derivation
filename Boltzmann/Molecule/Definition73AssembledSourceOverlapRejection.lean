@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledFiniteCandidateSourceCriterion
-import Boltzmann.Molecule.Definition73AssembledClosedOverlapOccurrences
-import Boltzmann.Molecule.StrictPrefixOverlapLocality
+module
+
+public import Boltzmann.Molecule.Definition73AssembledFiniteCandidateSourceCriterion
+public import Boltzmann.Molecule.Definition73AssembledClosedOverlapOccurrences
+public import Boltzmann.Molecule.StrictPrefixOverlapLocality
 
 /-!
 # Actual source rejection of the original strict-window O-events
@@ -32,6 +34,8 @@ There is deliberately no converse from a false pair gate and precontact
 to overlap. A different collision may make a shared particle discontinuous;
 finite-history regularity alone does not rule this out.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

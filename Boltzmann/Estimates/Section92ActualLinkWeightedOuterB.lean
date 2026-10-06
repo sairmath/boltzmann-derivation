@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
-import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
+public import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
 
 /-!
 # The outer integral of the extended word from a link-weighted sector bound
@@ -39,6 +41,8 @@ No weighted sector bound, no assignment of links to nodes and no near-event
 mass is proved here; no (9.78) product, (9.54) absorption or Proposition 9.7 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

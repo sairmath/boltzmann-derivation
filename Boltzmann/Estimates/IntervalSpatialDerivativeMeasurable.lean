@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
-import Boltzmann.Kinetic.MildSolution
+module
+
+public import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
+public import Boltzmann.Kinetic.MildSolution
 
 /-!
 # The actual interval spatial derivative, extended by zero
@@ -21,6 +23,8 @@ measurable derivative choice, or current-solution differentiability is
 asserted. The exact admitted equation also transfers any genuinely proved
 bound on the actual derivative to this same field, without a new estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

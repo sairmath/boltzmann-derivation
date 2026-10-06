@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer
-import Boltzmann.Main.Proposition518Equation579AmbientCoverageLogRangeThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer
+public import Boltzmann.Main.Proposition518Equation579AmbientCoverageLogRangeThreshold
 
 /-!
 # Log-range threshold for the concrete tensor-to-molecule magnitude consumer
@@ -52,6 +54,8 @@ outputs or retained subsets, identify an individual initial cumulant, prove
 Proposition 5.18, construct a zero-time correlation bound, or establish a
 Main/Theorem-1 conclusion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

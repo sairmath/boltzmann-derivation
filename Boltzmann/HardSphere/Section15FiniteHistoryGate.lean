@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15UnlayeredGraphGate
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+module
+
+public import Boltzmann.HardSphere.Section15UnlayeredGraphGate
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
 
 /-!
 # A canonical finite-history truncation gate without a layered oracle
@@ -26,6 +28,8 @@ all-time oracle, establish its closed-terminal gate at an actual collision,
 or replace the original Definition-4.8 error. Constructing the dynamics and
 transport/error identities consuming this same rule remains separate work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

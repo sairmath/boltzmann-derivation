@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.SigmaStep
+module
+
+public import Boltzmann.Molecule.Cutting.SigmaStep
 
 /-!
 # Identity (12.1)
@@ -15,6 +17,8 @@ and `{33}` molecules it produces, and the balance of the increments proved in
 `SigmaStep.lean` gives the left-hand equality of (12.1) for the state the
 execution starts from.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

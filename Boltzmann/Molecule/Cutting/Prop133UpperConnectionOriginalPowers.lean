@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ManyUpperConnections
-import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ManyUpperConnections
+public import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
 
 /-!
 # Original-power source completion of Proposition 13.3 Part 2
@@ -8,6 +10,8 @@ The original Reduction 2 data and its few-lower/many-upper-M2 source case
 give the original (12.26), with the printed hundredth-power hierarchy,
 the same physical D and rho3, and actual detached UP plus 2CONNDN.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

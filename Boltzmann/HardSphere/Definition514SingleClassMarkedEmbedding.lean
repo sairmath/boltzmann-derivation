@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
 
 /-!
 # Empty marking of an original Definition-5.11 single-root class
@@ -15,6 +17,8 @@ marked class, by its own stored single-class equality. No choice of a new
 representative, complete-label normalization, raw-weight invariance, or
 operator identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

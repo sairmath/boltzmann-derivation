@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Fixed-particle-number real coefficient in equation (5.79)
@@ -64,6 +66,8 @@ all forests in the paper.  It constructs no `L1`, no complete
 full signed equation (5.79), estimate (5.71), printed (5.81), full printed
 (5.82), Proposition 5.18, the zero-time correlation bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

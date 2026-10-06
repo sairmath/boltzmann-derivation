@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfThreshold
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfThreshold
 
 /-!
 # Exclude the top and construct the actual next physical layer
@@ -8,6 +10,8 @@ by rhoPrime. The original hierarchy C12 > 2 C7^L excludes the top for
 positive original rho. Maximality gives the next crossing estimate with
 no further factor two, since both thresholds use the same rho/2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

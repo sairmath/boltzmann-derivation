@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # The actual after-fixing remainder of a raw `{44}` pair (Choice 1 bridge)
@@ -26,6 +28,8 @@ changes. The general reader itself is not imported.
 No near-threshold, Good44, Choice 1 run or count is asserted here; this is the
 same-pair after-fixing bridge only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

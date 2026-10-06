@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Literal original input under interleaved selected normal extraction
@@ -16,6 +18,8 @@ This is the literal-input consumer of the proved integrated source law,
 not a pointwise identification of individual angular fibers. Arbitrary
 C/fixed-subtree coverage and final-state trace-flux readback are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

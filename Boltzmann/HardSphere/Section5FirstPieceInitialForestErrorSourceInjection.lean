@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestSourceInjection
-import Boltzmann.HardSphere.Section5FirstExceptionalSourceInjection
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestSourceInjection
+public import Boltzmann.HardSphere.Section5FirstExceptionalSourceInjection
 
 /-!
 # Attaching first-layer forests to the original error source
@@ -15,6 +17,8 @@ recovers the original class, previous set and forest. The resulting realized
 source is precisely the input of the existing first exceptional injection;
 its bounded-error qualification and final coefficient-one bound are reused.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

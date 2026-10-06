@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationBranch
-import Boltzmann.Molecule.ActualSplittingOperationTree
-import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+module
+
+public import Boltzmann.Molecule.ActualOperationBranch
+public import Boltzmann.Molecule.ActualSplittingOperationTree
+public import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
 
 /-!
 # in-place refinement, the actual terminal readers, and cut-stage splittings
@@ -38,6 +40,8 @@ schedule to that data-side execution.
    branch (`toCutTree_toBranch`) and the legacy legality of every branch
    (`legal_toBranch`, PRODUCED from the staged data, not assumed) are proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

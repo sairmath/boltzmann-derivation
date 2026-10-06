@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
 
 /-!
 # The original velocity rescaling in Proposition 9.8
@@ -17,6 +19,8 @@ momentum, fixed-end erasure, source law or target conservation premise is
 used. This scalar transport alone does not assert Proposition 9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

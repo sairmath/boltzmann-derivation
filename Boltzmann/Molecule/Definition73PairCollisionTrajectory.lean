@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OneCollisionTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionTrajectory
 
 /-!
 # One genuine collision at two specified labels of an arbitrary configuration
@@ -20,6 +22,8 @@ nonoverlap or extra collision-exclusion assumption is introduced.
 Global admissibility, maximal pieces, a prescribed governing gate, repeated
 collision splicing and physical-indicator identification are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

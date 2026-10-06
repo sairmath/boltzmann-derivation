@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ReferenceNearCommonGain
-import Boltzmann.Estimates.Section14ReferenceFarCommonGain
-import Boltzmann.Estimates.Section14DistinctGainTerminals
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearCommonGain
+public import Boltzmann.Estimates.Section14ReferenceFarCommonGain
+public import Boltzmann.Estimates.Section14DistinctGainTerminals
 
 /-!
 # One actual distinct near/far terminal family with genuine native gains
@@ -16,6 +18,8 @@ upsilon gain with one common logarithmic power at every actual boundary.
 Consumer: the reserved gain terminals and their product in (14.28)/P6.1.
 No whole-source composition or integral-product estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

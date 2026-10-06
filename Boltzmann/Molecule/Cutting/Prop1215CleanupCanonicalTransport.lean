@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
 
 /-!
 # Canonical structure and the exact upper count after actual component cleanup
@@ -14,6 +16,8 @@ certificate is supplied. The lower classification is not recomputed.
 The finite cleanup producer supplies the inputs below. The remaining lower
 alternative, connection count and prefix/residual alignment are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

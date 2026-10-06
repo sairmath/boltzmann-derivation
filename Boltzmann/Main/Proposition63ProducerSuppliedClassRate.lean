@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualEquation65SuppliedClassSum
-import Boltzmann.Estimates.Section6ActualFullTruncationPreviousResidualPayment
-import Boltzmann.Main.Section15ClassCoverageMaxwellian
-import Boltzmann.Main.Proposition63SmallWidthLayerWidth
+module
+
+public import Boltzmann.Estimates.Section6ActualEquation65SuppliedClassSum
+public import Boltzmann.Estimates.Section6ActualFullTruncationPreviousResidualPayment
+public import Boltzmann.Main.Section15ClassCoverageMaxwellian
+public import Boltzmann.Main.Proposition63SmallWidthLayerWidth
 
 /-!
 # The small-width Proposition 6.3 and Theorem 1 from the Section 15 per-class rate
@@ -54,6 +56,8 @@ The per-class rate `Section15SuppliedClassRate` is a named hypothesis; it is NOT
 here, so neither Proposition 6.3 nor Theorem 1 is claimed outright.  No published head,
 statement or proof is changed; this module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

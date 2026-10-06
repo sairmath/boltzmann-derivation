@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedOverlapOccurrenceEmbedding
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedOverlapOccurrenceEmbedding
 
 /-!
 # Structural fields for reverse Definition 5.14 associated gluing
@@ -15,6 +17,8 @@ F-molecules and do not discard overlap atoms.  Event correspondences,
 incidence, parent order, and the complete reverse reduction remain separate;
 no equation (5.59), equation (5.60), or Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.RetainedTopIsoSource
-import Boltzmann.Molecule.ActualEmptyFixedReadback
-import Boltzmann.Molecule.ActualEmptyFixedAlignment
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.RetainedTopIsoSource
+public import Boltzmann.Molecule.ActualEmptyFixedReadback
+public import Boltzmann.Molecule.ActualEmptyFixedAlignment
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual empty-cut fixed source at every current boundary
@@ -15,6 +17,8 @@ original Q is recovered without a source-matching or event-descent premise.
 No original empty component is discarded: noEmpty is explicit here and is
 already derived for the actual co-singleton fixed child used downstream.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

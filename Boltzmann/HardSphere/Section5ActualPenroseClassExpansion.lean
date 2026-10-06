@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPenroseExpansion
-import Boltzmann.HardSphere.Section5ActualEquation56
+module
+
+public import Boltzmann.HardSphere.Section5ActualPenroseExpansion
+public import Boltzmann.HardSphere.Section5ActualEquation56
 
 /-!
 # The original Penrose forest expansion in the complete actual class sum
@@ -10,6 +12,8 @@ gives the complete nested class/forest formula. Both grouped class series
 remain summable. This does not reorder the signed terms across classes or
 assert absolute summability of an ungrouped class/forest series.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

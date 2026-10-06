@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
-import Boltzmann.Molecule.Section10.Proposition101Molecule
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectivePairs
+public import Boltzmann.Molecule.Section10.Proposition101Molecule
 
 /-!
 # Actual native OWN factors read the original physical configuration
@@ -12,6 +14,8 @@ Definition9.4 position threshold. Equality belongs to the geometric near
 case; the strict far case keeps the original epsilon^upsilon factor.
 No initialLink field or other physical splitting-data field is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

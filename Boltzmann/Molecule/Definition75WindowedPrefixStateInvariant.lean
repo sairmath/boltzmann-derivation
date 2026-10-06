@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
-import Boltzmann.Molecule.Definition75WindowedScheduledStateKernel
+module
+
+public import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
+public import Boltzmann.Molecule.Definition75WindowedScheduledStateKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

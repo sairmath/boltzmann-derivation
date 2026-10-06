@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Proposition512Equation537SubsetNormalization
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Proposition512Equation537SubsetNormalization
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
 
 /-!
 # Physical tail factorial collapse in equation (5.38)
@@ -27,6 +29,8 @@ termwise bridge: identification of the common normalized value with the
 unweighted post-`L1` Penrose tail integral.  No covariance, representative
 choice, integrability, or infinite-series interchange is manufactured here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

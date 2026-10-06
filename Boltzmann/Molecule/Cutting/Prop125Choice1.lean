@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.Molecule.Cutting.Prop123Run
+module
+
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.Molecule.Cutting.Prop123Run
 
 /-!
 # Proposition 12.5, Choice 1, on one component
@@ -36,6 +38,8 @@ molecule (cutting `Q` as free, then `M_{>ℓ′}` and `M_{<ℓ′} ∪ (M_{ℓ�
 is not formalized here: the algorithm UP is only formalized on the remainder
 of the whole molecule, not on a free piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

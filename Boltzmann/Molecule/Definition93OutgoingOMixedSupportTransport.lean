@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedContactWitness
-import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
 
 /-!
 # One original mixed-fixed O support witness from the actual free-state lift
@@ -22,6 +24,8 @@ contact, source alignment, (9.22), layer separation, L1 or positive-radius
 premise is inserted. Original layers and the SAME Q are retained. This
 is support transport, not an analytic gain or a physical fiber identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

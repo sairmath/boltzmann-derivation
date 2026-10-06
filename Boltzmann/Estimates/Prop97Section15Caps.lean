@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # The specific Section 15 artificial-root caps
@@ -9,6 +11,8 @@ cluster cap 3 Lambda + 1. All other particle and cluster caps are the
 original ones; the single global recollision cap is twice the original Gamma.
 This definition supplies no artificial source, qualification or producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialIncrementBolFiniteness
-import Boltzmann.Estimates.SpatialIncrementNormTimeMeasurable
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.SpatialIncrementBolFiniteness
+public import Boltzmann.Estimates.SpatialIncrementNormTimeMeasurable
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Finite preliminary ordinary increment norms and singular time integrability
@@ -24,6 +26,8 @@ equation, propagation estimate, position-uniform-to-lattice summability step
 or lowered final weight. The ordinary closed-cell/all-velocity norm, exact
 covering premise and closed time carrier remain unchanged, including t = 0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

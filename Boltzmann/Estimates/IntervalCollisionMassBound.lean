@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionMassBound
-import Boltzmann.Estimates.IntervalMassConservation
+module
+
+public import Boltzmann.Estimates.CollisionMassBound
+public import Boltzmann.Estimates.IntervalMassConservation
 
 /-!
 # Mixed Duhamel integrability from finite scalar time mass
@@ -16,6 +18,8 @@ is explicit: no constancy, pointwise-in-time finiteness, or propagation of
 mass is inferred from the initial normalization or the essential Gaussian
 bound. Physical collision values are used only on the solution interval.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

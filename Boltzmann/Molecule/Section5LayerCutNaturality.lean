@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Literal carrier naturality for actual temporal cuts
@@ -11,6 +13,8 @@ All maps below restrict the supplied molecule-data isomorphism to the
 actual retained atom, port, edge, occurring-line and initial-link carriers.
 Synthetic empty edges follow the actual occurring lines with no layer atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

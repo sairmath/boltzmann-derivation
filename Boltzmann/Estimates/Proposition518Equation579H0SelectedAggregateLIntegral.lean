@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Integrating the corrected selected majorant at one H0
@@ -71,6 +73,8 @@ aggregation.  It does not prove full equation (5.79), either displayed
 equation (5.81) or (5.82), Proposition 5.18, the missing `B0` estimate, a
 zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

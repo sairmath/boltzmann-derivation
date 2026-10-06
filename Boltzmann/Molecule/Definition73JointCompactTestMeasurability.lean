@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
-import Mathlib.Topology.Algebra.Support
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
+public import Mathlib.Topology.Algebra.Support
 
 /-!
 # Compact sections and the joint original mollified integrand
@@ -25,6 +27,8 @@ measurability, integrability, limit interchange, physical-indicator or full
 Delta claim. All real diameters and scales and every natural dimension are
 retained; no measure or finite-carrier instance is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

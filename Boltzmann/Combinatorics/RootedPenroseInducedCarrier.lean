@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenrose
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenrose
 
 /-!
 # Literal induced carriers for the rooted Penrose construction
@@ -15,6 +17,8 @@ labeling is performed. All endpoint and selected-edge identities below
 are literal. No local selection, forbidden-set or operator identity is
 claimed by this carrier construction alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

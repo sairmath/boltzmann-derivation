@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14GeneralTreeVelocityClock
-import Boltzmann.Estimates.Section14AngularGaussianClock
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+module
+
+public import Boltzmann.Estimates.Section14GeneralTreeVelocityClock
+public import Boltzmann.Estimates.Section14AngularGaussianClock
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
 
 /-!
 # Section 14: the every-phase weighted bound of a general `rho = 0` tree
@@ -34,6 +36,8 @@ and its root boundary `B`:
 
 The bound is a supremum bound (every phase), as required by the Bol norm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

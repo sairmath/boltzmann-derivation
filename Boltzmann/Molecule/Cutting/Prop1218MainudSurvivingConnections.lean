@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudComponentBounds
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudComponentBounds
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
 
 /-!
 # Surviving original UD endpoints after the actual upper execution
@@ -11,6 +13,8 @@ unique fixed port would place them on the same original maximal segment,
 which has at most one UD crossing. This gives the genuine finite injection
 from retained original good connections to surviving degree-three atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

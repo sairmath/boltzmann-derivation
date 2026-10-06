@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTestIntegrable
-import Boltzmann.Molecule.Definition73AlmostEverywhereResidualClosure
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTestIntegrable
+public import Boltzmann.Molecule.Definition73AlmostEverywhereResidualClosure
 
 /-!
 # Actual inverse-test continuity at zero on one bottom-AE set
@@ -27,6 +29,8 @@ bottom-AE grazing avoidance. No contact solution or test-dependent AE
 exceptional set is supplied. This proves continuity at zero, not a passage
 under bottom integration, physical-indicator identity or full paper Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

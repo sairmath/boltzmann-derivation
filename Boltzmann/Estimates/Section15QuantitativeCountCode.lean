@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountReader
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountReader
 
 /-!
 # Section 15 count, step S3: a reduced code that pays only for `ρ'` and `κ`
@@ -35,6 +37,8 @@ Nonclaims: no cardinality bound is proved in this module; nothing about
 Proposition 6.3, equation (3.20) or FRONT's positive-layer carrier is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

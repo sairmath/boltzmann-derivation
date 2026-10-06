@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
 
 /-!
 # Equation (5.88): exact global line-edge fibers
@@ -20,6 +22,8 @@ yet build line ends or line walks.  In particular, this module makes no
 `LineEndWellFormed` or `LinePathWellFormed` claim, defines no layer data or
 molecule, and does not assert equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14AllNormalOriginalInput
-import Boltzmann.Estimates.Section14NormalNearProjectedClockWord
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+module
+
+public import Boltzmann.Estimates.Section14AllNormalOriginalInput
+public import Boltzmann.Estimates.Section14NormalNearProjectedClockWord
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
 
 /-!
 # The SAME original supported input retains its selected near factors
@@ -11,6 +13,8 @@ causal near envelopes, then integrated on the SAME normal/near source
 word. Its original clock budget is retained with Two and selected-near
 atom labels omitted. Consumer: reserved near gains in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

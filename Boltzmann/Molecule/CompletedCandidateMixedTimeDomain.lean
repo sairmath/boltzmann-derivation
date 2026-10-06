@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CompletedCandidateGridParticleReadback
+module
+
+public import Boltzmann.Molecule.CompletedCandidateGridParticleReadback
 
 /-!
 # A candidate's own strict time domain inside mixed original geometry
@@ -16,6 +18,8 @@ premise or additional genericity set is used. Parent order is already part
 of the actual candidate geometry. Grid extension and count normalization
 then retain this proved domain through their unchanged clock readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

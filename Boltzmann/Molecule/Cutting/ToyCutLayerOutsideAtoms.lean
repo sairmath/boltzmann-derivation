@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelection
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelection
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
 
 /-!
 # Actual atom identities outside the selected layer window
@@ -10,6 +12,8 @@ Its final fixed output contains precisely the original atoms strictly below
 the window. The correspondences below compose the actual cut decoders;
 they neither change the physical layer bounds nor infer maps from counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceReadback
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceReadback
 
 /-!
 # Actual second-cut splitting of first-fixed union untouched stars
@@ -8,6 +10,8 @@ decides the two subtypes, including isolated empty ends. Parent copy fibers
 and the actual new-chain family are unchanged. All tests remain correlated;
 no probability normalization, fresh root or positive dimension is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

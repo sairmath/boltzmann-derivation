@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutRawTraversal
-import Boltzmann.Molecule.LayerTraversalRestriction
+module
+
+public import Boltzmann.Molecule.LayerCutRawTraversal
+public import Boltzmann.Molecule.LayerTraversalRestriction
 
 /-!
 # Complete actual target fibers for layer-bearing line traversals
@@ -16,6 +18,8 @@ witness when its owner is this line. No complete target fiber, target
 walk, target end form, unique-end certificate, target well-formedness,
 or reverse equation-(5.88) preimage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

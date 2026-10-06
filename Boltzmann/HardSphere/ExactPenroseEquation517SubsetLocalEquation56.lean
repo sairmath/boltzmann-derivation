@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementExpansionBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementExpansionBoundary
 
 /-!
 # Subset-local equation (5.6) on the original ambient particle carrier
@@ -36,6 +38,8 @@ formalized.  In the final conditional structure they are encapsulated only by
 the supplied block family and operator equality; they are not consequences
 of the carrier algebra proved here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

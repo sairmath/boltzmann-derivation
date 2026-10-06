@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.InitialLinkRelationalAE
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+module
+
+public import Boltzmann.Molecule.InitialLinkRelationalAE
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
 
 /-!
 # Literal regular integrals and initial-link choice
@@ -12,6 +14,8 @@ factor uniqueness. Original source fullness and positive diameter remain explici
 Locked source: arXiv:2408.07818v3. See docs/INITIAL_FACTOR_CHOICE_C537.md
 for the exact premises, source mapping, frozen inventory and verification record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalSourceRerootWeight
-import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSourceRerootWeight
+public import Boltzmann.HardSphere.Section5TopologicalCreatedClassSum
 
 /-!
 # Actual physical class operators are independent of fixed root markers
@@ -9,6 +11,8 @@ weight identity. Both existing supported null-image laws remove the weight
 disagreement from all raw preimages. The original source/created operator
 readback then gives the same identity on the existing created quotient.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

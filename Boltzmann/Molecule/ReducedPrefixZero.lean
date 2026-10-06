@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Absent complete reduced extensions kill the actual reduced prefix
@@ -18,6 +20,8 @@ and every unselected regular-contact equation. Thus absence of such a state
 implies the actual reduced measure is zero. All original bottoms, clocks,
 dimensions, epsilon and arbitrary selected sets remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

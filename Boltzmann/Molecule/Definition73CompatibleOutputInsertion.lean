@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73TopOutputInsertion
+module
+
+public import Boltzmann.Molecule.Definition73TopOutputInsertion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

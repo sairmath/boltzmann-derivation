@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # One common measurable full-volume domain for actual E-word branches
@@ -19,6 +21,8 @@ branch disjointness or integral formula is assumed. Removing the null
 difference from the original good domain in transport fibers still
 requires a forward null-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
 
 /-!
 # Actual finite upper degree-two cleanup in MAINUD (1)
@@ -9,6 +11,8 @@ until none remain. The same original Run preserves all lower atoms, their
 whole-state degrees and properness, while producing the no-top upper state
 of degrees three/four required by the original next-anchor selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

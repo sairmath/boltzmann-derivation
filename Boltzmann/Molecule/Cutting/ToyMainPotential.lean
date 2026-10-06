@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainLower
-import Boltzmann.Molecule.Cutting.ToyBoundaryCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainLower
+public import Boltzmann.Molecule.Cutting.ToyBoundaryCount
 
 /-!
 # Equation (11.4) on actual main executions
@@ -9,6 +11,8 @@ An operation (a) is an upper singleton whose actual surviving lower neighbor
 exists. Every local potential increment is derived from the cut-state degrees
 and the forest component maps; it is not a field of the execution relation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

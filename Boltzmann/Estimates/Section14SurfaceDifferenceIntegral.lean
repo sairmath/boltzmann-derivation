@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SurfaceInputDifference
-import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
+module
+
+public import Boltzmann.Estimates.Section14SurfaceInputDifference
+public import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
 
 /-! # P14.5: integrate the actual diameter perturbation against original tree sources -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

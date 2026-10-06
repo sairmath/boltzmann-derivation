@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRestrictionSelection
-import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionSelection
+public import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
 
 /-!
 # Actual chosen forbidden regimes and AL-prime for physical restrictions
@@ -25,6 +27,8 @@ compare the SAME restricted problem in two presentations. They do not
 restrict the full original algorithm's output, assert general Case-2
 deletion locality, or prove physical factor/multiplier/operator naturality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

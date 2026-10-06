@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualAlternatingForestPartition
+module
+
+public import Boltzmann.Molecule.ActualAlternatingForestPartition
 
 /-!
 # Original boundary provenance of the alternating forest blocks
@@ -25,6 +27,8 @@ It proves original ParentVia directions and directed closure, not a new
 source measure, physical error replacement, or complete analytic bound.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

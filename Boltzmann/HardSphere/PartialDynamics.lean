@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedDomain
+module
+
+public import Boltzmann.HardSphere.TruncatedDomain
 
 /-!
 # Partial dynamics
@@ -25,6 +27,8 @@ silently changing the definition.  The composition of partial dynamics on
 pairwise disjoint particle subsets is the coordinatewise product of their
 flow maps, exactly as in Definition 5.1(3).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

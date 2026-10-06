@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # First-layer specializations of the high-level recurrence constructors
@@ -24,6 +26,8 @@ The corresponding specialization of the lower-level `of_finiteErrorClasses`
 already exists; what was missing is the high-level pair, which is what a
 downstream user of the equation-(5.29) constructions actually calls.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

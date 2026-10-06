@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Definition 7.3 input-sign isolation for equation (7.8)
@@ -37,6 +39,8 @@ This slice does not define a Dirac distribution, `I_M`, or any assertion from
 (7.7) or (7.10)--(7.15).  It does not choose a correction to the paper, and it
 does not touch the signs inside (7.3), (7.4), or (7.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

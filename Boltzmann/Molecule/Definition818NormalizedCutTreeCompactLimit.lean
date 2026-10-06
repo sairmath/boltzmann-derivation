@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818NormalizedActualProfileCutTree
-import Boltzmann.Molecule.Definition818ActualProfileCutTreeCompactLimit
+module
+
+public import Boltzmann.Molecule.Definition818NormalizedActualProfileCutTree
+public import Boltzmann.Molecule.Definition818ActualProfileCutTreeCompactLimit
 
 /-!
 # Common limits of the actual independently normalized leaf operators
@@ -12,6 +14,8 @@ normalization assumption, connects this operator to the original whole
 regularized integral. The same original compact test and original strict
 time domain survive. No leafwise singular limit is taken or exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

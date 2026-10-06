@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionTimeGaussianKernel
+module
+
+public import Boltzmann.Estimates.CollisionTimeGaussianKernel
 
 /-!
 # Fixed-shell displacement tail for the actual collision kernel
@@ -15,6 +17,8 @@ collision kernel and full unit-sphere carrier are unchanged. No spatial
 covering, Bol-norm estimate, density regularity, or AE-to-pointwise upgrade
 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

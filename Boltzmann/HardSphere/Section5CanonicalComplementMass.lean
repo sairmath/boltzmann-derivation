@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ComplementConditionalMass
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ComplementConditionalMass
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
 
 /-!
 # Complementary T mass at fixed native retained molecule coordinates
@@ -7,6 +9,8 @@ import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
 Only the existing physical line-label change of variables separates this
 statement from the literal-subset conditional mass law.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

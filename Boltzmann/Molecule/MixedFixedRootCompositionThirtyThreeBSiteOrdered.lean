@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
 
 /-!
 # Fixed copies at unselected collision endpoints of an affected segment
@@ -25,6 +27,8 @@ the molecule is a collision atom. Then:
 Nonclaims: no statement for unselected oscillator atoms; no measure, law or
 estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

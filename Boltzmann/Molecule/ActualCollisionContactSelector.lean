@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionForwardNullImage
-import Boltzmann.Molecule.Definition73RadialTimeKernel
+module
+
+public import Boltzmann.Molecule.ActualCollisionForwardNullImage
+public import Boltzmann.Molecule.Definition73RadialTimeKernel
 
 /-!
 # A measurable actual strict-contact selector and collision branch
@@ -25,6 +27,8 @@ asserted to be an involution, and no reversal invariance of its domain is
 assumed. Times range over all real numbers. No fixed-normal approximation,
 selected physical flow, branch-measure equality, or L1 law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Tactic
 
 /-!
 # A forced geometric envelope with an explicit larger decay ratio
@@ -17,6 +19,8 @@ prove the displayed recurrence from its physical inputs. No physical
 derivative convergence, differentiability of a limit, equation or
 ordinary norm is claimed by this scalar lemma alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

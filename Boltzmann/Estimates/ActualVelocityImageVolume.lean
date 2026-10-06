@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualVelocityBoxCover
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import Boltzmann.Estimates.ActualVelocityBoxCover
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-!
 # Measurable velocity-image sets with the actual P9.9 volume budget
@@ -16,6 +18,8 @@ This does not construct the global selected-slot exploration map or identify
 tagged repeated inputs with the paper's union G. All terminal components,
 including empty ones, are kept. Both Euclidean dimensions may be zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 

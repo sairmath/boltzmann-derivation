@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14SelectedGainFamily
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Estimates.Section14SelectedGainFamily
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # The actual reserved native gain product absorbs its logarithmic loss
@@ -15,6 +17,8 @@ Consumer: the reserved gain factor in physical (14.28), P6.1 and Theorem 1.
 The joint source and every-boundary readback laws remain attached to the
 kernels chosen before q. This is not a whole-source integral factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainForestWeight
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainForestWeight
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Actual corrected initial input: positivity and L1
@@ -8,6 +10,8 @@ The original tensor L1 theorem applies after retaining every edge factor and
 the one isolated-vertex factor. All those weights are measurable and in [0,1]
 in the original small-epsilon regime. No output integrability is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

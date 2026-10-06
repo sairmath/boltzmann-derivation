@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 
 /-!
 # Paying lower Four outputs with actual full components
@@ -16,6 +18,8 @@ into the usual full-component quotient without identifying nonfull
 components or assuming a numerical bound. The counter here concerns the
 lower carrier, not the existing upper FullComponentNumber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
-import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeFamilyReduction
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
+public import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeFamilyReduction
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets
 
 /-!
 # Spatial-density/log-range canonical-`H0` molecule threshold
@@ -52,6 +54,8 @@ the certified Penrose range with all forests, or prove a full signed equation
 (5.79), complete displayed bound (5.82), cumulant representation,
 Proposition 5.18, missing `B0` estimate, zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

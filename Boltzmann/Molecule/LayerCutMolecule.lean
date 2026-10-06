@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutLayerData
-import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+module
+
+public import Boltzmann.Molecule.LayerCutLayerData
+public import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
 
 /-!
 # Actual well-formed temporal cut molecule data
@@ -16,6 +18,8 @@ No target molecule or well-formedness certificate is assumed.
 This constructs the temporal piece, not its qualification in F or a
 reverse reassembly theorem for equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # The complete edge count of an actual whole {33A} molecule
@@ -18,6 +20,8 @@ No unique-bond, two-atom count or no-empty hypothesis is supplied. The
 whole predicate provides the actual exhaustive two-atom carrier. No
 source measure, operator identity or analytic bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

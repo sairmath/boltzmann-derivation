@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeNullImages
-import Boltzmann.HardSphere.AlexanderSignedRepresentativeCongruence
-import Boltzmann.HardSphere.AlexanderExtendedNullImages
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeNullImages
+public import Boltzmann.HardSphere.AlexanderSignedRepresentativeCongruence
+public import Boltzmann.HardSphere.AlexanderExtendedNullImages
 
 /-!
 # Actual E/O agreement for signed transport on the nonoverlap carrier
@@ -15,6 +17,8 @@ images of BOTH raw maps before comparing fibers. Hence no false rule that
 AE equality alone preserves preimage sums is used. No total certified
 realization at singular states is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

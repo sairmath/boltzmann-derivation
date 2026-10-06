@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesIndex
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesIndex
 
 /-!
 # First original-carrier scale crossing in the actual growth chain
@@ -10,6 +12,8 @@ rho of the whole original molecule. No rank bound is inferred from size.
 The raw closure is a multigraph extension; the subsequent source wrapper
 identifies it with Definition15.3 under the explicit all-C and NoTwo input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCStepOriginalFlux
-import Boltzmann.HardSphere.CollisionNormalReversal
+module
+
+public import Boltzmann.Molecule.ActualCStepOriginalFlux
+public import Boltzmann.HardSphere.CollisionNormalReversal
 
 /-!
 # Actual selected-C head parameters at the same current free state
@@ -16,6 +18,8 @@ No source-AE, density division, affected-bond diagonal or graph premise is
 used. Matching the terminal factory and propagating these local equations
 through the complete retained word remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

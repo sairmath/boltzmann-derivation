@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # One O atom, any selected branch mask, and one genuine radial remainder
@@ -26,6 +28,8 @@ contact-event premise, or independent source-input law is introduced.
 This local restricted regular law is not unrestricted Delta or the global
 fixed-end star-operator composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
-import Mathlib.Data.Rat.Cast.Order
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Data.Rat.Cast.Order
 
 /-!
 # Section 11: incidence carriers for two-layer toy models
@@ -18,6 +20,8 @@ Those source attachments remain separate from these finite carriers.
 Quantitative versions of the informal comparisons retain their constants as
 explicit parameters; no universal numerical value is assigned to `<<`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.EmptyLineMolecule
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.EmptyLineMolecule
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Adjoining the atom-free summand
@@ -35,6 +37,8 @@ The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
 as an equivalence of carriers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

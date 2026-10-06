@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutFreeRawReadback
-import Boltzmann.Estimates.Section14FirstCutRemainderRawReadback
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Estimates.Section14NextCutRemainderRawSource
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFreeRawReadback
+public import Boltzmann.Estimates.Section14FirstCutRemainderRawReadback
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Estimates.Section14NextCutRemainderRawSource
 
 /-!
 # SAME original physical test in the actual first-cut backward sources
@@ -13,6 +15,8 @@ recovered from the actual cut pair, with all original real clocks retained.
 This is the source consumer for physical14.28/P6.1/Theorem1; native original
 complement-volume assembly and global estimates remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

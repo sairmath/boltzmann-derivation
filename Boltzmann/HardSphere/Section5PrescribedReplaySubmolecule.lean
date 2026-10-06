@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
-import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
+public import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
 
 /-!
 # A replayed real history determines an actual induced atom sub-molecule
@@ -16,6 +18,8 @@ This is genuine induced geometry, not an assumed reduction relation. It
 does not yet identify that geometry's associated trajectory reduction or
 the shortened Footnote-6 layer carrier, nor does it claim replay existence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

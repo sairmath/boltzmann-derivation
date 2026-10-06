@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalAtomPartition
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # An uncut actual leaf splits no original maximal class
@@ -15,6 +17,8 @@ components are retained; this file changes no terminal or edge carrier.
 Only existing incidence/component producers are composed, with no new
 measure law, replacement tree or assumed component alignment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

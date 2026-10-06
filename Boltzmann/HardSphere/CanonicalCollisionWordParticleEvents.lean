@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
-import Boltzmann.Molecule.HistoryFreeContinuation
+module
+
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+public import Boltzmann.Molecule.HistoryFreeContinuation
 
 /-!
 # Actual particle events of the incoming history continuation
@@ -17,6 +19,8 @@ at the query itself is absent only from the auxiliary continuation.
 No trajectory reconstruction, free-flight reader, reduction, new governing
 rule, measurable event code or AE exclusion of any time is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

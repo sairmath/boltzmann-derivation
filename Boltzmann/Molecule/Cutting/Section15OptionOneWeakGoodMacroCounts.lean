@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroTransfer
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroTransfer
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodCounts
 
 /-!
 # The original weak gain on the same free-macro cut positions
@@ -9,6 +11,8 @@ injective and preserves singleton cuts and chronological indices. Thus
 the already proved original gain passes to the whole working macro's
 actual-reader image cell. The image retains all prior coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

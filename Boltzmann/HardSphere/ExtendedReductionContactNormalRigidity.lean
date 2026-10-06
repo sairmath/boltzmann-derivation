@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedReductionCollisionPairRigidity
-import Boltzmann.Molecule.AssociatedReductionContactConstraints
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionCollisionPairRigidity
+public import Boltzmann.Molecule.AssociatedReductionContactConstraints
 
 /-!
 # The exact oriented normal at an actual E-event
@@ -24,6 +26,8 @@ These are incoming event identities. They neither replace the event value
 by an outgoing phase nor construct E-dynamics, establish separation, or
 identify a complete governed collision-word branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

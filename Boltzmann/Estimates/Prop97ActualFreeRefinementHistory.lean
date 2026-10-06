@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
-import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
+public import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
 
 /-!
 # Literal history of the same actual free refinement branch
@@ -10,6 +12,8 @@ including their broken segments, are thereby read on the original molecule.
 The fixed side of the first whole cut remains the final suffix.  No tree,
 tally, refiner, goodness certificate or numerical budget is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

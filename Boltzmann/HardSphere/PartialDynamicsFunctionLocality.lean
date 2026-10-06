@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # Closure laws for coordinate-local multipliers
@@ -9,6 +11,8 @@ indicator functions.  This file records the elementary closure properties of
 those products.  The statements concern equality after restriction only; no
 continuity, measurability, or summability property is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

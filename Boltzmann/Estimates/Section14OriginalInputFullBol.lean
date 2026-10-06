@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.Estimates.Section14VelocityTailWeights
-import Boltzmann.Estimates.Section14RetainedVelocityTails
-import Boltzmann.Estimates.Section14SpatialDyadicSum
+module
+
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.Estimates.Section14VelocityTailWeights
+public import Boltzmann.Estimates.Section14RetainedVelocityTails
+public import Boltzmann.Estimates.Section14SpatialDyadicSum
 
 /-!
 # Proposition 14.3: original input product without a velocity cutoff
@@ -12,6 +14,8 @@ Bol estimate. The original output intermediate weight is unchanged. The
 remaining spatial coefficient is the explicit finite Gaussian lattice
 sum; its paper-specific logarithmic bound is not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint
-import Boltzmann.Estimates.Section6ActualRootPaddingReplaySource
-import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
-import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
-import Boltzmann.HardSphere.Section5SpliceInitialReadback
-import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint
+public import Boltzmann.Estimates.Section6ActualRootPaddingReplaySource
+public import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
+public import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
+public import Boltzmann.HardSphere.Section5SpliceInitialReadback
+public import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # The actual positive-layer truncation splice
@@ -17,6 +19,8 @@ Canonical normalization is the existing Remark 5.13 normalization: it fixes
 every original root label pointwise and stays in the same Definition 3.3
 class. Terminal regularity is never assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

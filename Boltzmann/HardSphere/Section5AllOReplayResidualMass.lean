@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.Molecule.Definition73PhysicalLabeledResidualMass
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.Molecule.Definition73PhysicalLabeledResidualMass
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # The original mixed residual time fiber on the selected replay
@@ -25,6 +27,8 @@ fiber an AE property nor identifies the Definition-3.17 strict-prefix rule
 with a replacement oracle. The ordered distributional limit is not asserted
 to be a single-scale mollification of the discontinuous D indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

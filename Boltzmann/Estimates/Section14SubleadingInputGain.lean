@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14SubleadingMaxwellian
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
-import Boltzmann.Molecule.Section14SubleadingInputExpansion
+module
+
+public import Boltzmann.Estimates.Section14SubleadingMaxwellian
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
+public import Boltzmann.Molecule.Section14SubleadingInputExpansion
 
 /-!
 # Actual mixed-input gain before the Section 14.3 cuts
@@ -12,6 +14,8 @@ give exactly the Gaussian factors used in (14.29), at the current beta
 required by Proposition 6.1. The original clock shift and full strict D
 remain in the input. This is an input estimate, not the cut estimate (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualFrontierSourceVolume
-import Boltzmann.Estimates.Prop1217ActualSingletonConditionalSource
-import Boltzmann.Molecule.Definition814GeneralCutOutputAtomKernel
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualFrontierSourceVolume
+public import Boltzmann.Estimates.Prop1217ActualSingletonConditionalSource
+public import Boltzmann.Molecule.Definition814GeneralCutOutputAtomKernel
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # The actual original frontier and conditional native Choice1 head
@@ -26,6 +28,8 @@ its marginal by native top volume, or remove the actual original rest.
 Those additional source-chart obligations remain for the strong-pair
 consumer. No Parent-convexity, embedding or source-law premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

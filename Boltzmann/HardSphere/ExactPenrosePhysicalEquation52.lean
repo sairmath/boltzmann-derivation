@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.RootedPenroseMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.RootedPenroseMolecule
 
 /-!
 # Physical equation (5.2)
@@ -39,6 +41,8 @@ file does not prove representative invariance, construct the finite class
 enumeration, or derive existence or uniqueness from the current molecule
 API.  The unrestricted equation-(5.2) theorem is left unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

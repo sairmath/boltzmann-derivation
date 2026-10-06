@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualEmptyEndLiftB
+module
+
+public import Boltzmann.Estimates.Section92ActualEmptyEndLiftB
 
 /-!
 # The terminal integration of the matched empty ends: the integration tools
@@ -38,6 +40,8 @@ tools of that integration.
 No estimate of the fold is proved here; `MatchedEmptyTerminalWTargetB` is
 proved in `Section92ActualMatchedEmptyTerminalProof2B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

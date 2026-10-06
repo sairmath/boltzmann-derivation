@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
 
 /-!
 # The actual weighted Covered test supplies its same-frame C-three event
@@ -14,6 +16,8 @@ transports to the SAME target state, so the original port witness applies
 at the computed canonical component frame. No event, source alignment,
 velocity cap or integral rate is supplied as an additional premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

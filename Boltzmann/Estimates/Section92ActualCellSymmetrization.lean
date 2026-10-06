@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Symmetrizing the cells of a Proposition 9.7 word in the empty-end coordinates
@@ -54,6 +56,8 @@ are unchanged.
 No measure, integral, support or goodness statement is made here (see
 `Section92ActualCellSymmetrizationOutput`). The donor is arbitrary in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

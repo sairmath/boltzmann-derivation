@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition53DisjointReductionAtomTimesAE
+module
+
+public import Boltzmann.HardSphere.Definition53DisjointReductionAtomTimesAE
 
 /-!
 # Actual admissibility of the physical cluster product
@@ -15,6 +17,8 @@ a second cluster's discontinuity at any one cluster collision. Thus the
 global path satisfies the exact two-particle discontinuity and outgoing
 collision law. Global admissibility is a conclusion, not an extra premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

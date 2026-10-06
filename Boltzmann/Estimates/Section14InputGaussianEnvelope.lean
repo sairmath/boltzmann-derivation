@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.LatticeBallsCoverDimension
+module
+
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
 
 /-! # Section 14: the original finite Bol norm controls every input by a Gaussian -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

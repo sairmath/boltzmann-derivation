@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualRootSeriesIntegrable
+module
+
+public import Boltzmann.Estimates.Section14ActualRootSeriesIntegrable
 
 /-! # Equation (14.20): the actual series in the original gain-loss integration order -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

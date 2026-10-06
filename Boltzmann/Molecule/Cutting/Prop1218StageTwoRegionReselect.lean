@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSurvivorMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSurvivorMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
 
 /-!
 # Selecting the next two-mark region inside the fixed original carrier
@@ -16,6 +18,8 @@ the newly proved two-mark count; it does not replace the original carrier.
 No current canonical UD, upper degree bound, forest, no-reverse condition
 or caller-provided selection certificate is needed for these choices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
 
 /-!
 # Original connection lower bound on the SAME core action positions
@@ -10,6 +12,8 @@ selective refinement changes the actual free leaves. The original
 connection bound, its denominator ten and constant ten-to-the-fifth
 remain unchanged. No physical good count is assumed in this adapter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

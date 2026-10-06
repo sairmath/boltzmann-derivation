@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualClockWordSectorGain
-import Boltzmann.Estimates.ActualCappedSourceSectorSum
+module
+
+public import Boltzmann.Estimates.ActualClockWordSectorGain
+public import Boltzmann.Estimates.ActualCappedSourceSectorSum
 
 /-!
 # The complete actual clock-word product in the original source-sector sum
@@ -12,6 +14,8 @@ earlier-P6.1 localization sum supply the remainder internally. No supplied
 word-gain estimate, finite remainder, physical goodCount, uniform sharp
 terminal cost or cap/uncovered-tail closure is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

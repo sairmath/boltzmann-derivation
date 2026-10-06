@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
+module
+
+public import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
 
 /-!
 # Existing actual-cut sequences in a fixed original root-label fiber
@@ -8,6 +10,8 @@ fiber H. Every root family, actual piece and interface map remains the
 existing one. The original full reassembly theorem applies by equality
 elimination, with no additional structural or labeling premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

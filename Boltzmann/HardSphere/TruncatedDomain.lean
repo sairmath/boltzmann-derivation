@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.TruncatedDynamics
-import Mathlib.Order.Partition.Finpartition
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # The truncated and error domains and their comparison dynamics
@@ -35,6 +37,8 @@ trajectory-coincidence proposition, both flow-operator conclusions are proved
 from the fiber-sum definition (3.4); summability remains an explicit input
 because `modifiedFlowOperator` deliberately exposes that analytic boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

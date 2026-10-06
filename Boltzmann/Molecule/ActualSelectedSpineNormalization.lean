@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualNormalThreeNormalization
+module
+
+public import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
 
 /-!
 # The actual epsilon factor stays on each retained native spine operator
@@ -20,6 +22,8 @@ Scope: separated selected normal nodes of the existing actual O free spine.
 No arbitrary C/fixed-subtree coverage, fixed-theta source equality, or final
 trace-flux identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSimultaneousNativeZero
-import Boltzmann.Molecule.ActualJointZeroAnchor
-import Boltzmann.Molecule.ActualSpectatorProfilePairing
+module
+
+public import Boltzmann.Molecule.ActualSimultaneousNativeZero
+public import Boltzmann.Molecule.ActualJointZeroAnchor
+public import Boltzmann.Molecule.ActualSpectatorProfilePairing
 
 /-!
 # Native radial pairing on the SAME complete actual joint residual source
@@ -23,6 +25,8 @@ This is a necessary actual-source application, not a singular-measure
 identity or complete P8.18. No source/pair/anchor independence premise is
 introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

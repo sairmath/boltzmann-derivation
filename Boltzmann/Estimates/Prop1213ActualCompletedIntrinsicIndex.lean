@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
+module
+
+public import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
 
 /-!
 # Canonical local thin indices with both current and original budgets
@@ -8,6 +10,8 @@ cut's Definition 12.8 index once. Retain its intrinsic current physical
 rho bound before applying the original queried-layer budget. The same
 index also retains its forest, order and actual zero/cluster criterion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

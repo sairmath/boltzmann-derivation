@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAllOReadback
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+module
+
+public import Boltzmann.HardSphere.Section14ActualAllOReadback
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
 
 /-!
 # The actual all-O signed native operator
@@ -9,6 +11,8 @@ signed multiplier remains present at the inverse physical input. This
 is the all-O operator readback used before its physical marginal is
 changed to the original retained contact-kernel coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

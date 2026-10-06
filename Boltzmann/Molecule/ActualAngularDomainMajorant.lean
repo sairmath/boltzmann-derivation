@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAngularSourceMajorant
-import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
+module
+
+public import Boltzmann.Molecule.ActualAngularSourceMajorant
+public import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
 
 /-!
 # One complete angular majorant on the actual velocity and time domain
@@ -13,6 +15,8 @@ There is no division by flux or weighted-to-unweighted AE inference.
 
 The next actual Gaussian consumer supplies the two source facts internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

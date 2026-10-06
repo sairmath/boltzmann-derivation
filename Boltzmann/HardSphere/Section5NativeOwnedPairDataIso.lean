@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section5CanonicalAmbientAllowedFactors
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Section5CanonicalOwnedPhysical
-import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
-import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
-import Boltzmann.HardSphere.Section5RetainedWeightInputLocality
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalAmbientAllowedFactors
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Section5CanonicalOwnedPhysical
+public import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
+public import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
+public import Boltzmann.HardSphere.Section5RetainedWeightInputLocality
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # Actual native owned-pair interaction under molecule data isomorphism
@@ -19,6 +21,8 @@ Both ambient-to-native steps use Fubini and a good complementary slice.
 The final target native conull set precedes all original raw edge pairs at
 the fixed actual window. No claim about unordered AL-prime sets is made.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

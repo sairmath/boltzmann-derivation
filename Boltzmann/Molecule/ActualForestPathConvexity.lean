@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.TreeCount
-import Boltzmann.Molecule.Cutting.ToyRelativeSelection
-import Boltzmann.Molecule.Cutting.Down
+module
+
+public import Boltzmann.Molecule.Cutting.TreeCount
+public import Boltzmann.Molecule.Cutting.ToyRelativeSelection
+public import Boltzmann.Molecule.Cutting.Down
 
 /-!
 # Actual forest path convexity
@@ -28,6 +30,8 @@ This is a path/reachability bridge, not an alternating partition,
 submolecule realization, source identity, or clock-volume estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43PreEventGraphGateBounds
-import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
+module
+
+public import Boltzmann.HardSphere.Definition43PreEventGraphGateBounds
+public import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
 
 /-!
 # All-component bounds after one gated insertion on a specified pre-event graph
@@ -21,6 +23,8 @@ new particle alignment. They are one-step graph bounds, not an asserted
 trajectory invariant or an identification of an arbitrary oracle's
 closed terminal graph with this pre-insertion graph. No new gate is defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

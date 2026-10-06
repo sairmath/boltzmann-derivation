@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5MarkedActualOrderedNaturality
-import Boltzmann.HardSphere.Section5MarkedActualRootMembership
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.HardSphere.Section5PaperNativeDataIso
-import Boltzmann.HardSphere.Section5NativeOwnedPairDataIso
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualOrderedNaturality
+public import Boltzmann.HardSphere.Section5MarkedActualRootMembership
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.HardSphere.Section5PaperNativeDataIso
+public import Boltzmann.HardSphere.Section5NativeOwnedPairDataIso
 
 /-!
 # Complete actual marked native operators under ordered data maps
@@ -16,6 +18,8 @@ only its full line order is required in addition to the data isomorphism.
 The full sign, PAPER and AL-prime weight then passes through the existing
 raw-operator covariance on one output conull set before all densities.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

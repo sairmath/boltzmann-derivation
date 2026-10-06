@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DuhamelAECongruence
-import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
+module
+
+public import Boltzmann.Estimates.DuhamelAECongruence
+public import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 
 /-!
 # Pointwise time integrability for Gaussian candidate Duhamel integrands
@@ -27,6 +29,8 @@ time integral itself. Both subtracted time integrals are first proved
 integrable. The resulting constant is the exact finite collision increment
 coefficient times the given spatial constant and the interval length.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

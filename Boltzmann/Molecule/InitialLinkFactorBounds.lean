@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # Scalar lower bound for the printed initial-link relation
@@ -13,6 +15,8 @@ This scalar fact neither chooses an equality-boundary convention nor supplies
 a forest carrier.  It does not prove the forest majorant, the initial cumulant
 expansion of Proposition 5.18, or a zero-time correlation estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

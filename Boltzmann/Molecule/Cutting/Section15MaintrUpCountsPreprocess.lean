@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsTerminal
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsTerminal
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
 
 /-!
 # Actual MAINTRUP preprocessing shapes and four budget
@@ -10,6 +12,8 @@ actual singleton output. The following genuine current degree-two cleanup
 produces no four output. Thus the four budget is the original seed's
 cardinality, not the number of all cuts. No physical goodness is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.Molecule.Remark513OrbitAverage
+module
+
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.Molecule.Remark513OrbitAverage
 
 /-!
 # The complete coherent error-mark row has the original factorial average
@@ -19,6 +21,8 @@ residual row, assert symmetry of that residual, make a single marked or
 signed Penrose summand constant, or read an actual anchor into the chosen
 error representative. The latter physical AE transport remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

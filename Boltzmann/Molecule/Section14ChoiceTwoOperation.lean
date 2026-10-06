@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterGoodBlocks
-import Boltzmann.Molecule.Section14ClusterGoodTree
+module
+
+public import Boltzmann.Molecule.Section14ClusterGoodBlocks
+public import Boltzmann.Molecule.Section14ClusterGoodTree
 
 /-!
 # Section 14.3 Choice 2: the actual original operation sequence and gain
@@ -9,6 +11,8 @@ piece at a distinct rank. The existing rho decomposition and cluster cap
 turn their total into the printed rho/(10 Gamma) gain. The legal nested
 near/far tree has at most 2^|M| cases and no 33B, Four or 44 output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

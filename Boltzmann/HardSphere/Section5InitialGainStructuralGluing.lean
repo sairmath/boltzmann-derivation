@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # The initial gains through the actual error splice
@@ -10,6 +12,8 @@ bottom-end embedding carries each gain exactly once and reflects every
 ordinary initial link. This is the error-terminal counterpart of the
 regular gain gluing, with no regularity requirement on the error terminal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

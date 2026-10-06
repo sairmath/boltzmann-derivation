@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+module
+
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
 
 /-!
 # Actual backward-fiber domination for the Section 14 error deletion
@@ -10,6 +12,8 @@ extension, both actual recursions give the corresponding Dirac states;
 otherwise the original fiber is zero. This yields domination in EVERY
 top fiber, ready to retain the paper's fixed root before integration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

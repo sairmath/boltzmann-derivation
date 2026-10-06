@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualParentAllBottomNativeKernelGain
-import Boltzmann.Estimates.Prop1217ActualOpposedONativeKernelGain
-import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeKernelGain
-import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeKernelGain
-import Boltzmann.Estimates.Prop1217ActualTwoTopNativeKernelGain
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualParentAllBottomNativeKernelGain
+public import Boltzmann.Estimates.Prop1217ActualOpposedONativeKernelGain
+public import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeKernelGain
+public import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeKernelGain
+public import Boltzmann.Estimates.Prop1217ActualTwoTopNativeKernelGain
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
 
 /-!
 # All anchored original thirty-three-A orientations with pointwise native kernels
@@ -20,6 +22,8 @@ conditions remain unchanged, at the common original threshold and full
 p+3 exponent. Actual arbitrary ancestor/recursive-tail source compatibility
 and physical witness production remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

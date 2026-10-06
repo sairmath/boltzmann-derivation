@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
-import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
+public import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 
 /-!
 # Exact O-deletion transport through a genuine disjoint union
@@ -17,6 +19,8 @@ carriers, endpoint carriers, initial links, layers, and maximal ov-segment
 law must all be transported explicitly before an `AllODeletion` sequence can
 be lifted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

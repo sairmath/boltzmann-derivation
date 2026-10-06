@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
-import Boltzmann.Molecule.Equation588AdjacentInterface
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
+public import Boltzmann.Molecule.Equation588AdjacentInterface
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # The actual Definition 7.1 source parameter in Section 11.6
@@ -12,6 +14,8 @@ recollision contribution individually. The resulting crossing sum has an
 actual maximizing physical layer, with the full layer-count dependence.
 No assertion of Proposition 10.4 is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

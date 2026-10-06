@@ -1,15 +1,17 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationStageIntegral
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointOutputChart
-import Boltzmann.HardSphere.Section5FullSourceDeletion
-import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
-import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
-import Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint
-import Boltzmann.HardSphere.Section5SourcePieceReverseSupport
-import Boltzmann.HardSphere.Section5SourcePieceAllONullImages
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationStageIntegral
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationIntegralSource
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointOutputChart
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
+public import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
+public import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
+public import Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint
+public import Boltzmann.HardSphere.Section5SourcePieceReverseSupport
+public import Boltzmann.HardSphere.Section5SourcePieceAllONullImages
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 
 /-!
 # The actual joint truncation source and its same PLUS mass
@@ -22,6 +24,8 @@ The private mass reader is the final integral step of the original joint
 source injection. It retains the associated epsilon factor, all physical
 birth phases and the corrected gain exactly once.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

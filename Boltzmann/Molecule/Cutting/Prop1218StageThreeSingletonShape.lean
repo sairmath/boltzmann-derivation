@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 
 /-!
 # Original singleton shapes from the actual native state
@@ -13,6 +15,8 @@ an original singleton of shape Two, Three or Four. The native MONO
 property is an input produced at reachable states by the earlier native
 run theorem; no original MONO, shape, step or run certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

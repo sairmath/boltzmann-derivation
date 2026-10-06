@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
-import Boltzmann.Estimates.PhysicalCollisionDerivativeDifference
-import Boltzmann.Estimates.FrozenGainLossDerivativeStability
-import Boltzmann.Estimates.GaussianCubicTimeIntegral
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
+public import Boltzmann.Estimates.PhysicalCollisionDerivativeDifference
+public import Boltzmann.Estimates.FrozenGainLossDerivativeStability
+public import Boltzmann.Estimates.GaussianCubicTimeIntegral
 
 /-!
 # Actual same-initial physical derivative comparison under one schedule
@@ -26,6 +28,8 @@ one-step comparison with explicit finite numerical time coefficients,
 not derivative Cauchy convergence, differentiability
 of the current density or limit, or an ordinary Bol-norm theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

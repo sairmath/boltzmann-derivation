@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
 
 /-!
 # Actual closed-prefix line-graph connectivity
@@ -14,6 +16,8 @@ connected to itself in this graph without intersecting the selected atoms.
 Only connectivity is identified here. No cycle, rank, deletion count or
 single-root bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

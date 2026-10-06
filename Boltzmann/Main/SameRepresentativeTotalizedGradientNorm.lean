@@ -1,6 +1,8 @@
-import Boltzmann.Main.ClosedHorizonIncrementPropagation
-import Boltzmann.Estimates.CoordinateQuotientBolControl
-import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
+module
+
+public import Boltzmann.Main.ClosedHorizonIncrementPropagation
+public import Boltzmann.Estimates.CoordinateQuotientBolControl
+public import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
 
 /-!
 # Original-source ordinary totalized-gradient norm for the same representative
@@ -28,6 +30,8 @@ bound. This does not discharge the paper's general solution-class
 convention or an everywhere-classical interpretation of (A.5), and does
 not prove the differentiated collision equation or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

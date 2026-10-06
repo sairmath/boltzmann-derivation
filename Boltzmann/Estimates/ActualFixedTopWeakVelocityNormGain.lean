@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Original velocity-event output controlled by the SAME sharp input norm
@@ -23,6 +25,8 @@ This is velocity-event restriction with the unselected sharp test's norm,
 not a claim about the selected test's own norm, arbitrary Borel traces,
 all spatial/time alternatives, physical profiles or full P9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

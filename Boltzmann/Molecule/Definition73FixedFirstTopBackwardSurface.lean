@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ReverseLiveOwnerSwap
-import Boltzmann.Molecule.Definition73FixedTopBackwardPrefixSurface
+module
+
+public import Boltzmann.Molecule.Definition73ReverseLiveOwnerSwap
+public import Boltzmann.Molecule.Definition73FixedTopBackwardPrefixSurface
 
 /-!
 # Actual backward-history surface with the original first owner anchored
@@ -28,6 +30,8 @@ These are local/intermediate top phases at the actual scheduled atom.
 Global fixed-top-end membership, terminal identification, mixed fixed ends,
 unrestricted Delta and the complete cut/star operator are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

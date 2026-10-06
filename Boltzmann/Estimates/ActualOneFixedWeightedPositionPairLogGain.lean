@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
+module
+
+public import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
 
 /-!
 # Original one-fixed-bottom weighted position-pair gain
@@ -29,6 +31,8 @@ regular retained-bottom-source weighted position-pair case for d>=2,
 not other fixed orientations, ambient essential-supremum transfer,
 unrestricted Delta, complete Proposition 9.2/9.7 or Section 6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

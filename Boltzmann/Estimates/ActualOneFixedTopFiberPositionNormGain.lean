@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual second-TOP position center may depend on the fixed tuple
@@ -29,6 +31,8 @@ center premise is supplied. This is the continuous compact sharp subclass
 and top1 near-position branch, not near/far weighting, other legal slots,
 arbitrary measurable trace, unrestricted Delta or full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

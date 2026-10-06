@@ -1,5 +1,7 @@
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Closed-interval propagation from one uniform forward step
@@ -12,6 +14,8 @@ One fixed positive step and the property at zero suffice, including both
 endpoints of every step and the zero-horizon singleton. Negative horizons
 have an empty conclusion carrier and need no extra sign hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalPresentation
-import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
-import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
-import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalPresentation
+public import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
+public import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
+public import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
 
 /-!
 # Timed actual joined-pair interactions on physical created presentations
@@ -13,6 +15,8 @@ the interaction event. This is stronger than transporting existence of an
 unspecified contact and is the input needed for literal O-time ordering.
 One canonical docking proof serves both body and stronger timed events.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

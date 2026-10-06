@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
-import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
-import Boltzmann.Estimates.Section92Eq954InputsB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
+public import Boltzmann.Estimates.Section92Eq954InputsB
 
 /-!
 # The deficit chain of Section 9.2 at incoming-witness choices
@@ -56,6 +58,8 @@ suffixed `W`; the private helpers of the originals are copied verbatim).
 No node or terminal transfer is produced, at witness choices or otherwise, and
 neither of the two other named producers of Theorem 1 is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

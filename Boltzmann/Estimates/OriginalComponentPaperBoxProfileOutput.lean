@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalComponentSharpNormProfileOutput
-import Boltzmann.Molecule.OriginalSharpCompactExtension
+module
+
+public import Boltzmann.Estimates.OriginalComponentSharpNormProfileOutput
+public import Boltzmann.Molecule.OriginalSharpCompactExtension
 
 /-!
 # Original all-case component output from the printed phase boxes
@@ -19,6 +21,8 @@ The original canonical upsilon, full fixed carrier, signed clocks and
 maximum of real exponents are unchanged. Arbitrary discontinuous inputs,
 the free-upsilon Case3 extension and unrestricted Delta remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

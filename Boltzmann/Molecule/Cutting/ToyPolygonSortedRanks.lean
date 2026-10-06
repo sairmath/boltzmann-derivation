@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
-import Boltzmann.Molecule.Cutting.ToyPolygonFixedLabels
-import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
-import Boltzmann.Molecule.Cutting.ToySortedGhost
-import Mathlib.Order.Fin.Basic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
+public import Boltzmann.Molecule.Cutting.ToyPolygonFixedLabels
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
+public import Boltzmann.Molecule.Cutting.ToySortedGhost
+public import Mathlib.Order.Fin.Basic
 
 /-!
 # Canonical sorting at an original polygon group time
@@ -14,6 +16,8 @@ difference, between pairs by actual crossing-height order, and at the odd
 group endpoints by the two actual fixed-label coordinates. No key order or
 rank identity is supplied as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

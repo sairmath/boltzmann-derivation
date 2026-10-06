@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Complete-component ownership in the actual finite assembly
@@ -15,6 +17,8 @@ branches of `definition514Equation561FiniteAssemblyConsLineEmbedding`.
 Empty retained summands and atom-free particle lines remain permitted.
 This is component ownership, not canonical single-root or decoder recovery.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

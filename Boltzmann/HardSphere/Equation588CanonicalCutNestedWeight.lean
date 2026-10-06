@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CanonicalCutSourceCoordinates
-import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+module
+
+public import Boltzmann.HardSphere.Equation588CanonicalCutSourceCoordinates
+public import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
 
 /-!
 # Complete independent canonical-cut/source nested weights
@@ -8,6 +10,8 @@ This file transports only proved root and forest equalities. Each next
 source step receives the entire preceding integral. Prior AE equality is
 propagated by the original supported physical-query null-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

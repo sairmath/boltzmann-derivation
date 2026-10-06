@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Definition128
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Definition128
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Proposition 12.9(6)-(8): transferring Proposition 10.4 through refining
@@ -389,6 +391,8 @@ and `tr129ClauseEightRho`, the latter with its constant as a parameter.
     `RawIncidence.fcn_def128_fibersConnected`, so nothing there is left
     assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

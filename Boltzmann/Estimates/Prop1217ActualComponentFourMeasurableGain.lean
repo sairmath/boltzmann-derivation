@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
-import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableBound
+public import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
 
 /-!
 # Actual whole Four three-way gain for measurable raw tests
@@ -12,6 +14,8 @@ once their native support is supplied, without an ambient norm trace.
 The same legal pair, O exclusions, external center, full real exponents,
 threshold, normalization and inverse epsilon factor remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

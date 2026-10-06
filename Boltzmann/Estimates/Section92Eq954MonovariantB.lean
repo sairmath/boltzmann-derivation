@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section92Eq954PortChargeB
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+module
+
+public import Boltzmann.Estimates.Section92Eq954PortChargeB
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
 
 /-!
 # The `3|M| − |E*|` monovariant of (9.54) on a leaf
@@ -38,6 +40,8 @@ deletions kept.
   followed by such a cut molecule,
   `#{2,33} + (#atoms(source) − #atoms(target)) ≤ ρ + #ee(target) + #{4,44}`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

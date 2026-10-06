@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedOrderedEvents
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentOrder
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixLineCarriers
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedOrderedEvents
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixParentOrder
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixLineCarriers
 
 /-!
 # Actual incoming events on the constructed prefix incidence
@@ -18,6 +20,8 @@ is included. Physical dimension and diameter are the unchanged parameters
 of the actual collision word; this structural transport requires no new
 dimension or positivity premise beyond those actual witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

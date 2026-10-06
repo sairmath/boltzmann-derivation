@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Recollision
+module
+
+public import Boltzmann.Molecule.Recollision
 
 /-!
 # First entry and first exit
@@ -139,6 +141,8 @@ by the caller.
    `P1124FirstExit` in `Boltzmann/Molecule/Cutting/Proposition1124.lean`
    still carry the step as assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

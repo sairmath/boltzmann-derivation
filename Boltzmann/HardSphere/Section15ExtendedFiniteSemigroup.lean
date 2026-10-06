@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
-import Boltzmann.HardSphere.ExtendedCertificateRestart
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+module
+
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+public import Boltzmann.HardSphere.ExtendedCertificateRestart
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
 
 /-!
 # E semigroup from actual finite histories, with no semigroup input
@@ -14,6 +16,8 @@ set. Proved finite-history uniqueness identifies it with the selected
 continuation. One initial AE set works for all continuation times after
 this fixed restart; no common AE set for all restart times is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

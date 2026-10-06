@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
 
 /-!
 # Soundness of the actual tally and its subsequent legal history
@@ -11,6 +13,8 @@ consumer locates the dead witness in the literal preceding list. This
 public producer is needed when Lemma 12.6 is applied again after a real
 refinement branch; no Sound certificate is a new input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
-import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
-import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalSupport
-import Boltzmann.Molecule.Definition93ActualDistinctLayerIncomingSourceGain
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
+public import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalSupport
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerIncomingSourceGain
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Different original layers give the actual original-test nested-source gain
@@ -30,6 +32,8 @@ remain. The conclusion is actual outer L1 and a literal original-normalized
 nested-source bound, not every-original-fiber disintegration, a physical
 weak-contact indicator equality or a claim covering all Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

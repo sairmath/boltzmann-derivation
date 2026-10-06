@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition45
-import Boltzmann.Statistical.ContactBoundary
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.Logic.Equiv.List
+module
+
+public import Boltzmann.HardSphere.Proposition45
+public import Boltzmann.Statistical.ContactBoundary
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.Logic.Equiv.List
 
 /-!
 # Alexander's countable exceptional-set construction
@@ -26,6 +28,8 @@ one-collision branch maps, and unique global trajectory construction remain
 separate dependencies.  All countability claims use rational times; no
 uncountable union over real event times is taken.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

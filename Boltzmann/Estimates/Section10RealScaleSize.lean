@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
-import Boltzmann.Estimates.Section10NaturalCapSize
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
+public import Boltzmann.Estimates.Section10NaturalCapSize
 
 /-!
 # Proposition 10.4(1) from the original real-scale regular-F clauses
@@ -10,6 +12,8 @@ inclusion supplies the existing parameter-only raw-carrier bounds. The
 real recurrence, evaluated before any ceiling, supplies their logarithmic
 size. No quantitative enumeration statement from Proposition 7.2 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCellGain
-import Boltzmann.Molecule.Cutting.Section15ExportDownDecoding
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCellGain
+public import Boltzmann.Molecule.Cutting.Section15ExportDownDecoding
 
 /-!
 # Section 15 DOWN exports: Proposition 15.1's conclusion with the full (9.23) gaps
@@ -24,6 +26,8 @@ the gain (15.1). Its `{33B}` goodness is the one-pair Definition 9.4(3c).
 
 Nonclaims: no tree, inventory or gain is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

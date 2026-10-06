@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.PositiveFluxPolarWeight
-import Boltzmann.HardSphere.FixedNormalPositiveFlux
-import Boltzmann.HardSphere.NativePerpendicularProfile
-import Boltzmann.HardSphere.ActualOutputNormal
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.HardSphere.PositiveFluxPolarWeight
+public import Boltzmann.HardSphere.FixedNormalPositiveFlux
+public import Boltzmann.HardSphere.NativePerpendicularProfile
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # The actual positive-flux first-output velocity disintegration
@@ -23,6 +25,8 @@ is a whole-joint-test identity, not an inference from ambient null pullback
 or support. It does not yet compose both original opposed C/C atoms or
 justify the remaining profile/time limit exchanges in the full Case 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

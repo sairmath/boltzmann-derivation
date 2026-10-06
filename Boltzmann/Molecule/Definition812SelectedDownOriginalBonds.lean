@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812OriginalBondOutput
-import Boltzmann.Molecule.Definition814SelectedChildCarrier
+module
+
+public import Boltzmann.Molecule.Definition812OriginalBondOutput
+public import Boltzmann.Molecule.Definition814SelectedChildCarrier
 
 /-!
 # Selected downward outputs retain the actual selected original child bonds
@@ -17,6 +19,8 @@ the literal singleton local atom selection, with atoms outside the segment
 unrestricted. These are original carrier and ordered-model results, not a
 standalone output molecule or a complete operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
 
 /-!
 # The regular collapsed-tail boundary from two analytic fields
@@ -20,6 +22,8 @@ summability is not touched: the placement fibers are finite but the
 ambient/subset index runs over all tail numbers, so that field stays a real
 convergence assumption.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

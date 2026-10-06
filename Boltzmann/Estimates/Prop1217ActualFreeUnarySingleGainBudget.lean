@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217CorrectedGoodSingleGainBudget
-import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
+module
+
+public import Boltzmann.Estimates.Prop1217CorrectedGoodSingleGainBudget
+public import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
 
 /-!
 # Actual retained unary charges share the free-output gain factor
@@ -11,6 +13,8 @@ an upsilon for these actual unaries and half an upsilon for the corrected
 good increase, through the Sound-output producer. The original free/fixed
 factor partition remains exact; no second gain factor is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

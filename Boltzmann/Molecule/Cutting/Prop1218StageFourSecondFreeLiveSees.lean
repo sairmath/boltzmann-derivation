@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 
 /-!
 # Original live segments in later states of the actual standalone output
@@ -10,6 +12,8 @@ deletion laws then transport later intactness through both standalone
 outputs. The already proved intact visibility law retains the literal
 original port and its direction, including at O-atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

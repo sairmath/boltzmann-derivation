@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # Locality of the certified overlap-order indicator in equation (5.10)
@@ -17,6 +19,8 @@ The proof below transports the entire reduction together with its particle-line
 and O-atom event-pair laws.  It does not replace the certified schedule by a
 weaker list of overlap times.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

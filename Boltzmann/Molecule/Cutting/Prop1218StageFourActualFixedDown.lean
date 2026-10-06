@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 
 /-!
 # Stage 4 DOWN on the actual standalone fixed output
@@ -11,6 +13,8 @@ DOWN conditions. The resulting tally serializes that same counted execution
 on the constructed fixed output. The constructed free complement has its
 literal atom cardinality and is strictly smaller than the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

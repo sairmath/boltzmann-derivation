@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Exact associated-to-prescribed relayer on the same incidence
@@ -29,6 +31,8 @@ conditions for a particular word. It does not select a history oracle,
 repair the zero-layer first band, remove terminal events, or identify a
 prescribed flow from its reduction certificate alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

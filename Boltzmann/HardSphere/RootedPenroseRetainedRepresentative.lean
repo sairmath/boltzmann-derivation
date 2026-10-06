@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
-import Boltzmann.HardSphere.RootedPenroseCreationRecollisionCounts
-import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
+module
+
+public import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
+public import Boltzmann.HardSphere.RootedPenroseCreationRecollisionCounts
+public import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
 
 /-!
 # Exact Definition-5.7 representative carried by the retained restriction
@@ -15,6 +17,8 @@ exact retained/discarded component-restriction realization.  No creation
 trace, standalone restriction, or equation-(5.25)--(5.26) reindexing
 bijection is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoState
-import Boltzmann.Molecule.Cutting.CutRegular
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoState
+public import Boltzmann.Molecule.Cutting.CutRegular
 
 /-!
 # Choice 2 on one layer component: degrees at the cut states (cc, P12.11)
@@ -21,6 +23,8 @@ On a full molecule, from a state in which the component is untouched:
 
 Nonclaims: no cut, run, good, Four or count statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

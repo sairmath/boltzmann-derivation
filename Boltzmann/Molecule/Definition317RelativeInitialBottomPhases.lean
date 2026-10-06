@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # Original initial bottom phases in every genuine relative candidate
@@ -10,6 +12,8 @@ including lines with no selected atom, using only the actual supplied
 reduction and closed-history continuation. No cut-time restriction, strict
 domain or global admissibility is needed for this initial reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

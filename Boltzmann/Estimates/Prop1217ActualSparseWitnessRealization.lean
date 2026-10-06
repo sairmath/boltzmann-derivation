@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessMaximum
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessMaximum
 
 /-!
 # Realize a selected finite family of actual good steps in bounded slots
@@ -9,6 +11,8 @@ corresponding slot, and leave the remaining slots empty. The resulting
 code is admissible on the SAME physical state and counts at least the
 selected steps. No sparse-code existence premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

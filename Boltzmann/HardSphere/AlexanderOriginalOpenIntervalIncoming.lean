@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
 
 /-!
 # Strict incoming contacts and matching from local original laws
@@ -23,6 +25,8 @@ bound, externally supplied affine germ or strict-incoming premise is
 assumed. All statements retain the given incoming configuration and the
 explicit membership of the observation time in the open real interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

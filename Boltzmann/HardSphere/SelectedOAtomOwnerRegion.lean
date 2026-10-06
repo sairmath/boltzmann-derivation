@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+module
+
+public import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
 
 /-!
 # Actual owner O-atoms and the original internal selected forest
@@ -23,6 +25,8 @@ full unordered pair of source raw edges. This is not yet an equivalence to
 the physical local forest carrier, a local retained-boundary constructor,
 a deletion-commutation theorem, or a dynamical/operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

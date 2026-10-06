@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
-import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
 
 /-!
 # A separate total PAPER operator on the retained physical carrier
@@ -26,6 +28,8 @@ operator definition, and no unconditional physical equation (5.29) is
 claimed. Multiplier AE identities are not pushed through fiber sums here;
 transport of input exceptional sets remains a separate analytic obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

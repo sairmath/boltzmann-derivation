@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Genuine global maximality from interval carriers and endpoint jumps
@@ -22,6 +24,8 @@ the incoming Iic carrier may be the singleton {0}, and the observation
 horizon may be zero. No additional endpoint-versus-horizon inequality,
 collision law, molecule, phase alignment or physical indicator is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedUnionClassAllocation
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+module
+
+public import Boltzmann.Molecule.ActualNestedUnionClassAllocation
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
 
 /-!
 # The original union source split at its first actual cut
@@ -22,6 +24,8 @@ This is the FIRST split of the full union vector source, not iteration of
 the old one-cut source. Child FF/FX canonical output alignment, radial and
 printed-flux source composition, and the whole nested operator are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

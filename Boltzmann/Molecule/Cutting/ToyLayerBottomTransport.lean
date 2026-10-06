@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomDescent
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomDescent
 
 /-!
 # Prefix connection and cyclic-component transport
@@ -7,6 +9,8 @@ All paths stay in the literal half-open slab used by Definition 11.23.
 The cyclic-component alternative records a positive rank in the component
 met by the displayed line, not a cycle elsewhere in the molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

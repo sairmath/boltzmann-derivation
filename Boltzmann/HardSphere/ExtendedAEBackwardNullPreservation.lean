@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
-import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
+module
+
+public import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
+public import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
 
 /-!
 # Backward-null nonsingularity of the actual raw E-query
@@ -19,6 +21,8 @@ allows a query state to satisfy the original Alexander good-state
 properties at a fixed restart query. No semigroup or shifted certificate
 is silently assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

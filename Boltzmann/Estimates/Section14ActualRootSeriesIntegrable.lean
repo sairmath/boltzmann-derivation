@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualQuadraticSeries
+module
+
+public import Boltzmann.Estimates.Section14ActualQuadraticSeries
 
 /-! # Proposition 14.4: genuine integrability of the infinite actual root series -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

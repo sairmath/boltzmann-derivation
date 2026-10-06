@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
-import Boltzmann.Statistical.ConfigurationAppendMeasure
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
 
 /-!
 # Equation (3.14) at almost every retained configuration
@@ -16,6 +18,8 @@ the tail-integrability clauses: equation (4.13) holds inside every tail
 integral at almost every `z`, and (3.14) holds at almost every `z` under the
 two series convergences alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

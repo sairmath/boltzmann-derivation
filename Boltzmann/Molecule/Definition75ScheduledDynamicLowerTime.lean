@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedStateMutation
+module
+
+public import Boltzmann.Molecule.Definition73FixedStateMutation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

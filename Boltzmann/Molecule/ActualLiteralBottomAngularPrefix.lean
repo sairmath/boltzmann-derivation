@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualBottomNormalizedTerminalConsumer
-import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
+module
+
+public import Boltzmann.Molecule.ActualBottomNormalizedTerminalConsumer
+public import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
 
 /-!
 # The actual literal bottom-C input consumes one selected angular prefix
@@ -16,6 +18,8 @@ The normalized rest, complete Q, signed clocks and all other components
 remain. This is one selected extraction, not a general mixed-source theorem
 or the subsequent multiple-selection, gain or volume estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

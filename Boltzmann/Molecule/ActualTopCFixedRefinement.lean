@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCNativeSource
-import Boltzmann.Molecule.ActualTerminalNativeRecoveredSource
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeSource
+public import Boltzmann.Molecule.ActualTerminalNativeRecoveredSource
 
 /-!
 # One genuine native refinement of the actual top-C fixed child
@@ -16,6 +18,8 @@ tree or a bottom-oriented result. Neither fullness of B nor a conditional
 source equation is assumed. Empty coordinates, signed clocks and possibly
 infinite nonnegative integrals are retained without mass normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

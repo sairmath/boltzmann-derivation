@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualSelectedThinSource
-import Boltzmann.Estimates.Prop1213ActualZeroFiber
+module
+
+public import Boltzmann.Estimates.Prop1215ActualSelectedThinSource
+public import Boltzmann.Estimates.Prop1213ActualZeroFiber
 
 /-!
 # The same actual selected source supplies its zero-component law
@@ -10,6 +12,8 @@ layers the zero fiber is the whole physical layer. Thus every zero fiber
 is closed in its current physical layer and has at most its component
 count. The earlier positive-fiber budget still refers to original M.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

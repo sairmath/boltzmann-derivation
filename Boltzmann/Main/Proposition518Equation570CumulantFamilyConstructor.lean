@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation570PenroseCumulantConstruction
+module
+
+public import Boltzmann.Main.Proposition518Equation570PenroseCumulantConstruction
 
 /-!
 # Finite-carrier constructor for the equation-(5.70) cumulant family
@@ -37,6 +39,8 @@ is inferred.  The module does not alter a `Proposition325Dependencies`
 package, prove equation (3.15), Proposition 5.18, an estimate, a rate, or
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

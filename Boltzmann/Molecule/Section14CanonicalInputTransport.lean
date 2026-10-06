@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14CanonicalRetainedTransport
-import Boltzmann.Molecule.Section14InputPointwiseTwist
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+module
+
+public import Boltzmann.Molecule.Section14CanonicalRetainedTransport
+public import Boltzmann.Molecule.Section14InputPointwiseTwist
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
 
 /-!
 # Proposition 14.2: the literal normalized input under representative change
@@ -12,6 +14,8 @@ normalization. The overlap sign is counted on the actual original atoms.
 This is an identity for the existing regular integral, not yet its
 identification with the prescribed physical IN of (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

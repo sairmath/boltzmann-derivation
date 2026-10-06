@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TwistFixedTopIntegral
-import Boltzmann.Molecule.Section14InputWholeRawTwist
+module
+
+public import Boltzmann.Molecule.Section14TwistFixedTopIntegral
+public import Boltzmann.Molecule.Section14InputWholeRawTwist
 
 /-!
 # Proposition 14.2: the literal signed input in actual fixed-top fibers
@@ -16,6 +18,8 @@ The conclusion is almost everywhere in the original fixed-top volume,
 for this input g. It concerns the existing regular kernel and does not
 claim a pointwise physical-root operator identity or class-sum closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

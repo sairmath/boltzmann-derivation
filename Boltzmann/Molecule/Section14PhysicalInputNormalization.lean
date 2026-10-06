@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14InputTwist
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Section14InputTwist
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # The actual input normalization used in (14.2)
@@ -14,6 +16,8 @@ This supplies the input part of the physical leading-term identification
 needed by Proposition 6.1. It does not identify the prescribed-flow measure
 with the retained integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

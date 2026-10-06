@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+module
+
+public import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
 
 /-!
 # Choice1 descent on the literal parent-convex free output
@@ -10,6 +12,8 @@ same selected carrier, and true ov-visibility transports each segment to
 the literal free output. No output forest or descendant-chain premise is
 assumed; no deletion-prefix strengthening is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

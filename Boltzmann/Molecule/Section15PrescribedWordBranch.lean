@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualHistoryWordBranch
-import Boltzmann.Molecule.Section15PrescribedWordMatcher
+module
+
+public import Boltzmann.Molecule.ActualHistoryWordBranch
+public import Boltzmann.Molecule.Section15PrescribedWordMatcher
 
 /-!
 # The actual prescribed matcher supplies the measurable word-rule branches
@@ -15,6 +17,8 @@ No selected-flow partition, physical coverage or rigidity is asserted here.
 Those must be proved before these local branches establish flow measurability.
 The original geometric Definition-3.17 identification remains separate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

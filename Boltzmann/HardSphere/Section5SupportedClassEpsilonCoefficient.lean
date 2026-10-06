@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
 
 /-!
 # Absorbing the actual supported-class coefficient in (5.46)
@@ -11,6 +13,8 @@ the resulting fixed base is passed to the logarithmic absorber. Raising
 that base inequality to the original particle budget retains the exact
 negative epsilon exponent required by the supported-class sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

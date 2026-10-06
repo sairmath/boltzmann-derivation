@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
 
 /-!
 # Recognizing actual zero-collision chronology cells
@@ -10,6 +12,8 @@ the endpoint-safe affine theorem transfers this fact to the entire
 closed free-transport horizon. The zero horizon is handled independently
 without asking for an impossible strict interval from a time to itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

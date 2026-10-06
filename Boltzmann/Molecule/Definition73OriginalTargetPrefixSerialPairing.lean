@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPorts
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPorts
 
 /-!
 # Exact original serial pairing of strict-prefix ports
@@ -17,6 +19,8 @@ word bond with the same original edge, erase original initial links, or
 identify fixed original ends with free word ends. Fullness, global edge
 transport, lifespans and prescribed-oracle acceptance are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

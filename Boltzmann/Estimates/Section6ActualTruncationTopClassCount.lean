@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
-import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
-import Boltzmann.HardSphere.Remark513Equation532Normalization
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
+public import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
+public import Boltzmann.HardSphere.Remark513Equation532Normalization
 
 /-!
 # A quantitative code for the one-layer truncation top classes
@@ -10,6 +12,8 @@ class is sent to a normalized zero-link single-layer molecule whose raw
 counts are bounded by the top clause.  The already proved bounded-molecule
 code then gives an explicit count; no numerical epsilon estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

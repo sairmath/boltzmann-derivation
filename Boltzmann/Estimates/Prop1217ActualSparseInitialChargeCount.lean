@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
 
 /-!
 # Sparse actual witnesses retain the initial good-or-33A charge
@@ -10,6 +12,8 @@ their distinct, valid selected steps form a subset with the same cardinality.
 Each charged step then maps to its own actual component-list position.
 The union predicate counts a good ThirtyThreeA step only once.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

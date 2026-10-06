@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.Molecule.Cutting.Section15BadPrefixGraph
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixGraph
 
 /-!
 # The exact Definition-4.3 cap rule on a finite unlayered collision graph
@@ -17,6 +19,8 @@ not a constructed all-time dynamics, a semantic layered oracle, or a new
 physical error. At an actual collision it must be applied to the graph
 before that event; a closed graph with a terminal edge is not that graph.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

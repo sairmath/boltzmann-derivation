@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73MeasurableFinalReader
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Definition73MeasurableFinalReader
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Measurable complete associated-state readers for Chapter 5
@@ -11,6 +13,8 @@ extension reads the entire original edge/time state. This reuses regular
 extension uniqueness; no new dynamics or measurable selection assumption
 is introduced. The physical reader retains the original bottom clock.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

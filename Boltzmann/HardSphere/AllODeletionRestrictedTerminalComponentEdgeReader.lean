@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentPhysicalIso
-import Boltzmann.HardSphere.AllODeletionRestrictedEdgeNaturality
-import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentPhysicalIso
+public import Boltzmann.HardSphere.AllODeletionRestrictedEdgeNaturality
+public import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
 
 /-!
 # Literal raw-edge readers for the existing restricted terminal comparison
@@ -21,6 +23,8 @@ from the already proved ancestry law of the same normal-form comparison.
 No additional isomorphism, component identification, prescribed-flow law,
 or truncated-interaction/order compatibility is assumed or constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

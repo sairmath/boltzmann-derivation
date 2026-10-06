@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
-import Mathlib.Data.Fintype.Sort
+module
+
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
+public import Mathlib.Data.Fintype.Sort
 
 /-!
 # The original overlap schedule from actual contact times
@@ -11,6 +13,8 @@ The schedule is a proof witness on the original selected set, not a new
 index in the Penrose sum. Realization by a mixed molecule is a separate
 construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

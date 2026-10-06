@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Exact component accounting when initial forest edges are deleted
@@ -9,6 +11,8 @@ tree yields q+1 components. Here the statement is proved for a whole
 forest, preserving isolated vertices and every edge identity. The
 component increment equals exactly the number of deleted edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

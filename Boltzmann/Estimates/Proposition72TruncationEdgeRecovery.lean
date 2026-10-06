@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationPortEdgeKernel
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationPortEdgeKernel
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Complete original raw-edge recovery for truncation codes
@@ -9,6 +11,8 @@ bijection discharge the existing general edge-recovery construction.
 Every original edge, its exact incident-port fiber and owner are retained.
 Fixed/free form preservation is the next separate step.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

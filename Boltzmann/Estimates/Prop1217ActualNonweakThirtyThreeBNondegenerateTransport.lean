@@ -1,14 +1,16 @@
-import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
-import Boltzmann.Estimates.Prop1217ActualFreeBondShapes
-import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
-import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
-import Boltzmann.Molecule.Prop1217ActualPairComponentSeven
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
+public import Boltzmann.Estimates.Prop1217ActualFreeBondShapes
+public import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
+public import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+public import Boltzmann.Molecule.Prop1217ActualPairComponentSeven
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Nondegeneracy on the literal actual cut of a nonweak {33B} step
@@ -24,6 +26,8 @@ seven edges proved internally. Empty spectators remain outside this component
 in the preceding actual free output. This is a structural, pointwise reader
 and ND transport, not a wholecell cover or a signed-Q source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

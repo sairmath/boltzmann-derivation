@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualProductTransferIntegral
-import Boltzmann.HardSphere.Section5ActualPenroseInputIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5ActualProductTransferIntegral
+public import Boltzmann.HardSphere.Section5ActualPenroseInputIntegrability
 
 /-!
 # Integrability of genuine canonical geometric output on BODY support
@@ -10,6 +12,8 @@ Both actual null-image laws transport this comparison to complete raw output
 fibers. Joint L1 of the actual product then gives genuine geometric output L1.
 No global geometric-map measurability or alternative replay is asserted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

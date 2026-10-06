@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutLinkActual
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
-import Boltzmann.Molecule.Cutting.ToyCutVariables
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLinkActual
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
+public import Boltzmann.Molecule.Cutting.ToyCutVariables
 
 /-!
 # Complete well-formed molecules for actual C-atom cutting
@@ -12,6 +14,8 @@ boundary assignments. This packages the construction and its proofs without
 assuming any output well-formedness. Its Definition 8.3 interpretation is
 established on C-molecules by the pointwise free/fixed form theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

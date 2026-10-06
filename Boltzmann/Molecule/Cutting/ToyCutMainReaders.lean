@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Common-source readers on the existing actual main execution
@@ -10,6 +12,8 @@ actions preserve the current reader. Every reader has the same source domain.
 Forgetting the decoration recovers the exact existing output list and final
 molecule. This construction does not assert output goodness or a count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

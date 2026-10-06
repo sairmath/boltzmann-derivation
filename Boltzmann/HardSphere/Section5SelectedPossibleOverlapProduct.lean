@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalPossibleOverlapInteractions
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapProduct
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalPossibleOverlapInteractions
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapProduct
 
 /-!
 # The original possible-overlap weight on selected C components
@@ -9,6 +11,8 @@ conditions. The existing actual (5.9) identifies the selected overlap
 product with the selected original pair-union conditions. Unselected
 factors are the multiplicative identity, including the empty selection.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

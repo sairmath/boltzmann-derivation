@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
 
 /-!
 # Good UD connections survive actual isolated removal in either layer
@@ -9,6 +11,8 @@ lower witnesses. Empty boundary forces every original UD bond to remain,
 including every companion of a good connection. The actual native good
 connections therefore retain the complete original count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

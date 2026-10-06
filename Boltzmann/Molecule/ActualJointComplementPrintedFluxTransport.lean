@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualJointComplementResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualJointComplementResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Joint printed-flux transport with all original bottom phases retained
@@ -26,6 +28,8 @@ All original bottom phases, untouched/empty coordinates, signed clocks and
 natural dimensions remain. Integrability is asserted only as an equivalence.
 This is not a profile limit, physical indicator or global Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

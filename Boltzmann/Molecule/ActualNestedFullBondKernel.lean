@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedRootSource
+module
+
+public import Boltzmann.Molecule.ActualNestedRootSource
 
 /-!
 # Actual nested full-bond chain and copy families
@@ -17,6 +19,8 @@ consumer may keep the first-fixed fiber at the WHOLE reconstructed parent-free
 tuple. This module does not claim the radial/printed-flux source identity,
 independent canonical child-bond identification for old stars, or P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
 
 /-!
 # A time-window estimate for the actual one-fixed-top source
@@ -22,6 +24,8 @@ normalized. There is no source-law, input L1, finite-source, ambient-AE
 restriction, positive-window replacement or physical-fiber premise.
 No other weak event, logarithmic corollary or full Proposition9.2 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

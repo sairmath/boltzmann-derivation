@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PrescribedCanonicalWord
-import Boltzmann.HardSphere.Section15PrescribedGlobalCollisionBound
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedCanonicalWord
+public import Boltzmann.HardSphere.Section15PrescribedGlobalCollisionBound
 
 /-!
 # Actual selected prescribed dynamics are covered by the original word branches
@@ -15,6 +17,8 @@ not only coverage of an assumed successful history. Competing branch
 rigidity and common boundary exclusions are still required before using
 a measurable word selector to prove whole-flow measurability.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72AdjacentLayerMatchingCount
+module
+
+public import Boltzmann.HardSphere.Proposition72AdjacentLayerMatchingCount
 
 /-!
 # The matching read from two actual consecutive layer cuts
@@ -9,6 +11,8 @@ Their matching is induced by the original crossing-line identity, including
 empty lines. Its decoder retains that identity exactly. The counted carrier
 keeps every alternative subset and bijection, not only the chosen reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

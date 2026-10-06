@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
-import Boltzmann.Combinatorics.RootedPenroseRegimeUnique
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
+public import Boltzmann.Combinatorics.RootedPenroseRegimeUnique
 
 /-!
 # Actual selected-regime AL-prime under regular component restriction
@@ -21,6 +23,8 @@ Empty regions, rootless regions and repeated component roots are permitted.
 No Case-2 deletion locality, physical molecule adapter, dynamical factor or
 operator identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

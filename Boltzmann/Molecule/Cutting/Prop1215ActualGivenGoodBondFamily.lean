@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeSelectedBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeSelectedBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 
 /-!
 # Literal lifting of a specified good original bond family
@@ -11,6 +13,8 @@ Its specified original counted lower component transports to a native
 counted lower component by exact boundary equality. No original bond is
 reselected, and no source family is identified with an independent choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

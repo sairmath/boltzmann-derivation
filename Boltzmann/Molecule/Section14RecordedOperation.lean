@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ReferenceNearFar
-import Boltzmann.Molecule.Cutting.Prop125Choice1
+module
+
+public import Boltzmann.Molecule.Section14ReferenceNearFar
+public import Boltzmann.Molecule.Cutting.Prop125Choice1
 
 /-!
 # The same elementary record is a legal operation sequence
@@ -9,6 +11,8 @@ nonempty elementary-piece fields determine every emitted component and
 leave exactly its recorded final remainder. This supplies Definition 8.10
 for the actual Section 14 near/far count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

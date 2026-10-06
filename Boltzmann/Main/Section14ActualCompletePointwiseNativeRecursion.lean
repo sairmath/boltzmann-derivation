@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseNativeStep
-import Boltzmann.Main.Section14ActualFullSourceNativeBudget
-import Boltzmann.Main.Section14ActualCompleteNativeRecursion
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseNativeStep
+public import Boltzmann.Main.Section14ActualFullSourceNativeBudget
+public import Boltzmann.Main.Section14ActualCompleteNativeRecursion
 
 /-!
 # The complete measurable native recursion from its actual conditional sources
@@ -23,6 +25,8 @@ contact cover, pointwise Bol bound or numerical error rate is asserted here.
 Consumer: the same measurable complete native factors required by I3 and the
 subsequent same-source root estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

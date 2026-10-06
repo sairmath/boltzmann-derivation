@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
-import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
-import Boltzmann.HardSphere.Section5ActualSectorNormalization
+module
+
+public import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
+public import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
+public import Boltzmann.HardSphere.Section5ActualSectorNormalization
 
 /-!
 # Original finite-sector marginal expansion from input L1 alone
@@ -11,6 +13,8 @@ and factorial-normalization consumers, retaining the same error, original
 quotient carriers, physical coordinate integrals and factorial coefficients.
 This finite-sector result does not assert an infinite particle-number exchange.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

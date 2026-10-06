@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNativeStateReconstruction
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+module
+
+public import Boltzmann.Molecule.ActualNativeStateReconstruction
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
 
 /-!
 # Actual retained O kernels carry the complete recovered original continuation
@@ -22,6 +24,8 @@ This is a retained-kernel consumer, not an identification with the whole
 original common-profile contact measure or a full P8.18 composition law.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

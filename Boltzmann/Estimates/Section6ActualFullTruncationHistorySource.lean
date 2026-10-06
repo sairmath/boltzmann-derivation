@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section15RootPaddingActualInitial
-import Boltzmann.Molecule.Section15PrescribedAssembledCertificate
-import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
-import Boltzmann.Molecule.Section15WordComponentTopClause
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
+module
+
+public import Boltzmann.HardSphere.Section15RootPaddingActualInitial
+public import Boltzmann.Molecule.Section15PrescribedAssembledCertificate
+public import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
+public import Boltzmann.Molecule.Section15WordComponentTopClause
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
 
 /-!
 # The original bad-history component is a prescribed physical source
@@ -18,6 +20,8 @@ No prescribed certificate, governing-law test, phase matching or source
 indicator is assumed. This is the physical governing-law step for the
 full exceptional source, not the molecular sum or a quantitative rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

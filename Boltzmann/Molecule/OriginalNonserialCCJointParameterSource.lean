@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Boltzmann.Molecule.OriginalNonserialCCFixedFrameBoundaryReadback
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Boltzmann.Molecule.OriginalNonserialCCFixedFrameBoundaryReadback
 
 /-!
 # The original nonserial source on the joint terminal-position parameters
@@ -22,6 +24,8 @@ four-branch factor, density or physical prescribed-fiber assertion is made.
 Both tests may be infinite; no integrated-profile measurability or finite
 mass is assumed. The native spheres include their atomic d=2 case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

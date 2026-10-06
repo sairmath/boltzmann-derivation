@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OutgoingMixedCrudeSourceBound
-import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Estimates.OutgoingMixedCrudeSourceBound
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Actual outgoing mixed joint bound on a close phase-pair region
@@ -26,6 +28,8 @@ integrability, source-law or physical Delta premise. This is not yet a
 whole-{44} marking transfer or the complete Proposition 9.3 gain.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

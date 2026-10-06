@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.FixedCutOvPropagation
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+module
+
+public import Boltzmann.Molecule.Section10.FixedCutOvPropagation
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
 
 /-!
 # Remark 10.6 on the actual ov-cut remainder
@@ -19,6 +21,8 @@ Definition 8.3 assigns all original empty ends, unchanged in identity, to
 the free output. The fixed output therefore has no empty-end components;
 this separate allocation is verified by the existing `ToyCutEmptyOutputs`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

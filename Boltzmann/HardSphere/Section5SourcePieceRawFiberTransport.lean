@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceSupportEquivalence
-import Boltzmann.HardSphere.Section5SourcePieceAllONullImages
-import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceSupportEquivalence
+public import Boltzmann.HardSphere.Section5SourcePieceAllONullImages
+public import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
 
 /-!
 # Original output fibers of actual source-piece transport
@@ -9,6 +11,8 @@ Forward null-image control removes the exceptional inputs from both
 literal output fibers. The surviving terms retain their original inputs;
 actual whole reductions supply finite supported predecessor sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

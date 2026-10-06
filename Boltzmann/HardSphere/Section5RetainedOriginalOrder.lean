@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalSourceOrderFactor
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSourceOrderFactor
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
 
 /-!
 # Original O order on the actual retained molecule
@@ -11,6 +13,8 @@ actual Penrose source lie in its retained component union. Consequently
 its complete ordered-contact condition is precisely the condition on the
 actual retained O-atom carrier, with the same clocks and selected edges.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

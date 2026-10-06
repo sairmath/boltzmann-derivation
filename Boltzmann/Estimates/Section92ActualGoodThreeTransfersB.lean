@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
-import Boltzmann.Estimates.Section92ActualGoodThreeEventParent
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
+public import Boltzmann.Estimates.Section92ActualGoodThreeEventParent
 
 /-!
 # Event transfers of kept `{3}` nodes of the extended fold, and the good `{3}` branches
@@ -32,6 +34,8 @@ bounds (9.78) (pp. 88–89).
 Nonclaims: the initial-link branches and the external position branch of
 (3a)(i) are not treated here; no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

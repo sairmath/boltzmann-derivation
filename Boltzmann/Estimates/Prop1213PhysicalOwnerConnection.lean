@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualRootDefect
+module
+
+public import Boltzmann.Estimates.Prop1213ActualRootDefect
 
 /-!
 # Decode exact physical owners into actual bond paths
@@ -8,6 +10,8 @@ lines. Physical line convexity derives the converse to the existing
 bond-path-to-owner map. Starting with a real atom eliminates the empty
 case and supplies an atom of every line in that same complete component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

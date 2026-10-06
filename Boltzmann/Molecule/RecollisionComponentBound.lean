@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
+module
+
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
 
 /-!
 # A global recollision bound constrains every bond component
@@ -22,6 +24,8 @@ This file proves the component half only.  It does not identify a bond
 component with a Definition-3.11 cluster, does not transport any count along a
 layer cut, and proves no atom, collision, or carrier bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

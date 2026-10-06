@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Original coordinates recovered from the actual assembled reduction
@@ -21,6 +23,8 @@ it is not inferred from the whole partial-order domain D. No prescribed
 governing trajectory, bottom-label alignment, physical indicator, printed
 minus input-weight identity or Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

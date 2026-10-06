@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularSource
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularSource
 
 /-!
 # The actual normal-three angular state chart
@@ -10,6 +12,8 @@ the deleted original clock. Joint measurability lets the next actual cut
 consume its full angular continuation, with its current dependent anchor.
 No source, alignment, integrability or finite-mass premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

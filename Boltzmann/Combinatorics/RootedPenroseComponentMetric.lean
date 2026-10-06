@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
-import Boltzmann.Combinatorics.ClosedInducedDistance
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
+public import Boltzmann.Combinatorics.ClosedInducedDistance
 
 /-!
 # Exact component metrics and roots under literal Penrose restriction
@@ -19,6 +21,8 @@ assumed connected when the chosen region is a disconnected union.
 No local selection-range witness, forbidden-set identity, physical
 root relabeling or complete Penrose operator factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

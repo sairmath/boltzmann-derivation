@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwo
-import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Estimates.TensorDifference
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwo
+public import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Estimates.TensorDifference
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Common-context inputs consumed on page 62
@@ -46,6 +48,8 @@ common context alone; supplies no layer iteration or negligibility rate beyond
 the stated premises; and provides no view-to-Formulae, exact-to-legacy, or
 aggregate-to-termwise implication.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

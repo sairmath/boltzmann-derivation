@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentsConcatenated
-import Boltzmann.Molecule.Cutting.ToyLayerDetachedCount
-import Boltzmann.Molecule.Cutting.ToyDetachedCrossData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentsConcatenated
+public import Boltzmann.Molecule.Cutting.ToyLayerDetachedCount
+public import Boltzmann.Molecule.Cutting.ToyDetachedCrossData
 
 /-!
 # Actual ordered removal of detached original lower components
@@ -10,6 +12,8 @@ component order. Their original chronological Four count is paid for by
 the unchanged upper crossing count. Every original selected atom is cut
 once, and the terminal lower carrier retains all original cross data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

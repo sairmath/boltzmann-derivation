@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
-import Boltzmann.Molecule.LayerCutOvAdjacency
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+public import Boltzmann.Molecule.LayerCutOvAdjacency
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # Explicit NoTwo transport through the native layer cut
@@ -11,6 +13,8 @@ The source NoTwo premise then identifies the original edges and their cut
 names. Synthetic empty edges never acquire an atom endpoint. This transports
 an existing hypothesis and does not prove general Proposition 10.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

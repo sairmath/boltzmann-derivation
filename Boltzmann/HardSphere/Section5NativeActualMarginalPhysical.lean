@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
-import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
-import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
-import Boltzmann.HardSphere.Section4ActualPositiveIteration
+module
+
+public import Boltzmann.HardSphere.Section5RetainedNativeOperatorIso
+public import Boltzmann.HardSphere.Section5PaperNativeOperatorIso
+public import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+public import Boltzmann.HardSphere.Section4ActualPositiveIteration
 
 /-!
 # Complete native operators of original marginals across particle sectors
@@ -12,6 +14,8 @@ The existing raw-composition congruence propagates the input identity using
 genuine native forward null images. Every full Penrose/chronological factor
 is retained, including the original absolute input of the broad error term.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

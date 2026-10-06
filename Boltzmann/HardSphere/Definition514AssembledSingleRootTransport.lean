@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514DisjointUnionSingleRoot
-import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentOwnership
-import Boltzmann.HardSphere.Definition514FiniteAssemblyLineCoverage
+module
+
+public import Boltzmann.HardSphere.Definition514DisjointUnionSingleRoot
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentOwnership
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyLineCoverage
 
 /-!
 # Literal single-root transport into the actual complete assembly
@@ -17,6 +19,8 @@ The previous marking is the allocated retained marking in the `none` slot
 and is empty in each `some` slot; no target classification or alignment is
 assumed.  Empty retained summands and atom-free lines are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
 
 /-!
 # Maxwellian excluded-overlap log rate for the canonical-H0 cumulant endpoint
@@ -30,6 +32,8 @@ bound, cumulant representation, or bottom-forest source family is constructed.
 This module proves neither complete equation (5.82), Proposition 5.18, the
 full paper rate, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

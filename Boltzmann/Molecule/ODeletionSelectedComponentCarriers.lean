@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Exact selected edge carriers under one O-deletion
@@ -22,6 +24,8 @@ data isomorphism, an inside-site local deletion, a deletion-chain square,
 or any prescribed-flow identity. Initial-link and other carrier transport
 are not replaced by cardinality arguments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Count all actual layer empty-edge coordinates within the original rho budget
@@ -10,6 +12,8 @@ alternative counts, has at most 2^(sum s_layer) choices. The original
 Definition 7.1 sum and |log epsilon| >= 2 absorb this into |log epsilon|^rho.
 No atom factor or layer-count constant is introduced, including zero cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

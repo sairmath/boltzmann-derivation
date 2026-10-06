@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
-import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
-import Boltzmann.Molecule.Cutting.Section15LocalFreeFullness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
+public import Boltzmann.Molecule.Cutting.Section15LocalFreeFullness
 
 /-!
 # The literal strong-pair test already gives a full first pair
@@ -18,6 +20,8 @@ This removes only the first-output fullness premise. Original fixed ends
 elsewhere can still violate the remainder MONO invariant; neither their
 absence nor an unrestricted Proposition 15.1 cutting sequence is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

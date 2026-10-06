@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Injective bounded-slot addresses in an actual ranked forest
@@ -9,6 +11,8 @@ slot path by rank recursion. Equal addresses imply equal original vertices.
 The hypotheses concern only local edge incidence/orientation and child
 slots; no graph encoding, injective address or enumeration is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132DirectionReverse
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132DirectionReverse
 
 /-!
 # Actual state and piece degrees under general C/O reversal
@@ -7,6 +9,8 @@ The proved broken-O port involution also transports every free-cut piece.
 It fixes all live bonds and every C port, and preserves serial pairs.
 Degrees therefore agree on the original atoms without replacing O-atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnFinal
-import Boltzmann.Molecule.Cutting.ToyMainTermination
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFinal
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
 
 /-!
 # Model III: the unique degree-four output
@@ -8,6 +10,8 @@ The first nonempty lower cut removes a degree-four atom. Once a lower atom
 has been removed, every later lower cut has degree three and the final UP
 phase cannot produce a degree-four output on the connected original carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

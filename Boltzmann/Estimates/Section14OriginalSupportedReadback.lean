@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NormalOriginalClockInput
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.Section14NormalOriginalClockInput
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # The supported original input is the same test on the physical root source
@@ -13,6 +15,8 @@ Consumer: the physical-source connection required by14.28/P6.1/Theorem1.
 This is a source-side test identity, not an identification of the original
 source with a composed terminal kernel word or a mixed33A payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

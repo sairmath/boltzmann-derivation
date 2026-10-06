@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualBottomPositionTubeBound
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Estimates.ActualBottomPositionTubeBound
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The actual incoming-position pair reduces to its fixed anchor
@@ -26,6 +28,8 @@ on nonzero Q, real rho/r scales, zero radii, and unnormalized sphere remain.
 No other position pair, fixed orientation, unrestricted Delta or complete
 Proposition 9.2 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

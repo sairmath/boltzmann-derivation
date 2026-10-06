@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualForestChildren
-import Boltzmann.Combinatorics.RankedForestAddresses
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualForestChildren
+public import Boltzmann.Combinatorics.RankedForestAddresses
 
 /-!
 # Actual four-slot addresses for every original layer atom
@@ -11,6 +13,8 @@ original atom, and injectivity is proved. Thus no actual vertex disappears,
 including isolated atoms. Root names have not yet been removed, and this
 address chart alone is not the exponential-size unlabelled forest code.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

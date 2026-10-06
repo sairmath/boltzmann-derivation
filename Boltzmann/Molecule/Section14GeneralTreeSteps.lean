@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GeneralTreeRealization
-import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Mathlib.MeasureTheory.Integral.Marginal
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeRealization
+public import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Mathlib.MeasureTheory.Integral.Marginal
 
 /-!
 # Section 14: the two local steps of the pinned-line backward prefix identity
@@ -24,6 +26,8 @@ Proposition 14.3 Part 3, Definition 7.3, (7.15) and Remark 7.7.
 
 No source or target identity is assumed; every kernel is the existing one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

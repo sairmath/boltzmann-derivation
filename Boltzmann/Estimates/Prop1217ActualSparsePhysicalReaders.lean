@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualOriginalSparseContextCounts
-import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOriginalSparseContextCounts
+public import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
 
 /-!
 # Actual sparse classifiers retain the original physical readers
@@ -11,6 +13,8 @@ are unchanged by evaluating their base physical state: their scores
 already read the tested state and the same fixed metadata. These exact
 identities permit a fixed partition on the original pre-O domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

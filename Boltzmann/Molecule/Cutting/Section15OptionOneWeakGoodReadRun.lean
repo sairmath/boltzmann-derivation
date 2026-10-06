@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeTransport
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeTransport
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
 
 /-!
 # The actual UP reader chain carries original piece certificates
@@ -10,6 +12,8 @@ and composed cut reader. Empty bookkeeping steps emit nothing. Forgetting
 the readers recovers the existing actual output list without a new replay.
 This generic UP-carrier result is later decoded to the original base.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

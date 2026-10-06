@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
-import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
+public import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
 
 /-!
 # Actual finite refinement leaves only original primitive strong pairs
@@ -10,6 +12,8 @@ immediate source, and must be primitive in one of its two orientations:
 otherwise the actual finite refinement already made it good. Neither
 classification nor an exception count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

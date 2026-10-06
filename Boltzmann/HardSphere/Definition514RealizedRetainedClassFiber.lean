@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
+module
+
+public import Boltzmann.HardSphere.Definition514AnyRootMarkedClassFiberEquiv
 
 /-!
 # The actual retained representative in its fixed-root quotient fiber
@@ -14,6 +16,8 @@ the stored root-varying retained class. No molecule, marking, or selected
 representative is changed. In particular, this is not a normalization or
 an invariance statement for a raw orbit average.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

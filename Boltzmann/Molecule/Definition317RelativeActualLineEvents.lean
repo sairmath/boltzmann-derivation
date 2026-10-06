@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # Actual event matching retains every original line incidence
@@ -9,6 +11,8 @@ bijection preserves and reflects membership on EACH original particle line.
 Consequently it gives the exact retained/actual strict-past atom count on
 each line, without identifying repeated-pair atoms or changing the clocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

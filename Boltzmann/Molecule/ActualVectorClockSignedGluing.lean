@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualVectorClockGluing
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualVectorClockGluing
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Signed actual vector-copy and clock gluing
@@ -21,6 +23,8 @@ tuple when only a joint fixed-parameter L1 premise is available.
 Empty carriers and signed clocks are retained. This is not a radial
 limit, a mixed-fixed conditional law, or the full Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

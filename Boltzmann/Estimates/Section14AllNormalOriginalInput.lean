@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
-import Boltzmann.Estimates.Section14SupportedNormalWord
+module
+
+public import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
+public import Boltzmann.Estimates.Section14SupportedNormalWord
 
 /-!
 # The actual original mixed input consumes the supported all-normal word
@@ -13,6 +15,8 @@ allocation, source identity, mass or target bound is a public premise.
 Consumer: the all-normal part of14.28/P6.1. Physical-source identification
 and the mixed33A global Gaussian payment remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

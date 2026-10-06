@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondRange
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondRange
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 
 /-!
 # Actual retained connectivity is original post-cut connectivity
@@ -10,6 +12,8 @@ component paths correspond to original post-cut paths on the literal
 retained atom equivalence; ambient paths through already broken segments
 are not silently reused.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

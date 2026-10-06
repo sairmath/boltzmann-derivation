@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPair
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerCut
-import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPair
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerCut
+public import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
 
 /-!
 # Actual lower pair repair with upper atoms still present
@@ -10,6 +12,8 @@ reference boundary. The original whole-state Run records its literal
 single pair cut. The same reference layer geometry survives, with zero
 Four, one actual general 33 and no degree-two lower survivor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

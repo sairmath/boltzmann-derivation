@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Section15BoundaryLines
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Section15BoundaryLines
 
 /-!
 # Original bottom-boundary identities under complete component restriction
@@ -11,6 +13,8 @@ edge identities, maps bijectively to the original ambient boundary.
 No subsystem trajectory, physical realization or collision bound is
 assumed or constructed by these incidence lemmas.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

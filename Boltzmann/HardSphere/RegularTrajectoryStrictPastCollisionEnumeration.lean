@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RegularTrajectory
-import Boltzmann.HardSphere.FreeFlight
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Boltzmann.HardSphere.FreeFlight
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # The exact strictly-past collision enumeration on a regular horizon
@@ -17,6 +19,8 @@ the literal range of the same sorted embedding. No free-flight, associated
 reduction, governing rule, separation or quantitative collision-bound claim
 is added here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
-import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+public import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Flattening a sided spine, I: the cut-tree fold and one peel step (node B4f)
@@ -25,6 +27,8 @@ the free child's glued state is the fixed child's inherited tuple
 integral is its kernel (both at EVERY tuple, test and input), then the genuine
 cut step `topStepKernel` is flat. No step law and no estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

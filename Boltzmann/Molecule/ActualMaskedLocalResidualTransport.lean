@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MaskedOverlapResidualEvents
-import Boltzmann.Molecule.EmptyMaskLocalResidualTransport
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+module
+
+public import Boltzmann.Molecule.MaskedOverlapResidualEvents
+public import Boltzmann.Molecule.EmptyMaskLocalResidualTransport
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
 
 /-!
 # Actual scheduled complementary local residual transport
@@ -19,6 +21,8 @@ with the signed clock. All dimensions, real epsilon and empty strata remain.
 There is one radial flux, not a substituted printed off-contact flux. No
 global causal induction, source disintegration or residual limit is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

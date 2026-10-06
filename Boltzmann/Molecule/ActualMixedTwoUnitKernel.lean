@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.ActualMixedFixedClockKernel
-import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.ActualMixedFixedClockKernel
+public import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
 
 /-!
 # Unit mass of the actual normalized mixed-two O kept kernel
@@ -17,6 +19,8 @@ to a copied fiber, and no probability, regularity or finite-mass premise
 is supplied. This is one actual kernel unit bound, not a whole-word,
 physical-Delta, angular-integral or sharp (9.77) assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

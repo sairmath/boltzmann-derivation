@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14RegularizedVelocityTails
-import Boltzmann.Estimates.Section14MixedGaussianCompensation
+module
+
+public import Boltzmann.Estimates.Section14RegularizedVelocityTails
+public import Boltzmann.Estimates.Section14MixedGaussianCompensation
 
 /-!
 # All velocity tails are literal compensated mixed inputs
@@ -9,6 +11,8 @@ mixed inputs, so their individual norm compensation and all-bottom
 localization can be applied. The original selected set V, strict clocks,
 plus shift and every original density factor remain inside each cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

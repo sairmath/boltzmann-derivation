@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCellSymmetrizationOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
+module
+
+public import Boltzmann.Estimates.Section92ActualCellSymmetrizationOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
 
 /-!
 # The symmetrized per-leaf core in the `{33B}` chain
@@ -40,6 +42,8 @@ per-leaf core `PerLeafCore.symmetrize hε output`
 No integral is compared; `1 ≤ C954` is needed for the `#¬N{3}` count (a new good
 `{3}` raises `#¬N{3}` and `#good` by one each).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

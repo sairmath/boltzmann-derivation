@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215ActualGivenGoodBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCountedSeed
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215ActualGivenGoodBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCountedSeed
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # The same chosen good S3 family reaches the actual cleanup lower part
@@ -11,6 +13,8 @@ apply the given-bond counted-component theorem to the same two inner
 traces and cleanup. Every lifted bond remains intact, with its parent in
 the retained upper part and its child in the retained final lower part.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.Molecule.PhysicalCollisionWordEdgePorts
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
-import Mathlib.Data.List.FinRange
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.Molecule.PhysicalCollisionWordEdgePorts
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Data.List.OfFn
 
 /-!
 # Genuine particle-line paths of a physical collision word
@@ -21,6 +23,8 @@ particles retain their single empty edge. Actual boundary ends and the
 previously proved edge arities then give the original LinePathWellFormed.
 No traversal, unique ends, path, acyclicity, layers or reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

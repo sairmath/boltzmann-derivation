@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialGainForest
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.HardSphere.Equation571InitialGainForest
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # The existing link forest inside a corrected initial forest
@@ -9,6 +11,8 @@ original edge exactly once. The result is the old no-isolated forest used
 by the first-piece attachment. No new graph, support, or forest hypothesis
 is imposed on the corrected source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

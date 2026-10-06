@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceInsertion
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceInsertion
 
 /-!
 # Actual first-fixed STAR readback after new-child source insertion
@@ -16,6 +18,8 @@ fixed ends are not integrated STAR coordinates; no independence claim for
 the full all-edge fixed-output tuple is made. This is the first-fixed reader,
 not yet the second-cut kernel or the full legal-operation induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

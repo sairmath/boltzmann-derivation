@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightNaturality
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightNaturality
 
 /-!
 # The (5.61) orbit sum is representative-independent from (5.15) alone
@@ -22,6 +24,8 @@ instantiates it at the full bounded domain, where equation (5.15) is proved
 keep a molecule inside that domain: they leave the molecule data untouched and
 permute the labels among themselves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

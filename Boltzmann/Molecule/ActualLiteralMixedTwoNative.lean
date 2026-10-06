@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Original literal input through the actual mixed-two native fixed child
@@ -11,6 +13,8 @@ empty coordinates and the dependent copied fixed tuple stay in the formula.
 No structural family, source identity, event descent or mass bound is assumed.
 This is THIS co-singleton mixed-{2} branch, not full P8.14 or P8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

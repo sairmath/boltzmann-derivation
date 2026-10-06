@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportProducer
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportProducer
 
 /-!
 # Section 15 tree, file 12: the core transport
@@ -22,6 +24,8 @@ qualification is read.
 Nonclaims: GAIN's Proposition 9.7 for the relaxed caps is a premise of the
 target (`ArtificialRootTransportCore`), not a result here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

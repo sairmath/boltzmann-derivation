@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
-import Boltzmann.Molecule.Definition814TerminalFreeTopInheritance
-import Boltzmann.Molecule.Definition814TerminalFixedComplementTopInheritance
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+public import Boltzmann.Molecule.Definition814TerminalFreeTopInheritance
+public import Boltzmann.Molecule.Definition814TerminalFixedComplementTopInheritance
 
 /-!
 # Actual complementary top carriers of a terminal all-C cut
@@ -15,6 +17,8 @@ allocated original block, including empty lines. Native phase volume
 transport can therefore use an actual finite coordinate reindexing.
 No singular source measure or cut operator equality is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

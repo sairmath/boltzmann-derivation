@@ -1,7 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Exact small-speed real-power coefficients
@@ -25,6 +27,8 @@ fixed-end carrier, essential bound or Proposition 9.3 closure is claimed.
 Neither real exponent is rounded, and the endpoints upsilon=0 and 1/3
 and epsilon=1 are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

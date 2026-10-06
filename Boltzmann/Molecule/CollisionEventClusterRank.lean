@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact line/bond component counting, including atomless lines
@@ -22,6 +24,8 @@ The per-complete-component restriction and identification with Definition
 3.13's component recollision number remain separate consumers; no physical
 event, history-local oracle, T-measurability or component-rho claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

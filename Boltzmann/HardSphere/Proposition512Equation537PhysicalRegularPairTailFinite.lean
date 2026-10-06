@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # Finiteness of broad physical complement fibers and the regular fixed-tail index
@@ -29,6 +31,8 @@ finite.  The existing exact equivalence transports the result back to the
 original strict regular physical pair-class carrier.  No analytic,
 summability, coverage, positivity, or physical-realization premise is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
-import Mathlib.Topology.Compactness.Compact
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+public import Mathlib.Topology.Compactness.Compact
 
 /-!
 # Actual one-collision chronology on a finite horizon
@@ -21,6 +23,8 @@ original flow. Comparison with an actual finite prefix is a separate next
 dependency. The setting is finitely many labeled equal spheres in Euclidean
 space, not a periodic configuration space or a general billiard domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

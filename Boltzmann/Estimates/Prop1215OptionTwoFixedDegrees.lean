@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Estimates.Prop1215OptionTwoFixedZeroFour
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedZeroFour
 
 /-!
 # The actual fixed-side degree change at a unique boundary
@@ -9,6 +11,8 @@ that boundary bond. Thus every retained atom acquires at most one fixed
 port, including intermediate O atoms. For a full carrier the new degree
 is three exactly on the boundary segment and is four elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

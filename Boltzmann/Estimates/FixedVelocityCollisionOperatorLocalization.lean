@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.FixedVelocityGainLocalization
+module
+
+public import Boltzmann.Estimates.FixedVelocityGainLocalization
 
 /-!
 # Actual real collision localization for every fixed incoming velocity
@@ -19,6 +21,8 @@ The full unnormalized sphere, partner Gaussian mass, single factor A,
 positive-gap coefficient and original nearby dyadic local-supremum sum
 remain unchanged. This is not the nonlinear propagation estimate (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

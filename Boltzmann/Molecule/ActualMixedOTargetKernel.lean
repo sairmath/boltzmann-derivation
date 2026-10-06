@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedOSimplePairChart
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+module
+
+public import Boltzmann.Molecule.ActualMixedOSimplePairChart
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 
 /-!
 # The independently assembled target of the actual mixed O fiber
@@ -17,6 +19,8 @@ For O, the original star/time chart and target gluing consequently push the
 original fiber to this target source. No target-law, support, positivity,
 conditional uniqueness, general cut identity or physical Delta is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

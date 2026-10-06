@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.InitialLinkPath
-import Boltzmann.Molecule.Section10.InitialLinkReplacementRelabel
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkPath
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementRelabel
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Literal replacement graphs under vertex enumeration
@@ -11,6 +13,8 @@ an enumeration of the supported vertices. The edge equivalence here is
 between two presentations of the NEW pairs only; it never identifies old
 forest edges with replacement edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

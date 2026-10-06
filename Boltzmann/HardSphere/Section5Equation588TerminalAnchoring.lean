@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
-import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
-import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
+public import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
 
 /-!
 # Kernel-free labeling of the actual equation-(5.88) candidate
@@ -21,6 +23,8 @@ Section-15 exceptional sequence to the existing regular sequence engine;
 it does not duplicate or replace that engine. A coherent source quotient,
 weight transport and the summation identity are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

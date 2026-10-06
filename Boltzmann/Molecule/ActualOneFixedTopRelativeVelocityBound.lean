@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original top relative-velocity gain at an actual fixed top
@@ -23,6 +25,8 @@ Only this legal top pair is treated, not mixed/other-slot pairs, own ambient
 norms, unrestricted Delta, or full Proposition9.2. No source law, finite-
 source, assumed L1 or ambient-AE restriction is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

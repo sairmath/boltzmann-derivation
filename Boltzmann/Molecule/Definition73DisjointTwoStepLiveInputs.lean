@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
-import Boltzmann.Molecule.Definition73TiedAtomIncomingLines
+module
+
+public import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
+public import Boltzmann.Molecule.Definition73TiedAtomIncomingLines
 
 /-!
 # Actual next input after an update on disjoint original lines
@@ -23,6 +25,8 @@ stored output times. No regularity, contact, time injectivity, independent
 input law, product-measure factorization, nullity or normalization is
 asserted. All original lines, bottom phases and earlier time slots remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

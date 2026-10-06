@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
 
 /-!
 # Line-owned paths for the actual first-entry construction
@@ -8,6 +10,8 @@ Connectivity here retains each original bond and can therefore be restricted
 to a specified edge subgraph. The selected atom carrier is any interval
 convex in the original physical-layer order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

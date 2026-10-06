@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestPlaneEncoding
-import Boltzmann.Combinatorics.RankedForestShapeVertices
+module
+
+public import Boltzmann.Combinatorics.RankedForestPlaneEncoding
+public import Boltzmann.Combinatorics.RankedForestShapeVertices
 
 /-!
 # Equal counted plane shapes reconstruct the original ranked forests
@@ -10,6 +12,8 @@ correspondence even when the two original vertex and edge carriers differ.
 The proved exact path domains then recover all original vertices and edges.
 No graph isomorphism, matching address map or decoding law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

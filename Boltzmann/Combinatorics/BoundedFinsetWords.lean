@@ -1,6 +1,8 @@
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Finset.Card
-import Mathlib.SetTheory.Cardinal.NatCard
+module
+
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Finset.Card
+public import Mathlib.SetTheory.Cardinal.NatCard
 
 /-!
 # Finite subsets of bounded cardinality encoded by padded words
@@ -10,6 +12,8 @@ remaining slots are None. Its original members are exactly the Some values
 of the word, so no subset is collapsed. This gives the uniform bound
 (card alphabet + 1)^K, including empty alphabets and K = 0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

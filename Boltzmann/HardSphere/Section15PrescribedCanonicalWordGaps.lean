@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PrescribedLineGap
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedLineGap
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
 
 /-!
 # Every actual canonical gap satisfies the prescribed history filter
@@ -14,6 +16,8 @@ collision is incoming and excluded from the strict-past word.
 This is coverage for supplied regular actual certificates, with no
 assumed matching, geometric oracle or whole-flow measurability claim.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

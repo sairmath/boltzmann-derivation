@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
+module
+
+public import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
 
 /-!
 # Every decoded consumed branch is the actual causal incoming branch
@@ -15,6 +17,8 @@ do not identify any original source with an independent product. Every
 complementary branch and every signed clock remain the coordinates supplied
 to the existing decoder; no future completion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

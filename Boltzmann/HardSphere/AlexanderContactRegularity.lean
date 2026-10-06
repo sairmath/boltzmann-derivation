@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderEnabledExtension
+module
+
+public import Boltzmann.HardSphere.AlexanderEnabledExtension
 
 /-!
 # Actual geometric contact uniqueness along the construction
@@ -10,6 +12,8 @@ Unordered particle pairs are retained by an explicit equality-or-swap
 conclusion; no gate value or no-multiple-contact source premise is added
 to the almost-everywhere construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

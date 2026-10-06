@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
-import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
+public import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Independent edge contact at an actual recorded atom time is null
@@ -20,6 +22,8 @@ No first-history absolute continuity, selected-time independence within
 that history, measurable witness selection, or extra clock exclusion is
 assumed. This is the analytic step excluding cross-cluster O/C coincidences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

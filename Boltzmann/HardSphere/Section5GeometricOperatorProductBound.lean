@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator
+module
+
+public import Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator
 
 /-!
 # Whole geometric majorant for the original ordered piece operators
@@ -8,6 +10,8 @@ For nonnegative inputs this indicator can be dropped by positivity of the
 actual supported-fiber sum. This gives the direction needed by (5.95),
 without asserting the reverse support implication or the equality (5.92).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5GeometricOperatorProductBound

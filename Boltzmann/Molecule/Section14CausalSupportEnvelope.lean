@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The causal support factor for unselected Section 14 terminals
@@ -9,6 +11,8 @@ is unchanged by every later-terminal substitution. Its consumer is the
 normal-terminal reverse integration needed alongside the selected gains
 in (14.28)/P6.1. No source factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

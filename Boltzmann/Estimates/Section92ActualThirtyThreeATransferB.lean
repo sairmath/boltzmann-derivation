@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualPrefixClockSupportB
-import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
-import Boltzmann.Estimates.Section92ActualEventDispatchB
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixClockSupportB
+public import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
+public import Boltzmann.Estimates.Section92ActualEventDispatchB
 
 /-!
 # The `{3}` node of a good `{33A}` component on the extended fold
@@ -42,6 +44,8 @@ estimate.
 
 Nonclaims: no other block kind, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

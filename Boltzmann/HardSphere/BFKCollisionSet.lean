@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RegularTrajectory
+module
+
+public import Boltzmann.HardSphere.RegularTrajectory
 
 /-!
 # Global finiteness from uniform finite-horizon collision bounds
@@ -8,6 +10,8 @@ with a finite one. This module first proves genuine finiteness using finite
 subsets and only then bounds the global `ncard`. No compactness or local
 finiteness is inferred merely from the word "discrete".
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

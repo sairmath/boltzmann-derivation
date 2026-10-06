@@ -1,8 +1,10 @@
-import Boltzmann.Main.Proposition61ThroughOfCores
-import Boltzmann.Main.Section14ExactTClassRateCoreOfGainCore
-import Boltzmann.Main.Section14TErrorZeroClassRateCoreOfGainCore
-import Boltzmann.Main.Section14GeneralTreeTailRate
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
+module
+
+public import Boltzmann.Main.Proposition61ThroughOfCores
+public import Boltzmann.Main.Section14ExactTClassRateCoreOfGainCore
+public import Boltzmann.Main.Section14TErrorZeroClassRateCoreOfGainCore
+public import Boltzmann.Main.Section14GeneralTreeTailRate
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
 
 /-!
 # The covered Proposition 6.1 from the Section 14.3 per-piece bound
@@ -36,6 +38,8 @@ reduced to one:
 `Section14PieceBoundStatement` and the Proposition 6.3 producer are not proved
 here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

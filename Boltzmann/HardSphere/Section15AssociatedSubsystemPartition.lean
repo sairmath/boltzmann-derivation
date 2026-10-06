@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15AssociatedCollisionGeometry
+module
+
+public import Boltzmann.HardSphere.Section15AssociatedCollisionGeometry
 
 /-!
 # Actual associated-source active-subsystem intervals
@@ -22,6 +24,8 @@ ignored contacts, a fixed billiard table, nor a numerical BFK estimate
 is inferred. Those physical qualifications are separate from collision
 isolation and local admissibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

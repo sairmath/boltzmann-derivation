@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+module
+
+public import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
 
 /-!
 # Actual modified-flow word partitions conditional on AE-measurability
@@ -22,6 +24,8 @@ it does NOT derive that missing property of the unresolved D4.3 oracle.
 No chronological-source converse, integral law or all-query common domain
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

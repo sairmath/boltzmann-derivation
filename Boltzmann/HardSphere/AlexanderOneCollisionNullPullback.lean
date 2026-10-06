@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 
 /-!
 # Null-set transport through the actual one-collision branches
@@ -15,6 +17,8 @@ volume-preservation or determinant premise.
 The final declarations instantiate Alexander's rational-word exceptional-set
 construction with these concrete branches and actual free transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

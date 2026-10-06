@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCNativeAngular
-import Boltzmann.Molecule.ActualNormalThreeNormalization
-import Boltzmann.Molecule.ActualTopCAngularVariables
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeAngular
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
+public import Boltzmann.Molecule.ActualTopCAngularVariables
 
 /-!
 # Actual top-C source through the independent retained-top kernel
@@ -14,6 +16,8 @@ The epsilon cancellation is derived from existing actual cut prefactor
 identities by cancelling a positive finite scalar, never an integral.
 No mass-one, source/native/anchor premise or finite-mixed closure is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

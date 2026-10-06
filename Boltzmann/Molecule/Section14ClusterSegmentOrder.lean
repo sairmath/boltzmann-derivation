@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterPieces
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Section14ClusterPieces
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Earlier cluster cuts preserve every later-cluster segment
@@ -9,6 +11,8 @@ assigned no earlier than either incident cluster. Thus all atoms of a
 segment survive until its cluster is processed. This supplies the literal
 remaining-state geometry for the Choice 2 free pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

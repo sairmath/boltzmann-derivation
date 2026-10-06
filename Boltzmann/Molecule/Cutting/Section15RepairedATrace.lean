@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
-import Boltzmann.Molecule.Cutting.Section15ARepairShapeExclusions
-import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
+public import Boltzmann.Molecule.Cutting.Section15ARepairShapeExclusions
+public import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
 
 /-!
 # Recursive real A-repair along original positive-degree cut records
@@ -16,6 +18,8 @@ actual final saved leaf. No final tree, output gain, or repaired trace is
 an input. Identifying a chosen paper algorithm's original records and
 converting all output classifications to native global counts are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

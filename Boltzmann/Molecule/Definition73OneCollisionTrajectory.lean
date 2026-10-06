@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.Trajectory
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.Trajectory
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # A genuine one-collision trajectory from the literal affine contact data
@@ -24,6 +26,8 @@ event for every real diameter and incoming datum. No global admissibility,
 topological reduction, prescribed governing gate, physical indicator,
 multi-event gluing, or exceptional-set theorem is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

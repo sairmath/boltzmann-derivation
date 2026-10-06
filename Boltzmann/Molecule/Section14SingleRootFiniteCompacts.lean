@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleRootProfileLimit
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Boltzmann.Molecule.Section14SingleRootProfileLimit
+public import Mathlib.Topology.UrysohnsLemma
 
 /-!
 # Finite compact sets for the actual Section 14 single-root source
@@ -10,6 +12,8 @@ finite compact mass for that same retained source. Bounded measurable
 localized tests are integrable without assuming continuity of indicators.
 Consumer: the actual localized qCase integrals before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

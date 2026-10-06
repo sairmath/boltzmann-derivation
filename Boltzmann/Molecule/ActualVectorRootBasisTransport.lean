@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualComplementVectorTransport
+module
+
+public import Boltzmann.Molecule.ActualComplementVectorTransport
 
 /-!
 # Actual class roots, original fixed parameters, and complementary volume
@@ -17,6 +19,8 @@ the existing exact one-root normalization with a finite coordinate chart.
 It does not restrict ambient volume to a diagonal or assert a radial,
 contact, chronological, or full hybrid-source limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

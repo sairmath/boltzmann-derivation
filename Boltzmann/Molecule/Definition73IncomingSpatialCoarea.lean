@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Definition 7.3: fixed-time incoming spatial coarea
@@ -23,6 +25,8 @@ identity at one fixed time, not a fixed-radius disintegration, not a
 chronological time-domain replacement, and not the global Delta measure
 or the complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

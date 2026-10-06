@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The exact associated time domain under complete component restriction
@@ -15,6 +17,8 @@ restricts to the target domain for arbitrary real atom clocks and either
 atom kind. This does not assert a converse for omitted source components,
 a measure factorization, or a dynamics/reduction acceptance statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.FixedVelocityGaussianPreliminary
-import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Statistical.TheoremOneInitialRegularity
+module
+
+public import Boltzmann.Estimates.FixedVelocityGaussianPreliminary
+public import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
 
 /-!
 # Actual Theorem 1 source inputs give every-velocity preliminary bounds
@@ -25,6 +27,8 @@ No pointwise evolved cap, spatial regularity, finite ordinary norm,
 uniform-as-scale-vanishes estimate, or desired Volterra bound is assumed.
 The spatial exceptional set may depend on velocity and target time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

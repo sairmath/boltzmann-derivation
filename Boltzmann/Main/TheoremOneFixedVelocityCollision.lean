@@ -1,6 +1,8 @@
-import Boltzmann.Main.TheoremOneDecreasingWeight
-import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
-import Boltzmann.Estimates.BolLocalSupSpatialBridge
+module
+
+public import Boltzmann.Main.TheoremOneDecreasingWeight
+public import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
+public import Boltzmann.Estimates.BolLocalSupSpatialBridge
 
 /-!
 # Actual Theorem-1 collision localization at every fixed incoming velocity
@@ -24,6 +26,8 @@ operator at every fixed velocity. This assumption is not inferred from
 the source solution or added to its predicate. No velocity regularity,
 evolved-density propagation or full (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

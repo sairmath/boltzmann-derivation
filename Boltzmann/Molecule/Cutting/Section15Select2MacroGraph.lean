@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15: original bond identities in the current free macro
@@ -12,6 +14,8 @@ The graph isomorphism below retains every literal bond identity and both
 original endpoints, including parallel bonds. No raw-prototype path
 certificate or supplied graph correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

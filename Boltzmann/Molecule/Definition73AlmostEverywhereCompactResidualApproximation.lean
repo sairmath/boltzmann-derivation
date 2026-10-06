@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Boltzmann.Molecule.Definition73AlmostEverywhereInverseTestContinuity
-import Boltzmann.Molecule.Definition73CompactTestZeroValue
-import Mathlib.MeasureTheory.Integral.PeakFunction
+module
+
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Boltzmann.Molecule.Definition73AlmostEverywhereInverseTestContinuity
+public import Boltzmann.Molecule.Definition73CompactTestZeroValue
+public import Mathlib.MeasureTheory.Integral.PeakFunction
 
 /-!
 # Bottom-AE compact-test approximation without the strict-support cutoff
@@ -33,6 +35,8 @@ tests, NOT convergence after bottom integration, a result for arbitrary
 noncompact or discontinuous tests, a physical prescription-indicator
 identity, arbitrary fixed-end disintegration, or the full printed Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

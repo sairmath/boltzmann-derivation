@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSecondUnionAllocation
+module
+
+public import Boltzmann.Molecule.ActualSecondUnionAllocation
 
 /-!
 # Actual second-cut root partition of the enhanced union free source
@@ -24,6 +26,8 @@ carrier fibers, the untouched star blocks, signed integrals and radial /
 printed-flux composition remain separate. No RHS measure is defined as
 a pushforward of the source, and no source law is an input hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition814ActualCompressedCutBottomMarginal
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition814ActualCompressedCutBottomMarginal
 
 /-!
 # A native general-cut boundary law at each inherited fixed-bottom tuple
@@ -24,6 +26,8 @@ still required for general native chronological composition; no such
 identity, unrestricted Delta or complete Proposition 8.14 is claimed here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

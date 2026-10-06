@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryDnTree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryDnTree
 
 /-!
 # Selective MAINTRDN ends at the original terminal reader
@@ -10,6 +12,8 @@ as the chosen DN executor. Its unchanged original free-DOWN/direct-UP
 terminal tree is therefore rooted at the selective trace endpoint.
 Every real terminal leaf and reader is preserved, including residuals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

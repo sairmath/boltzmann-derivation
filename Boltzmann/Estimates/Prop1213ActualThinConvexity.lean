@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualPLAscent
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPLAscent
 
 /-!
 # Actual thin interval geometry from literal parent order
@@ -9,6 +11,8 @@ along actual particle lines directly. Order-convex thin regions therefore
 satisfy Remark 10.5, without complete Refinement.WellFormed or an assumed
 survivor-convexity certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

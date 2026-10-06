@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SmallRetainedBottomCutEvaluator
-import Boltzmann.Molecule.ActualBottomCJointNativeSource
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
+module
+
+public import Boltzmann.Molecule.SmallRetainedBottomCutEvaluator
+public import Boltzmann.Molecule.ActualBottomCJointNativeSource
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
 
 /-!
 # Actual bottom-C original input through BOTH retained subtrees
@@ -12,6 +14,8 @@ FIXED, at each actual copied boundary. The SAME original/free joint observable
 and literal event survive the entire recursion. The original epsilon scalar
 occurs once. This is not yet the complete-component chronological word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

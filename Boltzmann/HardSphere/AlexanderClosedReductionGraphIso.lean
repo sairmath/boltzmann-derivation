@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
-import Boltzmann.HardSphere.AlexanderReductionLineBijection
+module
+
+public import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
+public import Boltzmann.HardSphere.AlexanderReductionLineBijection
 
 /-!
 # Closed reduction graphs as genuine incoming graphs
@@ -20,6 +22,8 @@ this does not construct a reduction at the later observation.
 Neither C-only atom kind nor a source bond-rank identity is required by this
 graph assembly; overlaps are simply not collision-graph edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
-import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
+public import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
 
 /-!
 # One original Choice3 Run for the completed primitive pair family
@@ -13,6 +15,8 @@ using the actual SELECT family and terminal proofs. The final Run pays the
 whole original family in the original singleton physical context, with the
 unchanged Gamma loss and at most one Four per selected original component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

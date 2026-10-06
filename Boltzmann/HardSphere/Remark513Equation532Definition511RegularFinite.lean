@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
-import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
 
 /-!
 # Finiteness of the regular Definition-5.11 quotient
@@ -18,6 +20,8 @@ bounded by `s * Lambda * Lambda`, and the finite fixed-count fibers assemble
 into a finite quotient.  No error-component saturation condition or
 positivity assumption is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

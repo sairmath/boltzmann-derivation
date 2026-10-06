@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Native Radon--Nikodym representative of the original weighted boundary marginal
@@ -19,6 +21,8 @@ unchanged. This identifies an AE representative of the actual original
 weighted marginal, not every original mixed-fixed fiber or physical Delta.
 The original epsilon normalization is not applied in this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

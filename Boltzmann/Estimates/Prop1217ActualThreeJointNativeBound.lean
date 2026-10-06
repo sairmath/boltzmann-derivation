@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualSingletonNativeJointSource
-import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSingletonNativeJointSource
+public import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual whole-source Three native kernels with their genuine normal bound
@@ -17,6 +19,8 @@ O-copy, extreme schedule, fullness or source-law premise. The remaining
 spectator/rest law is still correlated, so canonical fixed-tail comparison
 and the physical good-event estimates are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

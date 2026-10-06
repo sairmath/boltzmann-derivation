@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionExactLayerSeparation
-import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
-import Boltzmann.Molecule.ActualODeletionPrefix
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerSeparation
+public import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
+public import Boltzmann.Molecule.ActualODeletionPrefix
 
 /-!
 # A terminating actual deletion prefix for Definition 12.8(1)
@@ -19,6 +21,8 @@ THEN-CURRENT actual molecule. Rank preservation back to original clusters,
 the original-rank bound on the number of steps, thin layers, and the other
 clauses of Proposition 12.9 are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

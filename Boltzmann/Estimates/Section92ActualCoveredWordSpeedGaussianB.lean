@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
-import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtomsB
-import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeedB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtomsB
+public import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeedB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # One original speed budget in the actual weighted extended word
@@ -40,6 +42,8 @@ Nonclaims: no finite mass of the remaining CPS kernels, no high-velocity
 tail, no lattice summability beyond the original `lattice_modulation_spec`,
 no full word rate, and no `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

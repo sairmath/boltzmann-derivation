@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftRawIncidence
-import Boltzmann.Molecule.Section14GraftBranchGeometry
+module
+
+public import Boltzmann.Molecule.Section14GraftRawIncidence
+public import Boltzmann.Molecule.Section14GraftBranchGeometry
 
 /-! # Proposition 14.4: exact port fibers of the original graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

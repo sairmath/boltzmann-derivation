@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
-import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
-import Boltzmann.HardSphere.Definition514FullAssociatedEpsilonProduct
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
+public import Boltzmann.HardSphere.Definition514FullAssociatedEpsilonProduct
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Signed products for the actual full regular associated integral
@@ -29,6 +31,8 @@ There is no asserted splitting of an unrelated physical observable,
 time-domain insertion, full Delta or physical-indicator identification,
 general fixed-end construction, or Proposition-7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

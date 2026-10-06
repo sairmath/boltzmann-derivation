@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopActualDensityGain
-import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopActualDensityGain
+public import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
 
 /-!
 # The original reflected Case 2 logarithmic native density bound
@@ -26,6 +28,8 @@ the original associated normalization and coefficient one. It does not
 assert a marginal equality, RN identification or physical fixed-fiber law.
 No measurability, finite-mass or global-integrability premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

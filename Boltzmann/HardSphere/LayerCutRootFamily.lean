@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+module
+
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
 
 /-!
 # Literal physical indices and root family of the actual temporal cuts
@@ -15,6 +17,8 @@ Proposition 3.25. Source: Definitions 3.18--3.20, printed pages 31--32,
 Definition 5.7, pages 40--42, and (5.87)--(5.88), pages 57--58. No root
 descent, coherent sequence, gluing inverse or quotient descent is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

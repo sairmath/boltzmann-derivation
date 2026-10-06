@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Printed-flux transport on the ORIGINAL union-complement carrier
@@ -35,6 +37,8 @@ for a later joint/source pairing and common-profile limit. Neither that
 source identity, a limit, mixed-fixed operator composition, nor unrestricted
 Delta/physical Q closure is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

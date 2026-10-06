@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSmallTerminalThree
-import Boltzmann.Molecule.ActualBottomJointSelectedRemainder
+module
+
+public import Boltzmann.Molecule.ActualSmallTerminalThree
+public import Boltzmann.Molecule.ActualBottomJointSelectedRemainder
 
 /-!
 # The actual selected terminal inside the normal-C fixed branch
@@ -15,6 +17,8 @@ one C angle and SAME selected O witnesses are inherited from the actual
 source theorem. This constructs the complete selected SET in this fixed
 branch, not a mixed-tree or general paper-selected-set coverage theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

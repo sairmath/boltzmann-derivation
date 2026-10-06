@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.Section12Consumers
-import Boltzmann.Molecule.Section10.PhysicalNoTwoHistory
+module
+
+public import Boltzmann.Molecule.Section10.Section12Consumers
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoHistory
 
 /-!
 # Physical regularity discharges the Section 12 no-two input
@@ -12,6 +14,8 @@ its established trajectory construction. Fullness and the actual reachable
 nonempty cut remain explicit. No change to the cutting algorithm or to the
 original particle, atom, edge, or history carriers is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

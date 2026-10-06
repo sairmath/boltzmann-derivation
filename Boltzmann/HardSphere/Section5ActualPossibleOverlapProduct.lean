@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalPossibleOverlapInteractions
-import Boltzmann.HardSphere.Section5ActualComponentEdgeProduct
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalPossibleOverlapInteractions
+public import Boltzmann.HardSphere.Section5ActualComponentEdgeProduct
 
 /-!
 # The full actual possible-overlap product
@@ -9,6 +11,8 @@ between canonical component edges. Actual (5.9) therefore identifies its
 complement product, on component BODY support, with the original no-cross
 conditions. All original component indicators remain present.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

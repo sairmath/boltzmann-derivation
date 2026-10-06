@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoNative
-import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessReferences
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
-import Boltzmann.Molecule.Cutting.MultigraphCycle
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoNative
+public import Boltzmann.Estimates.Prop97C12CurrentChoiceTwoGoodnessReferences
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+public import Boltzmann.Molecule.Cutting.MultigraphCycle
 
 /-!
 # Choice 2 on one layer component: the cluster blocks (cc, P12.11)
@@ -31,6 +33,8 @@ contact state) is the explicit physical eligibility used by the far subcase.
 
 Nonclaims: no count over the component, no tree and no Word statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

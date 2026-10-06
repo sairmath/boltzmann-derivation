@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeState
-import Boltzmann.Estimates.Section15QuantitativeTreePieceMatch
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeState
+public import Boltzmann.Estimates.Section15QuantitativeTreePieceMatch
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Section 15 trees: native piece states as legacy components
@@ -41,6 +43,8 @@ Nonclaims: the legacy cut sequence, classification and counts are not
 treated here; no base correspondence is constructed; nothing about
 Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualJointNativeProfileConsumer
-import Boltzmann.Molecule.ActualOriginalNativeRadialFlux
+module
+
+public import Boltzmann.Molecule.ActualJointNativeProfileConsumer
+public import Boltzmann.Molecule.ActualOriginalNativeRadialFlux
 
 /-!
 # One actual native O angularization in the complete joint profile source
@@ -19,6 +21,8 @@ time is integrated twice, and the original radius/epsilon and sphere
 factors remain explicit. This is a positive-profile equality before the
 common limit, not a native singular-kernel or full P8.18 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

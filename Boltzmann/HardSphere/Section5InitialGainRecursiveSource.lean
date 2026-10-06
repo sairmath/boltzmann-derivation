@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
-import Boltzmann.HardSphere.Equation571InitialGainLinkForest
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
+public import Boltzmann.HardSphere.Equation571InitialGainLinkForest
 
 /-!
 # Corrected finite source choices and their actual regular sequence
@@ -10,6 +12,8 @@ on the first physical piece; the previous-label set still includes every
 isolated gain. The physical sequence uses the existing exact carrier and
 therefore enters the existing native gluing without rebuilding its dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

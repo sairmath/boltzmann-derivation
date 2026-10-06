@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceBottom
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceBottom
 
 /-! # Proposition 14.4: each original factor in its actual child flux -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.SubmoleculeCutEdgeForms
+module
+
+public import Boltzmann.Molecule.SubmoleculeCutEdgeForms
 
 /-!
 # Composition of actual induced atom-submolecule realizations
@@ -12,6 +14,8 @@ Neither an abstract target carrier nor a composed realization is a premise.
 The relation still makes no assertion about empty-line allocation, roots,
 initial links or physical history; those are supplied separately where used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Actual null frontiers of the original finite phase boxes
@@ -17,6 +19,8 @@ the existing homeomorphism and pushforward measure. It is not an ambient
 AE restriction to a singular source. No physical splitting-cell support,
 relative-phase boundary nullity or unrestricted Delta claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

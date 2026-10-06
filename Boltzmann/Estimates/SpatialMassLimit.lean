@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.SpatialMassWeight
-import Boltzmann.Estimates.SpatialWeightedMass
-import Boltzmann.Kinetic.Mass
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Boltzmann.Estimates.SpatialMassWeight
+public import Boltzmann.Estimates.SpatialWeightedMass
+public import Boltzmann.Kinetic.Mass
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!
 # Removing the spatial localization from a uniform mass bound
@@ -15,6 +17,8 @@ unweighted totalMass, without assuming that mass finite beforehand.
 The uniform bound is an explicit input here, not a claim about solutions.
 No time propagation, mass identity, or solution-class bridge is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

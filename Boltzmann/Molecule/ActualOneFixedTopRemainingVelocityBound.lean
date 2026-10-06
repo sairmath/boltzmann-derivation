@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound
-import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound
+public import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
 
 /-!
 # Remaining relative-velocity bounds on the actual fixed-top source
@@ -25,6 +27,8 @@ are not estimated. No logarithmic/own-norm consumer, arbitrary pair
 union, unrestricted Delta or full Proposition 9.2/Section 6 closure is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

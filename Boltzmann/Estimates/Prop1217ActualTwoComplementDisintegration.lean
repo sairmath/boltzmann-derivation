@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTwoAncestorCompatibility
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTwoAncestorCompatibility
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Remove an actual Two terminal and reconstruct its exact joint source
@@ -17,6 +19,8 @@ to supply the omitted Two input. Every measurable joint observable is
 retained; no independence or normalization of the complementary marginal
 is asserted. Its identification with other native child laws remains open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.LocalPortIncidenceEnds
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.LocalPortIncidenceEnds
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
 
 /-!
 # The same two-atom head under one actual co-singleton free cut
@@ -17,6 +19,8 @@ The subsequent line, endpoint-layer and internal-link proofs retain the
 same original data. No independent source law, no-links condition, or
 old-line injectivity is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

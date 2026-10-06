@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
 
 /-!
 # Original two-fixed-top distinct-layer short-gap gain
@@ -25,6 +27,8 @@ All real delta are retained, including zero and negative totalization.
 There is no source, second-contact, time-window, profile measurability or
 L1 premise, and no unrestricted Delta or mixed-fixed-fiber conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

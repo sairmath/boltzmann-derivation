@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
 
 /-!
 # The actual sparse stopping backend for the selected physical tally
@@ -9,6 +11,8 @@ allowed raw shapes give the small initial inventory; each sparse cell
 then receives one certified refinement and one final fixed-port profile.
 The tally is fixed before these continuations and is never chosen again.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

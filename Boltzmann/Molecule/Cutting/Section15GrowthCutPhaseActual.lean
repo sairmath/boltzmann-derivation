@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
 
 /-!
 # Actual complete outputs of the ordered Section 15 growth phase
@@ -9,6 +11,8 @@ of the existing macro executor. Consequently the no-{4} theorem counts
 real emitted molecules, not source pieces or a same-cardinality surrogate.
 The distinguished atom's forced {33A} pair is not yet proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

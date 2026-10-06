@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
 
 /-!
 # The actual previous correlation on the same top physical source
@@ -15,6 +17,8 @@ The final readback replaces each rooted PAPER value by its original joint
 lower history integral at these SAME current roots. It does not assert
 physical matching to the top first-bad trajectory or a global splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

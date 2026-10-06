@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitIntegrable
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitIntegrable
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
 
 /-!
 # The two actual scalar sums for the next induction layer
@@ -10,6 +12,8 @@ class contractions and the existing finiteness of those original classes.
 The raw marked sum is not yet packaged as a normalized coherent cumulant:
 that requires its actual cross-carrier AE law and empty-carrier readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

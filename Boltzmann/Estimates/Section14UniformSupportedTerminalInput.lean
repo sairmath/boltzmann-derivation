@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SupportedTerminalInput
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Estimates.Section14SupportedTerminalInput
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # One original B before all terminal presentation choices
@@ -13,6 +15,8 @@ actual original clock budget is retained, with no finite-family loss.
 Consumer: aligning actual Two/Three/33A native factories in14.28/P6.1.
 No whole-source identity, Gaussian loss or target estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

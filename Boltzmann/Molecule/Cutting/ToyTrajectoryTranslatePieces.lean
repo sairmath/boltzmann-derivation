@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslate
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryTranslate
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Original maximal trajectory pieces under a constant spatial translation
@@ -14,6 +16,8 @@ pointwise equality of phases and therefore does not express a nonzero
 spatial translation. This equivalence instead reuses the proved translation
 of the original free-flight predicate; no alternative piece notion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

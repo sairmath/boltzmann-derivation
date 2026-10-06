@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
-import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+module
+
+public import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
+public import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
 
 /-!
 # Actual 33A native kernels have genuine measurable-test integral gains
@@ -17,6 +19,8 @@ native essential norm. No full-source L1, finite ALL-fixed marginal, fiber
 bound, source identity or ambient essential-input trace is assumed. This
 does not identify the actual ancestor joint source or canonical fixed tail.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

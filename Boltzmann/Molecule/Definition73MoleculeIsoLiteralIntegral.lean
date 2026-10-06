@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+module
+
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
 
 /-!
 # Representation independence of the actual literal regular integral
@@ -15,6 +17,8 @@ The associated-integral conclusions are regular-only and integrate all
 bottom ends. No unrestricted Delta, physical-prescription or full
 Proposition 7.5 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

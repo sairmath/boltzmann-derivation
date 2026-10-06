@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExactComponentAssembledHistory
-import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
-import Boltzmann.HardSphere.AlexanderGlobalConstruction
+module
+
+public import Boltzmann.HardSphere.Section5ExactComponentAssembledHistory
+public import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
+public import Boltzmann.HardSphere.AlexanderGlobalConstruction
 
 /-!
 # Actual component products have unique nongrazing geometric contacts
@@ -12,6 +14,8 @@ follow from the existing construction and trajectory uniqueness. This
 avoids a new simultaneous-overlap exceptional-set argument. Only component
 BODY events are required; cross-component collisions need not be absent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

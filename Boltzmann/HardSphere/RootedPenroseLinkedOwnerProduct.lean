@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.RootedPenroseLinkedAllowedOwner
-import Boltzmann.Combinatorics.RootedPenroseOwnerAllowedEquiv
-import Boltzmann.Combinatorics.RootedPenroseInducedProduct
-import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
+module
+
+public import Boltzmann.HardSphere.RootedPenroseLinkedAllowedOwner
+public import Boltzmann.Combinatorics.RootedPenroseOwnerAllowedEquiv
+public import Boltzmann.Combinatorics.RootedPenroseInducedProduct
+public import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
 
 /-!
 # Recomputed local AL-prime products for actual linked component owners
@@ -27,6 +29,8 @@ reconstructed physical molecule, nor a local physical factor-naturality or
 full operator theorem. In particular no serial-edge-position adapter,
 full-boundary existence, Case-2 restriction, or analytic estimate is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

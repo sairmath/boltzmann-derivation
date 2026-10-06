@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CreationTraceOriginalClocks
+module
+
+public import Boltzmann.HardSphere.Section5CreationTraceOriginalClocks
 
 /-!
 # Original physical pairs of every atom in a creation trace
@@ -6,6 +8,8 @@ import Boltzmann.HardSphere.Section5CreationTraceOriginalClocks
 Both retained C atoms and inserted O atoms read their original unordered
 particle-line pairs through the exact complete-deletion line equivalence.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Definition510CreationTrace

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualInitialGainPrefix
-import Boltzmann.Estimates.Prop1217InitialGainRetainedCoverage
-import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
+module
+
+public import Boltzmann.Estimates.Prop1218ActualInitialGainPrefix
+public import Boltzmann.Estimates.Prop1217InitialGainRetainedCoverage
+public import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
 
 /-!
 # Unary charges from actual retained isolated initial support
@@ -10,6 +12,8 @@ its complement. Each line in the complement pays with one ORIGINAL gain
 bottom carried by the same actual O-prefix. Retained-region geometry proves
 these endpoints distinct. No partner or link is created for a gain mark.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
 
 /-!
 # Subtype-valued Remark 5.13 averages
@@ -19,6 +21,8 @@ representative subtype.
 No concrete equation-(5.32) term, integrability oracle, or outer equation-
 (5.34) summability is supplied here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

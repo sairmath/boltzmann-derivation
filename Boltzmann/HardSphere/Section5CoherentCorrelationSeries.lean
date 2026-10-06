@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CoherentRegularTailRow
-import Boltzmann.HardSphere.Section5CoherentErrorTailRow
-import Boltzmann.HardSphere.Section5ActualNonrootSeries
+module
+
+public import Boltzmann.HardSphere.Section5CoherentRegularTailRow
+public import Boltzmann.HardSphere.Section5CoherentErrorTailRow
+public import Boltzmann.HardSphere.Section5ActualNonrootSeries
 
 /-!
 # Original coherent full-term series gives the original correlation integral
@@ -10,6 +12,8 @@ native operator. Apply its genuine nonroot series theorem in the original
 paper root coordinates. The unchanged factorials, epsilon prefactor and
 complete regular/error weights remain in the resulting identity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

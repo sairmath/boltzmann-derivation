@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814AllCCutRawReadback
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition814AllCCutRawReadback
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Original all-C profiles on the actual general-cut output carriers
@@ -18,6 +20,8 @@ derives paired L1 from original L1, without separate output assumptions.
 This is regularized ordinary integration, not native singular composition,
 unrestricted Delta or general Proposition 8.14 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

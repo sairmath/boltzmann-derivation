@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualRhoGammaGaussianClock
+module
+
+public import Boltzmann.Estimates.ActualRhoGammaGaussianClock
 
 /-!
 # Point 3: the actual T input supplies the Gaussian and clock prefactor
@@ -11,6 +13,8 @@ choice gamma = beta/(10^5 L) is used, and L*tau <= T absorbs its square-root
 layer loss into the original time factor. This is the original, pre-split
 velocity/clock estimate needed by the Section 14 subleading integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

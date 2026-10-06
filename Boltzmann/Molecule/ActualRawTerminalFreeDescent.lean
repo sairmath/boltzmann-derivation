@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNestedParameterizedStates
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Pointwise raw-state descent to the SAME actual free terminals
@@ -13,6 +15,8 @@ Regularity is separately transported through the genuine cut and output
 restriction, not through a source-AE or an inverse-restoration assertion.
 No new terminal enumeration, source law, fixed fiber or analytic bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

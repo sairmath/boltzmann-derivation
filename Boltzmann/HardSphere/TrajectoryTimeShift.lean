@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # Time shifts of trajectories
@@ -16,6 +18,8 @@ the shifted trajectory: continuity of the shift at `0` is right-continuity
 of the original at `s`, which becomes two-sided continuity through the
 left-continuous velocity convention of Definition 3.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

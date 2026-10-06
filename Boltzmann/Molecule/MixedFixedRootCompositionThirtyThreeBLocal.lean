@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBShift
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBShift
 
 /-!
 # The every-bottom law of a leaf from its integrated joint law
@@ -30,6 +32,8 @@ asserted almost everywhere in `beta`.
 
 Nonclaims: no particular density is treated here; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

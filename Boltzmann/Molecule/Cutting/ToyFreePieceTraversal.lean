@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # Actual lower-closed line truncation for a free toy piece
@@ -9,6 +11,8 @@ We truncate the actual recursive traversal at that crossing bond, keeping
 its original identity as the final free end. Exact owned-edge coverage is
 proved pointwise; it is not inferred from a cardinality equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

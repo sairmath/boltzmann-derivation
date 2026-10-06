@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
-import Boltzmann.Molecule.Definition73FullRetainedTopSource
-import Boltzmann.Molecule.Definition818RegularIntegralSplitting
-import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
+module
+
+public import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
+public import Boltzmann.Molecule.Definition73FullRetainedTopSource
+public import Boltzmann.Molecule.Definition818RegularIntegralSplitting
+public import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
 
 /-!
 # Existing full-source integrals after actual successive terminal cuts
@@ -19,6 +21,8 @@ assumed full. The all-C, top-only native regular route does not prove an
 arbitrary selected-set cut, unrestricted Delta, a physical-event identity
 or the whole of Proposition 8.18. A chosen fuel is not called exhausted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

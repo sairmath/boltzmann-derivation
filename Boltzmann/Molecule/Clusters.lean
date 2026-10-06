@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.OvSegment
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.OvSegment
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Deleting overlap atoms and forming clusters
@@ -33,6 +35,8 @@ deletion, remains a separate formalization task; no such surgery is claimed
 here.  Accordingly, this module implements the exact cluster-relevant
 quotient of deletion, not the full create/delete inverse operation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.InitialGainActualComponentBound
+module
+
+public import Boltzmann.Estimates.InitialGainActualComponentBound
 
 /-!
 # Nonnegative consumption of the existing actual initial-gain shares
@@ -15,6 +17,8 @@ terminal marks, replace old geometric goodness by gain goodness, or prove
 the full legal-word allocation. Those original reader/ledger producers
 must supply the actual marked components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
 
 /-!
 # Allowed-edge decomposition for the rooted Penrose construction
@@ -17,6 +19,8 @@ endpoints in one rooted component.  This is the literal graph statement in
 while the internal-discarded inclusion uses all six clauses so that (5.21)
 also applies to the Case-2 error family.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Actual local Penrose AL-prime carriers over all original components
@@ -23,6 +25,8 @@ their recomputed local AL-prime carrier is proved empty. The empty ambient
 cluster case is also retained. No Case-2 statement, physical molecule
 adapter, collision-order bridge or complete operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

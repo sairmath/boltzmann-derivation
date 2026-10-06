@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Actual strict associated times for the layer chain
@@ -15,6 +17,8 @@ This constructs only the time coordinates. It does not assert that any
 collision position/velocity equations have a solution, or that a physical
 trajectory or a nonempty actual kernel support realizes the chain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

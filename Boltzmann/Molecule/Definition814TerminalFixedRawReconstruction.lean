@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFixedHistoryChart
-import Boltzmann.Molecule.Definition814TerminalFixedHistoryInverse
-import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedHistoryChart
+public import Boltzmann.Molecule.Definition814TerminalFixedHistoryInverse
+public import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
 
 /-!
 # Exact actual fixed raw output after original-history reconstruction
@@ -20,6 +22,8 @@ These are pointwise identities, including empty fixed prefixes. No contact,
 support, fixed-ends-are-top, fullness, positivity, source identity or measure
 premise is used, and no cut-source measure identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

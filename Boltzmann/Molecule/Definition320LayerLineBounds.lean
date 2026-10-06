@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerLineAggregation
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.LayerLineAggregation
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # What Definition 3.20's clause (1b) says about atom-free lines
@@ -29,6 +31,8 @@ empty end has no ports.  So atom-free lines are not excluded by the incidence
 certificates.  Whether a Definition-3.20 representative can carry one is a
 separate question, not answered here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

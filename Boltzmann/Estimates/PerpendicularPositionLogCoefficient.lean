@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Exact logarithmic coefficient for the perpendicular-position tube bound
@@ -21,6 +23,8 @@ L^((d+1)*max 0 Cv). Cv is an arbitrary REAL exponent, including negative
 values. The final coefficient depends only on d and the fixed real tau.
 No physical test, source, L1, or threshold-absorption claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

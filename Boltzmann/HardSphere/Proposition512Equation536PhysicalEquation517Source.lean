@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ActualError
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardFiberOperators
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootRealizedRange
-import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ActualError
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardFiberOperators
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526PaperRootRealizedRange
+public import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
 
 /-!
 # The strict physical equation-(5.17) source in equation (5.36)
@@ -32,6 +34,8 @@ complementary flow, or identify the retained error operator with an
 equation-(5.32) majorant.  Those are separate physical factorization, `O1`,
 and coordinate-locality layers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

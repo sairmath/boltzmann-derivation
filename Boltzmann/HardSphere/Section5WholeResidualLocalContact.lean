@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5WholeResidualSourcePair
-import Boltzmann.HardSphere.Section5GeometricPieceWholeCollision
+module
+
+public import Boltzmann.HardSphere.Section5WholeResidualSourcePair
+public import Boltzmann.HardSphere.Section5GeometricPieceWholeCollision
 
 /-!
 # Exact local geometric test at every whole residual physical contact
@@ -15,6 +17,8 @@ No local geometric witness is supplied as a premise or inferred merely
 from the whole residual. That remaining witness-transfer obligation is
 now expressed on the genuine local trajectory, at the same physical pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

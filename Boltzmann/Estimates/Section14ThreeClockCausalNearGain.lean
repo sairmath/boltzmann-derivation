@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeClockNearFactory
-import Boltzmann.Estimates.Section14ThreeCausalNearGain
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockNearFactory
+public import Boltzmann.Estimates.Section14ThreeCausalNearGain
 
 /-!
 # Same-source supported clock and causal near gains for an actual Three terminal
@@ -10,6 +12,8 @@ original position tests, port exclusions and the causal near envelope.
 The common final source is selected before either analytical test.
 Consumer: the mixed terminal word for14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

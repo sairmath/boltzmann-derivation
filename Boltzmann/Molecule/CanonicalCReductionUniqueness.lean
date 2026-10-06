@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.CanonicalCReductionIncidence
-import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.CanonicalCReductionIncidence
+public import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Uniqueness of a normalized physical C-reduction
@@ -17,6 +19,8 @@ physical particles, and hence the original physical labeled isomorphism.
 
 This does not change the wider decorated carrier or assert its (5.2) sum.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

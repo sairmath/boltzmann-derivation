@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
-import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+public import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
 
 /-!
 # Retain actual selected lines in both genuine absent-lower branches
@@ -11,6 +13,8 @@ exceptions at the lowest thin layer. The actual smallness stopping rule
 then supplies half-density, and the retained lines meet only the literal
 original Y below the chosen upper layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571CanonicalInitialForest
-import Boltzmann.HardSphere.LayerCutCandidateQualification
+module
+
+public import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+public import Boltzmann.HardSphere.LayerCutCandidateQualification
 
 /-!
 # The actual cut sequence carries the original canonical initial forest
@@ -24,6 +26,8 @@ fixed-root piece-class tuples. Nor does it infer interface compatibility or
 literal H0 preservation from arbitrary root-label piece isomorphisms. No
 arbitrary-sequence inverse, summation reindexing or full (5.88) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

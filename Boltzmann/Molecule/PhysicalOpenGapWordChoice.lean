@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
-import Mathlib.Data.Set.Finite.List
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+public import Mathlib.Data.Set.Finite.List
 
 /-!
 # A measurable finite choice of genuine physical open-gap branches
@@ -23,6 +25,8 @@ output-rigidity bridges. The finite measurable source union is not claimed
 to equal actual reduction support; no converse realization, flow existence,
 global volume law or paper quantitative estimate follows here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

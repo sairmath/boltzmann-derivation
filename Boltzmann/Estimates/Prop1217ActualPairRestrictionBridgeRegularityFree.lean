@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualPairRestrictionMarkedBridge
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairRestrictionMarkedBridge
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 
 /-!
 # The literal original pair of a weak-good `{44}`, without regularity
@@ -29,6 +31,8 @@ need it) apply. Instead:
 No regularity, target shape, seven-edge, unique-bond or integral-success
 premise is supplied. Empty source spectators stay outside this component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

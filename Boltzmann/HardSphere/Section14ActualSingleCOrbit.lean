@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualSingleCWeight
-import Boltzmann.HardSphere.Section14ActualSingleCSignedBranch
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.ActualCollisionOrientationInvariance
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCWeight
+public import Boltzmann.HardSphere.Section14ActualSingleCSignedBranch
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.ActualCollisionOrientationInvariance
 
 /-!
 # The original single-C orbit row and its actual window branch
@@ -19,6 +21,8 @@ supply one output conull set before all whole density functions. The same
 root/nonroot product chart and Fubini then read the actual permutation row,
 with its original epsilon factor and tensor input unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

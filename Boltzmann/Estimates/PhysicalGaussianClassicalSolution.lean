@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianDifferentiableFixedPoint
-import Boltzmann.Estimates.PhysicalFixedPointCharacteristicEquation
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDifferentiableFixedPoint
+public import Boltzmann.Estimates.PhysicalFixedPointCharacteristicEquation
 
 /-!
 # Actual local Gaussian classical and mild solution with genuine derivatives
@@ -26,6 +28,8 @@ existence or identification of unspecified weak solution conventions
 is inferred. The constructed interval is positive, and its closed
 endpoints, exact initial datum and original physical measures remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

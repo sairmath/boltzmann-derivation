@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeBoundaryCount
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeBoundaryCount
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
 
 /-!
 # Definition 12.14 G is unchanged by actual convex free materialization
@@ -10,6 +12,8 @@ attachment-existence predicate and the at-least-two predicate of G. The
 component equivalence therefore restricts to a bijection of the counted
 families. No native G estimate or component correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

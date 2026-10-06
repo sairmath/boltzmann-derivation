@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualIntermediateNativeDecoder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualIntermediateNativeDecoder
 
 /-!
 # Exact actual original source as restricted intermediate phase volume
@@ -15,6 +17,8 @@ decoder. This identifies the true phase-volume input for the remaining
 cut-tail comparison; it does not identify an arbitrary ALL-fixed fiber or
 the required canonical fixed-tail source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

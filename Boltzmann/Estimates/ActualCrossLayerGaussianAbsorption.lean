@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
-import Boltzmann.Estimates.FourThirdGaussianAbsorption
+module
+
+public import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
+public import Boltzmann.Estimates.FourThirdGaussianAbsorption
 
 /-!
 # Actual cross-layer bond energy and two-copy Gaussian absorption
@@ -22,6 +24,8 @@ remains literal: no paper r/s counting bound, source identity, momentum,
 forest, or supplied boundary-energy inequality is assumed here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
-import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
+public import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # Genuine chronological collision subwords of each physical layer
@@ -19,6 +21,8 @@ flow, or event correspondence is supplied. This constructs the physical
 layer subword; identification with selected local prescribed dynamics and
 the resulting full operator composition are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

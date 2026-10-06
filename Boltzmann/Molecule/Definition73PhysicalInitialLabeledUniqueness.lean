@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ActualReductionTrajectoryUniqueness
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.Molecule.Definition73ActualReductionTrajectoryUniqueness
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Physical-initial uniqueness within each actual molecular labeling
@@ -25,6 +27,8 @@ prescribed-governing identity, indicator identity or Proposition 7.5
 closure is asserted. All original particles, empty ends and boundary
 times remain, and the complete clock origin is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

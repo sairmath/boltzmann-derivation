@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredLabels
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredLabels
 
 /-!
 # Exact intermediate boundary transport under terminal anchoring
@@ -12,6 +14,8 @@ interface equivalence. Every terminal particle label, hence terminal H,
 is retained. Regular lower predicates and original root descent transport
 on identical molecule data. No integral or summation reindexing is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

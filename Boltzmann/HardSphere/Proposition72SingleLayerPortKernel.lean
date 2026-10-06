@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72SingleLayerPortTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72SingleLayerPortTransport
 
 /-!
 # The actual single-layer decoder has the exact original port-edge kernel
@@ -8,6 +10,8 @@ Every non-bond edge has at most one actual port by the original end arity.
 These cases prove both kernel directions on the entire original port
 carrier. No kernel equality is assumed as a reconstruction premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

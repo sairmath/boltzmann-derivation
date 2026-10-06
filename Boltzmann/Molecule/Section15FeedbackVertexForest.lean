@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Section 15: a literal spanning forest and its omitted bonds
@@ -9,6 +11,8 @@ descent edge of each non-root vertex, and count the omitted edge identities.
 The retained graph is proved to be a forest, and the number of omitted
 edges is exactly circuit rank. Parallel bonds and loops are not identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

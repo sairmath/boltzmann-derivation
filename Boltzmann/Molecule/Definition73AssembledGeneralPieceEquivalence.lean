@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledOvSegmentMaximality
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.Definition73AssembledOvSegmentMaximality
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Original maximal ov-segments and all actual global maximal pieces
@@ -26,6 +28,8 @@ No phase alignment, assumed maximality or arbitrary piece bijection is
 supplied. Side incidences, the remaining associated-reduction fields and
 the prescribed physical-indicator identity remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

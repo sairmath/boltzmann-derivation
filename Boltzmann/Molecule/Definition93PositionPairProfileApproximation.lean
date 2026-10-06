@@ -1,7 +1,9 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.MeasureTheory.Integral.PeakFunction
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.Analysis.Normed.Group.Bounded
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.MeasureTheory.Integral.PeakFunction
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Analysis.Normed.Group.Bounded
 
 /-!
 # Two normalized native position profiles and a SAME compact test
@@ -19,6 +21,8 @@ is the existing PhasePoint d, whose two factors are copies of Position d;
 all natural dimensions, including zero, remain allowed. This module has
 no clock, residual chart, collision source, or singular-fiber assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

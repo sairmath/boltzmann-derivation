@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # The empty partner of the actual singleton-complement normal O cut
@@ -12,6 +14,8 @@ strands have different original lines. Whole-{3} allows only one fixed edge.
 Conversely, two empty splices would make every site port inherited free.
 All unrelated fixed and isolated empty components remain untouched.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

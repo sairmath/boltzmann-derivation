@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
-import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
-import Boltzmann.Molecule.Section14FixedTerminalState
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
+public import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
+public import Boltzmann.Molecule.Section14FixedTerminalState
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # Literal terminal readers through the same chronological fixed prefix
@@ -14,6 +16,8 @@ This uses pointwise actual cut readers, not a standalone source-AE fact or
 an independence premise. It is the prefix alignment needed before the
 historical/direct atomic B comparison can enter the original word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

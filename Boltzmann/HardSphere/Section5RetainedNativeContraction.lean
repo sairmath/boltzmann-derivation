@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RetainedPenroseMarginal
-import Boltzmann.HardSphere.Section5RetainedOutputContraction
-import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.HardSphere.Section5RetainedPenroseMarginal
+public import Boltzmann.HardSphere.Section5RetainedOutputContraction
+public import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Genuine native retained-operator L1 bounds
@@ -11,6 +13,8 @@ one-particle law. The already proved full operator contraction and exact
 complementary marginal then give native L1 and contraction. This supplies
 the inner operator bounds needed before nonroot integration in (5.38).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualBoundarySweep
-import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundarySweep
+public import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
 
 /-!
 # Actual entries for the two boundary sweeps
@@ -9,6 +11,8 @@ actual isolated lower selection is cut, the upper boundary is retained and
 the original component closure supplies the lower guard. These are derived
 for the same chronological states, with no all-port segment-zone hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

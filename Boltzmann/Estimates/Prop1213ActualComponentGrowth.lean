@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
-import Boltzmann.Estimates.Prop1213ActualPrefixAtomLoss
+module
+
+public import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
+public import Boltzmann.Estimates.Prop1213ActualPrefixAtomLoss
 
 /-!
 # Actual complete-component growth is charged to deletion steps
@@ -9,6 +11,8 @@ count and the unchanged occurring-line carrier. Splitting is allowed and
 costs at most one complete component per actual O-deletion. The original
 source root clause then bounds current physical atom components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

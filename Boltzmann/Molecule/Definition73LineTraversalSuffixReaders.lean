@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.LineTraversalRestriction
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.LineTraversalRestriction
 
 /-!
 # Exact phase-path readers after a recorded atom prefix
@@ -18,6 +20,8 @@ Neither result requires time ordering, regular contact, atom kind, nodup,
 or nonnegative times. They do not claim maximality, a window-preserving
 piece equivalence, a topological reduction, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

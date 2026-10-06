@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform logarithmic comparison for the literal two-top O coefficients
@@ -25,6 +27,8 @@ bounds remain hypotheses here; an actual-source consumer must derive them.
 No source, L1, fixed-boundary identity, ambient essential-input bound,
 physical Delta correspondence or complete Proposition 9.3 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
-import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+module
+
+public import Boltzmann.Estimates.Prop97ErrorFinaleAssembly
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 
 /-!
 # The `F^err` finale needs only the non-gain-dominant small-root branch
@@ -37,6 +39,8 @@ a decidable case split on the source, not a premise.
 here. No regular-family membership is assumed for `F^err` candidates, and no
 constant condition is added beyond GAIN's own `9 / υ(d) ≤ C13`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

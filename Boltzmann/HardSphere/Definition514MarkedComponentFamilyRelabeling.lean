@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+module
+
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
 
 /-!
 # Marked component-family relabeling for Definition 5.14
@@ -20,6 +22,8 @@ classes, single-root classes, and allocations; constructing and identifying
 that carrier still requires the converse assembly and canonical-recovery
 theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

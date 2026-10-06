@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryEntries
-import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryEntries
+public import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 
 /-!
 # Actual Option 1 inner prefix with boundary-only sweeps
@@ -12,6 +14,8 @@ source component counts pay the Four cost. No Opt1Geometry or all-port
 segment-zone premise is required. Terminality is only asserted on the
 boundaries; Y survival and the full canonical conclusion remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

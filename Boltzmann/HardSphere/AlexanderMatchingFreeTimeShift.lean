@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
 
 /-!
 # Real time translation of the actual matching candidate
@@ -17,6 +19,8 @@ quotient statement keeps both genuine matching-domain memberships and the
 closed original observation window. No preservation of those domains under
 arbitrary time shifts or global physical continuation is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

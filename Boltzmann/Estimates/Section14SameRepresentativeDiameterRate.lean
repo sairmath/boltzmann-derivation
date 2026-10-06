@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
-import Boltzmann.Estimates.Section14SameRepresentativeInput
-import Boltzmann.Estimates.Section14ActualScaleDiameter
+module
+
+public import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
+public import Boltzmann.Estimates.Section14SameRepresentativeInput
+public import Boltzmann.Estimates.Section14ActualScaleDiameter
 
 /-! # P14.5 for the same genuine solution and the literal real paper cutoff -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

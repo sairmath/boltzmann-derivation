@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Source geometry of a thin band on an actual refined molecule
@@ -9,6 +11,8 @@ gives convexity of the closed band and the no-fixed-side conditions for
 the complementary free UP / fixed DOWN branch. No identification with
 an induced subgraph of the pre-deletion molecule is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

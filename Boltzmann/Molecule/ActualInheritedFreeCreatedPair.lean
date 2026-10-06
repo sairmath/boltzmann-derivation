@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutCreatedSimplePair
-import Boltzmann.Molecule.ActualRetainedSimplePair
+module
+
+public import Boltzmann.Molecule.ActualCutCreatedSimplePair
+public import Boltzmann.Molecule.ActualRetainedSimplePair
 
 /-!
 # An inherited FREE endpoint has its own actual created fixed partner
@@ -18,6 +20,8 @@ This is geometry for the selected-spine non-owner coverage induction.
 No singular measure, support, phase equality or full P8.18 is asserted.
 Uncompiled draft released to ROOT, which owns the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

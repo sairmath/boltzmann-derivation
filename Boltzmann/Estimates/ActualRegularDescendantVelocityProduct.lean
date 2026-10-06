@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.ActualDescendantVelocityProduct
+module
+
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.ActualDescendantVelocityProduct
 
 /-!
 # The descendant velocity product on the actual regular sources
@@ -28,6 +30,8 @@ almost-everywhere trace is assumed. This is a regular-source product bound,
 not the chronological volume estimate or the full physical Proposition 9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitude
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
 
 /-!
 # The actual restored word's weighted Covered Gaussian
@@ -16,6 +18,8 @@ signed terminal Gaussian is read at this SAME target state, including
 empty components. The weighted PrefixJoint consumer uses this pointwise
 bound in the canonical primitive (9.78); no integral or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

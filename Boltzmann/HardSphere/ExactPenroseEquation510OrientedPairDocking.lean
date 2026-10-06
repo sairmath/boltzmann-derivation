@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PairSwapDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PairSwapDocking
 
 /-!
 # Oriented joined-pair docking for equation (5.10)
@@ -9,6 +11,8 @@ exactly two presentation branches: aligned or swapped.  This module packages
 those alternatives and derives the joined-pair clause of the permuted ambient
 coherence boundary uniformly across both branches.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15Select2Connected
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2Connected
 
 /-!
 # Section 15: the actual connected components used in MAINTR step (2)
@@ -10,6 +12,8 @@ no repetitions, covers the live base, and has no bonds between distinct
 members. The list fixes an allowed processing order only; no equality of
 independently chosen SELECT2 executions is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

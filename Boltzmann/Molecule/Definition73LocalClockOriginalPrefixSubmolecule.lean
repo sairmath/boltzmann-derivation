@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixSubmolecule
-import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixSubmolecule
+public import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
 
 /-!
 # Original-ambient strict-prefix realization in its genuine local clock
@@ -21,6 +23,8 @@ clock and locally shifted clipped layer are read on the same selected atom.
 No prescribed-oracle acceptance, zero-layer semantics, terminal-germ
 invariance or identification of minus and plus density readings is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

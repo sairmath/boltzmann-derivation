@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeEnabledPast
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEnabledPast
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
 
 /-!
 # Exact original geometric gate as actual gate plus initial-past residual
@@ -11,6 +13,8 @@ the reverse direction is constructed by the existing physical theorem.
 The residual keeps the ORIGINAL relative geometry and original pair; no
 event identity, missing source restriction or residual exclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

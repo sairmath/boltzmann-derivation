@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
-import Boltzmann.HardSphere.Section5ActualAESourceGeometricBound
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
+public import Boltzmann.HardSphere.Section5ActualAESourceGeometricBound
 
 /-!
 # Actual error-fiber bound by complementary truncated dynamics
@@ -10,6 +12,8 @@ its absolute-density operator sum by the full complementary flow. The
 unsigned retained operator is constant on the fiber and has nonnegative
 weight, so this bound passes through its original chronological raw fibers.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

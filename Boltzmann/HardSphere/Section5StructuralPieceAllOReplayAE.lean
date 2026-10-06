@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5StructuralPieceAllOReplay
-import Boltzmann.Molecule.Section5ActualLayerReplayAE
+module
+
+public import Boltzmann.HardSphere.Section5StructuralPieceAllOReplay
+public import Boltzmann.Molecule.Section5ActualLayerReplayAE
 
 /-!
 # Source-piece AllO flow correspondence at actual original trajectory queries
@@ -8,6 +10,8 @@ The local conull set is pulled back through the genuine particle inclusion
 and then through every original finite collision-word branch to one original
 initial-volume conull set. No fixed-root conull assertion is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

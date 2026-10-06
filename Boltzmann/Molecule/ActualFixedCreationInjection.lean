@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
-import Mathlib.Data.Sum.Basic
+module
+
+public import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
+public import Mathlib.Data.Sum.Basic
 
 /-!
 # Actual fixed creation events never collide with retained fixed origins
@@ -23,6 +25,8 @@ This is the tree-wide fixed-origin nonduplication prerequisite for the
 printed Proposition 9.9 exploration, not the consume-once C-pair energy
 invariant, a G-to-F contraction, or a Y-volume estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

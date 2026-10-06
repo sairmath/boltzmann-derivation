@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SupportedTerminalInput
+module
+
+public import Boltzmann.Estimates.Section14SupportedTerminalInput
 
 /-!
 # The precise fixed-bottom Gaussian cost of the supported original factor
@@ -9,6 +11,8 @@ makes the complete supported original factor bounded by one. This is the
 amplitude consumed by the actual33A normal/far native estimates for14.28.
 The cost remains explicit; it is not discarded or paid by a log cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

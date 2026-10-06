@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativePositionResidualInjectivity
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Boltzmann.HardSphere.NativePositionResidualInjectivity
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Actual change of variables on a separated residual branch
@@ -21,6 +23,8 @@ including infinite or nonmeasurable tests, as does the underlying exact
 measurable-embedding theorem. No physical fixed-boundary source, RN
 density, prescribed residual fiber or Dirac identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

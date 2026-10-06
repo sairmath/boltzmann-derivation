@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualTotalRootDefect
+module
+
+public import Boltzmann.Estimates.Prop1213ActualTotalRootDefect
 
 /-!
 # Actual ascent line exceptions have literal unrooted owners
@@ -8,6 +10,8 @@ empty deleted set. An exceptional occurring line therefore meets no atom
 of the physical layer. Such a line is a singleton complete component and,
 since it does not cross, its owner belongs to the actual rootless inventory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

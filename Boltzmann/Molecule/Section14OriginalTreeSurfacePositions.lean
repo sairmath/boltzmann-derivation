@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceVelocities
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceVelocities
 
 /-!
 # Proposition 14.5: the actual finite-tree spatial perturbation
@@ -9,6 +11,8 @@ The original finite recursion is used, including all stored atom pairs and
 bottom ends. This is the position comparison needed before estimating
 the paper's input-product difference.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

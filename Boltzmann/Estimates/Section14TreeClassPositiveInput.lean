@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14TreeClassInputIntegral
+module
+
+public import Boltzmann.Estimates.Section14TreeClassInputIntegral
 
 /-! # P14.5: the actual positive-diameter signed input on original tree classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

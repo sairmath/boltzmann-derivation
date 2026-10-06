@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCWeightedSupport
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+module
+
+public import Boltzmann.Molecule.ActualNormalCWeightedSupport
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
 
 /-!
 # Actual fixed-child ordered output and clock of the C restoration
@@ -18,6 +20,8 @@ complete fixed raw-state equality: the first incoming phase at that chart's
 fixed-first anchor remains the precise next coordinate obligation. No
 O-style input/output equality or source identity is assumed to fill that gap.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformReduction
-import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderGoodness
-import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderInput
-import Boltzmann.Molecule.Cutting.ToyPathSourceBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformReduction
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderGoodness
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderInput
+public import Boltzmann.Molecule.Cutting.ToyPathSourceBoundary
 
 /-!
 # The same source-scale candidate has an actual good reduction reader
@@ -20,6 +22,8 @@ epsilon. No source parameter is silently identified with a different
 physical scalar. This does not assert a positive-measure collision-supported
 contribution or equality with an independently prescribed flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

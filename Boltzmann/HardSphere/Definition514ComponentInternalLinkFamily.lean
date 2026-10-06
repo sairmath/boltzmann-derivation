@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # Exact internal-link family of the original Definition 5.14 components
@@ -20,6 +22,8 @@ links are outside this subtype; they are neither deleted from the original
 carrier nor assigned to one endpoint's part. This is not an ambient molecule
 isomorphism, outer decoder injectivity, or an operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

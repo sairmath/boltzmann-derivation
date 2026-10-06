@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
-import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSectionRigidity
+public import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
 
 /-!
 # Original regular-class and previous-label sums are the marked-class sum
@@ -16,6 +18,8 @@ can be selected in its present branch and the quotient representative in its
 absent branch.  No constancy of individual nonroot-permutation terms, weight
 naturality, or pointwise equation-(5.15) certificate is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Actual associated-reduction support under trajectory conjugacy
@@ -22,6 +24,8 @@ support or operator equality. No existence or uniqueness of prescribed
 dynamics, fiber summability, integral covariance or weighted bound follows
 from this support-only result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

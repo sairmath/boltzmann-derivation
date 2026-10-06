@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Stage 3 weak seeds in one current lower carrier
@@ -16,6 +18,8 @@ The final theorem transports this bound along the lower-carrier equality
 of the already produced state, without producing a second source run.
 These seeds do not yet implement the SELECT procedure of Definition 13.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

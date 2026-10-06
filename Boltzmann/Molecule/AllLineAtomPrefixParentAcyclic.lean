@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
 
 /-!
 # Actual bond and parent reflection for the all-line raw prefix
@@ -22,6 +24,8 @@ is needed for these reflection results, even though it is needed later
 for the complete line-path construction. There is no layer assignment,
 target molecule realization, history-oracle or prescribed-flow claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

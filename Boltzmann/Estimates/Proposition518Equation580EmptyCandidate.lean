@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
-import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
+public import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 
 /-!
 # Empty retained-set branch of the equation-(5.80) candidate
@@ -30,6 +32,8 @@ bridge, prove Proposition 5.18, or establish the zero-time correlation bound.
 The formal identities include dimensions outside the paper's range, but make
 no geometric or all-dimensional analytic claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

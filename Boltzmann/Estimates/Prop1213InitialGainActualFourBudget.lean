@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
-import Boltzmann.Estimates.Prop1217InitialGainActualNearFarTally
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
+public import Boltzmann.Estimates.Prop1217InitialGainActualNearFarTally
 
 /-!
 # The unchanged actual Four budget for corrected initial source data
@@ -9,6 +11,8 @@ Clause C. Reuse their literal counting arguments on the same source,
 O-prefix and thin fibers with corrected ExactF, without asserting the old
 link-only Clause D. Only the actual Four-budget consumer is public.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

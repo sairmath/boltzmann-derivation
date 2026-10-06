@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalNormalizationCoordinates
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalNormalizationCoordinates
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Standard finite coordinates for the normalized physical marginal
@@ -18,6 +20,8 @@ physical marginal with `Statistical.appendConfiguration` and the standard
 grand-canonical tail integral.  No density, flow, Penrose, covariance, or
 marginal-to-tail integrand identity is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

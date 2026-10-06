@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
 
 /-!
 # The incoming representative of a finite reversed original prefix
@@ -14,6 +16,8 @@ subtraction, but only the interval through the displayed horizon is a
 reversed prefix. No original equation or continuation claim is made for
 the constant extension after that horizon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

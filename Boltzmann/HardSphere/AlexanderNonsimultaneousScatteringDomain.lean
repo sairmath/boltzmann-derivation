@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringWord
-import Boltzmann.HardSphere.AlexanderScatteringQuotientFlow
-import Boltzmann.HardSphere.AlexanderFiniteChronologyRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringWord
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientFlow
+public import Boltzmann.HardSphere.AlexanderFiniteChronologyRecognition
 
 /-!
 # An open invariant quotient carrier with genuine nonsimultaneous originals
@@ -16,6 +18,8 @@ Openness uses the real action's proved continuity on the original scattering
 domain and the exact inverse law. No raw incoming section is asserted
 continuous. Raw-phase closedness and the final consumer remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

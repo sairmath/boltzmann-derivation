@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingCandidate
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCandidate
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Enumerating the actual active contact matching
@@ -10,6 +12,8 @@ existing carrier. Injectivity of the endpoint map is proved from the actual
 unique-partner law, not from cardinalities. Empty active contact sets and
 arbitrarily many label-disjoint simultaneous contacts are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

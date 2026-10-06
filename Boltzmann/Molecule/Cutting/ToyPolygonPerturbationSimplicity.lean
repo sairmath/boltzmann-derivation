@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonGroupVelocity
-import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonGroupVelocity
+public import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
 
 /-!
 # Distinct perturbed times of all actual native polygon pairs
@@ -12,6 +14,8 @@ The bound is chosen before all original native indices and has no epsilon
 dependence. Window membership and coverage of all original label pairs are
 separate statements; no physical simplicity or trajectory is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

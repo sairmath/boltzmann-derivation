@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
-import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
-import Boltzmann.HardSphere.Section5FullSourceDeletion
+module
+
+public import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
+public import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
 
 /-!
 # The original literal forest and piece-volume geometric majorant
@@ -11,6 +13,8 @@ identified with the whole initial-link factor before applying the new
 geometric majorant. Whole and piece deletions are constructed from fullness.
 No recursive Tonelli interchange or outer class sum is asserted here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5GeometricLiteralForestMajorant

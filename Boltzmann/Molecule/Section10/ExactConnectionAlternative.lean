@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.Cutting.ToyLineCycle
+module
+
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
 
 /-!
 # Exact F root alternatives on closed prefixes with arbitrary initial support
@@ -11,6 +13,8 @@ The cycle branch uses an original bond with a path avoiding that same bond.
 The initial-link branch retains actual initial-link incidence. The closed
 prefix contains the regular top layer; no fictitious successor is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

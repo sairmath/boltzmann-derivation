@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeOriginalAngularNormal
-import Boltzmann.Molecule.Section14ThreeGaussianEnvelope
+module
+
+public import Boltzmann.Estimates.Section14ThreeOriginalAngularNormal
+public import Boltzmann.Molecule.Section14ThreeGaussianEnvelope
 
 /-!
 # Genuine native integration of the causal normal Three Gaussian factor
@@ -12,6 +14,8 @@ tau times the sphere/Gaussian mass, with no per-Three logarithmic loss.
 This does not identify the whole fixed-spine operator with the physical
 retained source or supply the global original-q Gaussian allocation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

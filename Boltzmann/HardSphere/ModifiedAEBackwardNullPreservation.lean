@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+module
+
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
 
 /-!
 # Backward null preservation of finite modified histories without measurability
@@ -19,6 +21,8 @@ The T specialization uses only the guarded Alexander finite-history field.
 This does NOT imply measurability or a Mathlib QuasiMeasurePreserving
 record, which also requires an everywhere measurable map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

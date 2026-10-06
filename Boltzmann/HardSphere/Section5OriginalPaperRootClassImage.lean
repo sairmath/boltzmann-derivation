@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalCreatedClassPartition
-import Boltzmann.HardSphere.Section5PhysicalCreatedRerooting
+module
+
+public import Boltzmann.HardSphere.Section5OriginalCreatedClassPartition
+public import Boltzmann.HardSphere.Section5PhysicalCreatedRerooting
 
 /-!
 # Fixed paper roots on the exact original normalized trace image
@@ -9,6 +11,8 @@ targets by [N] therefore recovers the original class. This is a proved inverse
 for rerooting by [s], so the latter preserves coefficient one. Both carriers
 below are subtypes of the existing quotient, with no additional equivalence.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

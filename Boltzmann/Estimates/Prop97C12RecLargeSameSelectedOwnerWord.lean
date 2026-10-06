@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileProgram
-import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileProgram
+public import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
 
 /-!
 # One selected Case B packet, one owner program, one original Word
@@ -14,6 +16,8 @@ support, and its original output retains the literal optional complement.
 The small-bottom alternative is retained.  No TwoGood or final Output budget
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

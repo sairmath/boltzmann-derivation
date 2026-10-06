@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93AffineAxisScaledSpeedTimeGain
-import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93AffineAxisScaledSpeedTimeGain
+public import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Actual C output contact time volume with the relative-speed constant
@@ -24,6 +26,8 @@ made. The actual unnormalized sphere-times-velocity measure, both output
 slots, fixed phases, velocity cutoff and original signed interval remain.
 No source law, mixed-fixed cutting identity or full P9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

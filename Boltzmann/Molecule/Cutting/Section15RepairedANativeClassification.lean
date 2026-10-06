@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
 
 /-!
 # Native classification of the complete actual repaired A-trace
@@ -16,6 +18,8 @@ inventory, not an assumed final output classification. Full-source,
 NoTwo and no-empty requirements remain explicit in the separate source
 construction producing this inventory and its actual cut tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

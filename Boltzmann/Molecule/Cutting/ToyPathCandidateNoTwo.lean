@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossBondUnique
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyLayerEndpoints
-import Boltzmann.Molecule.Cutting.ToyNoTwoEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossBondUnique
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyLayerEndpoints
+public import Boltzmann.Molecule.Cutting.ToyNoTwoEndpoints
 
 /-!
 # NoTwoOvSegments on the actual native path candidate
@@ -13,6 +15,8 @@ this same native equation-(5.88) candidate. The size assumption excludes
 the actual two-line single-atom exception. This concrete construction is
 not a proof of Proposition 10.4 for arbitrary molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

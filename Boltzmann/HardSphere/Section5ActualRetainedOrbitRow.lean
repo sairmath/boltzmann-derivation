@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
-import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
-import Boltzmann.HardSphere.Section5Equation561NonconstantSums
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
+public import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
+public import Boltzmann.HardSphere.Section5Equation561NonconstantSums
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
 
 /-!
 # The actual retained row at the concrete allocation permutation
@@ -13,6 +15,8 @@ allocation encoder. Both the marking and the complete line order are proved
 from the existing assembly and component decoder. No equation-(5.15) family
 or supplied weight covariance is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

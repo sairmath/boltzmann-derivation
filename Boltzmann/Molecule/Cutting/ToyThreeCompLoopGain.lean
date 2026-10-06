@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompCleanup
-import Boltzmann.Molecule.Cutting.ToyThreeCompSelection
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompCleanup
+public import Boltzmann.Molecule.Cutting.ToyThreeCompSelection
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForestGain
 
 /-!
 # Section 11: one complete 3COMPUP loop and its actual gain
@@ -9,6 +11,8 @@ A selected two-mark sweep, its degree-two cleanup, all one-mark component
 sweeps, and the return to selection are executed in the printed order.
 The potential drop is paid by the actual outputs of this complete loop.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

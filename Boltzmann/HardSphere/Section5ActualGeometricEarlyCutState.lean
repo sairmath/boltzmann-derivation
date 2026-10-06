@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeEarlyCutState
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEarlyCutState
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Actual mixed-history all-edge early-cut state and incidence
@@ -12,6 +14,8 @@ actual original bottom phase. Kinds, sides, forms, incidences and full
 physical owners are preserved. Initial links and layer/lifespan completion
 remain separate; no full molecule isomorphism is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

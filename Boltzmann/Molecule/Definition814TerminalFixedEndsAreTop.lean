@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalNewFixedTop
-import Boltzmann.Molecule.LineTraversalEndFibers
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNewFixedTop
+public import Boltzmann.Molecule.LineTraversalEndFibers
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Actual fixed-output boundary orientation for a terminal all-C cut
@@ -18,6 +20,8 @@ the general distribution-valued operator in Remark 8.15. No fullness,
 positivity, kernel support, source identity or endpoint-lifting premise is
 added. Original edge and output component identities are preserved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

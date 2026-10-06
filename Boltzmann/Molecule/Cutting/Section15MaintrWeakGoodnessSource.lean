@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessRun
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessRun
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
 
 /-!
 # Source-derived actual MAINTRUP B-output goodness
@@ -15,6 +17,8 @@ of the same original weak cell. Atomless data and ordered inner outputs
 are not erased. Native component counts and the full P15.10 quantitative
 statement are not inferred from these whole-output goodness predicates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

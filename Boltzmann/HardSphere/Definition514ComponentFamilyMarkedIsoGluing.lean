@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514ComponentFamilyDataIsoGluing
-import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFamilyDataIsoGluing
+public import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
 
 /-!
 # Marked component gluing with explicit original-link coverage
@@ -22,6 +24,8 @@ arbitrary marking or exact-F membership. No fixed residual-slot condition,
 all-label preservation, outer decoder injectivity, or factorization is
 claimed. Empty slots and atom-free lines remain in the actual line family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

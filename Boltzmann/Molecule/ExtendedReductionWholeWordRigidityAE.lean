@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedReductionWholeWordRigidity
-import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
-import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionWholeWordRigidity
+public import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+public import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 
 /-!
 # Uniform rigidity of every admitted physical open-gap collision word
@@ -29,6 +31,8 @@ opposite orientations may still describe the same collision. No disjoint
 partition, support measurability or full selected-flow integral law is
 inferred. Incoming query events and both closed-window endpoints remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

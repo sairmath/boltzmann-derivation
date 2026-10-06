@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exact ordered two-line coordinates in ordinary all-line phase volume
@@ -21,6 +23,8 @@ This is a REFERENCE product-volume factorization, not independence or
 absolute continuity of any actual live, history, frontier or contact
 measure. It does not substitute this volume for a singular kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

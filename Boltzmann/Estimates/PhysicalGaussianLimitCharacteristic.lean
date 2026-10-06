@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianLimitFixedPoint
-import Boltzmann.Estimates.PhysicalFrozenGainLossCharacteristicContinuity
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianLimitFixedPoint
+public import Boltzmann.Estimates.PhysicalFrozenGainLossCharacteristicContinuity
 
 /-!
 # Every-characteristic continuity of the actual Gaussian fixed point
@@ -21,6 +23,8 @@ new horizon, or new witness is introduced. This temporal regularity result
 does not assert a mild/classical equation, derivative convergence, an
 ordinary Bol norm, or identification with another solution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

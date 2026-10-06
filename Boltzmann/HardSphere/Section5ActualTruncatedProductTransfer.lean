@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ModifiedAEProductRawTransferIntegral
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyMeasurability
-import Boltzmann.HardSphere.RegularRealizationAEAdapter
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ModifiedAEProductRawTransferIntegral
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyMeasurability
+public import Boltzmann.HardSphere.RegularRealizationAEAdapter
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Actual truncated transfer with arbitrary complementary coordinates
@@ -11,6 +13,8 @@ The actual causal T map is pointwise the already proved Alexander truncated
 map. Its proved measurability and finite histories discharge the generic
 product interface. The sole analytic premise is joint input integrability.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

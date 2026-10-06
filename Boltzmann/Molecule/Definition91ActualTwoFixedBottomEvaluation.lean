@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Exact evaluation and coefficient-one bound for the original fixed-bottom source
@@ -22,6 +24,8 @@ ambient-AE test bound, or source/cut composition premise is used. Time windows
 and other restrictions may remain in Q; no clock restriction is silently
 discarded. This is not a claim of the full Proposition 9.1 in other orientations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

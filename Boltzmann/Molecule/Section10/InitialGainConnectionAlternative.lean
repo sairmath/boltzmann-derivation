@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.Molecule.Cutting.ToyLineCycle
+module
+
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
 
 /-!
 # Actual closed-prefix roots for the author-corrected initial support
@@ -12,6 +14,8 @@ needed by the actual Proposition 12.9(8) exception producer used in the
 Proposition 12.15/12.17 initial branch. No support conclusion or single-root
 vanishing is added as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition73CompatibleKernelFullness
-import Boltzmann.Molecule.Definition73FixedStateMutation
-import Boltzmann.Molecule.Definition715LocalContactIdentity
+module
+
+public import Boltzmann.Molecule.Definition73CompatibleKernelFullness
+public import Boltzmann.Molecule.Definition73FixedStateMutation
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

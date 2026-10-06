@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
-import Boltzmann.HardSphere.RootedPenroseMolecule
+module
+
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
+public import Boltzmann.HardSphere.RootedPenroseMolecule
 
 /-!
 # Orientation of canonical joinable pairs under the ambient action
@@ -35,6 +37,8 @@ transporting the tagged creation chain along the resulting orientation swap, is
 the remaining work; it is a statement about the Penrose construction rather than
 bookkeeping, and nothing here discharges it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

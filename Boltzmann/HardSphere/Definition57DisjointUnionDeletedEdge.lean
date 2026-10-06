@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterSourceTargetEdge
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterSourceTargetEdge
 
 /-!
 # Ordered maximal segments and cluster-owned deleted edges in a disjoint union
@@ -17,6 +19,8 @@ replacement is used: all principal carrier identifications are equivalences of
 the concrete edge and segment carriers, and cluster
 ownership is transported representative by representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

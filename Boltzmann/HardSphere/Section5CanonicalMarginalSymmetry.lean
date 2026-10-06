@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
 
 /-!
 # Original symmetric density in arbitrary retained coordinates
@@ -8,6 +10,8 @@ The original selected line labels and literal complement form a permutation
 of all particle labels. AE symmetry and the existing product chart therefore
 identify the native complementary marginal with the original standard tail.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

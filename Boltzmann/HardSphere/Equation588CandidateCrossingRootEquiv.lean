@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLabeledMolecule
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # Candidate crossing lines, terminal roots, and the prescribed root fiber
@@ -17,6 +19,8 @@ candidate root-label set is proved exactly equal to the prescribed finset
 `H`.  No Definition 3.20 component, cluster, forest, or particle-cap clause
 is proved here, and equation (5.88) is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

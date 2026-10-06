@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualContactOClassSumMajorant
-import Boltzmann.Molecule.Section14ErrorRootVolume
-import Boltzmann.Molecule.Section14RootBoundaryBackward
-import Boltzmann.Molecule.Section14RootBoundaryIso
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.HardSphere.Section14ActualContactOClassSumMajorant
+public import Boltzmann.Molecule.Section14ErrorRootVolume
+public import Boltzmann.Molecule.Section14RootBoundaryBackward
+public import Boltzmann.Molecule.Section14RootBoundaryIso
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # Forward qualified-contact domination at the same physical root
@@ -25,6 +27,8 @@ infinity and contains no numerical rate, L1 premise or residual factor two.
 Consumer: the same covered complete native recursion's own-root residual
 estimate, which pays its separate absolute residual factor two once.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

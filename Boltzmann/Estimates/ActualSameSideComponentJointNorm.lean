@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
-import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+module
+
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+public import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
 
 /-!
 # Same-side singleton components in original ALL-fixed coordinates
@@ -36,6 +38,8 @@ conjunct uses the existing positive-dimension/radius assembly hypotheses.
 There is no physical Delta, conditional uniqueness, singular ambient-AE
 trace, fixed-fiber profile limit, or whole Proposition9.1 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

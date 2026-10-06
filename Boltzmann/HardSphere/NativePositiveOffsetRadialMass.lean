@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeOffsetHomogeneousSlice
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.NativeOffsetHomogeneousSlice
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Actual radial mass of a positive-offset slab
@@ -17,6 +19,8 @@ d = 1 is retained. For nonpositive a the positive-ray cutoff is empty.
 No sphere disintegration, prescribed-height trace, source law, or
 finiteness of a separate test integral is assumed by this scalar step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RegularizedPairCreator
+module
+
+public import Boltzmann.Molecule.Section14RegularizedPairCreator
 
 /-!
 # Begin the actual DOWN execution with the original root atom
@@ -10,6 +12,8 @@ original NoTwo argument. Thus choosing the root and cutting it singly is
 an actual legal DOWN prefix. This is needed to supply an earlier free
 reference when a later pair still has an initial root fixed end.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

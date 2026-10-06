@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14TreeRootConvolution
-import Boltzmann.Estimates.Section14RootSeriesInterchange
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
+module
+
+public import Boltzmann.Estimates.Section14TreeRootConvolution
+public import Boltzmann.Estimates.Section14RootSeriesInterchange
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
 
 /-! # Proposition 14.4: the actual original-class series satisfies its quadratic root equation -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

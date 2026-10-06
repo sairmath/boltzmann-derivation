@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointWeightRestriction
-import Boltzmann.HardSphere.NativePositionResidualJacobian
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointWeightRestriction
+public import Boltzmann.HardSphere.NativePositionResidualJacobian
 
 /-!
 # Actual residual Jacobian control on the nonzero original joint weight
@@ -23,6 +25,8 @@ Jacobian are retained. No measurability, unit bound, finite weight, supplied
 transformed gap or source law is assumed. The inverse-Jacobian factor two
 is explicit, not silently absorbed into a gain or normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

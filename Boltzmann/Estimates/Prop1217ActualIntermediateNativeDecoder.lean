@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeRestMass
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeRestMass
 
 /-!
 # A measurable exact decoder for the actual intermediate native source
@@ -13,6 +15,8 @@ frontier. On valid inputs the kernel is unit Dirac at that genuine state;
 failed fibers stay zero. The off-source default is merely a total value
 for the decoder and contributes no source measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

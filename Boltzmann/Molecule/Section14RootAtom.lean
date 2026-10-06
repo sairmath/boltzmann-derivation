@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CanonicalHighest
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+module
+
+public import Boltzmann.Molecule.Section14CanonicalHighest
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 
 /-!
 # Definition 14.1: the intrinsic atom at the original root top end
@@ -10,6 +12,8 @@ every atom on that line is a descendant of this final atom. For the unique
 root line, this is precisely the printed n_rt. Its definition and transport
 use the original ends and root-label isomorphisms, not a pointed quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

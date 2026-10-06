@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNoTwo
 
 /-!
 # Two actual marks in a native connection-free source component
@@ -9,6 +11,8 @@ distinct lower endpoints on a connection-free component. Reduction 2(ii)
 therefore supplies two distinct marks on the whole native source carrier.
 This does not yet assert that these marks lie in the same post-cut component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

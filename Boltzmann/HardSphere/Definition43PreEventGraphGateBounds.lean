@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
-import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
-import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
+module
+
+public import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
+public import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
+public import Boltzmann.Combinatorics.MultigraphDistinctComponentInsertion
 
 /-!
 # Insertion bounds from the existing gate on a specified pre-event graph
@@ -26,6 +28,8 @@ flow is constructed. For the printed atom-count reading, the distinct
 branch controls the OLD edge sum, while insertion adds one: no particle
 bound or post-edge bound Lambda is claimed in that reading.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

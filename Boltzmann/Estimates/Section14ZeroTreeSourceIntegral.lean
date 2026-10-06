@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ZeroTreeInputSource
-import Boltzmann.Estimates.Section14ZeroSignedInputBol
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeInputSource
+public import Boltzmann.Estimates.Section14ZeroSignedInputBol
 
 /-! # Equation (14.18): actual source identification and every-root integrability -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

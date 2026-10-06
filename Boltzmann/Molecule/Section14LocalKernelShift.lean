@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootPhaseShift
-import Boltzmann.Molecule.Definition73CollisionJointReversal
+module
+
+public import Boltzmann.Molecule.Section14RootPhaseShift
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
 
 /-!
 # Common root translation of the existing local contact laws
@@ -10,6 +12,8 @@ identities for the existing C/O contact laws and the existing reverse C
 law. They follow from the original zero/Dirac fibers. Signed times and
 the original unnormalized measures remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerPrefixYInvariant
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerPrefixYInvariant
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
 
 /-!
 # The actual inner traces enter the strong UD cleanup
@@ -10,6 +12,8 @@ zero-Four cleanup and its strong attachment alternative. All survivor and
 piece laws refer to that one cleanup; no bulk reachability witness or
 cleanup certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

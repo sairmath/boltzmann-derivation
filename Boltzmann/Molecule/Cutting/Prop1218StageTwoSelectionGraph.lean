@@ -1,8 +1,10 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Logic.Relation
-import Lean.Elab.Tactic.Omega
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Logic.Relation
+public import Lean.Elab.Tactic.Omega
 
 /-!
 # Finite acyclic selection of a connected closed set with two marks
@@ -18,6 +20,8 @@ Otherwise maximize a connected closed set with at most one mark. Global
 connectivity supplies a boundary edge, and adjoining the reachable set of
 its outside endpoint gives the required two-mark set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

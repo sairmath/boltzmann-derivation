@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CanonicalAllocationCancellation
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalAllocationCancellation
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # Canonical Definition-5.14 specialization of equations (5.67)--(5.69)
@@ -22,6 +24,8 @@ abstract raw terms with the paper's Penrose integrals, or Proposition 5.16.
 The final finite-class theorem does discharge the purely discrete summability
 inputs on these concrete component-class carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

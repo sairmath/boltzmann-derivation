@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.TheoremOneInitialRegularity
+module
+
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
 
 /-!
 # Initial regularity of a known genuinely differentiable slice
@@ -17,6 +19,8 @@ proved finite BEFORE ofReal_toReal reconstructs it from its real value.
 No AE norm transfer, time propagation, continuation, derivative continuity
 or velocity regularity is asserted or added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

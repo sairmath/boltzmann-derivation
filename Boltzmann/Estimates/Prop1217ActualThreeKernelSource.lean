@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeRestKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeRestKernel
 
 /-!
 # Actual Three source as a native kernel followed by its genuine rest kernel
@@ -13,6 +15,8 @@ The normalization scalars and spectator volume are explicit. The rest is
 the actual correlated original conditional law; no identification with an
 independent fixed-tail source or completed global estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

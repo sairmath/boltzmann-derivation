@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnLower
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnLower
 
 /-!
 # Preservation of the model III lower tree invariant
@@ -8,6 +10,8 @@ lower atoms. This is proved for the actual anchor and lowest-ancestor choices,
 including cross-layer pairs. No lower degree or connectivity conclusion is
 an extra assumption on the run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

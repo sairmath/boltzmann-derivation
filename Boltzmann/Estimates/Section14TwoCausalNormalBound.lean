@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CausalSupportEnvelope
-import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
+module
+
+public import Boltzmann.Molecule.Section14CausalSupportEnvelope
+public import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
 
 /-!
 # Coefficient-one integration of the actual Two causal support factor
@@ -10,6 +12,8 @@ state, and the coefficient-one bound for measurable pointwise bounded
 tests. Apply that bound to the causal support factor after complete
 original reassembly. Consumer: unselected Two factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

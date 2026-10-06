@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalTreePieceTransport
-import Boltzmann.HardSphere.Section5TerminalAnchoredCoherentIso
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalTreePieceTransport
+public import Boltzmann.HardSphere.Section5TerminalAnchoredCoherentIso
 
 /-!
 # The full original source equivalence preserves its actual glued output
@@ -10,6 +12,8 @@ identity on the final H fixes the terminal roots. Terminal anchoring and
 the native candidate isomorphism then prove equality in the ORIGINAL
 exact-F root fiber. No deletion family or consumed-free restriction occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

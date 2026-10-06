@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeSphereHeightCoordinates
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.NativeSphereHeightCoordinates
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Native unit-sphere slope coordinates
@@ -18,6 +20,8 @@ the perpendicular sphere is the native two-point S0.
 The subsequent slope-to-height substitution and any prescribed-height
 trace or collision-source identification are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

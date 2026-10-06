@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEventO
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEventO
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
 
 /-!
 # The `{33A}` node transfer cost at the `{3}` step: tube plus near window
@@ -45,6 +47,8 @@ is a combinatorial input; the derivation of the node event from the
 `{2}` contact and Definition 9.4(3b) is in `..._node_event`.  No fold over a
 whole word, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Recollision
+module
+
+public import Boltzmann.Molecule.Recollision
 
 /-!
 # Section 15: actual transversal subsets and two-bond closure
@@ -13,6 +15,8 @@ The closure lemmas hold without transversality; this does not assert the
 remaining transversal, oriented-closure, or circuit-rank parts of Proposition
 15.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

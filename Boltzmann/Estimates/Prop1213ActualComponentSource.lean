@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
-import Boltzmann.Estimates.Prop1213ActualZeroFiber
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
+public import Boltzmann.Estimates.Prop1213ActualZeroFiber
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # One actual selected source supplies the raw thin component estimates
@@ -11,6 +13,8 @@ unchosen positive fibers are empty. This gives all current positive-fiber
 component bounds and zero-fiber closure without asserting forests on
 unchosen physical layers or assuming complete Refinement.WellFormed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TranslatedNormalSlabVolume
+module
+
+public import Boltzmann.HardSphere.TranslatedNormalSlabVolume
 
 /-!
 # Fixed-angle perpendicular affine tubes give native velocity slabs
@@ -20,6 +22,8 @@ extra geometric premise. No angular-dependent measurable choice, uniform
 angle bound, small-flux assertion, joint integral, source law, or complete
 Proposition 9.3 estimate is supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

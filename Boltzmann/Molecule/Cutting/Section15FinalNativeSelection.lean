@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCellGain
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCellGain
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelection
 
 /-!
 # Dispatch a real selected Section 15 growth case on its original cell
@@ -12,6 +14,8 @@ the same original combined-cell support. No profile, trajectory, reader
 or edge carrier is reversed. This adapter takes a proved selected case;
 constructing that case from the same physical history belongs upstream.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

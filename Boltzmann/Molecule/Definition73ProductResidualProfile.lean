@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRealCompactResidualApproximation
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.Molecule.Definition73FullRealCompactResidualApproximation
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Constructed local residual profiles and compact ordered cut limits
@@ -23,6 +25,8 @@ regular measure with unrestricted Delta. Arbitrary fixed-end singular
 composition, general O-segment surgery and discontinuous physical/whole-D
 tests remain outside this result. See docs/CUT_COMPACT_LIMIT_C544.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

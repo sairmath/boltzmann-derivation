@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75RetainedRawKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition75RetainedRawKernelComposition
 
 /-!
 # Proposition 7.5: exact original source head and retained schedule lists
@@ -10,6 +12,8 @@ schedule, in order. The source atom kind is not retagged in this equality.
 This list identity alone does not identify source and pulled presentations
 or assert a kernel, time-domain, or physical-indicator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

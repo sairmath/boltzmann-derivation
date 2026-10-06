@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
-import Boltzmann.HardSphere.Section5ActualSubsetComparison
-import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
+public import Boltzmann.HardSphere.Section5ActualSubsetComparison
+public import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
 
 /-!
 # Actual pair-union history before a cross-component collision
@@ -10,6 +12,8 @@ coordinate of the actual union. It therefore agrees with the actual
 composition on a collision-free closed window. Left continuity extends
 agreement before the first cross collision to its incoming endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

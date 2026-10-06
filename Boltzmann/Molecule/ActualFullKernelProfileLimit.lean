@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFullKernelJointPairing
-import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
+module
+
+public import Boltzmann.Molecule.ActualFullKernelJointPairing
+public import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
 
 /-!
 # Original local profiles paired with the independent full nested kernels
@@ -17,6 +19,8 @@ exchanged. This is a common-profile distributional pairing, not arbitrary
 physical Q_M domination or the full legal-operation sequence.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

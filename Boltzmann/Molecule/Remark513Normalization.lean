@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Remark513OrbitAverage
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.Molecule.Remark513OrbitAverage
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Normalized representatives for Remark 5.13
@@ -18,6 +20,8 @@ equivalent to the original one through the identity data isomorphism.
 No Definition-5.7 dynamics, operator covariance, or descent to a
 Definition-5.11 quotient is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

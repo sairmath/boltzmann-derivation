@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Definition93OutgoingOMixedCSignedRadonNikodymGain
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+module
+
+public import Boltzmann.Estimates.Definition93OutgoingOMixedCSignedRadonNikodymGain
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
 
 /-!
 # Original opposed O/C signed RN gain by presentation choice
@@ -25,6 +27,8 @@ epsilon factor and exponent p+3. No equality of conditional kernels at
 every fixed tuple is inferred. There is no new source law, physical
 Delta claim, ambient-essential-input restriction or analytic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

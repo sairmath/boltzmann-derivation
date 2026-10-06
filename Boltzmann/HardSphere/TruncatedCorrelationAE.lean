@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedDomainAE
+module
+
+public import Boltzmann.HardSphere.TruncatedDomainAE
 
 /-!
 # Section 4.3 transport laws on almost-everywhere realizations
@@ -12,6 +14,8 @@ of equation (4.4), pointwise positivity, and additivity on integrable
 densities.  Each proof is the present one with the almost-everywhere fiber
 sum in place of the total one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

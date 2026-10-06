@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 
 /-!
 The actual elementary-two mixed-port factory is called here, then its
@@ -8,6 +10,8 @@ certificate is a caller input. The witnesses are chosen before dimension,
 epsilon and the complete original test. Scope remains THIS co-singleton
 mixed-two O-deletion cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

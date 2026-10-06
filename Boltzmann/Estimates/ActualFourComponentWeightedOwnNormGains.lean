@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Estimates.ActualFullWeightedExternalAmbientNormGain
-import Boltzmann.Estimates.ActualFullWeightedPairAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Estimates.ActualFullWeightedExternalAmbientNormGain
+public import Boltzmann.Estimates.ActualFullWeightedPairAmbientNormGain
 
 /-!
 # Both original weighted gains on the same actual whole-{4} component
@@ -25,6 +27,8 @@ pointwise equality of the overlapping printed boundary clauses. This is
 the continuous-compact sharp subclass, not an arbitrary Borel collision
 trace, unrestricted physical Delta or full Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

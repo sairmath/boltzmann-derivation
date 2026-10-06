@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewiseGlobalEdgeSlots
-import Boltzmann.HardSphere.Equation588PiecewiseRawCarriers
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseGlobalEdgeSlots
+public import Boltzmann.HardSphere.Equation588PiecewiseRawCarriers
 
 /-!
 # Full raw-incidence naturality under compatible actual piece maps
@@ -21,6 +23,8 @@ No extra label law, kernel, forest, or root-family equality is required.
 Complete layer and initial-link endpoint compatibility are separate; this
 module does not claim general source-class descent or full (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

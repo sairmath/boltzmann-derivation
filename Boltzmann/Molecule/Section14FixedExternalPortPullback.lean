@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ActualThreeExternalPort
+module
+
+public import Boltzmann.Molecule.Section14ActualThreeExternalPort
 
 /-!
 # Preserve the external near port through an actual fixed branch
@@ -8,6 +10,8 @@ fixed-port witness proves that an original free port outside the fixed O
 serial pair stays admissible after the actual fixed cut. This is the
 recursive port condition required by the Section 14 external position gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

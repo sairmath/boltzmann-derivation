@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 
 /-!
 # Definition 13.1: the original lower two-connection selection
@@ -9,6 +11,8 @@ different intact particle lines. It includes O-atoms. The source condition
 forces every top port to see the upper layer, and cutting any subset of
 the original selection preserves both fixed-end conditions and forests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

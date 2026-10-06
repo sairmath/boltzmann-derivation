@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
+module
+
+public import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
 
 /-!
 # Atom-free matched-end and finite-run boundary for equation (5.88)
@@ -12,6 +14,8 @@ ineligible for the naive one-bond-per-interface replacement.  The explicit
 tagged-source equality in a run step is the required bridge between the two
 dependent piece carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14RootAtom
-import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Molecule.Section14RootAtom
+public import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # The original root-end convention at the start of Section 14
@@ -17,6 +19,8 @@ This constructs the paper's decorated molecule from arbitrary original
 end statuses. It does not assert an end-status-preserving isomorphism or
 equality of the original and newly decorated associated operators.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

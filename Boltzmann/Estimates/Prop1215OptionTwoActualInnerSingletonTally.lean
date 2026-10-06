@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoTraceSingletonComposition
-import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoTraceSingletonComposition
+public import Boltzmann.Estimates.Prop1215OptionTwoActualSourceBudget
 
 /-!
 # The actual complete inner tally retains every original V singleton
@@ -10,6 +12,8 @@ propagates back through every actual step to the literal original V
 preimage on the first free output. Cost and no-exceptional fields remain
 on this same constructed complete inner tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

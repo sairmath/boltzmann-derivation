@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomChain
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomChain
 
 /-!
 # The source-quotient C-atom equivalence of the canonical reconstruction
@@ -12,6 +14,8 @@ exactly the molecule's exact-cluster C-atoms.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

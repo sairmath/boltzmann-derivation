@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualForestBlockGaussian
-import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+module
+
+public import Boltzmann.Estimates.ActualForestBlockGaussian
+public import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 
 /-!
 # The original Gaussian product on the same alternating forest partition
@@ -25,6 +27,8 @@ law. Isolated empty edges are never charged to blocks and are retained by
 nonnegative enlargement in the final original-end Gaussian.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

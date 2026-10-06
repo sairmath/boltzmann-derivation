@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Proposition104NoTwoOvSegments
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.Molecule.Proposition104NoTwoOvSegments
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Two contacts of maximal Euclidean free-flight pieces
@@ -12,6 +14,8 @@ The existing Euclidean two-contact calculation then makes the actual incoming
 relative velocity, and hence the physical contact scalar, vanish at the later
 event. This is the geometric obstruction; regular event data will exclude it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

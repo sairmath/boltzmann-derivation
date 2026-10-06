@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
 
 /-!
 # Original terminal gain pays the actual prefix and all subsequent costs
@@ -10,6 +12,8 @@ completion's 33B outputs are good under the same original D. The scalar
 hierarchy explicitly pays the prefix Four cost and all subsequent costs.
 The Stage 6 branch uses its proved original rho/35 good-count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

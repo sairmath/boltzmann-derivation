@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualTruncationGap
-import Boltzmann.HardSphere.RegularRealizationAEAdapter
-import Boltzmann.HardSphere.Section15PhysicalBadWordError
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationGap
+public import Boltzmann.HardSphere.RegularRealizationAEAdapter
+public import Boltzmann.HardSphere.Section15PhysicalBadWordError
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
 
 /-!
 # Original actual truncation error controlled by its physical bad histories
@@ -17,6 +19,8 @@ This supplies the physical input for the full Proposition 6.3 source
 argument. It does not replace a bad-history mass by a molecular class sum,
 assume a small rate, or assert equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

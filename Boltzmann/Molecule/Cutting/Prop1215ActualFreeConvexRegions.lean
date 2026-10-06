@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeRegionComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeRegionComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 
 /-!
 # Exact original bonds and regional paths on a convex actual free band
@@ -11,6 +13,8 @@ selected-bond lifting, this gives exact regional component connectivity
 under the literal atom equivalence, without treating arbitrary cuts as
 induced subgraphs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

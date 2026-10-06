@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93AffineTimeResidence
-import Boltzmann.HardSphere.SignedTimeDyadicCover
-import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+module
+
+public import Boltzmann.Molecule.Definition93AffineTimeResidence
+public import Boltzmann.HardSphere.SignedTimeDyadicCover
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 /-!
 # Native time integration of the inverse actual affine-axis length
@@ -21,6 +23,8 @@ or C, exclusion of zero-axis times, source identity or integrability
 premise is used. This is a native nonnegative time-volume estimate, not
 the two-atom cutting identity or closure of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

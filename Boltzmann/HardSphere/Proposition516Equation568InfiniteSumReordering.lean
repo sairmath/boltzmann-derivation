@@ -1,6 +1,10 @@
-import Boltzmann.HardSphere.Proposition516Equation567ActualLabelAllocationCancellation
-import Mathlib.Data.Fintype.Option
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation567ActualLabelAllocationCancellation
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

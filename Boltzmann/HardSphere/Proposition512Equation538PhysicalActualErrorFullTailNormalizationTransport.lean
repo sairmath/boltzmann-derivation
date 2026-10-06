@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1
 
 /-!
 # Full-tail actual-error normalization transport
@@ -27,6 +29,8 @@ covariance from the present algebraic `Module.End` interface, convert an
 aggregate equality into a termwise equality, use signed cancellation, or
 assert any statement uniform over or summed across infinitely many `k`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

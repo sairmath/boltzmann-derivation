@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSubsetComparison
-import Boltzmann.HardSphere.Section5ActualSubsystemCollision
-import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetComparison
+public import Boltzmann.HardSphere.Section5ActualSubsystemCollision
+public import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
 
 /-!
 # Actual collisions in an isolated selected subset lift to its source
@@ -11,6 +13,8 @@ to the same physical pair in the admissible larger trajectory. Existing
 fixed-time collision nullity handles the original closed endpoint on one
 input conull set. No comparison or collision-lifting premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

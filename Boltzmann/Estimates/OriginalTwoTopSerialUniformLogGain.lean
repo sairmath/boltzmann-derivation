@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialSignedCasesGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
-import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialSignedCasesGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
+public import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogCoefficient
 
 /-!
 # Original serial two-top actual-source uniform logarithmic gain
@@ -28,6 +30,8 @@ literal (9.22) alternatives are explicit. No supplied endpoint speed,
 L1, source law, ambient-AE trace or global time reversal is added. This
 is neither an unrestricted Delta identity nor full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

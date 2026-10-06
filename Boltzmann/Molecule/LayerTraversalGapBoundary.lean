@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerTraversalRestriction
-import Boltzmann.Molecule.LineTraversalSplice
+module
+
+public import Boltzmann.Molecule.LayerTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalSplice
 
 /-!
 # The original bridge between consecutive nonempty physical-layer blocks
@@ -16,6 +18,8 @@ pages 31--32; and the merge around (5.87)--(5.88), pages 57--58. No cut
 edge equivalence, desired boundary identity, target traversal or molecule
 isomorphism is assumed. This is a statement about the original traversal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

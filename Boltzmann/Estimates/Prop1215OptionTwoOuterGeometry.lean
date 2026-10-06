@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Original Option 2 outer carriers and UP/DOWN entry guards
@@ -8,6 +10,8 @@ The complement of the first free selection partitions into the prescribed
 UP and DOWN blocks. Actual thin order and the component definition of V
 derive both guards from fullness of the original molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

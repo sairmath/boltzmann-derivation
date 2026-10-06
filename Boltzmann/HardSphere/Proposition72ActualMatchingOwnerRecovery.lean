@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ActualMatchingInterface
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualMatchingInterface
 
 /-!
 # The actual complete matching graph recovers same-original-line incidence
@@ -9,6 +11,8 @@ Thus equality of actual graph coordinates proves both directions of the
 same-line relation needed for whole-line reconstruction. No regular-source,
 root-presence, interface square or whole recovery conclusion is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

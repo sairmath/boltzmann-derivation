@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualComponentCoordinates
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCoordinates
 
 /-!
 # Ordinary associated coordinates grouped by actual complete component
@@ -12,6 +14,8 @@ Fixed-end values remain external parameters. No fixed-end orientation,
 fullness, C/O-kind or dimension assumption is added, and no singular source
 factorization, physical restriction or native boundary volume is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

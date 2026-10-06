@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
 
 /-!
 # Literal original MAINTRDN macro outputs for selective repair
@@ -10,6 +12,8 @@ readers, internal cuts and counted positions below are those of the
 original actual macro. No physical trajectory is reversed, and no
 native connectedness or final goodness premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

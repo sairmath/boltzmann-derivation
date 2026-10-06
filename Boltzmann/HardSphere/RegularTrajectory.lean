@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CollisionBounds
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.HardSphere.CollisionBounds
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # Finite collision data on regular trajectories
@@ -8,6 +10,8 @@ Paper Definition 3.7 assumes only a discrete collision set.  Finiteness on a
 bounded horizon belongs to the regular dynamics after exceptional initial data
 have been removed.  This file keeps those two levels separate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

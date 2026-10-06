@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalOriginalForms
-import Boltzmann.Molecule.ActualTerminalCutClass
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Molecule.ActualTerminalOriginalForms
+public import Boltzmann.Molecule.ActualTerminalCutClass
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # A specified copied boundary belongs to an actually split original class
@@ -11,6 +13,8 @@ the actual cut and all terminal embeddings. The two nonempty ends of each
 creation event lie in strictly ordered terminals; their original atoms prove
 that this very original class is split. No split/alignment premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
-import Boltzmann.Molecule.Section14RootSegmentInput
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+public import Boltzmann.Molecule.Section14RootSegmentInput
 
 /-!
 # Point 4 on the actual single-layer Section 14 paper molecule
@@ -11,6 +13,8 @@ original full input with the original integral, at every fixed root.
 This is the operator input to the remaining Section 14 subleading cuts;
 no physical-IN identification or final estimate is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 
 /-!
 # Sharp domain of the prescribed-port candidate-cut recovery map
@@ -17,6 +19,8 @@ exclude all alternative isomorphisms nor assert the extra condition or any
 qualified fixed-end example exists. No label kernel or quotient descent is
 silently supplied, and no equation-(5.88) sum identity follows here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

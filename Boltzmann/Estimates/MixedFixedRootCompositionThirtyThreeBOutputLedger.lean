@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
 
 /-!
 # The once-gain ledger and the classification on the refined blocks
@@ -28,6 +30,8 @@ singletons, a `{33B}` component one two-atom block):
 No integral identity and no estimate; the gain factor is read, never
 inserted. Only the frozen `Output` fields are used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

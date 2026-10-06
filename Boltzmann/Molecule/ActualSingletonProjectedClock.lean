@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # The actual one-retained-atom projected clock as a real domain
@@ -17,6 +19,8 @@ projection, and no source, positivity-of-mass or integrability premise is
 introduced. Original layers and the positive real width tau are unchanged.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

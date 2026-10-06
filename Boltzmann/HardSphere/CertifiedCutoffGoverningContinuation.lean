@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CertifiedFreeContinuationPointwiseFlight
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+module
+
+public import Boltzmann.HardSphere.CertifiedFreeContinuationPointwiseFlight
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 
 /-!
 # An explicit cutoff rule certifies the literal incoming continuation
@@ -24,6 +26,8 @@ finite-horizon proof tool, not a replacement of the original dynamics,
 a local-admissibility extension, selected oracle, source partition,
 measurability theorem or existence theorem for new initial data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

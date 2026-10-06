@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # Degrees on the second actual standalone free output
@@ -8,6 +10,8 @@ each native atom with the original selected atom's nonfixed piece ports.
 Thus the second output's whole native carrier has the original current
 state degrees. No degree comparison for the output is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

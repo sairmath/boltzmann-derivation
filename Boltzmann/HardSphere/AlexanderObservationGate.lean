@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedObservationView
-import Boltzmann.HardSphere.AlexanderPrescribedFixedLayerReduction
-import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationView
+public import Boltzmann.HardSphere.AlexanderPrescribedFixedLayerReduction
+public import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
 
 /-!
 # Physical history gates on the original prescribed observation view
@@ -18,6 +20,8 @@ module without assuming that the original terminal is collision-free.
 Only the particle-line-count gate is compared, not the printed atom-count
 alternative or a construction of the global semantic oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

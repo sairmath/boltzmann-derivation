@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Proposition1211ActualMarkedCutBounds
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1211ActualMarkedCutBounds
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # SAME marked UP execution as a current complete tally
@@ -13,6 +15,8 @@ No reachability-to-new-run selection is made. Distinct raw 33A sets inject
 into the real replay's step inventory; the Four count is charged to the
 whole marked molecule by the existing general regular UP trace theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

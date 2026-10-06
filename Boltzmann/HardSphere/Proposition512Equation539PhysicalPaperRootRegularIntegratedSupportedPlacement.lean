@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularPenroseIntegralInterchange
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularPenroseIntegralInterchange
 
 /-!
 # Integrated regular supported-placement reduction
@@ -14,6 +16,8 @@ automatically.
 No pointwise complementary-flow removal, finite-cardinality replacement,
 orbit constancy, or aggregate-to-termwise cancellation is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

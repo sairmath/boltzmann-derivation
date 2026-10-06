@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
 
 /-!
 # Segments outside the root segment are unchanged
@@ -8,6 +10,8 @@ O-serial steps lift to the actual output, so ports on one segment outside
 the root segment remain connected there, with exactly the same atom set.
 This transports the earlier-cluster removed witness for the joining O-atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

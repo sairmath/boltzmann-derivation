@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Cut
+module
+
+public import Boltzmann.Molecule.Cutting.Cut
 
 /-!
 # Remark 8.6(2), Lemma 8.5, and the degree law of cutting
@@ -23,6 +25,8 @@ molecule the maximal ov-segment through a fixed end contains only one atom
 (`segmentAtoms_subset_singleton_of_fixed`).  Everything else in this module
 follows from it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

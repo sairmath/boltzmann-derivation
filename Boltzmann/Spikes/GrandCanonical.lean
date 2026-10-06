@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # M0 spike: grand-canonical indexing
@@ -6,6 +8,8 @@ import Boltzmann.Basic.PhaseSpace
 This structure tests a labeled, particle-number-indexed density family. The
 normalization and scaling formulas from (1.6)-(1.11) are not frozen here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Spikes
 

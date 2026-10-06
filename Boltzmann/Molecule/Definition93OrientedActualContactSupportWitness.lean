@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourceContactEvaluation
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourceContactEvaluation
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # Actual strict-contact witnesses carrying the original test and clocks
@@ -20,6 +22,8 @@ is retained from the existing actual bottom-pair source chart. This is
 only a strict regular-contact witness, not the paper's weak/grazing
 indicator, unrestricted Delta or an original mixed-fixed-fiber identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

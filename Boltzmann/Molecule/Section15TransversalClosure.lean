@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15ComponentNormalization
-import Boltzmann.Molecule.Section15TransversalOriented
-import Boltzmann.Molecule.Section15TransversalExtension
+module
+
+public import Boltzmann.Molecule.Section15ComponentNormalization
+public import Boltzmann.Molecule.Section15TransversalOriented
+public import Boltzmann.Molecule.Section15TransversalExtension
 
 /-!
 # Proposition 15.4: the bond-preserving multigraph closure theorem
@@ -20,6 +22,8 @@ No collision-dynamics input and no cutting-algorithm input is used here.
 In particular this result does not by itself close Propositions 15.2, 15.6,
 15.8, 15.10, or 15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBlocksMeasure
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBlocksMeasure
 
 /-!
 # Two-block and atom-free integrals of the canonical native source
@@ -15,6 +17,8 @@ Consequences of the block identity `map_normalized_actualSource_blocks`
   product of measurable bottom-end tests integrates as the product of the
   one-phase integrals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

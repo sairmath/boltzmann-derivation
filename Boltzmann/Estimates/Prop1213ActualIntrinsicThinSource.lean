@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
+module
+
+public import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 
 /-!
 # One actual global thin source retains both current and original counts
@@ -8,6 +10,8 @@ canonical local indices with both budgets from batch 525, and assemble
 one global raw refinement with literal fiber transport. The source
 algorithm, unchosen zero indices, labels and actual deletion budget remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

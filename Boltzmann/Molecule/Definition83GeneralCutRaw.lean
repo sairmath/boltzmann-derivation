@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
-import Boltzmann.Molecule.Definition812OriginalCutArity
+module
+
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+public import Boltzmann.Molecule.Definition812OriginalCutArity
 
 /-!
 # Raw general-cut incidence on the exact original source ports
@@ -22,6 +24,8 @@ commuting square between these different maps, singular-operator identity,
 or pointwise inherited-O-end agreement with a different canonical simple
 pair convention is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

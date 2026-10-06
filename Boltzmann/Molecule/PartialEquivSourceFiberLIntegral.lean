@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
-import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+module
+
+public import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
+public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 /-!
 # Nonnegative extended weights on the existing single-branch source fiber
@@ -9,6 +11,8 @@ This extends the existing real-valued integral interface to nonnegative
 extended weights, including infinite values. Restricted inverse measure
 preservation and AE measurability suffice; no integrability is required.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyAssociatedReductionFromEvents
-import Boltzmann.Molecule.Cutting.ToyPathCandidateDynamicIncidence
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonRegularity
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonWindowCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.ToyAssociatedReductionFromEvents
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateDynamicIncidence
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonRegularity
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonWindowCoverage
 
 /-!
 # An actual associated reduction of the original native path candidate
@@ -18,6 +20,8 @@ result establishes the original associated reduction and non-overlap. It
 does not assert a prescribed nonzero operator contribution or a positive
 measure set of initial data, nor does it prove Proposition 10.4 or 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

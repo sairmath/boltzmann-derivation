@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootBoundaryIso
-import Boltzmann.Molecule.Section14CanonicalInputCancellation
-import Boltzmann.Molecule.Section14TreeClassInvolution
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryIso
+public import Boltzmann.Molecule.Section14CanonicalInputCancellation
+public import Boltzmann.Molecule.Section14TreeClassInvolution
 
 /-!
 # Actual regular integral values on the original non-descendant tree classes
@@ -13,6 +15,8 @@ tree setoid. This constructs values from the existing retained kernel;
 representative independence is proved rather than a supplied oracle.
 Identification with the prescribed physical IN remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
+module
+
+public import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
 
 /-!
 # Every original edge is an exact stopped growing frontier
@@ -17,6 +19,8 @@ relabeling or measure assertion.
 
 Source: Definitions 3.1, 3.5 and 7.3, and Remark 7.4(1).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

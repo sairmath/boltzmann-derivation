@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
-import Boltzmann.Molecule.Definition93ActualOOutputOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
+public import Boltzmann.Molecule.Definition93ActualOOutputOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Original mixed-boundary gain for the legal O second output
@@ -26,6 +28,8 @@ is a native mixed-boundary slice result, whose original joint interpretation
 has been separately proved; it asserts neither every physical mixed fiber
 nor unrestricted Delta or all Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

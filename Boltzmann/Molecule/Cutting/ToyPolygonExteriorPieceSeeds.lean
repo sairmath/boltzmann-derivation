@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
 
 /-!
 # Original exterior free-flight seeds of each polygon particle
@@ -13,6 +15,8 @@ maximal extensions, the horizon endpoint germs and incoming closed right
 endpoints are separate statements; the time carriers here are not asserted
 to be maximal or substituted for the original global maximal pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

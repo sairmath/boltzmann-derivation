@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMarkedMixedSelectedSource
-import Boltzmann.Molecule.MixedSelectedAngularCoordinates
+module
+
+public import Boltzmann.Molecule.ActualMarkedMixedSelectedSource
+public import Boltzmann.Molecule.MixedSelectedAngularCoordinates
 
 /-!
 # All actual whole-three terminals in the literal angular source integral
@@ -14,6 +16,8 @@ The finite chart is head-first and its arity is the selected terminal count.
 This does not identify these coordinates with the paper's chronological slots,
 identify its remaining operator R, or construct a spine for an arbitrary tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

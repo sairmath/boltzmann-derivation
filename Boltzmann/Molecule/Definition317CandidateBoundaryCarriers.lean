@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateTerminalPieces
-import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
+module
+
+public import Boltzmann.Molecule.CompletedCandidateTerminalPieces
+public import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
 
 /-!
 # Actual original boundary carriers of every genuine geometric candidate
@@ -16,6 +18,8 @@ be the original edge selected by the arbitrary submolecule embedding.
 Global carriers outside the history, atom identities, clipped layers and
 geometric whole/piece witness transfer are not identified by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

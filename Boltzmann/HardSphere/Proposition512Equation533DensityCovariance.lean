@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Density covariance for equation (5.33)
@@ -22,6 +24,8 @@ symmetry follows unconditionally from equation (1.7).  The final section
 therefore constructs the required density covariance at that first layer
 without a new dynamics-covariance premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

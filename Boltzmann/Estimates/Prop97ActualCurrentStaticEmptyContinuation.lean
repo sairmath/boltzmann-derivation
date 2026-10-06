@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualEmptyContextStaticGain
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
+module
+
+public import Boltzmann.Estimates.Prop97ActualEmptyContextStaticGain
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
 
 /-!
 # Continue the same genuine current source on an empty physical context
@@ -11,6 +13,8 @@ then replay its exact cuts on the original carrier. Four and the raw all-33
 count are unchanged. The derived real-port empty-context reader gives the
 actual analytic good count, with no physical point or weak-success premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
 
 /-!
 # The unique original bond of a whole {33A} molecule
@@ -23,6 +25,8 @@ fixed-carrier classification, source identity or analytic bound is assumed.
 Separate atom-port arities are unnecessary because the actual shape gives
 the two degrees used here. Empty edges remain wholly unrestricted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

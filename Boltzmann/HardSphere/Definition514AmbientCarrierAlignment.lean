@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
-import Boltzmann.HardSphere.Definition514ProjectedTrajectory
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+public import Boltzmann.HardSphere.Definition514ProjectedTrajectory
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Ambient carrier alignment for Definition 5.14 components
@@ -14,6 +16,8 @@ These are carrier statements only. They retain atom-free singleton segments
 and do not infer event correspondence, a topological reduction, equation
 (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

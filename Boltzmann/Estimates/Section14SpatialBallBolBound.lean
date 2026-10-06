@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.BolLocalizationMultiplicity
+module
+
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
 
 /-!
 # Section 14: from the localized pointwise bound to the actual Bol norm
@@ -10,6 +12,8 @@ retained. The count is polynomial in the spatial radius, as in the proof
 of Proposition 14.3. This geometric lemma does not supply the actual tree
 support localization or replace it by an assumption of a Bol-norm bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # Literal selected thin fibers of an actual temporal layer cut
@@ -17,6 +19,8 @@ it constructs no deletion/target, global layer enumeration, zero/root law or
 error-source result. Empty selected atom sets need no chosen atom, and no
 empty particle line is removed from either actual molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

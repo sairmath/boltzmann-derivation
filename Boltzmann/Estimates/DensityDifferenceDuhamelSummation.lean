@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.DensityDifferenceDuhamel
-import Boltzmann.Estimates.DensityDifferenceNormPreliminary
-import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
+module
+
+public import Boltzmann.Estimates.DensityDifferenceDuhamel
+public import Boltzmann.Estimates.DensityDifferenceNormPreliminary
+public import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
 
 /-!
 # Actual two-density unweighted Bol-norm Volterra comparison
@@ -15,6 +17,8 @@ The positive gap is used only off the null diagonal. All extended norms
 may be infinite; there is no desired finite comparison or evolution
 premise, change of original cells, or silent weight loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

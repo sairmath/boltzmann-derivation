@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
 
 /-!
 # The literal actual cut spine of a given chronological selection list
@@ -9,6 +11,8 @@ child is that exact free output, while every later selected set is pulled
 back to the exact fixed output through its actual atom equivalence. No
 component is discarded at a leaf, including a leaf without atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

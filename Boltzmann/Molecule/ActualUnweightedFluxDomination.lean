@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalPhysicalFluxSource
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Molecule.ActualTerminalPhysicalFluxSource
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Original physical flux dominates the same unweighted retained trace input
@@ -12,6 +14,8 @@ regular-contact indicator. No zero-density sector is cancelled or assigned
 an unweighted source equality. Current kept kernels and epsilon factors
 retain their existing order, and only selected angles are terminal-named.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

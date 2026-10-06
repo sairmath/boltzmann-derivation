@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.PenroseOperatorBridge
-import Boltzmann.HardSphere.RootedPenroseMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.PenroseOperatorBridge
+public import Boltzmann.HardSphere.RootedPenroseMolecule
 
 /-!
 # The finite and operator algebra of equation (5.29)
@@ -27,6 +29,8 @@ positivity property of the associated transport is asserted here.  The last
 section records the exact zero-one product estimate available before those
 geometric and dynamical constructions are supplied.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

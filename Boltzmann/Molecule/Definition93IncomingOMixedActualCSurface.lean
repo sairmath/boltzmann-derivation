@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # The original incoming mixed density through the first-top C surface
@@ -27,6 +29,8 @@ alignment, L1 or AE premise is supplied. This is a formula for the proved
 native density, not an every-physical-fiber identity, fixed-flag retagging,
 normalization, angular gain or unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

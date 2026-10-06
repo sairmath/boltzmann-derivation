@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSmallSource
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSmallSource
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
 
 /-!
 # Original power specialization of the same Stage 1–6 small source execution
@@ -9,6 +11,8 @@ sufficient size of cTwo. All earlier-stage scalar conditions and the final
 prefix-inclusive hierarchy are consequences, not additional assumptions.
 The complete original-D execution is the one already constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

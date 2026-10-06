@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # C fixed ends in the actual current-state cut
@@ -14,6 +16,8 @@ For affected bond ports, the constructed fixed copy has the same original
 atom, side and line as the C port. Nonbond C ports instead have singleton
 segments. No regularity, valence or O-port orientation comparison is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

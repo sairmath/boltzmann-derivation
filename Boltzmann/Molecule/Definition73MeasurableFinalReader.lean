@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
-import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
-import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+public import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
+public import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
 
 /-!
 # A measurable final reader for actual reductions in one original label fiber
@@ -23,6 +25,8 @@ This proves measurability on actual reduction supports. It does not assert
 global measurability for an arbitrary trajectory family, existence of a
 reduction, or an exceptional-set statement at every fixed root.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

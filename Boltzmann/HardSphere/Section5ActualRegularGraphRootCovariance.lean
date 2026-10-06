@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularPenroseGraphSum
-import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularPenroseGraphSum
+public import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # The complete regular graph sum under arbitrary root permutations
@@ -12,6 +14,8 @@ AE covariance. The original geometric component product has the same raw
 fibers after physical relabeling; its existing null-image theorem carries
 the weight identity to one output conull set before every input density.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

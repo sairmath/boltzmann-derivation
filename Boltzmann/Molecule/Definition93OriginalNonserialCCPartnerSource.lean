@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
-import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
+public import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
 
 /-!
 # The original nonserial C/C source in actual first-partner output coordinates
@@ -19,6 +21,8 @@ every original phase and the explicit first radius power. The second
 radius power remains inside its actual surface measure. No fixed flag
 is changed and no prescribed-fiber, equator or Jacobian law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

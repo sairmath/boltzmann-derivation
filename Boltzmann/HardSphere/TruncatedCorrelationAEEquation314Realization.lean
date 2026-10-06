@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
 
 /-!
 # Equation (3.14) against the (4.17)-(4.18) realizations
@@ -13,6 +15,8 @@ under the positive/signed compatibility of the sector dynamics, measurability
 of the tails, and the finiteness the analytic boundary already states, and
 restates equation (3.14) with the (4.17) and (4.18) realizations displayed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

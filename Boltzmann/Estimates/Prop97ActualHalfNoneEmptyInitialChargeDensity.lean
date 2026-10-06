@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualHalfNoneInitialChargeDensity
-import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
-import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfNoneInitialChargeDensity
+public import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
+public import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
 
 /-!
 # SAME-tally initial charges on every actual half sparse cell
@@ -13,6 +15,8 @@ nonempty raw cell either uses the existing underfilled physical readback
 or its actual filled uniform witnesses. No final restriction is assumed
 nonempty, and no tally, sparse code, refiner or program is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

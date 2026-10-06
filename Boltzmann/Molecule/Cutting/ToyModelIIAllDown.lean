@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
 
 /-!
 # Every complete legal lower DOWN run in Model II
@@ -9,6 +11,8 @@ which legal choices it makes. Counts use the original piece predicates at
 their recorded pre-cut states. Original lower atom identities are recovered
 through the existing free-piece equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

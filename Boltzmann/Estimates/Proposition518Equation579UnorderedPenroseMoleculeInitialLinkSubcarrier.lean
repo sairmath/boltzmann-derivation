@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
-import Boltzmann.Molecule.InitialLinkFactorBounds
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
+public import Boltzmann.Molecule.InitialLinkFactorBounds
 
 /-!
 # A selected Penrose subcarrier inside a complete molecule link factor
@@ -51,6 +53,8 @@ conclusion.  Empty selected and remaining carriers are retained whenever the
 explicit premises admit them; no dimension or positive-particle-number
 condition is inserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

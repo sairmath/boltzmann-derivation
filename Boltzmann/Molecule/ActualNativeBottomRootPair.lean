@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
 
 /-!
 # The actual native O bottom pair is the copied root and selected partner
@@ -13,6 +15,8 @@ The original fixed tuple and every signed clock remain unchanged.
 This is a pointwise original-chain source readback, not a singular native
 composition law. Used by the actual complementary-row native decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

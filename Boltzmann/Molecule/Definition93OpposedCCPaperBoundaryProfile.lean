@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
-import Boltzmann.Molecule.Definition73PaperFirstOutputJoint
-import Boltzmann.HardSphere.NativePerpendicularNegation
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
+public import Boltzmann.Molecule.Definition73PaperFirstOutputJoint
+public import Boltzmann.HardSphere.NativePerpendicularNegation
 
 /-!
 # The complete original Case 1 profile in the paper's first-contact signs
@@ -27,6 +29,8 @@ separation can justify that identification on nonzero test support. This
 unconditional sign identity itself makes no such assertion and imposes
 no clock-gap, contact, positive-radius or dimension hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

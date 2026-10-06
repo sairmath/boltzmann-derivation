@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DescendantTreeClass
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeClass
 
 /-! # Proposition 14.4: incidence reconstruction gives the original equivalence
 
@@ -7,6 +9,8 @@ line. The only physical layer is one and the only root sentinel is on that
 line. Thus an exact incidence isomorphism extends to all original layer,
 link and root-label data. No weaker replacement quotient is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

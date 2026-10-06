@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Kinetic.CollisionRealIntegral
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Kinetic.CollisionRealIntegral
 
 /-!
 # Gaussian first moments for the actual hard-sphere collision kernel
@@ -17,6 +19,8 @@ of the desired integral is assumed, no hemisphere replacement is made, and
 no almost-everywhere density estimate is strengthened to a fixed-position
 pointwise estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

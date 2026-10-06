@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # General regular assembly on the original local associated window
@@ -23,6 +25,8 @@ replacement of D by a total-order sector, time-domain invariance claim,
 supplied phase alignment, piece equivalence, prescribed governing rule,
 physical indicator, input-weight identification or Proposition 7.5 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

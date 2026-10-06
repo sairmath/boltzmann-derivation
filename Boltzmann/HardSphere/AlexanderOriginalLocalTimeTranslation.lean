@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
 
 /-!
 # Exact real-time translation of the local original laws
@@ -8,6 +10,8 @@ right collision limit. It neither reverses time nor changes an incoming
 contact value. Local source intervals translate with the physical clock;
 no global extension or trajectory-realization premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

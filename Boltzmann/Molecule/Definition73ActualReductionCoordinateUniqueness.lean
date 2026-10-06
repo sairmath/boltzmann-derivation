@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
-import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
+public import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
 
 /-!
 # Uniform actual-reduction coordinate uniqueness and genuine Dirac fibers
@@ -23,6 +25,8 @@ Equality of original coordinates does not identify independently labelled
 physical trajectories, choose an actual reduction, impose a time domain,
 prove a prescribed-flow identity or conclude Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

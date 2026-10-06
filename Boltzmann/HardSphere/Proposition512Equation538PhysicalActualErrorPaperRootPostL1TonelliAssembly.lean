@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantTonelliBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantTonelliBridge
 
 /-!
 # Tonelli paper-root physical actual-error post-L1 assembly
@@ -10,6 +12,8 @@ layers, while the multi-preimage Tonelli bridge removes the older global
 support-injectivity premise.  The remaining retained-lift, chart,
 integrability, and integral-series inputs stay explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

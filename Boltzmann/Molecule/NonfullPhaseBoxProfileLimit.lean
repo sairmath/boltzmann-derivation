@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NonfullNullFrontierProfileLimit
-import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
+module
+
+public import Boltzmann.Molecule.NonfullNullFrontierProfileLimit
+public import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
 
 /-!
 # Original all-edge phase boxes in the nonfull joint profile limit
@@ -19,6 +21,8 @@ finiteness, supplied integrability or nullity premise is introduced.
 This is a joint regular-source profile limit, not an arbitrary Borel limit,
 a relative-edge gap cutoff theorem or an every-fixed physical Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

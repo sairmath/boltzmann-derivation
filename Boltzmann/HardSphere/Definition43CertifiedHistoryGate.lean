@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.HardSphere.CertifiedClosedHistoryCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.HardSphere.CertifiedClosedHistoryCollisionGraph
 
 /-!
 # The original positive gate for equal histories of the same certified rule
@@ -21,6 +23,8 @@ and their physical-label agreements are still explicit actual data; no
 oracle soundness, candidate construction, full-molecule uniqueness,
 measurability or selected-flow assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

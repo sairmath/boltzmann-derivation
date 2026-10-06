@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+module
+
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
 
 /-!
 # The literal two-top marks in an actual whole-{44} molecule
@@ -21,6 +23,8 @@ construction. No regularity, marked {33A} classification, conditioned
 source factorization or analytic gain is claimed by this structural step.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

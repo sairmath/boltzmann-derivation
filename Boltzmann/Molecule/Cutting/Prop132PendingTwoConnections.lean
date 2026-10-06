@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop132OneBoundaryCharge
-import Boltzmann.Molecule.Cutting.Prop132UpperBreakSeparation
-import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OneBoundaryCharge
+public import Boltzmann.Molecule.Cutting.Prop132UpperBreakSeparation
+public import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 
 /-!
 # Actual last-endpoint loss of original auxiliary M2 edges
@@ -11,6 +13,8 @@ endpoint is newly broken and the other was broken strictly earlier:
 actual upper cuts cannot break both at once. Hence every completed edge
 is incident to an actually lost chargeable label of that step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

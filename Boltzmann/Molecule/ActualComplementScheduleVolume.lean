@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
 
 /-!
 # Actual complementary phases and scalars grouped by the original schedule
@@ -26,6 +28,8 @@ one into the other or identify their nonlinear source laws. It supplies
 coordinates for later causal integration, not a global source identity.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

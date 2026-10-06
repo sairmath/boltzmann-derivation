@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCFreeRawSource
-import Boltzmann.Molecule.ActualTopCReverseAngular
-import Boltzmann.Molecule.ActualTopCChosenPair
+module
+
+public import Boltzmann.Molecule.ActualTopCFreeRawSource
+public import Boltzmann.Molecule.ActualTopCReverseAngular
+public import Boltzmann.Molecule.ActualTopCChosenPair
 
 /-!
 # Actual top-C source with its independent free raw source and angular insertion
@@ -15,6 +17,8 @@ No source identity, compatible fiber, normalized mass or assumed reader
 alignment is added. This is the top-C source step in (9.65)--(9.66), not
 the later copied-fixed/native operator identification or finite mixed case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

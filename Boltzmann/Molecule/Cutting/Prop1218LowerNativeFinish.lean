@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeGeometry
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # Execute the lower algorithm on the actual physical free MD
@@ -13,6 +15,8 @@ prescribed physical output reader supplies D, and the lower producer is
 called once on this exact native carrier. No native geometry or output
 count is supplied as a hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

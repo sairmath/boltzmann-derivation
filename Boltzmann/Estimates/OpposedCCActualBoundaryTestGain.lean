@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OpposedCCActualLogMarginalGain
+module
+
+public import Boltzmann.Estimates.OpposedCCActualLogMarginalGain
 
 /-!
 # Original opposed C/C signed boundary-test logarithmic gain
@@ -16,6 +18,8 @@ This is an actual regular-source distributional estimate. It is not an
 every-prescribed-fiber equality, unrestricted physical Delta identification,
 or closure of the other cases of P9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

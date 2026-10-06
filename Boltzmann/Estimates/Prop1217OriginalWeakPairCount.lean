@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
 
 /-!
 # Original weak-pair counting on the same actual tally
@@ -13,6 +15,8 @@ the full original weak count by twice this same tally's good count.
 The original D's faithfulness to this actual tree remains explicit. This
 conditional counting lemma does not close that source-history obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

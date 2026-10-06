@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutRootFamily
-import Boltzmann.Molecule.LayerCutRootDescent
+module
+
+public import Boltzmann.HardSphere.LayerCutRootFamily
+public import Boltzmann.Molecule.LayerCutRootDescent
 
 /-!
 # Actual cut representatives form the literal equation-(5.87) sequence
@@ -12,6 +14,8 @@ representative-level sequence, not a quotient of sequences or a gluing
 inverse. Source: Definition 3.20, printed pages 31--32; Definition 5.14
 and Remark 5.15, page 49; and (5.87)--(5.88), pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

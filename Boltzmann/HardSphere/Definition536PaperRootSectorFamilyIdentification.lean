@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1Assembly
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1Assembly
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
 
 /-!
 # Where the paper-root and generic actual-error sector families meet
@@ -29,6 +31,8 @@ rewriting alone.  What would connect them is a full-flow majorant boundary
 family derived from the paper-root majorants and the full-flow bridge, which is
 not available and is not constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

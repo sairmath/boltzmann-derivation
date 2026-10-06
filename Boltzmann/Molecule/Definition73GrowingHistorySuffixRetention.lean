@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
 
 /-!
 # Genuine suffixes retain the entire earlier growing history
@@ -22,6 +24,8 @@ natural dimension is allowed, including a zero-length suffix and the
 empty history. No contact regularity, physical acceptance, unrestricted
 Delta, or source/cut measure equality is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

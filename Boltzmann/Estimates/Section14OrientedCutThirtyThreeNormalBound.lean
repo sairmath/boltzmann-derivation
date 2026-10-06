@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeJointKernel
-import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
-import Boltzmann.Estimates.OrdinaryMixedCrudeJointBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeJointKernel
+public import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+public import Boltzmann.Estimates.OrdinaryMixedCrudeJointBound
 
 /-!
 # Normal and good bounds on the SAME actual oriented-cut 33A kernel
@@ -11,6 +13,8 @@ source. Consume the existing ordinary mixed bound and good bound on that
 SAME source at every original fixed tuple, with true L1 before conversion.
 Consumer: normal and selected actual 33A factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

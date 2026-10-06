@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedOperatorIndependence
-import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+module
+
+public import Boltzmann.HardSphere.Section5RetainedOperatorIndependence
+public import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
 
 /-!
 # Actual retained operators are constant on the printed retained fibers
@@ -10,6 +12,8 @@ paper's external root marking. Its equality constructs the physical
 isomorphism consumed by the actual operator independence theorem. A single
 output conull set works for every pair presentation and density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

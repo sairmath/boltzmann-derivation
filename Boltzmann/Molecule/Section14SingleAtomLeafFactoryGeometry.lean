@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Section14FixedTopCutStepLaw
-import Boltzmann.Molecule.RetainedBottomTerminalAngular
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+module
+
+public import Boltzmann.Molecule.Section14FixedTopCutStepLaw
+public import Boltzmann.Molecule.RetainedBottomTerminalAngular
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
 
 /-!
 # Single-atom leaf factories: geometry and the exposed one-sided kernel (node B5r)
@@ -45,6 +47,8 @@ both sides whose phase is integrated against Lebesgue measure by `K`, so no cloc
 Gaussian bound of the leaf can hold in its presence. Fixed outputs have no empty edges.
 No source law, kind, side or analytic estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

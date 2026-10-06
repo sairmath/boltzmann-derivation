@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelLaw
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelLaw
 
 /-!
 # The sided-spine composition of a fixed-top source (node B4)
@@ -17,6 +19,8 @@ top ends (Section 14 root convention, printed p. 169).
 
 Not claimed: the O-site step law itself (separate), any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

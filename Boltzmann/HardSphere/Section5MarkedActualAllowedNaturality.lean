@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualIntrinsicForest
-import Boltzmann.HardSphere.Section5RetainedAmbientAllowedIso
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualIntrinsicForest
+public import Boltzmann.HardSphere.Section5RetainedAmbientAllowedIso
 
 /-!
 # Intrinsic AL-prime for actual marked components
@@ -14,6 +16,8 @@ This supplies the terminal allowed-set identification needed for the actual
 component weights in the nonconstant class sum. Neither forest alignment
 nor allowed-pair alignment is an additional hypothesis.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

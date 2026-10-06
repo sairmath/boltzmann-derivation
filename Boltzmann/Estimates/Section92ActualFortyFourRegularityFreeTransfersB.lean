@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualIsolatedGoodFortyFourRegularityFree
-import Boltzmann.Estimates.Section92ActualLinkUniformInputsB
-import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
+module
+
+public import Boltzmann.Estimates.Section92ActualIsolatedGoodFortyFourRegularityFree
+public import Boltzmann.Estimates.Section92ActualLinkUniformInputsB
+public import Boltzmann.Estimates.Section92ActualLinkWeightedTerminalB
 
 /-!
 # The good `{44}` node and terminal transfers of the B fold, without regularity
@@ -27,6 +29,8 @@ mass `Section92ActualIsolatedGoodFortyFourRegularityFree`:
 The costs, events, thresholds and boxes are exactly those of the regular
 transfers. No support statement, goodness classification or rate is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantRootedMolecule
+module
+
+public import Boltzmann.Molecule.Section14DescendantRootedMolecule
 
 /-! # Proposition 14.4: the overlap sign of the actual independent child -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

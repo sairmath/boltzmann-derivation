@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
 
 /-!
 # Canonical cluster docking
@@ -18,6 +20,8 @@ canonical carrier family.  The per-relabeling canonical docking witness
 remains an explicit premise; in particular, no unconditional all-O
 confluence inhabitant is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

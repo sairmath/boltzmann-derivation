@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
-import Boltzmann.Molecule.LayerCutRawAtomOnLine
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
-import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
+public import Boltzmann.Molecule.LayerCutRawAtomOnLine
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+public import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
 
 /-!
 # Exact empty-edge recovery for a selected cut of an arbitrary candidate
@@ -16,6 +18,8 @@ Source: Definition 3.1(1b),(2), complete printed pages 25--27, and the merge
 preceding (5.88), complete pages 57--58. These carrier laws do not resolve
 whether consumed fixed ends are restored by the ordinary temporal cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

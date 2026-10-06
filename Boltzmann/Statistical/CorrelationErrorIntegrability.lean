@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # The guarded correlation error is a genuine real L1 error
@@ -17,6 +19,8 @@ Finiteness is proved before using a real integral or `ENNReal.toReal`. Thus
 neither totalization of a nonintegrable Bochner integral nor conversion of an
 infinite extended error to zero can certify any of the bounds below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

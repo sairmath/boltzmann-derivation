@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514InheritedInputFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514InheritedInputFlowFactorization
 
 /-!
 # Component-flow factorization from support injectivity
@@ -20,6 +22,8 @@ indicators, inherited input factors, or Penrose operators.  Consequently the
 last theorem is a conditional sparse transport factorization, not equation
 (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

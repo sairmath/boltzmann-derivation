@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop97ActualFreeGainReflection
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
-import Boltzmann.Estimates.Prop1217ActualFreeLinksEdgesReflection
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeGainReflection
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
+public import Boltzmann.Estimates.Prop1217ActualFreeLinksEdgesReflection
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Old good Three, 33A and Four witnesses on the same qualified leaf
@@ -20,6 +22,8 @@ the same (V,B) list, without a replacement tally or history certificate.
 Marked Three/Four correction remains the existing actual gain reflection.
 No normal-piece reflection, 33B/44 transport or whole-word count is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

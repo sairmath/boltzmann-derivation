@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
+module
+
+public import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
 
 /-!
 # Pointwise composition of the original layer clock estimates
@@ -14,6 +16,8 @@ estimate is assumed. The native inequalities are an explicit intermediate
 premise supplied by the original-clause constructive consumer.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

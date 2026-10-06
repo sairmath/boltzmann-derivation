@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualHistoryPhysicalWordBranch
+module
+
+public import Boltzmann.Molecule.ActualHistoryPhysicalWordBranch
 
 /-!
 # A measurable finite choice of the exact history-filter physical branches
@@ -10,6 +12,8 @@ no all-pair source or disjointness of the original word domains is assumed.
 The original bounded-word catalogue remains the existing one, to be
 supplied by the actual prescribed atom-count theorem in the flow consumer.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

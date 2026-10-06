@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
-import Boltzmann.HardSphere.Equation588PiecewiseCompression
-import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
+public import Boltzmann.HardSphere.Equation588PiecewiseCompression
+public import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
 
 /-!
 # Complete edge-slot transport under compatible piecewise isomorphisms
@@ -18,6 +20,8 @@ Only actual piece isomorphisms and the exact forward interface compatibility
 are used; no label law, kernel, forest, or global candidate isomorphism is
 assumed. No carrier or incident port is recovered from an aggregate count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

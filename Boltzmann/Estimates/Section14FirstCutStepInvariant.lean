@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutInitialPins
-import Boltzmann.Estimates.Section14FirstCutPendingCUpdate
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
+public import Boltzmann.Estimates.Section14FirstCutPendingCUpdate
 
 /-!
 # First-cut seed, actual ordered output and pending-step source invariant
@@ -10,6 +12,8 @@ pins. The original actual reverse step almost surely retains the lower
 pending pins, proved from EVERY C draw and the unchanged O live tuple.
 These feed the SAME full-history backward-prefix source induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

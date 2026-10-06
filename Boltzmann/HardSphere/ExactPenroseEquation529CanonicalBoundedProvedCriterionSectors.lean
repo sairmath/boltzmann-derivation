@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
+module
+
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
 
 /-!
 # Canonical bounded sectors from proved O-deletion confluence
@@ -21,6 +23,8 @@ dynamical core fields.  Retained datum supply, retained-factor naturality,
 common-dynamics coherence, carrier-chart coherence, and normalized exact-`F`
 coverage remain separate downstream inputs to the existing retained APIs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

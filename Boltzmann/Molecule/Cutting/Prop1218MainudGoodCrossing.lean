@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCrossingMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCrossingMarks
 
 /-!
 # A retained original good crossing reaches an actual two-mark component
@@ -10,6 +12,8 @@ atom of this union would originally have degree four, and it could meet
 no different original UD connection. Both original reasons for goodness
 would then be impossible. Intermediate serial O atoms are kept throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

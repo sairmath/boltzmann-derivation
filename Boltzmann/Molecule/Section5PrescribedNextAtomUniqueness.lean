@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.LineTraversalAtomOrder
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.LineTraversalAtomOrder
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Uniqueness of the genuine Definition-3.17 next-atom step
@@ -18,6 +20,8 @@ towards reconstructing a history-local prescribed rule. It does not
 construct a reduction oracle, identify the completed subset from history,
 or assert any flow locality, indicator identity, or equation (5.14).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

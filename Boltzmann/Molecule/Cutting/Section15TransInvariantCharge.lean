@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
-import Boltzmann.Molecule.Cutting.ToyThreeCompRun
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRun
 
 /-!
 # Section 15: chronological charging of original two-connections
@@ -9,6 +11,8 @@ of Proposition 15.6. Charges are attached to literal recorded cuts and
 original parent bonds. The charged outputs are `{2}`, `{4}`, or `{33A}`;
 the two-to-one grouping comes from the existing two-top-port bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

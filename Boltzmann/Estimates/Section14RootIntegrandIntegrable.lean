@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14OriginalTreeBoltzmannRecurrence
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeBoltzmannRecurrence
 
 /-! # Proposition 14.4: integrability of the actual physical root integrand -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

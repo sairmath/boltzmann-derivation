@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14NativeTerminalSupport
+module
+
+public import Boltzmann.Molecule.Section14NativeTerminalSupport
 
 /-!
 # Local terminal tests of the same Section 14 case observable
@@ -9,6 +11,8 @@ resulting test to that literal fixed fiber, so global support bounds hold
 even off the singular native measure. This supplies the measurable tests
 used by the existing local estimates, without a cut-composition premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

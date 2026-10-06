@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
-import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
-import Boltzmann.HardSphere.Section5GeometricFlowInjection
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
+public import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
+public import Boltzmann.HardSphere.Section5GeometricFlowInjection
 
 /-!
 # The actual prescribed component product in Lemma 5.6
@@ -10,6 +12,8 @@ original physical particle labels. The already proved body-event history
 comparison identifies every factor with its actual partial dynamics on one
 input conull set. The full product then supplies the last equality in (5.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

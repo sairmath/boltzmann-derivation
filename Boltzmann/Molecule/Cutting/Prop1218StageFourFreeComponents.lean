@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 
 /-!
 # Exact retained bond connectivity on the Stage 4 free carrier
@@ -10,6 +12,8 @@ bond with both endpoints retained gives the other. Any entirely retained
 atom subset therefore has the same induced bond components. In particular
 the lower layer keeps its exact connectivity after an upper fixed cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

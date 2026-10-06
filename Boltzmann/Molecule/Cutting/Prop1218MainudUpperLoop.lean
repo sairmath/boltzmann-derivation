@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusSweep
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusSweep
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperCleanup
 
 /-!
 # Actual finite MAINUD upper loop (1)--(7)
@@ -10,6 +12,8 @@ is completely swept with actual lower repair. Strict upper-cardinality
 descent constructs the outer loop. The recorded anchors are actual
 state/atom choices, and their degree-four count bounds the same Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

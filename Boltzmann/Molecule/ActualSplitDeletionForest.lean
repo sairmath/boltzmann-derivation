@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNoBondCycleExtraction
-import Boltzmann.Molecule.AllLineAtomPrefixTraversal
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+module
+
+public import Boltzmann.Molecule.ActualNoBondCycleExtraction
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversal
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
 
 /-!
 # The actual split-line deletion output is a forest
@@ -21,6 +23,8 @@ The raw prefix is used only for its atom/bond carriers, never for a target
 well-formedness or source-measure assertion.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

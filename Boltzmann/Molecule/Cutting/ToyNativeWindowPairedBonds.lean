@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
 
 
 /-!
@@ -19,6 +21,8 @@ at the final actual-layer specialization. This transfers the existing retained
 proportion bound; it does not assert the coefficient-one statement of 11.24
 or a complete forest cutting execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

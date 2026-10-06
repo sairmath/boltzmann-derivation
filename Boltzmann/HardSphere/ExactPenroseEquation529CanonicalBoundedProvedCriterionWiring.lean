@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedCriterionWiring
+module
+
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalBoundedCriterionWiring
 
 /-!
 # Canonical bounded wiring from proved O-deletion confluence
@@ -15,6 +17,8 @@ complete chains that have already been selected; it does not construct a
 complete chain for every molecule.  The dynamical, flow, and candidate
 `AL'(F)` naturality boundaries also remain explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

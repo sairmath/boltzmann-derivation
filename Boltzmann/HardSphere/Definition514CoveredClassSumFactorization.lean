@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
-import Boltzmann.HardSphere.Definition514LaterLayerClassSumFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514LaterLayerClassSumFactorization
 
 /-!
 # Equation (5.61) on link-covered classes, at every layer
@@ -30,6 +32,8 @@ single-root carrier, and the per-choice pointwise Penrose compatibility.
 Nothing here proves that compatibility, derives the coverage condition from
 Proposition 5.18, or claims Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

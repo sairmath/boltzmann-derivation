@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
-import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
+public import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
 
 /-!
 # The previous-layer residual of the actual (3.20) source, paid by (3.19) and (6.4)
@@ -31,6 +33,8 @@ Nonclaims: (6.4) is a hypothesis here; no class-mass bound, no Proposition 6.3 a
 (6.5) is asserted.  The orbit count and the (3.20) prefactor are the published
 `Section6ActualTruncationPreviousResidualOrbitBound`; nothing is restated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

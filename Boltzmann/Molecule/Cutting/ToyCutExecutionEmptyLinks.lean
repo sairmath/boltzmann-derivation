@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecution
-import Boltzmann.Molecule.Cutting.ToyCutOperationEmptyLinks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecution
+public import Boltzmann.Molecule.Cutting.ToyCutOperationEmptyLinks
 
 /-!
 # Empty-edge and initial-link exclusion throughout actual residual cuts
@@ -9,6 +11,8 @@ fixed output. Exclusion of original empty edges or links propagates through
 that recursion, including its final remainder. These are carrier statements,
 not assertions of elementary shape, Model I operation order, or gain counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

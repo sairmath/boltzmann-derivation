@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14SurfaceDifferenceBol
+module
+
+public import Boltzmann.Estimates.Section14SurfaceDifferenceBol
 
 /-! # Uniform input and genuine-gradient norms in the actual P14.5 comparison -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

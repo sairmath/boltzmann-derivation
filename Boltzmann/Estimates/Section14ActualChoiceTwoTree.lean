@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ClusterGoodBlocks
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+module
+
+public import Boltzmann.Molecule.Section14ClusterGoodBlocks
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
 
 /-!
 # Choice 2 on the actual analytical cut-tree carrier
@@ -13,6 +15,8 @@ The original near/far good certificates and zero Four count are retained.
 This supplies the cut tree required by the existing P9.9 velocity-image
 result; no singular-measure composition law is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

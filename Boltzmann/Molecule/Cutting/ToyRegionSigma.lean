@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
-import Boltzmann.Molecule.Cutting.ToyUpCriterion
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
+public import Boltzmann.Molecule.Cutting.ToyUpCriterion
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Section 11: the sigma gain forced by two marked atoms in a connected region
@@ -12,6 +14,8 @@ port-fiber count then bounds the number of removed edges, retaining both
 incidences of every internal bond. This derives a positive sigma increment
 for the selected two-mark region before using any execution count identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

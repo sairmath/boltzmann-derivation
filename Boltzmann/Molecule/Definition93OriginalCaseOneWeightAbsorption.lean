@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The literal Case 1 time/velocity weight and its epsilon prefactor
@@ -17,6 +19,8 @@ to the reals. No rounding, eventual-smallness threshold, logarithmic
 absorber, arbitrary weight premise, or source identity is used. This is
 the literal scalar estimate, not the full Case 1 integral or gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

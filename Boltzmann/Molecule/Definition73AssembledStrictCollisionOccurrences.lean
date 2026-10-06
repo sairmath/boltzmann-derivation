@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # Actual strict collision occurrences of complete regular C/O assemblies
@@ -29,6 +31,8 @@ pair alignment, terminal exclusion, or measurability statement is assumed.
 This is a literal event-carrier bridge for later strict graphs and words,
 not an identification of closed and strict event graphs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

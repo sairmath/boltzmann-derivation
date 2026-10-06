@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualPhysicalWitnessEvent
-import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
-import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
-import Boltzmann.Estimates.Prop1217ActualOThreeMeasurableGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPhysicalWitnessEvent
+public import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
+public import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
+public import Boltzmann.Estimates.Prop1217ActualOThreeMeasurableGain
 
 /-!
 # The transported witness satisfies the actual C/O analytic events
@@ -11,6 +13,8 @@ the genuine native kernel bounds. Acyclicity proves distinctness of the
 incident edges. For O atoms both unordered serial pairs and both forbidden
 external edges are excluded on either actual fixed side.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

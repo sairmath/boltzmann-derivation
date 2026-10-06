@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualTallyRawSource
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.Section14ActualTallyRawSource
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # EACH retained root in the complete actual tally raw source
@@ -11,6 +13,8 @@ the source identity at EVERY original supplied fixed TOP tuple. No
 independent bottom law or terminal native source identity is introduced.
 Consumer: the original weighted physical tally input in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

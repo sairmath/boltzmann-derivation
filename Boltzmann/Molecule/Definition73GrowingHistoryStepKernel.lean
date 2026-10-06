@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
-import Boltzmann.Molecule.Definition73GrowingHistoryCoordinates
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+public import Boltzmann.Molecule.Definition73GrowingHistoryCoordinates
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # Actual one-step kernels on growing output histories
@@ -24,6 +26,8 @@ discarded from the full prefix. No chronological restriction, physical
 indicator, independent output product, or global Delta identification is
 asserted. Every real diameter and every natural dimension is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

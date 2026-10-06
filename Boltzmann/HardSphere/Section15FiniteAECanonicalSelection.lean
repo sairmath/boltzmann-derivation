@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15FiniteAESelection
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+module
+
+public import Boltzmann.HardSphere.Section15FiniteAESelection
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
 
 /-!
 # Finite AE selection with its exact failure set exposed
@@ -16,6 +18,8 @@ finite-history uniqueness then identifies the selected whole trajectory
 with every supplied finite certificate on that same initial carrier.
 No total legacy realization, measurability or indicator is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

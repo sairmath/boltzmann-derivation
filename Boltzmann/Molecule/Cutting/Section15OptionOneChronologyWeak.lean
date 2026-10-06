@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
 
 /-!
 # Option 1: an ordinary weak-charge target has an actual earlier partner
@@ -11,6 +13,8 @@ is no larger is therefore in the literal prior cut records. No physical
 goodness criterion, weak inequality, or output-reader correspondence is
 assumed or concluded by this chronological bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

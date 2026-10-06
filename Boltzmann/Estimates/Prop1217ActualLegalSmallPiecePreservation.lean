@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Small-component shape exclusion along the actual legal branch
@@ -9,6 +11,8 @@ must retain the entire old component. This invariant therefore survives
 the actual CF cuts and splits. Its elementary terminal output has exactly
 the permitted Two, Three, Four and 33A alternatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

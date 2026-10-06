@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwo
+module
+
+public import Boltzmann.Estimates.PageSixtyTwo
 
 /-!
 # The corrected page-62 remainder L1 boundary
@@ -9,6 +11,8 @@ Bol-to-L1 conversion. The author-corrected radius `sqrt(d)` in equation
 radius-sqrt(d) ball volume and the original Gaussian mass and epsilon power.
 The explicit covering-parameter entry remains for existing callers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

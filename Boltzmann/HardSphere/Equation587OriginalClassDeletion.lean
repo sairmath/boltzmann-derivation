@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalClassSections
-import Boltzmann.Molecule.ODeletionIsoNormalization
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalClassSections
+public import Boltzmann.Molecule.ODeletionIsoNormalization
 
 /-!
 # Actual deletion data on every representative of the original classes
@@ -9,6 +11,8 @@ constructs a deletion for every representative of that class. The exact
 existence condition is independent of the representative section. No claim
 that exact-F membership supplies this condition is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

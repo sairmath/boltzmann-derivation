@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.Molecule.CMoleculeReduction
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.Molecule.CMoleculeReduction
 
 /-!
 # A genuine original C-molecule reduction candidate for a finite history
@@ -22,6 +24,8 @@ of whole molecule data, links or closed layer choices. Zero and grid events
 strictly before the query remain. No strict D, noGrid, prescribed terminal
 band, semantic oracle, measurability, or original-future identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
 
 /-!
 # Geometry of the choices already recorded in MAINUD's outer trace
@@ -8,6 +10,8 @@ then read its particular lowest anchor using the original candidate rule.
 These consumers produce the initial MONO conditions for that recorded
 focus, without selecting a replacement cleanup, anchor or execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

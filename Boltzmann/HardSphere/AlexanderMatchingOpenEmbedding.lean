@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorLeftInverse
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorRightInverse
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorGluing
-import Boltzmann.HardSphere.AlexanderMatchingFixedTimeInjectivity
-import Boltzmann.HardSphere.AlexanderMatchingQuotientContinuity
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorLeftInverse
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorRightInverse
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchorGluing
+public import Boltzmann.HardSphere.AlexanderMatchingFixedTimeInjectivity
+public import Boltzmann.HardSphere.AlexanderMatchingQuotientContinuity
 
 /-!
 # Fixed-center matching evaluation is an actual open embedding
@@ -24,6 +26,8 @@ No inverse, saturation, open-image, global existence, incoming-section
 homeomorphism, target separation or manifold hypothesis is supplied.  This
 is a topological open embedding, not a smooth atlas or a full flow theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

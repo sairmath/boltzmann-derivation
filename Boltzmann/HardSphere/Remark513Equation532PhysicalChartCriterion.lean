@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Criterion for compatibility of the physical equation-(5.32) charts
@@ -16,6 +18,8 @@ internal line equivalence is the value-preserving cast between the equal line
 counts.  This is a criterion on the chosen exact carrier isomorphism, not an
 automatic property of every physical-label-preserving isomorphism.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

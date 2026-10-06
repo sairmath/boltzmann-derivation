@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
 
 /-!
 # Actual masks and local profiles for two consecutive cuts
@@ -18,6 +20,8 @@ identity, child-limit interchange, or recursive operator law follows
 from this pointwise algebra alone.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

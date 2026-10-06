@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
-import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
-import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
+public import Boltzmann.Molecule.Definition93ActualCOutputOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Original outgoing C source gain under the literal support alternative
@@ -30,6 +32,8 @@ Both literal C output slots and arbitrary G kind are retained. Other
 orientations, O-output estimates, the physical Delta correspondence,
 uniform logarithmic closure and general Proposition 9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

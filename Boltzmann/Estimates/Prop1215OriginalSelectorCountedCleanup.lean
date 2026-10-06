@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
-import Boltzmann.Estimates.Prop1215ActualBoundaryComponentCounts
-import Boltzmann.Estimates.Prop1215ActualOrderedBandGCount
+module
+
+public import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
+public import Boltzmann.Estimates.Prop1215ActualBoundaryComponentCounts
+public import Boltzmann.Estimates.Prop1215ActualOrderedBandGCount
 
 /-!
 # The same original-selector cleanup has both original G lower bounds
@@ -11,6 +13,8 @@ full-upper budgets and the strong lower alternative. Actual boundary bond
 survival and exact free-band G transport add both lower-component counts,
 charged to the original pre-band G. No Opt1Geometry or final bound premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

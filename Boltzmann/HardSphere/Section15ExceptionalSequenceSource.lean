@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequence
-import Boltzmann.Molecule.Section15RootPadding
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequence
+public import Boltzmann.Molecule.Section15RootPadding
 
 /-!
 # Actual exceptional terminal sequence
@@ -11,6 +13,8 @@ Clause B or terminal component-root condition is silently reinstated.
 This is a genuine structural sequence, not yet a merged representative or
 an indicator/physical-realizability assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

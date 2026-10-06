@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutFrozenLines
-import Boltzmann.Estimates.Section14FirstCutPendingRank
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFrozenLines
+public import Boltzmann.Estimates.Section14FirstCutPendingRank
 
 /-!
 # Literal original bottom ports of a pending frozen first-cut owner
@@ -9,6 +11,8 @@ the SAME original internal omitted O bottom port. This supplies the
 original atom and line addresses needed to preserve pending O pins under
 an earlier reverse C update. No source identity or phase premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

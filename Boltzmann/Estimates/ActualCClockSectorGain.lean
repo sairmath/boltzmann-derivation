@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualCExternalClockBox
-import Boltzmann.Estimates.ActualUniformSpatialSectors
+module
+
+public import Boltzmann.Estimates.ActualCExternalClockBox
+public import Boltzmann.Estimates.ActualUniformSpatialSectors
 
 /-!
 # Actual FIRST/LAST C clock gain for the literal capped sector
@@ -10,6 +12,8 @@ geometry, selected coordinates and the clock exponent, using the unchanged
 inherited radius field and a center-uniform bound. No finite-tail premise,
 source equality, physical goodness classifier or global coverage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

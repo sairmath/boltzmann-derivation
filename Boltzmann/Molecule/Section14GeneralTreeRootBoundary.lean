@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Section14GeneralTreeReaders
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Estimates.Section14OriginalTreeNormalization
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeReaders
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Estimates.Section14OriginalTreeNormalization
 
 /-!
 # Section 14: the pinned-line identity on the actual root boundary
@@ -29,6 +31,8 @@ boundary `B` (any schedule and presentation family):
 
 No physical trajectory, conditional law or estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

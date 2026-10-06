@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

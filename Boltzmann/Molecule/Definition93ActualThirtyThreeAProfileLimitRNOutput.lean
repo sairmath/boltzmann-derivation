@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeASharpDomainRNPairing
-import Boltzmann.Molecule.Definition93ActualThirtyThreeASignedSharpDomainLimit
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeASharpDomainRNPairing
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeASignedSharpDomainLimit
 
 /-!
 # Sharp-domain profile regularization converges to the native signed output
@@ -16,6 +18,8 @@ The literal D, original real times, fixed flags, Q and epsilon factor stay.
 This is a compact distributional identity for the actual regular source,
 not unrestricted physical Delta or equality at every prescribed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

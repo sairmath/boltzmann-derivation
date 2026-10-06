@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
-import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
-import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalSupport
-import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryRadonNikodym
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
+public import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalSupport
+public import Boltzmann.Molecule.Definition93OrientedOriginalBoundaryRadonNikodym
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Ordinary-mixed crude density and strongly close native joint bound
@@ -23,6 +25,8 @@ integrability or finite-mass premise is added. This is the joint bound before
 marking normalization, not an every-original-mixed-fixed-fiber identity.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

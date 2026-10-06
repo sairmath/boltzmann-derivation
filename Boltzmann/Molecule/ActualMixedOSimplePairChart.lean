@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.IsolatedOSimplePairPhaseCharts
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.IsolatedOSimplePairPhaseCharts
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # The actual mixed O fiber under one simple-pair convention change
@@ -19,6 +21,8 @@ and hence the SAME measurable joint test. This does not identify the image
 with an independently constructed target kernel, condition an arbitrary
 mixed-fixed source, or claim the unrestricted Delta/cut-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

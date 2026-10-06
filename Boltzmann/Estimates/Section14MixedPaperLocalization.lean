@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14RegularizedMixedSuprema
-import Boltzmann.Estimates.Section14LocalizedSpatialLog
+module
+
+public import Boltzmann.Estimates.Section14RegularizedMixedSuprema
+public import Boltzmann.Estimates.Section14LocalizedSpatialLog
 
 /-!
 # Point 2's actual paper-scale mixed-input reduction
@@ -9,6 +11,8 @@ input to all-phase suprema. The actual layer/time, atom-count and speed
 budgets bound the complete spatial factor by a power of |log epsilon|.
 The small-epsilon threshold precedes the molecule and selected input set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

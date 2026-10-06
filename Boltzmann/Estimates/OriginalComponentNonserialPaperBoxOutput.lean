@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
-import Boltzmann.Estimates.OriginalNonserialCCPaperBoxProfileOutput
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentNonserialGeometry
+public import Boltzmann.Estimates.OriginalNonserialCCPaperBoxProfileOutput
 
 /-!
 # Paper-box profile output for the actual nonserial complete {33B} component
@@ -24,6 +26,8 @@ is continuous, not assumed compact. Arbitrary discontinuous base inputs,
 general upsilon, every-fixed physical traces and unrestricted Delta remain
 outside the conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

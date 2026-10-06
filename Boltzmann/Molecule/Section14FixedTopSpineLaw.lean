@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteLaw
-import Boltzmann.Molecule.Section14ChoiceTwoSpineComposition
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteLaw
+public import Boltzmann.Molecule.Section14ChoiceTwoSpineComposition
 
 /-!
 # The sided-spine composition, unconditionally (node B4)
@@ -20,6 +22,8 @@ the sided-spine statements no longer carry it as a hypothesis:
 
 Not claimed: any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

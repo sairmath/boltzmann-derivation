@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualZeroThinRoot
-import Boltzmann.Estimates.ActualGlobalZeroThinCount
-import Boltzmann.Estimates.ActualCompletedZeroPreservation
+module
+
+public import Boltzmann.Estimates.ActualZeroThinRoot
+public import Boltzmann.Estimates.ActualGlobalZeroThinCount
+public import Boltzmann.Estimates.ActualCompletedZeroPreservation
 
 /-!
 # Original crossing roots of the SAME global zero-thin atom classes
@@ -20,6 +22,8 @@ Clause (7)'s per-layer line-exception bound remains a separate consumer.
 This draft requires the two narrowly proposed C2663 old-source refactors
 and the C2660 global zero-count module under their intended production paths.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

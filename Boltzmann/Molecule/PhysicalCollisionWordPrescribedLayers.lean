@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Literal positive Footnote-6 layers of a physical collision word
@@ -22,6 +24,8 @@ This is an existence construction for POSITIVE layer counts, not uniqueness
 of layers/links, a trajectory reduction, a governing oracle, or a construction of
 the separate zero-time interface. No strict-domain or AE claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # Free flight for hard-sphere trajectories
@@ -8,6 +10,8 @@ constant velocity on a chosen set of nonnegative times.  It also records the
 free-flight law on collision-free open intervals.  These predicates do not
 assert that a trajectory or a hard-sphere flow exists.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

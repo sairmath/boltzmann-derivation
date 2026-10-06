@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73IncomingGrazingNullity
-import Boltzmann.Molecule.Definition715LocalContactIdentity
+module
+
+public import Boltzmann.Molecule.Definition73IncomingGrazingNullity
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
 
 /-!
 # The printed weak incoming contact is strictly incoming almost everywhere
@@ -20,6 +22,8 @@ definition of the paper's Delta. Actual fixed-reader transports remain
 separate. No test function, support, source law or external reference
 assumption enters this geometric bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # Definition 12.1: the algorithm UP
@@ -37,6 +39,8 @@ from which `exists_terminal_upRun` produces an actual finite execution that cuts
 the whole molecule.  Nothing here assumes the conclusion: the execution is
 constructed, not postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

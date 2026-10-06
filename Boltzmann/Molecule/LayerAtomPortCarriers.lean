@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Literal atom and port fibers of one physical layer
@@ -14,6 +16,8 @@ Every retained port also owns a literal line occurring in the chosen layer,
 by the original atom-lifespan condition. No edge splitting, synthetic end,
 standalone cut molecule, or reverse equation-(5.88) construction is claimed.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definitions 3.1 and 3.18--3.20, printed pages 25--27 and

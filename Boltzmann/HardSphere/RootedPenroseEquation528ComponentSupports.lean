@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
-import Boltzmann.HardSphere.RootedPenroseMolecule
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
+public import Boltzmann.HardSphere.RootedPenroseMolecule
 
 /-!
 # Rooted component supports for equation (5.28)
@@ -28,6 +30,8 @@ interaction/order indicators appearing in equations (5.10) and (5.28); that
 is the remaining
 molecule-operator bridge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

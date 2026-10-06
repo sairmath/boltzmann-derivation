@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # Joint measurability of the actual cross-bottom incidence profile
@@ -20,6 +22,8 @@ clock diagonal; no nonzero-clock, radius-sign, dimension, finite-profile,
 Jacobian, source, alignment or prescribed-boundary premise is required.
 This proves measurability only, not a source or marginal identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

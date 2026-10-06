@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BareExtendedCertificateRestart
+module
+
+public import Boltzmann.HardSphere.BareExtendedCertificateRestart
 
 /-!
 # Restarting an actual E certificate away from a collision
@@ -13,6 +15,8 @@ a total realization, a uniqueness theorem, or a semigroup assertion.  The
 explicit exclusion of a collision at the restart time respects the incoming
 path-value convention at the new initial endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
 
 /-!
 # The actual assembled phase on every original edge time cell
@@ -23,6 +25,8 @@ numbers; the query and incoming endpoint convention are unchanged.
 Some cells may be empty. No nonemptiness, maximality, trajectory-piece
 equivalence, associated reduction or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

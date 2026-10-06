@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualAtomDecorations
-import Boltzmann.Combinatorics.RankedForestColoredDecoding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualAtomDecorations
+public import Boltzmann.Combinatorics.RankedForestColoredDecoding
 
 /-!
 # The actual forest carries all original local decorations at exponential cost
@@ -10,6 +12,8 @@ vertex/node equivalence. Every field reads back to the same original atom
 and ports. The entire ambient decorated-shape carrier has a uniform
 exponential bound. Global bond/line/layer/root reconstruction is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

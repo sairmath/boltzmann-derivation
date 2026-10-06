@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationLeaves
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.ActualOperationLeaves
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Grafting one legacy cut into an actual cut tree
@@ -20,6 +22,8 @@ in the block list; they are where the isolated empty-edge spectators live.
 
 No measure, mask or port statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

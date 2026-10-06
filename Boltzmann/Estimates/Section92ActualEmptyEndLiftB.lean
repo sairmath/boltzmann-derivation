@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
-import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
-import Boltzmann.Estimates.Section92ActualEmptyEndStepEquivarianceB
+module
+
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
+public import Boltzmann.Estimates.Section92ActualEmptyEndStepEquivarianceB
 
 /-!
 # The prefix lift and the empty-end coordinates (B chain)
@@ -40,6 +42,8 @@ terminal integration of the matched empty ends uses:
 The intertwining of the node kernels and selected changes of variables
 (`KernelPairEquivariantB`, …) is a hypothesis here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

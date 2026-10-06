@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutCForms
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutCForms
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Degrees in the actual realization of a current cut state
@@ -13,6 +15,8 @@ pair has an actual fixed-copy port, including at an inherited-end endpoint;
 regularity supplies its free partner. No equality of individual O-port
 forms, later deletion correspondence, or DOWN execution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

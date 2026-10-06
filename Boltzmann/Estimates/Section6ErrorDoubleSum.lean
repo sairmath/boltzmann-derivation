@@ -1,7 +1,9 @@
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Estimates.Section6ErrorTailAbsorption
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Estimates.Section6ErrorTailAbsorption
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The scalar sum of the original exceptional molecular rates
@@ -16,6 +18,8 @@ whole-Q estimate, supplies no such estimate, and does not assert Proposition
 6.2. Actual source multiplicities belong in the combined atom constant and
 logarithmic power before this finite profile sum is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

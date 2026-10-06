@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.Molecule.Cutting.ToyPathLocalIncidence
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.Molecule.Cutting.ToyPathLocalIncidence
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
 
 /-!
 # Actual upper-atom absence on the candidate's two retained tail lines
@@ -15,6 +17,8 @@ This concerns the actual candidate and the unchanged open-closed upper
 atom interval. No global physical realization or Proposition 10.4 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

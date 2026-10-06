@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133IsolatedContextRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133IsolatedContextRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
 
 /-!
 # Actual original detached-upper UP preprocessing for Proposition 13.3
@@ -11,6 +13,8 @@ cost is bounded by the original upper full-component number. The same
 actual complement is canonical, retains the original lower and upper M2
 carriers, and satisfies the precise source condition for 2CONNDN.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

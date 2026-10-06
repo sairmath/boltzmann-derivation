@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Section92NormalThreeGaussianSource
-import Boltzmann.Estimates.Section92PlusMagnitudeCompatibility
-import Boltzmann.Estimates.ActualMixedGraphVolumeSupremum
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Estimates.ActualEndDyadicSupremum
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Molecule.Cutting.ToyLayerScheduleTimes
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Estimates.Section92NormalThreeGaussianSource
+public import Boltzmann.Estimates.Section92PlusMagnitudeCompatibility
+public import Boltzmann.Estimates.ActualMixedGraphVolumeSupremum
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Molecule.Cutting.ToyLayerScheduleTimes
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Fixed numerical width payment on the original physical PLUS source
@@ -22,6 +24,8 @@ The common prefactor is chosen at Delta before all physical widths.
 The following normal-three machinery retains the existing Selection
 scope. It does not assert the missing full legal-word classification rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

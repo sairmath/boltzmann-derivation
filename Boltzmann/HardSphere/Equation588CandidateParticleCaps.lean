@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateClauseB
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateClauseB
 
 /-!
 # Exact root-set form of the candidate particle-cap conditions
@@ -14,6 +16,8 @@ cardinality and the complete family of particle-cap inequalities then
 translate exactly to the source root-set cardinalities with the original
 parameter A.  The source caps are not proved for an arbitrary sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

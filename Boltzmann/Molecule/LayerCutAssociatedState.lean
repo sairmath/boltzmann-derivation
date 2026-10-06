@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Regular associated coordinates of the literal layer cut
@@ -10,6 +12,8 @@ Use the existing literal layer-cut molecule and its exact two-branch edge
 carrier. Original incident edges read their own phase, while each induced
 empty line has its own phase. Absolute atom clocks are not shifted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

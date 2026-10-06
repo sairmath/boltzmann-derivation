@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
-import Boltzmann.Molecule.Definition73RetainedTopLiveLineChart
+module
+
+public import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
+public import Boltzmann.Molecule.Definition73RetainedTopLiveLineChart
 
 /-!
 # Actual retained fixed-top source at a terminal C atom
@@ -20,6 +22,8 @@ This is an explicit terminal-C/complement-first case, not a claim that every
 cut has that shape. All-fixed tops, mixed fixed bottom/top disintegration,
 dependent class-wise singular composition and unrestricted Delta remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

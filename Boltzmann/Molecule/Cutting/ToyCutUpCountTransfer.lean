@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputCountTransfer
-import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
 
 /-!
 # Actual output counts after omitting empty cut records
@@ -9,6 +11,8 @@ If the original predicate is false on empty cuts, omitting those records does
 not change its existing `toyUpCount`. No shape or count fact is recovered from
 cardinality, and the original order of all nonempty entries is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

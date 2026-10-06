@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
-import Boltzmann.Molecule.Section10.PhysicalNoTwoGeometry
+module
+
+public import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoGeometry
 
 /-!
 # Actual incidence and regular contact readers for Proposition 10.4(2)
@@ -12,6 +14,8 @@ Definition 7.3 coordinates supplies the strictly negative physical contact
 scalar. The overlap argument uses only membership in its represented unordered
 pair; the overlap embedding is never treated as a surjection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

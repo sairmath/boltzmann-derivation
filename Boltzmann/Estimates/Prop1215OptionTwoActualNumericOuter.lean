@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
-import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
+public import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
 
 /-!
 # The same actual outer Option 2 executions with their numerical cost
@@ -8,6 +10,8 @@ Use the source-derived original upper-tail and full-component budget for
 the actual free-UP/fixed-DOWN execution on the complement of the printed
 first cut. Its same literal original tally costs at most 20 C5^-1 rhoThird.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

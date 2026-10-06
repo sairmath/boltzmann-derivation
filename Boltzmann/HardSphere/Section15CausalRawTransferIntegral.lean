@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalAEMeasurable
-import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section15CausalAEMeasurable
+public import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
 
 /-!
 # Original raw-fiber density transport for the actual causal AE flow
@@ -19,6 +21,8 @@ does not assert an everywhere certified realization, pointwise convergence
 for every output, old Definition-4.8 inhabitance, or the molecular (3.20)
 majorant. No new partition or integral law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

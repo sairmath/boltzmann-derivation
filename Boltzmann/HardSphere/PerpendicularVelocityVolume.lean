@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # A perpendicular relative-velocity volume bound
@@ -25,6 +27,8 @@ consumer needs d>=2. Zero R and zero delta are retained literally.
 This is only a finite-dimensional volume lemma, not the full source bound,
 the position/tube cases, unrestricted Delta or Proposition 9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

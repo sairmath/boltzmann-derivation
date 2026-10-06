@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativeFinalInitialGate
+module
+
+public import Boltzmann.Molecule.Definition317RelativeFinalInitialGate
 
 /-!
 # Actual same-pair event alias forced by a residual initial-atom gate
@@ -10,6 +12,8 @@ constructed by the inverse of the genuine complete actual-event bijection.
 Repeated pairs are recorded explicitly, never collapsed to atom equality.
 This is a necessary condition, not existence of a bad physical trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

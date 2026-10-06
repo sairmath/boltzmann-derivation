@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # The initial-link majorant of a qualified PLUS source
@@ -37,6 +39,8 @@ Every statement holds for `0 < ε ≤ 1`; no constant depends on the link set.
 No goodness reading, no node transfer and no integral bound is proved here:
 the majorant is a pointwise statement about the source's link factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

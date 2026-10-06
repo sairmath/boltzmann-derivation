@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529
 
 /-!
 # Domination through the transport, and Definition 5.7(2a) at the truncated level
@@ -32,6 +34,8 @@ boundary, `1^{Λ,Γ}_M ≤ 1_M`, which needs the equation-(3.8) event on the
 common carrier; and, for (5.13), the identification of each `AL'(F)` term with
 the unsigned operator of the created molecule.  Neither is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

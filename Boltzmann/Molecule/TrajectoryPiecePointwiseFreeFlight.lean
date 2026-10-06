@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
-import Boltzmann.HardSphere.OriginalFlow
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Prod
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+public import Boltzmann.HardSphere.OriginalFlow
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 /-!
 # Pointwise free flight inside an actual piece neighborhood
@@ -25,6 +27,8 @@ from mere membership in a half-open piece or from global admissibility.
 There is no collision exclusion, molecular alignment, governing-rule,
 prescribed-flow or physical-indicator assertion in this generic lemma.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

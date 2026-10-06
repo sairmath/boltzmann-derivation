@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DescendantSubmolecule
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmolecule
 
 /-!
 # Proposition 14.4: the actual descendant branch remains a tree
@@ -9,6 +11,8 @@ no loops and no parallel bonds. Original zero recollision number therefore
 produces zero recollision number for the actual standalone child, and its
 particle count is its original descendant count plus one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact adjacent-layer occurrence connectivity
@@ -20,6 +22,8 @@ Atom-free occurring lines are retained. A line occurring in no layer
 has no element of this occurrence carrier; no coverage of such lines is
 claimed by the relation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

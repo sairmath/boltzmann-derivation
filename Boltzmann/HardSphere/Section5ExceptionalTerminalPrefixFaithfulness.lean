@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
-import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
-import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+public import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
+public import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
 
 /-!
 # Faithfulness of the original regular prefix at a fixed error terminal
@@ -13,6 +15,8 @@ step; all remaining backward rigidity and initial-forest recovery use the
 existing original-source theorem. No outer error class, permutation or
 inverse-factorial coordinate is identified by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

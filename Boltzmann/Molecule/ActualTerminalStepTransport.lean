@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalResidualRows
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.PiCoordinateEventTransport
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualRows
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.PiCoordinateEventTransport
 
 /-!
 # One actual complete-tree residual substitution
@@ -16,6 +18,8 @@ bottom labels, fixed/empty ends, remaining branches and signed clocks remain,
 with exactly one radial factor. This is one finite induction step, not a
 global source or profile-limit theorem and not a new Delta construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

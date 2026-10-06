@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ReferenceNearFar
+module
+
+public import Boltzmann.Molecule.Section14ReferenceNearFar
 
 /-!
 # Original block references have their actual whole-tally indices
@@ -9,6 +11,8 @@ reference is not reclassified as a later reference merely because earlier
 blocks exist. Its original fixed/nonserial hypotheses stay unchanged.
 Section 14 uses these indices in the existing native terminal-order law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

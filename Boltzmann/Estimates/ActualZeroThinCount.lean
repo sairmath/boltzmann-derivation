@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualZeroComponentPrefix
-import Boltzmann.Estimates.ActualRegularThinLayerConsumer
+module
+
+public import Boltzmann.Molecule.ActualZeroComponentPrefix
+public import Boltzmann.Estimates.ActualRegularThinLayerConsumer
 
 /-!
 # The actual zero-thin atom-component count
@@ -20,6 +22,8 @@ component count. No empty-line component is assigned a fictitious atom.
 No legacy ambient-survivor deletion premise is used. Root incidence,
 multi-layer exceptions and full P12.9 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
 
 /-!
 # Exact source recovery and image of the actual general-cut phase reader
@@ -17,6 +19,8 @@ continuous and measurable. This gives source recovery for arbitrary
 tests, not equality of source/cut measures or of singular operators.
 The endpoint-complete implemented anchor is retained unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

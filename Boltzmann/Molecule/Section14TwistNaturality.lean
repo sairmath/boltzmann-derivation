@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14Twist
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.Section14Twist
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Proposition 14.2: twist corresponding original atoms under isomorphism
@@ -14,6 +16,8 @@ under isomorphism. Selecting that atom on the original unpointed quotient,
 preserving the required tree-family predicate and cancelling the original
 class sum remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

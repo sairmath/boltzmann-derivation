@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.UnionRetainedRootBasis
+module
+
+public import Boltzmann.Molecule.UnionRetainedRootBasis
 
 /-!
 # Scalar-one phase transport for the original union-chain source
@@ -19,6 +21,8 @@ Empty unions, original free/fixed ends and isolated empty edges remain.
 This does not condition on an independently fixed bottom, integrate out
 clocks, assert a causal residual decoder, or prove a profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

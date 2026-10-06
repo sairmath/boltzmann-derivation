@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
-import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
+public import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 # SAME original uniform Choice13 Runs from the original SourceABC fields
@@ -28,6 +30,8 @@ No density, final charge tree, target component cap or final gain budget
 is supplied, and the original error top condition and epsilon loss stay
 unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

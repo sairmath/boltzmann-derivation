@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.MeasureTheory.Constructions.HaarToSphere
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Collision-normal surface measure
@@ -10,6 +12,8 @@ surface measure `dω` on the Euclidean unit sphere.  Mathlib's
 volume.  The declarations below fix this convention and record its polar
 coordinate characterization and total mass.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ClassSizeBounds
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ClassSizeBounds
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 
 /-!
 # The actual two-family atom cap as a logarithmic power
@@ -13,6 +15,8 @@ Qualified membership supplies the already proved raw carrier bound directly;
 the exceptional top retains its original caps. No ceiling adapter, enlarged
 recollision cap, or extra epsilon smallness condition is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

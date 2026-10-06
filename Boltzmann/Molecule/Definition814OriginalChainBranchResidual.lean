@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalVectorMeasure
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
-import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorMeasure
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+public import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
 
 /-!
 # Exact original internal-chain coordinates in the printed O residuals
@@ -23,6 +25,8 @@ These are exact coordinate and support statements only. No remaining
 radial or C-atom singular factor is replaced by an ordinary density, and
 no complete Proposition 8.14 operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-TOP time gain uses the SAME sharp test's own norm
@@ -26,6 +28,8 @@ premise is supplied. This is the continuous compact sharp-time subclass
 and the time alternative only, not the other alternatives of (9.14), an
 arbitrary measurable trace theorem, unrestricted Delta or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

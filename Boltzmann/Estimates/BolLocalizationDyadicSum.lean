@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DyadicGaussianSummability
-import Boltzmann.Estimates.BolLocalizationMultiplicity
+module
+
+public import Boltzmann.Estimates.DyadicGaussianSummability
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
 
 /-!
 # Actual Gaussian-weighted nearby-local-supremum summation
@@ -17,6 +19,8 @@ regularity premise, and is valid even when the Bol norm is infinite.
 This composition does not prove the density's pointwise majorant, construct
 dyadic shells, or assert (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

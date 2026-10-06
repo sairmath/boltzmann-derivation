@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestAllH0MixedPower
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestCumulantIntegral
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestAllH0MixedPower
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestCumulantIntegral
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold
 
 /-!
 # All-target selected-forest integral and cumulant rates
@@ -48,6 +50,8 @@ There is no excluded-overlap or zero-time correlation estimate, full equation
 (5.78), full equation (5.79), printed equation (5.81), complete equation
 (5.82), Proposition 5.18, the missing `B0` estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

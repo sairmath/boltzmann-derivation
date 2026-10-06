@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopSecondCrossVelocityLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopSecondCrossVelocityLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Actual fixed-top second C cross-velocity gain with the SAME sharp own norm
@@ -26,6 +28,8 @@ norm zero needs no division. No assumed source L1/finite mass, ambient-AE
 singular trace, arbitrary Borel own-norm, bottom-source identification,
 other pair/union, unrestricted Delta or full P9.2/Section6 claim is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

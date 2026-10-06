@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.CollisionRealIntegral
+module
+
+public import Boltzmann.Kinetic.CollisionRealIntegral
 
 /-!
 # Exact spatial translation increments of the actual collision operator
@@ -22,6 +24,8 @@ translation modulus, evolved spatial regularity, velocity regularity or
 ordinary norm is assumed. The full unnormalized sphere, positive kernel,
 actual post-collision velocities and original density are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

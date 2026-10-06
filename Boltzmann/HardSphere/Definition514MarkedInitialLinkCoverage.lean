@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentInternalLinkFamily
 
 /-!
 # Complete link coverage under explicit incident-line marking
@@ -19,6 +21,8 @@ The marking hypothesis is not inferred for arbitrary Definition 5.14 or
 Section 5 marked objects. No full ambient isomorphism, outer decoder
 injectivity, or factorization statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

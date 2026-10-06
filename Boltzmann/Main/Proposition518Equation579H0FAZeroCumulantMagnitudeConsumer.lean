@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoCorrelationError
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Main.Proposition518Equation579H0TensorFAZeroSpecialization
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCorrelationError
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Main.Proposition518Equation579H0TensorFAZeroSpecialization
 
 /-!
 # Canonical-`H0` `f^A(0)`-tensor cumulant magnitude consumer
@@ -62,6 +64,8 @@ derive the spatial-density premise from `B0`.  It proves neither complete
 equation (5.82), Proposition 5.18, the missing `B0` estimate, the zero-time
 paper rate, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

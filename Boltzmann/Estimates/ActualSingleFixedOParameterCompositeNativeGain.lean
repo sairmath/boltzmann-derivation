@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Estimates.ActualFixedTopOCompositeFiberParameterNormGain
-import Boltzmann.Estimates.ActualOCompositeWeakEventGain
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Estimates.ActualFixedTopOCompositeFiberParameterNormGain
+public import Boltzmann.Estimates.ActualOCompositeWeakEventGain
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 
 /-!
 # Actual whole-{3} O components with native fixed-dependent parameters
@@ -40,6 +42,8 @@ ambient norm, including zero. No ambient-AE restriction to a singular
 source, physical Delta, arbitrary Borel trace, profile convergence or
 full Proposition9.2/Section6 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

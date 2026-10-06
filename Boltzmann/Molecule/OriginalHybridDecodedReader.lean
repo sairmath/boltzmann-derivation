@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementResidualImage
-import Boltzmann.Molecule.ActualVectorRootBasisTransport
+module
+
+public import Boltzmann.Molecule.ActualComplementResidualImage
+public import Boltzmann.Molecule.ActualVectorRootBasisTransport
 
 /-!
 # The original hybrid source and its exact complementary decoded reader
@@ -25,6 +27,8 @@ diagonal, no new determinant is asserted, and no fixed-parameter fiber is
 identified with unrestricted native volume. Printed-flux and profile-limit
 consumers are separate; this file proves their exact source-reader bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

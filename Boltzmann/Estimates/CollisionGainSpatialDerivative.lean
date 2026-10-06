@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
+public import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!
 # Genuine spatial differentiation of the physical gain
@@ -24,6 +26,8 @@ envelope justifies differentiation under the FULL unnormalized sphere
 times partner-velocity measure. No term is inferred from an aggregate
 signed derivative, and no time iteration or full (A.5) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

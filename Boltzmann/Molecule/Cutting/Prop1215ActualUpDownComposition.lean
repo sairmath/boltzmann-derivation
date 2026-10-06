@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
-import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
 
 /-!
 # The physical free-UP / fixed-DOWN branch of Option 1
@@ -11,6 +13,8 @@ physical free-first order. The complete original tally retains both literal
 decoded lists, has no 33B or 44, and pays Four only to the selected source
 components and original full components inside the complementary branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

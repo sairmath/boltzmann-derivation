@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderWordParentOrder
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderWordParentOrder
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
 
 /-!
 # Chronological literal word positions are the actual incoming events
@@ -10,6 +12,8 @@ order and the original ordered particle witnesses with their oriented normal.
 No equality or physical map is inferred from matching cardinalities. Events
 at zero are retained; a collision at the observation time is excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

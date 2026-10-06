@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonWindow
-import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindow
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
 
 /-!
 # Every original pair in the window has one original native index
@@ -9,6 +11,8 @@ coverage are combined without constructing any correspondence from counts.
 The index is the original `(group, atom)`, and both possible orientations
 of the original distinct label pair remain in the conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

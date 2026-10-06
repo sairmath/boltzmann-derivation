@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # The native fixed-top C angular law in the original signed variables
@@ -19,6 +21,8 @@ The complete raw test is unchanged; in particular a signed clock window
 inside that test is not replaced or discarded. No source equality,
 conditional mass-one law or generic reversal framework is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionClosure
 
 /-!
 # Good marked components and their remote attachment segments
@@ -25,6 +27,8 @@ page 158: at least the good-component count minus two. It asserts neither
 an execution-dependent first contact nor a bound of two first contacts
 per pair cut. Those require separate accounting on the actual trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualNormalPositionTubeBound
-import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Estimates.ActualNormalPositionTubeBound
+public import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # Actual C serial-position-pair support at its original fixed anchor
@@ -27,6 +29,8 @@ transfer, assumed source law or L1 premise is introduced. This is only
 the canonical first-fixed-bottom C serial-pair consumer, not O serial
 gain, unrestricted Delta or a complete Proposition 9.2 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

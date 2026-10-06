@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
 
 /-!
 # All-four-alternative C support and the SAME sharp input norm
@@ -22,6 +24,8 @@ singular trace is assumed. This is the continuous compact sharp-input
 subclass, not an O theorem, arbitrary physical Q, unrestricted Delta,
 profile identity or complete Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

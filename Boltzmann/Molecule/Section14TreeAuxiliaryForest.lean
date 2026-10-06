@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TreeClusterRanks
-import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Section14TreeClusterRanks
+public import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Definition 14.1: the original auxiliary graph of a tree is a forest
@@ -12,6 +14,8 @@ Its rank is #O - #clusters + 1; nonnegativity of the C-only line graph rank
 and the derived particle count force this to be zero. The existing exact
 single-layer bridge then supplies Definition 3.20's auxiliary forest clause.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

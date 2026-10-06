@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyFreePiecePath
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyFreePiecePath
 
 /-!
 # Original lower-layer components inside the actual native layer cut
@@ -15,6 +17,8 @@ applies to this actual component piece.
 This does not reset end statuses after Definition 12.14 Option 1(ii),
 construct a preprocessing trace, or prove any cutting-count inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

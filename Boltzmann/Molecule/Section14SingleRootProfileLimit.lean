@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14RootCenteredJoint
-import Boltzmann.Molecule.ActualRootMaskedCompactLimit
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import Boltzmann.Molecule.Section14RootCenteredJoint
+public import Boltzmann.Molecule.ActualRootMaskedCompactLimit
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The original mixed-tree common-profile limit at EVERY single root
@@ -14,6 +16,8 @@ mask, both C/O kinds, the complete original Q and signed clocks remain.
 This supplies the fixed-root original limit needed before (14.28)/P6.1;
 it does not identify a composition of native terminal contact kernels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeLiveSees
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeLiveSees
 
 /-!
 # Original pair shape from the actual Stage 3 pair branch
@@ -9,6 +11,8 @@ original remainder. Original global NoTwo then controls the hypothetical
 single deletion used in the definition of `{33A}`. That deletion is proved
 entirely in the original incidence; no intermediate native MONO is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.MildSolution
+module
+
+public import Boltzmann.Kinetic.MildSolution
 
 /-!
 # Legacy extended-time characteristic solution predicate
@@ -41,6 +43,8 @@ As with the mild predicate, the collision operator is real valued and consumes a
 finiteness certificate, so finiteness is a visible field and the differential
 identity is stated on real values.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ExactDefinition320SizeBound
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.ClusterBondGraphComparison
+module
+
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.ClusterBondGraphComparison
 
 /-!
 # Track B, gate B2.1: parameter-only bounds on every raw carrier count
@@ -23,6 +25,8 @@ is coarser than the paper's `Lambda + Gamma` per cluster but has the same
 polynomial character.  No finiteness, enumeration or Proposition 7.2 claim
 is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

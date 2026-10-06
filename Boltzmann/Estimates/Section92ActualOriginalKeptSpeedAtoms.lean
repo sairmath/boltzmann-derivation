@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
 
 /-!
 # The original speed atom of an actual unselected three head
@@ -10,6 +12,8 @@ three component. The genuine retained-atom embedding preserves this
 exclusion on the original source. This supplies the index of the head's own
 factor in the remaining original speed product used by the same lift.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

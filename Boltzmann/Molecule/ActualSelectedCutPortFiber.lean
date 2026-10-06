@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutSelection
-import Boltzmann.Molecule.Definition812SelectedDownArity
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutSelection
+public import Boltzmann.Molecule.Definition812SelectedDownArity
 
 /-!
 # Actual selected opposite-port fibers of the general cut
@@ -18,6 +20,8 @@ therefore be compared through that branch, not assumed to remain affected.
 The deletion index/gap transport and original untouched adjacency theorem
 are separate consumers; no source, owner or measure identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

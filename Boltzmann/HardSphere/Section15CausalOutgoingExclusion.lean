@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Generic actual outgoing exclusion with every other radius contact removed
@@ -23,6 +25,8 @@ AE theorem. Its measure-theoretic discharge is separate. The existing
 physical configuration update and all particle/normal quantifiers are
 unchanged; no realization, global flow or physical error is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

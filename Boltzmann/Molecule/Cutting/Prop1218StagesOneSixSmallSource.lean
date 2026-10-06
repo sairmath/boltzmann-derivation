@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneThreePhysicalSource
-import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneThreePhysicalSource
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
 
 /-!
 # One original source execution through the Stage 2 small branch
@@ -10,6 +12,8 @@ actual remainder has the Stage 4 inputs. Execute one terminal branch on
 that actual remainder, replay to the original D, and append to the same
 prefix. The total scalar hierarchy explicitly includes all earlier costs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

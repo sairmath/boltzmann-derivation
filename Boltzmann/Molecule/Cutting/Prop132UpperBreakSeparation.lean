@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
 
 /-!
 # Simultaneously broken labels are not adjacent in the original auxiliary graph
@@ -9,6 +11,8 @@ atom, so the step breaks at most one of any original lower atom's
 crossing labels. In particular, the two endpoints of an original M2
 edge cannot have equal breaking times at an upper step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

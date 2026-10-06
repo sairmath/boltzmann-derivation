@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutAnchors
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutAnchors
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Actual free-output dependence of the constructed original-bond anchors
@@ -23,6 +25,8 @@ The singleton-lowest-C anchor remains the actual incoming bond/top-free
 output. No equality with the printed external bottom edge, singular-measure
 identity, or full associated-operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

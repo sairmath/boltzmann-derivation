@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerAtomPortCarriers
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.LayerAtomPortCarriers
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Literal edge carriers for temporal layer recovery
@@ -14,6 +16,8 @@ fiber of each induced empty line is proved to be a singleton, and no
 retained layer port can land there. No path well-formedness, standalone
 cut molecule, or reverse equation-(5.88) coverage is claimed here.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;

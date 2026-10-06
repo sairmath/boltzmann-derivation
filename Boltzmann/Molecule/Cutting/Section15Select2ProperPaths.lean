@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15Select2Connected
-import Boltzmann.Molecule.Cutting.ToyProper
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2Connected
+public import Boltzmann.Molecule.Cutting.ToyProper
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Actual short paths excluded by SELECT2 termination
@@ -13,6 +15,8 @@ is explicitly excluded. The SELECT2 stopping condition then excludes every
 short nonempty excursion with endpoints in the selected support, whether
 those endpoints belong to the same current set or to different sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Main.Section14TErrorZeroClassRateHolds
-import Boltzmann.Main.Section14CoveredLayerInputSplit
-import Boltzmann.Estimates.Section14ChoiceTwoGainPackageInstance
-import Boltzmann.Estimates.Section14TErrorZeroClassRateClock
-import Boltzmann.Molecule.Section14TErrorZeroSingleRunPackage
+module
+
+public import Boltzmann.Main.Section14TErrorZeroClassRateHolds
+public import Boltzmann.Main.Section14CoveredLayerInputSplit
+public import Boltzmann.Estimates.Section14ChoiceTwoGainPackageInstance
+public import Boltzmann.Estimates.Section14TErrorZeroClassRateClock
+public import Boltzmann.Molecule.Section14TErrorZeroSingleRunPackage
 
 /-!
 # The `rho = 1` core from the generic gain core (node B6b)
@@ -33,6 +35,8 @@ leads to at least one good molecule") and the per-sub-case bound (14.28).
 The core `Section14GainCoreStatement` itself is node B5's open obligation; it is
 a hypothesis here, not an axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

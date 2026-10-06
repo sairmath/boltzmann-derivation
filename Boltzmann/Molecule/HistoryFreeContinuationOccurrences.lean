@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Exact collision occurrences of a freely completed history
@@ -17,6 +19,8 @@ At terminal zero both carriers are empty. No positive diameter, dimension,
 terminal time, finite-event hypothesis, maximal-piece equivalence, reduction
 oracle, prescribed gate, or layer convention is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

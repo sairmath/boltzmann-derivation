@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
-import Boltzmann.Molecule.NativeTwoPartnerVelocityShear
+module
+
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
+public import Boltzmann.Molecule.NativeTwoPartnerVelocityShear
 
 /-!
 # Native velocity transport of the complete fixed-frame paired test
@@ -21,6 +23,8 @@ reflection poles and infinite test values are retained as totalized by
 the existing definitions. Hemisphere partitioning remains a separate
 step. This is not a physical fixed-boundary source or fiber identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

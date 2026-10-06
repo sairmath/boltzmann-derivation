@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualPrefixClockMarginal
-import Boltzmann.Molecule.ActualPrefixPolarCoordinate
-import Boltzmann.Molecule.ActualPrefixPolarAppend
-import Boltzmann.Molecule.PrefixAngularPacking
+module
+
+public import Boltzmann.Molecule.ActualPrefixClockMarginal
+public import Boltzmann.Molecule.ActualPrefixPolarCoordinate
+public import Boltzmann.Molecule.ActualPrefixPolarAppend
+public import Boltzmann.Molecule.PrefixAngularPacking
 
 /-!
 # The actual finite native polar-prefix integral successor
@@ -17,6 +19,8 @@ The nativeIncoming argument is the local output of the SAME once-chosen
 C2054/C2073 family, not a new source law. There is no L1, finite-mass,
 factorization, contact or limit premise. ROOT alone compiles this draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

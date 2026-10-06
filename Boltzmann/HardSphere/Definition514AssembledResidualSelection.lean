@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AllocatedRetainedResidual
-import Boltzmann.HardSphere.Definition514AssembledSingleRootTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AllocatedRetainedResidual
+public import Boltzmann.HardSphere.Definition514AssembledSingleRootTransport
 
 /-!
 # Exact retained-component selection in the actual finite assembly
@@ -21,6 +23,8 @@ introduced.  Empty retained slots and arbitrary component orders are kept.
 This identifies the selector only; it does not yet construct the five
 carrier equivalences of a standalone restriction realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

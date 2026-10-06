@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialGainForest
-import Boltzmann.Combinatorics.FiniteMultigraphSpanningForest
+module
+
+public import Boltzmann.HardSphere.Equation571InitialGainForest
+public import Boltzmann.Combinatorics.FiniteMultigraphSpanningForest
 
 /-!
 # Completing the exact tail-hit graph without source multiplicity
@@ -12,6 +14,8 @@ vertices cannot be close. Thus the complete target forest sum has coefficient
 one before the tail integral is taken. No sum over different hit sets or
 unproved individual-cumulant representation is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

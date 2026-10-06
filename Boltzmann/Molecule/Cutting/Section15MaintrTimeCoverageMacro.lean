@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
 
 /-!
 # Original-atom time coverage by the unchanged actual MAINTR core macro
@@ -12,6 +14,8 @@ triple. UP and DN append the literal emitted list to an arbitrary
 already established earlier cover. No emitted coverage, physical
 goodness, native gain, or reversed physical trajectory is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,14 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
 
 /-!
 Pure typed readback of the original afterActualNode choice and actualPrefix
 successor. Whole CPSAt equality retains all choices, angles and lift inputs
 for the same-current numerical fold. No numerical estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

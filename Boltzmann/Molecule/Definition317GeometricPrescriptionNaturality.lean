@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.GoverningGateNaturality
-import Boltzmann.Molecule.PrescribedReductionIsoTransport
-import Boltzmann.HardSphere.AdmissibleHistoryReindex
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.GoverningGateNaturality
+public import Boltzmann.Molecule.PrescribedReductionIsoTransport
+public import Boltzmann.HardSphere.AdmissibleHistoryReindex
 
 /-!
 # Molecule isomorphisms preserve the geometric prescription
@@ -12,6 +14,8 @@ clipped layer assignment are retained. All ambient particle lines, including
 empty lines, are transported by the given isomorphism. No comparison with
 the older enabled-atom replay is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

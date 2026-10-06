@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutNoTwo
 
 /-!
 # No-two-segment preservation through the actual TRANS executor
@@ -9,6 +11,8 @@ The explicit source no-two-ov-segments input is propagated through each
 actual free and fixed output, using the existing original-edge injections.
 No condition is imposed on the already produced output collection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

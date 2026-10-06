@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseCleanup
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseCleanup
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNextAnchor
 
 /-!
 # Successive upper phases exhaust the original selected region
@@ -11,6 +13,8 @@ degree is three. Choose a lowest such mark in the surviving child-closed
 region and run its actual fixed-focus phase and cleanup. Strict descent
 constructs the complete continuation on this same original region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14RootClassGaussianBound
+module
+
+public import Boltzmann.Estimates.Section14RootClassGaussianBound
 
 /-! # Proposition 14.4: integrability of the actual root Gaussian majorant -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

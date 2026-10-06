@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.LineTraversalEndFibers
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.LineTraversalEndFibers
 
 /-!
 # Exact original edge-time cells on every particle line
@@ -25,6 +27,8 @@ nonemptiness or horizon-intersection claim is made here. In particular,
 the theorem does not itself construct a topological reduction, prescribed
 dynamics, a physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

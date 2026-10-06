@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FixedEndMarkEndpoints
-import Boltzmann.Molecule.Core
+module
+
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
+public import Boltzmann.Molecule.Core
 
 /-!
 # The actual molecule after fixing selected free ends
@@ -17,6 +19,8 @@ pairs are retained. This is not an end-status-preserving incidence
 isomorphism, a measure disintegration, or an associated-operator identity.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

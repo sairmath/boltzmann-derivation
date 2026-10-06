@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksSteps
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksSteps
 
 /-!
 # The extended refined co-spine of a legal run output, with readback
@@ -28,6 +30,8 @@ The target's `NoTwoOvSegments` (Proposition 10.4(2)) is a hypothesis of the
 construction: it is used only at `{33B}` blocks, to exclude two parallel bonds
 in the leaf. No analytic identity or estimate is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

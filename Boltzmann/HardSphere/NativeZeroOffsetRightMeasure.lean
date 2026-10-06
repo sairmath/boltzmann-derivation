@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.ActualOutputNormal
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
-import Mathlib.Topology.Order.Compact
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import Mathlib.Topology.Order.Compact
 
 /-!
 # The actual right-hand native zero-offset incidence measure
@@ -27,6 +29,8 @@ is assumed. This file does not assert equator reciprocity or a prescribed-
 height conditional law. The intrinsic sphere keeps its native measure,
 including the unnormalized two-point sphere in dimension two.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

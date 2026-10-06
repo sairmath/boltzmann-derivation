@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlockConstruction
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlockConstruction
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
 
 /-!
 # Construct the selectively repaired actual MAINTRUP core tree
@@ -13,6 +15,8 @@ Real earlier-time coverage and marked-base exclusion are threaded through
 the recursion. The constructed blocks have distinct occurrence positions;
 no final tree, good count or source completion conclusion is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

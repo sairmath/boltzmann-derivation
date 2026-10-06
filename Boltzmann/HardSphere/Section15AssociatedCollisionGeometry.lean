@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15AssociatedLocalSource
-import Boltzmann.HardSphere.Section15MolecularCollisionBound
-import Boltzmann.HardSphere.Section15LocalSubsystemEvents
+module
+
+public import Boltzmann.Molecule.Section15AssociatedLocalSource
+public import Boltzmann.HardSphere.Section15MolecularCollisionBound
+public import Boltzmann.HardSphere.Section15LocalSubsystemEvents
 
 /-!
 # The actual associated-source collision geometry in Section 15
@@ -23,6 +25,8 @@ Proposition 15.2. In particular, the reduction is not asserted to satisfy
 E dynamics, exclude ignored contacts, or supply a fixed-table billiard
 fragment. No governing-property equality or numerical bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

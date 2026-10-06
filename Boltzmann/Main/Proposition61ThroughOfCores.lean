@@ -1,6 +1,8 @@
-import Boltzmann.Main.Proposition61ReductionToClassRates
-import Boltzmann.Main.Section14ExactTClassRateCore
-import Boltzmann.Main.Section14TErrorPositiveClassRateHolds
+module
+
+public import Boltzmann.Main.Proposition61ReductionToClassRates
+public import Boltzmann.Main.Section14ExactTClassRateCore
+public import Boltzmann.Main.Section14TErrorPositiveClassRateHolds
 
 /-!
 # The covered Proposition 6.1 from the Section 14.3 cores
@@ -30,6 +32,8 @@ analytic statements of Section 14.3:
 
 None of the three statements and no Proposition 6.3 producer is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

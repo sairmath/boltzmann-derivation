@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualComponentCoordinates
-import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
-import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCoordinates
+public import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
+public import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
 
 /-!
 # Actual complete-component restriction of the fixed profile density
@@ -18,6 +20,8 @@ isolated empty edges remain in the component index and in the phase chart;
 their empty atom product is 1.  Only ordinary finite profile densities are
 treated here, not native singular measures or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

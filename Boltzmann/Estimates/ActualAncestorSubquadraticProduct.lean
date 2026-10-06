@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOutgoingDescendantProduct
-import Boltzmann.Estimates.ActualReverseBranchEnergy
+module
+
+public import Boltzmann.Estimates.ActualOutgoingDescendantProduct
+public import Boltzmann.Estimates.ActualReverseBranchEnergy
 
 /-!
 # Original ancestor subquadratic product with energy alone
@@ -17,6 +19,8 @@ unchanged. This is a one-child estimate, not an assumed forest partition
 or the completed recollision/multilayer Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnLowerRun
-import Boltzmann.Molecule.Cutting.ToyUpCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnLowerRun
+public import Boltzmann.Molecule.Cutting.ToyUpCount
 
 /-!
 # Model III: the transition from lower cutting to the final UP run
@@ -8,6 +10,8 @@ The upper phase uses the existing UP invariant on the original ambient
 carrier. Its initial no-top-fixed-end assertion is derived from the actual
 lower run; it is not an additional hypothesis on the resulting molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

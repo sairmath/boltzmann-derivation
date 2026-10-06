@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStageGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStageGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
 
 /-!
 # Literal B-port correspondence for the actual historical and direct cuts
@@ -18,6 +20,8 @@ layers and inherited internal links, then canonical atomic dataiso/source
 readers, still require their own proofs. No whole historical/direct iso or
 source identification is asserted by port decoding alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

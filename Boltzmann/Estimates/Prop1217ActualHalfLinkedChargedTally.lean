@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualNearChargedTally
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Estimates.Prop1217ActualForestUpBottomOwnerReplay
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNearChargedTally
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Estimates.Prop1217ActualForestUpBottomOwnerReplay
 
 /-!
 # One actual half prefix and forest tail charges both near and original links
@@ -10,6 +12,8 @@ shapes. Physical data come after the choice. Near and LINK witnesses use
 the true inherited native links and the same recorded tally history;
 a raw 33A alternative is retained without Reduction1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Canonical paper rate for the common allocation threshold
@@ -37,6 +39,8 @@ actual paper bound is proved.  The natural particle-number conclusion still
 permits `s = 0`, while a paper-facing consumer must separately supply
 `1 <= s`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

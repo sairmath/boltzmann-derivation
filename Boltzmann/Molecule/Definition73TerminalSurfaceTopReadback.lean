@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Every terminal surface parameter retains its whole original top
@@ -23,6 +25,8 @@ The literal original fixed-top reader is consequently the fixed block of
 the SAME full surface top. No fixed-end membership is inferred, no bottom
 parameter is prescribed, and no complete cut/star identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

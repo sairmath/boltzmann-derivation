@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
-import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
-import Boltzmann.Molecule.ODeletionSameAtomTargetIso
-import Boltzmann.Molecule.Section14RootedPortRigidity
-import Boltzmann.Molecule.Section14TErrorGeometry
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+public import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
+public import Boltzmann.Molecule.ODeletionSameAtomTargetIso
+public import Boltzmann.Molecule.Section14RootedPortRigidity
+public import Boltzmann.Molecule.Section14TErrorGeometry
 
 /-!
 # The original root-class and ordered-pair preimage of one O error class
@@ -24,6 +26,8 @@ This is the finite root-pair counting predecessor. It supplies no BODY,
 ordered-contact or AL-prime coverage, no whole-Q integral comparison, no
 orbit cancellation and no completed residual or logarithmic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

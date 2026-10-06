@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
 
 /-!
 # Original incoming mixed scaled high-speed gain
@@ -39,6 +41,8 @@ No contact, alignment, source law, profile/event measurability, AE or
 L1 premise is added. No original domain is globally reversed, and no
 every-physical-fiber, unrestricted Delta or complete P9.3 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

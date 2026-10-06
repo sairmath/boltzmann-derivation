@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
-import Boltzmann.Molecule.Equation593InitialInputShear
+module
+
+public import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
+public import Boltzmann.Molecule.Equation593InitialInputShear
 
 /-!
 # The actual unsigned Q input in (5.91), including the initial T1 shear
@@ -11,6 +13,8 @@ factor is the original one, with its SAME explicit boundary convention.
 No arbitrary weight, flow composition, all-point Alexander premise or
 unrestricted Penrose naturality is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

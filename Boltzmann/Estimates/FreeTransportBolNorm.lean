@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FreeTransportGaussianShell
-import Boltzmann.Estimates.BolLocalizationShift
-import Boltzmann.Estimates.BolLocalizationDyadicSum
+module
+
+public import Boltzmann.Estimates.FreeTransportGaussianShell
+public import Boltzmann.Estimates.BolLocalizationShift
+public import Boltzmann.Estimates.BolLocalizationDyadicSum
 
 /-!
 # Genuine pointwise free-transport localization in a decreasing weight
@@ -16,6 +18,8 @@ tail and the genuine lattice multiplicity yield a pointwise local bound
 and an ordinary Bol-norm bound. They allow infinite initial values/norms
 and require neither a Maxwellian essential bound nor collision estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

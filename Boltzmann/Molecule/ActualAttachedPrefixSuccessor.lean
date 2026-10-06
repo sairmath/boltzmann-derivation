@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFinitePrefixIntegral
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixIntegral
 
 /-!
 # The exact actual attached-prefix successor
@@ -12,6 +14,8 @@ The two finite source-coordinate images grow by the corresponding actual
 next spectator and original atom. This is a finite execution identity, not
 an integral/source equality or a claim about a contact-profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

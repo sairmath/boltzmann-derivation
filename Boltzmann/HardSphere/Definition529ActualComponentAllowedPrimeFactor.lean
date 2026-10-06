@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Actual owner-local factors of the original allowed-prime indices
@@ -22,6 +24,8 @@ not construct an independently selected local AL-prime boundary, identify
 the certified overlap-order factor, prescribe a local flow, or prove a full
 operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

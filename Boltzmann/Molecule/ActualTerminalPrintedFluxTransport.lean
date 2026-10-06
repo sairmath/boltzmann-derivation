@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Printed-flux transport for the actual complete-tree complement
@@ -14,6 +16,8 @@ for the SAME test, not an added or asserted universal integrability fact.
 This supplies the actual joint-profile consumer. It does not assert a
 separately fixed classical conditional kernel or complete P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

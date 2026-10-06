@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Actual prescribed reductions under molecule and trajectory isomorphisms
@@ -15,6 +17,8 @@ all-time trajectory conjugacy.  The zero-layer alternative is transported too.
 This does not construct a history-local reduction, remove the outgoing-germ
 dependence at the terminal, identify selected oracles, or prove flow conjugacy.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

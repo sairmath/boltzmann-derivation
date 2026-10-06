@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalCoverage
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # Observable Case-2 frontier of the canonical equation-(5.26) split
@@ -16,6 +18,8 @@ component whose external root labels all occur strictly after that label is a
 singleton cluster.  The predicate mentions only the labeled output molecule,
 its exact components, and physical labels.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

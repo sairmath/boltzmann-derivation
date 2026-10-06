@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Restrict the Definition-3.20 bottom forest to the remainder links
@@ -42,6 +44,8 @@ It proves no allowed-far/sign/tensor/cumulant identity, output or retained-set
 sum, full (5.79), printed (5.81), full printed (5.82), Proposition 5.18,
 zero-time estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

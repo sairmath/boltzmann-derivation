@@ -1,17 +1,19 @@
-import Boltzmann.Estimates.Prop97ActualSomeNonweakProfileOwnerChoice13
-import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
-import Boltzmann.Estimates.Prop97ActualLeafReplacementGainReadback
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualSomeNonweakProfileOwnerChoice13
+public import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
+public import Boltzmann.Estimates.Prop97ActualLeafReplacementGainReadback
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 
 /-!
 # The same SOME owner Run, completed and read in the actual Word
@@ -23,6 +25,8 @@ A same-leaf replacement reader transports that actual tally to the final
 Word, retaining the original source, physical restriction and initial gain.
 The empty-support alternative and all root/deletion/recollision debts remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

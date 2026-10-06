@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredPortPhases
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyTimeCut
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredPortPhases
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyTimeCut
 
 /-!
 # Complete original atom-incident phase readback at every early strict cut
@@ -10,6 +12,8 @@ candidate, and its candidate piece has the SAME original local-clock phase.
 Both incident boundary edges are included. Empty lines, which have no atomic
 port, remain outside this atom-incident statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

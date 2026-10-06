@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.FourCount
+module
+
+public import Boltzmann.Molecule.Cutting.FourCount
 
 /-!
 # Definition 11.10 and Proposition 11.12(1)--(2): the toy UP algorithm
@@ -19,6 +21,8 @@ The input `NoTwoOvSegments` remains an explicit hypothesis.  Nothing here
 establishes Proposition 10.4.  The cycle / two-degree-three criterion of
 Proposition 11.12(3) is not part of the claims in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

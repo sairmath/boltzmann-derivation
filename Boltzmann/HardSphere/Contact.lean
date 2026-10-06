@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # Contact and pre-collisional geometry
@@ -8,6 +10,8 @@ and packages equation (1.2) as a jump of two phase points.  The collision
 normal is oriented from the second particle to the first, exactly as in the
 paper.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

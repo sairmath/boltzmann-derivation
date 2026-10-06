@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionAdmissibility
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # The global terminal collision is not a closed-history observable
@@ -23,6 +25,8 @@ interfaces. It is not a contradiction in the paper, a nonexistence theorem
 for prescribed dynamics, or an obstruction to a corrected strict-prefix,
 prospective-event or additional-germ formulation. The time may be zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

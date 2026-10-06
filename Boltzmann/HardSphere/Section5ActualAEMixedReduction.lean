@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterOverlaps
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEClusterOverlaps
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
 
 /-!
 # Actual selected AE cluster products reduce to the original mixed molecule
@@ -20,6 +22,8 @@ the new O-incidence construction are consumed. The common mixed reduction now ac
 The original stronger-event statements remain consumers below. The complete
 mixed support is supplied here; its output-operator consumer is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

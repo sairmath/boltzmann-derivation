@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoFixedMarks
-import Boltzmann.Estimates.Prop1215OptionTwoForestDown
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedMarks
+public import Boltzmann.Estimates.Prop1215OptionTwoForestDown
 
 /-!
 # The actual Option 2 fixed forest is cut into Three singletons
@@ -9,6 +11,8 @@ identity and the native forest identity then force both Two and pair
 counters to vanish when Four is zero. Apply this to the same actual fixed
 DOWN already constructed from the unique incoming original boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

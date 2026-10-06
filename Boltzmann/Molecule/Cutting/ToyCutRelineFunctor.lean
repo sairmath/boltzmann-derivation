@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutReline
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutReline
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # Refinement preserves actual relining maps
@@ -11,6 +13,8 @@ map. Current-state fixed forms and newly freed forms both commute with
 these maps. No equivalence of particle lines, cardinality-based choice,
 target path certificate, or complete operation history is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

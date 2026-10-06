@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementResidualTransport
-import Boltzmann.Molecule.JointEventResidualTransport
+module
+
+public import Boltzmann.Molecule.ActualComplementResidualTransport
+public import Boltzmann.Molecule.JointEventResidualTransport
 
 /-!
 # Actual complementary residual transport with all bottom phases retained
@@ -20,6 +22,8 @@ This is an exact native-volume transport, not a physical Delta or contact
 identification and not an off-contact replacement by printed epsilon flux.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

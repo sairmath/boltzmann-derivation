@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterObservation
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterObservation
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # Retain the actual mixed parameter graph before removing selected densities
@@ -14,6 +16,8 @@ This is the actual graph input for the existing Y application in (9.72)--
 (9.74). Terminal factory-slot identification and that application remain
 separate. Only the existing co-singleton mixed Selection is covered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

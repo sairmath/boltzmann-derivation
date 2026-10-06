@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Definition 7.3: exact dilation of the radial contact measure
@@ -22,6 +24,8 @@ by its absolute value or by a newly introduced truncated radius.
 No ambient-volume disintegration, fixed-radius coarea identity, incoming
 branch restriction, endpoint removal or complete Proposition 7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

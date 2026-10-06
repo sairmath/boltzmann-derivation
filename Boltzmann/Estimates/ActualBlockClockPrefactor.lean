@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualForestCommonClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualForestCommonClockPrefactor
 
 /-!
 # The same forest clock prefactor with local block counts
@@ -21,6 +23,8 @@ In particular, the per-block count premise is not derived here from
 Definition3.20(1a), and no full Proposition9.8 conclusion is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # The C-molecule assertion in Remark 3.9
@@ -31,6 +33,8 @@ equivalence relation, and existence-and-uniqueness up to isomorphism is
 equivalent to the quotient of candidates being nonempty and subsingleton.
 No existence or rigidity conclusion is assumed as data or silently derived.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

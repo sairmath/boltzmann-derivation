@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNormalizedProfile
-import Boltzmann.Molecule.NonfullJointRadonCharacterization
+module
+
+public import Boltzmann.Molecule.ActualTerminalNormalizedProfile
+public import Boltzmann.Molecule.NonfullJointRadonCharacterization
 
 /-!
 # Positive joint realization of the actual complete terminal product
@@ -16,6 +18,8 @@ No rough-indicator profile limit or every-fixed classical kernel is used.
 The literal-input consumer uses the measure identity; canonical terminal
 kernel alignment and legal deletion/splitting remain separate steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

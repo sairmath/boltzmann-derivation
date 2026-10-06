@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
-import Boltzmann.HardSphere.Section4ActualGrandCanonical
+module
+
+public import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
+public import Boltzmann.HardSphere.Section4ActualGrandCanonical
 
 /-!
 # Original actual factorial marginals and correlations are AE symmetric
@@ -10,6 +12,8 @@ marginal symmetry, and countably many such identities give symmetry of
 the unchanged original correlation. No pointwise selected-flow symmetry
 or replacement correlation is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

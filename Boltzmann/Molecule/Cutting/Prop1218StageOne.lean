@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 
 /-!
 # Section 13.5: construction of Stage 1
@@ -19,6 +21,8 @@ The final small-branch corollary consumes the source selection's smallness
 and the displayed constant inequality. Later stages remain separate;
 none of the theorems here discharges the original universal `hobl`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

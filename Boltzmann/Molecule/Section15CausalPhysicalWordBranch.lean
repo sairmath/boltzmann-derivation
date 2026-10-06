@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalWordGate
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.Section15CausalWordGate
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
 
 /-!
 # Causal finite-word branches on the original physical configuration space
@@ -17,6 +19,8 @@ the branches cover a selected flow or form a disjoint partition. Actual
 source coverage, endpoint rigidity and the physical (3.20) error majorant
 remain independent obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

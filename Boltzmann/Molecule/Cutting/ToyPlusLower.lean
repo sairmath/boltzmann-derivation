@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainLower
-import Boltzmann.Molecule.Cutting.ToyMainMono
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainLower
+public import Boltzmann.Molecule.Cutting.ToyMainMono
 
 /-!
 # Lower-state preservation for model I plus
@@ -9,6 +11,8 @@ All shared transitions reuse the model-I preservation proof. The additional
 degree-two upper cut has no surviving lower neighbor, as proved from its
 actual degree and upper top-port condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

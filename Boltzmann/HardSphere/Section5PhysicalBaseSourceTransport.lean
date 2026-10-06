@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CreationChainBaseTransport
-import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
-import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5CreationChainBaseTransport
+public import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
+public import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
 # Actual source transport to an isomorphic physical base
@@ -10,6 +12,8 @@ sources. This transports every selected forest, including the truncated
 regime. The existing base transport of actual surgeries and the original
 edge-pair trace constructor then produce the transported source itself.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

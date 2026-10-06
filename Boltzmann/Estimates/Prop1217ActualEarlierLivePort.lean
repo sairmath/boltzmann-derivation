@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
 
 /-!
 # Prior witnesses have actual earlier live ports
@@ -9,6 +11,8 @@ component.  For a specified prior free end or bond, the exact recorded
 port is live in that same component.  Both conclusions use the existing
 tally history rather than a separate chronological premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

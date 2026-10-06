@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TerminalPortLift
-import Boltzmann.Molecule.Section14TerminalPortPhase
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Section14TerminalPortLift
+public import Boltzmann.Molecule.Section14TerminalPortPhase
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Original near-position witnesses on the actual terminal support
@@ -13,6 +15,8 @@ earlier witness's actual terminal ownership are retained. These are the
 port hypotheses of Section14C/OThreePortPositionGain, with the paper's
 exact position threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

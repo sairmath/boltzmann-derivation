@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Proposition 4.5(4) from a piecewise Liouville decomposition of the flow
@@ -21,6 +23,8 @@ integrable functions, and its integral is the integral of the input.  The
 decomposition itself is the Liouville content of Appendix A and is not
 constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

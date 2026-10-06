@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 
 /-!
 # Exact pair counts in the original DOWN replay
@@ -7,6 +9,8 @@ Record every nonempty original DOWN step at its actual remaining state.
 Only empty bookkeeping transitions are omitted. The elementary replay
 keeps both counters of the same counted execution: Four and 33A.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

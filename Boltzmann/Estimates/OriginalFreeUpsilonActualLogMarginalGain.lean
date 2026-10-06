@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalFreeUpsilonLogBoundarySourceGain
-import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+module
+
+public import Boltzmann.Estimates.OriginalFreeUpsilonLogBoundarySourceGain
+public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 
 /-!
 # The actual original logarithmic marginal at every printed exponent
@@ -24,6 +26,8 @@ no existing theorem requires a visibility change.
 This is actual measure domination and a native-volume-AE RN bound, not a
 prescribed physical-fiber law, profile limit or full P9.3/Section6 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

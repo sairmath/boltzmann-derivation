@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # The same Section-4 partition view genuinely reduces the original E path AE
@@ -22,6 +24,8 @@ Section4ActualAEProposition47 is an AE representative of Definition 4.6's
 domain, not a substitute defined by E/T agreement. No all-times or
 arbitrary-trajectory AE endpoint exclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

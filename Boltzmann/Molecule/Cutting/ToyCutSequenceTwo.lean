@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutIncidence
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutIncidence
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
 
 /-!
 # Two successive actual C-cuts
@@ -16,6 +18,8 @@ These statements concern two cuts on the whole previous output. They do
 not identify the free/fixed allocation of zero-port empty edges with an
 operation performed only on the residual component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

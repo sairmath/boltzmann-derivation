@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringMeasure
 
 /-!
 # The incoming raw scattering carrier and its closed ambient complement
@@ -10,6 +12,8 @@ Its complement there therefore has a closed image in ambient phase space.
 This is not a claim that the discontinuous incoming section is continuous.
 Nullity and physical invariance are separate subsequent obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

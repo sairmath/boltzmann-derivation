@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopRelativeVelocityLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopRelativeVelocityLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual TOP relative-velocity gain uses the SAME sharp test's own norm
@@ -29,6 +31,8 @@ sharp-input subclass and the literal top-pair weak alternative only,
 not other velocity pairs, an arbitrary measurable trace theorem,
 unrestricted Delta or full Proposition 9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

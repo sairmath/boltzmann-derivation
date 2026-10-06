@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
-import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationClassReadback
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualOrbitBound
 
 /-!
 # The minimal actual corrected truncation source with paid residual orbit
@@ -10,6 +12,8 @@ residual payment.  The whole-class PLUS is the original gain-preserving
 The class term retains the factor `2` from the physical `E − T` estimate,
 so this is a corrected source inequality, not the literal printed (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFixedScales
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePairCount
-import Boltzmann.Molecule.Cutting.ToyPathCandidateNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFixedScales
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePairCount
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateNoTwo
 
 /-!
 # One actual path candidate with fixed scales and successive layer choices
@@ -13,6 +15,8 @@ The paired-bond deficit uses the proved original incidence maps of this
 candidate. No claim about physical support or a general Proposition 10.4
 closure is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.BondCountBridge
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.Section122
+module
+
+public import Boltzmann.Molecule.Cutting.BondCountBridge
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.Section122
 
 /-!
 # A maximal ov-segment lies inside one bond component
@@ -145,6 +147,8 @@ edge-arity clauses `NonemptyEndsHaveOnePort` and `EmptyEndsHaveNoPorts` of
 `ArityWellFormed`, which are Definition 3.1(1b) read as "an end has one atom,
 an empty end has none".
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

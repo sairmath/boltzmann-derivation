@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnMono
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnMono
 
 /-!
 # Model III: degree loss inside a lower tree with an ambient upper carrier
@@ -8,6 +10,8 @@ whole ambient molecule `R`. Keeping these two carriers separate is essential
 because the union of the layers contains cycles. The one-port bound is proved
 at each surviving lower atom before any summation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

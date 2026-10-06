@@ -1,14 +1,16 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop1213InitialGainActualSource
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
-import Boltzmann.Estimates.Prop1217ActualHalfOriginalSourceChargeDensity
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop1213InitialGainActualSource
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpper
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+public import Boltzmann.Estimates.Prop1217ActualHalfOriginalSourceChargeDensity
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
 
 /-!
 # The actual natural small-recollision half source
@@ -24,6 +26,8 @@ are separate consumers. The original regular entry is a projection of
 the same natural source construction; its selected tally also retains
 corrected source charges and conditional density.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

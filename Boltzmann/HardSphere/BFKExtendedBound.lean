@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKRawCollisionBound
+module
+
+public import Boltzmann.HardSphere.BFKRawCollisionBound
 
 /-!
 # The printed Appendix A extended-dynamics bound
@@ -8,6 +10,8 @@ pair-state bound. The zero- and one-particle cases are handled from the
 actual distinct-particle collision carrier, not by multiplying a positive
 upper bound by a zero number of pairs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeFreeBranchLines
-import Boltzmann.Molecule.Section14DescendantTopEnds
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeFreeBranchLines
+public import Boltzmann.Molecule.Section14DescendantTopEnds
 
 /-!
 # Proposition 14.4: the actual child inherits the original free coordinate
@@ -9,6 +11,8 @@ retained atom. Its entering bond becomes its fixed root, while every old
 free coordinate remains complementary. This is a geometric consequence
 of the actual constructors, not an assumed coordinate correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

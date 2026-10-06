@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceEventGap
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceEventGap
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
 
 /-!
 # Actual window points in original global maximal pieces
@@ -10,6 +12,8 @@ that endpoint from outside the window. Closure points strictly before the
 horizon already give an actual carrier point in the window. The argument
 also includes a zero horizon and makes no general interior assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

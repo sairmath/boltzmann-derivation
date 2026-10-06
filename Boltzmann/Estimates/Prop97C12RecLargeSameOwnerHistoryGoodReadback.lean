@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerExceptionalInventory
-import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop97LargeRootShapes
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerExceptionalInventory
+public import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop97LargeRootShapes
 
 /-!
 # Original good positions of the same Case B owner history
@@ -12,6 +14,8 @@ The literal free-output decoder then classifies each parent prefix component
 and reflects corrected-good positions at the identical original indices.
 The optional complement is retained without a classification claim about it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

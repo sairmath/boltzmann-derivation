@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
 
 /-!
 # Section 15 trees: the E-word core as the base of the class without its
@@ -33,6 +35,8 @@ Nonclaims: no word is built, no classification or count is produced, and
 nothing about Proposition 15.1 or 6.3 is asserted.  The physical content of
 the provenance (the same E certificate) is used only through its fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

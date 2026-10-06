@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.SingleLayerRerootingRecovery
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 
 /-!
 # Exact retained-reroot recovery boundary for physical equation (5.26)
@@ -20,6 +22,8 @@ stability predicate below.
 No physical equation-(5.25) source is asserted to satisfy this predicate, and
 no inverse gluing or equation-(5.26) pair-faithfulness theorem is claimed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

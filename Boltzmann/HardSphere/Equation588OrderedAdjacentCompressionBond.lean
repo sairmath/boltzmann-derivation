@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
 
 /-!
 # Equation (5.88): ordered adjacent indices and compression bonds
@@ -21,6 +23,8 @@ does not splice source traversals, and makes no `LinePathWellFormed` claim.  It
 defines no layers, link data, molecule, representative, or equation-(5.88)
 identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

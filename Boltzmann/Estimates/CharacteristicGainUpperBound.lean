@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.FixedVelocityDuhamelIntegrability
+module
+
+public import Boltzmann.Estimates.FixedVelocityDuhamelIntegrability
 
 /-!
 # Original characteristic upper bound from actual gain
@@ -16,6 +18,8 @@ shortcut, ordinary norm bound, or fixed-velocity AE specialization is
 assumed. The target belongs to the literal physical closed interval;
 zero elapsed time and a singleton physical interval are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

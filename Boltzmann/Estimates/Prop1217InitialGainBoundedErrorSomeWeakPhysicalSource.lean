@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1217InitialGainSomeWeakPhysicalSource
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1217InitialGainSomeWeakPhysicalSource
 
 /-!
 # Genuine bounded-error some-lower weak physical branch
@@ -18,6 +20,8 @@ original rho, including H0. No all-33A-good convention or top Clause D is
 asserted. The original decoration is not consumed here; the whole-error
 Lambda-minus-one count and epsilon loss remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

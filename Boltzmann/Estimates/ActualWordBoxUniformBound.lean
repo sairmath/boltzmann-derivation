@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualNormalOBoxTrace
-import Boltzmann.Estimates.ActualTerminalSpatialBox
-import Boltzmann.Estimates.ActualCBoxTrace
-import Boltzmann.Estimates.ActualCappedSectorConsumer
-import Boltzmann.Estimates.ActualSelectedCBoxTrace
-import Boltzmann.Estimates.ActualSelectedOBoxTrace
-import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
-import Boltzmann.Estimates.ActualMixedTwoBoxTrace
+module
+
+public import Boltzmann.Estimates.ActualNormalOBoxTrace
+public import Boltzmann.Estimates.ActualTerminalSpatialBox
+public import Boltzmann.Estimates.ActualCBoxTrace
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
+public import Boltzmann.Estimates.ActualSelectedCBoxTrace
+public import Boltzmann.Estimates.ActualSelectedOBoxTrace
+public import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
+public import Boltzmann.Estimates.ActualMixedTwoBoxTrace
 
 /-!
 # Uniform actual boxed trace bounds for every existing Selection
@@ -17,6 +19,8 @@ leaf and the actual constructor inequalities, not pointwise finiteness.
 Every current box, complete clock/cap test and exact epsilon factor is
 retained. This is not an angularly integrated or sharp (9.77) estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

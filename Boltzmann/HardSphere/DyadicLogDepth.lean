@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.SignedTimeDyadicCover
+module
+
+public import Boltzmann.HardSphere.SignedTimeDyadicCover
 
 /-!
 # Exact logarithmic depth for an inverse dyadic width
@@ -14,6 +16,8 @@ The real cutoff is not rounded. The chosen depth need not be minimal;
 rho=1 is included. This is only a numerical bridge for a finite sum, not
 a source estimate or an asserted asymptotic comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEmpty
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEmpty
 
 /-!
 # Empty molecule carriers for the subset-local equation (5.6)
@@ -16,6 +18,8 @@ existence only.  Uniqueness of every empty representative, and hence an
 exact singleton enumeration of the complete empty-molecule carrier, is a
 separate theorem and is not asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

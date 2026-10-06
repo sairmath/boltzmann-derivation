@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhasePair
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhasePair
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseActual
 
 /-!
 # The forced growth pair has actual {33A} shape
@@ -13,6 +15,8 @@ output conclusions below refer to the unchanged complete-molecule replay.
 Fullness and standard NoTwo remain explicit structural inputs. No physical
 goodness or complete Proposition-15.1 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

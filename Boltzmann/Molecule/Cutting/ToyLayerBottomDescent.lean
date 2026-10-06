@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
 
 /-!
 # Actual root descent from the exact layer clauses
@@ -8,6 +10,8 @@ original particle-line identities and every within-layer connection. Empty
 canonical initial-link support removes exactly the source's initial-link
 alternatives. No connection count is supplied as a hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

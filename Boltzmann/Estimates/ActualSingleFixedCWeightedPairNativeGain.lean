@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
-import Boltzmann.Estimates.ActualFixedTopCWeightedPositionPairNormGain
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
+public import Boltzmann.Estimates.ActualFixedTopCWeightedPositionPairNormGain
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 
 /-!
 # Actual whole-{3} C components: native original position-pair weight
@@ -41,6 +43,8 @@ isolated empty edges, remain. This is not an O-case, external-center
 weight, arbitrary Borel trace, physical Delta/profile identity or full
 Proposition9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

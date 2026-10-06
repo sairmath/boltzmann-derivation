@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Estimates.ParameterizedSpatialDerivative
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Estimates.ParameterizedSpatialDerivative
 
 /-!
 # Exact coordinate-quotient normalization of the actual increment norm
@@ -19,6 +21,8 @@ by the arbitrary extended bound. No cancellation of an infinite value is
 used, and no norm finiteness, measurability, differentiability, cover, or
 quotient bound is inserted as an additional premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

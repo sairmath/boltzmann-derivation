@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularSourceFactorization
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularSourceFactorization
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
 
 /-!
 # Regular source bridge to the coupled equation-(5.38) placement term
@@ -32,6 +34,8 @@ No placement constancy, Penrose-block construction, coordinate-transport
 construction, equation-(5.32) identification, epsilon rescaling, actual-error
 claim, or equation-(5.39) conclusion is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

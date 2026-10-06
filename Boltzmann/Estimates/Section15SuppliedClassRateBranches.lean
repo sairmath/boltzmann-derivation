@@ -1,14 +1,16 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateLeafSum
-import Boltzmann.Estimates.Section15SuppliedClassRateSourceRate
-import Boltzmann.Estimates.Section15SuppliedClassRateCore
-import Boltzmann.Estimates.Section15SuppliedClassRateFacts
-import Boltzmann.Estimates.Section15SuppliedClassRateExports
-import Boltzmann.Estimates.Section15SuppliedClassRateCarrier
-import Boltzmann.Estimates.Section15ExportCapsNoOBorn
-import Boltzmann.Estimates.Section15ExportEq954
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeComposite
-import Boltzmann.Estimates.Section15ClassCoverageSupply
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateLeafSum
+public import Boltzmann.Estimates.Section15SuppliedClassRateSourceRate
+public import Boltzmann.Estimates.Section15SuppliedClassRateCore
+public import Boltzmann.Estimates.Section15SuppliedClassRateFacts
+public import Boltzmann.Estimates.Section15SuppliedClassRateExports
+public import Boltzmann.Estimates.Section15SuppliedClassRateCarrier
+public import Boltzmann.Estimates.Section15ExportCapsNoOBorn
+public import Boltzmann.Estimates.Section15ExportEq954
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeComposite
+public import Boltzmann.Estimates.Section15ClassCoverageSupply
 
 /-!
 # Section 15 supplied class rate: the three Chapter 15 sequences of one class at the class rate
@@ -41,6 +43,8 @@ The engine constants of one width are bundled in `EngineAt`.
 Nonclaims: the removal identity, the candidate decomposition and the class sum are not used
 here; nothing about Proposition 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

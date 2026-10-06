@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition92ActualFullExternalPositionGain
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullExternalPositionGain
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Original full-source external-position gain at every canonical index
@@ -29,6 +31,8 @@ single inverse epsilon power and genuine raw-source integrability remain.
 This covers only the original full external-position family, not the
 pair-position, weighted, unrestricted Delta, or complete P9.2/9.7 cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

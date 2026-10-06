@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # Component sizes of rooted truncated Penrose outputs
@@ -22,6 +24,8 @@ most `Lambda`, with the component of `r0` uniquely attaining `Lambda`.
 Parallel edge identities remain literal throughout; only connectivity
 forgets edge identity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

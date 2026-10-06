@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Exact physical collision-pair catalogue of the complete regular assembly
@@ -23,6 +25,8 @@ remain included. No layer domain, global nonnegative-time hypothesis,
 governing rule, prescribed certificate, source converse, oracle alignment,
 or measurability assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

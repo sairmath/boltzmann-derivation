@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Actual nonprimitive refinement preserves later good pieces
@@ -9,6 +11,8 @@ The original regular contact support produces equality of the original
 OV-segment variables. The local transport then applies at the literal
 later list indices. No complete goodness or exception budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

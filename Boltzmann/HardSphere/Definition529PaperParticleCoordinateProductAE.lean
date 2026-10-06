@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
-import Boltzmann.HardSphere.Definition529TotalPaperProductAE
+module
+
+public import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
+public import Boltzmann.HardSphere.Definition529TotalPaperProductAE
 
 /-!
 # Actual-component particle-coordinate factors for the total PAPER multiplier
@@ -20,6 +22,8 @@ already proved. No measurable representative, integral change of variables,
 null-set transport through a flow fiber, or certified/PAPER identification
 is inferred from this multiplier identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

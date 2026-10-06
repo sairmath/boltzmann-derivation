@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSingleFixedComponentSharpLogBound
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+module
+
+public import Boltzmann.Estimates.ActualSingleFixedComponentSharpLogBound
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 
 /-!
 # Genuine normal Three native bounds for pointwise bounded measurable tests
@@ -12,6 +14,8 @@ measurable cell indicators without asserting an arbitrary Borel bound by
 the test's raw ambient essential norm. No source L1 or final integral
 bound is assumed; both are produced by the concrete native side estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

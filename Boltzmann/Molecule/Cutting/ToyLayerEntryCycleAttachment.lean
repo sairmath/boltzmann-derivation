@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
-import Boltzmann.Molecule.Cutting.ToyLayerForest
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
+public import Boltzmann.Molecule.Cutting.ToyLayerForest
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Repeated lower attachment forced by a cycle
@@ -11,6 +13,8 @@ lower component. Otherwise the existing forest-gluing theorem would make
 the entire relevant carrier a forest. All restrictions use original atom
 and bond identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

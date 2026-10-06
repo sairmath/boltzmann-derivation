@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualContactOInsertion
-import Boltzmann.Molecule.Definition75RetainedAtomPresentation
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.ActualContactOInsertion
+public import Boltzmann.Molecule.Definition75RetainedAtomPresentation
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The genuine regular associated state of one forward O insertion
@@ -16,6 +18,8 @@ This is the forward source producer needed by the extra-O term in (5.85).
 The actual contact coverage, its almost-everywhere qualifications, signed
 residual and quantitative majorant remain separate necessary consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

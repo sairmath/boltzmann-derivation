@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedCollisionOccurrenceEmbedding
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedCollisionOccurrenceEmbedding
 
 /-!
 # Projected local admissibility on the Definition 5.14 associated horizon
@@ -14,6 +16,8 @@ unchanged associated horizon.  It does not assume global admissibility, an
 ordinary layer-one topological reduction, a C-molecule specialization, or any
 operator/integral factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

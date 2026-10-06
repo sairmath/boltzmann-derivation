@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
-import Boltzmann.Molecule.Cutting.ToyModelIIUpper
-import Boltzmann.Molecule.Cutting.ToyMainTermination
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
+public import Boltzmann.Molecule.Cutting.ToyModelIIUpper
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
 
 /-!
 # Proposition 11.19: the complete two-phase toy Model II algorithm
@@ -10,6 +12,8 @@ realized incidence carrier. The original remaining upper tree is then
 processed by actual 3COMPUP. All phase states, atom maps and operation order
 remain explicit in the resulting chronological record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

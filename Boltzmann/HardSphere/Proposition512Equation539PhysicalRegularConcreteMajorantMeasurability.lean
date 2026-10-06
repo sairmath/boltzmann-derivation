@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
 
 /-!
 # Measurable-coordinate reduction for the regular signed tail
@@ -16,6 +18,8 @@ measurability would also be insufficient here: fixing the root variables
 gives a lower-dimensional slice, so an ambient null set need not pull back to
 a null set on that slice.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

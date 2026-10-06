@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
-import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
+public import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
 
 /-!
 # The original exceptional terminal and its regular history on the appended whole
@@ -11,6 +13,8 @@ Only their actual embeddings into the appended structural source change.
 The final step is the original exceptional terminal's geometric operator;
 all epsilon factors precede the same finite ordered operator product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

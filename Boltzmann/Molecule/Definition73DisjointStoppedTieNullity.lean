@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73DisjointTwoStepOutputLaw
-import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
-import Boltzmann.Molecule.Definition73FourLineLocalTieNullity
-import Boltzmann.Molecule.Definition73TiedAtomPhaseCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73DisjointTwoStepOutputLaw
+public import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
+public import Boltzmann.Molecule.Definition73FourLineLocalTieNullity
+public import Boltzmann.Molecule.Definition73TiedAtomPhaseCoordinates
 
 /-!
 # Equal-time nullity at an actual two-step stopping count
@@ -28,6 +30,8 @@ order, contact/regularity, fixed-bottom absolute continuity, normalization
 or physical-indicator premise is supplied. Positive dimension and radius
 are exactly the existing local coarea/volume hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14SurfaceDifferenceUniformBol
+module
+
+public import Boltzmann.Estimates.Section14SurfaceDifferenceUniformBol
 
 /-! # P14.5: absorb actual finite-tree diameter factors into one exponential constant -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

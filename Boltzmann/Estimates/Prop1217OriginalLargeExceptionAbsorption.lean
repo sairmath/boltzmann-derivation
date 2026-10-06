@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
 
 /-!
 # The original powers pay the large final-exception subcase
@@ -10,6 +12,8 @@ hundredth powers then pay the external 2*d*H cost in the internal C11
 subcase of the original C12 large-family branch. This is a scalar consumer;
 it constructs no global Run, external cutting ledger or physical estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

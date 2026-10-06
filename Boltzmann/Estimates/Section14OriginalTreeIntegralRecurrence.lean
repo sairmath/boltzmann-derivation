@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ZeroTreeNativeSource
-import Boltzmann.Estimates.Section14ActualBranchIntegral
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeNativeSource
+public import Boltzmann.Estimates.Section14ActualBranchIntegral
 
 /-! # Proposition 14.4: actual original single-tree integral recurrence -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualSelectedAtomsB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualSelectedAtomsB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The (9.66) word readers on the extended co-spine
@@ -53,6 +55,8 @@ are the parameters of `outputCoSpineBCore`, and the extra arguments of
 `build_allLeafShapesB` are those of `buildB`. No integral identity, estimate,
 almost-everywhere statement or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

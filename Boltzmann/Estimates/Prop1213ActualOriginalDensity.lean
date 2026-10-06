@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
-import Boltzmann.Molecule.Cutting.Prop1213Bounds
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+public import Boltzmann.Molecule.Cutting.Prop1213Bounds
 
 /-!
 # The actual selected rhoThird retains the original pre-deletion density
@@ -9,6 +11,8 @@ then the exact original/current Definition 7.1 rho equality. A dominating
 original cEight yields its printed reciprocal density inequality. No
 rhoThird lower bound or replacement rho is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

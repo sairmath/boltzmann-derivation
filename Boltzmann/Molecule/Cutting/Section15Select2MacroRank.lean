@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroGraph
-import Boltzmann.Molecule.Cutting.Section15Select2MacroMap
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroGraph
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroMap
 
 /-!
 # Section 15: exact original rank inside the actual SELECT2 macro
@@ -11,6 +13,8 @@ each specified original subset `B ⊆ A`. Both induced graphs retain all bond
 identities. Their Definition-3.13 ranks therefore agree exactly, including
 for disconnected carriers, empty subsets, and parallel bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKSubsystemFlight
-import Boltzmann.HardSphere.BFKSignedCollisionChain
+module
+
+public import Boltzmann.HardSphere.BFKSubsystemFlight
+public import Boltzmann.HardSphere.BFKSignedCollisionChain
 
 /-!
 # Physical extraction from an isolated finite-window subsystem
@@ -11,6 +13,8 @@ connected, so closed, open and either half-open interval are covered without
 changing endpoint conventions. Only cross-boundary collisions IN the chosen
 window are excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

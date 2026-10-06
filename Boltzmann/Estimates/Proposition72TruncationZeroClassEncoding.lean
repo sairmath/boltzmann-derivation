@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationClassEncoding
-import Boltzmann.Estimates.Proposition72TruncationZeroProfile
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationClassEncoding
+public import Boltzmann.Estimates.Proposition72TruncationZeroProfile
 
 /-!
 # Original zero-rho truncation classes use a single exact numerical profile
@@ -9,6 +11,8 @@ is therefore used to restrict the actual class injection to one full
 finite code fiber. The existing zero-profile bound then counts these
 original classes without a spurious layer-distribution cost.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

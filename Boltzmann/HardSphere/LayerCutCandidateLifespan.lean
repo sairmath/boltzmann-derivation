@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutOccurrenceFibers
-import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
+module
+
+public import Boltzmann.HardSphere.LayerCutOccurrenceFibers
+public import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
 
 /-!
 # Exact original lifespans of actual cut-sequence candidate lines
@@ -17,6 +19,8 @@ and the original lifespan recovery in (5.87)--(5.88), pages 57--58. All
 atom-free lines are retained by the supplied source ExactF lifespan field.
 No edge recovery, target incidence isomorphism or class equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

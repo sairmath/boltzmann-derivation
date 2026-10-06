@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ODeletionLiteralBottomWeight
-import Boltzmann.Molecule.Definition73AllODeletionRegularJointDomination
-import Boltzmann.HardSphere.AllODeletionEndLinkTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73AllODeletionRegularJointDomination
+public import Boltzmann.HardSphere.AllODeletionEndLinkTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionMolecule
 
 /-!
 # Actual all-O endpoint and physical-coordinate maps
@@ -17,6 +19,8 @@ regularity follow from source data; target choices are not aligned by fiat.
 This remains the regular-only all-bottom theory, not unrestricted Delta,
 arbitrary fixed-end operators, physical acceptance or full Proposition 8.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

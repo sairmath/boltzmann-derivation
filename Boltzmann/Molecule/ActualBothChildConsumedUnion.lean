@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # Actual consumed-mask union for either child of the first cut
@@ -14,6 +16,8 @@ already-proved Boolean tree-mask algebra or a singular-source identity.
 The seven reused geometric helpers are existing proved declarations whose
 visibility ROOT will expose without changing their proof bodies.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

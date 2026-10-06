@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalBranchLines
+module
+
+public import Boltzmann.Molecule.Section14OriginalBranchLines
 
 /-!
 # Proposition 14.4: complete original particle and bottom-input partition
@@ -8,6 +10,8 @@ one-line leaf when no child is present. The disjoint branches exhaust the
 original connected tree's k+1 particle lines. The complete original bottom
 input product therefore splits into the two branch products exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

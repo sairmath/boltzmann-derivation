@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+module
+
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # The SAME approximation has the Section 9.2 Bol bound
@@ -14,6 +16,8 @@ replacement, hard velocity cutoff, or high-velocity-tail assertion is
 used. Only P6.1 at the given layer is assumed. The optional standing-bound
 consumer retains an explicit horizon and derives layer-time membership.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

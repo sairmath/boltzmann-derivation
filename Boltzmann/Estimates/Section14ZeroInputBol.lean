@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstLayerInputBol
-import Boltzmann.Estimates.Section14OriginalTreeSurfaceFatou
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
-import Mathlib.Order.Filter.ENNReal
+module
+
+public import Boltzmann.Estimates.Section14FirstLayerInputBol
+public import Boltzmann.Estimates.Section14OriginalTreeSurfaceFatou
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import Mathlib.Order.Filter.ENNReal
 
 /-!
 # Proposition 14.4: the no-log zero-radius original tree estimate (14.19)
@@ -11,6 +13,8 @@ surface Fatou comparison. The Bol norm uses ordinary all-velocity suprema;
 its countable lattice sum and each supremum are handled before taking the
 lower limit. The positive approximation sequence is constructed internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514OrderedComponentTransportComposition
+module
+
+public import Boltzmann.HardSphere.Definition514OrderedComponentTransportComposition
 
 /-!
 # Full ordered raw component transport on arbitrary inputs
@@ -17,6 +19,8 @@ is not yet an ambient raw-flow identity and is not the physical Penrose
 operator: the truncated indicator and AL-prime factors in equation (5.29)
 remain separate physical obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

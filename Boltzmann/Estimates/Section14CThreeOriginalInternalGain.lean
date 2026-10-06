@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalNearPorts
-import Boltzmann.Estimates.Section14CThreePortPositionGain
+module
+
+public import Boltzmann.Molecule.Section14OriginalNearPorts
+public import Boltzmann.Estimates.Section14CThreePortPositionGain
 
 /-!
 # The original internal near-position case gives the actual C Three gain
@@ -10,6 +12,8 @@ contact readback construct the native witnesses. The native factory is
 chosen before the original observable and retains its exact joint law,
 fixed readback and every-causal-boundary integral estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

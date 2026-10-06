@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalSurfaceBackground
+module
+
+public import Boltzmann.Molecule.Section14OriginalSurfaceBackground
 
 /-! # Proposition 14.4: the actual complete tree depends only on its root background -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

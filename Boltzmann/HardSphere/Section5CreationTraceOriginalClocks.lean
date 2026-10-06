@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CreationTraceOriginalIncidence
-import Boltzmann.HardSphere.Section5ActualChronologicalCreation
+module
+
+public import Boltzmann.HardSphere.Section5CreationTraceOriginalIncidence
+public import Boltzmann.HardSphere.Section5ActualChronologicalCreation
 
 /-!
 # Original mixed clocks on a supported creation trace
@@ -8,6 +10,8 @@ The C clocks come from the original reduction and the O clocks from its
 actual selected contacts. The original edge cells and the paper ordering
 factor imply strict chronology on every edge of an arbitrary creation trace.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

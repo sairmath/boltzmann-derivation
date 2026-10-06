@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
+module
+
+public import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
 
 /-!
 # The exact original nondegenerate event has only gap-level boundaries
@@ -11,6 +13,8 @@ clock equality or an actual distinct incident-edge velocity equality.
 This is a topological inclusion only, not a measure-zero inference.
 Its intended consumer must prove nullity under the SAME actual source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

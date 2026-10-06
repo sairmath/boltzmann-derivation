@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation561OrderedFiberAction
-import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
-import Boltzmann.HardSphere.Definition514FiniteAssemblyLineCoverage
+module
+
+public import Boltzmann.HardSphere.Section5Equation561OrderedFiberAction
+public import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyLineCoverage
 
 /-!
 # Complete label order of the nonconstant component orbit
@@ -9,6 +11,8 @@ The canonical nonroot interval lies strictly above all roots. Together with
 the actual nonroot fiber theorem this supplies every root/nonroot comparison
 needed in (5.64)--(5.67). Component permutations are retained throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

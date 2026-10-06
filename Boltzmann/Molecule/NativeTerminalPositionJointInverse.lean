@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTerminalPositionMap
-import Boltzmann.HardSphere.NativePositionResidualJacobian
-import Boltzmann.HardSphere.NativePositionResidualInjectivity
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMap
+public import Boltzmann.HardSphere.NativePositionResidualJacobian
+public import Boltzmann.HardSphere.NativePositionResidualInjectivity
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # A jointly measurable inverse of the actual terminal-position family
@@ -29,6 +31,8 @@ prescribed-boundary conditional, or physical Dirac identity. Empty fibers
 are allowed, and the measurable inverse extension is unconstrained off
 the image. Scalar fluxes may be appended as passive coordinates later.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

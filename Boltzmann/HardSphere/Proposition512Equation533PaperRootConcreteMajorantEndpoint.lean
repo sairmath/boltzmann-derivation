@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PaperRootClassFirstEndpoint
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PaperRootClassFirstEndpoint
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum
 
 /-!
 # Equation (5.33) at one paper root from the concrete regular majorant
@@ -25,6 +27,8 @@ one; what is gained is that they are the concrete data of the
 dominated-convergence route rather than its conclusion.  Proposition 5.12 is
 not made unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

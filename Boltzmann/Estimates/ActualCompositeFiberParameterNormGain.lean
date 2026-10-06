@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
 
 /-!
 # Original C-event support with fixed-fiber-dependent external parameters
@@ -16,6 +18,8 @@ ambient-norm gain. No measurability of the parameter functions is needed:
 the final integrand is Q, not a parameterized test family. This remains
 the actual one-C retained-bottom source, not unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

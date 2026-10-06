@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Literal marked free ports on the actual general-cut carrier
@@ -16,6 +18,8 @@ This is a port correspondence, not an identification of whole molecules
 or a transport of the marked tally. Atom-free edge and subsequent cut
 history transport remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

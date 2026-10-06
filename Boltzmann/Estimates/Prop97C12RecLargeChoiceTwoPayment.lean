@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # The Choice 2 root loss paid by the common constants (cc, P12.11, Case A)
@@ -38,6 +40,8 @@ assumed.
 
 Nonclaims: no complement run, no Output and no leaf-count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

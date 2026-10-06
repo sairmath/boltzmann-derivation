@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
 
 /-!
 # Current zero-attachment components do not affect outside port forms
@@ -14,6 +16,8 @@ No ambient connectivity path is treated as a surviving path. The conclusion
 applies to every intermediate state keeping the outside atoms, and does not
 construct a cleanup execution or change the original Option 1 transition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

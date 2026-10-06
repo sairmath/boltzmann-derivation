@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.BolNorm
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.Gradient.Basic
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Genuine spatial derivatives of a weighted Lipschitz density, almost everywhere
@@ -24,6 +26,8 @@ collision/Duhamel equation, or a gradient Bol-norm estimate. A bound uniform
 in position is not a summable lattice-cell bound. Those remain separate
 analytic prerequisites for the gradient half of (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

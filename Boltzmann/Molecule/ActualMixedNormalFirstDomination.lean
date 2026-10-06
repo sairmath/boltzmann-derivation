@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNamedAngularProduct
-import Boltzmann.Molecule.ActualUnweightedJointMeasurable
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Molecule.ActualNamedAngularProduct
+public import Boltzmann.Molecule.ActualUnweightedJointMeasurable
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The same mixed retained word with actual named normals outermost
@@ -15,6 +17,8 @@ No measurability of an abstract remainder or new source law is assumed.
 This is an integral input toward (9.74), not a support/Y or volume estimate,
 an identification of chronological paper R, or arbitrary-tree coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

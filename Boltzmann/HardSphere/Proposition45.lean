@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.RegularTrajectory
-import Boltzmann.HardSphere.TruncatedDynamics
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Boltzmann.HardSphere.TruncatedDynamics
 
 /-!
 # Proposition 4.5: dynamics, transport, and collision bounds
@@ -39,6 +41,8 @@ There are four source boundaries which must remain visible.
   `Proposition45Printed...` aliases at the end specialize it to the literal
   Definition-4.3 gate; no equality of the two readings is assumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

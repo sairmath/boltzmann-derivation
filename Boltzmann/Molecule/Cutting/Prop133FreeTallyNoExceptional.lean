@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 
 /-!
 # No exceptional shapes in the literal replay of an actual free tally
@@ -8,6 +10,8 @@ original 33B to its native source piece; native 33A remains 33A through
 the same intermediate deletion. Two/Three/Four/33 shape transport excludes
 44. The actual chronological list, endpoint and Four count are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

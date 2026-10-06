@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # Fixed-clock vector-Dirac updates on the original shared-edge state
@@ -23,6 +25,8 @@ construction does not assert preservation of arbitrary fixed-top values,
 identify the paper's full scalar/radial distribution, or supply a source
 identity for arbitrary associated-variable tests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

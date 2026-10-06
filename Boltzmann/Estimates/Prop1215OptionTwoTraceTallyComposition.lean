@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoStepTallyComposition
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoStepTallyComposition
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentTrace
 
 /-!
 # A single complete tally from the actual component chronology
@@ -10,6 +12,8 @@ tally. Literal cut composition gives one tally on the original carrier.
 Its Four count is the sum of those same native counts and the terminal
 count, and no 33B or 44 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

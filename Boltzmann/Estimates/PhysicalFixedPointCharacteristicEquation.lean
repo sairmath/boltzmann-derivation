@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalCollisionTimePositionContinuity
-import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+module
+
+public import Boltzmann.Estimates.PhysicalCollisionTimePositionContinuity
+public import Boltzmann.Estimates.PhysicalFrozenGainLossStep
 
 /-!
 # The actual physical fixed point satisfies the characteristic equation
@@ -29,6 +31,8 @@ ordinary Bol bound, or identify unspecified weak solution conventions.
 Only the closed physical interval is used, including T=0 and endpoints;
 no outside-time collision finiteness, equation or continuity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

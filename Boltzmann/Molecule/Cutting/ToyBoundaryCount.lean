@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyProper
-import Boltzmann.Molecule.Cutting.ToyComponentCount
-import Boltzmann.Molecule.Cutting.ToyForestCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyProper
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
+public import Boltzmann.Molecule.Cutting.ToyForestCount
 
 /-!
 # Local degree-three counts behind equations (11.3)--(11.4)
@@ -10,6 +12,8 @@ First prove the exact set of newly degree-three atoms from the one-port
 boundary theorem.  Its cardinality is taken only afterward.  The ambient
 surviving state and the lower forest carrier are kept distinct throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

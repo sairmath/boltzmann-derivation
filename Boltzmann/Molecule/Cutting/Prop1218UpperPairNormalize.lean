@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
 
 /-!
 # Execute the upper/lower pair and its actual lower normalization
@@ -8,6 +10,8 @@ are joined as one original Run. Its endpoint restores lower properness and
 removes exactly one upper atom. The lower atom cost is charged to that same
 Run's actual 33 count, with one exception only at an upper degree-four seed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

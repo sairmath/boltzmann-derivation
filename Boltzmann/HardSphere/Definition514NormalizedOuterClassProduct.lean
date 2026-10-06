@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
-import Boltzmann.HardSphere.Definition514NormalizedComponentClassAverage
-import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
-import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
-import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
+public import Boltzmann.HardSphere.Definition514NormalizedComponentClassAverage
+public import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
+public import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
+public import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
 
 /-!
 # Actual normalized component class weights in the outer marked-class sum
@@ -25,6 +27,8 @@ dependent independent-choice carrier into separate retained/single series.
 The analytic integrability and every-permutation product law remain explicit;
 no physical law is inferred from the isomorphisms or finite averages.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

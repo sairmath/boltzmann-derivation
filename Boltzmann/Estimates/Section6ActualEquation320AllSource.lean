@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
-import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
+public import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
 
 /-!
 # The actual equation-(3.20) full source over all positive layers
@@ -35,6 +37,8 @@ from the all-positive-layer (6.4) at the fixed numerical width, through
 the landed (3.19) Step-2 closure
 (`Section6ActualResidualPaymentWidth.exists_pos_actualResidual_L1_le_epsilonPower_fixedPaymentWidth`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

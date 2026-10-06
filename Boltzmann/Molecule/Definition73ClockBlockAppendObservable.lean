@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockPiTransport
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockPiTransport
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
 
 /-!
 # Full selected-clock observable at an actual appended history
@@ -15,6 +17,8 @@ normalized marginal. All finite/sigma-finite hypotheses below are derived
 from the existing original clock law. These pointwise observable formulas
 do not assume or claim the later original/reduced prefix source equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

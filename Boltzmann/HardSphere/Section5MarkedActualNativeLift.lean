@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
 
 /-!
 # Actual marked local operators are the existing native component lifts
@@ -9,6 +11,8 @@ input factorization agree with the actual physical component chart. This
 connects the established actual operator composition to that input theorem;
 no new input factorization or dynamical covariance is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

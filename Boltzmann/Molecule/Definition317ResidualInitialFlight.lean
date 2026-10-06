@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
-import Boltzmann.Molecule.AssociatedReductionInitialLineFlight
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
+public import Boltzmann.Molecule.AssociatedReductionInitialLineFlight
 
 /-!
 # Initial flight on every line of an omitted actual-past atom
@@ -13,6 +15,8 @@ edge reader give free initial flight through the START of that final layer.
 The cut is not the terminal query or the current source-piece boundary.
 The candidate's final-layer start uses the author-corrected physical count. No geometric candidate transfer is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

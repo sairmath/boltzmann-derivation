@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkDispatchB
-import Boltzmann.Estimates.Section92ActualThirtyThreeATransferB
-import Boltzmann.Estimates.Section92ActualGoodFourTransferB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDispatchB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATransferB
+public import Boltzmann.Estimates.Section92ActualGoodFourTransferB
 
 /-!
 # The named node inputs of the link-weighted dispatch, derived
@@ -46,6 +48,8 @@ the weighted one (`actual_prefix_weighted_lift_ne_zeroB`).
 The `{44}` transfers `FortyFourUniformTransfersB` are not produced here
 (Definition 9.4(3d) does not give the shape certificate). No rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

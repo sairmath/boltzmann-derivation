@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Strict-incoming representatives of the ordinary collision quotient
@@ -18,6 +20,8 @@ cardinality and no global prohibition of simultaneous contacts is imposed.
 
 This does not supply quotient charts or a smooth structure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

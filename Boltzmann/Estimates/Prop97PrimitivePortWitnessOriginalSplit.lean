@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessRhoBudget
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessRhoBudget
 
 /-!
 # The witness split on the original full real chart
@@ -11,6 +13,8 @@ of each original support cell lies in its actual source witness cell, so
 later leaf restrictions inherit the none-cell condition without a new
 geometry or clock premise. The operation-word graft remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

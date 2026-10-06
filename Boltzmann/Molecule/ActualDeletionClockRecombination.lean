@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSplitDeletionClock
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.Molecule.ActualSplitDeletionClock
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Recombining the retained and deleted original clock coordinates
@@ -22,6 +24,8 @@ clock-volume law is an input. This is a clock projection bound only,
 not a factorization of a global source measure.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

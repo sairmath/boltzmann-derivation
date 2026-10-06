@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEdgeCoverage
-import Boltzmann.HardSphere.AlexanderPrescribedEdgePieceInjective
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgeCoverage
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgePieceInjective
 
 /-!
 # Genuine equivalence with the exact incoming physical piece carrier
@@ -15,6 +17,8 @@ literal time-slot coverage proves surjectivity by shared-time maximality.
 Neither direction follows from a cardinality comparison. No source-rule
 identification or closed-terminal TopologicalReduction is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

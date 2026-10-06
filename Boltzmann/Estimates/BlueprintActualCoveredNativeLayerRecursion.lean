@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
-import Boltzmann.Estimates.BlueprintNativeLayerRecursion
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredNativeRecursion
+public import Boltzmann.Estimates.BlueprintNativeLayerRecursion
 
 /-!
 # Strict induction interfaces for the actual covered native factors
@@ -17,6 +19,8 @@ Consumer: the same-q strict previous-layer input to the covered leading
 comparison and the subsequent Proposition 6.1 layer induction. The old
 frozen native interfaces and their separate obligations remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

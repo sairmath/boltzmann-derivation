@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15ExactTruncationRootFiber
-import Boltzmann.Molecule.Section15ExactTruncationRawBounds
+module
+
+public import Boltzmann.Molecule.Section15ExactTruncationRootFiber
+public import Boltzmann.Molecule.Section15ExactTruncationRawBounds
 
 /-!
 # Finite corrected truncation-error fibers at the exact original roots
@@ -17,6 +19,8 @@ enumeration or (3.20) inequality is used. Class integral realizations and
 their physical relation to the Definition-4.8 truncation error remain
 separate source obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

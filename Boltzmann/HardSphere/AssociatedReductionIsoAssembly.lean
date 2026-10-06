@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Transport of a topological reduction along an isomorphism
@@ -13,6 +15,8 @@ equivalences.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

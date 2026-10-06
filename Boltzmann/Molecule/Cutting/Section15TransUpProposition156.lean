@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransUpCounts
-import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
-import Boltzmann.Molecule.Cutting.Section15TransProposition156
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransUpCounts
+public import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
+public import Boltzmann.Molecule.Cutting.Section15TransProposition156
 
 /-!
 # Proposition 15.6 dual counts on the full actual TRANSUP execution
@@ -16,6 +18,8 @@ The explicit no-two-ov-segments prerequisite is internal structural input,
 not a permitted external collision theorem or a proof from bare physical
 admissibility. The A/B incidence distinction is not physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

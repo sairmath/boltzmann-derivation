@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
 
 /-!
 # Section 13.5: no exceptional shapes in the recorded UP outputs
@@ -12,6 +14,8 @@ and cut set. Thus the original tally has no `{33B}` or `{44}` outputs.
 The hypotheses allow general C/O atoms. This proves only the UP finishing
 part and does not assert a lower-layer 3COMPDN construction or its gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

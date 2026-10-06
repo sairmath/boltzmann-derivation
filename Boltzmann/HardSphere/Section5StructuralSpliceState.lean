@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceState
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceState
 
 /-!
 # Gluing original regular source-piece coordinates
@@ -13,6 +15,8 @@ This module constructs a genuine assembled global reduction from compatible
 regular coordinates. Deriving compression-end compatibility from ordered
 prescribed piece flows is a separate physical gluing obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

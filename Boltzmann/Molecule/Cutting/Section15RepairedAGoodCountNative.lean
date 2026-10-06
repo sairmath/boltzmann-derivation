@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountPositions
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCountPositions
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeCounts
 
 /-!
 # Native component identity at one repaired original A-record
@@ -11,6 +13,8 @@ prior time witnesses. No particular choice of legitimate native origins
 is required, because the proved GoodA/weak-three criteria do not depend
 on choosing new links or changing original readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

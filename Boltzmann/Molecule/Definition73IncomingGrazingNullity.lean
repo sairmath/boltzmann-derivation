@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.CollisionMeasure
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Ordinary input nullity of affine grazing contact
@@ -27,6 +29,8 @@ This is an ordinary INPUT phase-volume statement, not a pullback through
 a singular contact fiber, an assertion about physical histories, a
 prescribed-flow theorem or the identification of the full paper Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

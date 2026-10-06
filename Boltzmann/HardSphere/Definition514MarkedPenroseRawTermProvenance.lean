@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
 
 /-!
 # Raw-term provenance for marked Penrose component averages
@@ -26,6 +28,8 @@ explicit field of the pointwise provenance package.  No unconditional claim
 that the normalized orbit average equals one selected representative term,
 and no claim of equation (5.61), is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
-import Boltzmann.Molecule.Definition93OrientedRecoveredUpdatedBoundary
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
+public import Boltzmann.Molecule.Definition93OrientedRecoveredUpdatedBoundary
 
 /-!
 # Endpoint speed bounds on a nonzero actual anchored G profile
@@ -20,6 +22,8 @@ No reader-image, source law, AE or new-copy agreement is used. This result
 does not assert that the kernel itself vanishes outside Q's support or
 identify an original mixed-fixed fiber or physical collision indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

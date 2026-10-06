@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
 
 /-!
 # Remark 5.13 outer orbit sums
@@ -22,6 +24,8 @@ it is equivalent to the raw Lean subtype of every normalized representative,
 which would also count different internal carrier encodings of isomorphic
 molecule data.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

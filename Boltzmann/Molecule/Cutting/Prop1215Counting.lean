@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.PLExceptions
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.PLExceptions
 
 /-!
 # Proposition 12.15(3c): the counting core
@@ -194,6 +196,8 @@ and (12.25) are fields of `Definition1212Upper` and `Definition1212`.
   `LayerSelection`, over the thin layers of Definition 12.8, that is those
   with index at most `Gamma + 1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

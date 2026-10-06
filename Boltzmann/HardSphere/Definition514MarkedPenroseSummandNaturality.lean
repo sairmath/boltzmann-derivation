@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentDecoderNaturality
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Marked equation-(5.42) summands and their exact covariance
@@ -25,6 +27,8 @@ molecule equivalence classes.  Equation (5.61) therefore needs the finite
 normalized orbit average and its factorial normalization before a
 `Quotient.lift` is mathematically available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

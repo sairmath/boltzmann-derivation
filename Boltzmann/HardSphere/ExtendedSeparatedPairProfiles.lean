@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedPairTransitionTimes
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import Boltzmann.HardSphere.ExtendedPairTransitionTimes
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Order.Interval.Finset.Nat
 
 /-!
 # Nonempty actual separated-pair profiles
@@ -22,6 +24,8 @@ This is only the finite profile count. It does not identify the individual
 time cells with subcollection billiards, bound collisions within a profile,
 invoke ordinary or subcollection BFK, or assert the final G0 collision bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

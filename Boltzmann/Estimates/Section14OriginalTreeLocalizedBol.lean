@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
-import Boltzmann.Estimates.Section14SpatialBallBolBound
-import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
+public import Boltzmann.Estimates.Section14SpatialBallBolBound
+public import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
 
 /-!
 # Section 14: the actual localized tree integral in the Bol norm
@@ -14,6 +16,8 @@ ordinary supremum over all velocities and the corrected sqrt(d) cells.
 This does not assert the missing physical prescribed-trajectory identity
 or supply the later decomposition of unrestricted input data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

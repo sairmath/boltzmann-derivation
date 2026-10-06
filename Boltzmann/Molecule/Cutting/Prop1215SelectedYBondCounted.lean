@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerClosure
-import Boltzmann.Molecule.Cutting.Prop1215SelectedUpperBondCounted
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerClosure
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedUpperBondCounted
 
 /-!
 # An original S3 line through Y has a counted lower neighbour
@@ -10,6 +12,8 @@ component inside the selected band. The S3 cycle alternative is then
 impossible. The other-line alternative returns its partner line to the
 same Y component, contradicting that component's unique crossing line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

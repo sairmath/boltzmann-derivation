@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFinitePrefixIntegral
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixIntegral
 
 /-!
 # Pack the actual next angular integral into its plain-radius base measure
@@ -8,6 +10,8 @@ normal output of C2079 with C2080's next-prefix parameter product. All
 scalar Jacobians stay inside the integrand. This identity contributes no
 normalization and applies to the empty-normal case without choosing a normal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
-import Boltzmann.Molecule.Section15WordComponentBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixSelection
+public import Boltzmann.Molecule.Section15WordComponentBounds
 
 /-!
 # The first bad prefix gives an actual molecule with the original window
@@ -15,6 +17,8 @@ This is a closed-layer construction. Neither a nongrid topological
 reduction, the original error-domain membership, spectator-root padding,
 nor a structural exact-root (3.20) summand identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

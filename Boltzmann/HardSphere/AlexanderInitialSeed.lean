@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderConcreteRegularSet
-import Boltzmann.HardSphere.AlexanderPostcollisionGap
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
+module
+
+public import Boltzmann.HardSphere.AlexanderConcreteRegularSet
+public import Boltzmann.HardSphere.AlexanderPostcollisionGap
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
 
 /-!
 # Actual regular initial seeds
@@ -12,6 +14,8 @@ then satisfies every governing rule through that checkpoint and reaches
 another state in the same explicit conull set. The empty particle system
 is handled separately rather than inventing a default particle label.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

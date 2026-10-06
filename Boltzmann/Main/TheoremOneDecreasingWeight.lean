@@ -1,6 +1,8 @@
-import Boltzmann.Main.TheoremOneClassicalStatement
-import Boltzmann.Kinetic.StandingBound
-import Boltzmann.Estimates.CollisionTimeGaussianKernel
+module
+
+public import Boltzmann.Main.TheoremOneClassicalStatement
+public import Boltzmann.Kinetic.StandingBound
+public import Boltzmann.Estimates.CollisionTimeGaussianKernel
 
 /-!
 # An explicit decreasing weight from the repaired Theorem-1 parameters
@@ -17,6 +19,8 @@ propagation, evolved spatial differentiability, or an AE-to-pointwise
 upgrade. No solution predicate, initial regularity definition, or threshold
 quantifier is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

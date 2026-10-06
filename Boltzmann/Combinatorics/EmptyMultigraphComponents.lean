@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Literal components of a finite multigraph with no edges
@@ -14,6 +16,8 @@ reduction, identify zero-layer and positive-layer candidates, or assert
 uniqueness of a molecule's layer index. Nonempty edge carriers, including
 parallel edges, are outside the hypotheses and are not collapsed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

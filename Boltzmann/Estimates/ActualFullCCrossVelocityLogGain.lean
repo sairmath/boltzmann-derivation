@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullCCrossVelocityGain
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullCCrossVelocityGain
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original full C cross-velocity logarithmic gain
@@ -23,6 +25,8 @@ is asserted in d=1. Cx and Cv remain arbitrary real parameters.
 This is a pointwise-Q regular-source estimate, not unrestricted Delta,
 ambient essential-supremum transfer, full P9.2/9.7 or Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

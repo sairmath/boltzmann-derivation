@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesNoFortyFour
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
 
 /-!
 # Literal unchanged MAINTRUP macro outputs for selective repair
@@ -12,6 +14,8 @@ list, including the inner fixed output of a greedy triple. The saved outer
 fixed output is not counted. No physical goodness, native connectedness or
 native classification follows merely from the atom-shape predicates here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

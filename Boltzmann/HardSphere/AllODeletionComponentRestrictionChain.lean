@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionSourceIsoTransport
-import Boltzmann.HardSphere.AllODeletionIteratedComponentSelection
-import Boltzmann.Molecule.ODeletionInsideComponentRestriction
+module
+
+public import Boltzmann.Molecule.AllODeletionSourceIsoTransport
+public import Boltzmann.HardSphere.AllODeletionIteratedComponentSelection
+public import Boltzmann.Molecule.ODeletionInsideComponentRestriction
 
 /-!
 # Localizing an actual complete O-deletion to a whole component union
@@ -21,6 +23,8 @@ no exceptions or additional hypotheses.
 This is an actual surgery-chain square, not an identification of any
 prescribed dynamics, collision oracle, or truncated-flow order factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentDown
-import Boltzmann.Molecule.Cutting.Prop133ComponentContextRun
-import Boltzmann.Molecule.Cutting.Prop133ComponentDeletionMono
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentDown
+public import Boltzmann.Molecule.Cutting.Prop133ComponentContextRun
+public import Boltzmann.Molecule.Cutting.Prop133ComponentDeletionMono
 
 /-!
 # One chronological DOWN prefix for a family of connection-free components
@@ -11,6 +13,8 @@ and append the recursively constructed remainder of the family. Original
 component disjointness keeps every later source available. Thus the same
 prefix has zero Four and at least one 33A per original source component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

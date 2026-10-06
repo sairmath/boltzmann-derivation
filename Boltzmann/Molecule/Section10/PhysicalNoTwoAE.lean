@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
-import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
-import Boltzmann.Molecule.Definition73ActualReductionBottomEvent
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
+public import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
+public import Boltzmann.Molecule.Definition73ActualReductionBottomEvent
 
 /-!
 # Uniform almost-everywhere physical nonrepetition
@@ -17,6 +19,8 @@ restriction. Positive mass of that event implies the structural condition.
 This does not assert realization or positive mass for arbitrary exact F
 membership. The event and the ordinary original bottom volume are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

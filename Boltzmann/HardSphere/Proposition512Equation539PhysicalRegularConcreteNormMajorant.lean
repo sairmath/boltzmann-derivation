@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
 
 /-!
 # A concrete pointwise norm majorant for the regular equation-(5.38) tail
@@ -18,6 +20,8 @@ physical chart.  They do not assert almost-everywhere strong measurability or
 the infinite-`k` `L1` summability boundary required to interchange the tail
 series and the non-root integral; those remain separate analytic obligations.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

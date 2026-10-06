@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrStrong
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTrace
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrStrong
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTrace
 
 /-!
 # Section 15 DOWN exports: the selective MAINTRDN core with the full (9.23) gaps
@@ -22,6 +24,8 @@ proofs and one more conjunct: every emitted output is strong
 
 Nonclaims: no inventory, count or gain is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

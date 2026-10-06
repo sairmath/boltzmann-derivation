@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
-import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
+public import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Independent actual edges avoid contact at a fixed clock
@@ -13,6 +15,8 @@ fixes one bottom exceptional set before either regular state is chosen.
 The clock is fixed before the AE quantifier; no recorded clocks are
 declared independent of their own histories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

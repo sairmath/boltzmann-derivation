@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Actual full-traversal independence of the Definition 7.3 phase path
@@ -22,6 +24,8 @@ line path on ALL real queries. An empty line still has its original free
 transport path and admits no spurious nonempty traversal. No trajectory
 admissibility, clock restriction, layer or physical-indicator claim follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

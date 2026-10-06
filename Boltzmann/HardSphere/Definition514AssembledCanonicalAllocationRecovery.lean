@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssembledResidualSelection
-import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledResidualSelection
+public import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # Exact canonical allocation blocks of the actual finite assembly
@@ -21,6 +23,8 @@ cardinality, structural-closure or molecule-isomorphism premise is supplied.
 This proves the decoder's component-block field, not the remaining retained
 and normalized-single molecule isomorphisms or an equation-(5.61) sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+module
+
+public import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
 
 /-!
 # The literal initial forest qualifies the actual error splice
@@ -22,6 +24,8 @@ source-summand qualification, not an assertion of prescribed-flow
 composition, weight equality, summation multiplicities, (3.18), or equality
 between the bounded and full error families.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

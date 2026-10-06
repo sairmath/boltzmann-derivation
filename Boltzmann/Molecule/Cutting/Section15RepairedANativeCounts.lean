@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
-import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
+public import Boltzmann.Molecule.Cutting.Section15RepairedAGoodCount
 
 /-!
 # Actual native counts after repairing every original A-record
@@ -12,6 +14,8 @@ independent Bad count is exactly the original Four-record multiplicity.
 The algorithm supplying the original trace is a separate construction.
 This theorem does not assert classification of all elementary leaves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

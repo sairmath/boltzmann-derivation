@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.IntervalUnitMassConsequences
+module
+
+public import Boltzmann.Estimates.IntervalUnitMassConsequences
 
 /-!
 # Two-time whole-phase L1 control along actual characteristics
@@ -24,6 +26,8 @@ This O(t-s) estimate does not give an epsilon-small molecule remainder or
 close Proposition 6.1 or Theorem 1. The existing finite interval-classical
 solution convention remains explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

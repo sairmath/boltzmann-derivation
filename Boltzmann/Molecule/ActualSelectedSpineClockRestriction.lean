@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineClockDomain
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineClockDomain
 
 /-!
 # The literal dyadic native trace integrates on the actual projected clocks
@@ -13,6 +15,8 @@ No source-AE assertion is transferred to the unweighted trace. This is the
 time-domain step of the actual T/Y application, not its velocity volume or
 the remaining native estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

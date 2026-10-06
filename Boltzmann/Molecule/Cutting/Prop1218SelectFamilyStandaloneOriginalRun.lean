@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
-import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneFour
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
+public import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneFour
 
 /-!
 # Original family Run retaining the actual standalone executions
@@ -10,6 +12,8 @@ rebases those same original part runs after earlier parts, and the existing
 assembler concatenates them. The combined Four counter is the sum of the
 chosen actual counters and obeys their original seed budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

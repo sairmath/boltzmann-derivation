@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKHardSphereReflection
-import Mathlib.Data.List.OfFn
-import Mathlib.Data.List.Infix
+module
+
+public import Boltzmann.HardSphere.BFKHardSphereReflection
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Data.List.Infix
 
 /-!
 # Finite Euclidean hard-sphere trajectories for the BFK argument
@@ -10,6 +12,8 @@ free-flight lengths, particle pairs, and the equation (1.14) updates. A counted
 collision changes the velocity. Its unordered collision word is preserved by
 taking consecutive subpaths. No collision-count bound is a certificate field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

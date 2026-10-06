@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordBranch
-import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordBranch
+public import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
 
 /-!
 # Actual reduction frontiers have atom-count bounded collision words
@@ -23,6 +25,8 @@ query at an event time has the incoming convention and needs its separate
 strict-past frontier reader. No selected-flow coverage, physical fiber
 finiteness, chronological word partition, or integral law is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

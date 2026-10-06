@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73DescendantKernelRecursion
-import Mathlib.Probability.Kernel.Composition.CompMap
-import Mathlib.Data.List.Forall2
+module
+
+public import Boltzmann.Molecule.Definition73DescendantKernelRecursion
+public import Mathlib.Probability.Kernel.Composition.CompMap
+public import Mathlib.Data.List.Forall2
 
 /-!
 # Definition 7.3: exact transport of finite forward kernel compositions
@@ -23,6 +25,8 @@ acts last. Empty lists give identity kernels on the two different state
 spaces. No atom-kernel transport premise is constructed here, and no
 singular integral or paper conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionExactLayerReaders
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerReaders
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Actual O-deletion components and the exact erased layer O-edge
@@ -16,6 +18,8 @@ No forest, full-source, chosen-site, target-connectivity or rank premise is
 assumed. Loops, parallel O identities and reflexive empty-line cases remain.
 This is a source bridge, not a refinement algorithm or a counting theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

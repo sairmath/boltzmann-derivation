@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing
 
 /-!
 # Realized placement orbits in equation (5.37)
@@ -19,6 +21,8 @@ inverse-factorial normalization.
 No tail-subset covariance, analytic factorization, full complementary flow,
 equation-(5.6) identity, or coverage theorem is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Future-independent physical trajectory extension
@@ -12,6 +14,8 @@ provide literally the same admissible history to any governing property.
 This uses the incoming left-continuous convention, not an assumption that
 the governing property ignores outgoing data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

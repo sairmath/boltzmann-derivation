@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualBottomLocalizationWeights
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualBottomLocalizationWeights
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # The actual literal input absorbs compensation inside one bottom cell
@@ -15,6 +17,8 @@ This is pointwise and allows zero or infinite cell weights. No coefficient
 is divided out. No P6.1, norm finiteness, spatial cover, global input
 decomposition, regular-source AE assertion, or tail estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73FixedBottomDerivativeBlocks
-import Boltzmann.Molecule.Definition73AtomBlockDeterminant
-import Boltzmann.Molecule.Definition73PrintedLocalJacobian
-import Mathlib.Data.ENNReal.BigOperators
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomDerivativeBlocks
+public import Boltzmann.Molecule.Definition73AtomBlockDeterminant
+public import Boltzmann.Molecule.Definition73PrintedLocalJacobian
+public import Mathlib.Data.ENNReal.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The actual fixed-bottom global printed Jacobian
@@ -29,6 +31,8 @@ are retained, including empty atom products. No block identity, Jacobian,
 regular-state existence, physical condition, measure transport, or global
 associated Delta identification is assumed or newly asserted as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

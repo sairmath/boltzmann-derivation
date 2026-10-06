@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutOvAdjacency
+module
+
+public import Boltzmann.Molecule.LayerCutOvAdjacency
 
 /-!
 # Exact layer-restricted ov connectivity through retained cut edges
@@ -11,6 +13,8 @@ the original layer and the actual cut proves the exact naming iff.
 The statement concerns connectivity only; ordered skeleton data are a
 separate obligation and are not replaced by edge membership.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

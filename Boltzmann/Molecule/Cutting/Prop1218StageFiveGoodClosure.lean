@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
 
 /-!
 # Upper terminal cleanup absorbs the same original marked closure
@@ -9,6 +11,8 @@ ov-components meeting it or adjacent to it. Its definition is independent
 of cut direction. Global upper no-C-top and completed cleanup supply the
 terminal degree bound used to propagate deletion along old marked paths.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

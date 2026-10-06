@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition538RealizedRegularLocalOrbitInvariance
-import Boltzmann.HardSphere.Definition538RealizedRegularShiftedProductSummability
+module
+
+public import Boltzmann.HardSphere.Definition538RealizedRegularLocalOrbitInvariance
+public import Boltzmann.HardSphere.Definition538RealizedRegularShiftedProductSummability
 
 /-!
 # The regular class-first boundary from all three reductions at once
@@ -21,6 +23,8 @@ not.
 
 Proposition 5.12 is not made unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

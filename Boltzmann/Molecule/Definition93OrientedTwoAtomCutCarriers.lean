@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Actual two-atom cut carriers and the literal oriented bond reader
@@ -25,6 +27,8 @@ they are NOT supplied as assumptions or claimed proved here. No singular
 measure composition, general orientation symmetry or Proposition 9.3
 closure follows from this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

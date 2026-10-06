@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14GraftChildRawIso
-import Boltzmann.Molecule.Section14TreeRawIsoExtension
-import Boltzmann.Molecule.Section14RootChildClassEquality
+module
+
+public import Boltzmann.Molecule.Section14GraftChildRawIso
+public import Boltzmann.Molecule.Section14TreeRawIsoExtension
+public import Boltzmann.Molecule.Section14RootChildClassEquality
 
 /-! # Proposition 14.4: the actual graft recovers both prescribed original child classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

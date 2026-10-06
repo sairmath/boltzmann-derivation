@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
-import Boltzmann.Molecule.ActualSelectedSingletonSlots
+module
+
+public import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
+public import Boltzmann.Molecule.ActualSelectedSingletonSlots
 
 /-!
 # Actual selected opposite slots route into fixed or external inputs
@@ -24,6 +26,8 @@ carrier, although the inherited branch here is explicitly nonempty free.
 No phase equality, selected C-pair energy law, contraction, or full P9.9
 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

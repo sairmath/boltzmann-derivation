@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTailResidualTransport
-import Boltzmann.Molecule.ActualTerminalStepTransport
+module
+
+public import Boltzmann.Molecule.FiniteTailResidualTransport
+public import Boltzmann.Molecule.ActualTerminalStepTransport
 
 /-!
 # Actual complete-tree residual transport on measurable strict events
@@ -20,6 +22,8 @@ This retains every dimension, real epsilon, empty schedule and fixed/empty
 end. It proves an event-level residual transport, not a native contact
 source identity, profile limit or completed Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

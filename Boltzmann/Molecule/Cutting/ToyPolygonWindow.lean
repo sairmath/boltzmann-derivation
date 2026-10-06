@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonTimes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonTimes
 
 /-!
 # Original polygon crossing times in the two-layer window
@@ -9,6 +11,8 @@ the already-proved literal crossing formula to this angle. Every crossing
 of distinct original labels is then classified against the physical time
 window; no pairing or atom correspondence is inferred from a count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

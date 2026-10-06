@@ -1,4 +1,6 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # Every-position continuity of uniformly spatial-Lipschitz representatives
@@ -10,6 +12,8 @@ continuous parameter sections at every position, on a sequential parameter
 space. No parameter measure or joint measurability is assumed, and no
 almost-everywhere velocity statement is upgraded to every velocity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

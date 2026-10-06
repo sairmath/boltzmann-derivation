@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5MixedWordAssemblyComparison
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.CanonicalCReductionUniqueness
-import Boltzmann.Molecule.ActualCReductionIncidenceComparison
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordAssemblyComparison
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.CanonicalCReductionUniqueness
+public import Boltzmann.Molecule.ActualCReductionIncidenceComparison
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
 
 /-!
 # The actual deleted mixed word compared with its original C molecule
@@ -13,6 +15,8 @@ path. The existing all-O state transport and trajectory equality retain
 every original particle; the established physical incidence comparison is
 then applicable without an assumed target history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

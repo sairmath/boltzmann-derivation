@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
-import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
-import Boltzmann.Statistical.ContactBoundary
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
+public import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+public import Boltzmann.Statistical.ContactBoundary
 
 /-!
 # Contact-null boundary choices in the full original nested weight
@@ -11,6 +13,8 @@ null. Propagating that actual input AE equality through every genuine
 mixed source step proves boundary-choice independence of the ENTIRE
 original nested weight. Pointwise contact values remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

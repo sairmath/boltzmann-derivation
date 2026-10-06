@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Uniqueness of maximal linear pieces at shared times
@@ -13,6 +15,8 @@ uniqueness of C-molecule topological reductions.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

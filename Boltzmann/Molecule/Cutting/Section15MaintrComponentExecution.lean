@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
-import Boltzmann.Molecule.Cutting.Section15MaintrComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponents
 
 /-!
 # Section 15: recorded actual componentwise SELECT2/cut-S/DOWN execution
@@ -17,6 +19,8 @@ The companion component specification proves that a complete disjoint
 component list remains intact until each member is processed. No equality
 with an independently chosen global SELECT2 run is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalOAlternativeGain
-import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalOAlternativeGain
+public import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform original-source logarithmic gain for the legal outgoing O slot
@@ -29,6 +31,8 @@ This is a pointwise-bounded measurable-test result on the literal original
 retained-bottom regular source. Other orientations, distinct layers,
 ambient essential-norm transfer, physical Delta and full P9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

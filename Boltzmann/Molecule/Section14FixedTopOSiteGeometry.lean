@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
 
 /-!
 # Geometry of a single-site fixed cut, port by port (node B4)
@@ -23,6 +25,8 @@ ov-segment).
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

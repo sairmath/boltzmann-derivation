@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
-import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
-import Boltzmann.HardSphere.AlexanderMatchingEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+public import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
+public import Boltzmann.HardSphere.AlexanderMatchingEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
 
 /-!
 # Constructed literal interval witnesses for actual matching transitions
@@ -14,6 +16,8 @@ interval, including both incoming observation states. This constructs
 the interval-transition interface from physical matching trajectories;
 no realization certificate is assumed for an arbitrary quotient map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

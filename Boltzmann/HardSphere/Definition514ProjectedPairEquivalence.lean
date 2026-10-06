@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedComponentFreeFlight
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedComponentFreeFlight
 
 /-!
 # Pair predicates on an actual Definition 5.14 component projection
@@ -15,6 +17,8 @@ All statements concern the projection of one supplied global certificate.
 They do not identify the projected rule with an independently evaluated
 component oracle and do not assert a flow or Penrose-operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

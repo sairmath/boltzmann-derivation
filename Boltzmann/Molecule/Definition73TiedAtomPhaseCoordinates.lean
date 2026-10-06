@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73TiedAtomIncomingLines
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73TiedAtomIncomingLines
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
 
 /-!
 # Exact four-line phase coordinates at distinct equal-time atoms
@@ -19,6 +21,8 @@ All real original times and both atom kinds are retained. This is a
 REFERENCE volume identity; the complement is not integrated out or
 normalized, and no actual history independence or time-nullity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

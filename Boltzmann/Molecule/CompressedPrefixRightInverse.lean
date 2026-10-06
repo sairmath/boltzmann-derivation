@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
+module
+
+public import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
 
 /-!
 # Exact right inverse on consumed-compatible original histories
@@ -22,6 +24,8 @@ normal, future completion or extra incoming coordinate is assumed. This
 closes prefix recovery, not the separate child-reader commutation between
 the compressed/restored original chart and the actual cut output chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

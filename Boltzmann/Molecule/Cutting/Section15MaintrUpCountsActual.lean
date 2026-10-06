@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsComponentShapes
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsNoFortyFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsComponentShapes
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsNoFortyFour
 
 /-!
 # Structural counts of the full actual MAINTRUP Option 2 execution
@@ -15,6 +17,8 @@ of this structural theorem. Original NoTwo remains an explicit internal
 source prerequisite. Native empty-end components are not classified by
 the elementary atom-shape predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

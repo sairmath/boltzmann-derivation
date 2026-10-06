@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
-import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+public import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
 
 /-!
 # Actual component joined-pair interaction events
@@ -17,6 +19,8 @@ context-existence, edge-alignment, rule-equivariance or local-flow premise.
 This does not yet reindex the whole pair product or identify the certified
 overlap-order factor with the paper's pair-composed-time order event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

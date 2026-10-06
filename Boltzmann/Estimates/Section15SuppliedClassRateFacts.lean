@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92TruncationMemberFacts
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeCore
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
-import Boltzmann.Estimates.Section15QuantitativeCountFiber
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberFacts
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeCore
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
+public import Boltzmann.Estimates.Section15QuantitativeCountFiber
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
 
 /-!
 # Section 15: the per-leaf source facts of `M°` and of `M°^{+chosen}`
@@ -40,6 +42,8 @@ isomorphic, at the top the occurring lines, atoms and rank are unchanged).
 
 Nonclaims: no integral, rate or Section 9.2 estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

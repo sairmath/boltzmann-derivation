@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledFrontierInput
-import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledFrontierInput
+public import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
 
 /-!
 # Actual live virtual phases of growing atom-output histories
@@ -23,6 +25,8 @@ injectivity, aligned phase copy or input-distribution hypothesis is used.
 This is an exact measurable reader, not a live marginal nonsingularity,
 normalization, physical-indicator or Delta-product assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionResidualContact
+module
+
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
 
 /-!
 # Every actual reduction atom is regular or is a literal grazing overlap
@@ -21,6 +23,8 @@ particle or phase alignment, nongrazing, whole domain D, time injectivity,
 global admissibility, extra dimension or diameter hypothesis is supplied.
 This is pointwise geometry, not a grazing-nullity or prescribed-flow claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

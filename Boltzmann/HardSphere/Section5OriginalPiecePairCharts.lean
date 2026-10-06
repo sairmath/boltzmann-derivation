@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalPiecePhysicalCharts
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPiecePhysicalCharts
 
 /-!
 # The same unordered physical pair across original piece charts
@@ -9,6 +11,8 @@ its deletion count cast. The full native/piece comparison followed by the
 original piece labeling is exactly its own deletion count cast. Neither
 pair identity is an extra compatibility premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

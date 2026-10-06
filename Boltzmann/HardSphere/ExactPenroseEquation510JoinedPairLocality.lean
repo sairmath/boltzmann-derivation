@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510Middle
-import Boltzmann.HardSphere.PartialDynamicsFunctionLocality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510Middle
+public import Boltzmann.HardSphere.PartialDynamicsFunctionLocality
 
 /-!
 # Locality of the joined-pair factors in equation (5.10)
@@ -19,6 +21,8 @@ extra locality hypothesis is required for the joined-pair factor.  Locality
 of the separate certified overlap-order factor remains a distinct
 obligation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

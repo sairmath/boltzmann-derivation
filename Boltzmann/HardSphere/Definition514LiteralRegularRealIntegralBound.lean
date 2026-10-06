@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514LiteralEquation78InputFactorization
-import Boltzmann.HardSphere.Definition514FullRegularAssociatedIntegralProduct
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Definition514LiteralEquation78InputFactorization
+public import Boltzmann.HardSphere.Definition514FullRegularAssociatedIntegralProduct
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Derived original L1 and real regular bound for the literal input
@@ -27,6 +29,8 @@ schedules/presentations and source-inherited boundary conventions remain
 explicit. This is regular-only; no complete Delta, general fixed-end
 integral, physical-prescription indicator identity or P7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

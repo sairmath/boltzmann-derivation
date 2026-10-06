@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentLines
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentLines
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
 
 /-!
 # Literal phases and ordered atom data of the root-segment split
@@ -11,6 +13,8 @@ local phase pair, signed time, printed residual and incoming flux, before
 any measure is imposed. These are the actual data for Point 4's operator
 comparison; pointwise factor equality alone is not measure equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

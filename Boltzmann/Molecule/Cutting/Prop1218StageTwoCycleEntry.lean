@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearSource
 
 /-!
 # Entry conditions at a cycle of the original census trace
@@ -16,6 +18,8 @@ original large carrier. The selected anchor's actual component lies there
 as well. No new region, Run, contact assignment, or numerical certificate is
 chosen, and no current canonicality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

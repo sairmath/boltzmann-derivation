@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterDownRun
-import Boltzmann.Molecule.Section14ClusterNativePair
+module
+
+public import Boltzmann.Molecule.Section14ClusterDownRun
+public import Boltzmann.Molecule.Section14ClusterNativePair
 
 /-!
 # Physical cyclic clusters produce actual positive-pair replay blocks
@@ -9,6 +11,8 @@ complete native execution, its tally and both literal replay maps already
 produced for the cluster. The native rank comparison and Proposition
 12.2(3) force a pair in this same block, alongside its zero Four count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

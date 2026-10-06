@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72BoundedLayerCode
-import Boltzmann.Molecule.Cutting.Prop123Components
+module
+
+public import Boltzmann.HardSphere.Proposition72BoundedLayerCode
+public import Boltzmann.Molecule.Cutting.Prop123Components
 
 /-!
 # Original singleton-layer incidence coordinates
@@ -11,6 +13,8 @@ empty-root theorem bound the original empty-edge coordinate by crossings.
 These readers apply in particular to the already defined single-layer T
 family, whose original carrier bounds will be reused separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

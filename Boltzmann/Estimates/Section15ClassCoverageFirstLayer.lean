@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15ClassCoverageSupply
-import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
+module
+
+public import Boltzmann.Estimates.Section15ClassCoverageSupply
+public import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
 
 /-!
 # Section 15 class coverage: the first layer (zero prior)
@@ -43,6 +45,8 @@ whole-class PLUS.
 Nonclaims: no bound of a whole-class PLUS is proved, and nothing about
 Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

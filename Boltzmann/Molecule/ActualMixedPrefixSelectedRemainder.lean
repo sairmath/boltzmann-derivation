@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualLiteralMixedNormalAngular
-import Boltzmann.Molecule.NormalizedSelectedPairingTonelli
-import Boltzmann.Molecule.ActualSelectedSpineIncomingNormalization
+module
+
+public import Boltzmann.Molecule.ActualLiteralMixedNormalAngular
+public import Boltzmann.Molecule.NormalizedSelectedPairingTonelli
+public import Boltzmann.Molecule.ActualSelectedSpineIncomingNormalization
 
 /-!
 # Actual mixed prefix outside a selected normalized native remainder
@@ -21,6 +23,8 @@ This combines finite mixed normal-prefix and separated O-tail coverage;
 it does not insert kept-two gaps between C-prefix nodes, implement the
 C844 retained-fixed-tree splice, or claim unrestricted (9.66)/P8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

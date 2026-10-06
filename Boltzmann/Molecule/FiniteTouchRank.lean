@@ -1,5 +1,7 @@
-import Mathlib.Data.Finset.Sort
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Exact ranks of finite participating-event sets
@@ -19,6 +21,8 @@ There are no trajectory, time-window, layer, incidence or path-certificate
 assumptions here. In particular these lemmas do not themselves assert the
 well-formedness of a molecule or an associated reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

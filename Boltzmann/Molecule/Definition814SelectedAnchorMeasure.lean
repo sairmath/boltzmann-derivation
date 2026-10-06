@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # Proposition 8.14: selected-chain and anchor-star Dirac measures
@@ -21,6 +23,8 @@ Definition 8.12(3) associated-variable assignment are separate dependencies.
 The equality proved here is between normalized measures on this ordered
 implementation carrier, not yet a source-carrier cutting-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97PlusMagnitudeSupport
-import Boltzmann.Molecule.Definition73Equation78PlusInput
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97PlusMagnitudeSupport
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
 
 /-!
 # The qualified error input is the same original PLUS magnitude
@@ -11,6 +13,8 @@ magnitude, including the single gain factor and all original clocks.
 This also identifies its regular-contact support with the existing signed
 PLUS support. It does not normalize the regular family or change a measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

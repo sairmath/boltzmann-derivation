@@ -1,6 +1,8 @@
-import Boltzmann.Basic.Measure
-import Boltzmann.HardSphere.FreeFlight
-import Boltzmann.HardSphere.OriginalFlow
+module
+
+public import Boltzmann.Basic.Measure
+public import Boltzmann.HardSphere.FreeFlight
+public import Boltzmann.HardSphere.OriginalFlow
 
 /-!
 # Modified hard-sphere dynamics
@@ -22,6 +24,8 @@ certificate and almost-everywhere well-definedness predicates, but proves no
 general existence theorem.  A total realization used to define the flow map is
 explicitly supplied as data.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

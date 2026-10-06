@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAttachedPrefixSuccessor
-import Boltzmann.Molecule.ActualPrefixFreshness
+module
+
+public import Boltzmann.Molecule.ActualAttachedPrefixSuccessor
+public import Boltzmann.Molecule.ActualPrefixFreshness
 
 /-!
 # The actual successor angular tuple is the old tuple times one new tuple
@@ -10,6 +12,8 @@ tuple are integrated. No unused angular mass and no outside normal choice
 is introduced. The base radius remains plain volume; all Jacobians belong
 to the actual reconstruction weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

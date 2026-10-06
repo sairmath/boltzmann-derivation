@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeComplementProfileLimit
-import Boltzmann.Molecule.OriginalHybridDecodedReader
+module
+
+public import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+public import Boltzmann.Molecule.OriginalHybridDecodedReader
 
 /-!
 # Same-profile limit on the original joint hybrid vector/clock source
@@ -26,6 +28,8 @@ Empty components and clocks remain. The target is the existing original-
 bottom residual-Dirac Q pairing, not a physical Q or full Delta assertion.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

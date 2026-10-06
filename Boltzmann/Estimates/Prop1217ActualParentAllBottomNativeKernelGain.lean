@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualAllBottomNativeKernelGain
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualAllBottomNativeKernelGain
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Parent-anchored all-bottom native kernels with genuine pointwise gains
@@ -16,6 +18,8 @@ lower-integral gains, with original fixed flags, raw states, signed clocks,
 D, common threshold and p+3 exponent. No equality between two independently
 chosen conditional kernels at a singular boundary is asserted or needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

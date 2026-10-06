@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 
 /-!
 # A measurable Gaussian density limit of the actual positive iteration
@@ -19,6 +21,8 @@ point, not merely almost everywhere. No derivative convergence, fixed
 point, mild equation, ordinary Bol bound, or identification with another
 solution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

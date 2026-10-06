@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ReverseTally
-import Boltzmann.Molecule.Cutting.Prop132ReverseOneConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReverseTally
+public import Boltzmann.Molecule.Cutting.Prop132ReverseOneConnections
 
 /-!
 # Original general C/O 2CONNDN gain on one decoded complete execution
@@ -9,6 +11,8 @@ reversal and exchanged original layers. The general C/O source and piece
 correspondences decode the same chronological tally and its exact counts.
 Original upper M1/M2 and lower full components supply the dual (13.1).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

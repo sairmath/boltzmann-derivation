@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
 
 /-!
 # Actual intermediate live configuration paired with the complete later history
@@ -17,6 +19,8 @@ kernel, not an assumed alignment or a conditional marginal package.
 Positive radius and dimension enter only the established contact reversal.
 The exact terminal raw-source and cut-anchor consumers are subsequent steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

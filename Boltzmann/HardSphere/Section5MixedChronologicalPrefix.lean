@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTouchRank
-import Mathlib.Data.Fintype.Sum
+module
+
+public import Boltzmann.Molecule.FiniteTouchRank
+public import Mathlib.Data.Fintype.Sum
 
 /-!
 # Original C-prefix counts inside the merged C/O chronology
@@ -10,6 +12,8 @@ the literal original C-prefix. A C step advances that prefix once; an O
 step leaves it unchanged. These are finite reader identities for the actual
 mixed-word construction, not a second source or summation carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

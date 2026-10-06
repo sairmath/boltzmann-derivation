@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
-import Boltzmann.HardSphere.CanonicalCollisionLinePhasePersistence
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+public import Boltzmann.HardSphere.CanonicalCollisionLinePhasePersistence
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Genuine phases on the actual collision word's gap edges
@@ -20,6 +22,8 @@ This module constructs phases and proves port readers only. It does not
 claim an assembled global trajectory equality, layer data, a maximal-piece
 bijection, a prescribed reduction or measurable event-code selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

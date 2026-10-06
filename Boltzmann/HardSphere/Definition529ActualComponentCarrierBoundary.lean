@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition529PhysicalComponentChart
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
+module
+
+public import Boltzmann.HardSphere.Definition529PhysicalComponentChart
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
 
 /-!
 # Actual equation-(5.10) carrier boundaries on Definition-5.14 components
@@ -26,6 +28,8 @@ component reconstructions. No cluster-indicator comparison, certified-order
 split, local selected forest, or complete equation-(5.14)/(5.59) identity is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

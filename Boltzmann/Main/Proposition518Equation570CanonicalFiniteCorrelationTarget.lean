@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation570CumulantDependencyOverride
+module
+
+public import Boltzmann.Main.Proposition518Equation570CumulantDependencyOverride
 
 /-!
 # Canonical finite-carrier target for equation (5.70)
@@ -54,6 +56,8 @@ dependency override requires that normalization separately.  No unconditional
 full equation (5.79), printed equation (5.81), complete equation (5.82),
 Proposition 5.18, estimate, rate, or Theorem 1 follows.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

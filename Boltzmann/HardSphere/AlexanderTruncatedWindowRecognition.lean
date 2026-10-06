@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyRecognition
-import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyRecognition
+public import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
 
 /-!
 # Geometric truncated flight tests recognize the same physical trajectory
@@ -8,6 +10,8 @@ The least-event argument starts at an arbitrary absolute clock and keeps
 its actual earlier word. Global finiteness is the theorem for the concrete
 rule, not a caller-supplied premise. No history-erasing restart is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

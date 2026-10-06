@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532Normalization
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Normalization
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Equation (5.32) on exact root and non-root carriers
@@ -44,6 +46,8 @@ label interval, and positivity of physical labels.  No arbitrary
 physical-isomorphism covariance, Definition-5.11 quotient descent, equation
 (5.34), or construction of the Penrose family is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

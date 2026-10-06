@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityAEConstraint
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityAEConstraint
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # The original small-axis incoming branch gives genuine source L1 and epsilon gain
@@ -23,6 +25,8 @@ that delta is at most one. Original epsilon factor, fixed tuple and native
 sphere measure remain unchanged. Reconstructing the original second-clock
 witness, mixed-fixed cut (9.26), physical indicators and full P9.3 are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

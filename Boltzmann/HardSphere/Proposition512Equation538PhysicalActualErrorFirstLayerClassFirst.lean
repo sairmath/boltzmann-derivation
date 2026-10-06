@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst
 
 /-!
 # First-layer physical actual-error class-first construction
@@ -14,6 +16,8 @@ compatibility remain explicit.  In particular, it does not infer joint `L1`
 from fixed-head tail slices or from an integrated signed marginal, and it does
 not assert ambient-coordinate covariance of the retained error operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

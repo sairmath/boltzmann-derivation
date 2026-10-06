@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainExactF
-import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainExactF
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
 
 /-!
 # The exact finite chain family lacks counted-line upper atom coverage
@@ -14,6 +16,8 @@ The quantifiers remain `forall n, exists parameters`. This does not supply
 one parameter tuple for the whole family, a phase-space Good33 certificate,
 or a counterexample to the full physical proposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

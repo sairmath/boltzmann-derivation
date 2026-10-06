@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # The graph carrying Proposition 7.2's collision count
@@ -51,6 +53,8 @@ stays open at that point.
 
 Nothing here claims Proposition 7.2 or any part of it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

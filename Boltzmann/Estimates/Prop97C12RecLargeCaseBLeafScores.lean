@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeLeafContinuationWord
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeLeafContinuationWord
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
 
 /-!
 # Scores of continued and replaced leaves (cc, P12.11 Case B)
@@ -24,6 +26,8 @@ the corrected scores of both kinds of leaves:
 
 Nonclaims: no choice of plan, no count of a particular family, no payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

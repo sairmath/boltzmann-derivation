@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
-import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
+public import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
 
 /-!
 # Classify an actual selectively repaired native tree
@@ -13,6 +15,8 @@ and retained component-empty leaves create no fictitious positions.
 This is a compositional tree interface; source clients must construct
 the tree and prove its leaf shapes and actual same-reader B-goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

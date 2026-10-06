@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Estimates.LatticeBallsCoverDimension
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
 
 /-!
 # Exact nearby-lattice localization for the density part of Appendix A
@@ -15,6 +17,8 @@ outgoing collision velocity. No essential bound is promoted to pointwise,
 and no continuity, collision estimate, lattice counting bound, dyadic
 summability, or Bol-norm propagation is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 
 /-!
 # Disjoint contacts at the SAME genuinely selected event time are null
@@ -16,6 +18,8 @@ transport image of a positive-radius sphere. This is reference-volume
 geometry, not an independence assumption on physical history measures.
 Transport through actual words and AE trajectory claims are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

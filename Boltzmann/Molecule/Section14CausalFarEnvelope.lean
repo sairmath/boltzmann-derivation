@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual 33A event as a causal local envelope
@@ -9,6 +11,8 @@ explicit indicator has no later-terminal dependence. It can therefore be
 retained while later variables are integrated, and is the test supplied
 to the actual 33A native gain for (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

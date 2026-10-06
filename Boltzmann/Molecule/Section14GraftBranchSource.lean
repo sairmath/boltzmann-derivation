@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14GraftBranchGeometry
-import Boltzmann.Molecule.EmptyLineMolecule
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchGeometry
+public import Boltzmann.Molecule.EmptyLineMolecule
 
 /-! # Proposition 14.4: original certified sources of graft branches
 
@@ -7,6 +9,8 @@ The absent branch uses the existing one-particle empty incidence. Occupied
 branches use the exact original representatives. These maps recover their
 existing path certificates for the literal root-graft construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

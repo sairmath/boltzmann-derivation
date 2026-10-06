@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineDyadicConsumer
-import Boltzmann.Estimates.ActualEndDyadicSupremum
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineDyadicConsumer
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
 
 /-!
 # Actual finite selected-spine dyadic supremum consumer
@@ -12,6 +14,8 @@ its literal original-end cardinality includes fixed and isolated empty ends.
 No new scalar estimate, source identity or operator-norm premise is assumed.
 This is the (9.69)--(9.71) finite O-spine consumer, not volume/gain completion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

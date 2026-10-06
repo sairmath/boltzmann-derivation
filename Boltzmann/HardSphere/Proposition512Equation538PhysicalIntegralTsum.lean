@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
-import Boltzmann.HardSphere.Proposition512Equation536CurrentSignedSector
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentSignedSector
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
 
 /-!
 # The strict physical complement-fiber integral--series boundary
@@ -30,6 +32,8 @@ majorant, or the physical fiber-to-flow identification.  No outer retained
 sum, tail-index shift, Definition-5.11 orbit collapse, or complete equation
 (5.38) is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

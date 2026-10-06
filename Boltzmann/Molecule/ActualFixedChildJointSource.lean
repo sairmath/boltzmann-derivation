@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
 
 /-!
 # Actual fixed-child joint native source and original-profile L1 transport
@@ -11,6 +13,8 @@ signed integrals. No aggregate inverse, extra embedding or assumed source
 law is required; the explicit Integrable premise is the existing original
 profile consumer's output, not a replacement for that proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

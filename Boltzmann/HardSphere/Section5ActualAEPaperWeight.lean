@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractions
-import Boltzmann.HardSphere.Section5ActualAEGeometricHistory
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractions
+public import Boltzmann.HardSphere.Section5ActualAEGeometricHistory
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
 
 /-!
 # The literal three factors of (5.10) on actual AE subset dynamics
@@ -14,6 +16,8 @@ paper-side definition. Choice independence is a separate theorem. Nonzero
 full support directly consumes the proved actual closed geometric history;
 no initial partition or legacy total realization is postulated.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

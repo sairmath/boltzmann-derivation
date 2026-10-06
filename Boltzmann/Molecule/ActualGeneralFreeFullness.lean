@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
 
 /-!
 # Fullness along the actual general-cut free side
@@ -10,6 +12,8 @@ selection. This supplies the structural premise for repeated actual
 free-before-fixed native source insertion, without assuming child fullness.
 No empty component, fixed-side output or edge form is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

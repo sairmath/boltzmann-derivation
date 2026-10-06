@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRun
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.ActualOperationGraft
-import Boltzmann.Molecule.ActualGeneralFreeFullness
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksRun
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.ActualOperationGraft
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
 
 /-!
 # Refined co-spine blocks, II: iterated free outputs read in the target
@@ -32,6 +34,8 @@ later blocks.
 
 Nonclaims: no measure, kernel or co-spine is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
 
 /-!
 # Original integral partition by sparse uniform-witness and far cells
@@ -11,6 +13,8 @@ has the explicit polynomial^k times exponential-support cost.
 This is the decomposition interface; actual piece-factor integration
 must still be connected to these uniform witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

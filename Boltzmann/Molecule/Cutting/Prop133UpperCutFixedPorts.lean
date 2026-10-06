@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFirstMark
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFirstMark
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
 
 /-!
 # Actual new fixed ports after cutting the whole original upper layer
@@ -9,6 +11,8 @@ an intact original upper-crossing witness. Two such ports have different
 particle lines in both C and O cases, and no-repeat gives different upper
 witnesses. Thus two new fixed ports force the original M2 predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

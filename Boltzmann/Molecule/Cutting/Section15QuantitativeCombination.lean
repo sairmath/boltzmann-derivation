@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Section 15: the good/bad budget (15.2) from its two cases
@@ -38,6 +40,8 @@ bad-count bound `#bad(M_<ℓ) ≤ s - κ` -- are explicit hypotheses to be suppl
 by their producers.  Nothing here constructs an operation sequence, a cut, or a
 molecule, and nothing here asserts Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

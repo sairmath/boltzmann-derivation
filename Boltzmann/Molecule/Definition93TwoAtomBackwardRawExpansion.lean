@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+module
+
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
 
 /-!
 # The actual two-step backward raw-state expansion
@@ -22,6 +24,8 @@ This is an exact two-step recursion formula, not the two-atom top carrier
 chart, a new schedule theorem, a fixed-bottom disintegration, or the full
 mixed-fixed cutting identity (9.26).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

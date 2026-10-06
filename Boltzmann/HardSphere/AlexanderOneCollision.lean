@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Contact
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import Boltzmann.HardSphere.Contact
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!
 # An explicit nongrazing one-collision branch
@@ -17,6 +19,8 @@ other pairs is a separate branch-selection condition.
 The results here do not assume or assert volume preservation of this
 configuration-dependent collision map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

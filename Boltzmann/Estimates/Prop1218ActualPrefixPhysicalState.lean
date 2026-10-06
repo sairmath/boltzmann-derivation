@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
 
 /-!
 # Original physical state readers on the same actual partial prefix
@@ -9,6 +11,8 @@ strict parent-time order also survive each certified surgery, including
 prefixes with retained O atoms. No target state, regularity, phase alignment,
 clock convention, completed all-O deletion or splitting data is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalUnionMaskedProfileSourceLimit
-import Boltzmann.Molecule.ActualUnionSourceNestedFactors
+module
+
+public import Boltzmann.Molecule.OriginalUnionMaskedProfileSourceLimit
+public import Boltzmann.Molecule.ActualUnionSourceNestedFactors
 
 /-!
 # Actual three-output profiles on their original union source
@@ -28,6 +30,8 @@ on the SAME original union source, not a disintegration into a whole nested
 cut-source measure or a conditional fixed-bottom law. Physical indicator
 tests, general mixed-fixed composition and unrestricted Delta are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

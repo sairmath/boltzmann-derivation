@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedTerminalNaturality
-import Boltzmann.HardSphere.Section5RetainedAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5RetainedTerminalNaturality
+public import Boltzmann.HardSphere.Section5RetainedAllowedNaturality
 
 /-!
 # Intrinsic retained AL-prime across distinct containing sectors
@@ -10,6 +12,8 @@ ordered Penrose carrier producers are applied to two independently chosen
 splits in distinct sectors. No dynamics is reproved or source forest alignment
 assumed. The accepted same-sector implementation stays unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

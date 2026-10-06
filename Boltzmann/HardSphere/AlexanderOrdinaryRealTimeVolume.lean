@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientConull
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientConull
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
 
 /-!
 # Actual physical volume transport through the ordinary representative carrier
@@ -18,6 +20,8 @@ pushforward equality. No ordinary-flow volume certificate, measurable
 inverse or collision count is assumed. The complement remains explicitly
 uncertified as physical, including outgoing representatives there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

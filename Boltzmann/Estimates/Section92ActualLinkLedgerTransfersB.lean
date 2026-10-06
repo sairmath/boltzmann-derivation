@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkInputsB
-import Boltzmann.Estimates.Section92ActualLinkActualLedgerB
-import Boltzmann.Estimates.Section92ActualFortyFourTransfersDerivedB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkInputsB
+public import Boltzmann.Estimates.Section92ActualLinkActualLedgerB
+public import Boltzmann.Estimates.Section92ActualFortyFourTransfersDerivedB
 
 /-!
 # The ledger route of Section 9.2: the deficit ledger input
@@ -60,6 +62,8 @@ them) and the factorization of the fold's test in the matched empty-end
 coordinates; for an empty end created by deleting the only O-atom of its line
 the test couples its coordinate to the O-partner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

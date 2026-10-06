@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
-import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
+public import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
 
 /-!
 # Source-piece flow on the original reduction support
@@ -13,6 +15,8 @@ Weights and observations may have infinite integral.
 This does not identify that support with a product of piece supports, or
 identify literal raw fibers after changing a map on a source null set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

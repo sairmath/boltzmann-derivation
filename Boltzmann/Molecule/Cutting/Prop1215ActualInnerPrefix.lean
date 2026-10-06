@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
-import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
+public import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 
 /-!
 # Construct the actual inner Option 1 prefix from the full free band
@@ -12,6 +14,8 @@ steps and contribute zero Four cost. The same concatenated original run
 retains the exact four chronological blocks and pays only the original
 outside component count and original isolated-family count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

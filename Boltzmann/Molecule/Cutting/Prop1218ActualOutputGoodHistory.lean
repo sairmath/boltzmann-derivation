@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 
 /-!
 # Physical output goodness reads the same history and inherited links
@@ -9,6 +11,8 @@ Decode such an edge through the actual restriction and untouched raw-cut
 fiber: the resulting link uses precisely the original edges of these ports.
 No new link or cut ordering is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.InteractionIndicators
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
 
 /-!
 # The one-layer cluster expansion
@@ -25,6 +27,8 @@ Equation (5.6) sums over an explicitly supplied exact enumeration of
 unordered component families.  Its family type and exactness predicate are
 data; this avoids silently quotienting ordered enumerations by permutations.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularMarkedProductsSymmetry
-import Boltzmann.HardSphere.Section5ActualEquation561ClassSum
-import Boltzmann.HardSphere.Section5ActualRawCumulantRootNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularMarkedProductsSymmetry
+public import Boltzmann.HardSphere.Section5ActualEquation561ClassSum
+public import Boltzmann.HardSphere.Section5ActualRawCumulantRootNormalization
 
 /-!
 # Canonical AE symmetry of the actual next raw cumulant
@@ -10,6 +12,8 @@ class products. Strong induction removes its proper-subset terms. Each
 lower-order comparison uses the genuine increasing-root normalization,
 and its conull set is pulled to all roots by the actual restriction map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

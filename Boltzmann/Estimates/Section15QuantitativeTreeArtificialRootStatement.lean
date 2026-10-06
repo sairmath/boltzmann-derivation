@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Section 15 tree, file 10: artificial roots on `M°` (statements)
@@ -28,6 +30,8 @@ This module freezes the definitions and target statements of file 10 as
 Nonclaims: no proof of Proposition 9.7 is given or assumed here; the
 qualification target is a membership statement only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

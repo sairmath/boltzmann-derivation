@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Append the same zero-Four cleanup to a tally with good 33B pieces
@@ -8,6 +10,8 @@ and nonnegative good count preserve the following tally's gain under the
 same physical D. The literal append preserves goodness of every 33B
 piece and has no 44 piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

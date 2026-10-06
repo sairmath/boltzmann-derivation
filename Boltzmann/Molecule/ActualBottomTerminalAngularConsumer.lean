@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualBottomTerminalGeometry
-import Boltzmann.Molecule.RetainedBottomTerminalAngular
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.ActualBottomTerminalGeometry
+public import Boltzmann.Molecule.RetainedBottomTerminalAngular
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
 
 /-!
 # An actual whole-{3} bottom terminal inside the complete continuation
@@ -20,6 +22,8 @@ This is one exact normalized substitution, not extraction through a prefix,
 multiple selected operators, a global epsilon-factor redistribution, or a
 new source theorem for arbitrary trees. No component or clock is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

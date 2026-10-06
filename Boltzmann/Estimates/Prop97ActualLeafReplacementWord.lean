@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
-import Boltzmann.Estimates.Prop97ActualLeafTallyWord
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
+public import Boltzmann.Estimates.Prop97ActualLeafTallyWord
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # One same-cell word for actual retained or replaced leaf executions
@@ -14,6 +16,8 @@ The old target, trace, physical restriction and clocks remain identical.
 The existing real legal execution and whole-start certificates suffice;
 no classification, gain or successful numerical budget is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

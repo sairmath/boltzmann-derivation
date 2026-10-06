@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFamilyDown
-import Boltzmann.Molecule.Cutting.Prop132LowerDown
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFamilyDown
+public import Boltzmann.Molecule.Cutting.Prop132LowerDown
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Complete lower cutting with one 33A per original connection-free component
@@ -11,6 +13,8 @@ Reduction 2(ii) excludes its full components, so this last DOWN also has
 zero Four. The same chronological complete tally retains every selected
 33A and contains neither 33B nor 44.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

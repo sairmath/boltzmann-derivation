@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualMixedSelectedSpine
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.Section15ComponentQualification
-import Boltzmann.Molecule.ActualSmallTerminalThree
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedSpine
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.Section15ComponentQualification
+public import Boltzmann.Molecule.ActualSmallTerminalThree
 
 /-!
 # Actual terminal sets selected on an existing mixed C/O free spine
@@ -16,6 +18,8 @@ source is full. Full leaves and two-piece fixed leaves are excluded internally.
 This does not construct a Selection for an arbitrary CutTree, identify a
 remaining operator, or assert an arbitrary-angular flux/readback identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

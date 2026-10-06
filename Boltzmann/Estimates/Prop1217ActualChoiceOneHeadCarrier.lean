@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
-import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
-import Boltzmann.Estimates.Prop1217SourceAfterFixingActualFree
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
+public import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
+public import Boltzmann.Estimates.Prop1217SourceAfterFixingActualFree
 
 /-!
 # The actual free carrier of the same original Choice1 head
@@ -18,6 +20,8 @@ Only the two selected port phases are read back here through the existing
 actual output reader. This is geometry and pointwise physical readback;
 it does not reconstruct the same signed observable or assert an integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

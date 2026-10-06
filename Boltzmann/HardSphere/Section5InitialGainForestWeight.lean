@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation571InitialGainForest
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+module
+
+public import Boltzmann.HardSphere.Equation571InitialGainForest
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 
 /-!
 # Corrected initial forest weight
@@ -9,6 +11,8 @@ The selected initial links keep their original distance factors and their
 individual contact-boundary conventions. The equation-(5.79) readback is
 the original `H1` gain times precisely the selected `L2` edge product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

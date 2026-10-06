@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Remark105
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Remark105
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Original same-line transport from a Y anchor
@@ -14,6 +16,8 @@ are those of the SAME original incidence.
 No global survivor line-convexity or extra connection/survival premise is
 used. A partner endpoint whose middle component is outside Y is not covered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

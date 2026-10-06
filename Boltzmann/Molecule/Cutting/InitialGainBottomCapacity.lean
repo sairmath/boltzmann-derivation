@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
+module
+
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
 
 /-!
 # The actual bottom-port capacity of selected singleton gains
@@ -9,6 +11,8 @@ from the molecule's proved bottom valence, not from a new counting
 assumption. This is the unary counterpart of the initial-link capacity
 used by the Section 12 initial-support branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

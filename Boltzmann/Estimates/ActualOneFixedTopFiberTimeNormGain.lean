@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-TOP time center may depend on the fixed tuple
@@ -28,6 +30,8 @@ law or parameter-measurability premise is added. This is the continuous
 compact sharp-time subclass and time alternative, not unrestricted Delta,
 the other alternatives of (9.14) or full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

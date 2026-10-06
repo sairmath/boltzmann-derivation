@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop133NativeMarkedDown
-import Boltzmann.Molecule.Cutting.Prop133NativeFixedGeometry
-import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
-import Boltzmann.Molecule.Cutting.Prop133LowerConnected
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativeMarkedDown
+public import Boltzmann.Molecule.Cutting.Prop133NativeFixedGeometry
+public import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
+public import Boltzmann.Molecule.Cutting.Prop133LowerConnected
 
 /-!
 # Actual original DOWN on a connection-free post-upper-cut component
@@ -11,6 +13,8 @@ connection-free degrees therefore supply a source mark. Materialize this
 same component as an actual retained output, run original DOWN, and decode
 the same tally once. Four is zero and two current marks force a 33A output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

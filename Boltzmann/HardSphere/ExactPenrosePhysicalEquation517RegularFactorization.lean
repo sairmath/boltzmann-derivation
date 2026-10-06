@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ErrorMajorant
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ErrorMajorant
 
 /-!
 # Strict physical regular factorization in equation (5.17)
@@ -25,6 +27,8 @@ factorization; those are precisely the remaining geometric and dynamical
 inputs.  No representative is selected from a quotient, and no error,
 integration, factorial, covariance, or equation-(5.32) claim is made here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

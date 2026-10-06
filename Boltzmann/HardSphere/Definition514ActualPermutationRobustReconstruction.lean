@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514AssembledRetainedMarkedRecovery
-import Boltzmann.HardSphere.Definition514AssembledNormalizedSingleRecovery
-import Boltzmann.HardSphere.Definition514AssembledCanonicalAllocationRecovery
-import Boltzmann.HardSphere.Definition514PermutationRobustReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledRetainedMarkedRecovery
+public import Boltzmann.HardSphere.Definition514AssembledNormalizedSingleRecovery
+public import Boltzmann.HardSphere.Definition514AssembledCanonicalAllocationRecovery
+public import Boltzmann.HardSphere.Definition514PermutationRobustReconstruction
 
 /-!
 # Constructed permutation-robust decoder of the actual finite assembly
@@ -20,6 +22,8 @@ canonical display order is asserted. This reconstructs actual component
 data, not the outer quotient bijection, pointwise Penrose factorization,
 analytic integrals, or all conclusions of Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

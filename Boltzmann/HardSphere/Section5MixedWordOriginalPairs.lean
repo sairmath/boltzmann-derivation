@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedWordDeletedEdgeCells
-import Boltzmann.HardSphere.Section5OriginalContactEdgeCells
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordDeletedEdgeCells
+public import Boltzmann.HardSphere.Section5OriginalContactEdgeCells
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Mixed-word O atoms recover the original selected edge pairs
@@ -9,6 +11,8 @@ Every selected overlap gives its literal chronological O atom. The same
 actual deletion and terminal isomorphism recover both of its original
 incoming edges, using their actual contact time cells and particle names.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ChronologicalMixedWord

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AlmostEverywhereRegularContactState
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AlmostEverywhereRegularContactState
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
 
 /-!
 # Almost every bottom has no non-strict closure-zero residual state
@@ -32,6 +34,8 @@ No whole time domain, time order/injectivity, solution choice, state-dependent
 AE premise, physical oracle or Remark 7.6 nullity conclusion is used. This
 is a bottom-AE geometric theorem, not unrestricted paper Delta closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

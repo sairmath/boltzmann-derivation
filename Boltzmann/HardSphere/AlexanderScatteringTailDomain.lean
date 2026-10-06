@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
 
 /-!
 # Open nondegenerate free tails on the whole future half-line
@@ -13,6 +15,8 @@ This supplies a local ingredient for a closed-null exceptional-set
 construction, not such a construction itself. No assertion of conullness,
 full-flow invariance or global scattering realization is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

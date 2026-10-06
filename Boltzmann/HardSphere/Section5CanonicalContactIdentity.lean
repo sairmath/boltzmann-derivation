@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Original possible overlaps are determined by contact time and particle pair
@@ -11,6 +13,8 @@ original possible-overlap identity is recovered from its contact time and
 unordered physical pair. This is pointwise and includes empty-line edges;
 no contact-time injectivity or new source equivalence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

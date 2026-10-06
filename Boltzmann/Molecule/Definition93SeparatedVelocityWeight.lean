@@ -1,7 +1,9 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Topology.Algebra.GroupWithZero
-import Mathlib.Topology.Algebra.Support
-import Mathlib.Topology.Order.OrderClosed
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Topology.Algebra.GroupWithZero
+public import Mathlib.Topology.Algebra.Support
+public import Mathlib.Topology.Order.OrderClosed
 
 /-!
 # Literal inverse velocity weights on a separated compact test
@@ -19,6 +21,8 @@ can take k=d-2 in its appropriate dimension regime; this module asserts
 no physical interpretation of natural subtraction in lower dimensions.
 There is no clock, source law, singular-fiber evaluation, or limit claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
 
 /-!
 # Equation-(5.79) `H0` factor-through obstruction boundary
@@ -34,6 +36,8 @@ aggregate identity, or prove an individual cumulant, the full signed equation
 (5.79), estimate (5.71), Proposition 5.18, the zero-time bound, or Theorem 1.
 It introduces no cumulant representation and imports no Main module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

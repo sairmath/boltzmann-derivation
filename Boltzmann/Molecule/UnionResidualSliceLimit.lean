@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # The common normalized-profile limit on the ORIGINAL union residual slice
@@ -38,6 +40,8 @@ profile are explicit. This does NOT yet identify the original union-source
 printed-flux pairing, prove mixed-fixed operator composition, or assert
 unrestricted Delta or physical Q closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

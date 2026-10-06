@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSourceTarget
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSourceTarget
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryIntegral
 
 /-!
 # The actual exceptional error in its finite gain-preserving whole image
@@ -11,6 +13,8 @@ and the proved source injection reindexes this sum once per attained class.
 Weights are defined only on this true finite image using its unique source;
 no coordinate-invariance assertion or extension outside the image is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

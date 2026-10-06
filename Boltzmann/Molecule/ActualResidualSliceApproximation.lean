@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
 
 /-!
 # Approximation on the actual complementary residual slice
@@ -29,6 +31,8 @@ Positive dimension/epsilon and compact continuous Q are explicit. Empty
 atom and complementary vector carriers remain included.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

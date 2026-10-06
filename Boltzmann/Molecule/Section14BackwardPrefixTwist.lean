@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LastAtomSchedule
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Section14LastAtomSchedule
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Proposition 14.2: the actual backward prefix before the twist is unchanged
@@ -10,6 +12,8 @@ recursion gives equality of the existing backward history kernels. Every
 bottom phase, earlier output pair and signed time is retained. Equality
 of a desired history kernel is proved, rather than supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

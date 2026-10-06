@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
-import Boltzmann.Molecule.ActualNormalCStepAngular
-import Boltzmann.Molecule.ActualTopCWeightedReadback
-import Boltzmann.Molecule.ActualNormalCWeightedSupport
+module
+
+public import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+public import Boltzmann.Molecule.ActualNormalCStepAngular
+public import Boltzmann.Molecule.ActualTopCWeightedReadback
+public import Boltzmann.Molecule.ActualNormalCWeightedSupport
 
 /-!
 # Selected co-spine nodes read back their free state
@@ -38,6 +40,8 @@ No pointwise readback for arbitrary free states or zero-flux angles: both
 readbacks hold only almost everywhere, from the regular-contact support of
 the actual sources. No other measure, source law, or estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

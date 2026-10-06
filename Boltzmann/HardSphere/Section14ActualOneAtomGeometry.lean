@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Section14CanonicalPresentations
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Section14CanonicalPresentations
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 
 /-!
 # The original one-atom F geometry for the native Section 14 row
@@ -17,6 +19,8 @@ its sole fixed end selects a unique slot, which may be either zero or one.
 This supplies the geometry needed by the actual one-atom native readback.
 No operator or kernel equality is an input or a conclusion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

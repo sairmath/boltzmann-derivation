@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateForest
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateUpper
-import Boltzmann.Molecule.Section15FeedbackVertex
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateForest
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateUpper
+public import Boltzmann.Molecule.Section15FeedbackVertex
 
 /-!
 # Section 15: constructed SELECT2 output supplies the core initial invariant
@@ -19,6 +21,8 @@ accounting are separate obligations; this file does not claim Proposition
 15.10 closed. Current-state no-two-ov-segments is an explicit structural
 input. No final degree or exhaustion condition is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

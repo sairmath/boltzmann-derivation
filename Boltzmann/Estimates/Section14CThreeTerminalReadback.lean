@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
 
 /-!
 # The same actual C Three terminal factory retains fixed readback
@@ -9,6 +11,8 @@ its existing tree induction. Every inherited fixed input retains native
 readback, alongside the original joint source and unchanged event gain.
 Section 14 uses this to estimate its original input on the causal fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

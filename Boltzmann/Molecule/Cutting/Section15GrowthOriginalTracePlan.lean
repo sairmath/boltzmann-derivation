@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceSingleton
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceSingleton
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
 
 /-!
 # Original trace extracted from the same complete growth plan
@@ -11,6 +13,8 @@ and end at the empty set. Their shape relation is positionwise with the
 unchanged baseline complete execution; no arbitrary trace is requested.
 The qualified two-sided cleanup order is retained explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

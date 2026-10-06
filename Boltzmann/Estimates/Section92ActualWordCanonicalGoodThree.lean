@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordComponentDispatch
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.ActualNormalCFixedReadback
+module
+
+public import Boltzmann.Estimates.Section92ActualWordComponentDispatch
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.ActualNormalCFixedReadback
 
 /-!
 # Original good-three ports at the actual canonical C head
@@ -14,6 +16,8 @@ canonical C child. Initial-gain goodness is retained, not replaced by an
 old classification. This is the root head of the same-word recursion;
 the remaining heads, phase/event consumption and whole J rate remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

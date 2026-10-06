@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualComponentClusterRank
-import Boltzmann.Estimates.ActualTerminalClusterBudget
-import Boltzmann.Molecule.Section10.ExactStructuralConsequences
+module
+
+public import Boltzmann.Estimates.ActualComponentClusterRank
+public import Boltzmann.Estimates.ActualTerminalClusterBudget
+public import Boltzmann.Molecule.Section10.ExactStructuralConsequences
 
 /-!
 # Actual regular-source component bound after layer refinement
@@ -16,6 +18,8 @@ Fullness is the original full-molecule input; it is not inferred from
 the bare regular representative predicate. No error top-layer cap is
 silently asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

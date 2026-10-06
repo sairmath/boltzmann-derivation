@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeCore
-import Boltzmann.Molecule.Cutting.Section15QuantitativeParticleLarge
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeCore
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeParticleLarge
 
 /-!
 # Section 15 tree, file 12: nonempty top, size certificate and composite
@@ -24,6 +26,8 @@ alternative of (3.7)) and Definition 3.20(4) (printed page 32).
 
 Nonclaims: no Proposition 9.7 output is produced or assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

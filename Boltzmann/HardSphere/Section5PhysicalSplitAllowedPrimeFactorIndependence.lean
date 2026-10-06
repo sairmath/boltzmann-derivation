@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
-import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
-import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeDynamics
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
+public import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+public import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeDynamics
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 
 /-!
 # Actual retained AL-prime factors and operators do not depend on boundary choices
@@ -26,6 +28,8 @@ equation-(5.29) operator with the same associated transport. The proof uses
 pointwise equality of the entire input function and does not invoke AE
 context existence, compare different splits or prove equation (5.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

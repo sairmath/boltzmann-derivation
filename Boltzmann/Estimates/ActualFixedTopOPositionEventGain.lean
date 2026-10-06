@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
-import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
-import Boltzmann.Molecule.ActualOCompositeWeakEvent
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
+public import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
+public import Boltzmann.Molecule.ActualOCompositeWeakEvent
 
 /-!
 # Literal O-legal position-event gain on the actual fixed-top source
@@ -22,6 +24,8 @@ law, readback equality, finite mass or input-L1 premise is supplied.
 No own-norm, other alternative, unrestricted Delta, full P9.2 or
 Section6 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

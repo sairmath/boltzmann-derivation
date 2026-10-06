@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualSpatialDyadicRemainder
-import Boltzmann.Estimates.ActualCappedSourceSectorIdentity
-import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
+module
+
+public import Boltzmann.Estimates.ActualSpatialDyadicRemainder
+public import Boltzmann.Estimates.ActualCappedSourceSectorIdentity
+public import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
 
 /-!
 # The actual original capped spatial-sector source sum is finite
@@ -19,6 +21,8 @@ terminal-shape hypotheses remain. No natural/real cap equality, arbitrary
 matching/estimate premise, global spatial cover, cap-tail deletion or
 sharp epsilon gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

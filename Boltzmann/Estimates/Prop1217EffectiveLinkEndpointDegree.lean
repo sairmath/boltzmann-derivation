@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
 
 /-!
 # Degree and partners for actual effective initial-link endpoint pairs
@@ -9,6 +11,8 @@ end, including unsupported ends, and a distinct actual partner for each
 original H0 end. No such degree bound is inferred for arbitrary old raw
 initial links, and no old/new Link identity equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
 
 /-!
 # Exactly one original crossing label at an M1 atom
@@ -8,6 +10,8 @@ segments. Removing an upper witness of one segment would leave the other
 intact while lowering that atom to degree two, contrary to actual lower
 no-bottom retention. Thus the literal M1 source has exactly one label.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

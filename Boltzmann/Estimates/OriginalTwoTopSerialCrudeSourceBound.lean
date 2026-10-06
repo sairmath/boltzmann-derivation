@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Crude actual-source bound on the original serial two-top C orientation
@@ -32,6 +34,8 @@ This is one concrete retained-top orientation, not all-fixed transport,
 a {44} bound, or a physical Delta identification.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

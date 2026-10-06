@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NativeTerminalPositionExactDensity
-import Boltzmann.Molecule.NativeResidualJointJacobianMeasurable
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionExactDensity
+public import Boltzmann.Molecule.NativeResidualJointJacobianMeasurable
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # The exact joint density of the actual terminal-position family
@@ -28,6 +30,8 @@ indicator can be retained inside the weight; the closed domains here
 are not asserted to be a disjoint partition. No source, physical
 conditional, Dirac or operator identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

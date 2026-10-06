@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualHalfNoneFullProfileOutput
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfNoneFullProfileOutput
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
 
 /-!
 # The certified Output of the zeta_D-absent small-root branch
@@ -28,6 +30,8 @@ Only the zeta_D-absent branch of the recollision-small case is produced here.
 The zeta_D-present (weak and nonweak) branches, Proposition 12.11, the global
 case split and `ComplementarySmallRootProducer` are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

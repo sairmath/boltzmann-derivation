@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
 
 /-!
 # Canonical bounded oriented docking for equation (5.10)
@@ -15,6 +17,8 @@ theorem derives bounded permuted ambient coherence from partial-dynamics
 covariance and the local governing-value boundary.  It assumes neither global
 rule equivariance nor any event-equivalence or coherence conclusion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.TreeCount
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.TreeCount
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Cycles of the bond multigraph
@@ -100,6 +102,8 @@ of the paper is left open: Definition 3.13 and Remark 3.14 are stated for an
 arbitrary subset, and `mgcIsCyclic_iff_nonempty_bondCycle` is proved for an
 arbitrary subset.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndBound
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndBound
 
 /-!
 # A near/far weighted bound on the actual single-empty-end source
@@ -22,6 +24,8 @@ original inverse epsilon factor for every real epsilon and every natural
 dimension. There is no ambient-AE transfer to a collision source, no
 logarithmic corollary, and no complete Proposition 9.2 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

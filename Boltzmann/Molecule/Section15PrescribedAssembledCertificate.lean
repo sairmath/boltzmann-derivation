@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15PrescribedHistoryActual
+module
+
+public import Boltzmann.Molecule.Section15PrescribedHistoryActual
 
 /-!
 # A genuine global certificate of the computed prescribed history rule
@@ -15,6 +17,8 @@ exactly. Global collision finiteness comes from the original finite atom
 carrier, not an AE theorem. This does not identify the legacy zero-layer
 oracle or selected prescribed flow, and asserts no physical indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

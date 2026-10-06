@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514RealizationIndependentAssemblyClass
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514RealizationIndependentAssemblyClass
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The section average on its actual normalized alternative assembly
@@ -22,6 +24,8 @@ normalized-orbit integrability remain explicit. No old raw component
 average is identified with its normalized class average here; no product,
 outer-sum rearrangement, convergence, or unrestricted (5.61) claim follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

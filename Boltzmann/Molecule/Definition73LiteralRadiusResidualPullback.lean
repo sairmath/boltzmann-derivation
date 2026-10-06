@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
-import Boltzmann.Molecule.Definition73PrintedResidualDirac
-import Mathlib.Analysis.Calculus.FDeriv.Add
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
+public import Boltzmann.Molecule.Definition73PrintedResidualDirac
+public import Mathlib.Analysis.Calculus.FDeriv.Add
 
 /-!
 # Literal radius-minus-epsilon residual pullback
@@ -30,6 +32,8 @@ real diameters, dimensions and empty atom cases are retained. No chronological,
 physical, grazing, endpoint, arbitrary fixed-end, or full-paper Delta claim
 is made, and no new volume or measure normalization is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
-import Mathlib.Data.List.Cycle
+module
+
+public import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
+public import Mathlib.Data.List.Cycle
 
 /-!
 # Genuine layer cycles: one exact cluster and O-seriality
@@ -18,6 +20,8 @@ literally, and existence of a C-atom follows from the highest atom and
 parent acyclicity. No closed-walk or circuit-rank inequality is substituted
 for a genuine cycle witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DyadicSpatialIncrementCollision
-import Boltzmann.Estimates.SpatialTranslationDuhamel
+module
+
+public import Boltzmann.Estimates.DyadicSpatialIncrementCollision
+public import Boltzmann.Estimates.SpatialTranslationDuhamel
 
 /-!
 # Actual localized spatial-increment Duhamel comparison
@@ -28,6 +30,8 @@ target beta can be used without replacing that target by beta/2.
 There is no lattice summation, Gronwall, gradient estimate or complete
 (A.5) conclusion here. Zero time and the singleton interval are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

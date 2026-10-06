@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # No atom-free edges in the second actual outputs
@@ -8,6 +10,8 @@ allocation puts every empty edge on the free side. The next general cut
 creates no empty edge. Both its standalone outputs therefore have a port
 on every edge; none is omitted by an owned-port analysis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

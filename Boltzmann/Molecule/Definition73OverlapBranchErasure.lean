@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Literal real-path erasure of a regular overlap branch
@@ -23,6 +25,8 @@ deleted molecule's full traversal or its assembled trajectory. No edge
 quotient, atom deletion map, target reduction, particle relabeling,
 nonnegative atom clock, measure identity or governing oracle is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

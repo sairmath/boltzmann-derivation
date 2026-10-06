@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Mathlib.Probability.Kernel.WithDensity
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredSourceStep
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredSourceStep
 
 /-!
 # Coherent boundary coordinates for the actual terminal-anchored sequence
@@ -7,6 +9,8 @@ The outgoing and incoming maps agree along the ORIGINAL actual interface
 line matching. Terminal coordinates retain the original H pointwise.
 These are derived coordinate identities, not alignment hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

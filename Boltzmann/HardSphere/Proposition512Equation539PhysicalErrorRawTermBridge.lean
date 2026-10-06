@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalErrorIntegratedBridge
-import Boltzmann.HardSphere.Remark513Equation532PhysicalDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalErrorIntegratedBridge
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalDefinition511
 
 /-!
 # Fixed-class signed-error equation-(5.39) bridge to the physical raw term
@@ -18,6 +20,8 @@ compatibility.  It proves one signed exact-error raw orbit term only.  It is
 not an unsigned upper-error term, the actual recurrence error, an outer orbit
 sum, a global equation-(5.39) boundary, or Proposition 5.12.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

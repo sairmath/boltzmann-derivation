@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPlusInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusInvariant
 
 /-!
 # Remark 10.6: fixed ends propagate along every broken ov-segment
@@ -9,6 +11,8 @@ rule in Definition 8.3(2b) and Remark 8.6. These statements use the existing
 incident port is the free top half of a broken serial pair, its bottom
 serial partner supplies the fixed end. No C-only cut realization is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

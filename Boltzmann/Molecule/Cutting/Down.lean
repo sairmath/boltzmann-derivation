@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # Definition 12.1: the dual algorithm DOWN
@@ -57,6 +59,8 @@ constructed, not postulated.
 The dual of Proposition 12.2 is deliberately not attempted here; this module
 contains the algorithm DOWN and its termination only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

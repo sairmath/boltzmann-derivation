@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Equation587OriginalClassDeletion
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Equation587OriginalClassDeletion
 
 /-!
 # Canonical-cut comparison for the entire original finite source sum
@@ -10,6 +12,8 @@ all their weights, and hence equality of the complete finite sums. Every
 source choice and its coefficient one remain present, including distinct
 choices that have the same glued output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

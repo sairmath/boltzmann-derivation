@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClusterBondGraphComparison
-import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
+module
+
+public import Boltzmann.HardSphere.ClusterBondGraphComparison
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
 
 /-!
 # The collision bound as the fixed-count finiteness input
@@ -19,6 +21,8 @@ an independent per-cluster route giving `p * (Lambda + Gamma)`; see
 What the bound below contributes is the constant: `Lambda` is replaced by `1`.
 No consumer currently needs the sharper constant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

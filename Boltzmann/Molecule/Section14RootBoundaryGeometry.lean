@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootBoundaryConvention
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryConvention
 
 /-!
 # Original geometry under the Section 14 root boundary convention
@@ -9,6 +11,8 @@ readers, hence equality of the original complete-component readers and
 the connectedness needed by canonical representative transport. C/O
 twisting commutes with this explicitly constructed boundary convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

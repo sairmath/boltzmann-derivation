@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFixedBackwardKernel
-import Boltzmann.Molecule.Definition814AllCCutRawReadback
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedBackwardKernel
+public import Boltzmann.Molecule.Definition814AllCCutRawReadback
 
 /-!
 # Pointwise actual fixed-output history-chart commutation
@@ -18,6 +20,8 @@ No contact, support, fixed-ends-are-top, fullness, dimension/radius, or
 source-measure premise is used. This coordinate identity does not recover
 the discarded original spectator coordinates or assert native composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

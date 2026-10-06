@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.Cutting.Splitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.Cutting.Splitting
 
 /-!
 # Lemma 12.6: non-primitive pairs cut as `{33A}` molecules
@@ -251,6 +253,8 @@ statements about printed objects kept for the record only:
   where the bound is a real number and the reduction an assumption, not a
   cardinality of a finite set of molecules.  Nothing here counts molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

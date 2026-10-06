@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.BFKTrajectoryNormalization
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.BFKTrajectoryNormalization
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Extraction of actual finite collision paths
@@ -12,6 +14,8 @@ position continuity and incoming velocity left continuity. Their outgoing
 right limits then identify the next piece's velocity with the actual pair
 collision update.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

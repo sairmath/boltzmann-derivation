@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # A genuine prescribed history witness at an exact positive grid endpoint
@@ -25,6 +27,8 @@ No arbitrary selected oracle is identified with this witness. There is
 no separate zero-time construction, nongrid witness, whole-molecule uniqueness, strict D,
 source-measurability or almost-everywhere assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

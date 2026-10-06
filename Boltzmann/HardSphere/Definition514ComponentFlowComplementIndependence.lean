@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentReductionRestrictionClosure
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentReductionRestrictionClosure
 
 /-!
 # Complement independence from exact local well-definedness
@@ -15,6 +17,8 @@ Both restriction-closure hypotheses and local pointwise well-definedness stay
 explicit.  No existence or uniqueness theorem is inferred from the abstract
 oracle, and no equation (5.59) or Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

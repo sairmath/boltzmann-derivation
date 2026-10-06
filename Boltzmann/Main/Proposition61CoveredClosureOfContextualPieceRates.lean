@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition61CoveredClosureOfPieceRates
-import Boltzmann.Estimates.LatticeBallsCoverDimension
+module
+
+public import Boltzmann.Main.Proposition61CoveredClosureOfPieceRates
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
 
 /-!
 # The covered Proposition 6.1 closure from the contextual piece-rates
@@ -45,6 +47,8 @@ input (the (14.28) sub-leading rate). No numerical rate is produced. The
 published closure and every other module are unchanged; this module is
 additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

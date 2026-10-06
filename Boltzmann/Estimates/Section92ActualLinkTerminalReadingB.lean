@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkLeafRouteB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkLeafRouteB
 
 /-!
 # The empty ends of the terminal remainder and the terminal links of a leaf
@@ -60,6 +62,8 @@ An empty end linked to an edge of a block peeled at an earlier node, or to
 another empty end, is not paid at the terminal here; the once-gain count is a
 named input of the route.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

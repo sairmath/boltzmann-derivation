@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Actual DOWN outputs on the original incidence
@@ -13,6 +15,8 @@ The reversed algorithm's invariant proves membership of each actual cut and
 is propagated along the supplied run. Empty selection steps are skipped;
 each nonempty original cut yields one actual output in its recorded order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

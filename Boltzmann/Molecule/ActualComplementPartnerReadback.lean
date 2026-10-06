@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualDeletedComplementSource
+module
+
+public import Boltzmann.Molecule.ActualDeletedComplementSource
 
 /-!
 # Literal partner-phase readback in the actual complement-source chart
@@ -10,6 +12,8 @@ gives the SAME supplied phase at both original serial ends of that strand.
 All old coordinates remain in the chart; no singleton Extra, contact,
 source identity, clock restriction or angular law is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

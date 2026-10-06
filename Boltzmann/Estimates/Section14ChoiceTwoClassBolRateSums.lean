@@ -1,6 +1,8 @@
-import Mathlib.Analysis.SpecialFunctions.Exponential
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Data.Nat.Factorial.Basic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.Nat.Factorial.Basic
 
 /-!
 # Elementary sums for the per-class (14.28) bound (node B5)
@@ -13,6 +15,8 @@ the speed cap. This module bounds the dyadic sum:
 `dyadic_gaussian_sum_le`:
 `∑' k, exp(-(gamma/8) (2^k)^2) * (2^k)^m ≤ 2 (m+1)! (8/gamma)^(m+1)`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

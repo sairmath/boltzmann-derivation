@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
-import Boltzmann.HardSphere.SameLabelPairSwapInteraction
+module
+
+public import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+public import Boltzmann.HardSphere.SameLabelPairSwapInteraction
 
 /-!
 # The certified equation-(5.10) indicator is independent of its boundary choices
@@ -19,6 +21,8 @@ certified schedule; no converse to the paper's literal precollision order,
 boundary existence or unconditional interaction-context construction is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

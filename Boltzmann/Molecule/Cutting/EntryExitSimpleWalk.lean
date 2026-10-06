@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.EntryExit
+module
+
+public import Boltzmann.Molecule.Cutting.EntryExit
 
 /-!
 # An original component connection supplies a vertex-simple bond walk
@@ -15,6 +17,8 @@ for the newly selected path. Outside endpoint selection, original S2/Y
 alignment, the indexed attached crossing pair, and the cycle/stem case remain
 separate consumers and source obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

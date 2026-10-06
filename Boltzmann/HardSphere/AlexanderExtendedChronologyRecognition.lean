@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
 
 /-!
 # Deriving E chronology membership from actual trajectory windows
@@ -10,6 +12,8 @@ uniqueness is retained at the event, including its outgoing endpoint; it
 is available on the proved conull constructed trajectories, not imposed
 as a new global physics axiom. This file does not assert a conull cover.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

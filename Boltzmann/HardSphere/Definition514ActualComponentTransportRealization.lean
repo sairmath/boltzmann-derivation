@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
-import Boltzmann.HardSphere.Definition514ComponentFiberFinite
-import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+public import Boltzmann.HardSphere.Definition514ComponentFiberFinite
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
 
 /-!
 # Associated transports of the actual restriction-selected component flows
@@ -20,6 +22,8 @@ This package makes the genuine local transports available to the arbitrary-
 input two-lift theorem; it does not by itself prove the remaining full finite
 ordered composition or identify a physical Penrose operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

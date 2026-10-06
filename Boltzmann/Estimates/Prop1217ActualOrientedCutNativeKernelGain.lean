@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeJointKernel
-import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOrientedCutNativeJointKernel
+public import Boltzmann.Estimates.OrientedActualOriginalBoundedEitherCaseLogGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # Every-boundary gains for the explicit actual oriented mixed-cut kernel
@@ -16,6 +18,8 @@ This treats the incoming oriented two-atom mixed-fixed geometry. It does
 not assert arbitrary-tail ancestor composition or change original flags,
 free anchoring, signed clocks, event alternatives or real log exponents.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

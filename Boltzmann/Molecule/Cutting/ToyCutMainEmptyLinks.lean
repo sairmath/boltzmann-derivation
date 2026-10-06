@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
-import Boltzmann.Molecule.Cutting.ToyCutExecutionEmptyLinks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionEmptyLinks
 
 /-!
 # Empty-edge and link exclusion along actual macro-first execution
@@ -10,6 +12,8 @@ of empty edges or links survives every emitted output and the final remainder.
 Empty actions retain the current molecule. No conclusion is inferred from an
 atom count, and these invariants do not assert the shapes or counts of outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

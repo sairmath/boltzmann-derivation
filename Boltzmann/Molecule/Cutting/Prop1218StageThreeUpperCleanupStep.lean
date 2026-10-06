@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
 
 /-!
 # Section 13.5, Stage 3: one upper degree-two cleanup cut
@@ -14,6 +16,8 @@ local hypotheses. They do not require a lower fixed-end condition or a
 post-SELECT canonical partition. This file proves one literal singleton
 step; it does not construct a terminal cleanup execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

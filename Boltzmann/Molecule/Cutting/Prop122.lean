@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Proposition 12.2(1) and the degree input to Proposition 12.2(2)
@@ -18,6 +20,8 @@ argument rests on: a surviving atom that meets a destroyed maximal ov-segment
 has degree at most 3, so a `{4}` molecule can only be cut out of a state in
 which every surviving atom still has degree 4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

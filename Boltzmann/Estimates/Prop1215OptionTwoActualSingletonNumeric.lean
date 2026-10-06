@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
-import Boltzmann.Estimates.Prop1215OptionTwoNumericSourceCost
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
+public import Boltzmann.Estimates.Prop1215OptionTwoNumericSourceCost
 
 /-!
 # Actual original Option 2: printed Four bound and original V singletons
@@ -10,6 +12,8 @@ original Definition 12.14 V in Three/Four singleton pieces. These fields
 hold on the same constructed tally; no final tally or bound is supplied.
 The physical weak-degeneracy gain is a separate further step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

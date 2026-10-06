@@ -1,7 +1,9 @@
-import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
-import Boltzmann.Main.ReservedWeightFreeTransport
-import Boltzmann.Estimates.InitialAllVelocityIncrement
-import Boltzmann.Estimates.SpatialEssentialIncrementPropagation
+module
+
+public import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
+public import Boltzmann.Main.ReservedWeightFreeTransport
+public import Boltzmann.Estimates.InitialAllVelocityIncrement
+public import Boltzmann.Estimates.SpatialEssentialIncrementPropagation
 
 /-!
 # Original-source all-velocity spatial increment propagation
@@ -22,6 +24,8 @@ each admitted time and shift, including zero horizon. No common spatial
 event, original-pointwise regularity, velocity continuity, ordinary
 gradient norm, or complete (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

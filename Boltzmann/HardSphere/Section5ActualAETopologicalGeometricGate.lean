@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
-import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
+public import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
 
 /-!
 # The actual body event consumes the original geometric gate
@@ -10,6 +12,8 @@ its chart are constructed from the subset representative. Original component
 caps and the geometric collision embedding then force an accepted physical
 precollision to be a real collision. No ungated Footnote 7 clause is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

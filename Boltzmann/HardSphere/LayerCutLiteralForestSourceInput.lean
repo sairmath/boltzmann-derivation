@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutCanonicalInitialForest
-import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
+module
+
+public import Boltzmann.HardSphere.LayerCutCanonicalInitialForest
+public import Boltzmann.HardSphere.LayerCutCandidateIsomorphism
 
 /-!
 # The actual literal-forest source input reconstructs its original root fiber
@@ -17,6 +19,8 @@ and its reconstruction for every SUPPLIED original exact representative.
 It does not prove arbitrary source-sequence injectivity, coarse piece-class
 descent, existence of an original representative, or the full sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

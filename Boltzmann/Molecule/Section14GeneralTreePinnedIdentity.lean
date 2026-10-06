@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14GeneralTreeSteps
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeSteps
 
 /-!
 # Section 14: the pinned-line angular identity of the actual backward prefix
@@ -25,6 +27,8 @@ realization makes that anchor independent of the pinned phase).
 
 No conditional law, physical trajectory or estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

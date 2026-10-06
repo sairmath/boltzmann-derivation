@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Explicit rerooting of a labeled molecule
@@ -17,6 +19,8 @@ set, and otherwise by the top physical layer.  The resulting molecule is
 well formed.  All exact deleted-cluster carriers, component counts, bond
 multigraphs, and forest predicates are therefore definitionally unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

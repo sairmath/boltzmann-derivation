@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualOriginalGoodnessMetadata
-import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOriginalGoodnessMetadata
+public import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
 
 /-!
 # Uniform original witnesses in the actual output goodness context
@@ -10,6 +12,8 @@ metadata identities discharge all output metadata compatibility through
 the SAME physical prefix and cut readers.  No target link or layer
 alignment is supplied, and no physical splitting-data field is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollision
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollision
 
 /-!
 # The derivative of the actual contact time
@@ -8,6 +10,8 @@ proved contact equation. In particular the denominator is the genuine
 strictly incoming relative normal velocity. This is the time correction
 needed when computing the Jacobian of a fixed-time collision branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

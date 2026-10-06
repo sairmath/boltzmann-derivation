@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualPrefixClusterRank
-import Boltzmann.Estimates.ActualLayerCyclicClusterCount
-import Boltzmann.Molecule.ActualMarkedComponentIncrease
+module
+
+public import Boltzmann.Molecule.ActualPrefixClusterRank
+public import Boltzmann.Estimates.ActualLayerCyclicClusterCount
+public import Boltzmann.Molecule.ActualMarkedComponentIncrease
 
 /-!
 # The original recollision budget for the actual refining prefix
@@ -19,6 +21,8 @@ its original-rank terminal separation, fullness and forest unchanged.
 This proves the deletion-count step, not the remaining thin-layer,
 unaffected-component, component-rank or multi-layer assertions of P12.9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderChronologyWordNonsimultaneity
-import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
-import Boltzmann.HardSphere.AlexanderScatteringTimeShift
+module
+
+public import Boltzmann.HardSphere.AlexanderChronologyWordNonsimultaneity
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
+public import Boltzmann.HardSphere.AlexanderScatteringTimeShift
 
 /-!
 # Open geometric scattering words with constructed nonsimultaneous originals
@@ -16,6 +18,8 @@ by explicit scattering completion. No global realization or nonsimultaneity
 certificate is supplied. These are cells based at the earlier FREE cut;
 covering arbitrary incoming observation classes is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

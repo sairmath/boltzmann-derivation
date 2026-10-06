@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
-import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
-import Boltzmann.Molecule.Cutting.OvAdjacentIn
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
+public import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+public import Boltzmann.Molecule.Cutting.OvAdjacentIn
 
 /-!
 # Section 13.5, Stage 1: the actual seed-cut connection charge
@@ -18,6 +20,8 @@ bottom ports therefore bound the number of connections charged to an atom.
 Neither a supplied loss certificate nor a no-two-ov-segments hypothesis is
 used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

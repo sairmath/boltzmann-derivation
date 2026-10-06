@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOrderedIntegral
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedIntegral
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
 
 /-!
 # Ordered profile integrals with the actual constructed free anchor
@@ -21,6 +23,8 @@ coordinate with the paper's external bottom edge. It proves an ordinary
 regularized profile/flux identity for the ACTUAL whole-cut state, not the
 pre-cut singular contact-measure identity of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

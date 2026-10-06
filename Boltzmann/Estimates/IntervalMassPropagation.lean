@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.IntervalWeightedMass
-import Boltzmann.Estimates.BoundedVolterraGronwall
-import Boltzmann.Estimates.SpatialMassLimit
-import Boltzmann.Estimates.IntervalWeightedVolterra
-import Boltzmann.Estimates.IntervalCollisionMassBound
+module
+
+public import Boltzmann.Estimates.IntervalWeightedMass
+public import Boltzmann.Estimates.BoundedVolterraGronwall
+public import Boltzmann.Estimates.SpatialMassLimit
+public import Boltzmann.Estimates.IntervalWeightedVolterra
+public import Boltzmann.Estimates.IntervalCollisionMassBound
 
 /-!
 # Unit mass propagation from the actual interval equation and Gaussian bound
@@ -21,6 +23,8 @@ initial unit normalization and essential Gaussian estimate remain explicit.
 The finite classical representative convention is not identified here
 with every interpretation of the paper's solution class.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

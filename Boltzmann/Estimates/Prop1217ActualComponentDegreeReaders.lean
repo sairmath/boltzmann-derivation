@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
 
 /-!
 # Exact owned-port and degree readers on actual complete components
@@ -11,6 +13,8 @@ These are producer facts for the native component analytic APIs, including
 components selected from outputs which still contain isolated empty edges.
 No shape, degree equality or empty-edge deletion is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

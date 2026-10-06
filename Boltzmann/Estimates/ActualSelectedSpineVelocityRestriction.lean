@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineParameterImage
-import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineParameterImage
+public import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
 
 /-!
 # Restrict the SAME fixed-dyadic literal native trace from T to T intersect V
@@ -15,6 +17,8 @@ The positive inverse Gaussian of C2345 remains inside the literal trace as
 a permitted weight. No majorant replaces Q, no source-AE claim is transferred,
 and no graph, clock restriction, source law or product-volume estimate is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

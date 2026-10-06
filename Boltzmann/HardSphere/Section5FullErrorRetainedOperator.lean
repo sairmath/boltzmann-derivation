@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorRetainedCarrier
-import Boltzmann.HardSphere.Section5ActualRetainedComplementExpansion
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorRetainedCarrier
+public import Boltzmann.HardSphere.Section5ActualRetainedComplementExpansion
 
 /-!
 # The own unsigned operator of every full error retained class
@@ -8,6 +10,8 @@ Each molecule uses its own actual geometric update, complete chronological
 paper weight and literal complementary particle subset. These definitions
 apply to the whole full error quotient without an actual-image condition.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

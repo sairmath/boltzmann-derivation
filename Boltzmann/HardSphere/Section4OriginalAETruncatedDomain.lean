@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualAEProposition47
-import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
+module
+
+public import Boltzmann.HardSphere.Section4ActualAEProposition47
+public import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
 
 /-!
 # Original-trajectory Definition 4.6 and particle-cap comparison
@@ -25,6 +27,8 @@ no additional source points and introduces no operator-equality premise.
 Both original (4.7) and its supported-input (4.8) follow on the correct
 output AE domain. Genuine convergence remains a separate theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
-import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
+public import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original incoming mixed signed boundary RN logarithmic gain
@@ -30,6 +32,8 @@ the arbitrary real exponent Cstar, Q and B. Input boundedness remains
 pointwise; no ambient essential-input restriction to singular fibers,
 physical Delta identity or full P9.3/Section6 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

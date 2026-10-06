@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedStateSeedIndependence
-import Boltzmann.Molecule.Definition75DynamicScheduledRestriction
-import Boltzmann.Molecule.Definition75ConditionalKernelTimeRestriction
+module
+
+public import Boltzmann.Molecule.Definition73FixedStateSeedIndependence
+public import Boltzmann.Molecule.Definition75DynamicScheduledRestriction
+public import Boltzmann.Molecule.Definition75ConditionalKernelTimeRestriction
 
 /-!
 # Proposition 7.5: dynamic fixed-state kernels and the actual bottom boundary
@@ -24,6 +26,8 @@ no closed time domain is identified with the strict domains (7.5)/(7.12).
 These are exact measure bridges, not a global associated distribution or
 complete Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

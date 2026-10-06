@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
+module
+
+public import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
 
 /-!
 # Attained lower endpoints of actual separated-profile time cells
@@ -17,6 +19,8 @@ so it is an actual positive transition cut. Zero and boundary-time
 incoming collisions are not removed or asserted impossible. Neither
 the whole cell's upper endpoint nor a BFK bound is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

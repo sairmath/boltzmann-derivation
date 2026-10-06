@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationCutSequence
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.ActualOperationCutSequence
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # the paper's cutting sequences, and Lemma 8.5 for deletions
@@ -31,6 +33,8 @@ Proposition 8.18 (p. 74).
    the existing `generalCutOutputData_isRegular`; `leafData_isRegular`
    extends it to every leaf molecule of every actual cut tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

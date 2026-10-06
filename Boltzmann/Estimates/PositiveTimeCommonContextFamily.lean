@@ -1,13 +1,15 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.FinalTimeCommonContextBridge
-import Boltzmann.Estimates.PageSixtyTwoCommonPaperRateConsumer
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.FinalTimeCommonContextBridge
+public import Boltzmann.Estimates.PageSixtyTwoCommonPaperRateConsumer
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Representation-neutral positive-time context families
@@ -54,6 +56,8 @@ Formulae, and prove neither Proposition 5.18 nor Theorem 1.  The real
 Maxwellian amplitude remains under `ENNReal.ofReal`, with no sign or actual-
 bound identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

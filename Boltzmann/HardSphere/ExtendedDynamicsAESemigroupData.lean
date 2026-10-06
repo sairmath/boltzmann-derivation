@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TrajectoryTimeShift
-import Boltzmann.HardSphere.ModifiedDynamicsAESemigroup
-import Boltzmann.HardSphere.TruncatedDomainAE
+module
+
+public import Boltzmann.HardSphere.TrajectoryTimeShift
+public import Boltzmann.HardSphere.ModifiedDynamicsAESemigroup
+public import Boltzmann.HardSphere.TruncatedDomainAE
 
 /-!
 # The semigroup data of the E-dynamics: shift and uniqueness discharged
@@ -18,6 +20,8 @@ uniqueness holds on the realization `ofWellDefinedAE'` built from Remark
 reduces to forward invariance of its good set alone, and states equation
 (4.3) for the E-flow and E-transport under that one hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

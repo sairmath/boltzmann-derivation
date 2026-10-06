@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryInnerPrefix
-import Boltzmann.Estimates.Prop1215ActualBoundaryYInvariant
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryInnerPrefix
+public import Boltzmann.Estimates.Prop1215ActualBoundaryYInvariant
 
 /-!
 # One actual four-block prefix retains the selected Y and is terminal everywhere
@@ -10,6 +12,8 @@ ports and degree four. Boundary terminality then becomes terminality on
 all remaining atoms, while every original chronological block and source
 Four budget is kept. No Opt1Geometry or segment-zone premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

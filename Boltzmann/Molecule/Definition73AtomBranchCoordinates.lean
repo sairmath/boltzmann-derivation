@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

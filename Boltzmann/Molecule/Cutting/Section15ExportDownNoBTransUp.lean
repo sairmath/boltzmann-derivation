@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
-import Boltzmann.Molecule.Cutting.Section15TransUpNativeSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
+public import Boltzmann.Molecule.Cutting.Section15TransUpNativeSource
 
 /-!
 # Section 15 DOWN exports: the TRANSUP branch has no `{33B}` leaf
@@ -24,6 +26,8 @@ component; the conclusion drops this. The twins below keep it:
 Nonclaims: the `{33B}` separation, the other Section 15 branches and their
 dispatch are not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Boltzmann.Estimates.AEWeightedCollisionTransport
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
+module
+
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Boltzmann.Estimates.AEWeightedCollisionTransport
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
 
 /-!
 # Weighted actual collision spatial increments at phase-essential scope
@@ -16,6 +18,8 @@ This is a spatial-translation collision estimate, not a propagation or
 representative-regularity theorem. No ordinary Bol norm, lattice cover,
 spatial continuity or velocity continuity enters the estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

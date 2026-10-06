@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualNormalCNativeFactory
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.Molecule.ActualNormalCAngularOuter
-import Boltzmann.Molecule.ActualTopCAngularOuter
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.ActualNormalThreeNormalization
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeFactory
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.Molecule.ActualNormalCAngularOuter
+public import Boltzmann.Molecule.ActualTopCAngularOuter
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
 
 /-!
 # Finite actual mixed C/O normal prefixes with a native remainder
@@ -25,6 +27,8 @@ remainder. Empty components, all signed clocks and the same full Q remain.
 This is finite mixed normal-prefix coverage, not arbitrary separated
 normal-terminal extraction or unrestricted equation (9.66).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

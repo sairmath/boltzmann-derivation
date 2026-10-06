@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveTrace
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveTailReader
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveTrace
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveTailReader
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessSource
 
 /-!
 # Full actual selective MAINTRUP tree on one original combined cell
@@ -14,6 +16,8 @@ unchanged terminal sweeps are grafted at the identical saved reader pair.
 All inner and final residual leaves retain their real chronological places.
 No prefix coverage, final tree, inventory or output-count premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceBudget
 
 /-!
 # Actual current free block producers with original source costs
@@ -9,6 +11,8 @@ native/original step and exact remainder is retained. The returned Four
 budget is now the original selected component number, without assuming a
 native count comparison or replacing the execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.MultigraphIsoComponentEdges
+module
+
+public import Boltzmann.Combinatorics.MultigraphIsoComponentEdges
 
 /-!
 # Literal component-subgraph isomorphisms
@@ -12,6 +14,8 @@ This supplies a componentwise circuit-rank comparison through an actual
 isomorphism. It is not obtained by splitting an aggregate rank equality and
 does not identify molecule components or Definition-3.13 recollision numbers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

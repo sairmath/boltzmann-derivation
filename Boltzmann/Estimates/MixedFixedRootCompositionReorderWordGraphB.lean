@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservationB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderObservationB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The (9.75) graph form of (9.66) for words whose leaves may carry `{33B}` components
@@ -58,6 +60,8 @@ restated here. No producer of (9.23) on the leaf cell is given (its intended
 producer is GAIN's LowerNoWeakExportCore through HUB's (9.23) dispatch), and no
 estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

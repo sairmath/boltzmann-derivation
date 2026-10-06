@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
 
 /-!
 # The local selected-forest branch before scalar absorption
@@ -57,6 +59,8 @@ This module does not prove full equation (5.79), printed equation (5.81), the
 complete displayed equation (5.82), a cumulant representation,
 Proposition 5.18, the missing `B0` estimate, a zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

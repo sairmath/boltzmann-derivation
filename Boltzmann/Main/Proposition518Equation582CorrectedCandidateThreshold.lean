@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation581CandidateSeriesAssembly
-import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTailThreshold
-import Boltzmann.Main.Proposition518Equation581CorrectedCandidate
+module
+
+public import Boltzmann.Estimates.Proposition518Equation581CandidateSeriesAssembly
+public import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTailThreshold
+public import Boltzmann.Main.Proposition518Equation581CorrectedCandidate
 
 /-!
 # Corrected nonempty candidate-series threshold for equation (5.82)
@@ -50,6 +52,8 @@ Proposition 5.18 nor the zero-time correlation bound.  It does not select the
 paper hierarchy, remove the dimension restriction, or establish the full
 Theorem 1 conclusion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

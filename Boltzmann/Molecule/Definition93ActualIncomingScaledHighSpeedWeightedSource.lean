@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original incoming one-fixed source with scaled relative speed
@@ -28,6 +30,8 @@ unnormalized sphere mass and original epsilon factor remain unchanged.
 This is not a mixed-fixed two-atom cut identity, unrestricted Delta,
 an ambient essential-bound transfer or full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
-import Boltzmann.Molecule.ActualCollisionContactSelector
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+public import Boltzmann.Molecule.ActualCollisionContactSelector
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Independent original regular states have distinct atom times
@@ -19,6 +21,8 @@ regular state. A finite intersection handles every pair of original atoms.
 No time separation, measurable state selection, trajectory admissibility,
 or independence of actual physical histories is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

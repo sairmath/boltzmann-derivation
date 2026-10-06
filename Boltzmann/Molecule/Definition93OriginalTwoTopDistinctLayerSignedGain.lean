@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopDistinctLayerShortGain
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopDistinctLayerShortGain
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Original two-top signed short-window integral
@@ -17,6 +19,8 @@ The coefficient is the toReal of the exact native ENNReal product, keeping
 all real delta including zero/negative totalization. This branch does not
 assemble the alternative case or claim unrestricted Delta/P9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

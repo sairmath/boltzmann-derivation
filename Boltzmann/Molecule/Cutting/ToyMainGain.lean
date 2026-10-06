@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyMainElementary
-import Boltzmann.Molecule.Cutting.ToyMainPotential
-import Boltzmann.Molecule.Cutting.ToyMainTermination
-import Boltzmann.Molecule.Cutting.ToyMainFour
-import Boltzmann.Molecule.Cutting.ToyCrossBounds
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainElementary
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
+public import Boltzmann.Molecule.Cutting.ToyMainFour
+public import Boltzmann.Molecule.Cutting.ToyCrossBounds
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Proposition 11.7 and equations (11.2)--(11.4)
@@ -13,6 +15,8 @@ The proof combines the actual output refinement count, the actual lower
 potential telescope, and the actual first-break cross-bond charge. All
 quantities are functions of the same recorded complete main execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

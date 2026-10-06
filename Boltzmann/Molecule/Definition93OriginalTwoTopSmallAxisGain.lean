@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSmallAxis
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSmallAxis
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original two-fixed-top small-axis gain
@@ -31,6 +33,8 @@ Tonelli concerns only the proved-measurable actual weighted integrand.
 There is no assumed contact, source law, profile measurability, L1,
 retained-bottom retagging, or unrestricted/every-physical-fiber identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

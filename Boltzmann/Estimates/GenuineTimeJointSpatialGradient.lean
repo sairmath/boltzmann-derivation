@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.TimeJointSpatialGradient
+module
+
+public import Boltzmann.Estimates.TimeJointSpatialGradient
 
 /-!
 # Genuine identification of the existing time-joint spatial gradient
@@ -13,6 +15,8 @@ measurability is retained, and the exact Riesz derivative and norm identities
 are recorded. There is no new field, exceptional-set replacement, global-time
 measurability premise, propagated differentiability, or norm estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

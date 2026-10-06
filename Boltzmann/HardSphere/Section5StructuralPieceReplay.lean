@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 
 /-!
 # Actual native-cut and source-piece replay correspondence
@@ -16,6 +18,8 @@ Consumed fixed/free end statuses are not equated. The private carrier
 proofs below are the existing cut-recovery constructions generalized only
 to the structural engine already used by the splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

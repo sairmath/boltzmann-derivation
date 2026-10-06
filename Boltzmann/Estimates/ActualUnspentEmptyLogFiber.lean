@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualUnspentInitialLinks
-import Boltzmann.Estimates.ActualEmptyNativeLogGain
+module
+
+public import Boltzmann.Estimates.ActualUnspentInitialLinks
+public import Boltzmann.Estimates.ActualEmptyNativeLogGain
 
 /-!
 # One actual empty integration with the unspent original product retained
@@ -10,6 +12,8 @@ other factors are kept at the SAME joint tuple. The actual original event
 is retained as its literal reassembly preimage. No product source law or
 counting/allocation hypothesis is silently added. See the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

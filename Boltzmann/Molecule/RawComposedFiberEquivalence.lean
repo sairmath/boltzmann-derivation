@@ -1,5 +1,7 @@
-import Mathlib.Topology.Algebra.InfiniteSum.Real
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
 
 /-!
 # Exact original-input fibers of a composition
@@ -16,6 +18,8 @@ on the FULL composed fiber. Every inner absolute series is then derived
 summable. There is no countability, measurable-map, AE-flow, semigroup,
 or signed-cancellation premise in this algebraic module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

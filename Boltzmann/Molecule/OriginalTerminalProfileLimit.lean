@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
-import Boltzmann.Molecule.ActualTerminalDecodedSource
+module
+
+public import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
+public import Boltzmann.Molecule.ActualTerminalDecodedSource
 
 /-!
 # Common profile limit on the actual complete-tree original source
@@ -14,6 +16,8 @@ not hypotheses. Integral transport uses the proved native test L1. No
 every-fixed conditional law, rough-indicator limit, terminal canonical
 source identity or full legal-operation/P8.18 closure is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Boltzmann.Molecule.Remark513OrbitTransport
-import Boltzmann.Molecule.Remark513Normalization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Boltzmann.Molecule.Remark513OrbitTransport
+public import Boltzmann.Molecule.Remark513Normalization
 
 /-!
 # The arbitrary-root marked orbit average in Proposition 5.16
@@ -28,6 +30,8 @@ empty-carrier normalization.  This coherence makes the dependent orbit
 reindexing meaningful.  No raw-weight invariance under the coarse C599
 relation is assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

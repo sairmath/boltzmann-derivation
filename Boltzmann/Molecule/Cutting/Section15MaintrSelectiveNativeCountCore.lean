@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WeakCountMonotonicity
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakCountMonotonicity
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # Raw same-reader candidates for selective MAINTR counting
@@ -10,6 +12,8 @@ sufficient weak-good-three criterion, with its literal earlier list.
 This is a list/classification interface, not a construction of selective
 repair, an assumed global gain, or closure of an original proposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

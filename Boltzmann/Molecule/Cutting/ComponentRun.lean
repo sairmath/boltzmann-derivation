@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop122Component
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122Component
 
 /-!
 # Executions of UP that cut one component at a time
@@ -18,6 +20,8 @@ This module constructs, for a segment-closed ov-connected set `W` of
 untouched atoms, a legal execution cutting exactly `W`, and chains such
 executions over a list of components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

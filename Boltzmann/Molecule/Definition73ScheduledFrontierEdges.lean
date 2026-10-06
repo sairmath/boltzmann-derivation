@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Literal original-line frontier edges of a finite atom prefix
@@ -19,6 +21,8 @@ premise. The next-input/latest-writer identification is a separate proof
 using actual line traversals; it is not included as a recursion hypothesis.
 No live-phase measure, kernel factorization or time-nullity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

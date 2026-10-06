@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
-import Boltzmann.Molecule.Definition814TerminalFixedComplementTopInheritance
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
+public import Boltzmann.Molecule.Definition814TerminalFixedComplementTopInheritance
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # The actual new fixed bond copy in the oriented two-atom cut
@@ -21,6 +23,8 @@ no-empty hypothesis in C940 remains relevant to its bottom-slot shape.
 No native cut identity, general 33A orientation reduction or (9.26)
 measure-composition claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

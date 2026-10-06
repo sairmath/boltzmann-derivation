@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.CertifiedFirstEventSourceCriterion
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
-import Boltzmann.Molecule.Definition73OneCollisionFullReduction
+module
+
+public import Boltzmann.HardSphere.CertifiedFirstEventSourceCriterion
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
+public import Boltzmann.Molecule.Definition73OneCollisionFullReduction
 
 /-!
 # The actual sole-C collision on its original particle subset
@@ -19,6 +21,8 @@ single-C BODY construction. The original subset, physical particle labels,
 incoming event value and ordered C serial output are retained. No BODY,
 operator, kernel or selected-flow equality is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

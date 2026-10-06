@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Exact event readers throughout an original particle-line traversal
@@ -18,6 +20,8 @@ that reader. The nonnegative-time result includes events at zero. These
 are path identities and limits, not collision, velocity-jump,
 admissibility, physical-indicator, or Proposition 7.5 conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

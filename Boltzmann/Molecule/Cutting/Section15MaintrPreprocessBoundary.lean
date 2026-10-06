@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessInvariant
-import Boltzmann.Molecule.Cutting.ToyComponentMerge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessInvariant
+public import Boltzmann.Molecule.Cutting.ToyComponentMerge
 
 /-!
 # Section 15: the preprocessing degree-three boundary count
@@ -10,6 +12,8 @@ full state, hence is adjacent to a removed atom. Original valence four bounds
 the union of those neighbor sets. This proves the printed `4(|Z₀|+|X₀⁺|)`
 bound on the actual degree-three set after the constructed preprocessing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

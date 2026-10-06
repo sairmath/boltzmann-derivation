@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # Original scheduled atom data at an actual terminal contact
@@ -19,6 +21,8 @@ classification remain the consumers of this literal atom readback.
 
 Ignored draft: ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

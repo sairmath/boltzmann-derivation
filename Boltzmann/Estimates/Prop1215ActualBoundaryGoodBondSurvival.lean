@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
-import Boltzmann.Estimates.Prop1215ActualOrderedGoodBondFamily
-import Boltzmann.Estimates.Prop1215ActualFreeYComponents
-import Boltzmann.Estimates.Prop1215ActualBoundaryCountedSeed
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
+public import Boltzmann.Estimates.Prop1215ActualOrderedGoodBondFamily
+public import Boltzmann.Estimates.Prop1215ActualFreeYComponents
+public import Boltzmann.Estimates.Prop1215ActualBoundaryCountedSeed
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # The same chosen good S3 family reaches the actual cleanup lower part
@@ -12,6 +14,8 @@ apply the given-bond counted-component theorem to the same two inner
 boundary traces and cleanup, using actual thin order and literal original Y. Every lifted bond remains intact, with its parent in
 the retained upper part and its child in the retained final lower part.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

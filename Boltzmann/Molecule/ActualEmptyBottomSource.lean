@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyBottomBoundary
-import Boltzmann.Molecule.EmptyRetainedBottomSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualEmptyBottomBoundary
+public import Boltzmann.Molecule.EmptyRetainedBottomSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual empty-cut retained-bottom source and native composition
@@ -17,6 +19,8 @@ does the genuine bottom zero-block theorem give unit Dirac. This yields the
 literal FREE-before-FIXED integral, without a top-law substitution, source
 matching premise, alignment premise, finite-mass cancellation or new kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

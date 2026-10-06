@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualLineExceptions
+module
+
+public import Boltzmann.Estimates.Prop1213ActualLineExceptions
 
 /-!
 # Actual terminal avoidance is paid by crossings and actual deletion defects
@@ -9,6 +11,8 @@ is one of its literal Clause 7 exceptions. The same actual rootless
 inventory pays all exceptions by the original deletion count and total R.
 No terminal avoidance estimate or selector is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

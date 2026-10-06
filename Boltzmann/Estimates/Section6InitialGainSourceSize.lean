@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Molecule.InitialGainErrorRepresentative
+module
+
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
 
 /-!
 # Actual carrier bounds for corrected regular and bounded error sources
@@ -11,6 +13,8 @@ caps then supply the existing logarithmic size exponent. These are the
 actual line and atom inputs of the Section 6 complete physical-code reader;
 no old clause D or identification with real recurrences is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

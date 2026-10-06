@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceCore
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceCore
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
 
 /-!
 # Original elementary records in the TRANSDN central prefix
@@ -12,6 +14,8 @@ certificate. The full-input wrapper constructs the initial invariant.
 Only the actual central replay is covered; terminal sweeps and physical
 Good classification are deliberately separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # The literal normal-three angular normalization
@@ -14,6 +16,8 @@ whether the fixed port is top or bottom. The already proved general-cut
 prefactor product cancels this inverse surface scalar in the original
 associated integral. No bottom-fixed shape or measure identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

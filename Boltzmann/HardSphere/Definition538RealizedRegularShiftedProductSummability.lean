@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # Product summability of the regular shifted orbit term from rowwise summability
@@ -29,6 +31,8 @@ tail count, since `permutationSum` sums over the nonroot-line permutations of
 the anchor of the tail-dependent realized placement, whereas the actual
 branch's carrier is the fixed chosen normalized representative of the class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

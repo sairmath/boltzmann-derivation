@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFour
 
 /-!
 # Actual shapes of componentwise SELECT2/free-cut/DOWN
@@ -9,6 +11,8 @@ the literal separated original components. The already proved DOWN
 theorem is then applied to each actual selected free branch. These are
 atom-shape statements and do not classify native empty-edge components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

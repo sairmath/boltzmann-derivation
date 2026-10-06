@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
-import Boltzmann.Molecule.ActualPrefixAngularMeasure
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
+public import Boltzmann.Molecule.ActualPrefixAngularMeasure
 
 /-!
 # The actual polar replacement is the attached successor integrand
@@ -15,6 +17,8 @@ This is pointwise finite execution, not a source/measure or limit theorem.
 No incoming-pair alignment, measurability, positivity or source premise is
 needed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

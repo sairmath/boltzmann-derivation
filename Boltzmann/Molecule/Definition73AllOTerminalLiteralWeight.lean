@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllOTerminalNormalizationIso
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+module
+
+public import Boltzmann.Molecule.Definition73AllOTerminalNormalizationIso
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
 
 /-!
 # Actual terminal weights from the same original input
@@ -18,6 +20,8 @@ or full Proposition 7.5/8.13. Both terminal factors come from the SAME
 original admissible value; independently chosen factors need a separate
 original-measure almost-everywhere bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

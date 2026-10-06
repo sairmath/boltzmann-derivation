@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
 
 /-!
 # Null images of the exact ordinary real-time representative
@@ -9,6 +11,8 @@ carrier the representative is stationary; no physical certificate is
 asserted there. Combining these facts gives ambient null images for this
 same pointwise representative, as required by signed fiber comparisons.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

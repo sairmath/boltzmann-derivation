@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
-import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
-import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
+public import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
+public import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
 
 /-!
 # Conditional exact root-fiber construction for equation (5.88)
@@ -18,6 +20,8 @@ member of the exact prescribed root fiber H, with a literal quotient-class
 naming law. No universal existence, quotient coherence, reverse coverage,
 finite enumeration, or sum/integral identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

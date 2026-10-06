@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 /-!
 # A jointly measurable choice from all genuine finite collision words
@@ -21,6 +23,8 @@ This is an implementation selection, not a disjoint physical partition,
 actual E-realization, support equivalence, BFK bound or flow integral law.
 Actual finite-history coverage and output rigidity are separate bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutRegular
-import Boltzmann.Molecule.EdgeOrder
+module
+
+public import Boltzmann.Molecule.Cutting.CutRegular
+public import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # The linear structure of a maximal ov-segment
@@ -23,6 +25,8 @@ correct, from the certificates already available in the project.
   the endpoints `n+` and `n−` of `σ` are distinct atoms, so the "highest" and
   "lowest" language of Definition 8.3(2) is unambiguous.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

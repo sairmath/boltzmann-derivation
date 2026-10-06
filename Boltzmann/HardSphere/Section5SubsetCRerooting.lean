@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualComplementRealization
-import Boltzmann.HardSphere.Section5ActualSubsetCClass
+module
+
+public import Boltzmann.HardSphere.Section5ActualComplementRealization
+public import Boltzmann.HardSphere.Section5ActualSubsetCClass
 
 /-!
 # Fixed root marking on the actual proper-subset C carrier
@@ -9,6 +11,8 @@ reroot operation changes only finish markers. The BODY witness therefore
 transports with the same trajectory and incidence certificates, and the
 existing all-root uniqueness theorem applies after a temporary rerooting.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

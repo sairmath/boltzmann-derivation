@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14ActualBranchOriginalSource
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14OriginalRootSurfaceSource
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchOriginalSource
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14OriginalRootSurfaceSource
 
 /-! # Proposition 14.4: whole original source at its actual binary split -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
-import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
+module
+
+public import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
+public import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
 
 /-!
 # Original union-mask local event substitution
@@ -16,6 +18,8 @@ remaining phases and the clock. No caller mask-kind, local-map, source
 or diagonal premise is introduced. This is a local input to the actual
 finite causal substitution, not the global source or profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

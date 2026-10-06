@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123Count
-import Boltzmann.Molecule.Cutting.Prop122FourTree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Count
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
 
 /-!
 # Proposition 12.3: the execution cutting the cyclic components first, and
@@ -28,6 +30,8 @@ ov-segment has one bottom end, and a bottom end is involved in at most two
 initial links (Proposition 10.4 (8)).  The printed count only accounts for
 the last factor; the weaker constant does not affect (12.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

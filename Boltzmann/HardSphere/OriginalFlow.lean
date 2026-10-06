@@ -1,5 +1,7 @@
-import Boltzmann.Basic.Measure
-import Boltzmann.HardSphere.FreeFlight
+module
+
+public import Boltzmann.Basic.Measure
+public import Boltzmann.HardSphere.FreeFlight
 
 /-!
 # Conditional original hard-sphere dynamics and flow
@@ -21,6 +23,8 @@ incoming and outgoing collision representatives, while Definition 1.1 uses a
 left-continuous representative on the unglued domain.  The collision quotient
 is developed separately in `Boltzmann.HardSphere.CollisionQuotient`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

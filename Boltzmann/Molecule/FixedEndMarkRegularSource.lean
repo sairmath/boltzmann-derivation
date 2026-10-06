@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FixedEndMarkEndpoints
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # The actual regular source is unchanged by admissible fixed-end marks
@@ -23,6 +25,8 @@ and the strong-close gain in Proposition 9.3(3) remain separate steps.
 No source identity, source integrability, fullness, dimension positivity,
 positive epsilon, or restriction excluding empty ends is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

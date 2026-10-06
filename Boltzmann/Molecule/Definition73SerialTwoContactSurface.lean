@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
 
 /-!
 # Two serial C contacts with their actual dependent surface anchor
@@ -12,6 +14,8 @@ No mixed fixed-end conditional law or independent second contact is assumed.
 
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

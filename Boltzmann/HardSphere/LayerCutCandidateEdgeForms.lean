@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutCandidateEdgeRecovery
-import Boltzmann.HardSphere.LayerCutPortEdgeForms
+module
+
+public import Boltzmann.HardSphere.LayerCutCandidateEdgeRecovery
+public import Boltzmann.HardSphere.LayerCutPortEdgeForms
 
 /-!
 # Complete actual candidate edge-form preservation
@@ -16,6 +18,8 @@ Source: Definition 3.1(1b),(1c), printed pages 25--26; the merge preceding
 pages 67--68. No kernel, edge map, form square or target isomorphism is
 an additional hypothesis beyond the original exact representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

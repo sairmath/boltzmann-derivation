@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
-import Boltzmann.Molecule.ActualGroupedRootPrefix
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+public import Boltzmann.Molecule.ActualGroupedRootPrefix
 
 /-!
 # The actual partner-source chart preserves every earlier terminal state
@@ -14,6 +16,8 @@ specified terminal, as proved in C2028 from its real STAR classification.
 No source equality, prefix-alignment assumption, conditional independence,
 or singular contact-measure assertion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

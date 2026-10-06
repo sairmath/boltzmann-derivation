@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputIntegral
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputIntegral
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
 
 /-!
 # Both actual serial contact surfaces in native output coordinates
@@ -19,6 +21,8 @@ The outer profile measurability follows from the original surface source,
 so no independent second-source or finite output-profile hypothesis occurs.
 This is not a fixed-bottom conditional law or a remaining-time limit exchange.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

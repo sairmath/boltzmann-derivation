@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedStrictInitialSeparation
-import Boltzmann.HardSphere.OriginalFlow
+module
+
+public import Boltzmann.HardSphere.ExtendedStrictInitialSeparation
+public import Boltzmann.HardSphere.OriginalFlow
 
 /-!
 # Actual E trajectories satisfy the original dynamics from strict initial data
@@ -23,6 +25,8 @@ a flow certificate. No two-sided trajectory, matching-contact hypothesis,
 additional singularity assumption, AE conclusion, transport-operator claim,
 or pointwise assertion for arbitrary non-strict initial data is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

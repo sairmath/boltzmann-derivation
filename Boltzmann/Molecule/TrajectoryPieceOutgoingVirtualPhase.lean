@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Actual outgoing trajectory pieces and the C-atom serial output
@@ -26,6 +28,8 @@ This is a pointwise physical-to-kernel representation theorem, not a
 physical-indicator recursion, reverse realization, measurable selection of
 trajectory pieces, global Delta identity, or Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

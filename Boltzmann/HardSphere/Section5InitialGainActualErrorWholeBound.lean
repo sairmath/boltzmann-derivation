@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
-import Boltzmann.HardSphere.Section5InitialGainErrorWholeSum
-import Boltzmann.HardSphere.Section5ActualConstructedErrorFamily
-import Boltzmann.HardSphere.Section5ActualFirstErrorWholeBound
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
+public import Boltzmann.HardSphere.Section5InitialGainErrorWholeSum
+public import Boltzmann.HardSphere.Section5ActualConstructedErrorFamily
+public import Boltzmann.HardSphere.Section5ActualFirstErrorWholeBound
 
 /-!
 # The actual constructed first error reaches the original whole bounds
@@ -16,6 +18,8 @@ At the first layer the genuine initial-correlation bound already gives the
 original empty-forest error target. It applies directly to the same actual
 constructed error family and does not require a new gain-class embedding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

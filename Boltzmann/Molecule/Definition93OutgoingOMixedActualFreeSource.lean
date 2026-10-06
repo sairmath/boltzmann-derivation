@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedOriginalMiddleLift
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # The original mixed-fixed slice through the actual free component
@@ -17,6 +19,8 @@ No original fixed-bottom tuple, alignment, source-law or L1 assumption is
 introduced. The equality is between explicitly constructed slices; the
 original joint/native boundary law is provided separately by C1050.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

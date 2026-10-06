@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PaperOverlapTimeInitialConfigurationTransport
-import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
+module
+
+public import Boltzmann.HardSphere.PaperOverlapTimeInitialConfigurationTransport
+public import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
 
 /-!
 # Actual total PAPER multipliers are coordinate-local almost everywhere
@@ -20,6 +22,8 @@ This is not unconditional pointwise locality on the exceptional locus.
 It concerns the existing PAPER multiplier, not certified full-reduction
 order or equality of pointwise flow-fiber operators.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

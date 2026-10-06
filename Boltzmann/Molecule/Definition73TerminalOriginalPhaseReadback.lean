@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
+module
+
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
 
 /-!
 # Original phase readback through the existing terminal history charts
@@ -15,6 +17,8 @@ function, while the original atom times remain the supplied history times.
 These are unconditional coordinate identities: no compressed law, contact,
 source measure, fullness, positive dimension, or copy equation is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

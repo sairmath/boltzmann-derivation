@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+module
+
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
 
 /-!
 # Actual modified flows send null sets to null sets
@@ -14,6 +16,8 @@ As a consequence the signed all-preimage operator respects almost-everywhere
 equality of its INPUT functions. This is not an integral-preservation
 theorem, or a claim that arbitrary governing properties are measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

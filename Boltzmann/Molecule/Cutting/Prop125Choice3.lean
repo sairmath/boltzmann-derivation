@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop125Choice1
+module
+
+public import Boltzmann.Molecule.Cutting.Prop125Choice1
 
 /-!
 # Proposition 12.5, Choice 3, on one component
@@ -34,6 +36,8 @@ Definition 12.4), and the first atom cut on the maximal ov-segment of `e_j`
 lies in an earlier piece with a bond or free end on that segment, whose
 variable is `x_{e_j}` (Definition 8.12, `SegmentConstant`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

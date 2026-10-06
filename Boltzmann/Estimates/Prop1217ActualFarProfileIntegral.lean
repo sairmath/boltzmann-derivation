@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
 
 /-!
 # Exact original integral decomposition for the actual far profiles
@@ -9,6 +11,8 @@ and the existing original signed integral theorem gives branch L1 and the
 exact scaled finite sum for this concrete splitting. This is the far-profile
 partition, not yet the full cutting algorithm's piecewise integral bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75DynamicScheduledRestriction
+module
+
+public import Boltzmann.Molecule.Definition75DynamicScheduledRestriction
 
 /-!
 # Proposition 7.5: literal strict restriction of the dynamic construction
@@ -17,6 +19,8 @@ is used or proved here. The fixed-state carrier and all supplied parameters
 remain unchanged. No physical indicator or full Proposition 7.5 assertion
 is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

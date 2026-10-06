@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
-import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
+module
+
+public import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
+public import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
 
 /-!
 # Adjoin an untouched complement to actual labeled creations
@@ -8,6 +10,8 @@ The complement step in (5.30) uses the existing one-step surgery lift.
 Every original creation, physical label and original edge-pair identity
 survives in the left summand. The right molecule is never modified.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

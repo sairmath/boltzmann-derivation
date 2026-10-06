@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
 
 /-!
 # Fixed-TOP-dependent parameters for the same sharp four-event C gain
@@ -27,6 +29,8 @@ mass or global-D support is added. This continuous compact sharp subclass
 is not an O theorem, arbitrary physical Q, profile/Delta identification
 or complete Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

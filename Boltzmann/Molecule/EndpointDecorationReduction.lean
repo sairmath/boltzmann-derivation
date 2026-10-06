@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Definition73OneCollisionFullReduction
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.Molecule.CompletedPrescribedReduction
+module
+
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Definition73OneCollisionFullReduction
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.Molecule.CompletedPrescribedReduction
 
 /-!
 # End decorations and the actual geometric reduction
@@ -14,6 +16,8 @@ associated reduction are constructed. This compares reductions of the SAME
 trajectory; equality of separately prescribed trajectories is not assumed.
 No source class is identified or removed from (5.87).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

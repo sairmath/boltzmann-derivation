@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedWindowRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedWindowRecognition
 
 /-!
 # The open one-event source recognizes the actual truncated trajectory
@@ -10,6 +12,8 @@ Thus the endpoint formula and the updated physical history are conclusions.
 The rule is never restarted at the left clock, and disabled contacts remain
 transparent. The non-strict contact trigger is retained throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

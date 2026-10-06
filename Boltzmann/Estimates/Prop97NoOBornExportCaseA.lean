@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: Case A of Proposition 12.11 (Choice 2)
@@ -14,6 +16,8 @@ prefix, which splices no empty end. Twin of
 `c12_recLarge_same_owner_small_bottom_choice_two_output_export_of_facts` with
 the same proof and the trace conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

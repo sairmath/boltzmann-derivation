@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
 
 /-!
 # Interleaved actual macro leaves in Definition 8.16 order
@@ -8,6 +10,8 @@ occurs BEFORE the subsequent fixed branch. Appending all residuals at the
 end is only a permutation for accounting; it is not the cut order. The
 tree uses the original actual executor's cuts and joint source readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

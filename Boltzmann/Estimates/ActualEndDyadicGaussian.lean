@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.DyadicDisplacementShell
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.Definition818FinitePiDensity
-import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
-import Mathlib.Data.ENNReal.BigOperators
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+module
+
+public import Boltzmann.Estimates.DyadicDisplacementShell
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.Definition818FinitePiDensity
+public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Data.ENNReal.BigOperators
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 /-!
 # The printed Gaussian coefficients on every original end
@@ -22,6 +24,8 @@ Existing finite-Pi Tonelli supplies the end-labelled family sum; no new
 product-measure theory or remaining-operator factorization is introduced.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

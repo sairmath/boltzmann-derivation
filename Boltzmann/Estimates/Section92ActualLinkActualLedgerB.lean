@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
-import Boltzmann.Estimates.Section92ActualLinkReadOnceB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
+public import Boltzmann.Estimates.Section92ActualLinkReadOnceB
 
 /-!
 # The actual ledger and the actual link assignment of a leaf
@@ -50,6 +52,8 @@ The terminal transfer that produces the `ε^υ` of the matched links (the
 Tonelli swap of the empty-end coordinates) and the node transfers are not
 proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

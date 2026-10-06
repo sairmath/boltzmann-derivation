@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14OriginalTreeCoordinates
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Estimates.Section14MaxwellianBalance
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCoordinates
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Estimates.Section14MaxwellianBalance
 
 /-!
 # Equation (14.9) at every original tree top input
@@ -11,6 +13,8 @@ top readback supply local energy on that same fiber. The existing whole-
 end telescope then gives the paper's energy decomposition at EVERY root
 and free-top tuple, without restricting an ambient almost-everywhere law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

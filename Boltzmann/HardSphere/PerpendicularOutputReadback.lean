@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ActualOutputNormal
-import Boltzmann.HardSphere.Collision
-import Mathlib.Analysis.InnerProductSpace.Orthogonal
+module
+
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Boltzmann.HardSphere.Collision
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Exact collision outputs in native perpendicular coordinates
@@ -18,6 +20,8 @@ zero. No positive-flux, nonzero-displacement, ambient-AE, contact-support,
 source-law or output-alignment premise is assumed. No measure or clock
 is transformed by this purely algebraic readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

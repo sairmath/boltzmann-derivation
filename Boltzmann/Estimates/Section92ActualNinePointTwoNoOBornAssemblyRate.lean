@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly
-import Boltzmann.Estimates.Prop97NoOBornExport
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly
+public import Boltzmann.Estimates.Prop97NoOBornExport
 
 /-!
 # The Section 9.2 rate and Theorem 1 from the Outputs without O-born empty ends
@@ -36,6 +38,8 @@ Section 9.2 is therefore only needed on those Outputs
 None of the named inputs (`CappedLeafSumDeficitInputNB`, the (9.54) counts, the covered Through
 producer, the Proposition 6.3 producer) is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

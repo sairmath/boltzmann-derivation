@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14Twist
-import Boltzmann.Molecule.Definition73TopOutputInsertion
+module
+
+public import Boltzmann.Molecule.Section14Twist
+public import Boltzmann.Molecule.Definition73TopOutputInsertion
 
 /-!
 # Proposition 14.2: the selected atom has two actual free top ends
@@ -11,6 +13,8 @@ arity and orientation then force both its top edges to be nonempty free
 ends. In particular they belong to the actual integrated carrier E_*;
 no fullness assumption is imposed on this one-root molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14FirstLayerIsomorphism
-import Boltzmann.Molecule.Section14FirstLayerTreeMembership
-import Boltzmann.Molecule.Section14ActualLeadingFamily
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerIsomorphism
+public import Boltzmann.Molecule.Section14FirstLayerTreeMembership
+public import Boltzmann.Molecule.Section14ActualLeadingFamily
 
 /-!
 # The actual leading-class inclusion under the first-layer change
@@ -11,6 +13,8 @@ the exact T component clause and the unchanged finite data. The original
 isomorphism transport and reflection prove the quotient inclusion is
 injective, preserving one summand per original class in (14.2)-(14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

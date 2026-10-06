@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
 
 /-!
 # Literal selected singleton slots in an actual cutting tree
@@ -23,6 +25,8 @@ All choices precede dimension, normals and velocity assignments. Energy
 equalities, exploration/cancellation, the contraction and analytic cover
 are separate consumers; no desired ledger is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

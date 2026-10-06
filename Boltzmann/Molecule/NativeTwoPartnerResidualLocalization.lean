@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
+module
+
+public import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
 
 /-!
 # Localization from the actual two-partner signed boundary residual
@@ -22,6 +24,8 @@ an equality of conditional measures, or unrestricted physical Delta.
 In particular, closeness to the boundary center alone does not prove
 the later nonlinear substitution is one-to-one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
-import Boltzmann.Molecule.TopologicalReduction
-import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
+module
+
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
+public import Boltzmann.Molecule.TopologicalReduction
+public import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
 
 /-!
 # Actual trajectory-piece phases at incoming event germs
@@ -27,6 +29,8 @@ equality. There is no measurable family of pieces, physical-indicator
 factorization, reverse trajectory realization, or full Proposition 7.5
 claim here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

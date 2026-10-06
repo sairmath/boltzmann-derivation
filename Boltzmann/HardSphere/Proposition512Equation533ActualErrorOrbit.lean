@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation534UpperDefinition511
-import Boltzmann.HardSphere.ExactPenroseEquation517Series
+module
+
+public import Boltzmann.HardSphere.Remark513Equation534UpperDefinition511
+public import Boltzmann.HardSphere.ExactPenroseEquation517Series
 
 /-!
 # The post-reindexing actual-error orbit in Proposition 5.12
@@ -30,6 +32,8 @@ for that provenance.  It does not identify the actual orbit with the signed
 Penrose term on `Definition511FError`, and it does not define or prove the
 recurrence in equation (5.33).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral
-import Boltzmann.Main.Proposition518Equation579EmptyPenroseFiberNormalization
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0Rate
-import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral
+public import Boltzmann.Main.Proposition518Equation579EmptyPenroseFiberNormalization
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0Rate
+public import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Raw aggregate cumulant rate for equation (5.79)
@@ -60,6 +62,8 @@ The neutral cores do not reconstruct `Proposition325Equation316`, assert an
 equivalence with it, or provide the raw aggregate representation.  The legacy
 wrappers project only the initial approximation in the forward direction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

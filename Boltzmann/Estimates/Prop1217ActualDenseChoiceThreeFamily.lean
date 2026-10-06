@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreePortReflection
-import Boltzmann.Estimates.Prop1217ActualDensePrimitiveFamily
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreePortReflection
+public import Boltzmann.Estimates.Prop1217ActualDensePrimitiveFamily
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

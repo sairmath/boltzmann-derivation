@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutFourComponents
-import Boltzmann.Molecule.Cutting.ToyCutFixedFullComponents
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideInputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutFourComponents
+public import Boltzmann.Molecule.Cutting.ToyCutFixedFullComponents
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideInputs
 
 /-!
 # The outside Four bound on the same actual upper and lower runs
@@ -17,6 +19,8 @@ actual action encodings. The saved free window is not part of this counted
 elementary list. The separate original 11.24 cross-bond lower bound is not
 used or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Initial-link factors under exact molecule-data isomorphism
@@ -19,6 +21,8 @@ branch. Neither positivity nor measurability or integrability is needed for
 these finite identities. No prescribed dynamics, integral realization,
 quotient descent, or weighted equation (5.88) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

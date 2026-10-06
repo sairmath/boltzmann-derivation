@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217InitialGainExactStoppingPhysicalSource
-import Boltzmann.Estimates.Prop1217InitialGainOptionTwoOriginalGain
-import Boltzmann.Estimates.Prop1213HalfUniformOriginalConstants
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainExactStoppingPhysicalSource
+public import Boltzmann.Estimates.Prop1217InitialGainOptionTwoOriginalGain
+public import Boltzmann.Estimates.Prop1213HalfUniformOriginalConstants
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
 
 /-!
 # Actual corrected-source some-lower weak case
@@ -14,6 +16,8 @@ No all-33A-good, target gain, source/fiber law or cutting-law premise is added.
 This is a conditional branch of the original case split, not a proof of the
 remaining nonweak branch or of the printed Reduction 1 exception procedure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

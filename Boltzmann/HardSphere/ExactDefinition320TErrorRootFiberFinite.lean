@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
-import Boltzmann.Molecule.ExactDefinition320TError
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
+public import Boltzmann.Molecule.ExactDefinition320TError
 
 /-!
 # Finite fixed-root fibers of the corrected error family `T^err`
@@ -23,6 +25,8 @@ the regular family.
 No cardinality estimate, no equation (3.19), no integral realization, and no
 Proposition 3.25 statement follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

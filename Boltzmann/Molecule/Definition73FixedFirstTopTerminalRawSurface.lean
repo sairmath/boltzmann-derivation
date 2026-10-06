@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedFirstTopBackwardSurface
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
-import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
+module
+
+public import Boltzmann.Molecule.Definition73FixedFirstTopBackwardSurface
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+public import Boltzmann.Molecule.Definition73TerminalFixedTopRawSurface
 
 /-!
 # The actual terminal raw surface with the original first top anchored
@@ -22,6 +24,8 @@ top/raw-state observable, exact original prior kernel and true surface
 measure. Only this comparison needs the existing positive dimension/radius
 and actual C-kind premises. It is not a general mixed-fixed-end theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

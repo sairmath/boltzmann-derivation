@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.Cutting.ToyModels
-import Boltzmann.Molecule.Cutting.ToyFreePiece
+module
+
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.Cutting.ToyModels
+public import Boltzmann.Molecule.Cutting.ToyFreePiece
 
 /-!
 # Original atoms and ports of a native temporal component free piece
@@ -12,6 +14,8 @@ back in the component free piece. No cardinality equality constructs a map.
 The component and every raw incidence are the existing ones. Neither C,
 fullness, nor NoTwo is needed for these carrier identifications.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

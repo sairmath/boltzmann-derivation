@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533Conditional
-import Boltzmann.HardSphere.Proposition512Equation539PostL1Orbit
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Conditional
+public import Boltzmann.HardSphere.Proposition512Equation539PostL1Orbit
 
 /-!
 # Physical-orbit assembly boundary for equation (5.39)
@@ -20,6 +22,8 @@ integral--series interchange, and concrete provenance of the actual `O1`
 orbit.  Nothing in this file supplies those missing arguments or closes
 Proposition 5.12.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

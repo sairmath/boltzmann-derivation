@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Mathlib.Probability.Kernel.Composition.CompProd
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Mathlib.Probability.Kernel.Composition.CompProd
 
 /-!
 # Independent native free-outer and fixed-inner terminal cut kernel
@@ -20,6 +22,8 @@ coordinate carriers and zero or infinite masses are not normalized away.
 This construction does not assert equality with the original source law,
 the associated epsilon scaling, or the full Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

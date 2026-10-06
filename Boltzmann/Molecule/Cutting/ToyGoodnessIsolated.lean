@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
 
 /-!
 # Goodness does not inspect an isolated atom's coordinates
@@ -16,6 +18,8 @@ of readers, not just singleton restrictions. It does not assert that an
 input function has a particular support, construct regular collision data,
 or establish goodness of a previously unproved core support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

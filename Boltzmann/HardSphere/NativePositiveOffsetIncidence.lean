@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence
-import Boltzmann.HardSphere.NativeRadialIncidenceAmbient
-import Boltzmann.HardSphere.PositiveRadiusHomogeneousScaling
-import Boltzmann.HardSphere.PerpendicularOutputReadback
+module
+
+public import Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence
+public import Boltzmann.HardSphere.NativeRadialIncidenceAmbient
+public import Boltzmann.HardSphere.PositiveRadiusHomogeneousScaling
+public import Boltzmann.HardSphere.PerpendicularOutputReadback
 
 /-!
 # Exact native positive-offset incidence in ambient coordinates
@@ -22,6 +24,8 @@ readback recovers the original ambient position. No conditional law at
 a prescribed height, physical source law, clock gap, or finiteness
 hypothesis is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

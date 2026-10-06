@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedOriginalRun
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGainLedger
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedOriginalRun
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGainLedger
 
 /-!
 # The same marked tally's actual certified physical charge refinement
@@ -14,6 +16,8 @@ bad family. Every branch keeps the same Four and physical original owner
 certificate, including empty cells. This charge packet is not a completed
 Choice13/gain or global Output certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

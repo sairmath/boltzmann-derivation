@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Analysis.Calculus.Deriv.Prod
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 /-!
 # Pointwise equations for actual finite-history reconstruction
@@ -13,6 +15,8 @@ so time zero and collisions involving only other particles are included.
 Finiteness on every horizon and uniqueness of the unordered colliding pair
 are derived from the actual scheduled events, not added as certificate fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

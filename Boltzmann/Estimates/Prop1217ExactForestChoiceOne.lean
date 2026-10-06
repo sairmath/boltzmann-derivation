@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
-import Boltzmann.Molecule.Cutting.Proposition125
-import Boltzmann.Molecule.Cutting.Prop125Choice1
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Section10.ExactLayerCyclePaths
+public import Boltzmann.Molecule.Cutting.Proposition125
+public import Boltzmann.Molecule.Cutting.Prop125Choice1
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # The original forest supplies the descent input of Choice 1
@@ -12,6 +14,8 @@ ov-segments retain their lines and meet at the actual common endpoint;
 they need not be disjoint from the descent. This is the source producer
 needed by P12.5 Choice1, not an assumed cycle/seriality or exception budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
-import Boltzmann.Molecule.Cutting.Section15CurrentAGoodness
-import Boltzmann.Molecule.Cutting.Section15CoveredPairRepair
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveTimeCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedPairCases
+public import Boltzmann.Molecule.Cutting.Section15CurrentAGoodness
+public import Boltzmann.Molecule.Cutting.Section15CoveredPairRepair
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveTimeCoverage
 
 /-!
 # One actual nonprimitive A-block on a physical profile-cell support
@@ -17,6 +19,8 @@ This is a constructed local execution block, not the complete recursive
 cutting/counting theorem. Current-state reader/layer laws and native
 prior-time coverage must still be threaded by that execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

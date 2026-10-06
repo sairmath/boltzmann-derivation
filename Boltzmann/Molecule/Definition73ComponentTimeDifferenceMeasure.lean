@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ComponentTimeDifferenceNullity
-import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
+module
+
+public import Boltzmann.Molecule.Definition73ComponentTimeDifferenceNullity
+public import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
 
 /-!
 # Cross-component time differences under the actual associated measure
@@ -20,6 +22,8 @@ Same-component ties, physical grazing, the prescribed-dynamics converse
 and Proposition 7.5 remain open. All bottom/empty ends, natural dimensions,
 real diameters and original time coordinates are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

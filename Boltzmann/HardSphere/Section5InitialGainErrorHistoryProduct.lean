@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryPrefix
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryCoordinates
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryComparison
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryInput
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryPrefix
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryCoordinates
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryComparison
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryInput
 
 /-!
 # The actual corrected exceptional history in the same structural product
@@ -11,6 +13,8 @@ Only the finite native-coordinate readback is required here; the initial
 gain input, prefix volume chart, and complete native operator algebra are
 the existing proved inputs. The source carrier remains the corrected one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

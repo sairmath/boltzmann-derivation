@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
-import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
+module
+
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
+public import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
 
 /-!
 # A genuine small-time Gaussian value invariant for the physical step
@@ -15,6 +17,8 @@ Only a pointwise density invariant is asserted here. Spatial integrability,
 ordinary Bol norms, derivative invariants, convergence and identification
 with the existing solution remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftRootTraversal
-import Boltzmann.Molecule.Section14GraftEdgeArity
+module
+
+public import Boltzmann.Molecule.Section14GraftRootTraversal
+public import Boltzmann.Molecule.Section14GraftEdgeArity
 
 /-! # Proposition 14.4: exact new-root and incoming-end side geometry -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

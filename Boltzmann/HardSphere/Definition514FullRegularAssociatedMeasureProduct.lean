@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
-import Boltzmann.HardSphere.Definition514AssociatedRegularJointProduct
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+public import Boltzmann.HardSphere.Definition514AssociatedRegularJointProduct
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # Actual full-real associated measure over all original component parts
@@ -26,6 +28,8 @@ empty parts remain. This is the regular-only unwindowed measure: no epsilon
 factor, time-domain restriction, physical-indicator equality, general
 fixed-end construction or Proposition-7.5 identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

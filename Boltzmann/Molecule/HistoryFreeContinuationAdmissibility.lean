@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Complete admissibility of the literal history free continuation
@@ -17,6 +19,8 @@ The exact velocity-discontinuity set is the original set restricted to the
 strict past. No global maximal-piece equivalence, prescribed reduction,
 governing oracle, layer-band convention or physical-indicator claim follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

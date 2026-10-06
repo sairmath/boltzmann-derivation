@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
-import Boltzmann.Molecule.Definition73FixedBottomGlobalChangeVariables
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
+public import Boltzmann.Molecule.Definition73FixedBottomGlobalChangeVariables
 
 /-!
 # Ordinary signed integrals in literal printed residual coordinates
@@ -23,6 +25,8 @@ All real diameters, dimensions, actual bottom phases and empty atom carriers
 are retained. This is a genuine ordinary-volume change of variables, not a
 singular-fiber limit or an identification of the unrestricted paper Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

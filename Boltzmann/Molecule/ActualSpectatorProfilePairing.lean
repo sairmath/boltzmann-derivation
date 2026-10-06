@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
-import Boltzmann.Molecule.ActualOProfilePolarPairing
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+public import Boltzmann.Molecule.ActualOProfilePolarPairing
 
 /-!
 # One actual retained spectator coordinate in the positive-profile pairing
@@ -21,6 +23,8 @@ C2051 supplies the actual copied-anchor spectator and its distinction from
 the incoming tag. This analytic consumer does not assume a physical source
 law, angularized slice independence, integrability or a contact limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

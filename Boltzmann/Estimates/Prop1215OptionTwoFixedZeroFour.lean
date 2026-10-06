@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
-import Boltzmann.Molecule.Cutting.Prop133NativeFixedGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+public import Boltzmann.Molecule.Cutting.Prop133NativeFixedGeometry
 
 /-!
 # Option 2 fixed connected component contributes no Four
@@ -10,6 +12,8 @@ component. The actual fixed DOWN full-component charge is therefore zero.
 Run the actual incoming fixed branch once and replay its very counted run;
 retain the native chronological record and the zero Four count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

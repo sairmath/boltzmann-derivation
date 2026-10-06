@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Forest preservation under vertex extension and exact edge transport
@@ -15,6 +17,8 @@ equation-(5.88) construction, printed pages 57--58, of the locked v3 paper.
 Loops, parallel edge identities, and every source edge are retained. No
 simplicity or target-forest assumption is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

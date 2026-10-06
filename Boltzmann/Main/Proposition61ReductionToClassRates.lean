@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneRestrictedPositive
-import Boltzmann.Main.Proposition61PieceRatesOfClassRates
-import Boltzmann.Main.Proposition72NaturalTCountingHolds
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneRestrictedPositive
+public import Boltzmann.Main.Proposition61PieceRatesOfClassRates
+public import Boltzmann.Main.Proposition72NaturalTCountingHolds
 
 /-!
 # Theorem 1 from the three per-class rates of Section 14.3 and Proposition 6.3
@@ -28,6 +30,8 @@ the three per-class rates and a context-form Proposition 6.3 producer.
 None of the three per-class rate heads (`CoveredSubleadingClassRate`, `CoveredTreeTailRate`,
 `CoveredErrorClassRate`) and no Proposition 6.3 producer is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

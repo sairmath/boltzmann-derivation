@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Connections
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Molecule.Connections
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Section 11 support: Definition 11.1, Lemma 11.6, Proposition 11.24
@@ -87,6 +89,8 @@ forest, that it has few components, and that at least `rho''` bonds between
 printed proofs use Proposition 10.4 (5), (7) and (9), which this development
 does not carry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

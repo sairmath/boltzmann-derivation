@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1215ActualComponentBoundaryPrefix
-import Boltzmann.Estimates.Prop1215ActualFreeYComponents
-import Boltzmann.Estimates.Prop1215ActualBandOriginalForests
-import Boltzmann.Estimates.Prop1215ActualPartitionForests
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceYAttachment
+module
+
+public import Boltzmann.Estimates.Prop1215ActualComponentBoundaryPrefix
+public import Boltzmann.Estimates.Prop1215ActualFreeYComponents
+public import Boltzmann.Estimates.Prop1215ActualBandOriginalForests
+public import Boltzmann.Estimates.Prop1215ActualPartitionForests
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceYAttachment
 
 /-!
 # The original component selection produces the actual free-band canonical prefix
@@ -15,6 +17,8 @@ current Y attachment, Y retention/freedom/degree four and exact chronology.
 Both Four costs are paid by the original pre-band-cut source regions.
 No Opt1Geometry, output Y reselection or terminal geometry is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

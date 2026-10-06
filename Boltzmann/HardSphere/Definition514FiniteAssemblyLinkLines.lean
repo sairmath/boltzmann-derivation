@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Original unordered link-line pairs in the actual finite assembly
@@ -19,6 +21,8 @@ No coherence is postulated for an arbitrary assembly record. Neither
 canonical-part internality nor original marked-molecule link coverage,
 outer decoder injectivity, or operator factorization is concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

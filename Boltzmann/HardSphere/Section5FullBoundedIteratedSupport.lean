@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
-import Boltzmann.HardSphere.Section5Equation588ConsumedFreeIndex
+module
+
+public import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
+public import Boltzmann.HardSphere.Section5Equation588ConsumedFreeIndex
 
 /-!
 # Support through the ordered marked non-root integrals
@@ -19,6 +21,8 @@ This does not identify the full-bounded family with the physical recurrence,
 replace the unsigned operator in (5.86), or establish class multiplicities
 in (5.87). Those identifications remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

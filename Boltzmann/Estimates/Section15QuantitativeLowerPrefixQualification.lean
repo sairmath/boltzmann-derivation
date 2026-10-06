@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerQuantities
-import Boltzmann.Estimates.Section15QuantitativeCountReader
-import Boltzmann.Estimates.Prop97BlueprintInterface
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerQuantities
+public import Boltzmann.Estimates.Section15QuantitativeCountReader
+public import Boltzmann.Estimates.Prop97BlueprintInterface
 
 /-!
 # Section 15, Case 1: `M<ℓ` is an actual source of Proposition 9.7 at layer `ℓ − 1`
@@ -34,6 +36,8 @@ proved here; the remaining fields of the Proposition 9.7 source input (labels,
 widths, densities, initial-link factor, branch presentations) are not
 constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordCells
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordState
-import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordCells
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordState
+public import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
 
 /-!
 # A genuine auxiliary reduction of the actual original-prefix word
@@ -36,6 +38,8 @@ layers, terminal band and all final window obligations remain for a
 separate explicit relayer. No oracle acceptance, zero-band resolution or
 unrestricted original-future identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

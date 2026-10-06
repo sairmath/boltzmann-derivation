@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
-import Boltzmann.HardSphere.RootedPenroseCreationClassification
-import Boltzmann.HardSphere.RootedPenroseCreationRecollisionCounts
-import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
-import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+public import Boltzmann.HardSphere.RootedPenroseCreationClassification
+public import Boltzmann.HardSphere.RootedPenroseCreationRecollisionCounts
+public import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
 
 /-!
 # Finiteness of the complete physical source quotient
@@ -16,6 +18,8 @@ The already proved source-to-created injection then gives finiteness of
 the original extensional source quotient. No enumeration, class-sum
 convergence, root-support restriction or new equivalence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

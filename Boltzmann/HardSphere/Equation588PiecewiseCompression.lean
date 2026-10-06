@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
-import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
+public import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
 
 /-!
 # Complete occurrence and compression naturality under compatible piece maps
@@ -23,6 +25,8 @@ equality, or target glued-molecule isomorphism is assumed. Boundary ports
 and the other edge-slot branches are addressed separately. No general
 source-class descent, reverse coverage, enumeration, or (5.88) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

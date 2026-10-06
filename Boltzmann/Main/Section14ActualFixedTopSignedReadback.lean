@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualPaperRowIntegrability
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.Main.Section14ActualPaperRowIntegrability
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # Signed fixed-top readback of the actual Section 14 sum
@@ -14,6 +16,8 @@ class sum, retaining every nonroot permutation and its original factorial.
 This is the signed source side of I3; identification with the physical
 BODY, ordered-contact and allowed-link weight remains a separate proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

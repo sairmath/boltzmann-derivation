@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72TCompleteCode
-import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
-import Boltzmann.Molecule.Section14TErrorGeometry
+module
+
+public import Boltzmann.HardSphere.Proposition72TCompleteCode
+public import Boltzmann.HardSphere.ExactDefinition320TErrorRootFiberFinite
+public import Boltzmann.Molecule.Section14TErrorGeometry
 
 /-!
 # The Proposition 7.2 count for the corrected error family `T^err`
@@ -26,6 +28,8 @@ The chosen generation certificate of each class reads back the source by
 No natural-cap logarithmic estimate, analytic bound or class-sum
 estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

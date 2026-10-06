@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.LayerCutRawArity
-import Boltzmann.Molecule.LayerCutRawBondOrientation
-import Boltzmann.Molecule.LayerCutRawTraversalCoverage
-import Boltzmann.Molecule.LayerCutRawEmptyLines
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
-import Boltzmann.Molecule.LayerCutRawParentAcyclic
-import Boltzmann.Molecule.LayerCutRawAtomOnLine
+module
+
+public import Boltzmann.Molecule.LayerCutRawArity
+public import Boltzmann.Molecule.LayerCutRawBondOrientation
+public import Boltzmann.Molecule.LayerCutRawTraversalCoverage
+public import Boltzmann.Molecule.LayerCutRawEmptyLines
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
+public import Boltzmann.Molecule.LayerCutRawParentAcyclic
+public import Boltzmann.Molecule.LayerCutRawAtomOnLine
 
 /-!
 # Exact path alternatives for every actual temporal raw line
@@ -21,6 +23,8 @@ well-formedness, the physical layer and arbitrary link count stay explicit.
 No free/fixed end status is overwritten and no full target molecule is
 assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

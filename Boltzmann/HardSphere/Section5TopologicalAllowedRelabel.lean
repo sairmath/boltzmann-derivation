@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PenroseRegularRelabel
-import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
+module
+
+public import Boltzmann.HardSphere.Section5PenroseRegularRelabel
+public import Boltzmann.HardSphere.Section5TopologicalPenroseFactorRelabel
 
 /-!
 # Complete BODY Penrose AL and AL-prime products under regular relabeling
@@ -9,6 +11,8 @@ factor is the original body noninteraction factor, with its established
 ambient covariance. One physical input conull set precedes all original
 regular forests and admissible order-preserving nonroot permutations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

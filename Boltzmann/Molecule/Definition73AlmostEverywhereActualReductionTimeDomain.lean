@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
-import Boltzmann.Molecule.Definition73BottomWholeDomainTimeInjectivity
-import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
+public import Boltzmann.Molecule.Definition73BottomWholeDomainTimeInjectivity
+public import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Actual general reductions have strict whole-domain, distinct event times almost everywhere
@@ -33,6 +35,8 @@ identifies the molecule-prescribed flow or its input parameter, proves a
 physical mass identity, changes the printed input sign, or concludes
 Proposition 7.5. No ambient time-null set is pulled through a Dirac fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

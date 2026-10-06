@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeEarlyCutIncidence
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEarlyCutIncidence
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Actual mixed-history canonical early-cut incidence and physical readers
@@ -12,6 +14,8 @@ commuting kinds, sides, incidences, forms and original physical owners.
 The SAME maps also read actual atom clocks and atom-incident local phases.
 No initial-link, full layer or empty-line phase correspondence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
-import Boltzmann.Molecule.ActualGeneralFreeFullness
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
 
 /-!
 # Literal thin names on the actual free band
@@ -11,6 +13,8 @@ decodes to a genuine original parent path, so the thin order is preserved.
 On the free closed-band output this gives a full native molecule whose
 entire atom carrier is precisely its own closed thin interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

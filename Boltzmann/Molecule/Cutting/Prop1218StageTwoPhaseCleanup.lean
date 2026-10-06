@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstRun
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
 
 /-!
 # Whole-state lower cleanup after a completed focus
@@ -14,6 +16,8 @@ The original run is produced by replaying that same recorded atom list.
 Its exact steps, final state, and zero Four and 33A counts are proved here;
 no terminal execution or output-shape certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14GeneralTreeLocalizedBol
-import Boltzmann.Main.Section14ExactTClassRateCore
-import Boltzmann.Main.Section14CoveredLayerInputSplit
+module
+
+public import Boltzmann.Estimates.Section14GeneralTreeLocalizedBol
+public import Boltzmann.Main.Section14ExactTClassRateCore
+public import Boltzmann.Main.Section14CoveredLayerInputSplit
 
 /-!
 # The `rho = 0` tree tail of the covered Proposition 6.1 (node B3)
@@ -28,6 +30,8 @@ and the general-tree class bound `section14GeneralTree_class_bol_bound`
 The bound holds for EVERY supported `rho = 0` class; the cutoff
 `Lambda_ell ≤ |M|_p` of the head is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

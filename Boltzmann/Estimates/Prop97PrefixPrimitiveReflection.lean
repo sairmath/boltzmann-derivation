@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
 
 /-!
 # Primitive pairs reflect through the same actual O-deletion prefix
@@ -13,6 +15,8 @@ incidence orders the two edges of that fiber. The resulting ov-parent
 equivalence reflects every hypothetical C-chain, since deletion removes
 only O-atoms. This does not transport the strong pair's after-fixing fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
-import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
+module
+
+public import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
+public import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 
 /-!
 # The original C-atoms at the actual chronological word indices
@@ -25,6 +27,8 @@ readers deliberately take values in `Sym2`. No governing certificate,
 supplied candidate regularity, oracle alignment, word-realization converse,
 measurable event selection, or closed/strict endpoint identification occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

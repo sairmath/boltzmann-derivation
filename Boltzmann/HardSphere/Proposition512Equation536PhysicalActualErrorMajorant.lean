@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ErrorMajorant
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ErrorMajorant
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorSector
 
 /-!
 # Strict physical majorants for the equation-(5.36) actual-error sector
@@ -11,6 +13,8 @@ strict retained class.  Consequently the descended complementary flow is
 definitionally the literal flow on that molecule, and the aggregate `O1`
 field of the older local interface is proved from finite equation-(5.6) data.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

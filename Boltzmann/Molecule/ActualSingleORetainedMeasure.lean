@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopSlotOneSource
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSlotOneSource
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # The retained single-O measure in its original fixed-top coordinates
@@ -15,6 +17,8 @@ exchange signed integrals or assert integrability of an arbitrary input.
 For the I3 physical signed marginal, integrability of the actual
 section14InputQ and the physical event comparison remain separate steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

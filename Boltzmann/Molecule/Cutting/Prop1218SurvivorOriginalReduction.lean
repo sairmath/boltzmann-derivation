@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
 
 /-!
 # Original Reduction 2 on the actual cleanup survivor
@@ -9,6 +11,8 @@ Exact surviving upper ports retain all original good crossings, and the
 same upper full-component budget is unchanged. This supplies original
 Reduction 2 for subsequent source stages under the prescribed D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

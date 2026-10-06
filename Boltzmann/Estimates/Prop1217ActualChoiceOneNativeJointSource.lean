@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneTopFrontier
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneTopFrontier
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # The same original Choice1 source through its actual native head
@@ -20,6 +22,8 @@ finite with mass at most one at every input. On each true native contact
 fiber it reads that SAME native head. No source identity, normalization,
 independent head marginal or integrability of an original Q is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

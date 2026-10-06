@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
-import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
+public import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
 
 /-!
 # Finite original-coordinate tests for strong degeneracy
@@ -16,6 +18,8 @@ would not select ONE support-wide far alternative of (9.47). Actual
 first-free-output eligibility is still the existing structural
 Section15StrongPairEnds test, not part of a supplied goodness premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenrose
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenrose
 
 /-!
 # Forest property of the rooted and truncated Penrose selection
@@ -11,6 +13,8 @@ orientation, and two selected edge identities cannot discover the same
 cluster.  The resulting ranked orientation proves that the selected
 multigraph is a forest without collapsing parallel edge identities.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

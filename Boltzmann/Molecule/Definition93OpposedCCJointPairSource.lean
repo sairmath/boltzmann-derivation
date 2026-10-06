@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
 
 /-!
 # The original serial opposed C/C joint source in two backward pairs
@@ -23,6 +25,8 @@ premise is added. Original fixed flags are not altered or used: this is
 an unconditioned original-joint identity, not an every-fixed mixed fiber
 law. Neither a surface substitution nor a physical Delta limit is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

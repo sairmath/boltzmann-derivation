@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
-import Boltzmann.HardSphere.AlexanderExtendedZeroVolume
-import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
+public import Boltzmann.HardSphere.AlexanderExtendedZeroVolume
+public import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
 
 /-!
 # The actual E-flow measure law on its one-collision open chronology
@@ -14,6 +16,8 @@ The target is the geometric branch image of the FULL open domain. No
 pointwise equality with an exceptional-modified raw image, global branch
 partition, or global signed integral theorem is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

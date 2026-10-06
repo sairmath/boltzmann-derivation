@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualBoundaryWholeGain
-import Boltzmann.Estimates.Prop1213ActualOriginalDensity
-import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
+module
+
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWholeGain
+public import Boltzmann.Estimates.Prop1213ActualOriginalDensity
+public import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
 
 /-!
 # Original-density equation for the same actual boundary whole tally
@@ -12,6 +14,8 @@ forty-unit Four loss into the (12.11) bound using original rho. No
 Opt1Geometry or assumed final count is needed. The some-lower branch,
 current-N Reduction 1 and remaining alternative are still explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

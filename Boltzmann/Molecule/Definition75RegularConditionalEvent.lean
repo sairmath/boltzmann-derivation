@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
-import Boltzmann.Molecule.Definition75ConditionalKernelTimeRestriction
+module
+
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+public import Boltzmann.Molecule.Definition75ConditionalKernelTimeRestriction
 
 /-!
 # Pointwise regular conditional-event integrals
@@ -23,6 +25,8 @@ is not identified with the physical prescribed-dynamics indicator. No
 global Delta identification, exceptional-set removal, ordinary conditional
 volume replacement, or arbitrary fixed-end disintegration is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

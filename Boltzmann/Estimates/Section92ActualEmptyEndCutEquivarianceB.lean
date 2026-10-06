@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.ActualTopCCopiedAnchor
-import Boltzmann.Estimates.ActualFreeOriginalPositionTube
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.ActualTopCCopiedAnchor
+public import Boltzmann.Estimates.ActualFreeOriginalPositionTube
 
 /-!
 # The general cut copies the empty-end coordinates (B chain)
@@ -77,6 +79,8 @@ No measure, kernel or source identity is stated here (see
 `Section92ActualEmptyEndStepEquivarianceB`). Nothing is claimed for coordinates
 other than the empty ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

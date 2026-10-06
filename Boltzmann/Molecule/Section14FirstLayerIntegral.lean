@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RetainedClockSource
-import Boltzmann.Molecule.Section14FirstLayerNormalization
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Section14RetainedClockSource
+public import Boltzmann.Molecule.Section14FirstLayerNormalization
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The actual retained integral after the first-layer change in (14.2)
@@ -11,6 +13,8 @@ the original single-layer molecule equals the integral of the constructed
 first-layer molecule at the correctly transported fixed phase. This is
 the paper's layer-reduction step, not the separate prescribed-IN identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalTwoContactGapBoundary
-import Boltzmann.Molecule.OriginalNondegenerateFrontier
+module
+
+public import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+public import Boltzmann.Molecule.OriginalNondegenerateFrontier
 
 /-!
 # The printed closed-gap convention under the actual original joint source
@@ -17,6 +19,8 @@ are topological; the indicator identity uses the proved actual source law.
 No finite total mass, test integrability, supplied boundary nullity, profile
 convergence or every-prescribed-fixed-fiber assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

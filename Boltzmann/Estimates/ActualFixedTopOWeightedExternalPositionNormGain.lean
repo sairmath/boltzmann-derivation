@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Original O external-position weight and SAME sharp-input own norm
@@ -23,6 +25,8 @@ division. No numerical B, supplied L1/source law/finite mass or singular
 ambient-AE trace is assumed. This is not the weighted input's norm,
 arbitrary physical Q, an unrestricted Delta/profile identity or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

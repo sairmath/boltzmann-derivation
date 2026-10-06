@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
+module
+
+public import Boltzmann.HardSphere.Section5SubsetMoleculeNormalization
 
 /-!
 # The actual C classes on the original ambient subset
@@ -8,6 +10,8 @@ particle labels. Complete molecule data is unchanged. The actual BODY
 comparison holds on one selected-input set before every frozen complement,
 every class, and every layer-window width.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Inject genuine geometric source flows into the actual ambient particles
@@ -12,6 +14,8 @@ words, their restricted volume preservation and their countable cover
 prove conull pullback for the resulting genuine geometric update.
 No old causal-replay trajectory or global measurability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

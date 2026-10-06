@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedCutPortFiber
-import Boltzmann.Molecule.OriginalSelectedAdjacentPorts
+module
+
+public import Boltzmann.Molecule.ActualSelectedCutPortFiber
+public import Boltzmann.Molecule.OriginalSelectedAdjacentPorts
 
 /-!
 # Canonical original selected intervals classify actual cut-port fibers
@@ -12,6 +14,8 @@ Original nonbond ports are not excluded: strict interior positions force
 the actual bond association when that local branch is used.
 This is incidence geometry, not an edge, owner, or source-measure equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

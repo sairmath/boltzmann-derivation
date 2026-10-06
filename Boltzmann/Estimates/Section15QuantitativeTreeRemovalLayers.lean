@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalCarriers
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalCarriers
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15 tree, file 9: the layers, roots and profile of `M°`
@@ -24,6 +26,8 @@ meets `M_ℓ`, crosses a lower layer, or has initial support.
 
 Nonclaims: no clause of Definition 3.20 is transported here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

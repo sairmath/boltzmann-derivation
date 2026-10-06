@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
 
 /-!
 # Finite-classical initial density into one actual H0 cumulant estimate
@@ -20,6 +22,8 @@ Equation (3.16), the actual cumulant representation and bottom-forest sources
 remain explicit. This proves neither those inputs nor full P5.18, A.1,
 an epsilon error rate, PDE existence or a solution-class equivalence.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

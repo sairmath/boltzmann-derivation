@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalBranchLines
+module
+
+public import Boltzmann.Molecule.Section14OriginalBranchLines
 
 /-!
 # Proposition 14.4: every original child step stays on its particle branch
@@ -7,6 +9,8 @@ Both actual owner lines of a descendant atom belong to that original
 branch. Hence a step in the other branch cannot change any of its particle
 coordinates, including when the original schedules interleave.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

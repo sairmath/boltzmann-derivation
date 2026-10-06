@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NonfullNullFrontierProfileLimit
+module
+
+public import Boltzmann.Molecule.NonfullNullFrontierProfileLimit
 
 /-!
 # Signed compact tests with actual source-null frontiers
@@ -13,6 +15,8 @@ The SAME event, actual joint source, original profiles, fixed labels,
 signed clocks and common real scale remain unchanged. Actual source-null
 frontier is still required; no arbitrary Borel or every-fixed law follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

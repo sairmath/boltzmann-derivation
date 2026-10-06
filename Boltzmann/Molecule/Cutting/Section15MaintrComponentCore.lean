@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentActual
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
 
 /-!
 # Section 15: literal componentwise selection initializes the actual core
@@ -10,6 +12,8 @@ not imported from a different global SELECT2 choice. The original feedback
 set is constructed. Extra marks are not identified with the source's Y1.
 No quantitative/goodness conclusion or Proposition 15.10 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

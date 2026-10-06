@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalGaussianDerivativeCauchy
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Mathlib.Analysis.Calculus.UniformLimitsDeriv
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDerivativeCauchy
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 /-!
 # The measurable derivative limit of the actual physical iteration
@@ -23,6 +25,8 @@ That conditional consumer requires genuine pointwise value convergence,
 not derivative continuity. No additional density is chosen and no
 existing density, horizon, equation, or ordinary Bol norm is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

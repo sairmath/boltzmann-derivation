@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestShapeCoordinates
-import Boltzmann.Combinatorics.RankedForestAddressIncidence
+module
+
+public import Boltzmann.Combinatorics.RankedForestShapeCoordinates
+public import Boltzmann.Combinatorics.RankedForestAddressIncidence
 
 /-!
 # Equal decorated forest codes recover a decoration-preserving actual isomorphism
@@ -10,6 +12,8 @@ can be compared without a supplied carrier correspondence. Equal codes
 transport their genuine nodes. The actual node equivalences then recover
 both the original edge incidence and every original vertex decoration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

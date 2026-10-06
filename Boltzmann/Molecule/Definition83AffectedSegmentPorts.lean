@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
 
 /-!
 # Exact original port decomposition over affected maximal ov-segments
@@ -17,6 +19,8 @@ segments may share an atom, but cannot share the same original edge/port.
 No cardinality identification, assumed partition, output molecule, new
 incidence, or operator correspondence occurs here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

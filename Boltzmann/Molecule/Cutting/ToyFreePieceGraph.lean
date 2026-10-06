@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePiecePath
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePiecePath
 
 /-!
 # The free piece has the actual induced source bond graph
@@ -7,6 +9,8 @@ The graph isomorphism is the original-atom identity map and its explicit
 inverse. It transports the tree assertion only after exact adjacency has
 been proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

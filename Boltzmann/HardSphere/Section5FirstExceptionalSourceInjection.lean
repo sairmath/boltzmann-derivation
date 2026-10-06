@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # Original first-layer error sources
@@ -17,6 +19,8 @@ This is the first-layer counterpart of ExceptionalTerminalSourceInjection,
 used by the original error sum in the Chapter 5 recursion. It does not
 identify orbit permutations or discard the inverse factorial average.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

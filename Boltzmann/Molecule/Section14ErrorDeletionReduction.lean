@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Molecule.Definition73ODeletionParentOrder
+module
+
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Molecule.Definition73ODeletionParentOrder
 
 /-!
 # The same physical trajectory after the error O is deleted
@@ -11,6 +13,8 @@ segments and all collisions; its overlap events restrict to retained
 O-atoms. The actual source reduction therefore gives a complete reduction
 of the supplied target on the SAME trajectory and time window.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

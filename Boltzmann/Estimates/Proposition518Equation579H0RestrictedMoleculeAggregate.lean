@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
-import Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor
 
 /-!
 # Aggregate the corrected `H0` majorant into actual molecule factors
@@ -65,6 +67,8 @@ the missing `B0` estimate, a zero-time bound, or Theorem 1.  Empty selected,
 retained, and molecule-link carriers remain governed only by the explicit
 premises and the existing finite-product conventions.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

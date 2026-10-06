@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate
-import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate
+public import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
 
 /-!
 # Nonempty raw Penrose-fiber generated zero-time rate
@@ -44,6 +46,8 @@ power bound is not called decay.  The generic threshold depends on `rho` and
 is not uniform in it; the Maxwellian endpoint instead depends on `A` and
 `beta`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

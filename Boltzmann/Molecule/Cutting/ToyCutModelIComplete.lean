@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainSource
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainSource
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # A complete actual Model I execution with one common source reader
@@ -12,6 +14,8 @@ composed readers from the original source variables. Exact F and empty H0
 supply the no-empty-edge and zero-link facts. The pointwise shape and goodness
 theorems then give the original counts on this same actual output list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

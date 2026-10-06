@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
 
 /-!
 # Original serial-bond two-fixed-top distinct-layer short-gap gain
@@ -29,6 +31,8 @@ There is no source identity, contact, profile-measurability, L1 or AE
 premise, and no analytic claim about regular serial O at F, unrestricted
 Delta or the complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

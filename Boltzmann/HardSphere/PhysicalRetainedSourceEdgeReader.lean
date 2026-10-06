@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
+module
+
+public import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
 
 /-!
 # Exact base-cluster ancestry of the supplied retained deleted-edge map
@@ -15,6 +17,8 @@ cluster-owned segment, including atom-free lines. No serial raw-edge
 identity with the creation trace, new link, local boundary or dynamical
 compatibility is assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

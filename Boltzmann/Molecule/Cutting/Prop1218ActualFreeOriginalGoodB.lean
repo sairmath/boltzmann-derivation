@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 
 /-!
 # Actual free-output 33B witnesses retain the original physical D
@@ -12,6 +14,8 @@ velocity separation also proves that the original edges are distinct.
 Thus the same physical witness proves original 33B goodness, without an
 arbitrary native D, a diagonal assignment or a new execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

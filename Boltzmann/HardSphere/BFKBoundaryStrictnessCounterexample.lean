@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKFiniteTrajectory
+module
+
+public import Boltzmann.HardSphere.BFKFiniteTrajectory
 
 /-!
 # A genuine cylinder-path counterexample to the supplied strict clause
@@ -13,6 +15,8 @@ The counterexample is realized with two particles in every dimension at
 least two. It does not refute the nonstrict length bound or the proved
 strict-interior repair used by the collision-count argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

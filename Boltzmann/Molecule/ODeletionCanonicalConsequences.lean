@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
 
 /-!
 # Consequences of canonical site-indexed O-deletion
@@ -16,6 +18,8 @@ Fullness rules out those fixed ends and is preserved by every certified
 deletion.  The full-source criteria below therefore state exactly the
 normalization and confluence consequences supported by the current relation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

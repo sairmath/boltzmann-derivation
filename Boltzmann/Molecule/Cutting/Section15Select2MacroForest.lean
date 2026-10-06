@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroRank
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroRank
 
 /-!
 # Section 15: exact macro forest and complement transport
@@ -11,6 +13,8 @@ really makes the actual macro a forest, and the rank in the SELECT2 bound
 is exactly the original rank. No simple-graph replacement or supplied
 rank/forest identification is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

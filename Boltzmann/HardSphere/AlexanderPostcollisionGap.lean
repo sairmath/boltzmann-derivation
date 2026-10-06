@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderLinearBadSet
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderLinearBadSet
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # A genuine contact-free interval after an ordinary collision
@@ -11,6 +13,8 @@ unique, nongrazing unordered pair satisfies precisely this condition.
 Thus a rational checkpoint strictly after the event can be chosen inside
 a contact-free interval, as required in Alexander's countable-word argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

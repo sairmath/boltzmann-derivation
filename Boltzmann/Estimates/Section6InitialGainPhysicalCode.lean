@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72TruncationCodeRealization
-import Boltzmann.HardSphere.Proposition72ActualFiniteLayers
-import Boltzmann.Molecule.InitialGainErrorRepresentative
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationCodeRealization
+public import Boltzmann.HardSphere.Proposition72ActualFiniteLayers
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
 
 /-!
 # Actual physical codes for the corrected initial-gain sources
@@ -12,6 +14,8 @@ The initial-link coordinate retains its linked-only auxiliary budget. Gain
 identities are an additional first-layer coordinate in the next consumer;
 no old clause D or forgetful class injection is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

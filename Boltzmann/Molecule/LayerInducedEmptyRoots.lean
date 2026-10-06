@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
+module
+
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
 
 /-!
 # Induced empty lines are roots of their physical layer
@@ -14,6 +16,8 @@ assert that it is a root of the whole molecule. This supplies the local-root
 property needed for an induced zero-port empty-end branch, without assuming
 or constructing a standalone layer molecule.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;

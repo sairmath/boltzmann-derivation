@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
 
 /-!
 # Germ transport and actual local original-law gluing
@@ -16,6 +18,8 @@ overlap, so even an incoming collision at the chosen join time is retained.
 There is no no-simultaneity, collision-count or positivity premise in this
 pure transport plumbing. Physical existence and chronology are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

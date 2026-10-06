@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
 
 /-!
 # Retained physical operator series over Definition-5.11 tail fibers
@@ -13,6 +15,8 @@ Both the regular and exact-error branches retain the honest residual
 placement fiber.  No cardinality, covariance, or term-constancy claim is
 used, and no value is assigned to an empty fiber.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

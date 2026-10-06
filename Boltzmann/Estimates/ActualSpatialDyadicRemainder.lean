@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualUniformSpatialSectors
-import Boltzmann.Estimates.ActualBottomLocalizedClockVolume
+module
+
+public import Boltzmann.Estimates.ActualUniformSpatialSectors
+public import Boltzmann.Estimates.ActualBottomLocalizedClockVolume
 
 /-!
 # All original spatial sectors of the actual capped dyadic remainder
@@ -13,6 +15,8 @@ measure remain literal. C, Cstar and Cv are supplied real values. This is
 coarse capped finiteness, not spatial coverage, a cap-tail estimate, a
 common constant factory, or a sharp epsilon/log gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

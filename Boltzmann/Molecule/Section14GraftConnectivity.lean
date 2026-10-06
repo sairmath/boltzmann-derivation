@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftMolecule
-import Boltzmann.Molecule.Section14GraftDescendants
+module
+
+public import Boltzmann.Molecule.Section14GraftMolecule
+public import Boltzmann.Molecule.Section14GraftDescendants
 
 /-! # Proposition 14.4: actual whole-component connectivity and intrinsic graft root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudTraceGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudTraceGeometry
 
 /-!
 # Every 33B in a genuine MAINUD focus sweep lies in lower
@@ -8,6 +10,8 @@ pair in a local cycle has the original 33A shape by the fixed labels and
 MONO geometry. The actual trace's deletion sets reproduce MONO at every
 subsequent cycle, so this classification holds throughout the entire sweep.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section15ComponentBoundary
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.HardSphere.Section15MolecularCollisionBound
+module
+
+public import Boltzmann.Molecule.Section15ComponentBoundary
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.HardSphere.Section15MolecularCollisionBound
 
 /-!
 # Component convexity transported to the original ambient history
@@ -13,6 +15,8 @@ decoded into the ambient molecule, even with all other components present.
 This allows the existing collision bound to be applied on the original
 certified E trajectory, without inventing a projected E certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

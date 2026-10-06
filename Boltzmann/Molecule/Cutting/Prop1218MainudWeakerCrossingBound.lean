@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLostCrossingCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLostCrossingCharge
 
 /-!
 # A separate weaker crossing estimate for the same complete MAINUD tally
@@ -10,6 +12,8 @@ literal execution and classification facts. Its coefficients are six
 and twice the component budget; it is not the printed five-and-one
 estimate and does not close Proposition 13.13 or the original Stage 6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

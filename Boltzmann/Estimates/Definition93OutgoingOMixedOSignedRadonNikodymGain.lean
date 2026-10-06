@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
-import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
-import Boltzmann.Molecule.IteratedSignedLowerDecomposition
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
+public import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
+public import Boltzmann.Molecule.IteratedSignedLowerDecomposition
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Signed original mixed-boundary O density and its uniform gain
@@ -32,6 +34,8 @@ part of a signed profile. No global fixed-volume integrability,
 ambient-AE input restriction, every physical fiber or unrestricted
 Delta/full Proposition 9.3 identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
