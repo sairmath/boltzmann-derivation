@@ -106,8 +106,9 @@ theorem measurable_relabelConfiguration {d N : ℕ} (σ : Equiv.Perm (Fin N)) :
 theorem measurePreserving_relabelConfiguration {d N : ℕ}
     (σ : Equiv.Perm (Fin N)) :
     MeasurePreserving (relabelConfiguration (d := d) σ) := by
-  refine (MeasureTheory.volume_measurePreserving_piCongrLeft
-    (fun _ : Fin N => Boltzmann.PhasePoint d) σ.symm).congr
+  refine (@MeasureTheory.volume_measurePreserving_piCongrLeft _ _ _ _
+    (fun _ : Fin N => Boltzmann.PhasePoint d) σ.symm (fun _ => inferInstance)
+    (fun _ => inferInstance)).congr
       (measurable_relabelConfiguration σ) ?_
   filter_upwards [] with z
   exact configurationRelabelMeasurableEquiv_apply σ z

@@ -105,7 +105,7 @@ theorem map_residualChart_volume {d : ℕ}
       exact congrArg (fun f : PhasePoint d → PhasePoint d => Measure.map f μ) factorization
     _ = Measure.map finish (Measure.map scale μ) := by rw [flowMP.map_eq]
     _ = Measure.map finish (c • μ) := by rw [scaleLaw]
-    _ = c • μ := by rw [Measure.map_smul, finishMP.map_eq]
+    _ = c • μ := by rw [Measure.map_smul _ finishMP.measurable.aemeasurable, finishMP.map_eq]
 
 end
 

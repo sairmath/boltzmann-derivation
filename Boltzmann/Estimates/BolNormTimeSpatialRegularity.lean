@@ -114,12 +114,12 @@ private theorem weighted_characteristic_continuous_on_timeSubtype
     (w : Boltzmann.PhasePoint d) :
     Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       bolIntegrand (beta s.1) (f s.1) (freeTransport s.1 w)) := by
-  have hreal := (solution.equation.characteristic_continuousOn w).restrict
+  have hreal := (solution.equation.characteristic_continuousOn w).domRestrict
   have hc : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       ENNReal.ofReal (Real.exp (beta s.1 * ‖w.2‖ ^ 2) *
         (f s.1 (freeTransport s.1 w)).toReal)) :=
     ENNReal.continuous_ofReal.comp
-      (((hbeta.restrict.mul_const _).rexp).mul hreal)
+      (((hbeta.domRestrict.mul_const _).rexp).mul hreal)
   apply hc.congr
   intro s
   rw [ENNReal.ofReal_mul (Real.exp_nonneg _), solution.ofReal_toReal s.1 s.2]

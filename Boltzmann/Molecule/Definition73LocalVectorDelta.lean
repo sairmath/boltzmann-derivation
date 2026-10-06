@@ -207,7 +207,8 @@ theorem measurePreserving_definition73CollisionResidual {d : ℕ}
     (measurePreserving_serialResidual p.1 p.2.2
       (HardSphere.postPartnerVelocity p.2.1.2 p.2.2.2
         (definition73ContactNormal epsilon p)))
-  convert h using 1 <;> first
+  convert h using 1
+  first
     | rfl
     | (funext q
        dsimp [Prod.map, HardSphere.postVelocity, HardSphere.postPartnerVelocity]
@@ -223,7 +224,8 @@ theorem measurePreserving_definition73OverlapResidual {d : ℕ}
         (q.2.1 - p.2.2.1, q.2.2 - p.2.2.2))) volume volume := by
   have h := (measurePreserving_serialResidual 0 p.2.1 p.2.1.2).prod
     (measurePreserving_serialResidual 0 p.2.2 p.2.2.2)
-  convert h using 1 <;> first
+  convert h using 1
+  first
     | rfl
     | (funext q
        apply Prod.ext <;> apply Prod.ext <;>

@@ -82,8 +82,7 @@ theorem measurePreserving_moleculeConfigurationSplitMeasurableEquiv :
         (volume : Measure (MoleculeNonrootConfiguration d data))) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : data.incidence.Line ↦ Boltzmann.PhasePoint d)
-      (fun _ ↦ (volume : Measure (Boltzmann.PhasePoint d))) data.layers.IsRootLine using 1 <;>
-      rfl
+      (fun _ ↦ (volume : Measure (Boltzmann.PhasePoint d))) data.layers.IsRootLine using 1
   exact hcongr.trans hsplit
 
 /-- **Fubini for the associated integral.**  An integrable function of the

@@ -70,7 +70,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.continuous_characteristic_realR
   have hF : ∀ᵐ x : Boltzmann.Position d ∂volume,
       Continuous (fun s : I ↦ F s x) :=
     Filter.Eventually.of_forall fun x ↦
-      (solution.equation.characteristic_continuousOn (x, w.2)).restrict
+      (solution.equation.characteristic_continuousOn (x, w.2)).domRestrict
   exact continuous_parameter_of_ae_eq_uniform_spatial_lipschitz hR hRF hF w.1
 
 /-- Ambient notation for the same closed-interval result. Only admitted

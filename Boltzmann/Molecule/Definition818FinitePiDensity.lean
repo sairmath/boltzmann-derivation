@@ -42,7 +42,6 @@ private theorem lintegral_fin_prod {n : ℕ} {X : Fin n → Type*}
           simp_rw [MeasurableEquiv.piFinSuccAbove_symm_apply, Fin.insertNthEquiv,
             Fin.prod_univ_succ, Fin.insertNth_zero, Equiv.coe_fn_mk, Fin.cons_succ,
             Fin.zero_succAbove, Fin.cons_zero, cast_eq]
-          rfl
         _ = (∫⁻ x, f 0 x ∂μ 0) *
             ∫⁻ x : ∀ i : Fin n, X i.succ, ∏ i, f i.succ (x i)
               ∂Measure.pi (fun i : Fin n => μ i.succ) := by

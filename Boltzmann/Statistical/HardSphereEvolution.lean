@@ -388,7 +388,7 @@ theorem map_originalRegularSectorMeasure_flow
     (hw : Measurable w) :
     Measure.map (h.flow t) (originalRegularSectorMeasure h w) =
       originalRegularSectorMeasure h (h.flowOperator t w) := by
-  rw [originalRegularSectorMeasure, Measure.map_smul]
+  rw [originalRegularSectorMeasure, Measure.map_smul _ (h.flow t).measurable.aemeasurable]
   congr 1
   apply Measure.ext
   intro A hA
@@ -412,7 +412,8 @@ theorem map_originalRegularSectorMeasure_subtypeVal
           Boltzmann.Configuration d N)
         (originalRegularSectorMeasure h w) =
       sectorMeasure (extendFromOriginalRegular h w) := by
-  rw [originalRegularSectorMeasure, sectorMeasure, Measure.map_smul]
+  rw [originalRegularSectorMeasure, sectorMeasure,
+    Measure.map_smul _ measurable_subtype_coe.aemeasurable]
   congr 1
   apply Measure.ext
   intro A hA

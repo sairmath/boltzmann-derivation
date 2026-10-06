@@ -239,7 +239,7 @@ the measure comap below uses its actual injective branch, not a totalized
 non-injective comap (which Lean would otherwise define to be zero). -/
 theorem measurableEmbedding_definition73IncomingRadius {d : ℕ} (x u : Velocity d) :
     MeasurableEmbedding
-      ((definition73IncomingTimes x u).restrict (fun t : ℝ => ‖x + t • u‖)) := by
+      ((definition73IncomingTimes x u).domRestrict (fun t : ℝ => ‖x + t • u‖)) := by
   apply ContinuousOn.measurableEmbedding
     ((isOpen_lt (by fun_prop : Continuous (fun t : ℝ => ⟪u, x + t • u⟫_ℝ))
       continuous_const).measurableSet)
@@ -260,17 +260,17 @@ Its choice of inverse Jacobian is fixed by `map_definition73RadialFlux_timeVolum
 def definition73RadialTimeMeasure {d : ℕ} (x u : Velocity d) (epsilon : ℝ) : Measure ℝ :=
   Measure.map (Subtype.val : definition73IncomingTimes x u → ℝ)
     (((Measure.dirac epsilon).comap
-      ((definition73IncomingTimes x u).restrict (fun t : ℝ => ‖x + t • u‖))).withDensity
+      ((definition73IncomingTimes x u).domRestrict (fun t : ℝ => ‖x + t • u‖))).withDensity
         (fun t : definition73IncomingTimes x u => (definition73RadialFlux x u t.1)⁻¹))
 
 private theorem incomingRadius_comap_dirac {d : ℕ} {x u : Velocity d} {t epsilon : ℝ}
     (ht : t ∈ definition73IncomingTimes x u) (hc : ‖x + t • u‖ = epsilon) :
     (Measure.dirac epsilon).comap
-      ((definition73IncomingTimes x u).restrict (fun s : ℝ => ‖x + s • u‖)) =
+      ((definition73IncomingTimes x u).domRestrict (fun s : ℝ => ‖x + s • u‖)) =
         Measure.dirac (⟨t, ht⟩ : definition73IncomingTimes x u) := by
   have he := measurableEmbedding_definition73IncomingRadius x u
   have hm : Measure.map
-      ((definition73IncomingTimes x u).restrict (fun s : ℝ => ‖x + s • u‖))
+      ((definition73IncomingTimes x u).domRestrict (fun s : ℝ => ‖x + s • u‖))
       (Measure.dirac (⟨t, ht⟩ : definition73IncomingTimes x u)) = Measure.dirac epsilon := by
     rw [Measure.map_dirac' he.measurable]
     exact congrArg Measure.dirac hc
@@ -285,7 +285,7 @@ theorem definition73RadialTimeMeasure_eq_invFlux_dirac {d : ℕ}
     definition73RadialTimeMeasure x u epsilon =
       (definition73RadialFlux x u t)⁻¹ • Measure.dirac t := by
   rw [definition73RadialTimeMeasure, incomingRadius_comap_dirac ht hc,
-    dirac_withDensity, Measure.map_smul,
+    dirac_withDensity, Measure.map_smul _ measurable_subtype_coe.aemeasurable,
     Measure.map_dirac' measurable_subtype_coe]
 
 /-- With no strict incoming contact the actual pullback measure vanishes.
@@ -295,11 +295,11 @@ theorem definition73RadialTimeMeasure_eq_zero {d : ℕ} (x u : Velocity d) (epsi
     definition73RadialTimeMeasure x u epsilon = 0 := by
   have he := measurableEmbedding_definition73IncomingRadius x u
   have hnot : epsilon ∉ Set.range
-      ((definition73IncomingTimes x u).restrict (fun t : ℝ => ‖x + t • u‖)) := by
+      ((definition73IncomingTimes x u).domRestrict (fun t : ℝ => ‖x + t • u‖)) := by
     rintro ⟨t, ht⟩
     exact hn ⟨t.1, t.2, ht⟩
   have hz : (Measure.dirac epsilon).comap
-      ((definition73IncomingTimes x u).restrict (fun t : ℝ => ‖x + t • u‖)) = 0 := by
+      ((definition73IncomingTimes x u).domRestrict (fun t : ℝ => ‖x + t • u‖)) = 0 := by
     apply Measure.measure_univ_eq_zero.mp
     rw [he.comap_apply, Set.image_univ]
     exact dirac_eq_zero_iff_not_mem he.measurableSet_range |>.mpr hnot

@@ -61,7 +61,7 @@ theorem measurePreserving_configurationAppendMeasurableEquiv (d s n : ℕ) :
         (volume : Measure (Boltzmann.Configuration d n)))
       (volume : Measure (Fin s ⊕ Fin n → Boltzmann.PhasePoint d)) := by
     convert measurePreserving_sumPiEquivProdPi_symm
-      (fun _ : Fin s ⊕ Fin n ↦ (volume : Measure (Boltzmann.PhasePoint d))) using 1 <;> rfl
+      (fun _ : Fin s ⊕ Fin n ↦ (volume : Measure (Boltzmann.PhasePoint d))) using 1
   have hcongr : MeasurePreserving
       (MeasurableEquiv.piCongrLeft (fun _ : Fin (s + n) ↦ Boltzmann.PhasePoint d) finSumFinEquiv)
       (volume : Measure (Fin s ⊕ Fin n → Boltzmann.PhasePoint d))

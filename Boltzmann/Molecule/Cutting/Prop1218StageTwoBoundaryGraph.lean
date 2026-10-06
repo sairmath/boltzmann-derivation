@@ -121,7 +121,7 @@ theorem p1218_forest_disjoint_reachable_eq {V : Type*} {G H : SimpleGraph V}
     intro x y adjacent
     exact (SimpleGraph.deleteEdges_adj.mp adjacent).1
   have same := congrArg Subtype.val
-    (forest.path_unique ⟨p.mapLe subset, hp.mapLe subset⟩ ⟨q.mapLe kept, hq.mapLe kept⟩)
+    ((forest.subsingleton_path _ _).elim ⟨p.mapLe subset, hp.mapLe subset⟩ ⟨q.mapLe kept, hq.mapLe kept⟩)
   have sameEdges := congrArg SimpleGraph.Walk.edges same
   simp only [SimpleGraph.Walk.edges_mapLe_eq_edges] at sameEdges
   cases p with

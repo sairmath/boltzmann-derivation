@@ -126,7 +126,6 @@ theorem freeChain_lineEquiv {source target : MoleculeData} (deletion : AllODelet
   | step first rest ih =>
       change first.lineEquiv.trans (freeChain rest).lineEquiv = first.lineEquiv.trans rest.lineEquiv
       rw [ih]
-      rfl
 
 /-- The actual all-O-deleted result for the freely retagged original data. -/
 def freeDeleted {source : MoleculeData} (deleted : AllODeletedCMolecule source) :

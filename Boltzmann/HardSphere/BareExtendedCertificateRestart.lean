@@ -150,7 +150,7 @@ private theorem continuousAt_add_iff_of_pos {Y : Type*} [TopologicalSpace Y]
     apply composed.congr_of_eventuallyEq
     filter_upwards [Ioi_mem_nhds (lt_add_of_pos_left start positive)] with u hu
     change f u = f (u - start + start)
-    rw [tsub_add_cancel_of_le hu.le]
+    rw [tsub_add_cancel_of_le (show start ≤ u from le_of_lt hu)]
   · intro original
     exact original.comp (f := fun u : ℝ≥0 => u + start)
       (continuous_id.add continuous_const).continuousAt

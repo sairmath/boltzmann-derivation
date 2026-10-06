@@ -51,7 +51,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_characteristicRealDe
     fun s w ↦ (f s.1 (freeTransport s.1 w)).toReal
   have continuous : ∀ w : Boltzmann.PhasePoint d,
       Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦ u s w) :=
-    fun w ↦ (solution.equation.characteristic_continuousOn w).restrict
+    fun w ↦ (solution.equation.characteristic_continuousOn w).domRestrict
   have measurable : ∀ s : {s : ℝ // s ∈ paperSolutionTimeInterval T},
       Measurable (u s) := fun s ↦
     (solution.measurable_toReal s.1 s.2).comp (measurable_freeTransport s.1)

@@ -138,7 +138,8 @@ theorem maxwellianWeight_mul_collisionDensityDifferenceMajorant_le
       have hs := mul_le_mul' (le_refl (ENNReal.ofReal (collisionKernel v v₁ ω)))
         (add_le_add (add_le_add (add_le_add h₁ h₂) h₃) h₄)
       rw [ENNReal.ofReal_mul (collisionKernel_nonneg v v₁ ω)]
-      convert hs using 1 <;> first | rfl | ring
+      convert hs using 1
+      first | rfl | ring
 
 end
 

@@ -115,9 +115,9 @@ theorem lowerSemicontinuous_bolLocalSup_densityDifference_on_interval
       (a := ENNReal.ofReal (Real.exp (eta s.1 * ‖v‖ ^ 2))) ENNReal.ofReal_ne_top).comp
         (ENNReal.continuous_ofReal.comp hdelta)).lowerSemicontinuous
   · intro w
-    have hdelta := ((hfChar w).restrict.sub (hgChar w).restrict).abs
+    have hdelta := ((hfChar w).domRestrict.sub (hgChar w).domRestrict).abs
     have hweight : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
-        Real.exp (eta s.1 * ‖w.2‖ ^ 2)) := (heta.restrict.mul_const _).rexp
+        Real.exp (eta s.1 * ‖w.2‖ ^ 2)) := (heta.domRestrict.mul_const _).rexp
     have hc := ENNReal.continuous_ofReal.comp (hweight.mul hdelta)
     apply (hc.congr _).lowerSemicontinuous
     intro s

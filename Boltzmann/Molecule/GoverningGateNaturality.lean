@@ -144,8 +144,9 @@ theorem decide_moleculePrescribedGateForReductionView_map
     (compatible : iso.NormalizedLineLabelingCompatible sourceLabels targetLabels)
     (view : CMoleculePrefixReductionView source)
     (pair : DistinctParticlePair source.incidence.lineCount) :
-    (by classical exact decide (MoleculePrescribedGateForReductionView target targetLabels
-        (iso.mapPrefixReductionView view) (distinctLabelPairCongr iso.lineFinEquiv pair))) =
+    ((by classical exact decide (MoleculePrescribedGateForReductionView target targetLabels
+        (iso.mapPrefixReductionView view) (distinctLabelPairCongr iso.lineFinEquiv pair))) :
+        Bool) =
       (by classical exact decide (MoleculePrescribedGateForReductionView source sourceLabels
         view pair)) := by
   classical
@@ -154,7 +155,6 @@ theorem decide_moleculePrescribedGateForReductionView_map
   | submolecule completed =>
       simp only [mapPrefixReductionView, MoleculePrescribedGateForReductionView,
         iso.moleculePrescribedGate_map_iff sourceLabels targetLabels compatible completed pair]
-      rfl
 
 end
 

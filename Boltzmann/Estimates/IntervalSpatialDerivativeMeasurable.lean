@@ -87,14 +87,14 @@ theorem measurable_intervalSpatialFDeriv
         (p.1.2.1, ((⟨p.1.1, p.2⟩ : Icc (0 : ℝ) T), p.1.2.2))) :=
       measurable_subtype_coe.snd.fst.prodMk (htime.prodMk measurable_subtype_coe.snd.snd)
     have hcomp := hder.comp hmap
-    have heq : S.restrict (fun p : ℝ × PhasePoint d =>
+    have heq : S.domRestrict (fun p : ℝ × PhasePoint d =>
         intervalSpatialFDeriv T f p.1 p.2) = fun p : S =>
           fderiv ℝ (fun x : Position d => (f p.1.1 (x, p.1.2.2)).toReal) p.1.2.1 := by
       funext p
       exact intervalSpatialFDeriv_eq_fderiv T f p.2 p.1.2
     rw [heq]
     exact hcomp
-  · have heq : Sᶜ.restrict (fun p : ℝ × PhasePoint d =>
+  · have heq : Sᶜ.domRestrict (fun p : ℝ × PhasePoint d =>
         intervalSpatialFDeriv T f p.1 p.2) = fun _ => 0 := by
       funext p
       exact intervalSpatialFDeriv_eq_zero T f p.2 p.1.2

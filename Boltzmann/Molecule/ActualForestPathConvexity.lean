@@ -51,7 +51,7 @@ theorem path_support_mem_range_of_preconnected
     vertex ∈ Set.range inclusion := by
   obtain ⟨inside, insideSimple⟩ := (connected first last).exists_isPath
   have same : path = inside.map inclusion :=
-    congrArg Subtype.val (forest.path_unique ⟨path, simple⟩
+    congrArg Subtype.val ((forest.subsingleton_path _ _).elim ⟨path, simple⟩
       ⟨inside.map inclusion, insideSimple.map injective⟩)
   rw [same, SimpleGraph.Walk.support_map] at member
   obtain ⟨original, _originalMember, image⟩ := List.mem_map.mp member

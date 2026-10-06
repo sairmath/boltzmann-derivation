@@ -125,9 +125,9 @@ theorem measurePreserving_bondPhaseMeasurableEquiv (segment : M.OvSegment) (d : 
       (volume : Measure (OriginalBond segment → Boltzmann.PhasePoint d))
       (volume : Measure (Fin (bondEdgesHighToLow segment).length → Boltzmann.PhasePoint d)) := by
   classical
-  exact volume_measurePreserving_piCongrLeft
+  exact @volume_measurePreserving_piCongrLeft _ _ _ _
     (fun _ : Fin (bondEdgesHighToLow segment).length => Boltzmann.PhasePoint d)
-    (bondIndexEquiv segment).symm
+    (bondIndexEquiv segment).symm (fun _ => inferInstance) (fun _ => inferInstance)
 
 /-- The ordinary coordinate pushforward is the native product volume. -/
 theorem map_volume_bondPhaseMeasurableEquiv (segment : M.OvSegment) (d : ℕ) :

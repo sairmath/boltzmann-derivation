@@ -53,8 +53,8 @@ private theorem continuous_weighted_spatialIncrement_characteristic
       maxwellianWeight (eta s.1) (freeTransport s.1 (x, v)) *
         ENNReal.ofReal |spatialDensityIncrement (f s.1) h
           (freeTransport s.1 (x, v)).1 v|) := by
-  have hbase := (solution.equation.characteristic_continuousOn (x, v)).restrict
-  have hshift := (solution.equation.characteristic_continuousOn (x + h, v)).restrict
+  have hbase := (solution.equation.characteristic_continuousOn (x, v)).domRestrict
+  have hshift := (solution.equation.characteristic_continuousOn (x + h, v)).domRestrict
   have hdiff : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       spatialDensityIncrement (f s.1) h (freeTransport s.1 (x, v)).1 v) := by
     have hsub := hshift.sub hbase
@@ -66,7 +66,7 @@ private theorem continuous_weighted_spatialIncrement_characteristic
       ENNReal.ofReal (Real.exp (eta s.1 * ‖v‖ ^ 2) *
         |spatialDensityIncrement (f s.1) h (freeTransport s.1 (x, v)).1 v|)) :=
     ENNReal.continuous_ofReal.comp
-      (((heta.restrict.mul_const _).rexp).mul hdiff.abs)
+      (((heta.domRestrict.mul_const _).rexp).mul hdiff.abs)
   simpa only [ENNReal.ofReal_mul (Real.exp_nonneg _), maxwellianWeight, freeTransport_velocity]
     using hc
 

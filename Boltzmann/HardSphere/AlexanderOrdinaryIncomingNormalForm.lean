@@ -167,7 +167,6 @@ private theorem ordinaryIncomingContactPair_update_disjoint {d N : ℕ} (ε : �
   simp only [ordinaryIncomingContactPair, contactNormalVelocityScalar, incomingNormal,
     configurationCollisionUpdate_apply_other z i j k ω hki hkj,
     configurationCollisionUpdate_apply_other z i j l ω hli hlj]
-  congr
 
 private theorem activeContact_iff_of_positions_eq {d N : ℕ} {ε : ℝ}
     {z z' : Boltzmann.Configuration d N}

@@ -217,7 +217,6 @@ theorem allLineAtomPrefixRawIncidence_serialAt_iff (data : MoleculeData)
       data.incidence.SerialAt atom.1 bottom.1 top.1 := by
   simp only [RawIncidence.SerialAt, allLineAtomPrefixRawIncidence_edgeAtAtomOnSide_iff,
     allLineAtomPrefixRawIncidence_lineOfEdge_naming, allLineAtomPrefixEdgeLine]
-  rfl
 
 /-- The complete target edge fiber of every nonintersecting original line
 is EXACTLY its single synthetic empty edge, even if the source line was
