@@ -19,6 +19,17 @@ for anything the build reports).
 | `backward.isDefEq.respectTransparency` | `false` | Since Lean 4.33–4.35, unification no longer raises the transparency to `.default` when it compares implicit arguments. Some `rw`/`simp` rewrites stopped matching as a result, for example `rw [nodeEquivOfEq_address]` and `simp only [Walk.length_copy]`. |
 | `backward.isDefEq.respectTransparency.types` | `false` | The same change for the check that a metavariable's type matches the term assigned to it. For example, `rw [blocks]` no longer matched equation lemmas whose argument types unfold through a definition. |
 | `backward.isDefEq.respectTransparency.instanceSearchTypes` | `false` | The same change during instance search. Without it, `Subtype s` for a set `s : Set α` no longer gets `Subtype` instances or the coercion to `α`, because `Set α` is not unfolded to `α → Prop`. |
+| `synthInstance.maxHeartbeats` | `40000` (default 20000) | Mathlib v4.35's instances for `EuclideanSpace` produce larger instance-search problems on the phase spaces built from it (`Position`, `Velocity`, `PhasePoint = Position × Velocity`, `Configuration = Fin N → PhasePoint`). `ContinuousSMul ℝ (PhasePoint d)` and `ContinuousSMul ℝ (Configuration d N)` now need 20k–40k heartbeats. These instances are required by every derivative (`HasDerivWithinAt`, `fderiv`) of a phase-space-valued map, including `OriginalFreeFlightAt` in the Theorem 1 statement. |
+| `synthInstance.maxSize` | `256` (default 128) | For the same reason, the instance terms for `SigmaFinite volume` on Pi types over `PhasePoint` and `SFinite (volume.prod μ)` are larger than 128 (sizes of 131 and above were observed), so instance search rejected them. This affects every Pi or product volume on these spaces (`volume_measurePreserving_piCongrLeft`, `volume_pi`, Tonelli on `Velocity × CollisionNormal`). `Configuration` and `GrandCanonical` in the statement need it too. |
+
+The two instance-search options are package-wide instead of being added as
+`set_option … in` on each affected declaration. About 614 closure files use Pi or
+product volumes and 124 use derivatives, so the local form would add hundreds of
+option lines, including some inside the Challenge closure. Package-wide options also
+elaborate the Challenge and the Solution identically. A declaration that still fails
+with these values gets a local doubling, listed below.
+
+Local instance-option overrides (declarations that need more than the package values): none so far.
 
 Evidence: all eight pilot failures of these kinds were re-compiled from the
 unmodified ported sources with these options passed as `-D` flags, and each

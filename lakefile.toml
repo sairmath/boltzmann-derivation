@@ -1,7 +1,7 @@
 name = "boltzmann"
 defaultTargets = ["Boltzmann"]
 
-# Lean options for every module of the package.  The last six entries are
+# Lean options for every module of the package.  The last eight entries are
 # compatibility options for the Lean v4.35.0-rc3 / module-system port; see
 # tools/palomar/COMPAT_OPTIONS.md for what each one does and why it is set.
 # (Array form, because `backward.privateInPublic` and
@@ -17,6 +17,8 @@ leanOptions = [
   ["backward.isDefEq.respectTransparency", false],
   ["backward.isDefEq.respectTransparency.types", false],
   ["backward.isDefEq.respectTransparency.instanceSearchTypes", false],
+  ["synthInstance.maxHeartbeats", 40000],
+  ["synthInstance.maxSize", 256],
 ]
 
 [[require]]

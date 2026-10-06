@@ -70,6 +70,10 @@ def classify(message):
         return "deprecated" if DEPRECATED.search(text).group("new") else "deprecated-no-replacement"
     if text.startswith("declaration uses `sorry`"):
         return "sorry-cascade"
+    if "timeout at `typeclass`" in text:
+        return "tc-timeout"
+    if text.startswith("failed to synthesize instance of type class"):
+        return "tc-failed"
     return "other"
 
 
@@ -90,7 +94,51 @@ def rename_token(token, old, new):
     if tok_parts[-1] == old_parts[-1] and len(tok_parts) > 1:  # dot notation `h.old`
         if old_parts[:-1] == new_parts[:-1]:
             return ".".join(tok_parts[:-1] + [new_parts[-1]])
+    if old_parts[-1] in tok_parts and old_parts[:-1] == new_parts[:-1]:
+        # generalized field notation inside a chain, e.g. `hf.restrict.mul_const`
+        k = tok_parts.index(old_parts[-1])
+        return ".".join(tok_parts[:k] + [new_parts[-1]] + tok_parts[k + 1:])
     return None
+
+
+DECL_KW = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec|partial|unsafe)\s+)*"
+                     r"(?:theorem|lemma|def|abbrev|instance|example|structure|inductive|class)\b")
+TC_OPTION = re.compile(r"^set_option synthInstance\.maxHeartbeats (\d+) in$")
+SIZE_OPTION = re.compile(r"^set_option synthInstance\.maxSize (\d+) in$")
+
+
+def add_local_option(lines, start, regex, name, first, cap, notes):
+    """Insert `set_option name first in` above line `start`, or double an existing one.
+
+    Options already stacked above the declaration are searched too."""
+    k = start - 1
+    while k >= 0 and lines[k].startswith("set_option ") and lines[k].endswith(" in"):
+        m = regex.match(lines[k])
+        if m:
+            value = min(int(m.group(1)) * 2, cap)
+            lines[k] = "set_option %s %d in" % (name, value)
+            notes.append("line %d: %s raised to %d" % (k + 1, name, value))
+            return
+        k -= 1
+    lines.insert(start, "set_option %s %d in" % (name, first))
+    notes.append("line %d: set_option %s %d in" % (start + 1, name, first))
+
+
+def declaration_start(lines, index):
+    """First line (docstring/attribute included) of the declaration containing `index`."""
+    i = index
+    while i >= 0 and not DECL_KW.match(lines[i]):
+        i -= 1
+    if i < 0:
+        return None
+    j = i - 1
+    while j >= 0 and lines[j].lstrip().startswith("@["):
+        j -= 1
+    if j >= 0 and lines[j].rstrip().endswith("-/"):
+        while j >= 0 and not lines[j].lstrip().startswith("/--"):
+            j -= 1
+        return j
+    return j + 1
 
 
 PRIVATE_DECL = r"^(?P<lead>[ \t]*(?:@\[[^\]\n]*\][ \t]*)*)private[ \t]+(?P<rest>(?:(?:noncomputable|protected|nonrec|partial|unsafe)[ \t]+)*(?:def|theorem|lemma|abbrev|instance|structure|inductive|class|opaque)[ \t]+(?P<name>[^\s:({\[]+))"
@@ -104,6 +152,8 @@ def plan_for_module(module, log_path, apply):
     edits = []  # (line index, col, old text, new text)
     notes = []
     privates = set()
+    tc_lines = set()
+    size_lines = set()
     for m in msgs:
         kind = classify(m)
         if not m["file"].endswith(str(source.relative_to(ROOT))):
@@ -126,6 +176,10 @@ def plan_for_module(module, log_path, apply):
                 notes.append("manual: linter at line %d col %d" % (li + 1, col))
         elif kind == "private-in-public":
             privates.add(PRIVATE.search(m["text"]).group("name"))
+        elif kind == "tc-timeout":
+            tc_lines.add(li)
+        elif kind == "tc-failed":
+            size_lines.add(li)
         elif kind == "deprecated-import":
             d = DEPRECATED_IMPORT.search(m["text"])
             new_imports = re.findall(r"import (\S+)", d.group("imports"))
@@ -140,6 +194,13 @@ def plan_for_module(module, log_path, apply):
         if line[col:col + len(old)] == old:
             lines[li] = line[:col] + new + line[col + len(old):]
             notes.append("line %d: %s -> %s" % (li + 1, old, new))
+    jobs = [(declaration_start(lines, li), "heartbeats") for li in tc_lines]
+    jobs += [(declaration_start(lines, li), "size") for li in size_lines]
+    for start, what in sorted(set(j for j in jobs if j[0] is not None), reverse=True):
+        if what == "heartbeats":
+            add_local_option(lines, start, TC_OPTION, "synthInstance.maxHeartbeats", 80000, 400000, notes)
+        else:
+            add_local_option(lines, start, SIZE_OPTION, "synthInstance.maxSize", 512, 2048, notes)
     text = "\n".join(lines)
     for name in sorted(privates):
         short = name.split(".")[-1]
@@ -159,11 +220,24 @@ def plan_for_module(module, log_path, apply):
 
 
 def latest_failures():
+    """Failing modules whose source is unchanged since the failing compile.
+
+    A module edited after its failure (fix not yet rebuilt) is skipped, so a
+    stale log is never applied twice."""
+    import hashlib
     latest = {}
     for line in MANIFEST.read_text().splitlines():
         record = json.loads(line)
         latest[record["module"]] = record
-    return {m: ROOT / r["log"] for m, r in latest.items() if r["status"] == "fail"}
+    out = {}
+    for m, r in latest.items():
+        if r["status"] != "fail":
+            continue
+        source = ROOT.joinpath(*m.split(".")).with_suffix(".lean")
+        if hashlib.sha256(source.read_bytes()).hexdigest() != r.get("src_sha256"):
+            continue
+        out[m] = ROOT / r["log"]
+    return out
 
 
 def main():
