@@ -21,11 +21,18 @@ def source_modules() -> List[str]:
     return sorted(module_name(path) for path in SOURCE_ROOT.rglob("*.lean"))
 
 
+MAX_LINES = 10000  # Palomar: every .lean file has at most 10,000 physical lines
+
+
 def generated_text() -> str:
+    """The umbrella in Lean's module system: `module`, then public imports."""
     modules = source_modules()
     if not modules:
         raise RuntimeError("no Lean modules found below %s" % SOURCE_ROOT)
-    return "".join("import %s\n" % module for module in modules)
+    text = "module\n\n" + "".join("public import %s\n" % module for module in modules)
+    if text.count("\n") > MAX_LINES:
+        raise RuntimeError("umbrella would have %d lines (limit %d)" % (text.count("\n"), MAX_LINES))
+    return text
 
 
 def check(expected: str) -> int:

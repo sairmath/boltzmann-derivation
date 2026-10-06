@@ -1,15 +1,27 @@
 #!/usr/bin/env python3
-"""Strictly compile the tracked audit and reject nonstandard theorem axioms."""
+"""Strictly compile an axiom audit of the Theorem 1 declarations and reject
+nonstandard axioms.
+
+The former tracked scripts/AxiomAudit.lean (57,673 lines) exceeded Palomar's
+10,000-line limit and audited modules that the Palomar branch no longer
+contains.  The audit file is now generated in a temporary directory: it
+imports the Theorem 1 module and prints the axioms of the declarations below.
+"""
 
 from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 from typing import Dict, List, Set
 
 
 ROOT = Path(__file__).resolve().parents[1]
-AUDIT = ROOT / "scripts" / "AxiomAudit.lean"
+AUDIT_MODULE = "Boltzmann.Main.TheoremOneClassicalHolds"
+AUDIT_DECLARATIONS = (
+    "Boltzmann.Main.theoremOneClassicalExplicitRate",
+    "Boltzmann.Main.theoremOneClassicalWithGlobalRegularity",
+)
 PRINT_AXIOMS = re.compile(r"^\s*#print\s+axioms\s+(\S+)\s*$", re.MULTILINE)
 RESULT = re.compile(
     # Lean identifiers may contain apostrophes (for example LayerBounds.ext').
@@ -22,22 +34,24 @@ ALLOWED_AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
 
 
 def main() -> int:
-    audit_text = AUDIT.read_text(encoding="utf-8")
-    expected = PRINT_AXIOMS.findall(audit_text)
-    if not expected:
-        print("ERROR: scripts/AxiomAudit.lean contains no #print axioms commands.")
-        return 1
-
-    process = subprocess.run(
-        [
-            "lake", "env", "lean", "--trust=0", "-DwarningAsError=true",
-            "-DautoImplicit=false", str(AUDIT.relative_to(ROOT)),
-        ],
-        cwd=str(ROOT),
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-        universal_newlines=True,
+    audit_text = "import %s\n\n%s" % (
+        AUDIT_MODULE,
+        "".join("#print axioms %s\n" % name for name in AUDIT_DECLARATIONS),
     )
+    expected = PRINT_AXIOMS.findall(audit_text)
+    with tempfile.TemporaryDirectory(prefix="boltzmann-axiom-audit-") as directory:
+        audit = Path(directory) / "AxiomAudit.lean"
+        audit.write_text(audit_text, encoding="utf-8")
+        process = subprocess.run(
+            [
+                "lake", "env", "lean", "--trust=0", "-DwarningAsError=true",
+                "-DautoImplicit=false", str(audit),
+            ],
+            cwd=str(ROOT),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            universal_newlines=True,
+        )
     output = process.stdout
     if process.returncode != 0:
         print(output, end="" if output.endswith("\n") else "\n")
