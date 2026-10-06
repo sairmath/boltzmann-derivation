@@ -130,6 +130,16 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualTerminalFourCertificateB": 8,
     "Boltzmann.Estimates.Section92ActualThirtyThreeATransferB": 8,
     "Boltzmann.Estimates.Section92Eq954InputsB": 8,
+    # {33B} B chain, batch 4 (good {44} event mass without the regularity after fixing, uniform node
+    # inputs and terminal reading of the link route, good {44} certificate and terminal transfers, ledger
+    # transfers, Section 9.2 matched-empty reduction): consumes the rank-8 Section 9.2 modules.
+    "Boltzmann.Estimates.Section92ActualFortyFourCertificateB": 8,
+    "Boltzmann.Estimates.Section92ActualFortyFourRegularityFreeTransfersB": 8,
+    "Boltzmann.Estimates.Section92ActualFortyFourTransfersDerivedB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkInputsB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkTerminalFourB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkTerminalReadingB": 8,
+    "Boltzmann.Estimates.Section92ActualLinkUniformInputsB": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
