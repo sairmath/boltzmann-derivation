@@ -59,8 +59,9 @@ chosen before the layer bound `L1`, and a log power `K L` and a threshold
 `epsilon1 L` chosen after `L`, such that under the hypotheses of
 `Section14GainCoreStatement` (without the input split), for every input subset
 `V ⊆ E^-`, every speed cap `S ≥ 1` and every measurable localized piece `q`
-dominated by the bottom Gaussian (with `gamma/2 = beta/(2 10^5 L)` deducted)
-and supported in the original strict clocks with every speed at most `S`, the
+dominated by the bottom Gaussian (with `gamma/2 = beta/(2 10^5 L)` deducted),
+supported in the original strict clocks with every speed at most `S` and with
+every edge position within some radius of fixed centers, the
 output-weighted regularized density of `q` (with the canonical schedule and the
 presentations of `M`) is at most `pieceRate` at EVERY root phase. -/
 def Section14PieceBoundStatement (d Gamma : ℕ) (T beta : ℝ) : Prop :=
@@ -104,6 +105,9 @@ def Section14PieceBoundStatement (d Gamma : ℕ) (T beta : ℝ) : Prop :=
           state.2 ∈ definition73RealAssociatedTimeDomain
             (M.section14RootBoundary uniqueRoot connected hasAtom).data.layers p.tau ∧
           ∀ edge, ‖(state.1 edge).2‖ ≤ S) →
+      ∀ (centers : (M.section14RootBoundary uniqueRoot connected hasAtom).data.incidence.Edge →
+          Boltzmann.Position d) (radius : ℝ),
+        (∀ state, q state ≠ 0 → ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius) →
       ∀ phase : Boltzmann.PhasePoint d,
         maxwellianWeight (Boltzmann.layerBeta p.L beta ell) phase *
           M.section14RegularizedRetainedDensity uniqueRoot connected hasAtom
@@ -449,6 +453,8 @@ theorem subset_density_bolNorm_le {d L : ℕ}
           ‖(state.1 edge.1).2‖ ^ 2))) →
       (∀ state, q state ≠ 0 → state.2 ∈ definition73RealAssociatedTimeDomain (Bd).data.layers tau ∧
         ∀ edge, ‖(state.1 edge).2‖ ≤ S) →
+      ∀ (centers : (Bd).data.incidence.Edge → Boltzmann.Position d) (radius : ℝ),
+        (∀ state, q state ≠ 0 → ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius) →
       ∀ phase : Boltzmann.PhasePoint d, maxwellianWeight outputBeta phase *
         M.section14RegularizedRetainedDensity uniqueRoot connected hasAtom schedule original epsilon
           ((M.data.layers.bounds.ellHi : ℝ) * (tau.1 : ℝ)) q phase ≤ ENNReal.ofReal (Plog * S ^ degree))
@@ -507,7 +513,10 @@ theorem subset_density_bolNorm_le {d L : ℕ}
     exact pieceHyp ((2 : ℝ) ^ index) (one_le_pow₀ (by norm_num)) (q index cells) (pieces index cells).2.1
       (pieces index cells).2.2.1
       (fun state nonzero => ⟨((pieces index cells).2.2.2 state nonzero).1,
-        ((pieces index cells).2.2.2 state nonzero).2.1⟩) phase
+        ((pieces index cells).2.2.2 state nonzero).2.1⟩)
+      (fun edge => latticePosition (cells ((Bd).wellFormed.lineEndWellFormed.bottomEndOf
+        ((Bd).data.incidence.lineOfEdge edge))))
+      _ (fun state nonzero => ((pieces index cells).2.2.2 state nonzero).2.2) phase
   have countBound := fun index : ℕ =>
     outer_count_le d n ell index (le_of_lt tau.2) first second third
   calc
@@ -713,11 +722,12 @@ theorem section14GainCore_of_pieceBound {d Gamma : ℕ} (hd : 1 ≤ d) {T beta R
       gammaSmall nonnegativeR (ell - 1) (by omega) f remainder measurableF measurableR solutionBound
       remainderBound V (Finset.mem_powerset.mp member) _ ell singleLayer first second third PlogNonneg
       (c * (1 + b'))
-      (fun S one q measurable gaussian support phase =>
+      (fun S one q measurable gaussian support centers radius localized phase =>
         (pieceBound ⟨L.1, L1₀Le L⟩ p compatible layers sameGamma (small.trans (min_le_left _ _))
           horizon ell positive bounded M uniqueRoot connected hasAtom noLinks boundsEq atoms noTwo
           presentations width widthEq prefactor I pkg b' rhoB' cardB' nonThreeB' V
-          (Finset.mem_powerset.mp member) S one q measurable gaussian support phase).trans
+          (Finset.mem_powerset.mp member) S one q measurable gaussian support centers radius localized
+          phase).trans
         (le_of_eq (congrArg ENNReal.ofReal (pieceRate_eq _ _ _ _ _ _ _ _ _ _)))) bottomCard)).trans ?_
   apply ENNReal.ofReal_le_ofReal
   have final := final_le (Λ := Λ) (R := R) (K₀ := K₀ ⟨L.1, L1₀Le L⟩) (w := (T / (L.1 : ℝ)) ^ ((1 : ℝ) / 9))
