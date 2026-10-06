@@ -233,15 +233,18 @@ theorem coveredErrorClassRate_of_zero_positive {d Gamma : ℕ} {hd : 2 ≤ d} {T
 /-! ## The analytic core -/
 
 /-- **The `rho = 1` single-root (14.28) core.** Under the contextual
-hypotheses of the frozen heads, every single-root, connected, link-free
-molecule of the single layer `ell`, within the line cap of the `T` parameters,
-with NoTwo and `rho = 1`, has own-root mass of Bol^{beta_ell} norm at most
+hypotheses of the frozen heads, every corrected `T^err` representative of the
+layer `ell` (with its single-root certificates), single-layer, link-free,
+within the line cap of the `T` parameters, with NoTwo and `rho = 1`, has
+own-root mass of Bol^{beta_ell} norm at most
 `|log eps|^{2K} (C Delta^{1/9})^{n-1} eps^upsilon`, `Delta = T / L`.
 
 This is the one-gain instance of the Section 14.3 Point 5 chain along the
 root-first DOWN run of the Point 4 regularized molecule (one `{33A}`, no `{2}`,
-`n - 2` `{3}` pieces; the near/far good piece). It is an open producer
-obligation, stated, not assumed. -/
+`n - 2` `{3}` pieces; the near/far good piece). The representative is a
+`T^err` one: its Proposition 9.8 clock prefactor is transported from its exact
+`T` source, since Definition 3.20 clause C fails for every `T^err` molecule.
+It is an open producer obligation, stated, not assumed. -/
 def Section14RhoOneClassRateCore (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : ℝ) : Prop :=
   ∃ C : ℝ, 0 < C ∧ ∃ L1 : ℕ, 1 ≤ L1 ∧ ∃ K : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 ≤ K L) ∧
   ∃ epsilon1 : {L : ℕ // L1 ≤ L} → ℝ, (∀ L, 0 < epsilon1 L) ∧
@@ -261,7 +264,9 @@ def Section14RhoOneClassRateCore (d Gamma : ℕ) (hd : 2 ≤ d) (T beta A B0 : �
             (connected : ∀ line : M.data.incidence.Line,
               HardSphere.definition57ExactComponentOfLine M (M.section14RootLine uniqueRoot) =
                 HardSphere.definition57ExactComponentOfLine M line)
-            (hasAtom : Nonempty M.data.incidence.Atom),
+            (hasAtom : Nonempty M.data.incidence.Atom)
+            (_member : MoleculeData.ExactIsTErrorRepresentative
+              (p.tParameters ⟨ell, Finset.mem_Icc.mpr ⟨positive, bounded⟩⟩) M),
             M.data.incidence.linkCount = 0 →
             M.data.layers.bounds =
               (p.tParameters ⟨ell, Finset.mem_Icc.mpr ⟨positive, bounded⟩⟩).exactTBounds →
@@ -297,7 +302,7 @@ theorem coveredErrorZeroSourceClassRate_of_rhoOneCore {d Gamma : ℕ} {hd : 2 �
     rw [coveredErrorClassMass_eq_singleRootClassMass]
     exact rate L p compatible layers sameGamma small horizon two f0 finite q regular solution standing
       ell positiveEll bounded before M generation.section14_unique_root generation.section14_connected
-      generation.section14_data.1 generation.section14_data.2.1
+      generation.section14_data.1 member generation.section14_data.2.1
       (MoleculeData.ExactIsTErrorRepresentative.layers_bounds_eq member)
       (MoleculeData.ExactIsTErrorRepresentative.lineCount_le member) noTwo recollision
   · rw [coveredErrorClassMass_bolNorm_eq_zero_of_not_noTwo hd errorClass p.epsilon_positive p.tau _ noTwo]
