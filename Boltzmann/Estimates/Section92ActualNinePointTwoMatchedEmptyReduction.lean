@@ -28,7 +28,12 @@ is absorbed at the final scalar payment.
 ## Nonclaims
 
 `MatchedEmptyTerminalB` is not proved here, so neither the Section 9.2 rate nor Theorem 1 is
-produced.
+produced. As stated it is likely false: it quantifies over every weight `H ≤ 1` (a weight that
+confines an empty end near its link partner shrinks the inventory constant but not the integral)
+and over every choice of anchors (an anchor may be an empty end). The live route takes the
+ledger weight and the incoming witness choices only, on Outputs whose cells ignore the
+atom-free empty ends and whose deletions splice no empty end
+(`Section92ActualMatchedEmptyTerminalStatementB`, `Section92ActualLinkLedgerWitnessB`).
 -/
 
 set_option autoImplicit false
