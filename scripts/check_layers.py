@@ -223,6 +223,9 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92TruncationMemberOuter": 8,
     "Boltzmann.Estimates.Section92TruncationMemberPerLeaf": 8,
     "Boltzmann.Estimates.Section92TruncationMemberPrefactor": 8,
+    # Proposition 6.2 and equation (3.20), batch 9 (standalone Proposition 6.2 and equation (3.20)): 1
+    # module imports rank-8 modules registered on main, directly or through another new module.
+    "Boltzmann.Estimates.Section6ActualEquation320ProofForm": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,

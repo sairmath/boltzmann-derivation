@@ -2284,6 +2284,7 @@ import Boltzmann.Estimates.Section15SuppliedClassRateRemovalInput
 import Boltzmann.Estimates.Section15SuppliedClassRateSourceRate
 import Boltzmann.Estimates.Section6ActualCumulantIntegralSum
 import Boltzmann.Estimates.Section6ActualEquation320AllSource
+import Boltzmann.Estimates.Section6ActualEquation320ProofForm
 import Boltzmann.Estimates.Section6ActualEquation65SuppliedClassSum
 import Boltzmann.Estimates.Section6ActualErrorAtomLowerBound
 import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
@@ -5523,6 +5524,7 @@ import Boltzmann.Main.Proposition61ReductionToClassRates
 import Boltzmann.Main.Proposition61ThroughHolds
 import Boltzmann.Main.Proposition61ThroughOfCores
 import Boltzmann.Main.Proposition61ThroughOfPieceBound
+import Boltzmann.Main.Proposition62Holds
 import Boltzmann.Main.Proposition63ProducerSuppliedClassRate
 import Boltzmann.Main.Proposition63SmallWidth
 import Boltzmann.Main.Proposition63SmallWidthLayerWidth
