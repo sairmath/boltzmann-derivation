@@ -46,7 +46,28 @@ MANIFEST = TOOLS / "build_manifest.jsonl"
 LOGS = TOOLS / "logs"
 DEFAULT_TARGET = "Boltzmann.Main.TheoremOneClassicalHolds"
 STRICT = ["--trust=0", "-DwarningAsError=true", "-DautoImplicit=false"]
-EXTRA_OPTIONS = ["-DrelaxedAutoImplicit=false", "-Dpp.unicode.fun=true"]  # rest of leanOptions
+
+
+def lakefile_lean_options():
+    """`-Dname=value` for every lakefile.toml leanOptions entry (array or table form)."""
+    text = (ROOT / "lakefile.toml").read_text()
+    options = []
+    array = re.search(r"^leanOptions\s*=\s*\[(.*?)^\]", text, re.S | re.M)
+    if array:
+        for name, value in re.findall(r'\[\s*"([^"]+)"\s*,\s*([^\]\s]+)\s*\]', array.group(1)):
+            options.append((name, value.strip('"')))
+    table = re.search(r"^\[leanOptions\]\s*\n(.*?)(?=^\[|\Z)", text, re.S | re.M)
+    if table:
+        for line in table.group(1).splitlines():
+            line = line.split("#", 1)[0].strip()
+            if "=" in line:
+                name, value = (part.strip() for part in line.split("=", 1))
+                options.append((name.strip('"'), value.strip('"')))
+    return ["-D%s=%s" % (name, value) for name, value in options]
+
+
+# the strict flags first, then the package options (warningAsError/autoImplicit repeat harmlessly)
+EXTRA_OPTIONS = [flag for flag in lakefile_lean_options() if flag not in STRICT]
 MIN_FREE_BYTES = 8 * 1024 ** 3
 MESSAGE_RE = re.compile(r"^(?P<file>[^:\n]+\.lean):(?P<line>\d+):(?P<col>\d+): (?P<sev>error|warning|info)",
                         re.M)
