@@ -155,6 +155,15 @@ EXPLICIT_MODULE_RANK = {
     "Boltzmann.Estimates.Section92ActualNinePointTwoMatchedEmptyReduction": 8,
     "Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssembly": 8,
     "Boltzmann.Estimates.Section92ActualNinePointTwoNoOBornAssemblyRate": 8,
+    # {33B} B chain, batch 6 (matched-empty terminal payment and the Section 9.2 closure: witness and
+    # symmetrized per-leaf inputs, per-candidate leaf-sum producer and scaled rate head): consumes the
+    # rank-8 Section 9.2 modules.
+    "Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProof2B": 8,
+    "Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProofB": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoClosure": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoClosureTarget": 8,
+    "Boltzmann.Estimates.Section92ActualNinePointTwoClosureWitness": 8,
     "Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian": 8,
     "Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint": 8,
