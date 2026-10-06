@@ -27,6 +27,11 @@ one (the factor divides by the relative speed of the fixed side, its Gaussian ha
 signed energy), and a chart point whose state is in the support lies in the tube estimate's
 `contactEvent` (`mem_contactEvent_of_far`, the bond at its chart slot, legal at an O atom). The
 uniform tube bound `(iterated_)lintegral_le_of_support_subset_contactEvent_log` concludes.
+
+The hypothesis `legal` (at an O atom the bond is not on the line of the fixed end) holds in every
+regular molecule (`Section14SingleAtomLeafFactory.line_ne_of_isRegular_bond_fixedEnd`); for the
+actual tally pair its source is the regularity of the two-atom pair terminal
+(`section14_tally_pair_terminal`), read at the `{3}` atom.
 -/
 
 set_option autoImplicit false
