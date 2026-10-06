@@ -382,6 +382,22 @@ consumer being merged never promotes its producer.
 | (3.20) and (5.96)-(5.100) | Partial: layer 1; on positive layers, the PAPER source up to the once-gain full PLUS integral, and the physical bad mass up to the whole-class PLUS sum plus the strictly earlier residual (also at the zero-prior layer) | Partial | Partial | FRONT | Merged: [bad-mass bound](../Boltzmann/Estimates/Section6ActualFullTruncationBadMass.lean#L149), [correlation bound](../Boltzmann/Estimates/Section6ActualFullTruncationCorrelationBound.lean#L94), [first bad physical source](../Boltzmann/Estimates/Section6ActualFirstBadPhysicalSource.lean#L83), [first-layer PLUS integral source](../Boltzmann/Estimates/Section6ActualFirstLayerTruncationIntegralSource.lean#L110), [positive-layer full PLUS identity](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationIntegralSource.lean#L109), [positive-layer exact representative](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationQualification.lean#L375), [original PAPER term bound](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationJointSource.lean#L2661), [first-error PLUS source image](../Boltzmann/Estimates/Section6ActualFirstErrorSource.lean#L183), [truncation paper sum](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationPaperSum.lean#L322), [full-layer whole-class bound of the error correlation](../Boltzmann/Estimates/Section6ActualFullTruncationClassReadback.lean#L76), [physical top cover](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationPhysicalCover.lean#L688), [whole-class PLUS bound](../Boltzmann/Estimates/Section6ActualPositiveLayerTruncationClassReadback.lean#L1884), [zero-prior whole-class bound](../Boltzmann/Estimates/Section6ActualZeroPriorLayerTruncationClassReadback.lean#L125), [first-layer class sum](../Boltzmann/Estimates/Section6ActualFirstLayerTruncationClassSum.lean#L380). | The complete source with its rate over all positive layers; the Err((l-1)tau) term with (6.4). The physical cover carries the original E certificate and first-bad index of each top class (the same-E provenance needed by P15.1); cc reads it back on its branch (see Chapter 15). |
 | Older P3.25 packages (legacy, exact root fiber, corrected root fiber) | Stated only | No | Yes | - | The exact-root-fiber package is refuted whenever a strict multilayer legacy F representative exists: [obstruction](../Boltzmann/Molecule/Definition320AtomFreeClusterPremiseFreeObstruction.lean#L169). The legacy context is empty: [obstruction](../Boltzmann/Estimates/Main.lean#L303). [Corrected target](../Boltzmann/HardSphere/Proposition325CorrectedRootFiberFormula.lean#L307) has no producer or consumer. | Retire for the actual route; do not build further consumers on them. |
 
+The 2026-10-06 (3.20) closure check proves the actual signed all-positive-layer
+source with the original `2 ×` whole-class PLUS term and the paper's paid
+residual epsilon factor, using the genuine finite `q ≤ 3 Λ_ell` residual-family
+maximum: [verified corrected source](../Boltzmann/Estimates/Section6ActualSignedFullSourceMinimalPaid.lean),
+[top-class count](../Boltzmann/Estimates/Section6ActualTruncationTopClassCount.lean),
+[residual payment](../Boltzmann/Estimates/Section6ActualTruncationPreviousResidualOrbitBound.lean).
+This is **not** the literal printed (3.20): the existing signed `E − T`
+readback has coefficient `2` on whole-class PLUS, whereas (3.20) prints
+coefficient `1` on the associated class-integral norm; the latter still lacks
+the required `MoleculeClassIntegralRealization` for the truncation-error
+classes. The verified residual is a finite particle-number family maximum,
+not the same-root `Err` term of `Proposition325Equation320`. The
+[paper v3](https://arxiv.org/pdf/2408.07818v3.pdf) itself prints the coefficient
+`2` in (5.100) before saying it yields (3.20), without
+an intervening comparison. The literal node therefore remains partial/yellow.
+
 Proposition 5.18 and the (5.71) singleton case are settled by the
 author-approved isolated initial-gain correction (2026-09-30): the forest L
 may have isolated vertices, each contributing one epsilon^upsilon. The

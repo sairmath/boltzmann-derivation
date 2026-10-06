@@ -71,7 +71,7 @@ flowchart TD
   NATIVE["Complete native recursion, AE equal to f^A;<br/>signed, masked, BODY and single-atom readbacks<br/>NATIVE P:Y C:p M:Y"]
   S14["Sec 14: (14.27)-(14.30) on the covered factors:<br/>class rates at the fixed width T/L, rho = 0 tree tail,<br/>gain core and per-piece bound (sided fixed-top spine)<br/>cc, NATIVE P:Y C:Y M:Y"]
   SOURCE["Positive-layer PAPER to PLUS integral source<br/>FRONT P:Y C:p M:Y"]
-  ALLSRC["(3.20) for all positive layers: physical cover and<br/>whole-class PLUS bound merged; full source open<br/>FRONT P:p C:p M:p"]
+  ALLSRC["(3.20) all positive layers: corrected signed source<br/>with 2× whole-class PLUS and paid residual verified;<br/>literal 1× class-integral / same-root Err still open<br/>FRONT P:p C:p M:p"]
   CC15["BFK input, (15.2')-(15.5) arithmetic,<br/>DOWN count, particle-large bound<br/>cc P:Y C:p M:Y"]
   CC15B["rho'/kappa count, layer class sum,<br/>M_{<l} qualification<br/>cc P:Y C:p M:Y"]
   S15["Ch 15: top provenance, classification, removal and<br/>caps producer merged; branches and class statement<br/>on cc branch (await a consumer); class rate (HUB) open<br/>cc P:p C:p M:p"]
