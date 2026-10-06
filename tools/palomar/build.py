@@ -307,7 +307,7 @@ def main() -> int:
                         help="only the first N modules of the closure's topological order")
     parser.add_argument("--modules", nargs="*", default=None,
                         help="explicit modules (their local deps must already be built)")
-    parser.add_argument("--jobs", type=int, default=2, choices=(1, 2),
+    parser.add_argument("--jobs", type=int, default=6, choices=(1, 2, 3, 4, 5, 6),
                         help="parallel compiles (each holds one shared slot)")
     parser.add_argument("--force", action="store_true", help="ignore reusable records")
     parser.add_argument("--out-dir", type=Path, default=ROOT / ".lake" / "build" / "lib" / "lean")

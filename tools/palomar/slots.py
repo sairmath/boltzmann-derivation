@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """Machine-wide Lean compile slots shared with the other Boltzmann agents.
 
-Two POSIX ``flock`` slots live in the shared runtime lock directory
-(``compile-0.lock`` and ``compile-1.lock``).  Every Lean process launched by the
+Six POSIX ``flock`` slots live in the shared runtime lock directory
+(``compile-0.lock`` … ``compile-5.lock``; the other agents use only the first two).  Every Lean process launched by the
 Palomar tooling holds exactly one slot for its whole lifetime, so together with
-the other agents (which use the same files) at most two Lean compiles run at a
-time.  Lock files are never unlinked; closing the descriptor releases the lease.
+the other agents at most six Lean compiles run at a time.  Lock files are never unlinked; closing the descriptor releases the lease.
 
 Command-line use (for one-off Lake commands that may compile Lean code, e.g.
 ``lake update`` or ``lake exe cache get``)::
 
     python3 tools/palomar/slots.py --all -- lake update
 
-``--all`` holds both slots, so a Lake command that runs a couple of Lean
-processes in parallel still cannot exceed the machine-wide limit of two.
+``--all`` holds every slot, so a Lake command that runs a couple of Lean
+processes in parallel still cannot exceed the machine-wide limit of six.
 """
 
 import argparse
@@ -29,7 +28,9 @@ LOCK_DIR = Path(
     "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk"
     "/tmp/blueprint_runtime/locks"
 )
-SLOT_NAMES = ("compile-0.lock", "compile-1.lock")
+# Six slots for the Palomar build (authorized by the user on 2026-10-06; other tools on this
+# machine use only compile-0 and compile-1, so at most six Lean compiles run machine-wide).
+SLOT_NAMES = tuple("compile-%d.lock" % i for i in range(6))
 
 
 @contextlib.contextmanager
