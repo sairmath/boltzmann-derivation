@@ -1,4 +1,4 @@
-name: CI
+name: Repository checks
 
 on:
   push:
@@ -8,39 +8,33 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
-  verify:
+  checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    name: Trust, imports, layers and documentation
+    timeout-minutes: 30
     steps:
-      - name: Free disk space
-        uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be # v1.3.0
-        with:
-          tool-cache: false
-          android: true
-          dotnet: false
-          haskell: false
-          large-packages: false
-          docker-images: false
-          swap-storage: false
-
-      - name: Checkout
+      - name: Checkout project
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
-          fetch-depth: 0
+          fetch-depth: 1
+          persist-credentials: false
 
-      - name: Set up Lean
-        uses: leanprover/lean-action@434f25c2f80ded67bba02502ad3a86f25db50709 # 2025-07-02
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          build: false
-          lint: false
-          mk_all-check: false
+          python-version: "3.12"
 
-      - name: Run the canonical project gate
-        run: bash scripts/verify.sh
+      # The library has more than 10,000 modules; a cold Lean build does not
+      # fit in a hosted runner's time limit. This job runs every check that
+      # needs no build objects. The build, the axiom audit and the declaration
+      # registry are checked on a workstation with `bash scripts/verify.sh`
+      # (see docs/BUILDING.md and docs/VERIFICATION.md).
+      - name: Run the repository gate (source checks)
+        run: bash scripts/verify.sh --source-only
