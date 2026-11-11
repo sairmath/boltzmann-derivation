@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use this formalization, please cite this software and the
+  Deng--Hani--Ma paper on which it is based.
+title: >-
+  boltzmann-derivation: A Lean 4 formalization of the long-time derivation of
+  the Boltzmann equation from hard-sphere dynamics
+type: software
+authors:
+  - family-names: Deng
+    given-names: Yu
+  - family-names: Hani
+    given-names: Zaher
+  - family-names: Ma
+    given-names: Xiao
+  - name: sairmath
+abstract: >-
+  A Lean 4 and mathlib formalization of Theorem 1 of Deng, Hani and Ma, "Long
+  time derivation of the Boltzmann equation from hard sphere dynamics"
+  (arXiv:2408.07818v3): the derivation of the Boltzmann equation from the
+  hard-sphere system in Euclidean space of every dimension at least two, on
+  every time interval on which the Boltzmann solution exists with a Maxwellian
+  bound, at the explicit rate of the paper and using only Lean's standard
+  axioms. The hard-sphere flow (Alexander) and the collision bound of Burago,
+  Ferleger and Kononenko are proved in the library.
+repository-code: https://github.com/sairmath/boltzmann-derivation
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - mathlib
+  - formalized mathematics
+  - Boltzmann equation
+  - hard-sphere dynamics
+  - kinetic theory
+references:
+  - type: article
+    title: >-
+      Long time derivation of the Boltzmann equation from hard sphere dynamics
+    authors:
+      - family-names: Deng
+        given-names: Yu
+      - family-names: Hani
+        given-names: Zaher
+      - family-names: Ma
+        given-names: Xiao
+    year: 2024
+    url: https://arxiv.org/abs/2408.07818
