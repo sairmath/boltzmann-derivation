@@ -1,5 +1,9 @@
 # Paper correspondence and interpretation notes
 
+> **Historical record.** This file belongs to the development record and is no longer
+> updated; it describes intermediate states of the work. Theorem 1 was proved on
+> 2026-10-06. See the [documentation map](README.md) for the current documents.
+
 The locked mathematical source is arXiv:2408.07818v3, SHA-256
 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
 These notes record exact proof-organization correspondences and unresolved

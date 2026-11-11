@@ -1,5 +1,9 @@
 # Paper-to-Lean crosswalk
 
+> **Historical record.** This file belongs to the development record and is no longer
+> updated; it describes intermediate states of the work. Theorem 1 was proved on
+> 2026-10-06. See the [documentation map](README.md) for the current documents.
+
 > **Chapter 5 full-source deletion inputs discharged (2026-09-28).** The [full-source deletion batch](CHAPTER5_FULL_SOURCE_DELETION.md) proves that the literal Figure-11 gluing of original full pieces is full, then constructs the original whole and piece deletions using the existing normalization theorem. The published forward geometric support and piece-indicator operator formula now have consumers without supplied deletion chains. Fullness was already the source hypothesis of those theorems. This closes deletion existence on that confirmed scope; reverse support, removing the piece indicator, full weighted (5.88), Penrose and legitimate integral consumers remain. Independent integration is pending.
 
 > **Chapter 5 true-boundary geometry (2026-09-28).** The [actual boundary batch](CHAPTER5_ACTUAL_BOUNDARY_GEOMETRY.md) transfers ordinary local conull properties through existing physical collision-word branches to ALL true original piece starts of EVERY actual whole reduction, on one original-initial conull set. Its genuine AllO C-reader has the original geometric gate normal form at these starts, with the initial-past residual retained. This establishes legitimate boundary use of the local theorem; it neither assumes geometric stage alignment nor proves reverse support. The remaining residual contact implication, complete (5.92)/(5.94), weighted (5.88) and legitimate integration remain the active Chapter 5 priority. Independent integration is pending.

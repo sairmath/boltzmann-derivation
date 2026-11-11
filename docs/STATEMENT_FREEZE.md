@@ -1,5 +1,9 @@
 # Statement review and freeze ledger
 
+> **Historical record.** This file belongs to the development record and is no longer
+> updated; it describes intermediate states of the work. Theorem 1 was proved on
+> 2026-10-06. See the [documentation map](README.md) for the current documents.
+
 > Definition 3.17 author correction verified on the author source snapshot:
 > the positive ceiling count and exact original local-layer inheritance supersede
 > the historical first-band obstructions and clipped predicate below. All 719

@@ -1,5 +1,9 @@
 # Assumption and external-input ledger
 
+> **Historical record.** This file belongs to the development record and is no longer
+> updated; it describes intermediate states of the work. Theorem 1 was proved on
+> 2026-10-06. See the [documentation map](README.md) for the current documents.
+
 ## Section 15 worker boundary (baseline C524)
 
 The dedicated [Section 15 ledger](WORKER_SECTION15_STATUS.md) records the
