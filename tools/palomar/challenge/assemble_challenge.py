@@ -46,7 +46,18 @@ OPTIONS = ["set_option warningAsError false",
            "set_option synthInstance.maxSize 256"]
 
 RESET = "run_cmd Lean.modifyEnv (Lean.Meta.auxLemmasExt.setState · {})"
-IMPORTS = ["Mathlib.Analysis.Calculus.Deriv.Basic",
+# The order matters.  Instance search tries instances of equal priority from the
+# most recently imported module first, and Comparator requires every Challenge
+# declaration to elaborate to the same term as in the development.  With this
+# order, `ContinuousSMul ℝ ℝ` (in `HasDerivWithinAt`) is found as
+# `PolynormableSpace.continuousSMul`, and the `PolynormableSpace` instance on
+# `Position d` as `LocallyConvexSpace.toPolynormableSpace`, as in the development.
+# Importing `HaarToSphere` before `ModuleTopology` makes the first one
+# `IsModuleTopology.toContinuousSMul` instead; without `AbsConvexOpen` the second
+# one is `instPolynormableSpaceOfIsNormableSpace`.
+IMPORTS = ["Mathlib.Topology.Algebra.Module.ModuleTopology",
+           "Mathlib.Analysis.Calculus.Deriv.Basic",
+           "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
            "Mathlib.Analysis.Normed.Lp.MeasurableSpace",
            "Mathlib.MeasureTheory.Constructions.HaarToSphere",
            "Mathlib.Order.CompletePartialOrder"]

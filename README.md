@@ -202,8 +202,9 @@ lake build                      # the development, Challenge and Solution
 ./scripts/verify-comparator.sh  # Palomar's template Comparator check
 ```
 
-`lake build` compiles the 7,474 modules of the development; this took about
-NN hours on 5 parallel jobs (about NN CPU-hours). Compiling `Challenge.lean`
+`lake build` compiles the 7,474 modules of the development: about 20
+CPU-hours, or about 4 hours with 5 parallel jobs on an Apple M5 (estimated from
+the per-module build times; see the verification record). Compiling `Challenge.lean`
 alone needs only Mathlib. [`scripts/verify-comparator.sh`](scripts/verify-comparator.sh)
 is Palomar's template script: it runs the toolchain's `lake comparator`, which
 checks that `Solution` proves the statements of `Challenge` with only the

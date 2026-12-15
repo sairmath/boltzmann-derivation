@@ -1,6 +1,8 @@
 module
 
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import Mathlib.Order.CompletePartialOrder
