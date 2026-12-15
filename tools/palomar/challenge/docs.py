@@ -43,16 +43,17 @@ discontinuous at `t`; and between collisions particles move freely (1.3).""",
 'Boltzmann.HardSphere.OriginalGlobalCollisionBound': """The collision times of `γ` form a finite set with at most `B` elements (the collision bound used in the proof
 of Proposition 1.2, due to Burago–Ferleger–Kononenko).""",
 'Boltzmann.HardSphere.regularFlowTrajectory': """The trajectory `t ↦ flow t z₀` of a flow on the regular domain.""",
-'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate': """The content of Proposition 1.2 (Alexander) and of the collision bound in its proof, for fixed `d ≥ 2`, `N`, `ε > 0` and collision bound
-`B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a family `flow t` (`t ≥ 0`) of
-measurable bijections of `D_N^ε \ Z` with measurable inverses such that `flow 0 = id`,
-`flow (t + s) = flow t ∘ flow s`, every `flow t` preserves Lebesgue measure, and for every
-`z ∈ D_N^ε \ Z` the path `t ↦ flow t z` is a hard-sphere trajectory from `z`
+'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate': """A strengthened form of Proposition 1.2 (Alexander) with a collision bound, for fixed `d ≥ 2`,
+`N`, `ε > 0` and collision bound `B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a
+family `flow t` (`t ≥ 0`) of measurable bijections of `D_N^ε \ Z` with measurable inverses such
+that `flow 0 = id`, `flow (t + s) = flow t ∘ flow s`, every `flow t` preserves Lebesgue measure,
+and for every `z ∈ D_N^ε \ Z` the path `t ↦ flow t z` is a hard-sphere trajectory from `z`
 (Definition 1.1), is the only one, has no simultaneous collisions and has at most `B`
 collisions.""",
 'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate.flowOperator': """Equation (1.5): transport by the flow, `f ↦ f ∘ (flow t)⁻¹`, on the regular domain.""",
-'Boltzmann.HardSphere.OriginalHardSphereRegularityInput': """Proposition 1.2 in all dimensions: bounds `collisionBound d N ≥ 0` and, for all `d ≥ 2`,
-`N ≥ 1`, `ε > 0`, a flow certificate with collision bound `collisionBound d N`.""",
+'Boltzmann.HardSphere.OriginalHardSphereRegularityInput': """The strengthened form of Proposition 1.2 in all dimensions: bounds `collisionBound d N ≥ 0`,
+which do not depend on `ε`, and, for all `d ≥ 2`, `N ≥ 1`, `ε > 0`, a flow certificate with
+collision bound `collisionBound d N`.""",
 'Boltzmann.HardSphere.vacuumOriginalHardSphereFlowCertificate': """The certificate for `N = 0`: empty exceptional set, identity flow, collision bound `0`.""",
 'Boltzmann.HardSphere.OriginalHardSphereRegularityInput.sectorCollisionBound': """The collision bound of sector `N`: `0` if `N = 0`, else `R.collisionBound d N`.""",
 'Boltzmann.HardSphere.OriginalHardSphereRegularityInput.sectorCollisionBound_zero': """Simplification lemma used to define `sectorCertificate`.""",

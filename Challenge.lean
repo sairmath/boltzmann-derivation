@@ -48,10 +48,11 @@ holds for some `θ > 0`, as printed in the paper).
   particles, a closed null set `Z ⊆ D_N` (Proposition 1.2 asks for a Borel null set) and a
   measure-preserving flow on `D_N \ Z` with the semigroup property whose trajectories are the
   unique hard-sphere trajectories of Definition 1.1, without simultaneous collisions and with at
-  most `B(d, N)` collisions (the bound used in the proof of Proposition 1.2, due to
-  Burago–Ferleger–Kononenko). The first theorem holds for every such `R`; the second shows that one
-  exists. The evolved densities do not depend on `R` up to null sets
-  (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent` in the development).
+  most `B(d, N)` collisions, for a bound `B(d, N)` that does not depend on `ε`. The first theorem
+  holds for every such `R`; the second shows that one exists, with the Burago–Ferleger–Kononenko
+  bound used in the proof of Proposition 1.2. The evolved densities do not depend on `R` up to
+  null sets (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent` in the
+  development).
 * Densities take values in `[0, ∞]`. The `L¹` distance uses `(a - b) + (b - a)` (truncated
   subtraction), which is `|a - b|` for finite `a, b`. The norm `Bol_β` is (1.15), with the radius
   `√d`. `paperTheta d = 3^{-(d+8)} / 2` is the `θ = θ₀ / 2` of (1.34).
@@ -321,11 +322,11 @@ def regularFlowTrajectory {d N : ℕ} {ε : ℝ}
     (z₀ : OriginalRegularConfiguration d N ε Z) : RawTrajectory d N :=
   fun t => flow t z₀
 
-/-- The content of Proposition 1.2 (Alexander) and of the collision bound in its proof, for fixed `d ≥ 2`, `N`, `ε > 0` and collision bound
-`B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a family `flow t` (`t ≥ 0`) of
-measurable bijections of `D_N^ε \ Z` with measurable inverses such that `flow 0 = id`,
-`flow (t + s) = flow t ∘ flow s`, every `flow t` preserves Lebesgue measure, and for every
-`z ∈ D_N^ε \ Z` the path `t ↦ flow t z` is a hard-sphere trajectory from `z`
+/-- A strengthened form of Proposition 1.2 (Alexander) with a collision bound, for fixed `d ≥ 2`,
+`N`, `ε > 0` and collision bound `B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a
+family `flow t` (`t ≥ 0`) of measurable bijections of `D_N^ε \ Z` with measurable inverses such
+that `flow 0 = id`, `flow (t + s) = flow t ∘ flow s`, every `flow t` preserves Lebesgue measure,
+and for every `z ∈ D_N^ε \ Z` the path `t ↦ flow t z` is a hard-sphere trajectory from `z`
 (Definition 1.1), is the only one, has no simultaneous collisions and has at most `B`
 collisions. -/
 structure OriginalHardSphereFlowCertificate
@@ -369,8 +370,9 @@ def OriginalHardSphereFlowCertificate.flowOperator {d N : ℕ} {ε B : ℝ}
     OriginalRegularConfiguration d N ε h.exceptional → α :=
   fun z => f ((h.flow t).symm z)
 
-/-- Proposition 1.2 in all dimensions: bounds `collisionBound d N ≥ 0` and, for all `d ≥ 2`,
-`N ≥ 1`, `ε > 0`, a flow certificate with collision bound `collisionBound d N`. -/
+/-- The strengthened form of Proposition 1.2 in all dimensions: bounds `collisionBound d N ≥ 0`,
+which do not depend on `ε`, and, for all `d ≥ 2`, `N ≥ 1`, `ε > 0`, a flow certificate with
+collision bound `collisionBound d N`. -/
 structure OriginalHardSphereRegularityInput where
   collisionBound : ℕ → ℕ → ℝ
   collisionBound_nonnegative : ∀ d N, 0 ≤ collisionBound d N

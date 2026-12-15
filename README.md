@@ -69,8 +69,8 @@ $f_s(t)$ and $f(t)^{\otimes s}\mathbf{1}_{D_s}$ are finite almost everywhere.
   measure-preserving measurable bijections of $D_N \setminus Z$ with the
   semigroup property, whose trajectories are the unique hard-sphere
   trajectories of Definition 1.1 from each starting point, without
-  simultaneous collisions and with at most $B(d, N)$ collisions (the bound used
-  in the proof of Proposition 1.2). The theorem holds for every such `R`, with
+  simultaneous collisions and with at most $B(d, N)$ collisions, for some bound
+  $B(d, N)$ that does not depend on $\varepsilon$. The theorem holds for every such `R`, with
   the same $\varepsilon_0$. The evolved densities do not depend on `R` up to
   null sets
   (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent`).
@@ -90,8 +90,8 @@ the module documentation there lists the conventions.
 
 ## Differences from the paper
 
-[`formalization.yaml`](formalization.yaml) (`fidelity.divergences`) lists them
-in full. In short:
+[`formalization.yaml`](formalization.yaml) lists them in full in
+`fidelity.divergences`, and what is not formalized in `status.scope`. In short:
 
 - The solution class is the one stated in the revised Theorem 1 (classical
   along characteristics, one-sided at the end points); the Lean statement
@@ -110,7 +110,8 @@ in full. In short:
   $1 \le s \le \lvert\log\varepsilon\rvert$. For $T = 0$ the derivative
   condition on the interval $\{0\}$ is empty and the conclusion concerns
   $t = 0$ only. The case $s = 0$, if $\mathbb{N}$ is read to contain $0$, is
-  trivial: both sides equal $1$ because the ensemble is normalized.
+  trivial: both densities equal $1$ because the ensemble is normalized, so the
+  $L^1$ error is $0$.
 - The Boltzmann–Grad scaling enters through the activity
   $\varepsilon^{-(d-1)}$ of (1.7)–(1.8), as in the paper; the consequence
   (1.12) for the expected number of particles is not a separate formal
@@ -130,10 +131,11 @@ statement, no `sorry`, and only Lean's axioms `propext`, `Quot.sound` and
 The proof follows the paper. The correlation functions are expanded by the
 cumulant formula of Proposition 3.26 (Sections 3–5), and Theorem 1 follows,
 as in Section 6, from Proposition 6.1 (the approximation of $f^A$ by the
-Boltzmann solution, Section 14), Proposition 6.2 (the estimates of the
-$E^H$ terms, Sections 7–13, including the cutting algorithm) and
-Proposition 6.3 (the error term, Section 15). All three are proved in the
-development; the final assembly is
+Boltzmann solution, Section 14), Proposition 6.2 (the estimates (6.3) of the
+$E^H$ terms and (6.4) of the first error $\mathrm{Err}_1$, Sections 7–13,
+including the cutting algorithm) and Proposition 6.3 (the error term,
+Section 15). The development proves these propositions in the form that the
+proof of Theorem 1 uses (see the second point below); the final assembly is
 [`Boltzmann/Main/TheoremOneClassicalHolds.lean`](Boltzmann/Main/TheoremOneClassicalHolds.lean)
 and the modules it imports. Two steps differ in form from the paper:
 
@@ -143,9 +145,11 @@ and the modules it imports. Two steps differ in form from the paper:
   estimates need, and agrees with $f(t)$ almost everywhere; the estimate is
   proved for $q$ and transferred to $f$
   ([`Boltzmann/Main/BlueprintActualCoveredTheoremOneFromNamedProducers.lean`](Boltzmann/Main/BlueprintActualCoveredTheoremOneFromNamedProducers.lean)).
-- The time $t = 0$ is treated separately, and for $0 < t \le T$ the number
-  of time layers is fixed and the layers have length $t/L$ (compare
-  footnote 5 of the paper).
+- The time $t = 0$ is treated separately. For $0 < t \le T$ the number $L$
+  of time layers is fixed, so the layers have length $t/L$, and the estimates
+  of Propositions 6.2 and 6.3 are proved with a fixed width
+  $\tau_{\max} \ge T/L$ in place of the layer length, chosen before $L$; the
+  thresholds then do not depend on $t$ (compare footnote 5 of the paper).
 
 ## Sources and earlier work
 
@@ -202,9 +206,12 @@ lake build                      # the development, Challenge and Solution
 ./scripts/verify-comparator.sh  # Palomar's template Comparator check
 ```
 
-`lake build` compiles the 7,474 modules of the development: about 20
-CPU-hours, or about 4 hours with 5 parallel jobs on an Apple M5 (estimated from
-the per-module build times; see the verification record). Compiling `Challenge.lean`
+`lake build` compiles the 7,474 modules of the development, the umbrella
+module `Boltzmann`, `Challenge` and `Solution`. A clean build with 5 parallel
+jobs on an Apple M5 is estimated at about 4 hours, from the per-module build
+times measured during the port; the incremental build passes of the port
+used about 20 CPU-hours in total, failed attempts included (see the
+verification record). Compiling `Challenge.lean`
 alone needs only Mathlib. [`scripts/verify-comparator.sh`](scripts/verify-comparator.sh)
 is Palomar's template script: it runs the toolchain's `lake comparator`, which
 checks that `Solution` proves the statements of `Challenge` with only the

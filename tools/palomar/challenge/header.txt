@@ -37,10 +37,11 @@ holds for some `θ > 0`, as printed in the paper).
   particles, a closed null set `Z ⊆ D_N` (Proposition 1.2 asks for a Borel null set) and a
   measure-preserving flow on `D_N \ Z` with the semigroup property whose trajectories are the
   unique hard-sphere trajectories of Definition 1.1, without simultaneous collisions and with at
-  most `B(d, N)` collisions (the bound used in the proof of Proposition 1.2, due to
-  Burago–Ferleger–Kononenko). The first theorem holds for every such `R`; the second shows that one
-  exists. The evolved densities do not depend on `R` up to null sets
-  (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent` in the development).
+  most `B(d, N)` collisions, for a bound `B(d, N)` that does not depend on `ε`. The first theorem
+  holds for every such `R`; the second shows that one exists, with the Burago–Ferleger–Kononenko
+  bound used in the proof of Proposition 1.2. The evolved densities do not depend on `R` up to
+  null sets (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent` in the
+  development).
 * Densities take values in `[0, ∞]`. The `L¹` distance uses `(a - b) + (b - a)` (truncated
   subtraction), which is `|a - b|` for finite `a, b`. The norm `Bol_β` is (1.15), with the radius
   `√d`. `paperTheta d = 3^{-(d+8)} / 2` is the `θ = θ₀ / 2` of (1.34).

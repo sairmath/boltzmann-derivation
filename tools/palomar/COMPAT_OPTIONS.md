@@ -8,7 +8,8 @@ because Palomar compiles the Challenge outside the project's Lake plan. It sets
 errors, and leaves out the linter option `weak.linter.style.haveILetI` and the
 pretty-printer option `pp.unicode.fun`, which do not change any declaration.
 The options change elaboration, linting and name visibility, not what the
-kernel checks: Comparator replays the whole Solution through Lean's kernel and
+kernel checks: Comparator exports the compared theorems from the Solution with
+everything they depend on, and replays that export through Lean's kernel and
 independent kernels. The strict flags stay in force for the development:
 `warningAsError = true`, `autoImplicit = false`.
 
@@ -34,7 +35,7 @@ option lines, including some inside the Challenge closure. Package-wide options 
 elaborate the Challenge and the Solution identically. A declaration that still fails
 with these values gets a local doubling, listed below.
 
-Local instance-option overrides (declarations that need more than the package values): none so far.
+Local instance-option overrides (declarations that need more than the package values): none.
 
 Evidence: all eight pilot failures of these kinds were re-compiled from the
 unmodified ported sources with these options passed as `-D` flags, and each

@@ -17,28 +17,49 @@ The development on the project's main branch uses Lean v4.32.1. This branch
 prunes it to the import closure of Theorem 1, renames deprecated API, converts
 it to the module system and ports it to v4.35.0; the package-wide options of
 the port are explained in [`COMPAT_OPTIONS.md`](COMPAT_OPTIONS.md). The
-commit "Repair proofs for the full v4.35.0 build" holds the proof repairs made
-during the build below (233 files): renamed
-lemmas, tactics that now close a goal earlier, explicit instances and implicit
-arguments, and term-mode proofs where the kernel's recursion limit was hit.
-In that commit every changed line lies in a proof (including the proof
-fields of structure values), an import or an `open` line, except 18 lines
-inside statements, which do not change their meaning: `Set.restrict`, now a
-deprecated alias, is written as `Set.domRestrict`, and in two statements a
-multi-line singleton `{…}` element is parenthesized. The compared statements themselves are in `Challenge.lean`,
-which imports only Mathlib, and Comparator checks `Solution` against them.
-No `maxHeartbeats` option was added anywhere (the instance-search limits of
-`COMPAT_OPTIONS.md` are the only raised limits); four `simp` calls that ran out
-of heartbeats were replaced by the lemma they needed.
+commit "Repair proofs for the full v4.35.0 build" holds the repairs made
+during the build below: 233 files, 464 lines added and 423 removed. They are
+proof repairs (renamed lemmas, tactics that now close a goal earlier,
+explicit instances and implicit arguments, and term-mode proofs where the
+kernel's recursion limit was hit), and every changed line lies in a proof
+(including the proof fields of structure values), an import or an `open`
+line, except the following, none of which changes the meaning of a
+declaration:
+
+- 17 theorem statements (22 lines removed, 20 added). In 14 of them,
+  `Set.restrict`, now a deprecated alias, is written as `Set.domRestrict`
+  (15 lines); in 2, a multi-line singleton `{…}` element is parenthesized
+  (4 lines); and the private lemma `collapseCarrier_upperLift`
+  (`Boltzmann/Molecule/ActualContactOInsertion.lean`) now states
+  `collapseEdge source edges (edgeNames source (upperLift source edges edge)) = edge`
+  instead of the equivalent `match` expression; the first step of its proof
+  unfolds the new form to the old one.
+- 4 definition bodies (5 lines): `Set.restrict` written as `Set.domRestrict`
+  in `definition73FixedBottomResidualDiracMeasure`, a parenthesized
+  singleton in `rootBranchEdges`, `Equiv.setCongr` replaced by
+  `Set.equivOfEq` (the same equivalence) in `relabeledPreviousEquiv`, and an
+  unused pattern variable renamed to `_` in
+  `Section15GrowthExecutionPlan.actual`.
+
+None of these declarations is copied into `Challenge.lean`, which holds the
+compared statements and every definition they use, imports only Lean core and
+Mathlib, and is what Comparator checks `Solution` against. The port adds no
+`maxHeartbeats` or `maxRecDepth` option: the instance-search limits of
+`COMPAT_OPTIONS.md` are the only limits it raises, and the 116
+`maxHeartbeats` and 9 `maxRecDepth` options on individual declarations come
+unchanged from the development on the main branch. Four `simp` calls that ran
+out of heartbeats were replaced by the lemma they needed.
 
 ## Build
 
-`lake build` compiles the 7,474 modules of the development, `Challenge` and
-`Solution`, with `warningAsError = true`. The build passes with no errors. Its
+`lake build` compiles the 7,474 modules of the development, the umbrella
+module `Boltzmann` and `Solution` with `warningAsError = true`, and
+`Challenge` with `warningAsError = false`, since its `sorry`s would otherwise be
+errors: 7,477 modules in all. The build passes with no errors. Its
 only warnings are deprecated Mathlib import paths (for example
 `Mathlib.Data.Real.Basic`), and the two `sorry` warnings of `Challenge.lean`,
 which states the compared theorems without proofs. It also prints
-informational messages: the `#print axioms` results of 96 lemmas in 25
+informational messages: the `#print axioms` results of 96 declarations in 25
 modules (each one: `propext`, `Classical.choice`, `Quot.sound`) and two
 `ring` suggestions to use `ring_nf`, where `ring` falls back to `ring_nf`
 inside a proof that then succeeds.
@@ -64,10 +85,25 @@ modules, the others counted as 5 s) were scheduled over the import graph:
 
 The longest import chain takes 2,391 s, and the slowest single module 131 s.
 On 16 workers of the speed of this machine the build should take about 1.3
-hours; with workers twice as slow, about 2.6 hours. Together with the
-Comparator run below, this is within the 19,800 s budget. Not measured: the
-memory of 16 concurrent Lean processes, and the Verso HTML render (it needs
-`bwrap`, which macOS lacks).
+hours; with workers twice as slow, about 2.6 hours. Adding the 940 s of the
+local Comparator run below gives 5,610 s, or 10,280 s with workers twice as
+slow, against the budget of 19,800 s.
+
+This is a preliminary estimate with apparent headroom, not a measurement of
+Palomar's run. Palomar's budget is shared by every stage of its run: setup,
+the separate builds of the Challenge and the Solution, the exports, Comparator
+with Lean's kernel, con-ron from the separately pinned checker release
+v4.37.0-rc2 with 2 jobs and a one-hour cap (con-leche, with a three-hour cap,
+if con-ron fails), and NanoDa, which is advisory and runs last with a
+30-minute cap and 60 % of the memory. Its runners are x86_64 Linux machines;
+the local runs used an Apple M5 and the toolchain's bundled checkers, so their
+times are only a rough guide. Not measured: the memory of 16 concurrent Lean
+processes, and the Verso HTML render of the Challenge, which Palomar runs on a
+separate 8-CPU, 16 GiB runner with limits of 8 MiB per rendered file and
+25 MiB in total (rendering needs `bwrap`, which macOS lacks).
+`Challenge.lean` has 970 lines and 47,458 bytes: within Palomar's limits of
+1,000 lines and 100 KiB, but above the 300 lines and 32 KiB at which its
+checks warn.
 
 ## Axioms
 
@@ -92,8 +128,9 @@ sandbox:
 lake comparator --config <generated config> --inadvisably-no-sandbox
 ```
 
-Result (third run, 15 December 2026): the Challenge and the Solution build,
-both are exported, and all three kernels accept the Solution:
+Result (15 December 2026, on the Lean files of this commit): the Challenge and
+the Solution build, both are exported, and all three kernels accept the
+Solution:
 
 ```
 con-ron: accepted 130020 declarations (--verified)
@@ -103,8 +140,8 @@ Lean default kernel accepts the solution
 Your solution is okay!
 ```
 
-With both builds up to date, the run took 948 s of wall time (1,056 s user and
-107 s system CPU time); the largest process used at most 10.2 GB of resident
+With both builds up to date, the run took 940 s of wall time (1,073 s user and
+102 s system CPU time); the largest process used at most 10.3 GB of resident
 memory.
 
 The first two runs stopped before the kernels with "Const does not match
@@ -116,15 +153,25 @@ for the same statement: `ContinuousSMul ℝ ℝ` (used by `HasDerivWithinAt`) as
 `IsModuleTopology.toContinuousSMul` instead of
 `PolynormableSpace.continuousSMul`, and the `PolynormableSpace` instance on
 `Position d` through `IsNormableSpace` instead of `LocallyConvexSpace`.
-Instance search tries instances of equal priority from the most recently
-imported module first, so the Challenge now imports
-`Mathlib.Topology.Algebra.Module.ModuleTopology` first and adds
+Among instances of equal priority, instance search tries those of later
+imported modules first. `Mathlib.Analysis.Calculus.Deriv.Basic` imports
+`Mathlib.Analysis.LocallyConvex.WithSeminorms` but not
+`Mathlib.Topology.Algebra.Module.ModuleTopology`, which the later imports
+brought in after it. The Challenge now imports `ModuleTopology` first and adds
 `Mathlib.Analysis.LocallyConvex.AbsConvexOpen`; the reason is recorded next to
 the import list in
 [`challenge/assemble_challenge.py`](challenge/assemble_challenge.py), which
-reproduces `Challenge.lean` exactly. Before the third run, the type and value
-of each of the 266 constants that `Challenge.lean` declares were compared by
-hash with the same constants in `Solution`: all agree.
+reproduces `Challenge.lean` exactly. With this order the next run passed, and
+so did the run above, after docstring changes. Before each of these two runs,
+the 266 constants
+that `Challenge.lean` adds to the environment (its declarations and the
+auxiliary declarations Lean generates for them: constructors, recursors,
+equation lemmas and auxiliary proofs) were looked up by name in `Solution`:
+all exist there, the hashes of all 266 types agree, and so do the hashes of
+the values of the definitions among them. This pre-check did not compare the
+values of theorems. Comparator compares every declaration it reaches in full,
+except the proofs of the two compared theorems, which the Challenge leaves as
+`sorry`.
 
 Not run locally: Palomar's sandboxed run, its separately pinned con-ron or
 con-leche release (the toolchain's bundled con-ron was used), and the Verso

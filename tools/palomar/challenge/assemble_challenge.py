@@ -13,8 +13,9 @@ to the Palomar branch and the module system:
 * a ``set_option … in`` prefix directly above a copied declaration is copied
   with it.
 
-The code of every declaration is copied verbatim; only docstrings are replaced
-(``docs.py``).  Usage::
+The code of every supporting declaration is copied verbatim; only docstrings are
+replaced (``docs.py``).  The two compared theorems are written separately
+(``THEOREMS``), with ``sorry`` proofs.  Usage::
 
     python3 tools/palomar/challenge/assemble_challenge.py ranges RANGES.txt
     python3 tools/palomar/challenge/assemble_challenge.py assemble RANGES.txt Challenge.lean [--full-mathlib]
@@ -46,15 +47,18 @@ OPTIONS = ["set_option warningAsError false",
            "set_option synthInstance.maxSize 256"]
 
 RESET = "run_cmd Lean.modifyEnv (Lean.Meta.auxLemmasExt.setState · {})"
-# The order matters.  Instance search tries instances of equal priority from the
-# most recently imported module first, and Comparator requires every Challenge
-# declaration to elaborate to the same term as in the development.  With this
-# order, `ContinuousSMul ℝ ℝ` (in `HasDerivWithinAt`) is found as
+# The order matters.  Among instances of equal priority, instance search tries
+# those of later imported modules first, so the import order can change the term
+# a declaration elaborates to.  Comparator compares the two theorem statements
+# and every declaration they reach with the development, and the copied
+# declarations are meant to elaborate exactly as there.  With this order,
+# `ContinuousSMul ℝ ℝ` (in `HasDerivWithinAt`) is found as
 # `PolynormableSpace.continuousSMul`, and the `PolynormableSpace` instance on
 # `Position d` as `LocallyConvexSpace.toPolynormableSpace`, as in the development.
-# Importing `HaarToSphere` before `ModuleTopology` makes the first one
-# `IsModuleTopology.toContinuousSMul` instead; without `AbsConvexOpen` the second
-# one is `instPolynormableSpaceOfIsNormableSpace`.
+# `Deriv.Basic` imports `LocallyConvex.WithSeminorms` but not `ModuleTopology`;
+# without `ModuleTopology` first, `HaarToSphere` brings it in later and the first
+# instance becomes `IsModuleTopology.toContinuousSMul`.  Without `AbsConvexOpen`
+# the second one is `instPolynormableSpaceOfIsNormableSpace`.
 IMPORTS = ["Mathlib.Topology.Algebra.Module.ModuleTopology",
            "Mathlib.Analysis.Calculus.Deriv.Basic",
            "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
