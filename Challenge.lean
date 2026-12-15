@@ -39,14 +39,17 @@ holds for some `θ > 0`, as printed in the paper).
   derivative `Q(f, f)(r, x + r v, v)` for every `(x, v)`; in addition every `f(t)`,
   `t ∈ [0, T]`, is measurable and finite. The continuity `(f, ∇_x f) ∈ C⁰` assumed in the
   revised Theorem 1 is not assumed: only `f₀` is required to be differentiable in `x`. Every
-  solution admitted by the paper satisfies these hypotheses.
+  solution admitted by the paper satisfies these hypotheses. For `T = 0` the interval is `{0}` and
+  the derivative condition is empty; the conclusion then concerns `t = 0` only.
 * The ensemble is evolved by the flow of a hard-sphere flow input
-  `R : OriginalHardSphereRegularityInput`, which records Proposition 1.2: for `N ≥ 1` particles,
-  a closed null set `Z ⊆ D_N` and a measure-preserving flow on `D_N \ Z` with the semigroup
-  property whose trajectories are the unique hard-sphere trajectories of Definition 1.1, without
-  simultaneous collisions and with boundedly many collisions (the bound used in the proof of
-  Proposition 1.2, due to Burago–Ferleger–Kononenko). The first theorem holds for every such `R`;
-  the second shows that one exists.
+  `R : OriginalHardSphereRegularityInput`, a strengthened form of Proposition 1.2: for `N ≥ 1`
+  particles, a closed null set `Z ⊆ D_N` (Proposition 1.2 asks for a Borel null set) and a
+  measure-preserving flow on `D_N \ Z` with the semigroup property whose trajectories are the
+  unique hard-sphere trajectories of Definition 1.1, without simultaneous collisions and with at
+  most `B(d, N)` collisions (the bound used in the proof of Proposition 1.2, due to
+  Burago–Ferleger–Kononenko). The first theorem holds for every such `R`; the second shows that one
+  exists. The evolved densities do not depend on `R` up to null sets
+  (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent` in the development).
 * Densities take values in `[0, ∞]`. The `L¹` distance uses `(a - b) + (b - a)` (truncated
   subtraction), which is `|a - b|` for finite `a, b`. The norm `Bol_β` is (1.15), with the radius
   `√d`. `paperTheta d = 3^{-(d+8)} / 2` is the `θ = θ₀ / 2` of (1.34).
@@ -608,7 +611,9 @@ def realCorrelationErrorL1 {d : ℕ} (ε : ℝ) (W : SectorDensityEvolution d)
       (boltzmannProductComparison ε s f z).toReal| ∂volume
 
 /-- The bound (1.18) with finiteness: `f_s(t, z) < ∞` and `f^{⊗s}(z) 1_{D_s^ε}(z) < ∞` for almost
-every `z`, and `‖f_s(t) - f^{⊗s} 1_{D_s^ε}‖_{L¹} ≤ bound`. -/
+every `z`, and `‖f_s(t) - f^{⊗s} 1_{D_s^ε}‖_{L¹} ≤ bound`. The right side is
+`ENNReal.ofReal bound`, which is `bound` when `bound ≥ 0`, as in the theorem, where
+`bound = ε^θ`. -/
 def FiniteCorrelationErrorBound {d : ℕ} (ε : ℝ)
     (W : SectorDensityEvolution d) (s : ℕ) (t : ℝ≥0)
     (f : Boltzmann.PhasePoint d → ℝ≥0∞) (bound : ℝ) : Prop :=
@@ -802,7 +807,9 @@ def paperSolutionTimeInterval (T : ℝ) : Set ℝ := Set.Icc 0 T
 `f(0) = f₀`, classically along characteristics: for every `s ∈ [0, T]` the gain and loss terms of
 `f(s)` are finite at every point, and for every `(x, v)` the real-valued function
 `r ↦ f(r, x + r v, v)` has, at every `s ∈ [0, T]`, derivative `Q(f(s), f(s))(x + s v, v)`
-within `[0, T]` (one-sided at the end points). -/
+within `[0, T]` (one-sided at the end points; for `T = 0` the condition is empty). The
+real-valued function is taken through `ENNReal.toReal`; that it agrees with `f` is the finiteness
+required by `FiniteIntervalClassicalBoltzmannSolution`. -/
 structure IntervalClassicalBoltzmannSolution (T : ℝ)
     (initial : NonnegativePhaseDensity d) (f : TimeDependentDensity d) : Prop where
   collision_finite : ∀ s ∈ paperSolutionTimeInterval T,

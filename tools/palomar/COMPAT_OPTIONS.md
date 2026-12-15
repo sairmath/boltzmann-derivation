@@ -2,12 +2,15 @@
 
 `lakefile.toml` sets the options below in `leanOptions`. They apply to every
 module of the package, so a Lake build and the Solution elaborate the same way.
-`Challenge.lean` repeats them with `set_option` (except `warningAsError`, which
-would turn its deliberate `sorry`s into errors), because Palomar compiles the
-Challenge outside the project's Lake plan. They change elaboration and name
-visibility only; every proof is still checked by the kernel, and Comparator
-replays the whole Solution through Lean's kernel and independent kernels. The
-strict flags stay in force: `warningAsError = true`, `autoImplicit = false`.
+`Challenge.lean` repeats the options that affect elaboration with `set_option`,
+because Palomar compiles the Challenge outside the project's Lake plan. It sets
+`warningAsError` to `false`, since its deliberate `sorry`s would otherwise be
+errors, and leaves out the linter option `weak.linter.style.haveILetI` and the
+pretty-printer option `pp.unicode.fun`, which do not change any declaration.
+The options change elaboration, linting and name visibility, not what the
+kernel checks: Comparator replays the whole Solution through Lean's kernel and
+independent kernels. The strict flags stay in force for the development:
+`warningAsError = true`, `autoImplicit = false`.
 
 Deprecation warnings stay on, so `linter.deprecated` is not set. Deprecated
 names are renamed instead (`tools/palomar/sweep_api.py`, then `autofix.py`

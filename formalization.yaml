@@ -43,19 +43,26 @@ sources:
       - "Xiao Ma"
     id: "arXiv:2408.07818"
     type: "paper"
-    location: "https://arxiv.org/abs/2408.07818"
+    location: "Theorem 1 and Section 1 (Definitions 1.1–1.4, Proposition 1.2, equations (1.1)–(1.18) and (1.34))"
     relationship: "formalizes"
     note: >-
       The formal statement is Theorem 1 of the authors' revised version
       (December 2026), which the authors are posting to arXiv as the next
-      version of arXiv:2408.07818; all section, equation and page references
-      in this repository are to that version. Theorem 1 and equations
-      (1.1)–(1.18) and (1.34) carry the same numbers in arXiv:2408.07818v3. The
+      version of arXiv:2408.07818; the section, equation and page references
+      in this file, the README and `Challenge.lean` are to that version. The
+      comments in the development cite arXiv:2408.07818v3, the version current
+      when they were written; Theorem 1 and equations (1.1)–(1.18) and (1.34)
+      have the same numbers there, but page numbers differ. The
       revised version states the notion of solution used here (classical along
       characteristics, one-sided at the end points) and the radius √d in the
       norm (1.15). Three arguments that the formalization completes
       differently were reported to the authors and are fixed in their revision
-      (see `fidelity.divergences`).
+      (see `fidelity.divergences`). When this package was prepared the revised
+      version had been received directly from the authors and was not yet
+      public; arXiv:2408.07818v3 was the latest public version. Endorsement
+      is `other`: the authors received the corrections found during the
+      formalization and incorporated them into their revision; no endorsement
+      of the Lean formalization by the authors is claimed.
     license: "unknown"
     author_endorsement: "other"
   - title: "The infinite hard sphere system"
@@ -63,27 +70,40 @@ sources:
       - "R. K. Alexander"
     type: "other"
     location: "Ph.D. thesis, Department of Mathematics, University of California at Berkeley, 1975"
-    relationship: "formalizes"
+    relationship: "adapts"
     note: >-
       Cited by the paper for Proposition 1.2 (existence, uniqueness and
       measure preservation of the hard-sphere flow off a null set). The
-      formalization proves the statement used by the paper
+      relationship is `adapts`: the formalization proves a strengthened form
+      of the finite-N statement used by the paper, with a closed exceptional
+      set and a collision bound
       (`Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput`) by the
       collision-by-collision argument of Appendix A of the paper; the thesis
-      itself was not consulted.
+      itself was not consulted. The proof follows a LaTeX note on the
+      existence of the dynamics kept with the project and cited in the
+      development's comments as `latex/Alexander.tex`; the note is not part of
+      this repository.
   - title: "Uniform estimates on the number of collisions in semi-dispersing billiards"
     authors:
       - "D. Burago"
       - "S. Ferleger"
       - "A. Kononenko"
     type: "paper"
+    id: "doi:10.2307/120962"
     location: "Annals of Mathematics 147 (1998), no. 3, 695–708"
-    relationship: "formalizes"
+    relationship: "adapts"
     note: >-
       Cited by the paper for the uniform bound on the number of collisions of
-      N hard spheres used in Proposition 1.2. The formalization proves the
-      bound for the hard-sphere system that the proof needs
-      (`Boltzmann.HardSphere` modules whose names start with `BFK`).
+      N hard spheres used in Proposition 1.2. The relationship is `adapts`:
+      the article treats semi-dispersing billiards in general, and the
+      formalization proves the bound only for the hard-sphere system that the
+      proof needs
+      (`Boltzmann.HardSphere` modules whose names start with `BFK`). The proof
+      follows a LaTeX note kept with the project and cited in the development's
+      comments as `latex/BFK.tex` (not part of this repository); the strict
+      form of the note's Lemma 2 is false as stated
+      (`Boltzmann/HardSphere/BFKBoundaryStrictnessCounterexample.lean`), and
+      the development uses the non-strict form and a corrected strict form.
 
 related_formalizations: []
 
@@ -93,15 +113,19 @@ status:
     explicit rate θ = 3^{-(d+8)}/2 of (1.34), uniformly in t ∈ [0, T] and
     1 ≤ s ≤ |log ε|, with a threshold ε₀ that depends only on (d, T, β, A, B₀)
     and is the same for all initial data, solutions and flow inputs. The
-    statement is proved for every flow input satisfying Proposition 1.2, and a
-    flow input is constructed in the library (Alexander's theorem with the
-    Burago–Ferleger–Kononenko collision bound). Not formalized: the comments of
-    Remark 1.5 on the scope of Theorem 1 and the future directions of
-    Section 1.4 (hydrodynamic limit, short-range potentials, fluctuations),
-    which the paper discusses but does not prove. The two compared theorems are listed in `comparator.json`.
+    statement is proved for every flow input satisfying the strengthened form
+    of Proposition 1.2 described in `fidelity.divergences` (3), and a flow
+    input is constructed in the library (Alexander's theorem with the
+    Burago–Ferleger–Kononenko collision bound). The Boltzmann–Grad scaling
+    enters through the activity of (1.7)–(1.8), as in the paper; its
+    consequence (1.12) for the expected number of particles is not stated
+    separately. Not formalized: the comments of Remark 1.5 on the scope of
+    Theorem 1 and the future directions of Section 1.4 (hydrodynamic limit,
+    short-range potentials, fluctuations), which the paper discusses but does
+    not prove. The two compared theorems are listed in `comparator.json`.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: []
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
 
 automation:
   methods:
@@ -164,15 +188,23 @@ fidelity:
     |a − b| where both are finite, and the conclusion also states that f_s(t)
     and f(t)^{⊗s} 1_{D_s} are finite almost everywhere. (3) The hard-sphere
     flow enters through a structure `OriginalHardSphereRegularityInput`
-    recording Proposition 1.2 for all d, N and ε: a closed Lebesgue-null
-    exceptional set, a measure-preserving flow of measurable bijections with
-    the semigroup property whose trajectories are the unique hard-sphere
-    trajectories of Definition 1.1, without simultaneous collisions and with a
-    bound on the number of collisions. The theorem holds for every such input
-    with the same ε₀, and the second compared theorem shows that one exists.
+    recording a strengthened form of Proposition 1.2 for all d, N and ε: a
+    closed Lebesgue-null exceptional set (Proposition 1.2 asks for a Borel
+    null set), a measure-preserving flow of measurable bijections with the
+    semigroup property whose trajectories are the unique hard-sphere
+    trajectories of Definition 1.1, without simultaneous collisions and with
+    at most B(d, N) collisions (the bound used in the proof of
+    Proposition 1.2, due to Burago, Ferleger and Kononenko). The theorem
+    holds for every such input with the same ε₀, and the second compared
+    theorem shows that one exists. The evolved densities do not depend on the
+    input up to null sets
+    (`Boltzmann.Statistical.originalEvolvedSectorDensity_certificate_independent`).
     (4) "ε small enough depending on (d, t_fin, β, A, B₀)" is stated as the
-    existence of ε₀ > 0 for every T ≥ 0, β > 0, A ≥ 0 and B₀ ≥ 0 (T = 0 is
-    included), and "s ≤ |log ε|" as 1 ≤ s ≤ |log ε|. (5) Three arguments of
+    existence of ε₀ > 0 for every T ≥ 0, β > 0, A ≥ 0 and B₀ ≥ 0, and
+    "s ≤ |log ε|" as 1 ≤ s ≤ |log ε|. For T = 0 the interval is {0}, the
+    derivative condition is empty and the conclusion concerns t = 0 only. If
+    N is read to contain 0, the case s = 0 is trivial: both sides equal 1
+    because the ensemble is normalized. (5) Three arguments of
     the source are completed differently in the proof: the count of
     lines leading to the same good molecule in the proof of Proposition 12.17,
     the function condition of Remark 8.15 for the molecules met in the
@@ -208,7 +240,7 @@ alignment:
         For every d ≥ 2 and every hard-sphere flow input, with ε₀ depending
         only on (d, T, β, A, B₀); see `fidelity.divergences` for the
         conventions.
-    - source: "Theorem 1 as printed (some θ > 0 depending only on d), together with Proposition 1.2"
+    - source: "Theorem 1 as printed (some θ > 0 depending only on d), together with a strengthened form of Proposition 1.2"
       lean: "Boltzmann.Main.theoremOneClassicalWithGlobalRegularity"
       module: "Boltzmann.Main.TheoremOneClassicalHolds"
       status: "proved"

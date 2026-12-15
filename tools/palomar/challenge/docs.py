@@ -84,7 +84,9 @@ computed in `[0, ∞]` with `absoluteDifference`.""",
 'Boltzmann.Statistical.realCorrelationErrorL1': """`∫ |f_s(t, z) - f^{⊗s}(z) 1_{D_s^ε}(z)| dz` computed with real values. Not used by the statement
 (included because `FiniteCorrelationErrorBound` reuses its auxiliary proof terms).""",
 'Boltzmann.Statistical.FiniteCorrelationErrorBound': """The bound (1.18) with finiteness: `f_s(t, z) < ∞` and `f^{⊗s}(z) 1_{D_s^ε}(z) < ∞` for almost
-every `z`, and `‖f_s(t) - f^{⊗s} 1_{D_s^ε}‖_{L¹} ≤ bound`.""",
+every `z`, and `‖f_s(t) - f^{⊗s} 1_{D_s^ε}‖_{L¹} ≤ bound`. The right side is
+`ENNReal.ofReal bound`, which is `bound` when `bound ≥ 0`, as in the theorem, where
+`bound = ε^θ`.""",
 'Boltzmann.Statistical.restrictToOriginalRegular': """Restriction of an `N`-particle density to the regular domain `D_N^ε \ Z`.""",
 'Boltzmann.Statistical.extendFromOriginalRegular': """Extension by `0` of a function on the regular domain `D_N^ε \ Z` to `(ℝ^d × ℝ^d)^N`.""",
 'Boltzmann.Statistical.originalEvolvedRegularSectorDensity': """Equation (1.10) on the regular domain: the density `W ∘ (flow t)⁻¹` at time `t`.""",
@@ -116,7 +118,9 @@ in `[0, ∞]` (radius `√d`, as in (1.15)).""",
 `f(0) = f₀`, classically along characteristics: for every `s ∈ [0, T]` the gain and loss terms of
 `f(s)` are finite at every point, and for every `(x, v)` the real-valued function
 `r ↦ f(r, x + r v, v)` has, at every `s ∈ [0, T]`, derivative `Q(f(s), f(s))(x + s v, v)`
-within `[0, T]` (one-sided at the end points).""",
+within `[0, T]` (one-sided at the end points; for `T = 0` the condition is empty). The
+real-valued function is taken through `ENNReal.toReal`; that it agrees with `f` is the finiteness
+required by `FiniteIntervalClassicalBoltzmannSolution`.""",
 'Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution': """The solution class of the statement: `f` solves (1.13) on `[0, T]` with `f(0) = f₀` classically
 along characteristics, and every `f(t)`, `t ∈ [0, T]`, is measurable and finite.""",
 'Boltzmann.Statistical.theoremOneInitialRealDensity': """The real-valued density `z ↦ f₀(z)`.""",
