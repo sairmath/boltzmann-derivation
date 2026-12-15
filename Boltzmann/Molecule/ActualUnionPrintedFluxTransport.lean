@@ -75,7 +75,7 @@ private theorem radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure Z := volume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → Z) (mu.withDensity jacobian)
-  let forward : stratum → Z := stratum.restrict residual
+  let forward : stratum → Z := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum schedule hpath presentations first second bottom
   have measurableResidual : Measurable residual :=

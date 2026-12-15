@@ -115,7 +115,6 @@ theorem OriginalIntervalTransition.source_ae_eq_preimage_target
     exact e.map_source source
   · intro target
     change alexanderCollisionQuotientRealTimeFlow hε (b - a) q ∈ e.target at target
-    change q ∈ e.source
     have actual := physical.symm.eq_quotientFlow_of_mem
       (alexanderCollisionQuotientRealTimeFlow hε (b - a) q) imageCore target
     have inverse : e.symm (alexanderCollisionQuotientRealTimeFlow hε (b - a) q) = q := by

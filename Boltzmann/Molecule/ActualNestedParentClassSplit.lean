@@ -281,9 +281,23 @@ theorem lintegral_originalChain_actual_empty_secondFree (d : ℕ) (edgeClass : C
         ∂actualFreeChainMeasure data wf selection d edgeClass
         ∂(volume : Measure (SelectedBond (Segment edgeClass)
           (secondFreeBonds data wf selection childSelection edgeClass) → PhasePoint d)) := by
-  generalize secondEq : secondFreeBonds data wf selection childSelection edgeClass = second at *
-  rcases empty with rfl
-  exact lintegral_originalChain_empty_secondFree data wf selection d edgeClass hQ
+  have key : ∀ (second : Finset (Segment edgeClass).OriginalBond) (secondEmpty : second = ∅)
+      {Q : (SelectedBond (Segment edgeClass) second → PhasePoint d) ×
+        FreePhase data wf selection d edgeClass ×
+        FixedPhase data wf selection d edgeClass → ℝ≥0∞},
+      Measurable Q →
+      ∫⁻ original,
+        Q ((fun bond => False.elim (Finset.notMem_empty bond.val
+            (by simpa only [secondEmpty] using bond.property))),
+          actualBondSplit data wf selection d edgeClass original)
+        ∂affectedOriginalVectorChainMeasure hp ha selection d edgeClass =
+        ∫⁻ free, ∫⁻ middle, ∫⁻ fixed, Q (free, middle, fixed)
+          ∂actualFixedCopyFiber data wf selection d edgeClass middle
+          ∂actualFreeChainMeasure data wf selection d edgeClass
+          ∂(volume : Measure (SelectedBond (Segment edgeClass) second → PhasePoint d)) := by
+    rintro second rfl Q hQ
+    exact lintegral_originalChain_empty_secondFree data wf selection d edgeClass hQ
+  exact key _ empty hQ
 
 end
 

@@ -85,8 +85,8 @@ variable {d N ell k₁ k₂ Lambda Gamma : ℕ} {epsilon : ℝ} {tau : NNReal}
 include edgeMap in
 /-- The independently selected singleton components are literal images. -/
 theorem section5_componentSet_map :
-    ({first.components.componentEquiv
-      (definition510Equation527ComponentIndexOfEdge first.components firstEdge)} :
+    ({(first.components.componentEquiv
+      (definition510Equation527ComponentIndexOfEdge first.components firstEdge))} :
         Finset base₁.1.data.incidence.MoleculeComponent).map iso.exactComponentEquiv.toEmbedding =
       {second.components.componentEquiv
         (definition510Equation527ComponentIndexOfEdge second.components secondEdge)} := by

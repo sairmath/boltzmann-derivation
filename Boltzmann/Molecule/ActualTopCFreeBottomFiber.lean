@@ -177,8 +177,7 @@ private theorem measurable_liveIntegral
       ∫⁻ history, Q (ActualTopCSourceSuffix.restore source wf site schedule first presentations
         pair.2 history) ∂future pair) :=
     htest.lintegral_kernel_prod_right' (κ := future)
-  simpa only [future, freePrefix, backward, Kernel.comap_apply] using
-    (inner.lintegral_kernel_prod_right' (κ := backward))
+  exact inner.lintegral_kernel_prod_right' (κ := backward)
 
 /-- Concrete native missing-phase/free-bottom source consumer. Both exact
 volume changes have scalar one; backward and future contact masses are

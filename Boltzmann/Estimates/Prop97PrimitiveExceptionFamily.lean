@@ -108,7 +108,7 @@ theorem q97_actual_primitive_exception_family
         A convex D mol R gain finished code i flags.1 flags.2
     have sourceDifferent : decode n ≠ decode n' := fun h => different (injective h)
     have sourceCarrier : (mol[i.val]).atoms.image decode = {decode n, decode n'} := by
-      simp only [carrier, Finset.image_insert, Finset.image_singleton]
+      rw [carrier, Finset.image_insert, Finset.image_singleton]
     rcases primitive with forward | backward
     · refine ⟨decode n, decode n', sourceDifferent, sourceCarrier, forward, certificate, ?_⟩
       intro z inCell

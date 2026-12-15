@@ -83,7 +83,8 @@ theorem measurePreserving_definition514MarkedSplit :
   convert measurePreserving_piEquivPiSubtypeProd
     (α := fun _ : Fin marked.molecule.1.data.incidence.lineCount => Boltzmann.PhasePoint d)
     (fun _ => (volume : Measure (Boltzmann.PhasePoint d))) (Definition514IsMarkedIndex marked)
-    using 1 <;> rfl
+    using 1
+  rfl
 
 /-- The cumulant factor as a function of the marked coordinates. -/
 def definition514MarkedCumulantFactor (EH : Definition514MarkedLabelConfiguration d marked → ℝ)

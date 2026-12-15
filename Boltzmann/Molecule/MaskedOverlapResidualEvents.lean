@@ -100,7 +100,7 @@ theorem measurableEmbedding_residualCoordinates (mask : Finset Bool) (epsilon : 
     MeasurableEmbedding
       ((Prod.snd ⁻¹' definition73IncomingTimes
         (incoming.1.1 - incoming.2.1) (incoming.1.2 - incoming.2.2) :
-          Set (CompressedOutput d mask)).restrict
+          Set (CompressedOutput d mask)).domRestrict
         (residualCoordinates mask epsilon incoming)) := by
   exact ContinuousOn.measurableEmbedding
     ((measurable_incomingTimes _ _).preimage measurable_snd)

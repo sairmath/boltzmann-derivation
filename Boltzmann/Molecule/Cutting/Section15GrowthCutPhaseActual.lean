@@ -44,7 +44,8 @@ theorem section15GrowthCutPhase_output_shapes
       (M.section15GrowthCutPhase m S added).1 := by
   induction added generalizing S data with
   | nil =>
-      simp only [section15GrowthCutPhase, List.map_nil, toyCutMainActions]
+      simp only [section15GrowthCutPhase]
+      rw [List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | cons n rest ih =>
       let op := M.section15GrowthCutAction m n S

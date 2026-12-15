@@ -108,7 +108,6 @@ theorem artificial_lineOccursAt_iff (chosenTop : ChosenTopLines source chosen)
   · rw [ite_eq_left member, finishLayer_eq_top_of_chosen chosenTop member]
     exact iff_of_true trivial (AtomLayer.le_upper layer)
   · rw [ite_eq_right member]
-    exact Iff.rfl
 
 theorem artificial_lineCrossesAt_iff (chosenTop : ChosenTopLines source chosen)
     (line : source.molecule.data.incidence.Line)
@@ -129,7 +128,6 @@ theorem artificial_lineCrossesAt_iff (chosenTop : ChosenTopLines source chosen)
       notTop (Subtype.ext equal)
     omega
   · rw [ite_eq_right member]
-    exact Iff.rfl
 
 theorem artificial_linesOccurringAt (chosenTop : ChosenTopLines source chosen)
     (layer : AtomLayer source.molecule.data.layers.bounds) :

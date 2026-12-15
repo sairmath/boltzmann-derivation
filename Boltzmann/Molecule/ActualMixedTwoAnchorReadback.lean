@@ -201,11 +201,6 @@ theorem anchored_fixed_tuple_eq_actual_reader_of_free_readback
       selection d sourceState.1) wholeEdge.val
   rw [anchorRead]
   rw [generalCutPhaseReader_fixed]
-  change sourceState.1 _ =
-    generalCutFixedBlockPhase wf.linePathWellFormed wf.parentAcyclic
-      selection d sourceState.1
-        (generalCutFixedEdgeEquiv wf.linePathWellFormed wf.parentAcyclic
-          selection wholeEdge)
   rw [named]
   rfl
 

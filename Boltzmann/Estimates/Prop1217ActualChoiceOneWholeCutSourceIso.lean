@@ -210,7 +210,6 @@ private def originalWholeDataIso (data : MoleculeData) (wf : data.WellFormed) :
       funext edge
       exact (originalWhole_bottom data wf edge).symm
     rw [same]
-    rfl
 
 /-- The actual WHOLE universal cut, with its serial-component particle
 lines, inherited layers and all internal links, is the original CURRENT

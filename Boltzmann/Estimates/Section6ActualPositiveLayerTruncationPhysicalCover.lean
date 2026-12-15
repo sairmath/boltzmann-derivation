@@ -766,7 +766,7 @@ theorem ae_actualPositiveLayer_physicalBadSource_topClassCover
   convert moved using 1
   funext internal
   simp only [placement, Function.Embedding.trans_apply, Equiv.toEmbedding_apply,
-    sourceLabels, Equiv.symm_trans_apply, Equiv.symm_symm, Equiv.apply_symm_apply]
+    sourceLabels, Equiv.symm_trans_apply, Equiv.symm_symm]
   rfl
 
 end

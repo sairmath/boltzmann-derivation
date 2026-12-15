@@ -749,7 +749,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
             (reconstruction realization) permutation).2 part) := by
       apply Finset.sum_congr rfl
       intro permutation _
-      rw [termEqual permutation, Fintype.prod_option]; rfl
+      rw [termEqual permutation, Fintype.prod_option]
     rw [numerator]
     erw [reindex, Fintype.prod_option]
     have retainedAverage :
@@ -835,7 +835,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
             (reconstruction realization) permutation).2 part) := by
       apply Finset.sum_congr rfl
       intro permutation _
-      rw [termEqual permutation, Fintype.prod_option]; rfl
+      rw [termEqual permutation, Fintype.prod_option]
     rw [numerator]
     erw [reindex, Fintype.prod_option]
     have retainedAverage :

@@ -75,7 +75,9 @@ theorem Section15ClosureCutRun.output_twos {h : M.BondOrientationWellFormed}
   induction run with
   | nil =>
       intro data wf stateMap
-      simp [toyCutMainActions]
+      dsimp only
+      rw [List.map_nil, toyCutMainActions]
+      simp
   | @cons C D n rest choice tail ih =>
       intro data wf stateMap
       have active := choice.active base

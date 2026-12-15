@@ -48,13 +48,9 @@ theorem section15Selective_flag_count_eq_card {α : Type*}
     by_cases hit : flag entry = true
     · simp only [List.filter_cons, hit, ite_true, List.length_cons]
       rw [ih, Nat.add_comm]
-      congr 1
     · have miss : flag entry = false := Bool.eq_false_iff.mpr hit
       simp only [List.filter_cons, miss, Bool.false_eq_true, ite_false]
       rw [ih, Nat.zero_add]
-      apply Finset.sum_congr rfl
-      intro i _
-      split_ifs <;> rfl
 
 namespace RawIncidence
 

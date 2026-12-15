@@ -433,6 +433,7 @@ private theorem measurePreserving_wordPartnerCoordinatesB
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 /-- **The outer integral of a link-weighted word-sector bound, at one lattice
 label.** The selected-angle integral of the end-radius masked word pairing of

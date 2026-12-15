@@ -362,7 +362,7 @@ theorem ae_firstLayer_physicalBadSource_exactRootCover
   convert moved using 1
   funext internal
   simp only [placement, Function.Embedding.trans_apply, Equiv.toEmbedding_apply,
-    labels, Equiv.symm_trans_apply, Equiv.symm_symm, Equiv.apply_symm_apply]
+    labels, Equiv.symm_trans_apply, Equiv.symm_symm]
   rfl
 
 end

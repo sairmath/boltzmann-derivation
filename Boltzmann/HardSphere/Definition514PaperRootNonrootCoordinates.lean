@@ -88,6 +88,17 @@ theorem measurePreserving_definition514PaperRootNonrootComponentMeasurableEquiv
       (∀ root : Definition514SingleRoot M Hprev,
         MoleculeNonrootConfiguration d (normalizedSingle M Hprev root).data)) :=
     Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeRootConfiguration d
+      (residual M Hprev).data)) := @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (Definition514SingleRoot M Hprev → PhasePoint d)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (residual M Hprev).data)) := @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ root : Definition514SingleRoot M Hprev,
+        MoleculeNonrootConfiguration d (normalizedSingle M Hprev root).data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   exact (measurePreserving_definition514RootPhaseConfigurationMeasurableEquiv
     M Hprev d).prod
       (measurePreserving_definition514NormalizedComponentNonrootConfigurationMeasurableEquiv

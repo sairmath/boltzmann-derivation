@@ -482,7 +482,7 @@ theorem sector_original_le_link_weighted_testB
         have remainingPositive : 0 < ENNReal.ofReal (remainingSpeedB p output leaf select noTwo raw) := by
           rw [remainingEq]
           exact ENNReal.ofReal_pos.mpr (zero_lt_one.trans_le
-            (Finset.one_le_prod fun atom _ => atomOriginalSpeedB_one input.presentations raw atom))
+            (Finset.one_le_prod₀ fun atom _ => atomOriginalSpeedB_one input.presentations raw atom))
         -- the weighted amplitude with the gain and lattice coefficient
         have carrier : (∑ edge : source.molecule.data.incidence.BottomEnd,
             ‖(raw.1 edge.val).2‖ ^ 2) = Eb := by

@@ -119,7 +119,7 @@ theorem ae_root_geometricBirthProduct_lintegral_le_absoluteQ :
   have result := bound input nonnegative
   have inputs := fun initial => sourcePieceUnsignedBirthInput_comp_initialShear
     structural labels tau positive fA boundary initial
-  simpa only [input, inputs, geometricUnsignedIntegral] using result
+  simpa only [structural, input, inputs, geometricUnsignedIntegral] using result
 
 end
 end Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral

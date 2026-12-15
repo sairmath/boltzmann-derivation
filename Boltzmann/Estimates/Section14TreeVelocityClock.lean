@@ -138,7 +138,7 @@ theorem section14_exists_actual_tree_velocity_clock_prefactor
   · have atomCard : Fintype.card M.Atom = M.atomCount := by
       simpa only [RawIncidence.atomFinset, Finset.card_univ] using M.card_atomFinset
     have productOne : 1 ≤ CT := by
-      apply Finset.one_le_prod
+      apply Finset.one_le_prod₀
       intro atom _
       exact_mod_cast ActualAncestorWeightSummability.one_le_descendant_count M atom
     have ratioLeOne : CT ^ (5 / 6 : ℝ) / CT ≤ 1 := by

@@ -81,7 +81,7 @@ theorem continuous_alexanderScatteringQuotientRealTimeEquiv
     Continuous (alexanderScatteringQuotientRealTimeEquiv (N := N) dimension positive t) := by
   apply Continuous.subtype_mk
   exact ((continuousOn_alexanderCollisionQuotientRealTimeFlow positive t).mono
-    (alexanderScatteringQuotientDomain_subset_invariantCarrier dimension positive)).restrict
+    (alexanderScatteringQuotientDomain_subset_invariantCarrier dimension positive)).domRestrict
 
 /-- The unchanged physical restriction is a homeomorphism of the
 same open conull scattering carrier. -/

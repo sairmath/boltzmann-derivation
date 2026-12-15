@@ -154,6 +154,7 @@ theorem run_ofCuts_steps (M : RawIncidence) (V : Type) :
               (CutComponent.remainderOf M (M.proposition1217Remaining start steps)), restriction⟩
   | [], start, _, _, _, _, prefix_, restriction => by
       refine ⟨trivial, ?_⟩
+      rw [List.map_nil]
       simp [OperationTree.branchOfCuts, OperationTree.Branch.run, stepPieces,
         proposition1217Remaining]
   | sa :: rest, start, hsub, hne, hchain, hhead, prefix_, restriction => by

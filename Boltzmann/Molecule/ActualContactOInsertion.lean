@@ -323,9 +323,8 @@ def oldPort (port : source.incidence.Port) : (raw source edges).Port :=
   simp [raw, oldPort, portSide]
 
 private theorem collapseCarrier_upperLift (edge : source.incidence.Edge) :
-    (match upperLift source edges edge with
-      | Sum.inl old => old
-      | Sum.inr i => edges i) = edge := by
+    collapseEdge source edges (edgeNames source (upperLift source edges edge)) = edge := by
+  simp only [collapseEdge, Equiv.symm_apply_apply]
   unfold upperLift
   by_cases first : edge = edges 0
   · rw [ite_eq_left first]; exact first.symm

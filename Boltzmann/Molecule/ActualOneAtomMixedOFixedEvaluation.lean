@@ -224,7 +224,7 @@ theorem measurable_output_and_native_norm_le
     integrable_and_abs_integral_le schedule hpath presentations one bottom_shape fixed_shape
       hO epsilon fixed Q hQ B bound
   refine ⟨measurableOutput, pointwise, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   exact Filter.Eventually.of_forall fun fixed => by
     simpa only [Real.norm_eq_abs] using (pointwise fixed).2

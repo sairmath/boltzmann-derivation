@@ -48,7 +48,8 @@ private def nativeChart : Configuration d (whole split small).molecule.data.inci
 private theorem nativeChart_preserving : MeasurePreserving (nativeChart (d := d) split small roots) := by
   let iso := (rootedIso split small roots).dataIso
   convert volume_measurePreserving_piCongrLeft
-    (fun _ : Fin (original split).molecule.data.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1 <;> rfl
+    (fun _ : Fin (original split).molecule.data.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1
+  rfl
 
 private theorem nativeChart_read (initial : Definition51FullConfiguration d N) :
     nativeChart split small roots

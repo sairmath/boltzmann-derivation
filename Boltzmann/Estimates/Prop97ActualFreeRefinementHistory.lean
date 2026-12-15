@@ -380,11 +380,11 @@ theorem actual_free_refinement_history
     constructor
     · rw [nativeEqual]
       change (steps.map native)[i]? = some (native sa)
-      simp only [List.getElem?_map, atIndex, Option.map_some]
+      rw [List.getElem?_map, atIndex, Option.map_some]
     · rw [parentEqual]
       change (steps.map parent ++ tail)[i]? = some (parent sa)
       rw [List.getElem?_append_left (by simpa only [List.length_map] using bound)]
-      simp only [List.getElem?_map, atIndex, Option.map_some]
+      rw [List.getElem?_map, atIndex, Option.map_some]
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

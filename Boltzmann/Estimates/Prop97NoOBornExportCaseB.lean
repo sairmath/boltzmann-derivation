@@ -1,6 +1,7 @@
 module
 
-public import all Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
+import all Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!

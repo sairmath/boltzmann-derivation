@@ -268,7 +268,7 @@ private theorem prefix_eq_of_recovered : first = second := by
     rw [← gains, Finset.map_eq_image, Finset.image_image]
     apply Finset.image_congr
     intro edge _
-    simp only [Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
+    simp only [piece, Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
       RawIncidenceIso.lineOfEdge_map]
     exact (labels (equation588FirstPositiveLayer (prefixLayer two)) _).symm
   have pieces : ((source two retained firstIncluded first).pieces piece).1 =

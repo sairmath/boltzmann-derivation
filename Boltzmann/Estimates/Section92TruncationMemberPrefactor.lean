@@ -2,7 +2,8 @@ module
 
 public import Boltzmann.Estimates.Section92TruncationMemberFacts
 public import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
-public import all Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+public import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+import all Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 /-!
 # The four readings of the source facts in the per-leaf (9.81) engine

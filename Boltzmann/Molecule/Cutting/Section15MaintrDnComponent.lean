@@ -91,21 +91,15 @@ def section15MaintrDnComponentExecute (M : RawIncidence)
       entries := entry :: later.entries
       outputs := step.outputs ++ later.outputs
       sweepRemainders := step.sweepRemainders ++ later.sweepRemainders
-      outputsWellFormed := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.outputsWellFormed output member
-        · exact later.outputsWellFormed output member
-      sweepRemaindersWellFormed := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.sweepRemaindersWellFormed output member
-        · exact later.sweepRemaindersWellFormed output member
-      sweepRemaindersAtomless := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.sweepRemaindersAtomless output member
-        · exact later.sweepRemaindersAtomless output member }
+      outputsWellFormed := fun output member =>
+        (List.mem_append.mp member).elim (step.outputsWellFormed output)
+          (later.outputsWellFormed output)
+      sweepRemaindersWellFormed := fun output member =>
+        (List.mem_append.mp member).elim (step.sweepRemaindersWellFormed output)
+          (later.sweepRemaindersWellFormed output)
+      sweepRemaindersAtomless := fun output member =>
+        (List.mem_append.mp member).elim (step.sweepRemaindersAtomless output)
+          (later.sweepRemaindersAtomless output) }
 termination_by components.length
 
 /-- This equality concerns only saved fixed carriers and their maps;

@@ -233,9 +233,8 @@ theorem cPhases_velocity_mem (z₁ : PhasePoint d) (shift : Velocity d)
   have sym : ‖(cPhases z₁ shift theta j).2 - (cPhases z₁ shift theta i).2‖ ≤ delta := by
     rwa [norm_sub_rev]
   fin_cases i <;> fin_cases j
-  all_goals first
+  all_goals try first
     | exact absurd rfl different
-    | skip
   all_goals simp only [cPhases, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val,
       Matrix.cons_val_zero, Matrix.cons_val_one] at close sym
   · exact byU close
@@ -300,9 +299,8 @@ theorem cPhases_position_mem (z₁ : PhasePoint d) (shift : Velocity d)
       t • (P - (u - P)) + -shift := by
     module
   fin_cases i <;> fin_cases j
-  all_goals first
+  all_goals try first
     | exact absurd rfl different
-    | skip
   all_goals simp only [cPhases, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val,
       Matrix.cons_val_zero, Matrix.cons_val_one] at close sym
   · exact byFull (norm_le_of_shift (s := shift) (by rwa [e01, norm_neg] at close) shiftBound)
@@ -366,13 +364,12 @@ theorem oPhases_velocity_mem (z₁ : PhasePoint d) (shift : Velocity d)
   have sym : ‖(oPhases z₁ shift theta j).2 - (oPhases z₁ shift theta i).2‖ ≤ delta := by
     rwa [norm_sub_rev]
   fin_cases i <;> fin_cases j
-  all_goals first
+  all_goals try first
     | exact absurd rfl different
     | exact (nonserial (Or.inl ⟨rfl, rfl⟩)).elim
     | exact (nonserial (Or.inr (Or.inl ⟨rfl, rfl⟩))).elim
     | exact (nonserial (Or.inr (Or.inr (Or.inl ⟨rfl, rfl⟩)))).elim
     | exact (nonserial (Or.inr (Or.inr (Or.inr ⟨rfl, rfl⟩)))).elim
-    | skip
   all_goals simp only [oPhases, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val,
       Matrix.cons_val_zero, Matrix.cons_val_one] at close sym
   all_goals first
@@ -398,13 +395,12 @@ theorem oPhases_position_mem (z₁ : PhasePoint d) (shift : Velocity d)
   have sym : ‖(oPhases z₁ shift theta j).1 - (oPhases z₁ shift theta i).1‖ ≤ h := by
     rwa [norm_sub_rev]
   fin_cases i <;> fin_cases j
-  all_goals first
+  all_goals try first
     | exact absurd rfl different
     | exact (nonserial (Or.inl ⟨rfl, rfl⟩)).elim
     | exact (nonserial (Or.inr (Or.inl ⟨rfl, rfl⟩))).elim
     | exact (nonserial (Or.inr (Or.inr (Or.inl ⟨rfl, rfl⟩)))).elim
     | exact (nonserial (Or.inr (Or.inr (Or.inr ⟨rfl, rfl⟩)))).elim
-    | skip
   all_goals simp only [oPhases, Fin.zero_eta, Fin.mk_one, Fin.reduceFinMk, Matrix.cons_val,
       Matrix.cons_val_zero, Matrix.cons_val_one] at close sym
   all_goals first

@@ -67,7 +67,10 @@ theorem Section15OneBondGrowth.singleton_output_threes
     outputs.length = added.length ∧ ∀ output ∈ outputs,
       output.incidence.PieceIsThree Finset.univ Finset.univ := by
   induction growth generalizing data with
-  | nil => simp [toyCutMainActions]
+  | nil =>
+      dsimp only
+      rw [List.map_nil, toyCutMainActions]
+      simp
   | @cons C B rest n fresh bond attached unique transversal tail ih =>
       have inS : n ∈ Finset.univ \ C := by simp [fresh]
       have degree := M.section15GrowthCut_degree_eq_three h path acyclic allC full top bottom

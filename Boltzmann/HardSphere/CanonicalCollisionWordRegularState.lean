@@ -130,7 +130,6 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
     rw [certificate.strictPastCollisionWordEdgePhases_bottom_port regular event false,
       certificate.strictPastCollisionWordEdgePhases_bottom_port regular event true,
       firstLine, secondLine]
-    rfl
   have outgoingPair :
       (physicalCollisionWordAtomBranchPresentation regular.strictPastCollisionOrderedPairs event).outgoingPhasePair
           (certificate.strictPastCollisionWordAssociatedState regular).1 =
@@ -146,7 +145,6 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
     rw [certificate.strictPastCollisionWordEdgePhases_top_port regular event false,
       certificate.strictPastCollisionWordEdgePhases_top_port regular event true,
       firstLine, secondLine]
-    rfl
   have update := certificate.strictPastLinePhases_actualUpdate (M := physicalCollisionWordRawIncidence regular.strictPastCollisionOrderedPairs) labels regular index
   have source : (incoming pair.1.1, incoming pair.1.2) ∈
       definition73StrictIncomingContactDomain epsilon := update.1

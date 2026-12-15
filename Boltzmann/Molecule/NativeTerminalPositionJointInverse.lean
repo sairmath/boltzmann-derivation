@@ -136,7 +136,7 @@ theorem exists_positive_threshold_joint_inverse (d : ℕ) :
           (q.1, positionFamily epsilon n0 refF refG q.1 q.2)
         let domain := separatedDomain epsilon gamma delta refF refG
         Measurable psi ∧ MeasurableSet domain ∧
-          MeasurableEmbedding (domain.restrict psi) ∧
+          MeasurableEmbedding (domain.domRestrict psi) ∧
           MeasurableSet (psi '' domain) ∧
           ∃ inverse : Parameters refF refG × Position d → Velocity d,
             Measurable inverse ∧
@@ -213,7 +213,7 @@ theorem exists_positive_threshold_joint_inverse (d : ℕ) :
     dsimp only [Parameters]
     infer_instance
   letI : StandardBorelSpace domain := measurableDomain.standardBorel
-  have embedding : MeasurableEmbedding (domain.restrict psi) :=
+  have embedding : MeasurableEmbedding (domain.domRestrict psi) :=
     (measurablePsi.comp measurable_subtype_coe).measurableEmbedding
       (Set.injOn_iff_injective.mp injective)
   have imageMeasurable : MeasurableSet (psi '' domain) := by

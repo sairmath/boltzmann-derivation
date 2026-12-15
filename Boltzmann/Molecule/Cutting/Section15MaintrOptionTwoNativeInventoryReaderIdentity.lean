@@ -173,7 +173,6 @@ theorem componentAdvance_pair {state : M.Section15MaintrComponentState}
         rfl
       · change HEq _ (entry.cutDown path allC).stateMap
         rw [Section15MaintrComponentSelection.cutDown, dite_eq_left empty]
-        rfl
     · exact state_cast_pair unchanged _ reader
   · rw [Section15MaintrComponentSelection.readCut, ite_eq_right empty]
     unfold componentAdvance
@@ -185,7 +184,6 @@ theorem componentAdvance_pair {state : M.Section15MaintrComponentState}
       rw [Section15MaintrComponentSelection.cutDown, dite_eq_right empty]
     · change HEq _ (entry.cutDown path allC).stateMap
       rw [Section15MaintrComponentSelection.cutDown, dite_eq_right empty]
-      rfl
 
 /-- With no remaining components, the exact saved reader pair is unchanged. -/
 theorem components_nil_pair {state : M.Section15MaintrComponentState}

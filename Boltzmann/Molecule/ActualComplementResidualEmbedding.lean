@@ -113,7 +113,7 @@ with no asserted global-volume law or extra inverse hypothesis. -/
 theorem measurableEmbedding_reducedResidual (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
     MeasurableEmbedding
-      ((strictStratum schedule hpath presentations selection bottom).restrict
+      ((strictStratum schedule hpath presentations selection bottom).domRestrict
         (reducedResidual schedule hpath presentations selection epsilon bottom)) := by
   letI : StandardBorelSpace (strictStratum schedule hpath presentations selection bottom) :=
     (measurableSet_strictStratum schedule hpath presentations selection bottom).standardBorel
@@ -152,9 +152,12 @@ theorem measurableEmbedding_reducedResidual_joint (epsilon : ℝ) :
     MeasurableEmbedding
       (({input : Definition73BottomEndPhaseConfiguration d M ×
           ComplementResidual hpath presentations selection d |
-        input.2 ∈ strictStratum schedule hpath presentations selection input.1}).restrict
+        input.2 ∈ strictStratum schedule hpath presentations selection input.1}).domRestrict
         (fun input => (input.1,
           reducedResidual schedule hpath presentations selection epsilon input.1 input.2))) := by
+  letI : StandardBorelSpace (PhasePoint d) := inferInstance
+  letI : StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) :=
+    StandardBorelSpace.pi_countable
   letI : StandardBorelSpace {input : Definition73BottomEndPhaseConfiguration d M ×
       ComplementResidual hpath presentations selection d |
         input.2 ∈ strictStratum schedule hpath presentations selection input.1} :=
@@ -172,11 +175,11 @@ theorem measurableEmbedding_reducedResidual_joint (epsilon : ℝ) :
 private theorem measurableSet_image_of_restrict_embedding
     {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]
     (domain : Set X) (forward : X → Y)
-    (embedded : MeasurableEmbedding (domain.restrict forward))
+    (embedded : MeasurableEmbedding (domain.domRestrict forward))
     (event : Set X) (measurable : MeasurableSet event) (subset : event ⊆ domain) :
     MeasurableSet (forward '' event) := by
   have imageEq : forward '' event =
-      (domain.restrict forward) '' {point : domain | point.val ∈ event} := by
+      (domain.domRestrict forward) '' {point : domain | point.val ∈ event} := by
     ext output
     constructor
     · rintro ⟨input, member, rfl⟩
@@ -203,7 +206,7 @@ theorem measurableSet_reducedResidual_joint_image (epsilon : ℝ)
     input.2 ∈ strictStratum schedule hpath presentations selection input.1}
   let forward : X → X := fun input => (input.1,
     reducedResidual schedule hpath presentations selection epsilon input.1 input.2)
-  have embedded : MeasurableEmbedding (domain.restrict forward) :=
+  have embedded : MeasurableEmbedding (domain.domRestrict forward) :=
     measurableEmbedding_reducedResidual_joint schedule hpath presentations selection epsilon
   have subset : event ⊆ domain := strict
   exact measurableSet_image_of_restrict_embedding domain forward embedded event measurable subset

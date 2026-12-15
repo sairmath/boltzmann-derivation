@@ -147,7 +147,6 @@ theorem ae_definition510PhysicalCreatedPaper_originalUnsigned_fibers_and_summabl
     funext initial
     by_cases active : initial ∈ support
     · simp only [Set.indicator_apply, Set.mem_inter_iff, active, true_and]
-      rfl
     · have zero : indicator (chart.symm initial) = 0 := not_not.mp active
       simp only [Set.indicator_apply, Set.mem_inter_iff, active, false_and,
         weighted, zero, zero_mul, ite_self]

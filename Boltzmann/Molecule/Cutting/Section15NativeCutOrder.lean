@@ -131,7 +131,6 @@ theorem section15NativeMainTree_leaves (M : RawIncidence) (allC : M.IsCMolecule)
         erw [section15NativeMainTree_leaves]
         rw [toyCutMainActionsReaders, ite_eq_right empty]
         simp only [MoleculeData.toyCutMacroExecutionReaders, List.append_assoc]
-        rfl
 termination_by ops.length
 
 end RawIncidence

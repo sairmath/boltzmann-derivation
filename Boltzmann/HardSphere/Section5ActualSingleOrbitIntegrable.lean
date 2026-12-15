@@ -47,7 +47,7 @@ private def nativeChart {first second : MoleculeData}
 private theorem nativeChart_preserving {first second : MoleculeData}
     (iso : MoleculeDataIso first second) (d : ℕ) : MeasurePreserving (nativeChart iso d) := by
   convert volume_measurePreserving_piCongrLeft
-    (fun _ : Fin first.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1 <;> try rfl
+    (fun _ : Fin first.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1
   funext z index
   change z (iso.lineFinEquiv index) =
     (Equiv.piCongrLeft (fun _ : Fin first.incidence.lineCount => PhasePoint d)

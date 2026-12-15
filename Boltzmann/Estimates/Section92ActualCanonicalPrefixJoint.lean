@@ -59,7 +59,7 @@ theorem native_unpaid_speed_one {data : MoleculeData} {wf : data.WellFormed}
     (spine : CoSpine tree) (dimension : ℕ)
     (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence) :
     1 ≤ nativeUnpaidSpeed spine dimension state :=
-  Finset.one_le_prod (fun _ _ => le_add_of_nonneg_right (norm_nonneg _))
+  Finset.one_le_prod₀ (fun _ _ => le_add_of_nonneg_right (norm_nonneg _))
 
 theorem native_unpaid_speed_after_kept_le
     (data : MoleculeData) (wf : data.WellFormed)

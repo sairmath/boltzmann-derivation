@@ -299,6 +299,7 @@ private theorem term_integrable {Q : Finset ℕ} (H : Equation570Subset Q)
     change (Equiv.piCongrLeft (fun _ : {label : ℕ // label ∈ mapped.1} => PhasePoint d)
       (markedNames names H)).symm previous label = _
     simp only [Equiv.piCongrLeft_symm_apply]
+    rfl
   have canonical := integrable_actualTensorTerm
     ⟨mapped.1, Finset.mem_powerset.mp mapped.2⟩ (factor f0)
     (coefficient hd positive f0 finite mapped.1) (factor_integrable f0) mappedL1

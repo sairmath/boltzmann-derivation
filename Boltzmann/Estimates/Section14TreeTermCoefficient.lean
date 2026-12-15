@@ -36,8 +36,11 @@ theorem section14TreeTermCoefficient_eq_branchSum {d : ℕ} (n : ℕ) (tau : Pos
         section14TreeBranchSignedInput (section14TreeTermBranchEquiv n term).val tau time input rootPhase := by
   cases n with
   | zero =>
-      letI : Unique (Section14TreeTermClass 0) := inferInstanceAs (Unique Unit)
-      rw [Fintype.sum_unique]
+      letI : Fintype (Section14TreeTermClass 0) :=
+        @Fintype.ofFinite _ (section14TreeTermClass_finite 0)
+      haveI : Subsingleton (Section14TreeTermClass 0) := inferInstanceAs (Subsingleton Unit)
+      rw [Fintype.sum_eq_single (show Section14TreeTermClass 0 from ())
+        (fun x hx => (hx (Subsingleton.elim _ _)).elim)]
       rfl
   | succ n => rfl
 

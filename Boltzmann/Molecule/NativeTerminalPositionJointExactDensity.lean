@@ -175,7 +175,7 @@ theorem exists_positive_threshold_joint_weighted_terminalPositionMap_density (d 
     intro q hq
     exact ⟨hq.1, hq.2.1.trans deltaJointBound, hq.2.2⟩
   have imageEq : B =
-      (largeA.restrict psi) '' {q : largeA | (q : Parameters refF refG × Velocity d) ∈ A} := by
+      (largeA.domRestrict psi) '' {q : largeA | (q : Parameters refF refG × Velocity d) ∈ A} := by
     ext q
     constructor
     · rintro ⟨z, hz, rfl⟩

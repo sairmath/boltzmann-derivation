@@ -172,7 +172,7 @@ private theorem previousRead_quasiMeasurePreserving :
       ((volume : Measure Selected).prod (volume : Measure Rest)) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Fin (M retained).data.incidence.lineCount => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) selected using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) selected using 1
   let chart : Selected ≃ᵐ LabelConfiguration d previous :=
     MeasurableEquiv.piCongrLeft (fun _ : {label : ℕ // label ∈ previous} => PhasePoint d) names.symm
   have chartMP : MeasurePreserving chart := volume_measurePreserving_piCongrLeft _ names.symm

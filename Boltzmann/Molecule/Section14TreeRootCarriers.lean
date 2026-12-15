@@ -79,8 +79,8 @@ theorem root_port_partition :
 zero-order case. No synthetic edge is added to the original carrier. -/
 def rootBranchEdges (slot : Fin 2) : Finset M.data.incidence.Edge :=
   match M.section14OriginalChildAtSlot (R) tree.rootPresentation slot with
-  | none => {M.data.incidence.portEdge
-      (if slot = 0 then tree.rootPresentation.bottomFirst else tree.rootPresentation.bottomSecond)}
+  | none => {(M.data.incidence.portEdge
+      (if slot = 0 then tree.rootPresentation.bottomFirst else tree.rootPresentation.bottomSecond))}
   | some child => Finset.univ.filter (EdgeMeetsAtomSubmolecule M.data (M.data.incidence.descendantsOf child))
 
 private theorem branch_edge_owner (slot : Fin 2) {edge : M.data.incidence.Edge}

@@ -67,7 +67,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisi
       exact intervalCollisionGain_of_mem p.1.1 p.2 p.1.2
     rw [identification]
     exact h
-  · have hz : domainᶜ.restrict (fun p ↦ intervalCollisionGain T f p.1 p.2) =
+  · have hz : domainᶜ.domRestrict (fun p ↦ intervalCollisionGain T f p.1 p.2) =
         fun _ ↦ 0 := by
       funext p
       change (if p.1.1 ∈ paperSolutionTimeInterval T then _ else _) = 0

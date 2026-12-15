@@ -194,7 +194,7 @@ theorem section14_originalTree_inputProduct_cutoff_bol_bound
     calc
       _ ≤ A cell * gaussian state := (inputBound state).trans (input_product_cell initial h root state cell inside)
       _ = localized cell state := by rw [show localized cell state = _ from ite_eq_left member, ENNReal.ofReal_toReal (finiteA cell)]
-      _ ≤ _ := ENNReal.le_tsum cell
+      _ ≤ _ := ENNReal.le_tsum (f := fun c => localized c state) cell
   let density : (State → ℝ≥0∞) → PhasePoint d → ℝ≥0∞ :=
     M.section14OriginalTreeRetainedDensity uniqueRoot connected hasAtom schedule presentations epsilon query
   have densityBound (phase : PhasePoint d) : density Q phase ≤ ∑' cell, density (localized cell) phase := by

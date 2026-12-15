@@ -77,7 +77,6 @@ private theorem tagged_chain
           exact congrFun sameMap (created.creation.edgeMap edge)
         · simp only [List.map_append, List.map_cons, List.map_nil, pairRead,
             LabeledOCreationChain.originalEdgePairs, samePair]
-          rfl
       · let exchanged := swappedCreation created
         refine ⟨ordered ++ [overlap], oriented.snoc exchanged,
           ⟨tagged.snoc overlap exchanged ?_ ?_⟩, ?_, ?_⟩
@@ -89,7 +88,6 @@ private theorem tagged_chain
           exact congrFun sameMap (created.creation.edgeMap edge)
         · simp only [List.map_append, List.map_cons, List.map_nil, pairRead,
             LabeledOCreationChain.originalEdgePairs, samePair]
-          rfl
 
 /-- Actual reverse surgeries with exact original edge-pair coverage and
 no repeated pair give an ORIGINAL Definition-5.10 creation trace. The only

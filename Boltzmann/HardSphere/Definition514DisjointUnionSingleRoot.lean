@@ -175,7 +175,6 @@ theorem definition514LabeledDisjointUnion_singleRoot_inl_iff
       (RawIncidence.inlLine left.data.incidence right.data.incidence line) ↔ _
     unfold LayerData.IsRootLine
     rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-    rfl
   · intro line
     constructor
     · intro equal

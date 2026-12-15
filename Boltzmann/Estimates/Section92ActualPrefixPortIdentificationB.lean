@@ -644,8 +644,8 @@ theorem block_three_free_port_intactB (output : PerLeafCore constants input)
       ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P) =
         a := by
     rw [(actualBuildPrefixFreeRemainderB output leaf select noTwo n).portAtom P, portEq, eAt]
-  have atomsEq : B.atoms = {(actualBuildPrefixFreeRemainderB output leaf select noTwo n).atom
-      ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P)} := by
+  have atomsEq : B.atoms = {((actualBuildPrefixFreeRemainderB output leaf select noTwo n).atom
+      ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P))} := by
     rw [blockAtoms, atomsX, siteAt]
   have notDead : ¬ X.dead ((output.word.target leaf.1).incidence.portEdge
       ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).port P)) := by

@@ -144,7 +144,6 @@ private theorem exists_singleReduction {d : ℕ} {data : MoleculeData}
         (((auxiliary.layers.bounds.ellLo : ℝ) - 1) * (query.1 : ℝ))).symm state).2 =
       wf.linePathWellFormed.definition73AssembledTrajectory labels state.1 state.2 := by
     rw [zero, zeroClock]
-    rfl
   refine ⟨r.trajectoryCast same, ?_, ?_⟩
   · intro atom
     rw [AssociatedTopologicalReduction.trajectoryCast_events_eventTime]

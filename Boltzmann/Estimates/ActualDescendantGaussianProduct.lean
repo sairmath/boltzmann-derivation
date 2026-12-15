@@ -88,7 +88,7 @@ theorem one_le_scaled_descendant_gaussian_prefactor
     apply (le_div_iff₀ (Real.sqrt_pos.mpr gammaPositive)).mpr
     simpa only [one_mul] using (Real.sqrt_le_one.mpr gammaLeOne).trans constantOne
   have productOne : 1 ≤ ∏ atom : M.Atom, ((M.descendantsOf atom).card : ℝ) := by
-    apply Finset.one_le_prod
+    apply Finset.one_le_prod₀
     intro atom _
     exact_mod_cast ActualAncestorWeightSummability.one_le_descendant_count M atom
   have descendantOne := Real.one_le_rpow productOne (by norm_num : (0 : ℝ) ≤ 5 / 6)

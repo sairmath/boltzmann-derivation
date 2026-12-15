@@ -152,6 +152,10 @@ private theorem lintegral_parameterMeasure {d : ℕ} (refF refG : CollisionNorma
         ∂((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere)
         ∂(volume : Measure (Velocity d)) ∂(volume : Measure ℝ) ∂(volume : Measure ℝ)
         ∂(volume : Measure (PhasePoint d)) := by
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refG : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
   unfold parameterMeasure
   rw [lintegral_prod _ hL.aemeasurable]
   apply lintegral_congr; intro anchor

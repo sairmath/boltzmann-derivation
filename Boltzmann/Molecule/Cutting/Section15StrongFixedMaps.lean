@@ -43,7 +43,6 @@ def ToyCutIncidenceMap.section15FixFreeEnds (map : M.ToyCutIncidenceMap N)
       if edge ∈ ends ∧ M.edgeForm edge = .nonemptyEnd .free then
         .nonemptyEnd .fixed else M.edgeForm edge
     simp only [Finset.mem_map, map.edges.injective.eq_iff, exists_eq_right, map.edgeForm]
-    rfl
 
 def section15RefinementFixedEdges (M : RawIncidence) (S A : Finset M.Atom) :
     Finset (M.toyFreePiece A).Edge :=

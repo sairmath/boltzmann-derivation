@@ -471,7 +471,9 @@ private theorem originalCluster_event_of_no_extra {N ell d : ℕ}
     intro atom
     apply ((pres atom).definition73RegularContactStateSet_clockOrigin_iff epsilon
       (originalOrigin (ell := ell) tau) shifted).mp
-    simpa only [shifted, originalClusterShifted, MeasurableEquiv.apply_symm_apply] using localRegular atom
+    simp only [shifted, originalClusterShifted]
+    rw [MeasurableEquiv.apply_symm_apply]
+    exact localRegular atom
   have shiftedOrder : ∀ parent child, C.data.incidence.Parent parent child →
       shifted.2 child < shifted.2 parent := by
     intro parent child related

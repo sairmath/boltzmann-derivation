@@ -79,7 +79,6 @@ theorem section15TransUp_proposition156_of_noTwo (data : MoleculeData)
     unfold section15TransUpExecutionFromPrefix
     dsimp only
     erw [RawIncidence.Section15MacroSweepResult.finish_cast_outputs]
-    rfl
   obtain ⟨central, four, pairs⟩ := data.section15TransUp_initial_actual_summary wf allC
     orientation full noTwo w nonempty connected run exhausted
   have reverseRun : M.toyReverse.Section15TransDnPrefixRun (M.toyReverse_bondOrientation orientation)

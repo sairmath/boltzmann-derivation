@@ -228,7 +228,7 @@ theorem regularJointMeasure_eq_backwardRegularStateKernel_comp
   have same := congrArg Measure.snd
     (regularJointMeasure_top_joint_eq_backwardRegularStateKernel
       schedule hpath presentations hd he)
-  rw [Measure.snd_map_prodMk topMeasurable] at same
+  rw [Measure.snd_map_prodMk topMeasurable measurable_id'] at same
   change Measure.map id
     (schedule.definition73ScheduledRegularJointMeasure presentations epsilon) = _ at same
   rw [Measure.map_id, Measure.snd_compProd] at same

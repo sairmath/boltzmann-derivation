@@ -330,8 +330,7 @@ theorem equation588CandidateParentLex_wellFounded :
   · change WellFounded ((· > ·) :
       PositiveCumulantLayerIndex ell.1 →
         PositiveCumulantLayerIndex ell.1 → Prop)
-    exact @IsWellFounded.wf
-      (PositiveCumulantLayerIndex ell.1) (· > ·) inferInstance
+    exact Finite.to_wellFoundedGT (α := PositiveCumulantLayerIndex ell.1)
   · intro piece
     exact (sequence.pieces piece).1.wellFormed.parentAcyclic.wellFounded_parent
 

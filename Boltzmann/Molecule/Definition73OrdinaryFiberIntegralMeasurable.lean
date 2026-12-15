@@ -95,7 +95,7 @@ theorem stronglyMeasurable_integral_definition73LiteralResidual_scaledPrintedFlu
       (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
         profile (scale • residual)) =ᵐ[originalVolume]
       (fun residual => representative (scale • residual)) :=
-    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq hprofile.ae_eq_mk
+    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq_comp hprofile.ae_eq_mk
   let fiber := fun (currentProfile : (M.Atom → Definition73LocalPhaseTimeOutput d) → ℝ)
       (bottom : Definition73BottomEndPhaseConfiguration d M) =>
     ∫ outputs,

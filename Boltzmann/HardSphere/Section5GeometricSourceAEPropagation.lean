@@ -73,7 +73,7 @@ private theorem restriction_quasiMeasurePreserving {ι κ : Type*} [Fintype ι] 
     volume_measurePreserving_piCongrLeft (fun _ : ι => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : ι => PhasePoint d)
     index.symm ((split phases).1) (index particle)

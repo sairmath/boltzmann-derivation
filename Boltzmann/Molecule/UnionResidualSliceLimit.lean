@@ -354,14 +354,14 @@ theorem integrable_and_tendsto_joint_unionResidual
     have scaledAgreement :
         (fun complement : C => profile (scale • complement)) =ᵐ[volume]
           (fun complement => representative (scale • complement)) :=
-      (Measure.quasiMeasurePreserving_smul (volume : Measure C) positive.ne').ae_eq
+      (Measure.quasiMeasurePreserving_smul (volume : Measure C) positive.ne').ae_eq_comp
         profileIntegrable.aestronglyMeasurable.ae_eq_mk
     have liftedAgreement :
         (fun input : B × C => profile (scale • input.2))
           =ᵐ[(volume : Measure B).prod (volume : Measure C)]
         (fun input => representative (scale • input.2)) :=
       (Measure.quasiMeasurePreserving_snd
-        (μ := (volume : Measure B)) (ν := (volume : Measure C))).ae_eq scaledAgreement
+        (μ := (volume : Measure B)) (ν := (volume : Measure C))).ae_eq_comp scaledAgreement
     let representativeIntegrand := fun input : B × C =>
       (scale ^ Module.finrank ℝ C * representative (scale • input.2)) *
         sliceTest input.1 input.2

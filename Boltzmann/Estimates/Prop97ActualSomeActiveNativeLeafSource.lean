@@ -218,7 +218,9 @@ theorem q97_actual_some_kept_active_native_leaf_source
       exact atX
     rw [List.getElem?_map] at before
     cases atStep : history[i]? with
-    | none => simp [atStep] at before
+    | none =>
+      rw [atStep] at before
+      simp at before
     | some sa =>
       rw [atStep] at before
       have hX : parentPiece sa = X := Option.some.inj before

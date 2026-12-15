@@ -111,7 +111,8 @@ private theorem actualRetainedSourcePaperTerm_integrable
     (paperConfigurationMeasurableEquiv d q)
   change Integrable (fun current : Configuration d q =>
     retainedComplementTensor H factor current * paper (retainedRootConfiguration H current))
-  convert preserving.integrable_comp_of_integrable tensorL1 using 1 <;> rfl
+  convert preserving.integrable_comp_of_integrable tensorL1 using 1
+  rfl
 
 private theorem actualRetainedSourcePaperTerm_aemeasurable
     (H : RetainedSets q) (source : FullSource parameters i H.1) :

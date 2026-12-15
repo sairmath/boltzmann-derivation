@@ -104,8 +104,8 @@ theorem id_prod_map_apply_comm {X Y Z : Type*} [MeasurableSpace X] [MeasurableSp
     congr 1
     funext y
     exact hfg x y
-  · rw [Kernel.prod_of_not_isSFiniteKernel_right _ sFinite, Kernel.map_zero, Kernel.zero_apply,
-      Kernel.zero_apply, Measure.map_zero]
+  · rw [Kernel.prod_of_not_isSFiniteKernel_right _ sFinite, Kernel.map_zero, zero_apply,
+      zero_apply, Measure.map_zero]
 
 /-- The integral form of a kernel commutation. -/
 theorem lintegral_apply_of_comm {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]

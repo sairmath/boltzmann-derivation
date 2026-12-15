@@ -277,7 +277,8 @@ theorem named_count_product_eq_original
     intro atom
     have counts := named_relative_card data wellFormed forest selected connected side (e.symm atom)
     dsimp only at counts
-    simpa only [e, Equiv.apply_symm_apply] using congrArg (fun count : ℕ => (count : ℝ)) counts
+    cases side <;>
+      simpa only [e, Equiv.apply_symm_apply] using congrArg (fun count : ℕ => (count : ℝ)) counts
   · exact Finset.prod_coe_sort selected (fun atom =>
       (((match side with
         | .bottom => data.incidence.descendantsIn selected

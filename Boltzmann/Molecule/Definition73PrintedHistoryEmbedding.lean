@@ -58,7 +58,7 @@ theorem measurableEmbedding_definition73PrintedHistoryResidual
     (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
     MeasurableEmbedding
-      ((definition73PrintedHistoryStrictStratum (d := d) hpath presentations).restrict
+      ((definition73PrintedHistoryStrictStratum (d := d) hpath presentations).domRestrict
         (definition73PrintedHistoryResidual hpath presentations epsilon)) := by
   letI : StandardBorelSpace
       (definition73PrintedHistoryStrictStratum (d := d) hpath presentations) :=

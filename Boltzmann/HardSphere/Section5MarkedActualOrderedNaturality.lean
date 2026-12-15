@@ -66,7 +66,7 @@ private theorem carrier_allowed_map (source target : LabeledMolecule) (s t : ℕ
   let ordered := carrierOrdered source target s t carrier
   have ambient : ordered.mapEdges Finset.univ = Finset.univ := by
     change Finset.univ.map carrier.edgeOrderIso.toEquiv.toEmbedding = Finset.univ
-    simp
+    exact Finset.map_univ_equiv _
   apply Finset.ext
   intro overlap
   obtain ⟨original, rfl⟩ := carrier.edgeOrderIso.toEquiv.surjective overlap

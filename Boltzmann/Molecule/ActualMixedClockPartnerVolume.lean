@@ -107,6 +107,7 @@ private theorem measurePreserving_partners (selection : Selection tree) (d : ℕ
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 /-- Exact product-volume transport to the SAME original projected-clock
 carrier and the SAME canonical Euclidean outputName used by the Y factory.

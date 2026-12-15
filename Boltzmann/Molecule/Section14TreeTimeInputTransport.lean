@@ -38,7 +38,11 @@ theorem MoleculeData.measurable_section14TreeTimeInput {d : ℕ} (data : Molecul
     simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   unfold MoleculeData.section14TreeTimeInput
-  apply Measurable.ite (((measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage measurable_snd).inter cutoff)
+  refine Measurable.ite (p := fun state : Definition73AllEdgeRealAssociatedVariables d data.incidence =>
+      state.2 ∈ definition73RealAssociatedTimeDomain data.layers tau ∧ ∀ atom, state.2 atom < time)
+    ?_ ?_ ?_
+  · exact ((measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage
+      measurable_snd).inter cutoff
   · apply Finset.measurable_prod
     intro edge _
     exact measurable.comp ((measurable_pi_apply edge.val).comp measurable_fst)

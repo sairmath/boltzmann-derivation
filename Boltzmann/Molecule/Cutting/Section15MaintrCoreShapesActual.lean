@@ -48,7 +48,7 @@ theorem Section15MaintrCoreRun.actual_action_shapes
   induction run with
   | nil =>
       intro data wf stateMap
-      simp only [List.map_nil, toyCutMainActions, section15MaintrCoreRefinements, List.flatMap_nil]
+      rw [List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | @cons S T V op steps step tail ih =>
       intro data wf stateMap
@@ -62,8 +62,8 @@ theorem Section15MaintrCoreRun.actual_action_shapes
       have later := ih (data.toyCutMacroExecution wf selection inside).2
         (data.toyCutMacroExecution_wellFormed wf selection inside).2
         (M.toyCutStateTransition S stateMap allC wf op.atoms)
-      simp only [List.map_cons, section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dite_eq_right nonempty]
+      simp only [section15MaintrCoreRefinements, List.flatMap_cons]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append localShapes later
 
 /-- The exact selected core replay inherits original NoTwo on every

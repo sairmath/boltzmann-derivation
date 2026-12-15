@@ -170,7 +170,8 @@ theorem definition73FluxVectorKernel_branchSwap {d : ℕ} (kind : AtomKind)
         (MeasurableEquiv.prodComm :
           (PhasePoint d × PhasePoint d) ≃ᵐ (PhasePoint d × PhasePoint d))
   rw [definition73IncomingFlux_branchSwap,
-    definition73VectorDiracKernel_branchSwap, Measure.map_smul]
+    definition73VectorDiracKernel_branchSwap,
+    Measure.map_smul _ MeasurableEquiv.prodComm.measurable.aemeasurable]
 
 /-! ## Radial-time invariance -/
 

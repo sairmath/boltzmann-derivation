@@ -61,12 +61,12 @@ private theorem weighted_scaled_branch
   classical
   have derivativeWithin : ∀ v ∈ s, HasFDerivWithinAt f (fderiv ℝ f v) s v :=
     fun v hv => (derivative v hv).hasFDerivWithinAt
-  have residualEmbedding : MeasurableEmbedding (s.restrict f) :=
+  have residualEmbedding : MeasurableEmbedding (s.domRestrict f) :=
     measurableEmbedding_of_fderivWithin hs derivativeWithin injective
   have scalarEmbedding : MeasurableEmbedding (fun z : Velocity d => clock • z) :=
     measurableEmbedding_const_smul₀ gap
-  have positionEmbedding : MeasurableEmbedding (s.restrict phi) := by
-    have same : s.restrict phi = (fun z : Velocity d => clock • z) ∘ s.restrict f := by
+  have positionEmbedding : MeasurableEmbedding (s.domRestrict phi) := by
+    have same : s.domRestrict phi = (fun z : Velocity d => clock • z) ∘ s.domRestrict f := by
       funext v
       exact positionReadback v
     rw [same]

@@ -52,7 +52,7 @@ private theorem measurable_jointIntervalOperator_of_measurable
     convert hm using 1
     funext p
     exact intervalCollisionOperator_of_mem T F finite p.1.1 p.2 p.1.2
-  · have hz : domainᶜ.restrict (fun p ↦ intervalCollisionOperator T F finite p.1 p.2) =
+  · have hz : domainᶜ.domRestrict (fun p ↦ intervalCollisionOperator T F finite p.1 p.2) =
         fun _ ↦ 0 := by
       funext p
       exact intervalCollisionOperator_of_not_mem T F finite p.1.1 p.2 p.1.2

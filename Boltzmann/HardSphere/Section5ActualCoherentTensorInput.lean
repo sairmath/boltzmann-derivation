@@ -137,7 +137,7 @@ private theorem actualTensorTerm_integrable {d N : ℕ}
         (volume : Measure ({label : Definition46ParticleLabel N // ¬ selected label} → PhasePoint d))) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Definition46ParticleLabel N => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) selected using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) selected using 1
   have joint := (splitMP.integrable_comp_emb split.measurableEmbedding).mpr (priorL1.mul_prod tensorL1)
   refine joint.congr (Filter.Eventually.of_forall fun initial => ?_)
   change prior (split initial).1 * tensor (split initial).2 = _

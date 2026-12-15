@@ -135,6 +135,16 @@ theorem ae_markedActualEquation560_epsilonIntegral_factorization
         MoleculeNonrootConfiguration d
           (definition514CanonicalSingleEmptyMarkedComponent
             (marked split small Hprev previous) single).molecule.1.data)) := Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (definition514CanonicalRetainedMarkedExactFAtRoot
+        (marked split small Hprev previous)).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ single : Definition514SingleRoot (retained split small) Hprev,
+        MoleculeNonrootConfiguration d
+          (definition514CanonicalSingleEmptyMarkedComponent
+            (marked split small Hprev previous) single).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   let labels := MoleculeDataIso.canonicalNormalizedLineLabeling (retained split small).1.data
   let splitChart := moleculeConfigurationSplitMeasurableEquiv d (retained split small).1.data labels
   have nativeL1 := integrable_markedActualNativeRetainedOperator split small roots hd positive tau f0 finite

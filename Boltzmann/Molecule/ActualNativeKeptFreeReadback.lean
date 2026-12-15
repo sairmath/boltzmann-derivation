@@ -115,7 +115,7 @@ private theorem ae_recovered_freeReader (full : data.IsFull)
         freeReader_recover_of_full data wf selection d full, not_true_eq_false]
     rw [empty, measure_empty]
   · simp only [Kernel.prod_of_not_isSFiniteKernel_right _ finite,
-      Kernel.map_zero, Kernel.zero_apply, ae_zero, Filter.eventually_bot]
+      Kernel.map_zero, zero_apply, ae_zero, Filter.eventually_bot]
 
 end Coordinates
 

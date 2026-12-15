@@ -107,7 +107,6 @@ theorem incidence_port_segmentIntact_iff_of_not_root {S : Finset M.Atom} (port :
   change ((incidence root).segmentAtoms ((incidence root).portEdge port) ⊆ S) ↔
     (M.segmentAtoms (M.portEdge port) ⊆ S)
   rw [incidence_port_segmentAtoms_eq_of_not_root root port outside]
-  rfl
 
 end
 end Boltzmann.Molecule.Section14RootSegment

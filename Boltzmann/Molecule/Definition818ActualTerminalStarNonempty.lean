@@ -53,7 +53,6 @@ theorem terminalStarSigmaEquiv_emptyEnd_iff
           .emptyEnd ↔
         data.incidence.edgeForm (edgeSigmaEquiv data wellFormed ⟨terminal, edge.val⟩) = .emptyEnd
       rw [edgeSigmaEquiv_form]
-      rfl
   | @cut data wellFormed selection free fixed ihFree ihFixed =>
       intro terminal edge
       cases terminal with

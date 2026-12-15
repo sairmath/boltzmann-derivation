@@ -207,7 +207,7 @@ theorem markedActualAllowedPrime_physical_map :
   let ordered := physicalOrderedIso baseIso s
   have ambient : ordered.mapEdges Finset.univ = Finset.univ := by
     change Finset.univ.map ordered.edgeOrderIso.toEquiv.toEmbedding = Finset.univ
-    simp
+    exact Finset.map_univ_equiv _
   have forest : ordered.mapEdges
       (markedActualSelectionForest (canonicalSourceSplit first) firstSmall firstH firstPart).1 =
       (markedActualSelectionForest (canonicalSourceSplit second) secondSmall secondH secondPart).1 :=

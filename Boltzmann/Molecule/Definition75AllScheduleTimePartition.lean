@@ -570,9 +570,6 @@ theorem definition73RealAssociatedTimeDomain_ae_eq_iUnion_layered
   have hInjective := definition75RealAtomTimes_injective_ae M
   filter_upwards [hInjective] with times hinjective
   apply propext
-  change times ∈ definition73RealAssociatedTimeDomain layers tau ↔
-    times ∈ ⋃ schedule : M.Definition73AtomLinearization,
-      definition75LayeredChronologicalTimeDomain layers tau schedule 0
   have hExact := Set.ext_iff.mp
     (definition73RealAssociatedTimeDomain_inter_noTie_eq_iUnion_layered
       layers tau lowestLayerPositive) times

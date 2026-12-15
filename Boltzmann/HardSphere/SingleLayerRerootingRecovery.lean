@@ -113,7 +113,6 @@ def definition57RerootMoleculeDataIsoOfSingleLayer
       FinishLayer.exactCode (M.data.layers.finishLayer line)
     rw [definition57RerootLayerData_finishLayer_eq_of_singleLayer
       M hsingle rootLabels hrootLabels line]
-    rfl
   linkEnds_map link := by
     exact (MoleculeDataIso.refl M.data).linkEnds_map link
 

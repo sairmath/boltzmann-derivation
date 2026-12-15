@@ -51,7 +51,6 @@ theorem section15MaintrDnOptionTwo_outputs :
   unfold section15MaintrDnOptionTwoExecution
   dsimp only
   erw [Section15MacroSweepResult.finish_cast_outputs]
-  rfl
 
 /-- Structural part of the source estimate (15.8), measured on the full
 actual output list. The supplied marks have not been identified with Y1. -/

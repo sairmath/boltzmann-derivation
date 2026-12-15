@@ -192,7 +192,7 @@ private theorem remainingSpeed_oneB (output : PerLeafCore constants input)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
     1 ≤ remainingSpeedB p output leaf select noTwo raw :=
-  Finset.one_le_prod fun atom _ => originalSpeed_one input.presentations raw atom
+  Finset.one_le_prod₀ fun atom _ => originalSpeed_one input.presentations raw atom
 
 private theorem remainingSpeed_positiveB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)

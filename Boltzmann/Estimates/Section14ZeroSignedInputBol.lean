@@ -154,7 +154,8 @@ theorem section14_zero_signed_inputProduct_bol_bound
     have weighted : maxwellianWeight (section14IntermediateBeta L beta previous) phase * density phase ≤
         bolNorm (section14IntermediateBeta L beta previous) density :=
       (le_iSup (fun point : {z : PhasePoint d // ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} =>
-        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans (ENNReal.le_tsum cell)
+        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans
+          (ENNReal.le_tsum (f := bolLocalSup (section14IntermediateBeta L beta previous) density) cell)
     have densityFinite : density phase < ⊤ := ENNReal.lt_top_of_mul_ne_top_right
       (ne_top_of_le_ne_top normFinite weighted) (ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _))
     refine ⟨(hF phase).aestronglyMeasurable, (hasFiniteIntegral_iff_norm (F phase)).mpr ?_⟩

@@ -46,7 +46,7 @@ theorem TrajectoryLinearPiece.approaches_of_times_mem_nhds
     · apply Or.inl
       apply closureAt
       rw [closure_Iio' (show (Iio time).Nonempty from
-        ⟨0, lt_of_le_of_ne bot_le (Ne.symm atZero)⟩)]
+        ⟨0, Set.mem_Iio.mpr (lt_of_le_of_ne zero_le (Ne.symm atZero))⟩)]
       exact Set.mem_Iic.mpr le_rfl
   · apply closureAt
     rw [closure_Ioi]

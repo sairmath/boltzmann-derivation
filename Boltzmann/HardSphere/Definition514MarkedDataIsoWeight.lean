@@ -231,7 +231,6 @@ theorem markedEquation542Integrand_natural
     exact h515.apply (definition514MarkedEquation542Input d source fA EH) _
   rw [hstep, iso.configurationEquiv_eq d,
     iso.dataIso.configurationEquiv_assemble_canonical_target]
-  rfl
 
 /-- **The (5.42) weight under a root-renaming marked isomorphism.**  The two
 evaluation points are required to correspond, which is what "evaluated at

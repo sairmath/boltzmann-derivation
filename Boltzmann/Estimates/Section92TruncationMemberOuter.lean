@@ -1,7 +1,8 @@
 module
 
 public import Boltzmann.Estimates.Section92TruncationMemberPrefactor
-public import all Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
+import all Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
 
 /-!
 # The outer integral and the (9.75) assembly on the source facts

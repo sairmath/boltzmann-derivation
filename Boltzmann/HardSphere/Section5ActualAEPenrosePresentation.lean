@@ -41,8 +41,8 @@ private theorem componentSet_map {N ell : ℕ}
       (definition510BaseLabeledMolecule target))
     {edge : source.1.data.incidence.Edge} {edge' : target.1.data.incidence.Edge}
     (edgeMap : iso.dataIso.incidenceIso.edgeEquiv edge = edge') :
-    ({(definition55CanonicalIndexedComponentFamily source).componentEquiv
-      (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily source) edge)} :
+    ({((definition55CanonicalIndexedComponentFamily source).componentEquiv
+      (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily source) edge))} :
       Finset source.1.data.incidence.MoleculeComponent).map iso.exactComponentEquiv.toEmbedding =
     {(definition55CanonicalIndexedComponentFamily target).componentEquiv
       (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily target) edge')} := by

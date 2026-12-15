@@ -50,7 +50,7 @@ private theorem restrict_roots_quasiMeasurePreserving {d : ℕ} {H Q : Finset �
     volume_measurePreserving_piCongrLeft (fun _ : {label : ℕ // label ∈ H} => PhasePoint d) index.symm
   have projected := Measure.quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases label
   have read := MeasurableEquiv.piCongrLeft_apply_apply
     (β := fun _ : {label : ℕ // label ∈ H} => PhasePoint d)

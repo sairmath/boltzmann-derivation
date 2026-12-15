@@ -50,7 +50,7 @@ theorem product_prefactors_mul_projected_volume_le_of_pointwise
             L ^ ((K + 1) * (omitted.card : ℝ))) := by
   have bNonnegative (layer : AtomLayer data.layers.bounds) : 0 ≤ B layer :=
     zero_le_one.trans (bOne layer)
-  refine ⟨Finset.one_le_prod (fun layer _ => bOne layer), ?_⟩
+  refine ⟨Finset.one_le_prod₀ (fun layer _ => bOne layer), ?_⟩
   intro omitted
   let mass := fun layer : AtomLayer data.layers.bounds =>
     volume (ActualProjectedClockDomain.projectedDomain

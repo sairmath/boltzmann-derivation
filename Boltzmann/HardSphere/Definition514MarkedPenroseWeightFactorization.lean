@@ -187,7 +187,6 @@ theorem definition514CanonicalMarkedComponentEquation542Input_some_eq_tensor
         fA (z line.val) := by
   simp [definition514CanonicalMarkedComponentEquation542Input,
     definition514MarkedEquation542Input, cumulant.value_empty]
-  rfl
 
 /-! ## Exact component root/nonroot carriers -/
 
@@ -690,6 +689,15 @@ theorem definition514CanonicalMarkedEquation560_fixedRoot_integral_factorization
         MoleculeNonrootConfiguration d
           (definition514ComponentPart marked.molecule marked.previousLabels
             (some root)).data)) := Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (definition514CanonicalRetainedMarkedExactFAtRoot marked).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ root : Definition514SingleRoot marked.molecule marked.previousLabels,
+        MoleculeNonrootConfiguration d
+          (definition514CanonicalSingleEmptyMarkedComponent marked root
+            ).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   let componentEquiv :=
     definition514NormalizedComponentNonrootConfigurationMeasurableEquiv
       marked.molecule marked.previousLabels d

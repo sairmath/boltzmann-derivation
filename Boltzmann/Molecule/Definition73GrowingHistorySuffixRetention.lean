@@ -91,7 +91,8 @@ theorem ae_growingHistorySuffixKernel_truncate
   induction remaining with
   | zero =>
       intro hbound
-      rw [growingHistorySuffixKernel_zero, Kernel.id_apply]
+      rw [growingHistorySuffixKernel_zero]
+      erw [Kernel.id_apply]
       apply (ae_dirac_iff
         (measurableSet_eq_fun
           (measurable_definition73GrowingHistoryTruncation _) measurable_const)).mpr

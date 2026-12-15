@@ -74,7 +74,8 @@ theorem section14_positive_signed_inputProduct_bol_bound
     simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hQ : Measurable Q := by
-    apply Measurable.ite (((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd).inter cutoff)
+    refine Measurable.ite (p := fun state : State => state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧ ∀ atom, state.2 atom < time)
+      (((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd).inter cutoff) ?_ ?_
     · apply Finset.measurable_prod
       intro edge _
       exact (measurable edge).comp (by fun_prop)
@@ -111,7 +112,8 @@ theorem section14_positive_signed_inputProduct_bol_bound
     have weighted : maxwellianWeight (section14IntermediateBeta L beta previous) phase * density phase ≤
         bolNorm (section14IntermediateBeta L beta previous) density :=
       (le_iSup (fun point : {z : PhasePoint d // ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} =>
-        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans (ENNReal.le_tsum cell)
+        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans
+          (ENNReal.le_tsum (f := bolLocalSup (section14IntermediateBeta L beta previous) density) cell)
     have densityFinite : density phase < ⊤ := ENNReal.lt_top_of_mul_ne_top_right
       (ne_top_of_le_ne_top normFinite weighted) (ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _))
     have rawFinite := ENNReal.lt_top_of_mul_ne_top_right densityFinite.ne

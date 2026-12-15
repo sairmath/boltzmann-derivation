@@ -103,7 +103,6 @@ theorem definition514Equation561FiniteAssembly_lineEmbedding_isRootLine_iff
                   tailState.molecule.data.incidence line) ↔ _
             unfold LayerData.IsRootLine
             rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-            rfl
           · rw [tailImage part member equal line]
             change (MoleculeData.disjointUnionLayers headMolecule.data
               tailState.molecule.data boundsEq).IsRootLine

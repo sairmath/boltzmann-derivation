@@ -528,11 +528,9 @@ theorem mem_selectedOriginalAtoms_markSelected
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∈ selected := marked
         simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∉ selected := marked
         simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
   | normalSelect deletion shape free next ih =>
       intro full selected three
       have tail := ih (ActualGeneralFreeFullness.generalCutOutput_free_isFull _
@@ -546,11 +544,9 @@ theorem mem_selectedOriginalAtoms_markSelected
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∈ selected := marked
         simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
       · have marked' : terminalOfOriginalAtom _ deletion.site.atom ∉ selected := marked
         simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
   | sameSideTwo deletion shape sameSide free next ih =>
       intro full selected three
       have tail := ih (ActualGeneralFreeFullness.generalCutOutput_free_isFull _
@@ -566,7 +562,6 @@ theorem mem_selectedOriginalAtoms_markSelected
       · exact (notSelected marked).elim
       · dsimp only [markSelected, selectedOriginalAtoms]
         convert step using 1
-        rfl
   | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed free next ih =>
       intro full selected three
       have tail := ih (ActualGeneralFreeFullness.generalCutOutput_free_isFull _
@@ -582,7 +577,6 @@ theorem mem_selectedOriginalAtoms_markSelected
       · exact (notSelected marked).elim
       · dsimp only [markSelected, selectedOriginalAtoms]
         convert step using 1
-        rfl
   | collisionKeep wellFormed site kind shape free next ih =>
       intro full selected three
       have tail := ih (ActualGeneralFreeFullness.generalCutOutput_free_isFull _ wellFormed
@@ -595,11 +589,9 @@ theorem mem_selectedOriginalAtoms_markSelected
       · have marked' : terminalOfOriginalAtom _ site ∈ selected := marked
         simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
       · have marked' : terminalOfOriginalAtom _ site ∉ selected := marked
         simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
   | collisionSelect wellFormed site kind shape free next ih =>
       intro full selected three
       have tail := ih (ActualGeneralFreeFullness.generalCutOutput_free_isFull _ wellFormed
@@ -612,11 +604,9 @@ theorem mem_selectedOriginalAtoms_markSelected
       · have marked' : terminalOfOriginalAtom _ site ∈ selected := marked
         simp only [markSelected, ite_eq_left marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
       · have marked' : terminalOfOriginalAtom _ site ∉ selected := marked
         simp only [markSelected, ite_eq_right marked', selectedOriginalAtoms]
         convert step using 1
-        rfl
 
 /-- Every supplied actual whole-three terminal is marked, and no other one is.
 Fullness is used only to exclude a selected terminal in the terminal FREE leaf. -/

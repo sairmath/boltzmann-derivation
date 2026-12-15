@@ -107,7 +107,7 @@ theorem lintegral_volume_C_output_contact_exists_le_power_log
         intro w member
         exact ⟨Set.mem_univ _, Metric.mem_closedBall.mpr
           (by simpa only [dist_zero_right] using member.1)⟩
-      _ ≤ W := Measure.prod_prod_le _ _
+      _ ≤ W := (Measure.prod_prod _ _).le
   have logarithm : Real.log (epsilon⁻¹) = |Real.log epsilon| := by
     rw [Real.log_inv, abs_of_nonpos (Real.log_nonpos he.le heOne)]
   have contact_bound (t : ℝ) (positive : 0 < ‖A t‖) :

@@ -58,7 +58,6 @@ theorem trajectory_freeEndRetag {data : MoleculeData} (wf : data.WellFormed)
         wf.definition73FreeEndRetag isC) labels hd positive tau =
       geometricAllOTrajectory (allODeletedCMoleculeSelf data wf isC) labels hd positive tau := by
   rw [selfTrajectory, selfTrajectory, Definition317EndDecoration.geometricGoverning_freeEndRetag wf]
-  rfl
 
 /-- The actual named support of the SAME selected trajectory is identical.
 No integrability, fullness or zero-weight assumption is used. -/

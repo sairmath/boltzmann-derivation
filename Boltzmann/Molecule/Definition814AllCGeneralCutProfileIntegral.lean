@@ -165,8 +165,8 @@ theorem lintegral_allC_generalCut_profileFlux_ordered (d : ℕ)
       have ordered := lintegral_generalCutAnchoredOutput_profileFlux_ordered
         data wellFormed selection d originalFixed original epsilon profiles measurableProfiles
         (fun input => Q (originalChart.symm input)) (hQ.comp originalChart.symm.measurable)
-      convert ordered using 1 <;> simp only [wholeDensity, inverse, original, parameters]
-      rfl
+      convert ordered using 1
+      simp only [inverse, original]
 
 set_option maxHeartbeats 800000 in
 /-- Paired native-coordinate L1 is DERIVED from original L1 before signed

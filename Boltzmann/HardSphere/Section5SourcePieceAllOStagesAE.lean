@@ -48,7 +48,7 @@ private theorem ae_replay_prod_preserves
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have whole := MeasureTheory.QuasiMeasurePreserving.prodMap
       (branchPreserving.mono_right absolutelyContinuous_restrict)
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have pulled := whole.ae almost
     rw [restrict_prod_eq_prod_univ] at pulled
     have sourceMeasurable := (definition73PhysicalCollisionWordBranch_measurableData
@@ -281,7 +281,7 @@ private theorem configuration_restrict_quasiMeasurePreserving
     volume_measurePreserving_piCongrLeft (fun _ : Fin K => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : Fin K => PhasePoint d) index.symm ((split phases).1) (index particle)
   rw [Equiv.symm_apply_apply] at read

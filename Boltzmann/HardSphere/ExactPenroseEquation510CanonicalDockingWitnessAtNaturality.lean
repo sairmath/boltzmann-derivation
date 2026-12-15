@@ -266,7 +266,6 @@ theorem Definition57ExactCanonicalDockingWitnessAt.reconstructionDataIso_targetL
   convert hread using 1
   · unfold Definition57ExactCanonicalDockingWitnessAt.reconstructionDataIso
     rfl
-  · rfl
 
 set_option maxHeartbeats 1000000 in
 /-- The source line represented by a reconstructed target line is exactly

@@ -114,7 +114,7 @@ theorem map_outputBoundaryChart_volume {d : ℕ} (timeF timeG : ℝ)
       (anchor.1 + timeF • anchor.2 - timeG • yG) + (timeG - timeF) • y
     module
   rw [factorization, ← Measure.map_map shifted.measurable (measurable_const_smul gap),
-    scaleLaw, Measure.map_smul, shifted.map_eq]
+    scaleLaw, Measure.map_smul _ shifted.measurable.aemeasurable, shifted.map_eq]
 
 /-- The SAME possibly infinite test is transported jointly with the actual
 boundary position; no measurability or finite-profile premise is needed. -/

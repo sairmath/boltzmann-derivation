@@ -93,8 +93,8 @@ theorem isSFiniteKernel_withDensity_of_sFinite (κ : Kernel α β) [IsSFiniteKer
       · rw [ite_eq_right h, ite_eq_right h, add_zero]
     have series : infinitePart = ∑' n, unitPart n := by
       funext a b
-      rw [tsum_apply (Pi.summable.mpr fun _ => Pi.summable.mpr fun _ => ENNReal.summable),
-        tsum_apply (Pi.summable.mpr fun _ => ENNReal.summable)]
+      rw [Pi.tsum_apply (Pi.summable.mpr fun _ => Pi.summable.mpr fun _ => ENNReal.summable),
+        Pi.tsum_apply (Pi.summable.mpr fun _ => ENNReal.summable)]
       show (if f a b = ∞ then ∞ else 0) = ∑' _ : ℕ, (if f a b = ∞ then 1 else 0)
       by_cases h : f a b = ∞
       · rw [ite_eq_left h, ite_eq_left h, ENNReal.tsum_const_eq_top_of_ne_zero one_ne_zero]

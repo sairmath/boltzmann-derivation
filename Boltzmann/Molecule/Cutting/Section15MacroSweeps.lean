@@ -104,21 +104,16 @@ def section15MacroSweeps (M : RawIncidence) (allC : M.IsCMolecule)
       { outputs := sweep.outputs ++ later.outputs
         sweepRemainders := sweep.remainder :: later.sweepRemainders
         remainder := later.remainder
-        outputsWellFormed := by
-          intro output member
-          rcases List.mem_append.mp member with member | member
-          · exact sweep.outputsWellFormed output member
-          · exact later.outputsWellFormed output member
-        sweepRemaindersWellFormed := by
-          intro output member
-          rcases List.mem_cons.mp member with rfl | member
-          · exact sweep.remainderWellFormed
-          · exact later.sweepRemaindersWellFormed output member
-        sweepRemaindersAtomless := by
-          intro output member
-          rcases List.mem_cons.mp member with rfl | member
-          · exact free.section15ActualSweep_atomCount freeWF freeC direction
-          · exact later.sweepRemaindersAtomless output member
+        outputsWellFormed := fun output member =>
+          (List.mem_append.mp member).elim (sweep.outputsWellFormed output)
+            (later.outputsWellFormed output)
+        sweepRemaindersWellFormed := fun output member =>
+          (List.mem_cons.mp member).elim (fun h => h ▸ sweep.remainderWellFormed)
+            (later.sweepRemaindersWellFormed output)
+        sweepRemaindersAtomless := fun output member =>
+          (List.mem_cons.mp member).elim
+            (fun h => h ▸ free.section15ActualSweep_atomCount freeWF freeC direction)
+            (later.sweepRemaindersAtomless output)
         remainderWellFormed := later.remainderWellFormed
         stateMap := later.stateMap }
 termination_by macros.length

@@ -51,7 +51,7 @@ theorem definition73RadialContactMeasure_dilate (d : ℕ) (epsilon : ℝ)
       (fun omega : HardSphere.CollisionNormal d => epsilon • (omega : Velocity d)) := by
     fun_prop
   unfold definition73RadialContactMeasure
-  rw [Measure.map_smul, Measure.map_map hscale hparam, smul_smul,
+  rw [Measure.map_smul _ hscale.aemeasurable, Measure.map_map hscale hparam, smul_smul,
     mul_pow, ENNReal.ofReal_mul (pow_nonneg ha.le (d - 1))]
   simp only [Function.comp_def, mul_smul]
 

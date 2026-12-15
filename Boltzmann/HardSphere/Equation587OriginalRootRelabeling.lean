@@ -209,7 +209,7 @@ def relabeledPreviousEquiv (selector : RepresentativeSection caps layer roots)
       {label : ℕ // label ∈ (choiceLiteralEquiv (relabeledSection selector sigma rootImage)
         (choiceRelabelEquiv selector sigma rootImage choice)).2.1} :=
   (imageEquiv _ sigma sigma.injective).trans
-    (Equiv.setCongr (congrArg (fun previous : Finset ℕ => (previous : Set ℕ))
+    (Set.equivOfEq (congrArg (fun previous : Finset ℕ => (previous : Set ℕ))
       (choiceRelabel_previous selector sigma rootImage choice)).symm)
 
 /-- Actual incoming-label map for a section change, through the selected

@@ -90,7 +90,7 @@ theorem bottom_measurable_integrable_and_native_norm_le
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   calc
     _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
-      rw [eLpNorm_exponent_top]
+      rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
       apply eLpNormEssSup_le_of_ae_bound
       exact Filter.Eventually.of_forall fun fixed => by
         simpa only [Real.norm_eq_abs] using (pointwise fixed).2
@@ -144,7 +144,7 @@ theorem top_measurable_integrable_and_native_norm_le
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   calc
     _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
-      rw [eLpNorm_exponent_top]
+      rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
       apply eLpNormEssSup_le_of_ae_bound
       exact Filter.Eventually.of_forall fun fixed => by
         simpa only [Real.norm_eq_abs] using (pointwise fixed).2

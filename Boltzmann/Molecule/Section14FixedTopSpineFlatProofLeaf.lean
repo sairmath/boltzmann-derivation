@@ -77,7 +77,6 @@ theorem terminalExecutionOrder_leaf_single :
       ⟨component, fun other => Subsingleton.elim (α := L.incidence.MoleculeComponent) other component⟩
   obtain ⟨single, equal⟩ := List.length_eq_one_iff.mp length
   rw [equal, Subsingleton.elim (α := L.incidence.MoleculeComponent) single component]
-  rfl
 
 /-- The component's star/time coordinates of a raw state are its literal component
 restriction, read through the sole-component incidence isomorphism. -/

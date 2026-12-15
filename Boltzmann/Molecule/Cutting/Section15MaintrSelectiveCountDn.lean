@@ -143,7 +143,6 @@ theorem section15MaintrDnCoreStep_selective_actual_thirtyThree_count :
   simp only [toyUpCount, List.filter_map, List.length_map, Function.comp_def, section15MaintrDnOriginalEntry,
     section15MaintrDnOriginalState, M.toyReverse_pieceIsThirtyThree allC] at source ⊢
   convert source using 1
-  congr 1
 
 /-- A paired DN control event yields an actual original emitted
 thirty-three output to which original-reader goodness can be applied. -/

@@ -127,7 +127,7 @@ theorem ae_root_initialGainBirthProduct_lintegral_le_absoluteQ :
   have result := bound input nonnegative
   have inputs := fun initial => sourcePieceUnsignedBirthInput_comp_initialShear
     structural labels tau positive fA boundary initial
-  simpa only [input, inputs, initialGainGeometricUnsignedIntegral,
+  simpa only [structural, input, inputs, initialGainGeometricUnsignedIntegral,
     InitialGainSet.associatedInputQ, abs_mul, abs_of_pos (gain.factor_pos d positive),
     absoluteAssociatedInputQ] using result
 

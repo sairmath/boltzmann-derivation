@@ -42,8 +42,8 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
   induction run using @Section15MaintrCoreRun.rec M.toyReverse A U with
   | nil =>
       intro data wf stateMap
-      simp only [section15MaintrDnOriginalActions, List.map_nil, toyCutMainActions,
-        section15MaintrCoreRefinements, List.flatMap_nil]
+      simp only [section15MaintrCoreRefinements, List.flatMap_nil]
+      rw [section15MaintrDnOriginalActions, List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | @cons S T V op steps step tail ih =>
       intro data wf stateMap
@@ -69,9 +69,9 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
       have later := ih (data.toyCutMacroExecution wf selection inner).2
         (data.toyCutMacroExecution_wellFormed wf selection inner).2
         (M.toyCutStateTransition S stateMap allC wf original.atoms)
-      simp only [section15MaintrDnOriginalActions, List.map_cons,
-        section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dite_eq_right nonempty]
+      simp only [section15MaintrCoreRefinements, List.flatMap_cons]
+      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActions,
+        dite_eq_right nonempty]
       exact List.rel_append localPaired later
 
 /-- Reverse control's proved source alternatives are interpreted on the

@@ -46,12 +46,8 @@ theorem section15RepairedA_record_count_eq_card (M : RawIncidence)
     by_cases shape : M.PieceIsThirtyThreeA entry.1 entry.2
     · simp only [List.filter_cons, decide_eq_true shape, ite_true, List.length_cons, ite_eq_left shape]
       rw [ih, Nat.add_comm]
-      congr 1
     · simp only [List.filter_cons, decide_eq_false shape, Bool.false_eq_true, ite_false, ite_eq_right shape]
       rw [ih, Nat.zero_add]
-      apply Finset.sum_congr rfl
-      intro i _
-      split_ifs <;> rfl
 
 /-- Original A-record positions inject into native Good components of the
 same complete output list. The arbitrary prior list is kept in every

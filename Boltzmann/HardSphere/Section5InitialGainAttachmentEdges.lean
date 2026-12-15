@@ -116,7 +116,6 @@ theorem canonicalOwnedEdge_heq (cluster : Definition57ExactCluster M.molecule)
       (definition57ExactClusterSourceDeletedEdgeTargetEquiv M deleted cluster segment).1 := by
     rw [definition57ExactClusterSourceDeletedEdgeTargetEquiv_map,
       definition57ExactClusterSourceDeletedEdgeTargetEquiv_map, attachedDeleted_edgeMap]
-    rfl
   have inverseSame := targetEdgeInverse_heq M forest included noLinks deleted cluster
     (definition57ExactClusterSourceDeletedEdgeTargetEquiv (attached M forest included noLinks)
       (attachedDeleted M forest included noLinks deleted) cluster segment)

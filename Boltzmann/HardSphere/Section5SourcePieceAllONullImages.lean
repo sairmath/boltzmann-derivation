@@ -46,7 +46,7 @@ private theorem volume_replay_prod_image_of_null
     have inverse := (measurePreserving_definition73PhysicalCollisionWordBranch_symm_restrict
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have inverseProduct := MeasureTheory.QuasiMeasurePreserving.prodMap inverse
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have sourceNull : ((volume : Measure (Configuration d data.incidence.lineCount)).restrict branch.source).prod volume bad = 0 := by
       rw [restrict_prod_eq_prod_univ]
       exact le_antisymm ((Measure.restrict_apply_le _ bad).trans_eq badNull) bot_le

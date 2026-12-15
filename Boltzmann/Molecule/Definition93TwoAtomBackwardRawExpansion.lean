@@ -118,7 +118,15 @@ theorem lintegral_backwardRegularStateKernel_two
         (Q := fun pair => Q (decode (definition73GrowingHistoryAppend 1
           (pair.2, (actualTopOutputPair schedule presentations last top, lastStep.1)))))
         first_test_measurable
-      simpa only [backwardPrefixZero, Kernel.deterministic_apply, lintegral_dirac]
+      letI : StandardBorelSpace (PhasePoint d) := inferInstance
+      letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) :=
+        StandardBorelSpace.prod
+      letI : StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) :=
+        StandardBorelSpace.pi_countable
+      letI : StandardBorelSpace (Fin 0 → Definition73LocalPhaseTimeOutput d) :=
+        StandardBorelSpace.pi_countable
+      haveI : MeasurableSingletonClass (Definition73GrowingHistoryPrefix d M 0) := inferInstance
+      simpa only [first, backwardPrefixZero, Kernel.deterministic_apply, lintegral_dirac]
         using first_expansion
 
 end

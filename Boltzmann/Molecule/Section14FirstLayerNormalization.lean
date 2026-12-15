@@ -136,7 +136,6 @@ theorem section14FirstLayer_inputQ (M : LabeledMolecule)
           ∏ edge : M.data.incidence.BottomEnd, g (z.1 edge.val) else 0 := by
     simp only [MoleculeData.section14InputQ, section14FirstLayer, firstData,
       firstLayers, firstBounds, Nat.cast_one, sub_self, zero_mul, zero_smul, add_zero]
-    rfl
   rw [firstInput]
   have shift : (definition73AllEdgeClockOriginMeasurableEquiv
       (d := d) (M := M.data.incidence) origin).symm state =

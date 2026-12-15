@@ -115,9 +115,9 @@ theorem restrictedTerminalComponentSet_singleton_deletedCluster :
       fun _ _ heq => terminalRestriction.moleculeComponentEquivSelectedSource.injective
         (Subtype.ext heq)⟩
   change Finset.map decode
-      (({localDeletion.terminalComponentEquiv
+      (({(localDeletion.terminalComponentEquiv
         (localSource.data.incidence.deletedClusterOfLine
-          localSource.wellFormed.lineEndWellFormed line)} :
+          localSource.wellFormed.lineEndWellFormed line))} :
           Finset localTarget.incidence.MoleculeComponent).map
         terminalMap.toEmbedding) = _
   rw [Finset.map_singleton, Finset.map_singleton]

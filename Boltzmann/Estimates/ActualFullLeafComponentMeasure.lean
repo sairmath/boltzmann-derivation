@@ -283,7 +283,8 @@ theorem map_normalized_actualSource_components
         actualSource (Part c) (partWf c) d epsilon) := by
   change (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) •
       actualSource data wf d epsilon).map (stateChart data wf d) = _
-  rw [Measure.map_smul, map_actualSource_components]
+  rw [Measure.map_smul _ (stateChart data wf d).measurable.aemeasurable,
+    map_actualSource_components]
   letI : ∀ c : C, SigmaFinite (actualSource (Part c) (partWf c) d epsilon) := fun c =>
     (canonicalSchedule (partWf c)).sigmaFinite_definition73ScheduledRegularJointMeasure
       (partWf c).linePathWellFormed (canonicalFamily (partWf c)) epsilon

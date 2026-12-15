@@ -112,6 +112,7 @@ theorem definition73RadialTimeMeasure_dilation {d : ℕ} {a : ℝ}
       definition73RadialTimeMeasure_eq_invFlux_dirac ht hc,
       definition73RadialFlux_dilation ha x u t, Measure.map_smul,
       Measure.map_dirac' (by fun_prop)]
+    fun_prop
   · have hscaled : ¬∃ t ∈ definition73IncomingTimes (a • x) u,
         ‖a • x + t • u‖ = a * epsilon := by
       intro h

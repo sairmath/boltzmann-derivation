@@ -519,7 +519,7 @@ noncomputable def definition514MarkedRootConfigurationLabelEquiv
     funext label
     apply congrArg labelConfiguration
     apply Subtype.ext
-    rw [Equiv.apply_symm_apply]
+    simp only [Equiv.apply_symm_apply]
 
 /-- The explicit root-label chart is inverse to the equation-(5.42) pullback
 from literal root labels. -/

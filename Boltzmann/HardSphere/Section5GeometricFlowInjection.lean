@@ -52,7 +52,7 @@ private theorem ae_selected_prod_preserves
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have whole := MeasureTheory.QuasiMeasurePreserving.prodMap
       (branchPreserving.mono_right absolutelyContinuous_restrict)
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have pulled := whole.ae almost
     rw [restrict_prod_eq_prod_univ] at pulled
     have sourceMeasurable := (definition73PhysicalCollisionWordBranch_measurableData

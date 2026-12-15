@@ -142,7 +142,6 @@ theorem Definition57ExactCanonicalDockingWitness.reconstructionDataIso_targetLin
   convert hread using 1
   · unfold Definition57ExactCanonicalDockingWitness.reconstructionDataIso
     rfl
-  · rfl
 
 set_option maxHeartbeats 1000000 in
 /-- The physical source line selected by the reconstructed carrier

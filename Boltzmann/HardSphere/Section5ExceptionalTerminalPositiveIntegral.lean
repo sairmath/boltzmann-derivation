@@ -268,7 +268,7 @@ theorem geometricSourcePiece_literalForest_positive_majorant
           (assembleMoleculeConfiguration labels (root, nonroot)))) ≤
       geometricUnsignedIntegral globalDeleted labels (by exact Nat.le_refl 1)
         hd positive tau fA globalBoundary root := by
-    simpa only [unsigned, sheared, geometricUnsignedIntegral] using ordered
+    simpa only [structural, unsigned, sheared, geometricUnsignedIntegral] using ordered
   rw [← inputs] at result
   have prefactor :
       (∏ piece : PositiveCumulantLayerIndex ell.1,

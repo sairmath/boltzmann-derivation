@@ -43,7 +43,7 @@ theorem canonicalPhysicalInput_quasiMeasurePreserving (d : ℕ) :
   have result := (configuration_restrict_quasiMeasurePreserving
     (d := d) (canonicalPhysicalInputEmbedding M bounds)).comp
     (measurePreserving_definition51FullConfigurationEquiv d N).quasiMeasurePreserving
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext initial particle
   exact (congrArg initial ((definition46ParticleLabelEquivFin N).symm_apply_apply _)).symm
 

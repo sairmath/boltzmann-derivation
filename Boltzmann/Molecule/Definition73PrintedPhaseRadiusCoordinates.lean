@@ -99,7 +99,7 @@ theorem measurableEmbedding_definition73PrintedPhaseRadiusCoordinates {d : ℕ}
     MeasurableEmbedding
       ((Prod.snd ⁻¹' definition73IncomingTimes
         (incoming.1.1 - incoming.2.1) (incoming.1.2 - incoming.2.2) :
-          Set ((PhasePoint d × PhasePoint d) × ℝ)).restrict
+          Set ((PhasePoint d × PhasePoint d) × ℝ)).domRestrict
         (definition73PrintedPhaseRadiusCoordinates kind epsilon incoming)) := by
   have hstratum : MeasurableSet
       (Prod.snd ⁻¹' definition73IncomingTimes

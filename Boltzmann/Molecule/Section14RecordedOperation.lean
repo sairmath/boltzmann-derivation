@@ -38,8 +38,10 @@ private theorem chain_operation (M : RawIncidence) (V : Type)
   induction steps with
   | nil =>
       intro start _ _ _ _ prior restriction
-      exact ⟨True.intro, by simp [OperationTree.branchOfCuts, OperationTree.Branch.run,
-        section14RecordedPieces, proposition1217Remaining]⟩
+      refine ⟨True.intro, ?_⟩
+      rw [List.map_nil]
+      simp [OperationTree.branchOfCuts, OperationTree.Branch.run,
+        section14RecordedPieces, proposition1217Remaining]
   | cons entry rest ih =>
       intro start chain head subsets nonempty prior restriction
       obtain ⟨link, tail⟩ := List.isChain_cons.mp chain

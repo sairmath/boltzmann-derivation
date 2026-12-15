@@ -44,7 +44,8 @@ theorem section15OptionOne_native_bond_preconnected (data : MoleculeData)
       (fun _ _ adjacent => by
         simpa only [OvAdjacent, BondAdjacent, M.toy_ovParent_iff_parent wf.linePathWellFormed allC]
           using adjacent) a.1 b.1 (ov a.1 a.2 b.1 b.2)
-  exact Relation.EqvGen.reflTransGen_le_eqvGen _ lifted
+  apply Relation.EqvGen.reflTransGen_le_eqvGen _
+  exact lifted
 
 def section15OptionOneNativeTree (data : MoleculeData) (wf : data.WellFormed)
     (allC : data.IsCMolecule) {A : Finset data.incidence.Atom}

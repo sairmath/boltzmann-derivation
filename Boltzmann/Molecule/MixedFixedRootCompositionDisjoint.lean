@@ -366,14 +366,12 @@ theorem measurePreserving_outputBottomSplit
         (instFintypeSum _ _) (fun _ => inferInstance)
         (fun _ => (volume : Measure (PhasePoint d)))) := by
     convert first using 2
-    all_goals rfl
   have second := measurePreserving_sumPiEquivProdPi
     (X := fun _ : (OutT).BottomEnd ⊕ (OutF).BottomEnd => PhasePoint d)
     (fun _ => (volume : Measure (PhasePoint d)))
   convert second.comp first' using 1
   · funext bottom
     rfl
-  · rfl
 
 end Split
 

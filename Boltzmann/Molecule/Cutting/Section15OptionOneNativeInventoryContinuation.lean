@@ -67,7 +67,6 @@ theorem graftLast_leaves {source : RawIncidence} {d : ℕ} {output : ToyCutReadO
   | cut formed A free fixed _ fixedIH =>
     rw [graftLast, leaves, leaves, fixedIH, List.dropLast_append_of_ne_nil fixed.leaves_ne_nil,
       List.append_assoc]
-    rfl
 
 /-- Exact prefix replacement, with the equality of FINAL READERS required
 by the dependent continuation type, not merely equality of molecules. -/

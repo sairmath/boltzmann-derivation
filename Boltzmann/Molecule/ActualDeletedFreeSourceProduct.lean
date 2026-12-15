@@ -59,7 +59,8 @@ theorem measurePreserving_deletedFreeBottomPhaseEquiv (d : ℕ) :
     (fun _ : (A).BottomEnd ⊕ Extra => PhasePoint d)
   have reindex := volume_measurePreserving_piCongrLeft
     (fun _ : (B).BottomEnd => PhasePoint d) (deletedFreeBottomEquiv deletion selection outside)
-  convert reindex.comp split using 1 <;> rfl
+  convert reindex.comp split using 1
+  rfl
 
 /-- Exact raw-kernel transport, proved from both genuine extension branches;
 it is not inferred from support or an assumed conditional source law. -/

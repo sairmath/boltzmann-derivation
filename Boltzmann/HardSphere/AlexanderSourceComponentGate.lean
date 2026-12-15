@@ -122,7 +122,6 @@ theorem Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_lineGr
       view.wellFormed.atomsHaveTwoTopPorts view.wellFormed.atomsHaveTwoBottomPorts view.isCMolecule,
     view.isCMolecule.alexanderLineComponent_eq_iff view.wellFormed.linePathWellFormed
       view.wellFormed.atomsHaveTwoTopPorts view.wellFormed.atomsHaveTwoBottomPorts]
-  rfl
 
 /-- Keeping only the C-atom subtype preserves this same source predicate
 through the carrier-exact graph isomorphism. -/

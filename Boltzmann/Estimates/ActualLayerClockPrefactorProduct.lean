@@ -157,7 +157,7 @@ theorem product_prefactors_mul_projected_volume_le
   have bNonnegative (layer : AtomLayer data.layers.bounds) : 0 ≤ B layer :=
     zero_le_one.trans (bOne layer)
   refine ⟨?_, ?_⟩
-  · exact Finset.one_le_prod (fun layer _ => bOne layer)
+  · exact Finset.one_le_prod₀ (fun layer _ => bOne layer)
   · intro L K oneLeL kNonnegative countBound inverseWidth omitted
     let mass := fun layer : AtomLayer data.layers.bounds =>
       volume (ActualProjectedClockDomain.projectedDomain

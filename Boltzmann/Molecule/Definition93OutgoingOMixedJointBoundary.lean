@@ -120,7 +120,8 @@ theorem lintegral_joint_allFixed_test_eq_three_bottom_two_forward
       ((volume : Measure (PhasePoint d)).prod
         ((volume : Measure (PhasePoint d)).prod (volume : Measure (PhasePoint d)))) := by
     convert measurePreserving_originalBottomTripleChart data wellFormed F G different
-      exhaustive presentations bond bondForm uniqueBond secondBond noEmpty d using 1 <;> congr 2
+      exhaustive presentations bond bondForm uniqueBond secondBond noEmpty d using 1
+    congr 2
     exact Subsingleton.elim _ _
   have reads (phases : PhasePoint d × (PhasePoint d × PhasePoint d)) :
       ((bottomChart.symm phases) first,

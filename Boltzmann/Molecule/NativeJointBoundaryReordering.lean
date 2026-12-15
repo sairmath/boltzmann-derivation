@@ -124,6 +124,13 @@ theorem measurable_orderedBoundaryDensity_and_pairing
   let sigma : Measure S :=
     ((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere).prod
       ((volume : Measure (Submodule.span ℝ {(refG : Velocity d)})ᗮ).toSphere)
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refG : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
+  haveI : SFinite sigma := by
+    dsimp only [sigma]
+    infer_instance
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
     infer_instance

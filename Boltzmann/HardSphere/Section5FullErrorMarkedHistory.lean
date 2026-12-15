@@ -61,7 +61,7 @@ private theorem sourceInput_history_L1
       ((volume : Measure Selected).prod (volume : Measure Rest)) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Fin M.data.incidence.lineCount => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) (selectedIndex M H) using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) (selectedIndex M H) using 1
   let names := selectedNames M H included
   let labelChart : Selected ≃ᵐ LabelConfiguration d H :=
     MeasurableEquiv.piCongrLeft (fun _ : {label : ℕ // label ∈ H} => PhasePoint d) names.symm

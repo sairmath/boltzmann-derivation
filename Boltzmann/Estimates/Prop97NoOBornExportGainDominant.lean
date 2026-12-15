@@ -1,6 +1,7 @@
 module
 
-public import all Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+import all Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!

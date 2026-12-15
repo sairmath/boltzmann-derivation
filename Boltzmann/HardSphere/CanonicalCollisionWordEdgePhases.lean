@@ -143,7 +143,6 @@ private theorem touches_iff_participating_line
       _ ↔ particle = (regular.strictPastCollisionOrderedPair index).1.1 := by
         erw [regular.strictPastCollisionWordLineLabeling_naming,
           regular.strictPastCollisionLinePair_first_label]
-        rfl
       _ ↔ _ := eq_comm
   have second :
       physicalCollisionWordLineEquivIdentity regular.strictPastCollisionOrderedPairs particle =
@@ -158,7 +157,6 @@ private theorem touches_iff_participating_line
       _ ↔ particle = (regular.strictPastCollisionOrderedPair index).1.2 := by
         erw [regular.strictPastCollisionWordLineLabeling_naming,
           regular.strictPastCollisionLinePair_second_label]
-        rfl
       _ ↔ _ := eq_comm
   erw [first, second]
   simp only [physicalCollisionWordTouches, Finset.mem_filter, Finset.mem_univ, true_and,

@@ -182,7 +182,7 @@ theorem lintegral_definition73CollisionRegularContactKernel_outgoing_le
       apply lintegral_mono
       intro b
       exact lintegral_definition73ReversedFluxSurface_le hd he (v.1 - v.2)
-        (hG.comp (by fun_prop))
+        (G := fun x : Velocity d ↦ G ((x + b, v.1), (b, v.2))) (by fun_prop)
     _ = ∫⁻ v : Velocity d × Velocity d, ∫⁻ b : Velocity d, ∫⁻ x : Velocity d,
         G ((x, v.1), (b, v.2)) := by
       apply lintegral_congr

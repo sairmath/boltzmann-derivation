@@ -138,7 +138,6 @@ theorem reverseLabeledCreationChain_toAllODeletion
             rest.target_isCMolecule) =
         AllODeletion.step first rest
       rw [ih terminalLabels]
-      rfl
 
 /-- The reversed chain starts at the literal terminal labeled molecule and
 ends at the literal source labeled molecule when the cumulative deletion map

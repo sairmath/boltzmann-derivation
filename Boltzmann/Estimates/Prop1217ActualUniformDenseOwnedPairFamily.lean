@@ -296,7 +296,7 @@ theorem q1217_actual_free_uniform_cell_dense_owned_pair_family
         A convex D mol R gain finished code i flags.1 flags.2
     refine ⟨decode n, decode n', (fun h => different (injective h)), ?_, layers,
       certificate, primitive⟩
-    simp only [carrier, Finset.image_insert, Finset.image_singleton]
+    rw [carrier, Finset.image_insert, Finset.image_singleton]
   have owned : ∀ pair ∈ pairs, ∀ a ∈ pair, a ∈ A := by
     intro pair member a belongs
     obtain ⟨i, _inBad, rfl⟩ := Finset.mem_image.mp member

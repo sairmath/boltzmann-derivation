@@ -143,7 +143,7 @@ theorem section14_all_bottom_input_localization {d : ℕ} (data : MoleculeData)
             Finset.prod_le_prod (fun edge _ => Estimates.le_gaussian_mul_bolLocalSup (h edge) (cells edge) (inside edge))
           _ = _ := by rw [Finset.prod_mul_distrib, mul_comm]
       exact (input state).trans (bound.trans_eq (congrArg (fun value => A cells * value) (ite_eq_left member).symm)) |>.trans
-        (ENNReal.le_tsum cells)
+        (ENNReal.le_tsum (f := fun c => A c * q c state) cells)
     · rw [ite_eq_right cutoff]
       exact zero_le
 

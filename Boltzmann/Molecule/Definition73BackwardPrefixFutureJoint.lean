@@ -100,6 +100,7 @@ theorem actualPrefixFutureJoint_zero
   letI := sFinite_actualPrefixMeasure (d := d)
     schedule hpath presentations epsilon start hbound
   rw [actualPrefixFutureJoint, growingHistorySuffixKernel_zero, Measure.compProd_id]
+  rfl
 
 /-- Explicit backward-prefix/future kernel at the actual split live state.
 Both histories are retained; the suffix depends on the complete old prefix. -/

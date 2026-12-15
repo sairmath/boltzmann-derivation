@@ -74,7 +74,6 @@ theorem section14RootBoundary_backward_eq {d : ℕ}
       boundary.wellFormed.linePathWellFormed family positive top absent,
       backwardRegularStateKernel_eq_zero_of_no_contact originalSchedule
       M.wellFormed.linePathWellFormed presentations positive top existsState]
-    rfl
 
 end
 end Boltzmann.Molecule.LabeledMolecule

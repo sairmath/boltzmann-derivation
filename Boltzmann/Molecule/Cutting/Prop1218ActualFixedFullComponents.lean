@@ -76,11 +76,7 @@ theorem p1218_actual_fixed_state_degree
       wf.parentAcyclic Aᶜ).degreeIn (A \ (A \ B.image decode)) (decode a) =
     data.incidence.degreeIn (A \ (A \ B.image decode)) (decode a) at original
   rw [state] at original
-  have rawState := congrArg
-    (fun T : Finset data.incidence.Atom =>
-      (OvSegment.GeneralCutLinePath.generalCutIncidence wf.linePathWellFormed
-        wf.parentAcyclic Aᶜ).degreeIn T (decode a)) state
-  exact native.trans (rawState.symm.trans original)
+  exact native.trans original
 
 /-- Every parent bond of either actual output decodes to a genuine nonempty
 original parent path, including newly joined bonds through skipped O-atoms. -/

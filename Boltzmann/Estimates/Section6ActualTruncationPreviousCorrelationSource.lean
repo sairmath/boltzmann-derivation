@@ -73,7 +73,8 @@ theorem retainedRoot_quasiMeasurePreserving {d q : ℕ} (H : RetainedSets q) :
   have result := chartPreserving.quasiMeasurePreserving.comp
     ((quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving).comp
       paperPreserving.quasiMeasurePreserving)
-  convert result using 1 <;> try rfl
+  convert result using 1
+  rfl
 
 /-- The original one-particle factors on the complement of the preceding
 root subset, evaluated at the same current configuration. -/

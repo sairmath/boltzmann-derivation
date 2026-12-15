@@ -570,9 +570,6 @@ private theorem selected_sum_eq_original {parameters : Definition57Parameters} {
   · apply Finset.sum_congr
     · ext cls
       simp only [Finset.mem_univ]
-      exact iff_of_true trivial
-        (@Finset.mem_univ {cls : Definition511T parameters ell // selected earlier cls}
-          (Fintype.ofFinite _) cls)
     · intro cls _
       rfl
   trans (∑ entry : (Σ i : Fin (section14PaperTreeOrderCount Lambda),

@@ -35,7 +35,10 @@ private theorem execute_steps {M : RawIncidence} (V : Type)
       ⟨prefix_ ++ steps.map (fun sa => (CutComponent.remainderOf M sa.1).piece sa.2) ++
         CutMolecule.optional (CutComponent.remainderOf M (M.proposition1217Remaining S steps)), restriction⟩ := by
   induction steps generalizing S prefix_ with
-  | nil => simp [OperationTree.branchOfCuts, OperationTree.Branch.Legal, OperationTree.Branch.run,
+  | nil =>
+    dsimp only
+    rw [List.map_nil]
+    simp [OperationTree.branchOfCuts, OperationTree.Branch.Legal, OperationTree.Branch.run,
       proposition1217Remaining]
   | cons sa rest ih =>
     obtain ⟨link, tailChain⟩ := List.isChain_cons.mp chain

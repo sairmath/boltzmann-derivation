@@ -88,7 +88,7 @@ theorem aestronglyMeasurable_definition73LiteralResidual_scaledPrintedFlux_joint
       (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
         profile (scale • residual)) =ᵐ[originalVolume]
       (fun residual => representative (scale • residual)) :=
-    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq hprofile.ae_eq_mk
+    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq_comp hprofile.ae_eq_mk
   have disagreementNull : originalVolume
       {residual | profile (scale • residual) ≠ representative (scale • residual)} = 0 :=
     ae_iff.mp scaledAgreement

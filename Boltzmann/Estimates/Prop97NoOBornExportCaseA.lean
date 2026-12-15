@@ -1,6 +1,7 @@
 module
 
-public import all Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+import all Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
 public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!

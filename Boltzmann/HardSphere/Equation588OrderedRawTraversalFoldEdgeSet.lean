@@ -63,7 +63,6 @@ theorem equation588OrderedRawTraversalFold_edges_toFinset
       simp [equation588OrderedRawTraversalFold,
         equation588ChosenSourceSegmentRawEdgeLists,
         equation588ChosenSourceSegmentRawWalk]
-      rfl
   | cons upper rest ih =>
       let adjacentBase := equation588AdjacentAttached_map_val
         sequence owner before rest head upper whole

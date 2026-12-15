@@ -616,6 +616,7 @@ private theorem measurePreserving_wordPartnerCoordinatesB
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 private theorem actual_word_end_radius_outer_of_sector_boundB
     (output : PerLeafCore constants input) (leaf : Leaf output.word)

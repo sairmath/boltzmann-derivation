@@ -91,12 +91,12 @@ def paidSpeedB {tree : CutTree data wf} (spine : CoSpineB tree) (dimension : ℕ
 theorem native_unpaid_speed_oneB {tree : CutTree data wf} (spine : CoSpineB tree)
     (dimension : ℕ) (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence) :
     1 ≤ nativeUnpaidSpeedB spine dimension state :=
-  Finset.one_le_prod fun atom _ => atomSpeed_one wf dimension state atom
+  Finset.one_le_prod₀ fun atom _ => atomSpeed_one wf dimension state atom
 
 theorem paid_speed_oneB {tree : CutTree data wf} (spine : CoSpineB tree)
     (dimension : ℕ) (state : Definition73AllEdgeRealAssociatedVariables dimension data.incidence) :
     1 ≤ paidSpeedB spine dimension state :=
-  Finset.one_le_prod fun atom _ => atomSpeed_one wf dimension state atom
+  Finset.one_le_prod₀ fun atom _ => atomSpeed_one wf dimension state atom
 
 theorem measurable_paidSpeedB {tree : CutTree data wf} (spine : CoSpineB tree)
     (dimension : ℕ) : Measurable (paidSpeedB spine dimension) :=

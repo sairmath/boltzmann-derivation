@@ -181,7 +181,7 @@ theorem exists_common_ancestor_velocity_projected_clock_prefactor
   have atomCard : Fintype.card M.Atom = M.atomCount := by
     simpa only [RawIncidence.atomFinset, Finset.card_univ] using M.card_atomFinset
   have productOne : 1 ≤ CT := by
-    apply Finset.one_le_prod
+    apply Finset.one_le_prod₀
     intro atom _
     have countOne : 1 ≤ (M.ancestorsOf atom).card := by
       simpa only [descendantsOf_toyReverse_eq_ancestorsOf] using

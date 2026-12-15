@@ -67,7 +67,7 @@ private theorem measurableEmbedding_reducedResidual_joint (epsilon : ℝ) :
     MeasurableEmbedding
       (({input : Definition73BottomEndPhaseConfiguration d data.incidence ×
           TreeResidual tree presentations d |
-        input.2 ∈ strictStratum tree schedule presentations input.1}).restrict
+        input.2 ∈ strictStratum tree schedule presentations input.1}).domRestrict
         (fun input => (input.1,
           reducedResidual tree schedule presentations epsilon input.1 input.2))) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
@@ -121,7 +121,7 @@ private theorem joint_radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure X := nativeVolume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → X) (mu.withDensity jacobian)
-  let forward : stratum → X := stratum.restrict residual
+  let forward : stratum → X := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum_joint tree schedule presentations
   have measurableResidual : Measurable residual :=

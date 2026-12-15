@@ -127,7 +127,6 @@ theorem incidence_sigmaCount (M : RawIncidence) (root : FixedTopEdge M)
   unfold RawIncidence.sigmaCount
   rw [initial_boFr_count (incidence root) (incidence_linePathWellFormed root path acyclic),
     initial_boFr_count M path, star_card, empty_card]
-  rfl
 
 /-- The original one-fixed-root potential is minus its original raw rho.
 Together with split invariance this detects cycles broken by Point 4. -/

@@ -657,7 +657,11 @@ private theorem graphTest_le_tsum_task1Test_posB
     radius cap]
   exact (le_of_eq (sectorOriginalTest_evalB p hd two f0 finite output leaf select noTwo choices
     orientations theta Cv beta alpha obs graph cell).symm).trans
-    ((le_of_eq (ite_eq_left radius).symm).trans (ENNReal.le_tsum alpha))
+    ((le_of_eq (ite_eq_left radius).symm).trans (ENNReal.le_tsum
+      (f := fun alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ) =>
+        if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+          Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB p hd two f0 finite output
+            leaf select noTwo choices orientations theta beta alpha Cv obs else 0) alpha))
 
 -- copy of the private graphTest_le_tsum_task1Test_zero_of_notCapB in
 -- Section92ActualCoveredWord975AssemblyB

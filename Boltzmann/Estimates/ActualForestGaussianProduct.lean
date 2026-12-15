@@ -277,7 +277,7 @@ theorem gaussian_product_on_same_partition
     exact (block_gaussian_on_original_ends data wellFormed forest entry
       (properties entry member) (boundaries entry member) presentations
       (fun _ => (0 : Velocity d)) (fun _ => by simp) halfPositive halfLeOne).1
-  have prefactorOne : 1 ≤ ∏ entry ∈ pieces, blockB entry := Finset.one_le_prod blockOne
+  have prefactorOne : 1 ≤ ∏ entry ∈ pieces, blockB entry := Finset.one_le_prod₀ blockOne
   refine ⟨prefactorOne, ?_⟩
   intro velocity localEnergy
   let blockEnergy := fun entry : Bool × Finset data.incidence.Atom =>

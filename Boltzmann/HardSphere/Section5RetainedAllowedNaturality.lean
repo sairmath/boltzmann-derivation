@@ -81,7 +81,7 @@ theorem retainedPhysicalAllowedPrime_physical_map :
   let ordered := physicalLabeledOrderedIso (retainedBasePhysicalIso iso) s
   have ambient : ordered.mapEdges Finset.univ = Finset.univ := by
     change Finset.univ.map ordered.edgeOrderIso.toEquiv.toEmbedding = Finset.univ
-    simp
+    exact Finset.map_univ_equiv _
   have forest : ordered.mapEdges (retainedPhysicalSelectionForest first firstSmall).1 =
       (retainedPhysicalSelectionForest second secondSmall).1 :=
     retainedPhysicalSelectionForest_physical_map iso firstSmall secondSmall

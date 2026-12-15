@@ -76,7 +76,7 @@ def Section15GrowthExecutionPlan.actual
     M.ToyCutMainResult (Finset.univ \ Finset.univ) :=
   match plan with
   | .finish _ growth => growth.singleton_actual allC data wf stateMap
-  | .active _ growth w m activation tail =>
+  | .active _ growth w _ activation tail =>
       let paired := growth.paired_actual path acyclic allC full top bottom noTwo activation
         data wf stateMap
       let cleanup := M.section15ClosureCutAfterPartner h acyclic allC top bottom w activation
@@ -85,13 +85,10 @@ def Section15GrowthExecutionPlan.actual
         cleanup.remainder cleanup.remainderWellFormed cleanup.stateMap
       { outputs := paired.outputs ++ (cleanup.outputs ++ later.outputs)
         remainder := later.remainder
-        outputsWellFormed := by
-          intro output member
-          rcases List.mem_append.mp member with first | afterFirst
-          · exact paired.outputsWellFormed output first
-          rcases List.mem_append.mp afterFirst with middle | last
-          · exact cleanup.outputsWellFormed output middle
-          · exact later.outputsWellFormed output last
+        outputsWellFormed := fun output member =>
+          (List.mem_append.mp member).elim (paired.outputsWellFormed output)
+            (fun afterFirst => (List.mem_append.mp afterFirst).elim
+              (cleanup.outputsWellFormed output) (later.outputsWellFormed output))
         remainderWellFormed := later.remainderWellFormed
         stateMap := later.stateMap }
 

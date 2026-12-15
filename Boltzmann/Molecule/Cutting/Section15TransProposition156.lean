@@ -176,7 +176,6 @@ theorem section15TransDn_proposition156_of_noTwo (data : MoleculeData)
     unfold section15TransDnExecutionFromPrefix
     dsimp only
     erw [RawIncidence.Section15MacroSweepResult.finish_cast_outputs]
-    rfl
   obtain ⟨central, four, pairs⟩ := data.section15TransDn_initial_actual_summary wf allC
     orientation full noTwo w nonempty connected run exhausted
   obtain ⟨anchor, invariant⟩ := run.fixedInvariant wf.linePathWellFormed wf.parentAcyclic allC

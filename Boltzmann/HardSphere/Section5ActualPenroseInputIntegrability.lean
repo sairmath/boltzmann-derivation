@@ -39,7 +39,6 @@ theorem aemeasurable_actualPossibleOverlapNoninteractionFactor
   funext initial
   simp only [possibleOverlapNoninteractionFactor, PossibleOverlapInteraction,
     definition57PropositionIndicator, Set.indicator_apply, Set.mem_ofPred_eq, Pi.sub_apply]
-  rfl
 
 /-- Every finite original AL or AL-prime carrier gives an AE measurable
 product of its actual noninteraction factors. -/

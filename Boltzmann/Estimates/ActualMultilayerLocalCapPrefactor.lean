@@ -106,7 +106,7 @@ theorem exists_multilayer_local_cap_prefactor
     (localLaw layer).2.1
   refine ⟨removed, ∏ layer : AtomLayer data.layers.bounds, coefficient layer,
     Finset.sum_le_sum (fun layer _ => (localLaw layer).1),
-    Finset.one_le_prod (fun layer _ => coefficientOne layer), ?_, ?_⟩
+    Finset.one_le_prod₀ (fun layer _ => coefficientOne layer), ?_, ?_⟩
   · intro d velocity V vNonnegative speedBound localEnergy oCopy
     let incoming (atom : data.incidence.Atom) : ℝ :=
       1 + ‖velocity ((presentations atom).bottomEdgeAtSlot 0) -

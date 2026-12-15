@@ -139,7 +139,8 @@ private theorem ae_originalIntegral_eq_ownerIntegral
   have preserving : MeasurePreserving chart := by
     convert volume_measurePreserving_piCongrLeft
       (fun _ : Fin (retainedCanonicalOneLayer split).molecule.data.incidence.lineCount => PhasePoint d)
-      iso.dataIso.lineFinEquiv.symm using 1 <;> rfl
+      iso.dataIso.lineFinEquiv.symm using 1
+    rfl
   let correlation := actualSignedCorrelation epsilon
     (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0)
   have inputs : (fun initial => correlation (owner split small).1.data.incidence.lineCount (chart.symm initial)) =ᵐ[volume]
@@ -336,8 +337,7 @@ private def anchorMarksEquiv (anchor : RegularAnchor cls)
     ((Section5ErrorMarkedPermutationAverage.marksEquiv anchor.representative.1.labels
       (anchor.representative.1.relabelByNonrootPermutation permutation).labels).trans
       (Equiv.subtypeEquivRight (fun _ => by
-        rw [Finset.mem_powerset, orbitOwner_labelSet two cls anchor full permutation]
-        exact Iff.rfl)))
+        rw [Finset.mem_powerset, orbitOwner_labelSet two cls anchor full permutation])))
 
 /-- One fixed previous-label subset of the original anchor, transported through
 every original permutation to its actual owner. The component integrals and

@@ -104,8 +104,8 @@ theorem rootChildMolecule_edgeForm (edge : RetainedSubmoleculeEdge M.data (M.dat
       | other => other) = _
   rw [original_root_end tree slot child occupied]
   change (if Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child edge ∈
-      ({Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child
-        (enteringRetained tree slot child occupied)} :
+      ({(Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child
+        (enteringRetained tree slot child occupied))} :
         Finset (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.Edge)
       then EdgeForm.nonemptyEnd .fixed else
       match (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.edgeForm

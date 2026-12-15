@@ -387,11 +387,6 @@ theorem q97_actual_profile_weak_fallback_installed_coarse_support_count_of_input
     refine rawPacket.2.2.2.trans (le_of_eq ?_)
     apply congrArg (fun n : ℕ => 2 * (n : ℝ))
     dsimp only [count]
-    apply congrArg List.length
-    apply List.filter_congr
-    intro i _member
-    apply decide_eq_decide.mpr
-    rfl
   rw [output]
   change cTwo⁻¹ * (lower.rhoThird : ℝ) ≤
     2 * (count (inheritedGain next leaf) ctx : ℝ)

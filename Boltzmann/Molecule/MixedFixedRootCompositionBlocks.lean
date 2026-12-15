@@ -249,7 +249,6 @@ theorem blocks_cut_leaf (R : FreeRemainder T) (B : Finset T.incidence.Atom)
     rfl
   rw [hfree]
   simp only [key]
-  rfl
 
 /-- **Leaf-block readback of `build`.** The atom-nonempty leaf blocks of the
 built tree, read in the target, are the plan's blocks in their original

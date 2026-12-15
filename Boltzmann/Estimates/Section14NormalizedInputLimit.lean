@@ -57,8 +57,9 @@ private theorem input_measurable (tau : PositiveLayerWidth) (time : ℝ)
     ext state
     simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
-  apply Measurable.ite ((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage
-    measurable_snd |>.inter cutoff)
+  refine Measurable.ite (p := fun state : State => state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧
+      ∀ atom, state.2 atom < time) ((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage
+    measurable_snd |>.inter cutoff) ?_ ?_
   · apply Finset.measurable_prod
     intro edge _
     exact (measurable edge).comp ((measurable_pi_apply edge.val).comp measurable_fst)

@@ -106,7 +106,6 @@ theorem equation588OrderedRawTraversalFold_atoms
   | nil =>
       rw [equation588OrderedRawTraversalFold]
       simp only [List.flatMap_cons, List.flatMap_nil, List.append_nil]
-      rfl
   | cons upper rest ih =>
       rw [equation588OrderedRawTraversalFold]
       rw [RawIncidence.LineTraversal.splice_atoms]

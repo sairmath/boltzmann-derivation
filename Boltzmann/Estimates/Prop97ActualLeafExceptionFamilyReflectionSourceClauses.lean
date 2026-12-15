@@ -136,7 +136,7 @@ theorem actual_leaf_primitive_exception_family_reflection_of_source_noTwo
     refine ⟨embedding n, embedding n', ?_, ?_, reflected.1, reflected.2⟩
     · intro equal
       exact different (embedding.injective equal)
-    · simp only [carrier, Finset.image_insert, Finset.image_singleton]
+    · rw [carrier, Finset.image_insert, Finset.image_singleton]
 
 
 end

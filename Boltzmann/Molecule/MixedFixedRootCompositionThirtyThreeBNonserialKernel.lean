@@ -867,7 +867,7 @@ theorem lintegral_kernelAt (g : NonserialGeometry L lwf) (hd : 2 ≤ d) {epsilon
     (pair : PhasePoint d × PhasePoint d) :
     ∫⁻ state, P state ∂g.kernelAt d epsilon n0 pair = g.density d epsilon n0 P pair := by
   unfold kernelAt density
-  rw [Kernel.add_apply, Kernel.add_apply, Kernel.add_apply, lintegral_add_measure,
+  rw [add_apply, add_apply, add_apply, lintegral_add_measure,
     lintegral_add_measure, lintegral_add_measure,
     g.lintegral_choiceKernel hd he small n0 (false, false) hP pair,
     g.lintegral_choiceKernel hd he small n0 (false, true) hP pair,

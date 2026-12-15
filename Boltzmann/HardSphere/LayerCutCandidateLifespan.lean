@@ -180,7 +180,6 @@ theorem layerCutCandidate_finishLayer
     change (if M.data.layers.LineCrossesAt
       ((M.data.layerCutLineEquivIdentity physical).symm occurrence.1.2).1 physical then _ else _) = _
     rw [sameOwner]
-    rfl
   change FinishLayer.exactCode (equation588CandidateFinishLayer sequence line) =
     FinishLayer.exactCode (M.data.layers.finishLayer originalLine)
   unfold equation588CandidateFinishLayer Section15StructuralEngine.equation588CandidateFinishLayer

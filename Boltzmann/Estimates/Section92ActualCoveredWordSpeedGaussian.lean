@@ -155,7 +155,7 @@ private theorem remainingSpeed_one (output : Output constants input)
     (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
     1 ≤ remainingSpeed p output leaf no33B raw :=
-  Finset.one_le_prod fun atom _ => originalSpeed_one input.presentations raw atom
+  Finset.one_le_prod₀ fun atom _ => originalSpeed_one input.presentations raw atom
 
 private theorem remainingSpeed_positive (output : Output constants input)
     (leaf : Leaf output.word) (no33B : NoThirtyThreeB output)

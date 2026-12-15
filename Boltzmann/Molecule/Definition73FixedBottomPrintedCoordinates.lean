@@ -101,7 +101,7 @@ theorem measurableEmbedding_definition73FixedBottomPrintedResidual
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
     MeasurableEmbedding
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) := by infer_instance

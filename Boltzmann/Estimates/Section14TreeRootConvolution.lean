@@ -88,11 +88,6 @@ theorem section14TreeClassRootSum_eq_convolution {d : ℕ} (n : ℕ) (tau : Posi
       (section14BoltzmannBranchPair kind rootPhase parameters).1
       (section14BoltzmannBranchPair kind rootPhase parameters).2
       ((if kind = .O then -1 else 1) * max ⟪rootPhase.2 - parameters.2.2, (parameters.2.1 : Velocity d)⟫_ℝ 0) using 1
-    apply Finset.sum_congr (by ext; simp)
-    intro left _
-    apply Finset.sum_congr (by ext; simp)
-    intro right _
-    rfl
   · simp only [orderSplitData, section14TreeRootClassIntegrand, ite_eq_right member, mul_zero, Finset.sum_const_zero]
 
 end

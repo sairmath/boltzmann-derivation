@@ -228,7 +228,7 @@ theorem growingHistorySuffixKernel_comap_pastClockReplace (epsilon : ℝ)
       rw [growingHistorySuffixKernel_zero]
       apply Kernel.ext
       intro history
-      rw [Kernel.comap_apply, Kernel.id_apply,
+      erw [Kernel.comap_apply, Kernel.id_apply,
         Kernel.map_apply _ (measurable_pastClockReplace
           (Fin.castLE (Nat.le_add_right start 0) index) replacement),
         Kernel.id_apply, Measure.map_dirac' (measurable_pastClockReplace

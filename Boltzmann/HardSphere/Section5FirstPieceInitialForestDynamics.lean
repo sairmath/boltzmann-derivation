@@ -369,7 +369,6 @@ theorem attached_allOGeometricGoverning (deleted : AllODeletedCMolecule M.molecu
     rw [show (attachedDeleted M forest included noLinks deleted).deletion.lineEquiv =
       deleted.deletion.lineEquiv from linkedChain_lines deleted.deletion M.molecule.labels
         M.lowestLayer_eq M.highestLayer_eq noLinks forest included]
-    rfl
   unfold allOGeometricGoverning
   rw [names]
   exact congrArg (reindexGoverningPropertyParticleCount deleted.deletion.lineCount_eq)

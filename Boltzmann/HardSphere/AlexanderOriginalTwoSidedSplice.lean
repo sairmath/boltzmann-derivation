@@ -258,7 +258,7 @@ private theorem delay_pointLaws
     exact (original.velocityLeftContinuous i (u - T)).comp
       (f := fun s : ℝ≥0 => s - T) (x := u)
       (show ContinuousWithinAt (fun s : ℝ≥0 => s - T) (Iic u) u by fun_prop)
-      (fun s hs => tsub_le_tsub_right hs T)
+      (fun s hs => Set.mem_Iic.mpr (tsub_le_tsub_right (Set.mem_Iic.mp hs) T))
   contact := by
     intro i j ω distinct contact
     exact delay_collision T u after (original.contact_is_collision distinct contact)

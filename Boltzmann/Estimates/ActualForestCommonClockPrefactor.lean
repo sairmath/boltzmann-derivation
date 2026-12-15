@@ -78,7 +78,7 @@ theorem same_prefactor_projected_volume_le_real_power_loss
         else M.descendantsIn entry.2 atom).card : ℝ)
   let B := ∏ entry ∈ pieces, coefficient entry ^ (5 / 6 : ℝ) * scale ^ entry.2.card
   have coefficientOne (entry : Bool × Finset M.Atom) : 1 ≤ coefficient entry := by
-    apply Finset.one_le_prod
+    apply Finset.one_le_prod₀
     intro atom member
     have selfMember : atom ∈ (if entry.1 then M.ancestorsIn entry.2 atom
         else M.descendantsIn entry.2 atom) := by
@@ -95,7 +95,7 @@ theorem same_prefactor_projected_volume_le_real_power_loss
   have tauPositive : 0 < (tau.1 : ℝ) := by exact_mod_cast tau.2
   change 1 ≤ B ∧ _
   refine ⟨?_, ?_⟩
-  · apply Finset.one_le_prod
+  · apply Finset.one_le_prod₀
     intro entry _member
     have coefficientPowerOne : 1 ≤ coefficient entry ^ (5 / 6 : ℝ) :=
       Real.one_le_rpow (coefficientOne entry) (by norm_num)

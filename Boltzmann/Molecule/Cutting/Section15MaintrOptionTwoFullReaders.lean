@@ -119,7 +119,6 @@ theorem section15MaintrUpOptionTwoReadResult_forget :
   dsimp only [Section15MacroSweepResult.dataFields]
   rw [section15Read_macro_transport_finish_outputs,
     section15Read_macro_transport_finish_residuals, section15Read_macro_transport_finish_remainder]
-  rfl
 
 end
 end Boltzmann.Molecule.MoleculeData

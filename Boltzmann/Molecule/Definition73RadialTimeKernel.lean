@@ -41,7 +41,7 @@ theorem measurableEmbedding_definition73JointIncomingRadius (d : ℕ) :
           p.2 ∈ definition73IncomingTimes p.1.1 p.1.2} =>
       (p.1.1, ‖p.1.1.1 + p.1.2 • p.1.1.2‖)) := by
   change MeasurableEmbedding
-    ({p : (Velocity d × Velocity d) × ℝ | ⟪p.1.2, p.1.1 + p.2 • p.1.2⟫_ℝ < 0}.restrict
+    ({p : (Velocity d × Velocity d) × ℝ | ⟪p.1.2, p.1.1 + p.2 • p.1.2⟫_ℝ < 0}.domRestrict
       (fun p => (p.1, ‖p.1.1 + p.2 • p.1.2‖)))
   apply ContinuousOn.measurableEmbedding
     ((isOpen_lt (by fun_prop : Continuous (fun p : (Velocity d × Velocity d) × ℝ =>

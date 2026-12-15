@@ -845,10 +845,14 @@ theorem componentFactorCore_prod (output : PerLeafCore constants input)
     rfl
   rw [goodAlign.symm, fourAlign.symm]
   congr 1
-  all_goals first
-    | rfl
-    | (congr 1; congr 1; congr 1; apply congrArg List.length; apply List.filter_congr;
-       intro x _; exact decide_eq_decide.mpr Iff.rfl)
+  all_goals
+    congr 1
+    congr 1
+    congr 1
+    apply congrArg List.length
+    apply List.filter_congr
+    intro x _
+    exact decide_eq_decide.mpr Iff.rfl
 
 /-! ## The empty-end product -/
 

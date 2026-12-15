@@ -88,7 +88,8 @@ theorem full_sourcePiece_cutAllO_dataIso
     let native := wholeDeletion.layerCutOriginalLineEquiv layer original
     have forward : iso.incidenceIso.lineEquiv native = line := by
       rw [lines]
-      simp only [native, original, Equiv.trans_apply, Equiv.symm_apply_apply, Equiv.apply_symm_apply]
+      simp only [native, original, Equiv.trans_apply, Equiv.symm_apply_apply]
+      rw [Equiv.apply_symm_apply, Equiv.apply_symm_apply]
     have inverse : iso.incidenceIso.lineEquiv.symm line = native :=
       (iso.incidenceIso.lineEquiv.symm_apply_eq).mpr forward.symm
     rw [inverse]
@@ -104,7 +105,8 @@ theorem full_sourcePiece_cutAllO_dataIso
     let native := wholeDeletion.layerCutOriginalLinkEquiv layer original
     have forward : iso.incidenceIso.linkEquiv native = link := by
       rw [links]
-      simp only [native, original, Equiv.trans_apply, Equiv.symm_apply_apply, Equiv.apply_symm_apply]
+      simp only [native, original, Equiv.trans_apply, Equiv.symm_apply_apply]
+      rw [Equiv.apply_symm_apply, Equiv.apply_symm_apply]
     have inverse : iso.incidenceIso.linkEquiv.symm link = native :=
       (iso.incidenceIso.linkEquiv.symm_apply_eq).mpr forward.symm
     rw [inverse]
