@@ -41,7 +41,7 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance printedHistory_standardBorel : StandardBorelSpace
+instance printedHistory_standardBorel : StandardBorelSpace
     (Definition73BottomEndPhaseConfiguration d M ×
       (M.Atom → Definition73LocalPhaseTimeOutput d)) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance

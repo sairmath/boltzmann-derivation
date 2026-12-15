@@ -37,13 +37,13 @@ abbrev FullSource (parameters : Proposition325Parameters)
   {choice : SourceChoice (normalizedSections parameters) layer.1 H //
     ∀ piece, ((sequence (normalizedSections parameters) choice).pieces piece).1.data.IsFull}
 
-private instance fullSourceFinite (parameters : Proposition325Parameters)
+instance fullSourceFinite (parameters : Proposition325Parameters)
     (layer : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Finite (FullSource parameters layer H) := by
   letI := sourceChoice_finite (normalizedSections parameters) layer.1 H
   infer_instance
 
-private instance fullSourceFintype (parameters : Proposition325Parameters)
+instance fullSourceFintype (parameters : Proposition325Parameters)
     (layer : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Fintype (FullSource parameters layer H) := Fintype.ofFinite _
 
@@ -158,8 +158,8 @@ variable (Q : Finset ℕ) (positiveQ : ∀ label ∈ Q, 1 ≤ label)
 
 private abbrev NextChoice := Choice (normalizedSections parameters (layer.1 + 1) Q)
 
-private instance nextChoiceFinite : Finite (NextChoice parameters layer Q) := choice_finite _
-private instance nextChoiceFintype : Fintype (NextChoice parameters layer Q) := Fintype.ofFinite _
+instance nextChoiceFinite : Finite (NextChoice parameters layer Q) := choice_finite _
+instance nextChoiceFintype : Fintype (NextChoice parameters layer Q) := Fintype.ofFinite _
 
 private def nextMarked (choice : NextChoice parameters layer Q) :
     Definition514MarkedExactFAtRoot (layerCaps parameters (layer.1 + 1)) (layer.1 + 1) Q where

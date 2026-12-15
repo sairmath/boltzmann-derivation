@@ -59,7 +59,7 @@ theorem isOpen_matchingRawBranchDomain {d N m : ℕ} (ε : ℝ)
   apply isOpen_iInter_of_finite
   intro e
   by_cases reflected : σ e = true
-  · simpa only [reflected, true_implies, setOf_mem_eq] using
+  · simpa only [reflected, true_implies, Set.ofPred_mem_eq] using
       isOpen_oneCollisionRawDomain (d := d) ε (M.left e) (M.right e)
   · simpa only [reflected, Bool.false_eq_true, false_implies, ofPred_true] using
       (isOpen_univ : IsOpen (Set.univ : Set (Boltzmann.Configuration d N)))

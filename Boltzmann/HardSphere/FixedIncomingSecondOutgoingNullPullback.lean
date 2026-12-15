@@ -133,7 +133,7 @@ in every dimension at least two. The proof uses its explicit inverse and
 differentiable-image nullity, not an unproved submersion principle. -/
 theorem quasiMeasurePreserving_secondOutgoingNormalInvolution
     (hd : 2 ≤ d) (u : Boltzmann.Velocity d) (hu : u ≠ 0) :
-    Measure.QuasiMeasurePreserving (secondOutgoingNormalInvolution u)
+    MeasureTheory.QuasiMeasurePreserving (secondOutgoingNormalInvolution u)
       (volume : Measure (Boltzmann.Velocity d)) volume := by
   have hm : Measurable (secondOutgoingNormalInvolution u) := by
     unfold secondOutgoingNormalInvolution
@@ -300,7 +300,7 @@ pulls back ambient null sets for each fixed incoming velocity, under partner
 volume times the full unnormalized collision sphere measure. -/
 theorem quasiMeasurePreserving_postPartnerVelocity_fixedIncoming
     (hd : 2 ≤ d) (v : Boltzmann.Velocity d) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun p : Boltzmann.Velocity d × CollisionNormal d => postPartnerVelocity v p.1 p.2)
       ((volume : Measure (Boltzmann.Velocity d)).prod (collisionSphereMeasure d))
       volume := by

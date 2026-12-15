@@ -70,7 +70,7 @@ def topLineAutomorphismGroup (M : LabeledMolecule) :
     rw [← read]
     rfl
 
-private instance topLineAutomorphismGroup_finite (M : LabeledMolecule) :
+instance topLineAutomorphismGroup_finite (M : LabeledMolecule) :
     Finite (topLineAutomorphismGroup M) := inferInstance
 
 private theorem topLineAutomorphismGroup_exists_iso (M : LabeledMolecule)
@@ -110,7 +110,7 @@ private def topPlacementAction (M : LabeledMolecule) (N : ℕ)
     rw [fixed]
     exact p.2 line root⟩
 
-private instance topPlacementMulAction (M : LabeledMolecule) (N : ℕ) :
+instance topPlacementMulAction (M : LabeledMolecule) (N : ℕ) :
     MulAction (topLineAutomorphismGroup M) (RootFixedPlacement N M) where
   smul := topPlacementAction M N
   one_smul p := by
@@ -1734,7 +1734,7 @@ def actualPositiveTruncationWholeClassPLUS {d : ℕ} {caps : MoleculeData.Defini
       first.1.molecule.wellFormed.definition73AtomBranchPresentationFamily
       second.1.molecule.wellFormed.definition73AtomBranchPresentationFamily)
 
-private instance actualPositiveTruncationSource_finite {parameters : Proposition325Parameters}
+instance actualPositiveTruncationSource_finite {parameters : Proposition325Parameters}
     (i : PositiveCumulantLayerIndex parameters.L) (nextBound : i.1 + 1 ≤ parameters.L)
     (d s : ℕ) : Finite (ActualPositiveTruncationSource parameters i nextBound d s) := by
   dsimp only [ActualPositiveTruncationSource]

@@ -46,19 +46,19 @@ private theorem anchor_full (cls : SupportedClass (parameters := parameters) (el
 private abbrev terminal (cls : SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   (fullErrorRetainedOneLayer (identityRetained cls)).molecule
 
-private instance errorFinite : Finite
+instance errorFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance errorFintype : Fintype
+instance errorFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
+instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   Subtype.fintype (fun cls => ∃ present : Nonempty (Anchor cls),
     (Classical.choice present).representative.1.data.IsFull)
-private instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
-private instance prefixFintype (H : Finset ℕ) : Fintype (FullSource parameters (prefixLayer two) H) :=
+instance prefixFintype (H : Finset ℕ) : Fintype (FullSource parameters (prefixLayer two) H) :=
   Fintype.ofFinite _
-private instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
+instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
 
 private def sourceForImage
     (target : ↥(identitySourceTargetImage (s := s) two hd compatible terminalRootCap)) : Source (s := s) two :=

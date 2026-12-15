@@ -100,7 +100,7 @@ private def equation588PieceExactLayerLineEquiv
     (equation588Piece_singleLayerAt sequence piece)).symm.trans
       (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece)
 
-@[simp] private theorem equation588PieceExactLayerLineEquiv_value
+@[simp] theorem equation588PieceExactLayerLineEquiv_value
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (line : (sequence.pieces piece).1.data.ExactLayerLine
@@ -108,7 +108,7 @@ private def equation588PieceExactLayerLineEquiv
     (equation588PieceExactLayerLineEquiv sequence piece line).1 =
       equation588PieceLineToCandidateRaw sequence piece line.1 := rfl
 
-@[simp] private theorem equation588CandidateRawAtom_kind
+@[simp] theorem equation588CandidateRawAtom_kind
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (atom : (sequence.pieces piece).1.data.incidence.Atom) :
@@ -283,7 +283,7 @@ private def equation588ExactLayerClusterEquiv
     fun first second =>
       (equation588ExactSameLayerCluster_iff sequence piece first second).symm
 
-@[simp] private theorem equation588ExactLayerComponentEquiv_componentOfLine
+@[simp] theorem equation588ExactLayerComponentEquiv_componentOfLine
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (line : (sequence.pieces piece).1.data.ExactLayerLine
@@ -295,7 +295,7 @@ private def equation588ExactLayerClusterEquiv
         (equation588CandidatePieceLayer (ell := ell) piece)
         (equation588PieceExactLayerLineEquiv sequence piece line) := rfl
 
-@[simp] private theorem equation588ExactLayerClusterEquiv_clusterOfLine
+@[simp] theorem equation588ExactLayerClusterEquiv_clusterOfLine
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (line : (sequence.pieces piece).1.data.ExactLayerLine
@@ -722,7 +722,7 @@ private def equation588PieceLayerCAtomEquiv
           (equation588Piece_singleLayerAt sequence piece) sourceAtom⟩, ?_⟩
       exact Subtype.ext (Subtype.ext atomName)⟩
 
-@[simp] private theorem equation588PieceLayerCAtomEquiv_value
+@[simp] theorem equation588PieceLayerCAtomEquiv_value
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (atom : (sequence.pieces piece).1.data.LayerCAtom
@@ -962,7 +962,7 @@ private def equation588LayerCSkeletonBondEquiv
         (equation588LayerCSkeletonBondToCandidate_firstEdge_represents sequence piece bond)
         bondRep⟩
 
-@[simp] private theorem equation588LayerCSkeletonBondEquiv_lowerEndpoint
+@[simp] theorem equation588LayerCSkeletonBondEquiv_lowerEndpoint
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (bond : (sequence.pieces piece).1.data.LayerCSkeletonBond
@@ -979,7 +979,7 @@ private def equation588LayerCSkeletonBondEquiv
   (Classical.choose_spec
     (equation588LayerCSkeletonBond_forward_exists sequence piece bond)).2.2.1
 
-@[simp] private theorem equation588LayerCSkeletonBondEquiv_upperEndpoint
+@[simp] theorem equation588LayerCSkeletonBondEquiv_upperEndpoint
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (bond : (sequence.pieces piece).1.data.LayerCSkeletonBond
@@ -1195,7 +1195,7 @@ private def equation588PieceLayerAtomEquiv
     (equation588PieceAtomEquivCandidateAtomsAt
       sequence piece).right_inv atom
 
-@[simp] private theorem equation588PieceLayerAtomEquiv_value
+@[simp] theorem equation588PieceLayerAtomEquiv_value
     (sequence :
       Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
@@ -1323,7 +1323,7 @@ private def equation588LayerComponentEquiv
       (equation588SameBondComponentWithin_iff
         sequence piece first second).symm
 
-@[simp] private theorem equation588LayerComponentEquiv_atomBondComponent
+@[simp] theorem equation588LayerComponentEquiv_atomBondComponent
     (sequence :
       Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
@@ -1536,7 +1536,7 @@ private def equation588BottomLayerLineEquiv
   right_inv line := (equation588PieceLineEquivCandidateLinesOccurringAt sequence
     (equation588FirstPositiveLayer ell)).right_inv line
 
-@[simp] private theorem equation588BottomLayerLineEquiv_value
+@[simp] theorem equation588BottomLayerLineEquiv_value
     (sequence : Section15StructuralSequence parameters ell H)
     (line : (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.BottomLayerLine) :
     (equation588BottomLayerLineEquiv sequence line).1 =
@@ -1653,7 +1653,7 @@ private def equation588PieceLayerOAtomEquiv
           (equation588Piece_singleLayerAt sequence piece) sourceAtom⟩, ?_⟩
       exact Subtype.ext (Subtype.ext atomName)⟩
 
-@[simp] private theorem equation588PieceLayerOAtomEquiv_value
+@[simp] theorem equation588PieceLayerOAtomEquiv_value
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (atom : (sequence.pieces piece).1.data.LayerOAtom
@@ -1674,7 +1674,7 @@ private def equation588ExactLayerOBottomPortEquiv
   equation588LocalAtomPortSideFiberEquivCandidateRaw
     (sequence := sequence) ⟨piece, atom.1.1⟩ .bottom
 
-@[simp] private theorem equation588ExactLayerOBottomPortEquiv_value
+@[simp] theorem equation588ExactLayerOBottomPortEquiv_value
     (sequence : Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (atom : (sequence.pieces piece).1.data.LayerOAtom
@@ -1863,7 +1863,7 @@ private def equation588PieceIndexEquivCandidateLayer :
   left_inv piece := by rfl
   right_inv layer := by rfl
 
-@[simp] private theorem equation588PieceIndexEquivCandidateLayer_apply
+@[simp] theorem equation588PieceIndexEquivCandidateLayer_apply
     (piece : PositiveCumulantLayerIndex ell.1) :
     equation588PieceIndexEquivCandidateLayer piece =
       equation588CandidatePieceLayer (ell := ell) piece := rfl

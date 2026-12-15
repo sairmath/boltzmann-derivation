@@ -45,7 +45,7 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)

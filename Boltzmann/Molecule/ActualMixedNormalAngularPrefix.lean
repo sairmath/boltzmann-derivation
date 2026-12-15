@@ -184,7 +184,7 @@ def remainingSource (chain : Prefix tree) (d : ℕ) (epsilon : ℝ) :
     Measure (Definition73AllEdgeRealAssociatedVariables d (remainderData chain).incidence) :=
   regularSource (remainderData chain) (remainderWellFormed chain) d epsilon
 
-private instance remainingSource_sfinite (chain : Prefix tree) (d : ℕ) (epsilon : ℝ) :
+instance remainingSource_sfinite (chain : Prefix tree) (d : ℕ) (epsilon : ℝ) :
     SFinite (remainingSource chain d epsilon) :=
   (remainderWellFormed chain).parentAcyclic.definition73AtomLinearization.sFinite_definition73ScheduledRegularJointMeasure
     (remainderWellFormed chain).definition73AtomBranchPresentationFamily epsilon

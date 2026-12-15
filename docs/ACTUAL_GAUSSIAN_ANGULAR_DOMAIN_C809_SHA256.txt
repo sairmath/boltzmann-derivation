@@ -1,2 +1,0 @@
-ff914edf113e0b0f964ea65e12b4f3182214a66132441432c1f1c2fc9547ff26  Boltzmann/Molecule/ActualAngularDomainMajorant.lean
-e80557bcf3524be486f83f190bdf219a8fd73c0ef1a5d272e74a93c9089be8ae  Boltzmann/Estimates/ActualGaussianAngularDomain.lean

@@ -57,7 +57,7 @@ theorem alexanderFiniteWindowShift_source
       alexanderOrdinaryFiniteWindowDomain d N hε T := by
   simp only [alexanderFiniteWindowShift, OpenPartialHomeomorph.symm_source,
     OpenPartialHomeomorph.lift_openEmbedding_target, IsOpenEmbedding.toOpenPartialHomeomorph_target,
-    Subtype.range_coe_subtype, setOf_mem_eq]
+    Subtype.range_coe_subtype, Set.ofPred_mem_eq]
 
 /-- The target is precisely the full actual finite-time image, not
 the entire quotient or an assumed invariant finite-window carrier. -/

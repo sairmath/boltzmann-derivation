@@ -39,7 +39,7 @@ def canonicalPhysicalInput {d : ℕ} (initial : Definition51FullConfiguration d 
 
 /-- The actual projection pulls back ordinary-volume null sets. -/
 theorem canonicalPhysicalInput_quasiMeasurePreserving (d : ℕ) :
-    Measure.QuasiMeasurePreserving (canonicalPhysicalInput M bounds (d := d)) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (canonicalPhysicalInput M bounds (d := d)) volume volume := by
   have result := (configuration_restrict_quasiMeasurePreserving
     (d := d) (canonicalPhysicalInputEmbedding M bounds)).comp
     (measurePreserving_definition51FullConfigurationEquiv d N).quasiMeasurePreserving

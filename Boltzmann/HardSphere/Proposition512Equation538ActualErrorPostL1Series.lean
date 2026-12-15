@@ -48,7 +48,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+noncomputable instance moleculeNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by

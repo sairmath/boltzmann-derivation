@@ -93,11 +93,11 @@ def otherBond (edgeClass : NonOwnedClass tree terminal)
 
 variable (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -145,12 +145,12 @@ private theorem embedding_owner_constant (edgeClass : OwnedClass tree terminal) 
 def ownedChains : Measure (OwnedPhases tree terminal d) :=
   Measure.pi (ownerAtChain tree terminal d)
 
-private instance ownerAtChain_sigmaFinite (edgeClass : OwnedClass tree terminal) :
+instance ownerAtChain_sigmaFinite (edgeClass : OwnedClass tree terminal) :
     SigmaFinite (ownerAtChain tree terminal d edgeClass) := by
   rw [ownerAtChain_eq_root_map]
   exact (embedding_owner_constant tree terminal d edgeClass).sigmaFinite_map
 
-private instance ownedChains_sigmaFinite : SigmaFinite (ownedChains tree terminal d) :=
+instance ownedChains_sigmaFinite : SigmaFinite (ownedChains tree terminal d) :=
   Measure.pi.sigmaFinite _
 
 def constantOwned (roots : OwnedClass tree terminal → PhasePoint d) :

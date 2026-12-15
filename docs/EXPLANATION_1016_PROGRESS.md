@@ -1,9 +1,0 @@
-# Explanation batch 1016: Complete the original O-prefix and actual some-lower operation
-
-Supply all numerical records internally from the original global inequalities and powers. Compose the existing actual ODeletionPrefix with the same complete tally, its legal cutting branch and exact final components. Prefix readers and the original regular contact phase theorem preserve epsilon, clocks, layers, original edge and target-port positions/velocities, bottom links and the genuine cut/port history. Both some-lower weak and nonweak cases give original full-M rho/C11 and all33 physical goodness. No final gain, tally, history, component budget or numeric-record oracle is assumed. Strict target exit 0 seconds 27.088.
-
-Batches 1015-1018 uses ONE isolated public audit tmp/AuditExplanation1015-1018.lean: exit 0 seconds 32.858, the public declaration use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new published dependency link was required in 1015-1018. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Batches 1015-1018 close the agreed core combinatorial operation with the original full-rho/C11 inequality in both lower-choice branches. The none branch uses the explicit Remark10.2 OWN good count and the some branch the original good count. Standalone general (13.13) is not claimed and does not block the accepted actualStage6 route. Integration/publication is separate from these local proof checks.

@@ -30,11 +30,11 @@ open Classical MeasureTheory Set
 
 noncomputable section
 
-private instance phaseTripleProductMeasureSpace (d : ℕ) :
+instance phaseTripleProductMeasureSpace (d : ℕ) :
     MeasureSpace ((Fin 3 → PhasePoint d) × PhasePoint d) :=
   Measure.prod.measureSpace (α := Fin 3 → PhasePoint d) (β := PhasePoint d)
 
-private instance phaseTripleProductMeasureSpaceSwap (d : ℕ) :
+instance phaseTripleProductMeasureSpaceSwap (d : ℕ) :
     MeasureSpace (PhasePoint d × (Fin 3 → PhasePoint d)) :=
   Measure.prod.measureSpace (α := PhasePoint d) (β := Fin 3 → PhasePoint d)
 

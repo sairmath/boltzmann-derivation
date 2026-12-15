@@ -33,7 +33,7 @@ theorem ae_exists_actualSubset_rootlessC
         (∀ component, physicalComponentBound (physicalOneLayerOfSubsetC M).molecule Lambda Gamma component) ∧
         actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1 M initial := by
   have projection := actualSubsetPhysicalOutput_quasiMeasurePreserving (d := d) lambda
-  have inverse : Measure.QuasiMeasurePreserving
+  have inverse : MeasureTheory.QuasiMeasurePreserving
       (actualSubsetPhysicalChart (d := d) lambda).symm volume volume :=
     ((measurePreserving_definition51SubsetConfigurationEquiv d lambda).symm
       (definition51SubsetConfigurationMeasurableEquiv d lambda)).quasiMeasurePreserving.comp

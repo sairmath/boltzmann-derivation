@@ -36,7 +36,7 @@ noncomputable section
 set_option autoImplicit false
 set_option warningAsError true
 
-private instance certificateIndependence_configurationSigmaFinite (d N : ℕ) :
+instance certificateIndependence_configurationSigmaFinite (d N : ℕ) :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d N)) := by
   change SigmaFinite (Measure.pi
     (fun _ : Fin N ↦ (volume : Measure (Boltzmann.PhasePoint d))))

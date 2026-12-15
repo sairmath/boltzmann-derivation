@@ -1,8 +1,8 @@
 name = "boltzmann"
-defaultTargets = ["Boltzmann"]
+defaultTargets = ["Boltzmann", "Challenge", "Solution"]
 
 # Lean options for every module of the package.  The last eight entries are
-# compatibility options for the Lean v4.35.0-rc3 / module-system port; see
+# compatibility options for the Lean v4.35.0 / module-system port; see
 # tools/palomar/COMPAT_OPTIONS.md for what each one does and why it is set.
 # (Array form, because `backward.privateInPublic` and
 # `backward.privateInPublic.warn` cannot both be TOML dotted keys.)
@@ -24,7 +24,18 @@ leanOptions = [
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.35.0-rc3"
+rev = "v4.35.0"
 
 [[lean_lib]]
 name = "Boltzmann"
+
+# The Challenge states the compared theorems with deliberate `sorry`s, whose
+# warnings must not become errors.  Challenge.lean also sets this option itself.
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+leanOptions = [["warningAsError", false]]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

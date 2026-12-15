@@ -31,7 +31,7 @@ open Definition322323GeometricDynamicsIntegral
 open scoped NNReal BigOperators ENNReal
 noncomputable section
 
-private instance positivePhysicalMarksFintype {incidence : RawIncidence}
+instance positivePhysicalMarksFintype {incidence : RawIncidence}
     (labels : LineLabeling incidence ℕ) :
     Fintype {H : Finset ℕ // H ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)

@@ -121,7 +121,7 @@ private theorem part_choice_eq {M : RawIncidence} {d : ℕ}
     q1217FiniteWitnessChoice (weakAtomPortWitnessValid D atom) state =
       q1217ActualWeakAtomPortWitnessChoice D code atom := by
   change Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M) (witnessProfile D state) = code at part
-  have profile := (Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).apply_eq_iff_eq_symm_apply.mp part
+  have profile := (Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).eq_symm_apply.symm.mp part
   have coordinate := congrFun profile atom
   change (Fintype.equivFin (Option (q1217ActualWeakAtomPortWitness M atom))).symm
       (q1217FiniteWitnessCode (weakAtomPortWitnessValid D atom) state) = _
@@ -138,7 +138,7 @@ private theorem splitting_measurable {M : RawIncidence} {d : ℕ} (D : M.Splitti
     ext state
     simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_iInter, Set.mem_ofPred_eq]
     change Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M) (witnessProfile D state) = code ↔ _
-    rw [(Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).apply_eq_iff_eq_symm_apply]
+    rw [(Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).eq_symm_apply.symm]
     exact funext_iff
   rw [description]
   apply MeasurableSet.iInter

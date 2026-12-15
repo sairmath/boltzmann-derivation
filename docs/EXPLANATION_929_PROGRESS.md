@@ -1,9 +1,0 @@
-# Explanation batch 929: Fix original prior witness coordinates by the actual prefix
-
-The original PriorAtom predicate with THIS tally-generated history produces an earlier recorded step and its strict actual terminal order. Agreement of all strictly earlier actual terminal inputs fixes the earlier causal boundary and its full native state. Genuine original contact then identifies the original signed clock and every original owned-port full phase. No caller-provided earlier index or phase-alignment certificate is used. Both compared states are genuine contact states with the SAME supplied original fixed tuple. This proves coordinate constancy; measurable reader production and the native source compatibility are separate obligations. Strict target exit 0 seconds 32.292.
-
-Batches 928–929 use ONE combined isolated public audit tmp/AuditExplanation928929.lean: exit 0 seconds 19.532, all 2 public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-Read-only dependency provenance: one missing published ActualThreeOriginalAtomReadback import from authorized commit 347720c4c62b3c3cf0cf4a9bfa97227268092ba0, with verified published/current source hash and production olean hash in tmp/Explanation929-readonly-import-closure.json. Only own overlay symlink added; no external writes, protected norm-consumer edits, full builds or old-module PASS reruns. Intermediate target logs are retained; only changed proof blocks were recompiled.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

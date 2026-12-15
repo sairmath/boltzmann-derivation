@@ -498,7 +498,7 @@ theorem lintegral_cumulantSum_le {ctx : MainEstimateContext d} {ell s : ℕ}
 private def emptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
   ⟨∅, by simp [paperParticleLabelSet]⟩
 
-@[simp] private theorem emptyPaperLabelSubset_val (s : ℕ) :
+@[simp] theorem emptyPaperLabelSubset_val (s : ℕ) :
     (emptyPaperLabelSubset s).1 = ∅ := rfl
 
 private theorem paperLabelSubset_ne_empty_iff_nonempty

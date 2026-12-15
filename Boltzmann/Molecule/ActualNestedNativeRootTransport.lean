@@ -58,25 +58,25 @@ local notation "Times" => Definition73RealAtomTimes data.incidence
 untouched variables. Copied bonds do not add native root coordinates. -/
 abbrev NativeBlock := (FF × FX) × UX
 
-private instance ffMeasureSpace : MeasureSpace FF :=
+instance ffMeasureSpace : MeasureSpace FF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf first child → PhasePoint d)
     (β := FreeRootClass data wf first child → PhasePoint d)
 
-private instance fxMeasureSpace : MeasureSpace FX :=
+instance fxMeasureSpace : MeasureSpace FX :=
   Measure.prod.measureSpace
     (α := SecondFixed data wf first child → PhasePoint d)
     (β := FixedRootClass data wf first child → PhasePoint d)
 
-private instance nativeBlockMeasureSpace :
+instance nativeBlockMeasureSpace :
     MeasureSpace (NativeBlock data wf first child d) :=
   Measure.prod.measureSpace (α := FF × FX) (β := UX)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

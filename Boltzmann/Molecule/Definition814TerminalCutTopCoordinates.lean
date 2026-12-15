@@ -264,7 +264,7 @@ theorem nativeComplementTopSplit_symm_fixed
   rw [nativeComplementTopSplit_apply] at readback
   exact congrFun (congrArg Prod.snd readback) line
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

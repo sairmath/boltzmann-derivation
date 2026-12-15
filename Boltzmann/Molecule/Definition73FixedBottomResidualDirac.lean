@@ -174,7 +174,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_zero_of_no_residual
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) = 0 := by
     apply Measure.measure_univ_eq_zero.mp
     rw [he.comap_apply, Set.image_univ]
-    exact (dirac_eq_zero_iff_not_mem he.measurableSet_range).mpr hnot
+    exact (dirac_eq_zero_iff_notMem he.measurableSet_range).mpr hnot
   simp [definition73FixedBottomResidualDiracMeasure, hz]
 
 end

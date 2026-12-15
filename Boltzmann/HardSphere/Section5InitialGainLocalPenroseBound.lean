@@ -76,7 +76,7 @@ private theorem mem_support (G : Finset (Sym2 (Vertex (H0 := H0))))
 
 private abbrev Edge (A : Finset (Sym2 (Vertex (H0 := H0)))) := {pair // pair ∈ A}
 
-private noncomputable instance edgeOrder (A : Finset (Sym2 (Vertex (H0 := H0)))) :
+noncomputable instance edgeOrder (A : Finset (Sym2 (Vertex (H0 := H0)))) :
     LinearOrder (Edge A) := (Fintype.equivFin (Edge A)).linearOrder
 
 private def data (A : Finset (Sym2 (Vertex (H0 := H0)))) :

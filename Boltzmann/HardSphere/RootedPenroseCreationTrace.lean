@@ -1160,6 +1160,7 @@ theorem oAtomEquivFin_snoc_insertedOAtom
         created.creation.insertedOAtom =
       finalCreationIndex prior created := by
   simp [oAtomEquivFin, finalCreationIndex]
+  rfl
 
 @[simp]
 theorem oAtomEquivFin_snoc_retainedOAtom
@@ -1186,6 +1187,7 @@ theorem oAtomEquivFin_snoc_retainedOAtom
           (created.creation.optionToOAtom (some atom)) = some atom :=
     created.creation.oAtomEquivOption.apply_symm_apply (some atom)
   simp [oAtomEquivFin, priorCreationIndex, hoption]
+  exact finSuccEquivLast_symm_some _
 
 /-- Cast chronological indices to list indices using the exact equality
 between chain length and schedule length. -/

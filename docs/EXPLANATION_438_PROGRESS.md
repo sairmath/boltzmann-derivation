@@ -1,5 +1,0 @@
-# Explanation batch 438: physical Good33B witnesses under the original D
-
-For a parent-convex selected carrier, the existing actual physical splitting-data reader retains epsilon, atom clocks and the original velocity at every literal port. Decode the same two C-atoms and the same two end ports from a native Good33B witness. Batch 437 preserves the end predicate, and the positive original velocity separation proves that the decoded edges are distinct. The same witness establishes Good33B for the decoded original 33B piece under the original D.
-
-The native data is exactly p1218_actual_output_splittingData applied to this D, not an arbitrary new D; no diagonal assignment or replacement execution is introduced. Convexity is explicit source geometry and must still be supplied by the original band/layer construction. Strict target and isolated public audit pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets, with std3 only. Whole (12.11) remains open.

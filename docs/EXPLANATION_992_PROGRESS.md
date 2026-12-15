@@ -1,9 +1,0 @@
-# Explanation batch 992: Derive the original none-band gain from actual Remark 10.2 good pieces
-
-For the same source-selected free half-band tally, derive actual supported OWN-pair density using endpoint injection and fibers of size at most two. Combine its real Remark 10.2 good count with the proved capacity eight to obtain rhoThird/64 <= good. Absorb the actual Four budget with the original hundred-power constants, yielding both c4 inverse times rhoThird and c11 inverse times original pre-deletion rho as lower bounds for the same physical gain. Original D.initialLink is retained; the Remark 10.2 link relation is an explicit separate argument and actual chronological history belongs to this same tally. No raw-link degree bound, supplied final count, renamed far count, integral construction, constant change or new dependency. The weaker auxiliary 1/64 is explicit and suffices for the original final constants. This free-band theorem does not yet assert whole-N composition or all-branch Chapter 12 closure. Strict target exit 0 seconds 162.466.
-
-Batch 992 uses ONE isolated public audit tmp/AuditExplanation992.lean: exit 0 seconds 28.85, the public declaration use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new published dependency link was required in992. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -55,26 +55,26 @@ local notation "FX" => FXBlock data wf first child d
 
 /- Name the standard product instances explicitly, as in the existing
 selected-time product charts. These are definitionally native volumes. -/
-private instance ffMeasureSpace : MeasureSpace FF :=
+instance ffMeasureSpace : MeasureSpace FF :=
   Measure.prod.measureSpace (α := UFF) (β := RF)
 
-private instance fxMeasureSpace : MeasureSpace FX :=
+instance fxMeasureSpace : MeasureSpace FX :=
   Measure.prod.measureSpace (α := UFX) (β := RX)
 
-private instance rootCoordinatesMeasureSpace : MeasureSpace (UF × R) :=
+instance rootCoordinatesMeasureSpace : MeasureSpace (UF × R) :=
   Measure.prod.measureSpace (α := UF) (β := R)
 
-private instance untouchedPairMeasureSpace : MeasureSpace (UFF × UFX) :=
+instance untouchedPairMeasureSpace : MeasureSpace (UFF × UFX) :=
   Measure.prod.measureSpace (α := UFF) (β := UFX)
 
-private instance rootPairMeasureSpace : MeasureSpace (RF × RX) :=
+instance rootPairMeasureSpace : MeasureSpace (RF × RX) :=
   Measure.prod.measureSpace (α := RF) (β := RX)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

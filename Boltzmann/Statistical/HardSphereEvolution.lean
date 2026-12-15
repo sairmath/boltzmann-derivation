@@ -270,7 +270,7 @@ theorem originalEvolvedSectorDensity_certificate_independent
     originalEvolvedSectorDensity h₁ t W =ᵐ[volume]
       originalEvolvedSectorDensity h₂ t W := by
   let μ₁ := HardSphere.originalRegularMeasure d N ε h₁.exceptional
-  have hcoe_quasi : Measure.QuasiMeasurePreserving
+  have hcoe_quasi : MeasureTheory.QuasiMeasurePreserving
       ((↑) : HardSphere.OriginalRegularConfiguration d N ε h₁.exceptional →
         Boltzmann.Configuration d N) μ₁ volume := by
     constructor

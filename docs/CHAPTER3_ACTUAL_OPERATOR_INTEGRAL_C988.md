@@ -1,9 +1,0 @@
-# Chapter 3 actual operator and integral interface
-
-The actual AllO replay now exposes the signed operator and the signed nonroot marginal in Definitions 3.22--3.23. Both use the original mixed molecule's named reduction indicator, original transport time, O-atom parity, and literal Q with its birth clocks, spatial translation, initial links, and epsilon factor. The existing unsigned integral remains an extended nonnegative integral and may be infinite.
-
-Every indicator-supported endpoint fiber is finite by the proved physical predecessor theorem. Consequently its series is summable for every real density at every output; no finiteness of the entire ungated replay fiber is asserted. Signed operator naturality holds on one output conull set before all real densities. Signed integral naturality and equivalence of the actual section integrability domains hold on one root conull set before all density and boundary choices. The totalized Bochner definition does not assert integrability at every root.
-
-The implementation is [Definition322323ActualOperatorIntegral.lean](../Boltzmann/HardSphere/Definition322323ActualOperatorIntegral.lean). It reuses the existing unsigned operator, unsigned integral, exact coordinate maps, and support naturality. It does not assume a total certified dynamics object or a new mathematical external input.
-
-This interface still requires identification of its actual AllO replay with the faithful geometric prescription of Definition 3.17 on the appropriate supported domain. The old replay does not inspect layer times, so the missing identification cannot be replaced by a renaming or asserted for arbitrary histories. Chapter 3 is not declared complete by this interface alone. The O-deletion domain in Definitions 3.10--3.11 is recorded in [MOLECULE_SCOPE.md](MOLECULE_SCOPE.md); the proof of Proposition 3.25 remains in Chapters 4--5 and is outside this local closure.

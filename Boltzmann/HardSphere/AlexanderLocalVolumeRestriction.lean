@@ -54,10 +54,10 @@ theorem measurePreserving_sourceTarget_of_global_ae
     MeasurableEmbedding.subtype_coe e.open_target.measurableSet
   have sourceMap : ν.map sourceInclusion = μ.restrict e.source := by
     rw [sourceEmbedding.map_comap]
-    simp only [sourceInclusion, Subtype.range_coe_subtype, setOf_mem_eq]
+    simp only [sourceInclusion, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
   have targetMap : ν'.map targetInclusion = μ.restrict e.target := by
     rw [targetEmbedding.map_comap]
-    simp only [targetInclusion, Subtype.range_coe_subtype, setOf_mem_eq]
+    simp only [targetInclusion, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
   have mappedSame : ∀ᵐ x ∂ν.map sourceInclusion, x ∈ e.source → e x = F x := by
     rw [sourceMap]
     exact ae_restrict_of_ae same

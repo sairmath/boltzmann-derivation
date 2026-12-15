@@ -96,7 +96,7 @@ private theorem postVelocity_eq_add_inner_sub_smul
 pulls back ambient null sets under partner volume times the full sphere measure.
 No velocity-pair result is restricted to a fixed incoming fiber. -/
 theorem quasiMeasurePreserving_postVelocity_fixedIncoming (v : Boltzmann.Velocity d) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun p : Boltzmann.Velocity d × CollisionNormal d => postVelocity v p.1 p.2)
       ((volume : Measure (Boltzmann.Velocity d)).prod (collisionSphereMeasure d))
       volume := by

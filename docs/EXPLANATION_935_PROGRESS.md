@@ -1,9 +1,0 @@
-# Explanation batch 935: Use the actual Two kernel on the same ancestor boundary
-
-The actual tree Two producer retains one native kernel with its independent scheduled ALL-fixed joint law and s-finiteness. Its every-regular-state mass is applied at the SAME terminalFixedParameters. Native and inherited presentations need not agree: actual raw-atom presentation invariance, raw-state fixed-point mass and self-contact support prove pointwise contact transfer. Under the true original scheduled joint law, inserting the actual native Two kernel preserves its full joint coupling with every original coordinate, with arbitrary measurable nonnegative tests. This is not an assumed source equality, native-volume AE restriction, or general fixed-tail factorization. Strict target exit 0 seconds 21.771.
-
-Batch 935–936 uses ONE isolated public audit tmp/AuditExplanation935936.lean: exit 0 seconds 19.982, both public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-935 uses existing dependencies. 936 adds exactly one missing read-only published dependency, Definition818ActualTerminalPrefixBoundary, authorized publication 347720c4c62b3c3cf0cf4a9bfa97227268092ba0. The own-overlay manifest tmp/Explanation936-readonly-import-closure.json records published/current source SHA256, olean SHA256 and import edges. No external writes, protected-file edits, full builds or unchanged PASS reruns. Both new strict targets passed on their first attempts.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

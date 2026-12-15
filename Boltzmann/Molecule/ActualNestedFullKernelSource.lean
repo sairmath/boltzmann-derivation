@@ -57,17 +57,17 @@ abbrev FullFixedBlock := UFX × FullFXPhases data wf first child d
 local notation "FF" => FullFreeBlock data wf first child d
 local notation "FX" => FullFixedBlock data wf first child d
 
-private instance freeRootMeasureSpace : MeasureSpace NFF :=
+instance freeRootMeasureSpace : MeasureSpace NFF :=
   Measure.prod.measureSpace (α := UFF) (β := RF)
 
-private instance fixedRootMeasureSpace : MeasureSpace NFX :=
+instance fixedRootMeasureSpace : MeasureSpace NFX :=
   Measure.prod.measureSpace (α := UFX) (β := RX)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

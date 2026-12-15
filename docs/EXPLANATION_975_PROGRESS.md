@@ -1,9 +1,0 @@
-# Explanation batch 975: Construct the explicit opposite mixed native joint kernel
-
-For opposite original fixed F.top0/G.bottom1 and G=O, constructs one s-finite native kernel BEFORE arbitrary joint tests. At EVERY boundary its measure is exactly native free-phase volume.bind of the original full backward-state kernel at the literal top chart. The same kernel gives the complete original fixed/state joint law for arbitrary nonnegative measurable joint tests. F kind, original schedule, signed clocks and all coordinates are unchanged; no first-bond-slot or F-kind hypothesis is required for this source factory. This is an actual explicit native-source identity, not equality with an independently prescribed physical conditional fiber. General actual ancestor and canonical recursive fixed-tail source compatibility, physical strict-earlier witnesses/support, spectator and full-rho payment, final12.11/general13.13/13.23, the12.18 proof within13 and physicalReduction1 remain open. No claim that native AE laws may be traced to correlated ancestor boundaries. Strict target exit 0 seconds 20.116.
-
-Batches 974–976 use ONE isolated public audit tmp/AuditExplanation974976.lean: exit 0 seconds 18.324, all three public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new published dependency link was required in974–976. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

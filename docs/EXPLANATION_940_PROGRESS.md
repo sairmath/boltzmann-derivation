@@ -1,9 +1,0 @@
-# Explanation batch 940: Identify the actual O backward append and full conditional rest
-
-At each strict O contact, the constructed reverse-live law has unit Dirac mass at the unchanged whole live tuple and original signed clock. The next backward-prefix measure is exactly the old backward-prefix measure mapped by literal append. Keeping the true suffix kernel then proves the exact SAME-Q joint past/future integral for any permitted remaining suffix. All earlier phase/time outputs, spectators, future coordinates and real fiber masses remain coupled. Strict target exit 0 seconds 19.891.
-
-Batch 939–941 uses ONE isolated public audit tmp/AuditExplanation939941.lean: exit 0 seconds 14.331, all six public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-Seven missing compiled dependencies were added only as read-only own-overlay links to authorized publication 347720c4c62b3c3cf0cf4a9bfa97227268092ba0: SingleLineNativeSplit, IntermediateAnchorKernel and IntermediateFiberReadback (939); ActualThreeOJointExtraction, ActualLiteralOAngularIntegral, ActualTerminalOAngularReadback and ActualNativeOneFixedOInsertion (941). Exact published/current source and olean SHA256 plus import edges are recorded in tmp/Explanation939-readonly-import-closure.json and tmp/Explanation941-readonly-import-closure.json. No external writes, full build, protected-file edit or unchanged PASS rerun. Failed strict attempts and repairs remain recorded; default budgets unchanged.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

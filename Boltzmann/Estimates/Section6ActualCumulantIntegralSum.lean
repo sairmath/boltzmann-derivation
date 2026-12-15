@@ -33,13 +33,13 @@ open scoped NNReal ENNReal BigOperators
 
 noncomputable section
 
-private instance sourceFinite (parameters : Proposition325Parameters)
+instance sourceFinite (parameters : Proposition325Parameters)
     (ell : PositiveCumulantLayerIndex parameters.L) (Q : Finset ℕ) :
     Finite (FullSource parameters ell Q) := by
   letI := sourceChoice_finite (normalizedSections parameters) ell.1 Q
   infer_instance
 
-private instance sourceFintype (parameters : Proposition325Parameters)
+instance sourceFintype (parameters : Proposition325Parameters)
     (ell : PositiveCumulantLayerIndex parameters.L) (Q : Finset ℕ) :
     Fintype (FullSource parameters ell Q) := Fintype.ofFinite _
 

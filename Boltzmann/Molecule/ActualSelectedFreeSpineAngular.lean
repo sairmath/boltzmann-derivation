@@ -221,7 +221,7 @@ instance sFinite_selectedAngleMeasure (mask : Mask spine) (d : ℕ) :
   | sameSideTwo _ _ _ _ _ _ ih => exact ih
   | mixedTwo _ _ _ _ _ _ _ _ _ _ _ ih => exact ih
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

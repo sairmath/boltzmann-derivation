@@ -130,7 +130,7 @@ private theorem reverse_prefix_time_tendsto_right (T u : ℝ≥0) :
   constructor
   · exact (show ContinuousAt (fun s : ℝ≥0 => T - s) u by fun_prop).tendsto.mono_left
       nhdsWithin_le_nhds
-  · exact Filter.eventually_of_mem self_mem_nhdsWithin (fun s hs => tsub_le_tsub_left hs T)
+  · exact Filter.eventually_of_mem self_mem_nhdsWithin (fun s hs => Set.mem_Ici.mpr (tsub_le_tsub_left (Set.mem_Iic.mp hs) T))
 
 private theorem reverse_prefix_time_tendsto_left (T u : ℝ≥0) (hu : u < T) :
     Tendsto (fun s : ℝ≥0 => T - s) (𝓝[>] u) (𝓝[<] (T - u)) := by

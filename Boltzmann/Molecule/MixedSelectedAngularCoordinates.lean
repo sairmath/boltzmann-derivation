@@ -25,7 +25,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
+instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
   unfold angularMeasure
   infer_instance
 

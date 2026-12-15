@@ -1,9 +1,0 @@
-# Explanation batch 982: Supply opposed O C and O O pointwise native kernels
-
-For original opposed fixed F.top0/G.bottom1, incoming bond at arbitrary displayed slots, F=O and arbitrary G kind, regularity derives the actual legal O slots. The outgoing978 explicit kernel after literal serial-presentation swap is selected BEFORE tests and retains the full original joint law by actual joint-choice independence. SAME-kernel true L1/signed/finite-absolute gains hold at EVERY original boundary, including original O/C and O/O cases; common threshold, p+3, fixed flags, signed clocks, D and paper alternatives are unchanged. No outer null set is restricted and no equality with an independently prescribed incoming conditional kernel is used. General actual ancestor/canonical recursive fixed-tail compatibility, physical strict-earlier witnesses/support, spectator/full-rho payment and final12.11/general13.13/13.23/12.18within13/physicalReduction1 remain open. Strict target exit 0 seconds 14.493.
-
-Batches 981–984 use ONE isolated public audit tmp/AuditExplanation981984.lean: exit 0 seconds 16.333, all four public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new published dependency link was required in981–984. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

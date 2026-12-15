@@ -106,11 +106,11 @@ def anchoredSurfaceMeasure (epsilon : ℝ) (anchor : PhasePoint d) :
     Measure (ContactJoint d) :=
   (surfaceParameterMeasure epsilon anchor).map (surfaceDecoder epsilon anchor)
 
-private instance radialContact_finite (epsilon : ℝ) :
+instance radialContact_finite (epsilon : ℝ) :
     IsFiniteMeasure (definition73RadialContactMeasure d epsilon) :=
   ⟨lt_top_iff_ne_top.mpr (definition73RadialContactMeasure_mass d epsilon).2⟩
 
-private instance phaseVolume_sigmaFinite :
+instance phaseVolume_sigmaFinite :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance

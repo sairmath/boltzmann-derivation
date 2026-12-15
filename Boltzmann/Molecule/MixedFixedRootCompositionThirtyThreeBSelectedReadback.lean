@@ -55,7 +55,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance sFinite_actualSource_selected (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource_selected (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

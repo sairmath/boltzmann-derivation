@@ -247,7 +247,7 @@ private theorem actualSubsetPair_eventTimes_ae_disjoint
   have coordinates :=
     measurePreserving_definition51DisjointPairConfigurationMeasurableEquiv
       d first second hdisjoint
-  have pullback : Measure.QuasiMeasurePreserving
+  have pullback : MeasureTheory.QuasiMeasurePreserving
       (fun z0 : Definition51FullConfiguration d N =>
         (definition51SubsetConfigurationEquiv d first
           (definition51RestrictConfiguration first z0),

@@ -64,7 +64,7 @@ variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFor
 local notation "R" => M.Atom → Definition73LocalPhaseTimeOutput d
 local notation "C" => UnionResidual hpath presentations first second d
 
-private instance unionResidual_isAddHaar :
+instance unionResidual_isAddHaar :
     Measure.IsAddHaarMeasure (volume : Measure C) := by
   let V := UnionComplementVectorCoordinates.ComplementVectorCoordinate
     hpath presentations first second

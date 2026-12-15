@@ -1,9 +1,0 @@
-# Explanation batch 1075: the actual normalized retained-input limit
-
-The original finite surface flux is finite at every diameter and every angular tuple. The published nonnegative surface identity, applied to all measurable tests, identifies the existing scaled retained measure with the pushforward of the original angular measure weighted by its actual flux. This equality is local to the proof; no new measure or integral kernel is defined. Bochner transport gives the exact original normalized signed integral for every measurable real test, without an integrability or source-law premise.
-
-Specializing to all original bottom factors and the full original clock domain with its time cutoff yields the actual normalized retained-input/signed-surface identity at every positive diameter. The signed surface limit from 1074 therefore proves convergence of the original normalized retained input, as diameter tends to zero from above, to the existing zero-tree input integral at every root.
-
-Representative and inherited schedule/presentation compatibility, the physical summed recurrence, infinite series and prescribed-solution identification still remain. This pointwise finite-tree result does not assert the quantitative Bol-norm comparison (14.22), physical IN (14.2) or whole Chapter 14. Chapter 15 follows Chapter 14; Chapters 12–13 remain closed in their agreed scope and general 13.13 remains stopped.
-
-Three modules contain 247 source lines and four public declarations. Strict pinned Lean 4.32.1 source checks passed in 13.880, 14.785 and 14.157 seconds. The isolated four-declaration axiom audit passed in 12.779 seconds with only propext, Classical.choice and Quot.sound. Trust=0, warnings as errors, autoImplicit=false, default budgets and one own compiler were retained. Failed logs were preserved before repair; unchanged successful checks were not repeated. No new agent, task or heartbeat was created.

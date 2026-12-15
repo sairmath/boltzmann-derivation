@@ -1,9 +1,0 @@
-# Explanation batch 981: Supply parent anchored all bottom pointwise native kernels
-
-For the parent-anchored original bond F.bottom1=G.top(slot), fixed F.bottom0/G.bottom1 and arbitrary C/O kinds, regularity derives the needed O slot. Exchanging F/G argument names and swapping serial branches chooses the explicit980 native kernel BEFORE analytic tests. Actual original joint-choice independence transfers the entire joint law to the ORIGINAL supplied presentation family, while the SAME kernel retains every-input true L1/signed/absolute gains under the original common threshold and complete p+3 exponent. Original event comparisons are transported solely by norm_sub_rev and abs_sub_comm. No pointwise identification of independently chosen conditional kernels is asserted. General actual ancestor/canonical recursive fixed-tail compatibility, physical strict-earlier witnesses/support, spectator/full-rho payment and final12.11/general13.13/13.23/12.18within13/physicalReduction1 remain open. Strict target exit 0 seconds 14.46.
-
-Batches 981–984 use ONE isolated public audit tmp/AuditExplanation981984.lean: exit 0 seconds 16.333, all four public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new published dependency link was required in981–984. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

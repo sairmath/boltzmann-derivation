@@ -54,22 +54,22 @@ local notation "Free" => MoleculeData.incidence FreeData
 local notation "Joint" => Definition73RealAssociatedVariables d M ×
   Definition73FixedPhaseConfiguration d M
 
-private instance jointBorel : BorelSpace (Joint) := by
+instance jointBorel : BorelSpace (Joint) := by
   change BorelSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
+instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
   change LocallyCompactSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
+instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
   change PseudoMetrizableSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointSigmaCompact : SigmaCompactSpace (Joint) := by
+instance jointSigmaCompact : SigmaCompactSpace (Joint) := by
   change SigmaCompactSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance

@@ -41,7 +41,7 @@ variable {M N : RawIncidence} {d : ℕ}
 
 attribute [local instance 2000] Fintype.ofFinite
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

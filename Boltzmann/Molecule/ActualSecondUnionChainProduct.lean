@@ -85,7 +85,7 @@ theorem fixedRootClass_firstAffected (edgeClass : FixedRootClass data wf first c
 
 variable (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -137,12 +137,12 @@ theorem rootJoin_empty
     then pair.1 ⟨Subtype.val edgeClass, h⟩ else pair.2 ⟨Subtype.val edgeClass, h⟩) = _
   rw [dite_eq_right edgeClass.property]
 
-private instance freeRootVolume_sigmaFinite :
+instance freeRootVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FreeRootClass data wf first child → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedRootVolume_sigmaFinite :
+instance fixedRootVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedRootClass data wf first child → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

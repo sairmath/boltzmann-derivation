@@ -42,18 +42,18 @@ namespace canonicalODeletionEdgeRepresentative
 
 variable {M : RawIncidence} (site : ODeletionSite M)
 
-@[simp] private theorem first_lower :
+@[simp] theorem first_lower :
     canonicalODeletionEdgeRepresentative site site.first.lower =
       ⟨site.first.lower, site.first_lower_ne_first_upper,
         site.first_lower_ne_second_upper⟩ := by
   rw [canonicalODeletionEdgeRepresentative, dite_eq_left site.first.lower_mem_edges]
 
-@[simp] private theorem first_upper :
+@[simp] theorem first_upper :
     (canonicalODeletionEdgeRepresentative site site.first.upper).1 =
       site.first.lower := by
   rw [canonicalODeletionEdgeRepresentative, dite_eq_left site.first.upper_mem_edges]
 
-@[simp] private theorem second_lower :
+@[simp] theorem second_lower :
     (canonicalODeletionEdgeRepresentative site site.second.lower).1 =
       site.second.lower := by
   have hnotFirst : site.second.lower ∉ site.first.edges := fun h =>
@@ -62,7 +62,7 @@ variable {M : RawIncidence} (site : ODeletionSite M)
   rw [canonicalODeletionEdgeRepresentative, dite_eq_right hnotFirst,
     dite_eq_left site.second.lower_mem_edges]
 
-@[simp] private theorem second_upper :
+@[simp] theorem second_upper :
     (canonicalODeletionEdgeRepresentative site site.second.upper).1 =
       site.second.lower := by
   have hnotFirst : site.second.upper ∉ site.first.edges := fun h =>
@@ -71,7 +71,7 @@ variable {M : RawIncidence} (site : ODeletionSite M)
   rw [canonicalODeletionEdgeRepresentative, dite_eq_right hnotFirst,
     dite_eq_left site.second.upper_mem_edges]
 
-@[simp] private theorem of_not_upper (edge : M.Edge)
+@[simp] theorem of_not_upper (edge : M.Edge)
     (hFirst : edge ≠ site.first.upper)
     (hSecond : edge ≠ site.second.upper) :
     canonicalODeletionEdgeRepresentative site edge = ⟨edge, hFirst, hSecond⟩ := by
@@ -283,7 +283,7 @@ variable {M : RawIncidence} (site : ODeletionSite M)
 private abbrev target : RawIncidence :=
   canonicalODeletionIncidence site choice
 
-@[simp] private theorem atomKind_naming (atom : RetainedODeletionAtom site) :
+@[simp] theorem atomKind_naming (atom : RetainedODeletionAtom site) :
     (target site choice).atomKind (canonicalODeletionAtomNaming site atom) =
       M.atomKind atom.1 := by
   simp [target, canonicalODeletionIncidence]
@@ -306,7 +306,7 @@ private theorem representative_lineOfEdge (edge : M.Edge) :
   · rw [canonicalODeletionEdgeRepresentative, dite_eq_right hFirst,
       dite_eq_right hSecond]
 
-@[simp] private theorem lineOfEdge_edgeMap (edge : M.Edge) :
+@[simp] theorem lineOfEdge_edgeMap (edge : M.Edge) :
     (target site choice).lineOfEdge (canonicalODeletionEdgeMap site edge) =
       M.lineOfEdge edge := by
   change M.lineOfEdge
@@ -316,23 +316,23 @@ private theorem representative_lineOfEdge (edge : M.Edge) :
   rw [Equiv.symm_apply_apply]
   exact representative_lineOfEdge site edge
 
-@[simp] private theorem portEdge_naming (port : RetainedODeletionPort site) :
+@[simp] theorem portEdge_naming (port : RetainedODeletionPort site) :
     (target site choice).portEdge (canonicalODeletionPortNaming site port) =
       canonicalODeletionEdgeMap site (M.portEdge port.1) := by
   simp [target, canonicalODeletionIncidence]
 
-@[simp] private theorem portAtom_naming (port : RetainedODeletionPort site) :
+@[simp] theorem portAtom_naming (port : RetainedODeletionPort site) :
     (target site choice).portAtom (canonicalODeletionPortNaming site port) =
       canonicalODeletionAtomNaming site
         ⟨M.portAtom port.1, port.2⟩ := by
   simp [target, canonicalODeletionIncidence]
 
-@[simp] private theorem portSide_naming (port : RetainedODeletionPort site) :
+@[simp] theorem portSide_naming (port : RetainedODeletionPort site) :
     (target site choice).portSide (canonicalODeletionPortNaming site port) =
       M.portSide port.1 := by
   simp [target, canonicalODeletionIncidence]
 
-@[simp] private theorem edgeForm_naming
+@[simp] theorem edgeForm_naming
     (representative : CanonicalODeletionEdgeRepresentative site) :
     (target site choice).edgeForm
         (canonicalODeletionEdgeNaming site representative) =
@@ -563,7 +563,7 @@ private def survivingEdgeEquiv :
       dite_eq_right hSecond]
     exact (canonicalODeletionEdgeNaming site).apply_symm_apply edge.1
 
-@[simp] private theorem survivingEdgeEquiv_coe (edge : RetainedODeletionEdge site) :
+@[simp] theorem survivingEdgeEquiv_coe (edge : RetainedODeletionEdge site) :
     (survivingEdgeEquiv site choice edge).1 =
       canonicalODeletionEdgeMap site edge.1 :=
   rfl

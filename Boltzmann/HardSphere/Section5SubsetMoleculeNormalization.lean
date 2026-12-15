@@ -127,7 +127,7 @@ theorem ae_subsetNormalizedMolecule_trajectory
           (actualSubsetPhysicalChart M.particleSet
             (definition51RestrictConfiguration M.particleSet initial)) =
         moleculePartialTrajectory hd positive Lambda Gamma M initial := by
-  have inverse : Measure.QuasiMeasurePreserving
+  have inverse : MeasureTheory.QuasiMeasurePreserving
       (actualSubsetPhysicalChart (d := d) M.particleSet).symm volume volume :=
     ((measurePreserving_definition51SubsetConfigurationEquiv d M.particleSet).symm
       (definition51SubsetConfigurationMeasurableEquiv d M.particleSet)).quasiMeasurePreserving.comp

@@ -41,7 +41,7 @@ private def parameterizedSphereKernel (d : ℕ) : Kernel ℝ (Velocity d) :=
   ((Kernel.id : Kernel ℝ ℝ) ×ₖ Kernel.const ℝ (HardSphere.collisionSphereMeasure d)).map
     (fun pair : ℝ × HardSphere.CollisionNormal d ↦ pair.1 • (pair.2 : Velocity d))
 
-private instance isFiniteKernel_parameterizedSphereKernel (d : ℕ) :
+instance isFiniteKernel_parameterizedSphereKernel (d : ℕ) :
     IsFiniteKernel (parameterizedSphereKernel d) := by
   unfold parameterizedSphereKernel
   infer_instance

@@ -33,11 +33,11 @@ variable {parameters : Proposition325Parameters}
   {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
   (terminalCap : H.card ≤ parameters.A ell.1)
 
-private instance sourceFinite : Finite (FullSource parameters ell H) := by
+instance sourceFinite : Finite (FullSource parameters ell H) := by
   letI := sourceChoice_finite (normalizedSections parameters) ell.1 H
   infer_instance
 
-private instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
+instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
 
 /-- The actual representative, including its original isolated gains. -/
 def fullSourceTargetRepresentative (source : FullSource parameters ell H) :

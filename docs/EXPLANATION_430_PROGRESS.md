@@ -1,5 +1,0 @@
-# Explanation batch 430: one physical free-UP / fixed-DOWN complete tally
-
-Generate one actual free UP execution and one actual fixed counted DOWN execution, then replay these same native tallies in free-first order on their common original input. The theorem exposes both executions, both decoded lists, the original partial run and complementary tally, and their complete chronological append. Four is exactly the sum of the two native counters; there is no 33B or 44. The source budget is the original selected component number plus the original whole full components contained in the complement.
-
-Strict target and isolated public audit pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets, with std3 only. This constructs the physical branch used by Option 1(i); no supplied output tally or output cost is assumed. Applying it inside the initial band cut still requires source geometry and charging the native branch potentials to the original thin-layer selection bounds. Whole (12.11) remains open.

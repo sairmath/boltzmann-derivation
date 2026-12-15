@@ -1,5 +1,0 @@
-# Explanation batch 699: Complete original tally retains original V singletons
-
-Strengthen the actual Option 2 source construction by propagating the original V singleton property on the SAME tally and free-first replay states that carry exact additive Four and source cost. Batch 698 jointly constructs the inner cost and native V-preimage property. Every V atom lies in the original first free selection; the complementary actual fixed carrier has no V atom. Batch 695 then proves original V singleton shape on the exact two literal branch maps and their concatenation. This ONE original complete tally has no 33B/44, original G plus three source charges, and every piece meeting original V is Three or Four. No alternative tally is substituted using only an equal Four count. Physical-D weak gain is still a further step.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

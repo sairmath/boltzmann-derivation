@@ -78,7 +78,7 @@ private theorem positiveTailHead_append {d q N : ℕ}
   exact appendConfiguration_castAdd current tail particle
 
 private theorem positiveTailHead_quasiMeasurePreserving (d q N : ℕ) :
-    Measure.QuasiMeasurePreserving (positiveTailHead (d := d) (q := q) (N := N)) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (positiveTailHead (d := d) (q := q) (N := N)) volume volume := by
   let chart := configurationAppendMeasurableEquiv d q N
   have read : positiveTailHead (d := d) (q := q) (N := N) = fun whole => (chart.symm whole).1 := by
     funext whole

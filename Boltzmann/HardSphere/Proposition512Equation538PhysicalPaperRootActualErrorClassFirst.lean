@@ -33,7 +33,7 @@ derived.  No realized-support family, full complementary flow, equation-(5.6)
 bridge, post-`L1` orbit, unsigned upper term, or regular-source field occurs.
 -/
 
-private noncomputable instance actualErrorClassFirstTailVolumeSigmaFinite
+noncomputable instance actualErrorClassFirstTailVolumeSigmaFinite
     {d n : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d n)) := by
   change SigmaFinite (Measure.pi

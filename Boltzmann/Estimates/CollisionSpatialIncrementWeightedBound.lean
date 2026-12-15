@@ -131,7 +131,8 @@ theorem maxwellianWeight_mul_collisionSpatialIncrementMajorant_le
       have hs := mul_le_mul' (le_refl (ENNReal.ofReal (collisionKernel v v₁ ω)))
         (add_le_add (add_le_add (add_le_add h₁ h₂) h₃) h₄)
       rw [ENNReal.ofReal_mul (collisionKernel_nonneg v v₁ ω)]
-      convert hs using 1 <;> first | rfl | ring
+      convert hs using 1
+      ring
 
 private theorem ae_phase_ae_ae_four_weightedFactors_le
     {b : ℝ} {g : NonnegativePhaseDensity d} {C : ℝ≥0∞} (hg : Measurable g)
@@ -204,7 +205,7 @@ private theorem ae_phase_ae_ae_spatialIncrement_factor_bounds
     have transported := (MeasureTheory.QuasiMeasurePreserving.prodMap
       (measurePreserving_add_right
         (volume : Measure (Boltzmann.Position d)) h).quasiMeasurePreserving
-      (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hsource
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hsource
     simpa only [shifted, Prod.map, id_eq, maxwellianWeight] using transported
   have hshiftBound := essSup_le_of_ae_le _ hshift
   have hdeltaBound : essSup (fun z : Boltzmann.PhasePoint d ↦ maxwellianWeight b z * delta z)

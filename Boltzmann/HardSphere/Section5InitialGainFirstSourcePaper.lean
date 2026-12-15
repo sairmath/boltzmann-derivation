@@ -44,15 +44,15 @@ private def firstLayer (parameters : Proposition325Parameters) :
 private abbrev StepChoice (parameters : Proposition325Parameters) (Q : Finset ℕ) :=
   Choice (normalizedSections parameters 1 Q)
 
-private instance stepFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance stepFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Finite (StepChoice parameters Q) := choice_finite _
-private instance stepFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance stepFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Fintype (StepChoice parameters Q) := Fintype.ofFinite _
-private instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
+instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
   Fintype.ofFinite _
-private instance sourceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance sourceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Finite (SourceChoice (normalizedSections parameters) 1 Q) := sourceChoice_finite _ _ _
-private instance fullFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance fullFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Fintype (FullSource parameters (firstLayer parameters) Q) := Fintype.ofFinite _
 
 private def marked (parameters : Proposition325Parameters) (Q : Finset ℕ)

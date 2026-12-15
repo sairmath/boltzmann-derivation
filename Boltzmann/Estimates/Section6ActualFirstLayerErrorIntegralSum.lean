@@ -78,11 +78,11 @@ private abbrev Anchor (cls : Definition511FError (parameters.definition57Paramet
     (definition537PhysicalActualErrorNormalizedAdmissibleTailSubset
       (definition537Definition511FErrorParticleCount cls - s) cls le_rfl)
 
-private instance classFinite : Finite
+instance classFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance classFintype : Fintype
+instance classFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance targetFintype : Fintype
+instance targetFintype : Fintype
     (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) := Fintype.ofFinite _
 
 private theorem tensor_class_aemeasurable

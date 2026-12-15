@@ -2,6 +2,7 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Finite dependent products of ordinary densities

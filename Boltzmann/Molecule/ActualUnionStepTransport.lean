@@ -51,13 +51,13 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)
   infer_instance
 
-private instance block_sigmaFinite (mask : Finset Bool) :
+instance block_sigmaFinite (mask : Finset Bool) :
     SigmaFinite (volume : Measure (CompressedOutput d mask)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))

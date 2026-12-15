@@ -1,9 +1,0 @@
-# Explanation batch 1026: original rooted atom rigidity
-
-An original root-label automorphism fixes the root particle line. The existing Chapter 5 complete-component propagation theorem then fixes every line in that root's component. Exact predecessor counts along the original oriented line paths fix their edge positions; original same-side incidence fixes each atom. Thus a rooted connected labeled molecule has no nontrivial atom action under a root-label automorphism. Composing two isomorphisms gives independence of their actual atom maps. Neither isomorphism is required to preserve nonroot labels.
-
-The hypotheses retain the actual root-line predicate and equality of original complete-component owners for all lines. No atom-map equality or rigidity certificate is assumed. These results supply uniqueness of transport for a canonical highest-atom choice; they do not yet define an uncolored quotient selector or assert that the raw arbitrary choice in batch 1019 is isomorphism invariant. The original tree-family and class-sum obligations remain.
-
-The 115-line target passed on its first invocation in 35.933 seconds. Its two-public-declaration isolated audit passed in 31.633 seconds with only propext, Classical.choice and Quot.sound. Existing dependencies were already present. Pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets were used. No unchanged target repeat, new integral construction or full build occurred.
-
-The five production paths are the new module, root import, declaration registry, axiom registry and this record. Chapter 14 work continues before Chapter 15. Proposition 14.2 remains open at the canonical quotient choice, tree-family preservation and physical pointwise/class-sum connections; the published Chapters 12–13 scope and stopped general 13.13 are unchanged.

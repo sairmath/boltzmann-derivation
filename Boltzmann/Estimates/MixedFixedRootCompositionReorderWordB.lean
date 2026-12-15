@@ -998,7 +998,7 @@ open ActualProfileCutTree ActualNativeFreeSpine ActualGeneralFreeFullness
 open ActualNormalThreeAngularChart
 
 -- copy of the private sFinite_actualSource in MixedFixedRootCompositionReorderTrace
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

@@ -1,5 +1,0 @@
-# Explanation batch 682: Same actual inner chronology with original numerical budget
-
-The original selected source N, with the original Definition 12.12 selector and source-derived half-open PL ascent, constructs the same actual component DOWN chronology and its terminal UP. The DOWN Four sum is exactly original Definition 12.14 G; the aggregate inner Four count is at most G + 10 cFive^-1 rhoThird. All component entries remain Three/Four, and the same complete terminal UP keeps exact recorded steps, Four and native Good readers, no 33B/44, and the original upper-plus-whole-middle component budget. No final count or gain is assumed. This is a genuine sequence of native output carriers, not yet a single original physical-D tally. Physical-D weak gain and full original tally composition remain open.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

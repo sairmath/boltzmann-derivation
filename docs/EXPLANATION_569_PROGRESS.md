@@ -1,5 +1,0 @@
-# Explanation batch 569: Same physical whole good composition and numerical outer cost
-
-Build the actual complementary branch once from the same N, empty-deleted actual refinement, parent order, selected lower/upper and original source bounds. Derive its physical side geometry, then retain all literal chronological replay lists, exact additive Four count, original-D 33B and 33 goodness, raw pair gain and full band goodCount from the existing full-good composition. The SAME native outer Four is at most 20 C5^-1 rhoThird, so whole Four is at most supplied band Four plus that cost. D is the prescribed current-N D; pre-O-deletion original-M D transport is not asserted. Band completion, original Reduction 1, selector and source assumptions remain explicit.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

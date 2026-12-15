@@ -40,21 +40,21 @@ variable {data : MoleculeData} {wf : data.WellFormed} (tree : CutTree data wf) (
 private abbrev Blocks := ∀ terminal : TerminalComponent tree, TerminalBlock tree d terminal
 private abbrev Fixed := Definition73FixedPhaseConfiguration d data.incidence
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance phasePi_sigmaFinite (I : Type*) [Fintype I] :
+instance phasePi_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance realPi_sigmaFinite (I : Type*) [Fintype I] :
+instance realPi_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → ℝ)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance terminal_sigmaFinite (terminal : TerminalComponent tree) :
+instance terminal_sigmaFinite (terminal : TerminalComponent tree) :
     SigmaFinite (terminalMeasure tree d terminal) := by
   unfold terminalMeasure terminalPhaseMeasure
   infer_instance

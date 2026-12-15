@@ -1,5 +1,0 @@
-# Explanation batch 588: Preserve actual original links through the same partial prefix
-
-Compose genuine bottom-end and Link equivalences of the actual prefix. Their underlying edges agree with the existing actual edge quotient; each Link retains exactly the mapped unordered pair of original bottom ends. Actual link-pair membership is preserved and reflected, including empty ends, shared endpoints and diagonal links. Under original regular contact conditions, each transported bottom end reads the original physical phase. No target link relation, new pairing, matching assumption, all-C shortcut or arbitrary quotient section is used. Physical splitting-data and whole original operation/tally connection remain separate next work.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -117,11 +117,11 @@ def childUntouchedSplit : (UF → PhasePoint d) ≃ᵐ
   MeasurableEquiv.piEquivPiSubtypeProd (fun _ : UF => PhasePoint d)
     (fun edge => childSide data wf first child edge = true)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance secondFixedVolume_sigmaFinite :
+instance secondFixedVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FX → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

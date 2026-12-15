@@ -289,7 +289,7 @@ def normalizedPairing {data : MoleculeData} {wf : data.WellFormed}
           Q (ActualNormalCStepAngular.restore _ path site full kind shape choices.1
             epsilon state theta.1))
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

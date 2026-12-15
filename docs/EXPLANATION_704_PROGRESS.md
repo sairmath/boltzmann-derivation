@@ -1,5 +1,0 @@
-# Explanation batch 704: Actual complete tally tree and removed-atom chronology
-
-The literal recorded free-first tree terminates at the empty residue after the last recorded cut. From this same complete tally's chain and completeness, its support equals the original start and every cut has disjoint supports. Any two distinct recorded steps are compared by Definition 8.16 on this actual tree, and every atom in the earlier piece is absent from the later current state. No cut order, atom-removal witness, or alternative tally is assumed. The original physical D's OrdersBy property is separate and is not deduced from regular contact state. The tree definition uses propext and Quot.sound; all public theorems use only the standard three axioms.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

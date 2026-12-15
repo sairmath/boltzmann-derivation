@@ -41,7 +41,7 @@ variable {M : RawIncidence} {d : ℕ}
 variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)
   (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)
 
-private instance complement_standardBorel :
+instance complement_standardBorel :
     StandardBorelSpace (ComplementResidual hpath presentations selection d) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace
@@ -49,7 +49,7 @@ private instance complement_standardBorel :
       PhasePoint d) × (M.Atom → ℝ))
   infer_instance
 
-private instance bottom_standardBorel :
+instance bottom_standardBorel :
     StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace (M.BottomEnd → PhasePoint d)

@@ -77,7 +77,7 @@ theorem memLp_and_indicator_abs_le_lpNorm_of_compact
     MemLp (U.indicator Q) ∞ μ ∧
       ∀ x, |U.indicator Q x| ≤ lpNorm (U.indicator Q) ∞ μ := by
   have hLp : MemLp (U.indicator Q) ∞ μ :=
-    MemLp.indicator hU.measurableSet (hQ.memLp_top_of_hasCompactSupport compactQ μ)
+    MemLp.indicator hU.measurableSet.nullMeasurableSet (hQ.memLp_top_of_hasCompactSupport compactQ μ)
   exact ⟨hLp, indicator_abs_le_lpNorm μ U hU Q hQ.continuousOn hLp⟩
 
 end

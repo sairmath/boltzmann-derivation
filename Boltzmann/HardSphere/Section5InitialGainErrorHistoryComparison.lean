@@ -120,7 +120,7 @@ private theorem terminal_comparison :
       geometric (previousRead retained H included input.1, input.2)
   have inputRead := MeasureTheory.QuasiMeasurePreserving.prodMap
     (fullErrorSourcePreviousRead_quasiMeasurePreserving (d := d) retained H included)
-    (Measure.QuasiMeasurePreserving.id (volume : Measure R))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
   have inputGood := inputRead.ae (prior_comparison two H positiveH source hd positive tau fA boundary)
   have null : volume ((fun input : Configuration d (terminal retained).data.incidence.lineCount × R =>
       (flow input.1, input.2)) '' {input | ¬good input}) = 0 :=

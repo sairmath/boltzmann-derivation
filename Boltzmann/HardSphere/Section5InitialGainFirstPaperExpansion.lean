@@ -33,11 +33,11 @@ noncomputable section
 private abbrev StepChoice (parameters : Proposition325Parameters) (Q : Finset ℕ) :=
   Choice (normalizedSections parameters 1 Q)
 
-private instance choiceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance choiceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Finite (StepChoice parameters Q) := choice_finite _
-private instance choiceFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance choiceFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Fintype (StepChoice parameters Q) := Fintype.ofFinite _
-private instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
+instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
   Fintype.ofFinite _
 
 private def marked (parameters : Proposition325Parameters) (Q : Finset ℕ)

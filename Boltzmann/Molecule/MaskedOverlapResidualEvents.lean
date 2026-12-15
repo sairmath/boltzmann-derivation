@@ -37,18 +37,18 @@ noncomputable section
 
 variable {d : ℕ}
 
-private instance phasePolish : PolishSpace (PhasePoint d) := by infer_instance
+instance phasePolish : PolishSpace (PhasePoint d) := by infer_instance
 
-private instance remainingPolish (mask : Finset Bool) :
+instance remainingPolish (mask : Finset Bool) :
     PolishSpace (RemainingPhases d mask) := by
   change PolishSpace (Remaining mask → PhasePoint d)
   infer_instance
 
-private instance outputPolish (mask : Finset Bool) :
+instance outputPolish (mask : Finset Bool) :
     PolishSpace (CompressedOutput d mask) := by
   constructor
 
-private instance remainingSigmaFinite (mask : Finset Bool) :
+instance remainingSigmaFinite (mask : Finset Bool) :
     SigmaFinite (volume : Measure (RemainingPhases d mask)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by infer_instance
   rw [volume_pi]

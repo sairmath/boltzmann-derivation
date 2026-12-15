@@ -1,5 +1,0 @@
-# Explanation batch 572: One actual source completes the same Q with physical original-D tail
-
-Call batch 567 ONCE, retaining its entire original source/run/native/numeric/dense-E contract. For a prescribed current-N D, the band data is exactly its actual physical reader. The same retained V and existing current/native reductions instantiate batch 570, generating the tail with original (12.26). Append that tail to the SAME Q using batch 571, retaining literal chronology, exact Four sum, full good-count monotonicity, no 44, physical good 33B and the explicit inner 20*C5^-1 rho loss. No numeric/Reduction 2/run output is an added input. Original band Reduction 1, remaining alternative and printed powers/thresholds remain explicit upstream conditions. There is no second cleanup or second source selection.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

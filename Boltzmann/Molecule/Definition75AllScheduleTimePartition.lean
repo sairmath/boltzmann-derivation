@@ -324,7 +324,7 @@ def Definition75TieCoordinate
     (first second : M.Atom) (atom : M.Atom) : Prop :=
   atom = first ∨ atom = second
 
-private instance definition75TieCoordinateDecidable
+instance definition75TieCoordinateDecidable
     (first second : M.Atom) :
     DecidablePred (Definition75TieCoordinate first second) := by
   unfold Definition75TieCoordinate

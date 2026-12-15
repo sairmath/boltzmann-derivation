@@ -106,7 +106,7 @@ private theorem ambientInitial_quasiMeasurePreserving {N ell d : ℕ}
     (bounds : ∀ line, M.molecule.labels line ∈ Finset.Icc 1 N) (tau : PositiveLayerWidth)
     (schedule : M.molecule.data.incidence.Definition73AtomLinearization)
     (presentations : M.molecule.data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
-    Measure.QuasiMeasurePreserving (ambientInitial M bounds (d := d) tau)
+    MeasureTheory.QuasiMeasurePreserving (ambientInitial M bounds (d := d) tau)
       (((schedule.definition73ScheduledRegularJointMeasure presentations epsilon).restrict
         {state | state.2 ∈ definition73RealAssociatedTimeDomain M.molecule.data.layers tau}).prod volume) volume := by
   let domain : Set (Definition73AllEdgeRealAssociatedVariables d M.molecule.data.incidence) :=
@@ -127,7 +127,7 @@ private theorem ambientInitial_quasiMeasurePreserving {N ell d : ℕ}
   have same : Fintype.ofFinite M.molecule.data.incidence.BottomEnd =
       Subtype.fintype M.molecule.data.incidence.IsBottomEnd := Subsingleton.elim _ _
   rw [same] at law
-  have bottomQMP : Measure.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
+  have bottomQMP : MeasureTheory.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
     refine ⟨measurable_definition73BottomEndPhaseRestriction.comp measurable_fst, ?_⟩
     rw [law]
     exact Measure.absolutelyContinuous_restrict

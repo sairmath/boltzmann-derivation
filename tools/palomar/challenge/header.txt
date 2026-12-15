@@ -1,8 +1,10 @@
 /-!
 # Theorem 1 of Deng–Hani–Ma
 
-Statement of Theorem 1 of Y. Deng, Z. Hani, X. Ma, *Long time derivation of Boltzmann equation
-from hard sphere dynamics*, arXiv:2408.07818v3: equation (1.18) with the exponent (1.34).
+Statement of Theorem 1 of Y. Deng, Z. Hani, X. Ma, *Long time derivation of the Boltzmann
+equation from hard sphere dynamics*, arXiv:2408.07818, in the authors' revised version of
+December 2026: inequality (1.18) with the exponent `θ = θ₀ / 2`, `θ₀ = 3^{-d-8}`, of (1.34).
+Theorem 1 and equations (1.1)–(1.18), (1.34) have the same numbers in arXiv:2408.07818v3.
 
 Let `d ≥ 2`, `T ≥ 0`, `β > 0`, `A ≥ 0`, `B₀ ≥ 0`. There is `ε₀ > 0` depending only on these
 numbers such that the following holds. Let `f₀` be a probability density on `ℝ^d × ℝ^d`, finite
@@ -12,8 +14,8 @@ solve the Boltzmann equation (1.13) on `[0, T]` with `f(0) = f₀` and
 `1 ≤ s ≤ |log ε|`, and `t ∈ [0, T]`. Then the rescaled `s`-particle correlation function
 `f_s(t)` (1.11) of the grand-canonical ensemble of hard spheres of diameter `ε` (Definition 1.3:
 initial law (1.6)–(1.8) built from `f₀` with activity `ε^{-(d-1)}`, evolved by the hard-sphere
-flow (1.9)–(1.10)) satisfies `‖f_s(t) - f(t)^{⊗s} 1_{D_s^ε}‖_{L¹} ≤ ε^θ` with
-`θ = 3^{-(d+8)} / 2`, and both `f_s(t)` and `f(t)^{⊗s} 1_{D_s^ε}` are finite almost everywhere.
+flow (1.9)–(1.10)) satisfies `‖f_s(t) - f(t)^{⊗s} 1_{D_s}‖_{L¹} ≤ ε^θ` with
+`θ = 3^{-(d+8)} / 2`, and both `f_s(t)` and `f(t)^{⊗s} 1_{D_s}` are finite almost everywhere.
 
 The compared theorems are `Boltzmann.Main.theoremOneClassicalExplicitRate` (this statement, for
 every hard-sphere flow input `R`, with `ε₀` independent of `R`) and
@@ -22,20 +24,25 @@ holds for some `θ > 0`, as printed in the paper).
 
 ## Conventions
 
-* Solutions of (1.13) are classical along characteristics
-  (`FiniteIntervalClassicalBoltzmannSolution`): gain and loss terms are finite,
-  `r ↦ f(r, x + r v, v)` is differentiable within `[0, T]` with derivative
-  `Q(f, f)(r, x + r v, v)` for every `(x, v)`, and every `f(t)` is measurable and finite.
-  The paper does not fix a notion of solution; mild or weak solutions are not covered.
+* Solutions of (1.13) are classical along characteristics, as in the revised Theorem 1
+  (`FiniteIntervalClassicalBoltzmannSolution`): the gain and loss terms are finite, and
+  `r ↦ f(r, x + r v, v)` is differentiable within `[0, T]` (one-sided at the end points) with
+  derivative `Q(f, f)(r, x + r v, v)` for every `(x, v)`; in addition every `f(t)`,
+  `t ∈ [0, T]`, is measurable and finite. The continuity `(f, ∇_x f) ∈ C⁰` assumed in the
+  revised Theorem 1 is not assumed: only `f₀` is required to be differentiable in `x`. Every
+  solution admitted by the paper satisfies these hypotheses.
 * The ensemble is evolved by the flow of a hard-sphere flow input
-  `R : OriginalHardSphereRegularityInput` (Proposition 1.2, Alexander): for `N ≥ 1` particles, a
-  closed null set `Z ⊆ D_N^ε` and a measure-preserving flow on `D_N^ε \ Z` whose trajectories are
-  the unique hard-sphere trajectories of Definition 1.1, without simultaneous collisions and with
-  boundedly many collisions. The first theorem holds for every such `R`; the second shows that one
-  exists.
+  `R : OriginalHardSphereRegularityInput`, which records Proposition 1.2: for `N ≥ 1` particles,
+  a closed null set `Z ⊆ D_N` and a measure-preserving flow on `D_N \ Z` with the semigroup
+  property whose trajectories are the unique hard-sphere trajectories of Definition 1.1, without
+  simultaneous collisions and with boundedly many collisions (the bound used in the proof of
+  Proposition 1.2, due to Burago–Ferleger–Kononenko). The first theorem holds for every such `R`;
+  the second shows that one exists.
 * Densities take values in `[0, ∞]`. The `L¹` distance uses `(a - b) + (b - a)` (truncated
-  subtraction), which is `|a - b|` for finite `a, b`. The norm `Bol_β` (1.15) uses the radius `√d`
-  (as corrected by the authors). `paperTheta d = 3^{-(d+8)} / 2` is the `θ = θ₀ / 2` of (1.34).
+  subtraction), which is `|a - b|` for finite `a, b`. The norm `Bol_β` is (1.15), with the radius
+  `√d`. `paperTheta d = 3^{-(d+8)} / 2` is the `θ = θ₀ / 2` of (1.34).
+* `D_N` is the set of configurations of `N` hard spheres of diameter `ε` that do not overlap
+  (written `D_N^ε` below).
 
 ## Organisation
 
@@ -50,5 +57,7 @@ of the same type. The line `run_cmd Lean.modifyEnv (Lean.Meta.auxLemmasExt.setSt
 start of each block empties this cache, so that each block elaborates as at the start of its file
 and the auxiliary lemmas get the names they have in the development; it has no other effect. For
 the same reason `maxwellianSupBound` and `realCorrelationErrorL1` are included, although the
-statement does not use them.
+statement does not use them. The `set_option` lines at the top repeat the package options of
+`lakefile.toml` that affect elaboration, so that this file elaborates the same way when compiled
+on its own.
 -/

@@ -191,7 +191,7 @@ theorem terminalOutputComplementTopSplit_symm_fixed
   rw [MeasurableEquiv.apply_symm_apply] at readback
   exact readback.symm
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

@@ -1,5 +1,0 @@
-# Explanation batch 751: Original none source constructs one complete linked forest cutting
-
-Construct ONE actual none-band prefix and append its actual retained forest UP tail. Prefix Four is paid by ORIGINAL IioU minus Y components, tail Four by ORIGINAL upper components; their sum is the complete tally's exact budget. Reduction 1 is transported from the SAME original physical D via the real free output. Every pair of distinct nonempty native bottom ends with the first segment retained and a source internal link produces a good piece on this SAME full tally, including already-cut partners. No final gain/count oracle. Original selected-line coverage, current-effective-link degree/fiber counting, all original-link source correspondence, whole (12.11) and general (13.13) are not claimed complete.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -1,5 +1,0 @@
-# Explanation batch 586: Read original physical state through the same partial O prefix
-
-Use the existing actual partial-prefix stateTransport, not a new state map. Retained clocks equal their literal original clocks. Genuine Definition 7.3 regular contact conditions propagate to any final presentation family; their O-copy equations derive exact phase reading at EVERY original edge under the actual quotient, including excluded lower representatives and empty edges. Original strict parent-time order propagates through certified reflected parent paths. Identity and retained-O prefixes are included. No current-state phase/regularity/order assumption or artificial splitting data is introduced. This supplies physical readers; original splitting-history/link transport and a complete original-M operation/tally realization remain open.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -221,7 +221,7 @@ private theorem ODeletion.targetEdgeEquivOfSiteEq_edgeMap
         congrArg (fun site ↦ site.second.edges) site_eq]) edge
 
 @[simp]
-private theorem ODeletion.targetAtomEquivOfSiteEq_atomEquiv
+theorem ODeletion.targetAtomEquivOfSiteEq_atomEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -233,7 +233,7 @@ private theorem ODeletion.targetAtomEquivOfSiteEq_atomEquiv
   simp [ODeletion.targetAtomEquivOfSiteEq]
 
 @[simp]
-private theorem ODeletion.targetPortEquivOfSiteEq_portEquiv
+theorem ODeletion.targetPortEquivOfSiteEq_portEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -245,7 +245,7 @@ private theorem ODeletion.targetPortEquivOfSiteEq_portEquiv
   simp [ODeletion.targetPortEquivOfSiteEq]
 
 @[simp]
-private theorem ODeletion.targetLineEquiv_lineEquiv
+theorem ODeletion.targetLineEquiv_lineEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -255,7 +255,7 @@ private theorem ODeletion.targetLineEquiv_lineEquiv
   simp [ODeletion.targetLineEquiv]
 
 @[simp]
-private theorem ODeletion.targetLinkEquiv_linkEquiv
+theorem ODeletion.targetLinkEquiv_linkEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -317,7 +317,7 @@ private noncomputable def ODeletion.sameSiteTargetIncidenceIso
       first.targetLineEquiv_lineEquiv]
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_atomEquiv_atomEquiv
+theorem ODeletion.sameSiteTargetIncidenceIso_atomEquiv_atomEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -330,7 +330,7 @@ private theorem ODeletion.sameSiteTargetIncidenceIso_atomEquiv_atomEquiv
   first.targetAtomEquivOfSiteEq_atomEquiv second site_eq atom
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_edgeEquiv_edgeMap
+theorem ODeletion.sameSiteTargetIncidenceIso_edgeEquiv_edgeMap
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -341,7 +341,7 @@ private theorem ODeletion.sameSiteTargetIncidenceIso_edgeEquiv_edgeMap
   first.targetEdgeEquivOfSiteEq_edgeMap second site_eq edge
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_lineEquiv_lineEquiv
+theorem ODeletion.sameSiteTargetIncidenceIso_lineEquiv_lineEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -352,7 +352,7 @@ private theorem ODeletion.sameSiteTargetIncidenceIso_lineEquiv_lineEquiv
   first.targetLineEquiv_lineEquiv second line
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_linkEquiv_linkEquiv
+theorem ODeletion.sameSiteTargetIncidenceIso_linkEquiv_linkEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -363,7 +363,7 @@ private theorem ODeletion.sameSiteTargetIncidenceIso_linkEquiv_linkEquiv
   first.targetLinkEquiv_linkEquiv second link
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_bottomEndEquiv_bottomEndEquiv
+theorem ODeletion.sameSiteTargetIncidenceIso_bottomEndEquiv_bottomEndEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -380,7 +380,7 @@ private theorem ODeletion.sameSiteTargetIncidenceIso_bottomEndEquiv_bottomEndEqu
     first.sameSiteTargetIncidenceIso_edgeEquiv_edgeMap]
 
 @[simp]
-private theorem ODeletion.sameSiteTargetIncidenceIso_topEndEquiv_topEndEquiv
+theorem ODeletion.sameSiteTargetIncidenceIso_topEndEquiv_topEndEquiv
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -743,7 +743,7 @@ private def ODeletion.swapSurvivingEdgeEquiv
         deletion.firstReplacement deletion.secondReplacement))
 
 @[simp]
-private theorem ODeletion.swapSurvivingEdgeEquiv_val
+theorem ODeletion.swapSurvivingEdgeEquiv_val
     {source target : MoleculeData}
     (deletion : ODeletion source target)
     (edge : RetainedODeletionEdge deletion.site.swap) :

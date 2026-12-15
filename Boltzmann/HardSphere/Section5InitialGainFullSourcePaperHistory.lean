@@ -107,14 +107,14 @@ def History (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) → Type
       MoleculeNonrootConfiguration d ((source choice).pieces (nextPiece n bounded)).1.data ×
         History d n ((Nat.le_succ n).trans bounded)
 
-private instance historyMeasure (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
+instance historyMeasure (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
     MeasureSpace (History choice d n bounded)
   | 0, _ => inferInstanceAs (MeasureSpace PUnit.{1})
   | n + 1, bounded => by
       letI := historyMeasure d n ((Nat.le_succ n).trans bounded)
       exact Measure.prod.measureSpace
 
-private instance historySigmaFinite (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
+instance historySigmaFinite (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
     SigmaFinite (volume : Measure (History choice d n bounded))
   | 0, _ => by
       change SigmaFinite (Measure.dirac (PUnit.unit : PUnit.{1}))

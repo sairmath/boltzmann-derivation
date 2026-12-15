@@ -112,21 +112,21 @@ theorem topSplit_apply (hpath : M.LinePathWellFormed)
       hpath.lineEnds.lineOfEdge_topEndOf]
   · rfl
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedTopVolume_sigmaFinite :
+instance fixedTopVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedTopPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance complementTopVolume_sigmaFinite (hpath : M.LinePathWellFormed) :
+instance complementTopVolume_sigmaFinite (hpath : M.LinePathWellFormed) :
     SigmaFinite (volume : Measure (ComplementTopPhase d hpath)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance lineVolume_sigmaFinite :
+instance lineVolume_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

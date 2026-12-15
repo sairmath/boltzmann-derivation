@@ -97,11 +97,11 @@ local notation "XZ" => EmptyPhases data wf first child d
 local notation "RF" => CP → PhasePoint d
 local notation "RX" => CZ → PhasePoint d
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedRootVolume_sigmaFinite : SigmaFinite (volume : Measure RX) := by
+instance fixedRootVolume_sigmaFinite : SigmaFinite (volume : Measure RX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
@@ -238,7 +238,7 @@ theorem emptyChainProduct_eq_root_map :
         (_ : FXBond data wf first child edgeClass.val) => root)
       (fun _ => (measurable_pi_iff.mpr fun _ => measurable_id).aemeasurable)).symm
 
-private instance emptyChainProduct_sigmaFinite :
+instance emptyChainProduct_sigmaFinite :
     SigmaFinite (emptyChainProduct data wf first child d) := by
   letI : ∀ edgeClass : CZ, SigmaFinite (emptyClassChain data wf first child d edgeClass) :=
     fun edgeClass => by

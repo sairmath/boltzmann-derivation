@@ -432,7 +432,7 @@ theorem inverse_on_image (epsilon : ℝ) (bottom : Definition73BottomEndPhaseCon
   rw [inverse, project_decodedOutputs]
   exact ⟨strict, rfl, same⟩
 
-private instance union_standardBorel : StandardBorelSpace U := by
+instance union_standardBorel : StandardBorelSpace U := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace
     ((ComplementVectorCoordinate hpath presentations first second → PhasePoint d) × (M.Atom → ℝ))

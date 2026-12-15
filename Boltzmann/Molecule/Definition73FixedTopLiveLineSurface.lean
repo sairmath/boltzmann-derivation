@@ -191,7 +191,7 @@ def reverseLiveMeasure (epsilon : ℝ) (anchor : PhasePoint d) (spectators : Res
       (point.2.1, (point.2.2,
         topState first second distinct anchor spectators point.1)))
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

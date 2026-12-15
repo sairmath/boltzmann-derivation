@@ -1,5 +1,0 @@
-# Explanation batch 598: Close original whole equation on the zero-density branch
-
-An arbitrary original atom lies in its physical layer component, whose crossing line is supplied by original ExactIsF Clause (1b). That positive crossing count contributes to the original Definition 7.1 rho, proving rho > 0 without a selection or numerical oracle. Consequently rho = 0 makes the ENTIRE ORIGINAL atom carrier empty. The literal empty cutting is a complete whole tally on ORIGINAL M and SAME original D, with zero good/Four/33B/44 counts, all 33 pieces good vacuously, and whole (12.11) for any cEleven. No physical realization, regularity, selector, deletion or geometry is needed for this branch. Positive-density branches and general (13.13) remain open; no global whole-equation closure is claimed.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -40,9 +40,10 @@ velocities left-continuous; every contact `x_i(t) - x_j(t) = ε ω`, `|ω| = 1`,
 collision of `(i, j)` at `t`; particle `i` takes part in a collision at `t` exactly when `v_i` is
 discontinuous at `t`; and between collisions particles move freely (1.3).""",
 'Boltzmann.HardSphere.NoSimultaneousCollisions': """Collisions at the same time involve the same unordered pair (Proposition 1.2(1)).""",
-'Boltzmann.HardSphere.OriginalGlobalCollisionBound': """The collision times of `γ` form a finite set with at most `B` elements (Proposition 1.2(2)).""",
+'Boltzmann.HardSphere.OriginalGlobalCollisionBound': """The collision times of `γ` form a finite set with at most `B` elements (the collision bound used in the proof
+of Proposition 1.2, due to Burago–Ferleger–Kononenko).""",
 'Boltzmann.HardSphere.regularFlowTrajectory': """The trajectory `t ↦ flow t z₀` of a flow on the regular domain.""",
-'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate': """The content of Proposition 1.2 (Alexander) for fixed `d ≥ 2`, `N`, `ε > 0` and collision bound
+'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate': """The content of Proposition 1.2 (Alexander) and of the collision bound in its proof, for fixed `d ≥ 2`, `N`, `ε > 0` and collision bound
 `B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a family `flow t` (`t ≥ 0`) of
 measurable bijections of `D_N^ε \ Z` with measurable inverses such that `flow 0 = id`,
 `flow (t + s) = flow t ∘ flow s`, every `flow t` preserves Lebesgue measure, and for every
@@ -108,7 +109,7 @@ measure, `σ(E) = d · vol{r ω : 0 < r < 1, ω ∈ E}`.""",
 'Boltzmann.Kinetic.bolIntegrand': """The weighted function `e^{β |v|²} f(x, v)`.""",
 'Boltzmann.Kinetic.bolLocalSup': """`sup {e^{β |v|²} f(x, v) : |x - k| ≤ √d, v ∈ ℝ^d}` for a lattice point `k ∈ ℤ^d`.""",
 'Boltzmann.Kinetic.bolNorm': """The norm (1.15), `‖f‖_{Bol_β} = ∑_{k ∈ ℤ^d} sup_{|x - k| ≤ √d, v ∈ ℝ^d} e^{β |v|²} f(x, v)`
-in `[0, ∞]` (radius `√d` as corrected by the authors).""",
+in `[0, ∞]` (radius `√d`, as in (1.15)).""",
 'Boltzmann.Kinetic.TimeDependentDensity': """A time-dependent one-particle density `t ↦ f(t) : ℝ^d × ℝ^d → [0, ∞]`, `t ∈ ℝ`.""",
 'Boltzmann.Kinetic.paperSolutionTimeInterval': """The time interval `[0, T]`.""",
 'Boltzmann.Kinetic.IntervalClassicalBoltzmannSolution': """`f` solves the Boltzmann equation (1.13) `(∂_t + v · ∇_x) f = Q(f, f)` on `[0, T]` with

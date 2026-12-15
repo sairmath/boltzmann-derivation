@@ -1,5 +1,0 @@
-# Explanation batch 712: Read pre-deletion physical variables with the actual target tally history
-
-Compose the genuine O-deletion prefix physical transport with only the target tally's generated history fields. Prove exact original epsilon, clocks/layers at literal retained atoms, initial links at the true original bottom ends, and exact tree-order and recorded-cut-state free/bond-port readers. Under original regular contact states, every original edge phase and each target port's original phase agree. Every weak atom/pair set and total count of the physically transported data is unchanged by this actual bookkeeping. The construction chooses no new target phase, scale, time or link relation; arbitrary old history correctness is not claimed.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -33,16 +33,16 @@ open Section6ActualPositiveLayerTruncationJointSource
 open scoped NNReal ENNReal BigOperators
 noncomputable section
 
-private instance splitRetainedFintype (q : ℕ) : Fintype (RetainedSets q) :=
+instance splitRetainedFintype (q : ℕ) : Fintype (RetainedSets q) :=
   Fintype.subtype (Finset.Icc 1 q).powerset (fun _ => Finset.mem_powerset)
 
-private instance splitFullSourceFinite (parameters : Proposition325Parameters)
+instance splitFullSourceFinite (parameters : Proposition325Parameters)
     (i : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Finite (FullSource parameters i H) := by
   letI := sourceChoice_finite (normalizedSections parameters) i.1 H
   infer_instance
 
-private instance splitFullSourceFintype (parameters : Proposition325Parameters)
+instance splitFullSourceFintype (parameters : Proposition325Parameters)
     (i : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Fintype (FullSource parameters i H) := Fintype.ofFinite _
 

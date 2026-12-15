@@ -1,5 +1,0 @@
-# Explanation batch 690: Original-source producer of a complete inner tally
-
-The same original source assumptions from batch 679 construct the actual first free carrier, the genuine component trace indexed by original Definition 12.14 G, its same all-Three/Four entries and terminal complete UP, and now one complete tally on the first free carrier. This inner tally is constructed by batch 689 recursion, has exact Four sum of the given entries plus terminal UP, no 33B/44, and Four bounded by original G plus original upper-union-whole-middle componentnumber. Public output retains the actual trace, literal lower partition, entries, terminal UP and exact Four relation. It does not expose a flattened inner replay-list relation or assert physical-D gain or per-original-V-atom shapes.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -263,7 +263,6 @@ theorem lineCrossesAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
   rw [LayerData.lineCrossesAt_iff_endpointIndex,
     LayerData.lineCrossesAt_iff_endpointIndex,
     disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
-  exact Iff.rfl
 
 /-! ## Local incidences at a collision come from the molecule -/
 
@@ -623,7 +622,6 @@ theorem lineOccursAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
   rw [LayerData.lineOccursAt_iff_endpointIndex,
     LayerData.lineOccursAt_iff_endpointIndex,
     disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
-  exact Iff.rfl
 
 /-- The summand's line occurs in no layer of the coproduct. -/
 theorem not_lineOccursAt_inrLine (hlt : M.layers.bounds.ellLo <
@@ -1147,7 +1145,7 @@ private noncomputable def bottomLayerLineEquiv_withAtomFreeLine
       bottomLayerLineMap_withAtomFreeLine_surjective M hlt⟩
 
 @[simp]
-private theorem bottomLayerLineEquiv_withAtomFreeLine_apply
+theorem bottomLayerLineEquiv_withAtomFreeLine_apply
     (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
     (line : M.BottomLayerLine) :
     (bottomLayerLineEquiv_withAtomFreeLine M hlt line).1 =
@@ -1210,7 +1208,7 @@ private noncomputable def bottomInitialLinkEdgeEquiv_withAtomFreeLine
     (isBottomInitialLinkEdge_withAtomFreeLine_iff M h hunion hlt link).symm
 
 @[simp]
-private theorem bottomInitialLinkEdgeEquiv_withAtomFreeLine_apply
+theorem bottomInitialLinkEdgeEquiv_withAtomFreeLine_apply
     (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
     (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
     (edge : M.BottomInitialLinkEdge h) :
@@ -1383,7 +1381,6 @@ theorem withAtomFreeFreshLine_isRootLine_inl_iff (M : LabeledMolecule)
       M.data.layers.IsRootLine line
   unfold LayerData.IsRootLine
   rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-  rfl
 
 /-- The newly adjoined atom-free line is not a root line. -/
 theorem withAtomFreeFreshLine_not_isRootLine_inr (M : LabeledMolecule)

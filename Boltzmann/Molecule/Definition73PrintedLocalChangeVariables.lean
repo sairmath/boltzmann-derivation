@@ -34,7 +34,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance printedPhaseTimeVolume_isAddHaar {d : ℕ} :
+instance printedPhaseTimeVolume_isAddHaar {d : ℕ} :
     Measure.IsAddHaarMeasure (volume : Measure ((PhasePoint d × PhasePoint d) × ℝ)) := by
   letI : Measure.IsAddHaarMeasure (volume : Measure (PhasePoint d)) := by
     change Measure.IsAddHaarMeasure

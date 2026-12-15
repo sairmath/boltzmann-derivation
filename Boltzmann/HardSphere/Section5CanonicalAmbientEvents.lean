@@ -23,7 +23,7 @@ local instance canonicalAmbientComplementFintype {N : ℕ} (lambda : Definition5
     Fintype (Definition51ComplementLabel lambda) := Subtype.fintype _
 
 private theorem restriction_preserving {d N : ℕ} (lambda : Definition51ParticleSubset N) :
-    Measure.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
   haveI : SigmaFinite (volume : Measure (Definition51PartialConfiguration d lambda)) := Measure.pi.sigmaFinite _
   haveI : SigmaFinite (volume : Measure (Definition51ComplementConfiguration d lambda)) := Measure.pi.sigmaFinite _
   have split := (measurePreserving_definition51SplitConfigurationMeasurableEquiv d lambda).quasiMeasurePreserving

@@ -243,7 +243,7 @@ private noncomputable def remainingChildIncidentLine
   rw [hjoins]
   simp
 
-@[simp] private theorem remainingParentIncidentLine_val
+@[simp] theorem remainingParentIncidentLine_val
     {d s : ℕ} {H1 : PaperLabelSubset s}
     {F : {output : Equation579UnorderedPenroseForest H1 //
       output ∈ (equation579UnorderedPenroseSpecification H1).range
@@ -260,7 +260,7 @@ private noncomputable def remainingChildIncidentLine
       certificate.edgeParent (remainingBottomInitialLinkEdge bridge link) :=
   rfl
 
-@[simp] private theorem remainingChildIncidentLine_val
+@[simp] theorem remainingChildIncidentLine_val
     {d s : ℕ} {H1 : PaperLabelSubset s}
     {F : {output : Equation579UnorderedPenroseForest H1 //
       output ∈ (equation579UnorderedPenroseSpecification H1).range

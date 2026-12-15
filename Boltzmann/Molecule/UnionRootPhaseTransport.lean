@@ -87,19 +87,19 @@ theorem rootPhaseEquiv_apply_basis (hpath : M.LinePathWellFormed)
 
 attribute [local instance] Fintype.ofFinite
 
-private instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
     (first second : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (UnionUntouchedStar hpath first second → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
     (first second : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (UnionClass hpath first second → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootFixedSigmaFinite (d : ℕ) :
+instance rootFixedSigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

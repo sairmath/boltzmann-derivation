@@ -1,5 +1,0 @@
-# Explanation batch 558: Derive the first three original component bounds on actual N
-
-For the SAME actual N/view/trace, construct the whole-survivor and every upper-tail region, discharge PL using the original coefficient, and transport original Reduction 1. A genuine Definition 12.12 selector and printed constant relations then give all first three Proposition 12.13 numerical bounds: the whole current survivor set, above zetaU, and above zetaD in both some and none cases. No PL, Remark 10.5, region certificate, target Clause (1b), target ExactIsF or complete refinement well-formedness is assumed. Together with batch 535 this closes four of the eight counts; remaining band and Y-complement counts, total Four and whole (12.11) stay open.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

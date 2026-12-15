@@ -1,5 +1,0 @@
-# Explanation batch 698: Actual inner tally with the original V singleton region
-
-The original source constructs the same actual component chronology and terminal UP as batch 679. The terminal lower set is proven empty, so the regional terminal hypothesis of batch 697 is discharged. The resulting ONE complete inner tally jointly has original V-preimage Three/Four singleton shape, exact cost of the same native entries and UP, no 33B/44, and the original G-plus-upper/middle source budget. Public fields retain the actual trace and original G; the regional property is proved on the same tally carrying all counts. No second tally with merely matching Four count is substituted, and no final region or good-count premise is added.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

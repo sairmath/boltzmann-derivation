@@ -314,7 +314,7 @@ theorem RepresentationNeutralMainEstimates.stepThree
 private def commonEmptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
   ⟨∅, by simp [paperParticleLabelSet]⟩
 
-@[simp] private theorem commonEmptyPaperLabelSubset_val (s : ℕ) :
+@[simp] theorem commonEmptyPaperLabelSubset_val (s : ℕ) :
     (commonEmptyPaperLabelSubset s).1 = ∅ := rfl
 
 private theorem commonPaperLabelSubset_ne_empty_iff_nonempty

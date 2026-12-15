@@ -272,13 +272,13 @@ private abbrev FullUpper := {upper : Upper layer Q //
 private abbrev Rows := Σ upper : FullUpper layer Q,
   Full layer (normalizedSourceChoiceMarked (layer := layer) upper.1).previousLabels
 
-private instance upperFinite : Finite (Upper layer Q) := choice_finite _
-private instance upperFintype : Fintype (Upper layer Q) := Fintype.ofFinite _
-private instance fullFinite (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
+instance upperFinite : Finite (Upper layer Q) := choice_finite _
+instance upperFintype : Fintype (Upper layer Q) := Fintype.ofFinite _
+instance fullFinite (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
     Finite (Full atLayer roots) := by
   letI := sourceChoice_finite (normalizedSections parameters) atLayer.1 roots
   infer_instance
-private instance fullFintype (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
+instance fullFintype (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
     Fintype (Full atLayer roots) := Fintype.ofFinite _
 
 private def head (source : Full (nextLayer layer nextBound) Q) : Upper layer Q := source.1.1.1

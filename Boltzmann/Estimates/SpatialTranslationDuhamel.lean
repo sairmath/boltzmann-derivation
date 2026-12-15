@@ -45,7 +45,7 @@ private theorem ae_spatialTranslation {P : Boltzmann.PhasePoint d → Prop}
   have transported := (MeasureTheory.QuasiMeasurePreserving.prodMap
     (measurePreserving_add_right
       (volume : Measure (Boltzmann.Position d)) h).quasiMeasurePreserving
-    (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hP
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hP
   simpa only [Prod.map, id_eq] using transported
 
 /-- At every admitted integration time, the difference is the actual

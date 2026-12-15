@@ -316,7 +316,7 @@ private def retainedAtomForDistinctSecondStep
         deletionSiteEq hatoms next siteEq)
   exact congrArg Subtype.val (deletion.atomEquiv.injective imageEq)⟩
 
-@[simp] private theorem retainedAtomForDistinctSecondStep_val
+@[simp] theorem retainedAtomForDistinctSecondStep_val
     {source middle target : MoleculeData}
     (deletedSite other : ODeletionSite source.incidence)
     (deletion : ODeletion source middle)
@@ -650,7 +650,7 @@ private noncomputable def ODeletionDistinctAtomSecondSteps.finalEdgeEquiv
     steps.rightCompositeEdgeMap_surjective
     coherence.compositeEdgeMap_sameKernel
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalEdgeEquiv_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -690,7 +690,7 @@ private def ODeletionDistinctAtomSecondSteps.finalPortEquiv
       steps.deleteFirst.target.incidence.Port :=
   steps.leftCompositePortEquiv.symm.trans steps.rightCompositePortEquiv
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalAtomEquiv_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -702,7 +702,7 @@ private def ODeletionDistinctAtomSecondSteps.finalPortEquiv
       steps.rightCompositeAtomEquiv atom := by
   simp [ODeletionDistinctAtomSecondSteps.finalAtomEquiv]
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalPortEquiv_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -880,7 +880,7 @@ private def ODeletionDistinctAtomSecondSteps.finalLinkEquiv
     (steps.secondStep.deletion.linkEquiv.trans
       steps.deleteFirst.deletion.linkEquiv)
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalLineEquiv_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -895,7 +895,7 @@ private def ODeletionDistinctAtomSecondSteps.finalLinkEquiv
         (steps.secondStep.deletion.lineEquiv line) := by
   simp [ODeletionDistinctAtomSecondSteps.finalLineEquiv]
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalLinkEquiv_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -1206,7 +1206,7 @@ private noncomputable def ODeletionDistinctAtomSecondSteps.finalIncidenceIso
       steps.leftCompositeLineOfEdge_map,
       steps.finalLineEquiv_composite_map]
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalIncidenceIso_bottomEnd_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}
@@ -1232,7 +1232,7 @@ private noncomputable def ODeletionDistinctAtomSecondSteps.finalIncidenceIso
     steps.secondStep.deletion.bottomEndEquiv_edge,
     steps.finalEdgeEquiv_composite_map]
 
-@[simp] private theorem
+@[simp] theorem
     ODeletionDistinctAtomSecondSteps.finalIncidenceIso_topEnd_composite_map
     {source : MoleculeData}
     {firstSite secondSite : ODeletionSite source.incidence}

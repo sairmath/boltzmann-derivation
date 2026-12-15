@@ -47,7 +47,7 @@ private def firstPieceConfiguration {d : ℕ}
   fun label => z (nativeLabels (equation588FirstPieceLineToCandidateRaw sequence
     (firstLabels.symm label)))
 
-@[simp] private theorem firstPieceConfiguration_apply {d : ℕ}
+@[simp] theorem firstPieceConfiguration_apply {d : ℕ}
     (firstLabels : NormalizedLineLabeling
       (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence)
     (nativeLabels : NormalizedLineLabeling (equation588CandidateRawIncidence sequence))

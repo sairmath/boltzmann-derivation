@@ -93,7 +93,7 @@ def Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt
 private def cumulantConsumerEmptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
   ⟨∅, by simp [paperParticleLabelSet]⟩
 
-@[simp] private theorem cumulantConsumerEmptyPaperLabelSubset_val (s : ℕ) :
+@[simp] theorem cumulantConsumerEmptyPaperLabelSubset_val (s : ℕ) :
     (cumulantConsumerEmptyPaperLabelSubset s).1 = ∅ := rfl
 
 private theorem cumulantConsumerPaperLabelSubset_ne_empty_iff_nonempty

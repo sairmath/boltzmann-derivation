@@ -244,7 +244,7 @@ private def zeroExtendedCreatedOperators
     else 0
 
 @[simp]
-private theorem zeroExtendedCreatedOperators_apply
+theorem zeroExtendedCreatedOperators_apply
     (boundary : Definition536Equation517PhysicalAmbientSourceData
       data i family N s_le_N)
     (createdClass : Definition510Equation525PhysicalPaperRootCreatedClass

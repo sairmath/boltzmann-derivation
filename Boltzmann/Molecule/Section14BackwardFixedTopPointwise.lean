@@ -69,7 +69,7 @@ private theorem pairChart_apply (path : M.LinePathWellFormed) (first second : M.
     other (activeIndex path first second distinct hfirst hsecond 1).1), _) = _
   simp [activeIndex]
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

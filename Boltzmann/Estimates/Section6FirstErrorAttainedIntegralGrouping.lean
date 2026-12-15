@@ -35,7 +35,7 @@ variable {parameters : Proposition325Parameters}
   {ell : PositiveCumulantLayerIndex parameters.L} {s : ℕ}
   (first : ell.1 = 1) (rootCap : s ≤ parameters.A ell.1)
 
-private instance targetFintype : Fintype
+instance targetFintype : Fintype
     (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) :=
   Fintype.ofFinite _
 

@@ -80,7 +80,7 @@ theorem matchingTopologicalChart_target
     (matchingTopologicalChart hε hδ M witness).target =
       matchingChronologyDomain ε (2 * δ) M := by
   simp only [matchingTopologicalChart, OpenPartialHomeomorph.lift_openEmbedding_target,
-    IsOpenEmbedding.toOpenPartialHomeomorph_target, Subtype.range_coe_subtype, setOf_mem_eq]
+    IsOpenEmbedding.toOpenPartialHomeomorph_target, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
 
 /-- On the genuine centered image the chart is the exact initial anchor,
 not a selected outgoing representative or an abstract coordinate witness. -/

@@ -225,26 +225,26 @@ theorem attachedSourceToErrorRootFiber_injective (first : layer.1 = 1) (rootCap 
   exact Section15StructuralEngine.Section5FirstExceptionalSourceInjection.firstSourceToErrorRootFiber_injective
     first rootCap same
 
-private instance marksFintype (labels : Finset ℕ) : Fintype {previous : Finset ℕ // previous ⊆ labels} :=
+instance marksFintype (labels : Finset ℕ) : Fintype {previous : Finset ℕ // previous ⊆ labels} :=
   Fintype.subtype labels.powerset (fun _ => Finset.mem_powerset)
 
-private instance sourceFinite : Finite (Source caps ell s) := by
+instance sourceFinite : Finite (Source caps ell s) := by
   letI : Finite (Definition511FError caps ell s) := definition511FError_finite
   letI (labels : Finset ℕ) : Finite (Equation571InitialForestSummand labels) :=
     Equation571InitialForestSummand.finite labels
   unfold Source
   infer_instance
 
-private instance realizedSourceFinite : Finite (RealizedSource caps ell s) := by
+instance realizedSourceFinite : Finite (RealizedSource caps ell s) := by
   letI : Finite (Definition511FError caps ell s) := definition511FError_finite
   letI (labels : Finset ℕ) : Finite (Equation571InitialForestSummand labels) :=
     Equation571InitialForestSummand.finite labels
   unfold RealizedSource
   infer_instance
 
-private instance fullSourceFintype : Fintype (FullSource caps ell s) := Fintype.ofFinite _
-private instance fullRealizedSourceFintype : Fintype (FullRealizedSource caps ell s) := Fintype.ofFinite _
-private instance targetFintype :
+instance fullSourceFintype : Fintype (FullSource caps ell s) := Fintype.ofFinite _
+instance fullRealizedSourceFintype : Fintype (FullRealizedSource caps ell s) := Fintype.ofFinite _
+instance targetFintype :
     Fintype (ExactDefinition320FErrorRootFiber (parameters.fParameters layer) (Finset.Icc 1 s)) := Fintype.ofFinite _
 
 /-- The actual no-link class/ALL-H0/forest expansion enlarges with coefficient

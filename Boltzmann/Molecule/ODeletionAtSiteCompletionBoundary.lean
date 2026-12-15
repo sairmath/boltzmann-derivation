@@ -31,21 +31,21 @@ private def transportedLayers (sourceLayers : LayerData sourceIncidence) :
   startLayer line := sourceLayers.startLayer (result.lineEquiv.symm line)
   finishLayer line := sourceLayers.finishLayer (result.lineEquiv.symm line)
 
-@[simp] private theorem transportedLayers_atomLayer
+@[simp] theorem transportedLayers_atomLayer
     (sourceLayers : LayerData sourceIncidence)
     (atom : RetainedODeletionAtom site) :
     (result.transportedLayers sourceLayers).atomLayer (result.atomEquiv atom) =
       sourceLayers.atomLayer atom.1 := by
   simp [transportedLayers]
 
-@[simp] private theorem transportedLayers_startLayer
+@[simp] theorem transportedLayers_startLayer
     (sourceLayers : LayerData sourceIncidence)
     (line : sourceIncidence.Line) :
     (result.transportedLayers sourceLayers).startLayer
         (result.lineEquiv line) = sourceLayers.startLayer line := by
   simp [transportedLayers]
 
-@[simp] private theorem transportedLayers_finishLayer
+@[simp] theorem transportedLayers_finishLayer
     (sourceLayers : LayerData sourceIncidence)
     (line : sourceIncidence.Line) :
     (result.transportedLayers sourceLayers).finishLayer
@@ -70,7 +70,7 @@ private def transportedLinks (sourceLinks : InitialLinkData sourceIncidence)
   linkEnds link := Sym2.map ends.bottomEndEquiv
     (sourceLinks.linkEnds (result.linkEquiv.symm link))
 
-@[simp] private theorem transportedLinks_linkEnds
+@[simp] theorem transportedLinks_linkEnds
     (sourceLinks : InitialLinkData sourceIncidence)
     (ends : result.EndTransport) (link : sourceIncidence.Link) :
     (result.transportedLinks sourceLinks ends).linkEnds

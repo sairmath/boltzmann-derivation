@@ -76,11 +76,11 @@ local notation "fixedPath" =>
 
 variable {d : ℕ}
 
-private instance phaseVolume_sigmaFinite' : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite' : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

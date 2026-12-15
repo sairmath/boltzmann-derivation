@@ -162,12 +162,12 @@ theorem map_freeVectorBlock_eq_nativeStar (d : ℕ) :
   rw [classMeasures]
   rfl
 
-private instance phaseVolume_sigmaFinite (d : ℕ) :
+instance phaseVolume_sigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance clockVolume_sigmaFinite : SigmaFinite (volume : Measure TF) := by
+instance clockVolume_sigmaFinite : SigmaFinite (volume : Measure TF) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

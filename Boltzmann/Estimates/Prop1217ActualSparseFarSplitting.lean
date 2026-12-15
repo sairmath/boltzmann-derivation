@@ -90,10 +90,10 @@ theorem q1217_actual_sparse_far_part_spec (M : LabeledMolecule)
       q1217ActualFarProfile M lowest A candidate D.eps state = (Fintype.equivFin _).symm decoded.2 := by
   intro nativeD good far decoded
   have same : (good.subCase (q1217ActualOutputState M.data M.wellFormed A true d state), far.subCase state) =
-      decoded := (Fintype.equivFin _).apply_eq_iff_eq_symm_apply.mp part
+      decoded := (Fintype.equivFin _).eq_symm_apply.symm.mp part
   constructor
   · exact q1217_actual_sparse_witness_part_admissible nativeD T k decoded.1
       (q1217ActualOutputState M.data M.wellFormed A true d state) (congrArg Prod.fst same)
-  · exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply.mp (congrArg Prod.snd same)
+  · exact (Fintype.equivFin _).eq_symm_apply.symm.mp (congrArg Prod.snd same)
 
 end Boltzmann.HardSphere

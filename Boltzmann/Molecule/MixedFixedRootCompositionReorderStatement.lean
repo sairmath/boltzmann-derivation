@@ -418,7 +418,7 @@ theorem selectedTerminalEquiv_apply (spine : CoSpine tree) (index : Fin (selecte
 
 /-! ## The selected angular variables `dΩ_{N{3}}` -/
 
-private instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
+instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
   unfold angularMeasure
   infer_instance
 

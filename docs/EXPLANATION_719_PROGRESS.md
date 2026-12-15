@@ -1,5 +1,0 @@
-# Explanation batch 719: Complete the nonweak branch with its faithful actual generated history
-
-Run the genuine nonweak boundary construction on the unchanged physical data with empty initial history. Standing original Reduction 1 transfers because Good33A depends only on physical variables; weak counts are also unchanged. The resulting same tally's actual history is then generated from its tree and recorded cut-time ports. Batch 718 proves every good piece and the good count persist, hence original-density (12.11), no 44 and all 33 good hold under this actual history. Public physical projections remain literally original. No arbitrary prior history, history-faithfulness assumption or new gain oracle is consumed. Original Reduction 1, some-lower source laws and the nonweak case still delimit this intermediate branch.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

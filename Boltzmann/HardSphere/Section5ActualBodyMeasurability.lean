@@ -28,7 +28,7 @@ def actualMoleculeInitial {d N ell : ℕ} (M : Definition53OneLayerCMolecule N e
 
 private theorem nativeInput_quasiMeasurePreserving
     {d N ell : ℕ} (M : Definition53OneLayerCMolecule N ell) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun initial : Definition51FullConfiguration d N =>
         definition51SubsetConfigurationEquiv d M.particleSet
           (definition51RestrictConfiguration M.particleSet initial)) volume volume := by
@@ -42,7 +42,7 @@ private theorem nativeInput_quasiMeasurePreserving
 ambient volume, including molecules on proper particle subsets. -/
 theorem actualMoleculeInitial_quasiMeasurePreserving
     {d N ell : ℕ} (M : Definition53OneLayerCMolecule N ell) :
-    Measure.QuasiMeasurePreserving (actualMoleculeInitial (d := d) M) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (actualMoleculeInitial (d := d) M) volume volume := by
   have chart : MeasurePreserving
       (fun initial : Configuration d (actualSubsetParticleCount M.particleSet) =>
         fun particle => initial (M.lineToSubsetIndexEquiv particle)) volume volume := by

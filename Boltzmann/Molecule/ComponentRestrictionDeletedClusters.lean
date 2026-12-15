@@ -241,7 +241,8 @@ theorem cSkeletonBond_boundary_cards (M : RawIncidence)
 def cSkeletonBondLowerCAtom (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let oriented := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.firstEdge .top)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).1]
     omega))
 
@@ -249,7 +250,8 @@ def cSkeletonBondLowerCAtom (M : RawIncidence)
 def cSkeletonBondUpperCAtom (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let oriented := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.lastEdge .bottom)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).2]
     omega))
 
@@ -258,7 +260,9 @@ theorem cSkeletonBondLowerCAtom_mem (M : RawIncidence)
     let oriented := M.orientedCSkeletonEdge hpath bond.1
     M.cSkeletonBondLowerCAtom hpath bond ∈
       M.cAtomsAtEdgeSide oriented.firstEdge .top := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro oriented
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.firstEdge .top)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).1]
     omega))
 
@@ -267,7 +271,9 @@ theorem cSkeletonBondUpperCAtom_mem (M : RawIncidence)
     let oriented := M.orientedCSkeletonEdge hpath bond.1
     M.cSkeletonBondUpperCAtom hpath bond ∈
       M.cAtomsAtEdgeSide oriented.lastEdge .bottom := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro oriented
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.lastEdge .bottom)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).2]
     omega))
 

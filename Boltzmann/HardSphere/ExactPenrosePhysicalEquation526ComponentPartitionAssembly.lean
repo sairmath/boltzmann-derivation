@@ -43,7 +43,7 @@ private def predicatePartitionEquiv {α : Type*}
       (Equiv.subtypeEquivRight (fun value ↦ (right_iff value).symm)))
 
 @[simp]
-private theorem predicatePartitionEquiv_apply_of_left {α : Type*}
+theorem predicatePartitionEquiv_apply_of_left {α : Type*}
     (left right : α → Prop) [DecidablePred left]
     (right_iff : ∀ value, right value ↔ ¬ left value)
     (value : α) (hleft : left value) :
@@ -52,7 +52,7 @@ private theorem predicatePartitionEquiv_apply_of_left {α : Type*}
   simp [predicatePartitionEquiv, Equiv.sumCompl, hleft]
 
 @[simp]
-private theorem predicatePartitionEquiv_apply_of_right {α : Type*}
+theorem predicatePartitionEquiv_apply_of_right {α : Type*}
     (left right : α → Prop) [DecidablePred left]
     (right_iff : ∀ value, right value ↔ ¬ left value)
     (value : α) (hright : right value) :
@@ -337,7 +337,7 @@ private def splitLinkEquiv
     split.discarded_linkCount_eq_zero]
 
 @[simp]
-private theorem splitAtomEquiv_apply_of_retained
+theorem splitAtomEquiv_apply_of_retained
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -356,7 +356,7 @@ private theorem splitAtomEquiv_apply_of_retained
   rfl
 
 @[simp]
-private theorem splitAtomEquiv_apply_of_discarded
+theorem splitAtomEquiv_apply_of_discarded
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -375,7 +375,7 @@ private theorem splitAtomEquiv_apply_of_discarded
   rfl
 
 @[simp]
-private theorem splitEdgeEquiv_apply_of_retained
+theorem splitEdgeEquiv_apply_of_retained
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -394,7 +394,7 @@ private theorem splitEdgeEquiv_apply_of_retained
   rfl
 
 @[simp]
-private theorem splitEdgeEquiv_apply_of_discarded
+theorem splitEdgeEquiv_apply_of_discarded
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -413,7 +413,7 @@ private theorem splitEdgeEquiv_apply_of_discarded
   rfl
 
 @[simp]
-private theorem splitPortEquiv_apply_of_retained
+theorem splitPortEquiv_apply_of_retained
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -432,7 +432,7 @@ private theorem splitPortEquiv_apply_of_retained
   rfl
 
 @[simp]
-private theorem splitPortEquiv_apply_of_discarded
+theorem splitPortEquiv_apply_of_discarded
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -451,7 +451,7 @@ private theorem splitPortEquiv_apply_of_discarded
   rfl
 
 @[simp]
-private theorem splitLineEquiv_apply_of_retained
+theorem splitLineEquiv_apply_of_retained
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary
@@ -471,7 +471,7 @@ private theorem splitLineEquiv_apply_of_retained
   rfl
 
 @[simp]
-private theorem splitLineEquiv_apply_of_discarded
+theorem splitLineEquiv_apply_of_discarded
     {N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
     (split : Definition510Equation525526PhysicalSplitBoundary

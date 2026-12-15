@@ -241,14 +241,14 @@ theorem firstSource_full_iff {parameters : Proposition325Parameters}
       ((selectors 1 Q).choose source.1.1).1.data.IsFull) :=
   (Classical.choose_spec (chosenSource_exists selectors Q source)).2
 
-private instance sourceFinite (selector : RepresentativeSection caps 1 Q) : Finite (Source selector) := by
+instance sourceFinite (selector : RepresentativeSection caps 1 Q) : Finite (Source selector) := by
   letI : Finite (Definition511FAtRoot caps 1 Q) := definition511FAtRoot_finite
   exact Finite.of_injective (linkedClass selector) (linkedClass_injective selector)
 
-private instance sourceFintype (selector : RepresentativeSection caps 1 Q) : Fintype (Source selector) :=
+instance sourceFintype (selector : RepresentativeSection caps 1 Q) : Fintype (Source selector) :=
   Fintype.ofFinite _
 
-private instance targetFintype {parameters : Proposition325Parameters}
+instance targetFintype {parameters : Proposition325Parameters}
     (selectors : Sections parameters) (Q : Finset ℕ) : Fintype (SourceChoice selectors 1 Q) := by
   letI := sourceChoice_finite selectors 1 Q
   exact Fintype.ofFinite _

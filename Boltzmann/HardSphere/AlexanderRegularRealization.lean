@@ -169,7 +169,7 @@ theorem volume_collisionAtFixedTime_of_localBranchCover
     (domain : Index → Set (Boltzmann.Configuration d N))
     (branch : Index → Boltzmann.Configuration d N → Boltzmann.Configuration d N)
     (nonsingular : ∀ i,
-      Measure.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
+      MeasureTheory.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
     (covered : ∀ z, z ∉ realization.exceptional →
       ∃ i, z ∈ domain i ∧ realization.flowMap t z = branch i z) :
     volume (realization.collisionAtFixedTimeInitialSet t) = 0 := by

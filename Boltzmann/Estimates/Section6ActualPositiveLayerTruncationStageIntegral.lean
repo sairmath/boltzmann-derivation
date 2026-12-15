@@ -28,7 +28,7 @@ open Section15StructuralEngine Section5SourcePieceOperators Section5SourcePieceS
 open scoped NNReal ENNReal BigOperators
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

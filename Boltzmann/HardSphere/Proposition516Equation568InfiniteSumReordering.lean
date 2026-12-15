@@ -3,6 +3,7 @@ module
 public import Boltzmann.HardSphere.Proposition516Equation567ActualLabelAllocationCancellation
 public import Mathlib.Data.Fintype.Option
 public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
 
 @[expose] public section
 

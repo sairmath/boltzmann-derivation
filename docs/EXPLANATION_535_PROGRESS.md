@@ -1,5 +1,0 @@
-# Explanation batch 535: Prove actual selected upper thin numerical component bound
-
-The original selected sum-rho deletion cost is bounded by the same actual target's total R. For upper thin index zero, inject the fiber into current physical components and charge their possible splitting to actual steps. For a positive index, use the current physical R bound. Both cases give the existing crossing + (Gamma + 2) R estimate and hence the printed 10 C5^-1 rhoThird bound. All fiber premises are the independently derived batch-527 structural source laws. Target Clause (1b), complete Refinement.WellFormed and final count certificates are not inputs. Genuine selector, original Reduction 1 and printed constant relations remain explicit.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

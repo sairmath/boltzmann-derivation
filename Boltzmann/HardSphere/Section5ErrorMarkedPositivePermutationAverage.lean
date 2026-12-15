@@ -30,7 +30,7 @@ open Section5ErrorMarkedPermutationAverage Definition322323GeometricDynamicsInte
 open scoped BigOperators NNReal ENNReal
 noncomputable section
 
-private instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
+instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)
 

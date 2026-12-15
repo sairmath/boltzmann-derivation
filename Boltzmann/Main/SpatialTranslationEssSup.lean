@@ -58,7 +58,7 @@ theorem ae_maxwellianWeight_mul_spatialDensityIncrement_le_of_essSup
     have transported := (MeasureTheory.QuasiMeasurePreserving.prodMap
       (measurePreserving_add_right
         (volume : Measure (Boltzmann.Position d)) h).quasiMeasurePreserving
-      (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hprod
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hprod
     simpa only [Prod.map, id_eq, maxwellianWeight] using transported
   filter_upwards [hbase, hshift] with z hzbase hzshift
   have hweight : maxwellianWeight b z ≠ 0 :=

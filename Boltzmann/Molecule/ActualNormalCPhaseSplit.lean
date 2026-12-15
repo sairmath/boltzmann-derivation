@@ -179,12 +179,12 @@ theorem assembleLive_readback (full : source.IsFull) (kind : (M).atomKind site =
   rw [phaseSplit_apply] at read
   exact read
 
-private instance phaseVolume_sigmaFinite (d : ℕ) :
+instance phaseVolume_sigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance lineVolume_sigmaFinite (N : RawIncidence) (d : ℕ) :
+instance lineVolume_sigmaFinite (N : RawIncidence) (d : ℕ) :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d N)) := by
   change SigmaFinite (Measure.pi fun _ : N.Line => (volume : Measure (PhasePoint d)))
   exact Measure.pi.sigmaFinite _

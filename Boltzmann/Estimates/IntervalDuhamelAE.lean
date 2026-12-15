@@ -68,7 +68,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisi
         p.1.1 p.2 p.1.2
     rw [identification]
     exact h
-  · have hz : domainᶜ.restrict (fun p ↦
+  · have hz : domainᶜ.domRestrict (fun p ↦
         intervalCollisionOperator T f solution.equation.collision_finite p.1 p.2) =
         fun _ ↦ 0 := by
       funext p

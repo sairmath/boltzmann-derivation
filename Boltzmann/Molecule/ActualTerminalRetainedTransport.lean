@@ -29,21 +29,21 @@ noncomputable section
 variable {data : MoleculeData} {wf : data.WellFormed} (tree : CutTree data wf)
   (presentations : data.incidence.Definition73AtomBranchPresentationFamily) (d : ℕ)
 
-private instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedSigmaFinite :
+instance untouchedSigmaFinite :
     SigmaFinite (volume : Measure (UntouchedStar tree → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance classSigmaFinite :
+instance classSigmaFinite :
     SigmaFinite (volume : Measure (OriginalSplitClass tree → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedSigmaFinite :
+instance fixedSigmaFinite :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d data.incidence)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

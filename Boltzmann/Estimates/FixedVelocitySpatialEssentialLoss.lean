@@ -267,7 +267,8 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
     _ = maxwellianWeight betaTime (x, v) * collisionGain f (x - r • v) v +
         maxwellianWeight betaTime (x, v) * collisionLoss f (x - r • v) v := mul_add _ _ _
     _ ≤ _ := by
-      convert add_le_add hgain hloss using 1 <;> first | rfl | ring
+      convert add_le_add hgain hloss using 1
+      ring
 
 end
 

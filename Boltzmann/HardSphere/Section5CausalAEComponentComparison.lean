@@ -50,7 +50,7 @@ private theorem causalAE_allCanonicalInitials_good
       (volume_alexanderDynamicalExceptionalSet
         (d := d) (N := M) hepsilon)
   have projectedQMP (lambda : Definition51ParticleSubset N) :
-      Measure.QuasiMeasurePreserving
+      MeasureTheory.QuasiMeasurePreserving
         (fun z : Definition51FullConfiguration d N =>
           definition51SubsetConfigurationEquiv d lambda
             (definition51RestrictConfiguration lambda z))

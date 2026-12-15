@@ -1,9 +1,0 @@
-# Explanation batch 1070: actual graft membership in the original tree family
-
-Every ordered pair of original child classes and either C/O root kind now produces an actual original Definition 14.1 tree and hence its Definition 3.3 quotient class. All family obligations are produced internally: original component connectivity, intrinsic root atom, zero original recollision count, atom order, all descendants, layer bounds, absence of links, unique labeled root and unique fixed root end.
-
-Connectivity follows the actual parent paths through incident edges and the original line traversals. The original port count and particle count determine the bond count; all descendants give exactly one original bond component, so the original rho is zero. The literal four new root ports are proved to equal the intrinsic ordered root presentation, removing the simultaneous-swap ambiguity.
-
-Recovery of the prescribed original child classes and representative independence of their descriptor remain to be proved. This batch does not claim class-level surjectivity, the summed recurrence, prescribed-solution identification or Chapter 14 closure. The remaining Chapter 14 estimates and then Chapter 15 remain on the mainline; Chapters 12–13 remain closed in their agreed scope.
-
-Four modules contain 285 source lines and nine public declarations. Strict pinned Lean 4.32.1 checks passed in 42.238, 32.215, 26.874 and 34.663 seconds. The nine-declaration isolated axiom audit passed in 15.403 seconds using only propext, Classical.choice and Quot.sound. Checks retained trust=0, warnings as errors, autoImplicit=false, default budgets and one own compiler. The failed recollision log was preserved before repair. No unchanged successful check was repeated and no new agent, task, heartbeat or integral backend was introduced.

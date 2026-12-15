@@ -43,7 +43,7 @@ noncomputable section
 
 attribute [local instance 2000] Fintype.ofFinite
 
-private instance fixedBottomLocalOutputVolume_sigmaFinite {d : ℕ} :
+instance fixedBottomLocalOutputVolume_sigmaFinite {d : ℕ} :
     SigmaFinite (volume : Measure (Definition73LocalPhaseTimeOutput d)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite
@@ -57,7 +57,7 @@ private instance fixedBottomLocalOutputVolume_sigmaFinite {d : ℕ} :
     ((volume : Measure (PhasePoint d × PhasePoint d)).prod (volume : Measure ℝ))
   infer_instance
 
-private instance fixedBottomLocalOutputVolume_isAddHaar {d : ℕ} :
+instance fixedBottomLocalOutputVolume_isAddHaar {d : ℕ} :
     Measure.IsAddHaarMeasure (volume : Measure (Definition73LocalPhaseTimeOutput d)) := by
   letI : Measure.IsAddHaarMeasure (volume : Measure (PhasePoint d)) := by
     change Measure.IsAddHaarMeasure
@@ -81,12 +81,12 @@ private instance fixedBottomLocalOutputVolume_isAddHaar {d : ℕ} :
   exact Measure.prod.instIsAddHaarMeasure
     (volume : Measure (PhasePoint d × PhasePoint d)) (volume : Measure ℝ)
 
-private instance fixedBottomAtomOutputVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
+instance fixedBottomAtomOutputVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
     SigmaFinite (Measure.pi fun _ : M.Atom ↦
       (volume : Measure (Definition73LocalPhaseTimeOutput d))) := by
   exact Measure.pi.sigmaFinite _
 
-private instance fixedBottomAtomOutputVolume_isAddHaar {M : RawIncidence} {d : ℕ} :
+instance fixedBottomAtomOutputVolume_isAddHaar {M : RawIncidence} {d : ℕ} :
     Measure.IsAddHaarMeasure
       (Measure.pi fun _ : M.Atom ↦
         (volume : Measure (Definition73LocalPhaseTimeOutput d))) := by

@@ -55,7 +55,7 @@ noncomputable section
 local notation "Out" data:max wf:max selection:max side:max =>
   generalCutOutputData data wf selection side
 
-private instance sFinite_actualSourceB (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSourceB (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

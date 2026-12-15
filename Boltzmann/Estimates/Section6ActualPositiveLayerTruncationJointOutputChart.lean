@@ -38,7 +38,7 @@ private theorem retained_positive {q : ℕ} (G : RetainedSets q) :
     ∀ label ∈ G.1, 1 ≤ label :=
   fun _ member => (Finset.mem_Icc.mp (G.2 member)).1
 
-private instance bornFintype {ell s : ℕ}
+instance bornFintype {ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :
@@ -47,7 +47,7 @@ private instance bornFintype {ell s : ℕ}
   dsimp only [actualJointBirthTopBorn]
   infer_instance
 
-private instance bornConfigurationMeasureSpace {d ell s : ℕ}
+instance bornConfigurationMeasureSpace {d ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :

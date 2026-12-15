@@ -1,5 +1,0 @@
-# Explanation batch 585: Supply the same current equation source with original NoTwo
-
-Construct the batch-583 source once and transport the original Proposition 10.4 NoTwo property through THAT actual prefix using batch 584. The current N NoTwo property is now an output, and the whole-equation consumer no longer asks for current NoTwo. Fullness still supplies current regularity. All earlier source identities, selector existence, actual chronological cleanup and whole current-N/current-D equation relative to original-M rho remain in the same existential package. Original physical NoTwo and original source geometry, actual some/chosen selection, physical splitting-data and pre-deletion tally replay remain separate obligations.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

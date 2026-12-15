@@ -36,7 +36,7 @@ noncomputable section
 /-- Every literal retained subset, including the empty subset. -/
 abbrev RetainedSets (q : ℕ) := {H : Finset ℕ // H ⊆ Finset.Icc 1 q}
 
-private instance retainedSetsFintype (q : ℕ) : Fintype (RetainedSets q) :=
+instance retainedSetsFintype (q : ℕ) : Fintype (RetainedSets q) :=
   Fintype.subtype (Finset.Icc 1 q).powerset (fun _ => Finset.mem_powerset)
 
 private theorem retained_positive {q : ℕ} (H : RetainedSets q) :

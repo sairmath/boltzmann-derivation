@@ -41,17 +41,17 @@ variable (tree : CutTree data wf)
 local notation "Joint" => Definition73RealAssociatedVariables d data.incidence ×
   Definition73FixedPhaseConfiguration d data.incidence
 
-private instance jointBorel : BorelSpace (Joint) := by
+instance jointBorel : BorelSpace (Joint) := by
   change BorelSpace (((Definition73StarEdge data.incidence → PhasePoint d) ×
     (data.incidence.Atom → ℝ)) × (Definition73FixedEdge data.incidence → PhasePoint d))
   infer_instance
 
-private instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
+instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
   change LocallyCompactSpace (((Definition73StarEdge data.incidence → PhasePoint d) ×
     (data.incidence.Atom → ℝ)) × (Definition73FixedEdge data.incidence → PhasePoint d))
   infer_instance
 
-private instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
+instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
   change PseudoMetrizableSpace (((Definition73StarEdge data.incidence → PhasePoint d) ×
     (data.incidence.Atom → ℝ)) × (Definition73FixedEdge data.incidence → PhasePoint d))
   infer_instance

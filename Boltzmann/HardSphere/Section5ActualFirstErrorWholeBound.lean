@@ -336,15 +336,15 @@ private theorem ae_supported_tensor_whole
   rw [input] at whole
   exact (ENNReal.ofReal_le_ofReal (le_abs_self _)).trans whole
 
-private instance classFinite : Finite
+instance classFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance classFintype : Fintype
+instance classFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance supportedFintype : Fintype
+instance supportedFintype : Fintype
     (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   Subtype.fintype (fun cls => ∃ present : Nonempty (Anchor cls),
     (Classical.choice present).representative.1.data.IsFull)
-private instance targetFintype : Fintype
+instance targetFintype : Fintype
     (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) := Fintype.ofFinite _
 
 variable (rootCap : s ≤ parameters.A ell.1)

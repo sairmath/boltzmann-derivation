@@ -176,7 +176,7 @@ theorem q1217_actual_primitive_port_cell_splitting_measurable
     ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext z
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 theorem q1217_actual_primitive_port_cell_subset
     (data : MoleculeData) (wf : data.WellFormed)
@@ -249,7 +249,7 @@ theorem q1217_actual_primitive_port_cell_geometry
       flag ∈ selected ↔ farTest data wf mol d epsilon flag z := by
     have part := member.2
     change Fintype.equivFin _ (portProfile data wf mol d epsilon z) = code at part
-    have same := (Fintype.equivFin _).apply_eq_iff_eq_symm_apply.mp part
+    have same := (Fintype.equivFin _).eq_symm_apply.symm.mp part
     change portProfile data wf mol d epsilon z = selected at same
     rw [← same]
     simp only [portProfile, Finset.mem_filter, Finset.mem_univ, true_and]

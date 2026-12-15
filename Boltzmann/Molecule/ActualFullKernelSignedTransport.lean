@@ -48,12 +48,12 @@ local notation "NFX" => FXBlock data wf first child d
 local notation "FF" => FullFreeBlock data wf first child d
 local notation "FX" => FullFixedBlock data wf first child d
 
-private instance freeRootMeasureSpace : MeasureSpace NFF :=
+instance freeRootMeasureSpace : MeasureSpace NFF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf first child → PhasePoint d)
     (β := CP → PhasePoint d)
 
-private instance fixedRootMeasureSpace : MeasureSpace NFX :=
+instance fixedRootMeasureSpace : MeasureSpace NFX :=
   Measure.prod.measureSpace
     (α := SecondFixed data wf first child → PhasePoint d)
     (β := CZ → PhasePoint d)

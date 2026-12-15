@@ -103,7 +103,7 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit_rate
   have hqeq (t : ℝ) (ht : t ∈ Icc 0 T) (z : PhasePoint d) : q t z = q0 t z :=
     ite_eq_left ht
   have hqjoint : Measurable (fun p : ℝ × PhasePoint d => q p.1 p.2) :=
-    hq0m.piecewise (measurableSet_Icc.preimage measurable_fst) measurable_const
+    Measurable.ite (measurableSet_Icc.preimage measurable_fst) hq0m measurable_const
   have hqfinite (t : ℝ) (z : PhasePoint d) : q t z ≠ ⊤ := by
     dsimp only [q]
     split_ifs

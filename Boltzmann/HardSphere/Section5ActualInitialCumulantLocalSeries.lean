@@ -197,7 +197,7 @@ private theorem actual_mobius {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ}
 
 private theorem head_preserving {d : ℕ} {Q : Finset ℕ}
     (H : Equation570Subset Q) :
-    Measure.QuasiMeasurePreserving (head (d := d) H) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (head (d := d) H) volume volume := by
   let chart := MeasurableEquiv.piCongrLeft
     (fun _ : Fin H.1.card => PhasePoint d) H.1.equivFin
   have preserving : MeasurePreserving chart volume volume :=

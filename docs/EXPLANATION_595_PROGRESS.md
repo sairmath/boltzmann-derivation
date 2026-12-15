@@ -1,5 +1,0 @@
-# Explanation batch 595: Construct and preserve the original physical refinement cutoff
-
-Construct the maximal physical crossing threshold and its adjacent layer ell1 directly on original M, before O deletion or thin refinement. The genuine source Reduction 1, original rho positivity and pure printed constant comparisons supply candidate existence and exclusion of the top layer. For ANY later actual prefix and Definition 12.12 upper selector, exact original/current rho and crossing counts force both physical selected layers to equal those original choices. No thin selector, chosen-membership certificate, candidate or target alignment is an input to the cutoff construction. This is the needed ordering bridge for refining precisely original layers through ell1; some/none and geometry/physical branch obligations remain.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

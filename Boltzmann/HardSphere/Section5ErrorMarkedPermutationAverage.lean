@@ -33,7 +33,7 @@ open Section5MarkedCoordinateRelabeling
 open scoped BigOperators NNReal
 noncomputable section
 
-private instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
+instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)
 

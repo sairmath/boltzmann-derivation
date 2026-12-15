@@ -1,5 +1,0 @@
-# Explanation batch 688: One actual component step composes on its source
-
-For a given genuine Option 2 component step, the component tally and a given complete tally on its exact retained output construct one complete source tally. The free side is replayed first: the retained output in the fixed decision, and the component in the free decision. Its Four count equals the sum of the same component and retained-output counts, and it has no 33B/44. The component singleton shape is explicitly supplied by the producer; it is not inferred from the bare step relation. The construction uses batch 687 literal maps but this projected public conclusion exposes complete start, exact Four and no-exceptional fields, not a separate flattened replay-list relation. No terminal gain or count is assumed.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

@@ -208,11 +208,9 @@ theorem measurePreserving_definition73CollisionResidual {d : ℕ}
       (HardSphere.postPartnerVelocity p.2.1.2 p.2.2.2
         (definition73ContactNormal epsilon p)))
   convert h using 1
-  first
-    | rfl
-    | (funext q
-       dsimp [Prod.map, HardSphere.postVelocity, HardSphere.postPartnerVelocity]
-       apply Prod.ext <;> apply Prod.ext <;> first | rfl | module)
+  funext q
+  dsimp [Prod.map, HardSphere.postVelocity, HardSphere.postPartnerVelocity]
+  apply Prod.ext <;> apply Prod.ext <;> first | rfl | module
 
 /-- Changing the two outgoing phases to the four vector residuals in (7.4)
 also preserves full Lebesgue volume.  This records the normalization of the
@@ -225,11 +223,9 @@ theorem measurePreserving_definition73OverlapResidual {d : ℕ}
   have h := (measurePreserving_serialResidual 0 p.2.1 p.2.1.2).prod
     (measurePreserving_serialResidual 0 p.2.2 p.2.2.2)
   convert h using 1
-  first
-    | rfl
-    | (funext q
-       apply Prod.ext <;> apply Prod.ext <;>
-         dsimp [Prod.map] <;> module)
+  funext q
+  apply Prod.ext <;> apply Prod.ext <;>
+    dsimp [Prod.map] <;> module
 
 /-- A genuine measure kernel representing the four vector Dirac factors
 alone.  The scalar radial contact distribution is intentionally absent. -/

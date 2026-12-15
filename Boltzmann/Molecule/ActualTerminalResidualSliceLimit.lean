@@ -60,7 +60,7 @@ variable (tree : CutTree data wf) (schedule : data.incidence.Definition73AtomLin
 local notation "R" => data.incidence.Atom → Definition73LocalPhaseTimeOutput d
 local notation "C" => TreeResidual tree presentations d
 
-private instance treeResidual_isAddHaar :
+instance treeResidual_isAddHaar :
     Measure.IsAddHaarMeasure (volume : Measure C) := by
   let V := RemainingCoordinate tree presentations
   letI : Fintype V := Fintype.ofFinite V

@@ -1,9 +1,0 @@
-# Explanation batch 967: Support the native 33A kernel on exact fixed boundary and contact
-
-The native joint kernel is restricted by a jointly measurable zero-one density to exact ALL-fixed readback and original regular contact. The actual original joint source already satisfies that graph, so testing its proved joint law against the indicator-weighted test proves the entire joint law unchanged. EVERY boundary input then has kernel-almost-everywhere exact fixed readback and all actual atom contact. This is a supported version of the independently constructed native joint kernel, not an assertion of equality with an independently defined physical conditional fiber at arbitrary singular boundaries. Strict target exit 0 seconds 15.387.
-
-Batch 966–968 uses ONE isolated public audit tmp/AuditExplanation966968.lean: exit 0 seconds 19.993, all three public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-966 required 226 missing published dependency links and one additional WeightedMarginalAC link under the existing exact 347720c4c62b3c3cf0cf4a9bfa97227268092ba0 read-only authorization. Exact published/current source SHA and compiled olean SHA are recorded in tmp/Explanation966-readonly-import-closure.json and tmp/Explanation966b-readonly-import-closure.json. Only this worktree overlay was linked. No external writes, full build, protected-file edits, budget changes or old PASS reruns.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

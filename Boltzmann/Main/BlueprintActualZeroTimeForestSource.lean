@@ -56,7 +56,7 @@ private def zeroSubsetEmbedding {s : ℕ} (H : PaperLabelSubset s) :
     (congrArg (fun vertex : Equation571InitialVertex (paperParticleLabelSet s) => vertex.1) equal)
 
 private theorem zeroSubsetRestriction_quasiMeasurePreserving {d s : ℕ} (H : PaperLabelSubset s) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun z : LabelConfiguration d (paperParticleLabelSet s) =>
         fun vertex : Equation571InitialVertex H.1 => z (zeroSubsetEmbedding H vertex)) volume volume :=
   actualRootRestriction_quasiMeasurePreserving (Finset.mem_powerset.mp H.2)

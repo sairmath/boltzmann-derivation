@@ -242,7 +242,7 @@ private theorem weak_splitting_measurable {M : RawIncidence} {d : ℕ}
   have cell := weak_profile_cell_measurable D ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext state
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 private theorem weak_splitting_numCases (M : RawIncidence)
     (top : M.AtomsHaveTwoTopPorts) (bottom : M.AtomsHaveTwoBottomPorts)

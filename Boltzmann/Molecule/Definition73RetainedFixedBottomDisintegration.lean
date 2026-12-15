@@ -64,16 +64,16 @@ def bottomSplit (d : ℕ) (M : RawIncidence) :
     (fun _ : M.BottomEnd => PhasePoint d)
     (fun edge => edge.1 ∈ M.fixedEndEdges)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedBottomVolume_sigmaFinite :
+instance fixedBottomVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedBottomPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance complementBottomVolume_sigmaFinite :
+instance complementBottomVolume_sigmaFinite :
     SigmaFinite (volume : Measure (ComplementBottomPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

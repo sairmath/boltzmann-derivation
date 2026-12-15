@@ -150,7 +150,7 @@ private def previousRead (input : Configuration d (M retained).data.incidence.li
   fun label => input ((((M retained).labels.linesLabeledByEquiv previous included).symm label).1.val)
 
 private theorem previousRead_quasiMeasurePreserving :
-    Measure.QuasiMeasurePreserving (previousRead (d := d) retained previous included) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (previousRead (d := d) retained previous included) volume volume := by
   let selected := fun k : Fin (M retained).data.incidence.lineCount => (M retained).labels ⟨k⟩ ∈ previous
   let names : {label : ℕ // label ∈ previous} ≃ {k : Fin (M retained).data.incidence.lineCount // selected k} :=
     { toFun := fun label => ⟨(((M retained).labels.linesLabeledByEquiv previous included).symm label).1.val,
@@ -247,7 +247,7 @@ private theorem terminal_native_comparison :
       geometric (previousRead retained previous included input.1, input.2)
   have inputRead := MeasureTheory.QuasiMeasurePreserving.prodMap
     (previousRead_quasiMeasurePreserving (d := d) retained previous included)
-    (Measure.QuasiMeasurePreserving.id (volume : Measure R))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
   have inputGood := inputRead.ae
     ((prior_comparison two retained previous included choice full hd positive tau fA boundary).mono (fun _ read => read.2))
   have null : volume ((fun input : Configuration d (M retained).data.incidence.lineCount × R =>
@@ -374,7 +374,7 @@ theorem fullErrorSourcePreviousRead_quasiMeasurePreserving
       (parameters := parameters.definition57ParametersAt ell))
     (H : Finset ℕ)
     (included : H ⊆ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun input : Configuration d (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount =>
         fun label : {label : ℕ // label ∈ H} =>
           input ((((fullErrorRetainedOneLayer retained).molecule.labels.linesLabeledByEquiv H included).symm label).1.val))

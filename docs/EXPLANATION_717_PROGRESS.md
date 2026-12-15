@@ -1,5 +1,0 @@
-# Explanation batch 717: Complete the actual nonweak boundary branch from original counts
-
-From the original selected source and failure of the original small-G/large-weak-count branch, construct the existing actual boundary prefix, cleanup, native tail and whole-N replay. Batch 716 on those same recorded boundary traces discharges the exact native RemainingAlternative needed by that tail. The resulting complete whole-N tally has no 44, all 33 good, and (12.11) at original pre-deletion rho. The public contract projects the whole tally; internal construction retains the real producer's tail/replay. Original physical Reduction 1 remains an explicit standing reduction here. Arbitrary original history is not claimed faithful; completing with actual generated history is a separate integration.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

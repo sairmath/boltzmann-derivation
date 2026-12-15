@@ -111,6 +111,6 @@ theorem q1217_actual_far_splitting_measurable (M : LabeledMolecule)
     ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext state
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 end Boltzmann.HardSphere

@@ -123,12 +123,12 @@ variable (parameters : Proposition325Parameters) (layer : ℕ) (Q : Finset ℕ)
 private abbrev selectedSection := normalizedSections parameters layer Q
 private abbrev StepChoice := Choice (selectedSection parameters layer Q)
 
-private instance choicesFinite : Finite (StepChoice parameters layer Q) :=
+instance choicesFinite : Finite (StepChoice parameters layer Q) :=
   choice_finite (selectedSection parameters layer Q)
-private instance choicesFintype : Fintype (StepChoice parameters layer Q) := Fintype.ofFinite _
-private instance classesFinite : Finite (Eligible (layerCaps parameters layer) layer Q) :=
+instance choicesFintype : Fintype (StepChoice parameters layer Q) := Fintype.ofFinite _
+instance classesFinite : Finite (Eligible (layerCaps parameters layer) layer Q) :=
   definition514Equation561EligibleRetainedClass_finite Q
-private instance classesFintype : Fintype (Eligible (layerCaps parameters layer) layer Q) := Fintype.ofFinite _
+instance classesFintype : Fintype (Eligible (layerCaps parameters layer) layer Q) := Fintype.ofFinite _
 
 private abbrev markedChoice (choice : StepChoice parameters layer Q) :=
   choiceMarked (selectedSection parameters layer Q) choice

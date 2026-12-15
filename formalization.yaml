@@ -1,0 +1,224 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Long time derivation of the Boltzmann equation from hard sphere dynamics (Deng–Hani–Ma, Theorem 1)"
+  description: >-
+    A Lean 4 and Mathlib formalization of Theorem 1 of Yu Deng, Zaher Hani and
+    Xiao Ma, "Long time derivation of the Boltzmann equation from hard sphere
+    dynamics": Boltzmann's kinetic equation is derived from the hard-sphere
+    system in R^d, d ≥ 2, on every time interval [0, T] on which a solution of
+    the Boltzmann equation with a Maxwellian bound exists. Hard spheres of
+    diameter ε start from the grand-canonical ensemble built from a probability
+    density f₀ in the Boltzmann–Grad scaling, with f₀ and its spatial gradient
+    bounded in the weighted norm Bol_{2β}. The formal theorem states that for
+    every ε below a threshold depending only on (d, T, β, A, B₀), every time
+    t in [0, T] and every 1 ≤ s ≤ |log ε|, the rescaled s-particle correlation
+    function f_s(t) differs in L¹ from the tensor product f(t)^{⊗s} restricted
+    to the non-overlap set by at most ε^θ, with the explicit exponent
+    θ = 3^{-(d+8)}/2 fixed in the paper. The hard-sphere flow of Alexander's
+    theorem and the Burago–Ferleger–Kononenko collision bound that the paper
+    cites for it are also formalized, so the proof depends only on the stated
+    hypotheses and on Lean's three standard axioms.
+  # The paper authors are listed here at the repository owner's request. The
+  # Lean code was written by AI agents under human direction (see `automation`
+  # and the README).
+  authors:
+    - "Yu Deng"
+    - "Zaher Hani"
+    - "Xiao Ma"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TEMPLATE: name of the person responsible for this formalization"
+
+classification:
+  arxiv: ["math.AP", "math-ph"]
+  msc2020: ["82C40", "35Q20", "82C22", "76P05"]
+
+sources:
+  - title: "Long time derivation of the Boltzmann equation from hard sphere dynamics"
+    authors:
+      - "Yu Deng"
+      - "Zaher Hani"
+      - "Xiao Ma"
+    id: "arXiv:2408.07818"
+    type: "paper"
+    location: "https://arxiv.org/abs/2408.07818"
+    relationship: "formalizes"
+    note: >-
+      The formal statement is Theorem 1 of the authors' revised version
+      (December 2026), which the authors are posting to arXiv as the next
+      version of arXiv:2408.07818; all section, equation and page references
+      in this repository are to that version. Theorem 1 and equations
+      (1.1)–(1.18) and (1.34) carry the same numbers in arXiv:2408.07818v3. The
+      revised version states the notion of solution used here (classical along
+      characteristics, one-sided at the end points) and the radius √d in the
+      norm (1.15). Three arguments that the formalization completes
+      differently were reported to the authors and are fixed in their revision
+      (see `fidelity.divergences`).
+    license: "unknown"
+    author_endorsement: "other"
+  - title: "The infinite hard sphere system"
+    authors:
+      - "R. K. Alexander"
+    type: "other"
+    location: "Ph.D. thesis, Department of Mathematics, University of California at Berkeley, 1975"
+    relationship: "formalizes"
+    note: >-
+      Cited by the paper for Proposition 1.2 (existence, uniqueness and
+      measure preservation of the hard-sphere flow off a null set). The
+      formalization proves the statement used by the paper
+      (`Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput`) by the
+      collision-by-collision argument of Appendix A of the paper; the thesis
+      itself was not consulted.
+  - title: "Uniform estimates on the number of collisions in semi-dispersing billiards"
+    authors:
+      - "D. Burago"
+      - "S. Ferleger"
+      - "A. Kononenko"
+    type: "paper"
+    location: "Annals of Mathematics 147 (1998), no. 3, 695–708"
+    relationship: "formalizes"
+    note: >-
+      Cited by the paper for the uniform bound on the number of collisions of
+      N hard spheres used in Proposition 1.2. The formalization proves the
+      bound for the hard-sphere system that the proof needs
+      (`Boltzmann.HardSphere` modules whose names start with `BFK`).
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Theorem 1 of the source is formalized for every dimension d ≥ 2, at the
+    explicit rate θ = 3^{-(d+8)}/2 of (1.34), uniformly in t ∈ [0, T] and
+    1 ≤ s ≤ |log ε|, with a threshold ε₀ that depends only on (d, T, β, A, B₀)
+    and is the same for all initial data, solutions and flow inputs. The
+    statement is proved for every flow input satisfying Proposition 1.2, and a
+    flow input is constructed in the library (Alexander's theorem with the
+    Burago–Ferleger–Kononenko collision bound). Not formalized: the comments of
+    Remark 1.5 on the scope of Theorem 1 and the future directions of
+    Section 1.4 (hydrodynamic limit, short-range potentials, fluctuations),
+    which the paper discusses but does not prove. The two compared theorems are listed in `comparator.json`.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude Opus 5 (Anthropic)"
+        - "Claude Opus 5.5 (Anthropic)"
+        - "Claude Fable 5 (Anthropic)"
+        - "Claude Fable 5.1 (Anthropic)"
+        - "OpenAI GPT models through the Codex CLI (exact versions not recorded)"
+        - "Kimi K3 (Moonshot AI), as a coordinating agent"
+      framework: "Claude Code; OpenAI Codex CLI"
+      tool_setup: >-
+        AI-assisted: autonomous coding agents wrote the Lean code, the
+        statement files and the documentation, compiled them with Lean and
+        Lake, and checked axioms; several agents worked in parallel on
+        separate parts of the dependency graph under a coordinating agent.
+      cost:
+        wall_time: "about 14 weeks (August–November 2026), plus the port to Lean v4.35.0 in December 2026"
+        spend_usd: "subscription-based, not tracked"
+        hardware: "Lean builds on one local Apple-silicon machine (10 cores, 24 GB); models through their vendors' services"
+      prompting_notes: >-
+        A human set the goal (Theorem 1 of the paper as printed, with the
+        source's objects, quantifiers and constants), the rules (no
+        assumptions in place of results, only the standard axioms, statement
+        audits before acceptance) and the priorities, and decided disputed
+        points; the agents proposed the decomposition and wrote the proofs.
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon (Google), through Antigravity"
+        - "OpenAI GPT models through the Codex CLI"
+        - "Claude Opus 5.5 and Claude Fable 5 (Anthropic)"
+      framework: "Antigravity; OpenAI Codex CLI; Claude Code"
+      tool_setup: "AI-assisted statement audits and reviews of the source text against the Lean statement"
+      prompting_notes: "Read-only reviews, run independently of each other, with disagreements settled by a human-directed decision."
+  spend_usd: "subscription-based, not tracked"
+  notes: >-
+    The Lean code in this repository was written by AI agents. A human
+    directed the work, set its rules and decided disputed questions, but did
+    not write or line-by-line review the Lean proofs. The guarantee of
+    correctness is Lean's kernel: the compared theorems are accepted by
+    Comparator with only `propext`, `Quot.sound` and `Classical.choice`. The
+    faithfulness of the statement to the paper rests on the statement files
+    in `Challenge.lean`, which were audited against the source by several AI
+    models. The README gives the fuller account.
+
+fidelity:
+  divergences: >-
+    (1) Solutions of the Boltzmann equation (1.13) are classical along
+    characteristics on [0, T], as stated in the revised Theorem 1: the gain and
+    loss integrals are finite and t ↦ f(t, x + t v, v) is differentiable
+    within [0, T] (one-sided at the end points) with derivative given by the
+    collision operator. The Lean statement also asks that each f(t) be
+    measurable and finite. It does not assume the continuity
+    (f, ∇_x f) ∈ C⁰_{t,x,v} of the revised Theorem 1; it only asks that f₀ be
+    finite and differentiable in x and satisfy (1.17). Every solution allowed
+    by the paper satisfies these hypotheses, so the formal theorem implies the
+    paper's. (2) Densities take values in [0, ∞]. The L¹ norm in (1.18) is
+    computed with (a − b) + (b − a) (truncated subtraction), which equals
+    |a − b| where both are finite, and the conclusion also states that f_s(t)
+    and f(t)^{⊗s} 1_{D_s} are finite almost everywhere. (3) The hard-sphere
+    flow enters through a structure `OriginalHardSphereRegularityInput`
+    recording Proposition 1.2 for all d, N and ε: a closed Lebesgue-null
+    exceptional set, a measure-preserving flow of measurable bijections with
+    the semigroup property whose trajectories are the unique hard-sphere
+    trajectories of Definition 1.1, without simultaneous collisions and with a
+    bound on the number of collisions. The theorem holds for every such input
+    with the same ε₀, and the second compared theorem shows that one exists.
+    (4) "ε small enough depending on (d, t_fin, β, A, B₀)" is stated as the
+    existence of ε₀ > 0 for every T ≥ 0, β > 0, A ≥ 0 and B₀ ≥ 0 (T = 0 is
+    included), and "s ≤ |log ε|" as 1 ≤ s ≤ |log ε|. (5) Three arguments of
+    the source are completed differently in the proof: the count of
+    lines leading to the same good molecule in the proof of Proposition 12.17,
+    the function condition of Remark 8.15 for the molecules met in the
+    algorithm, and the times t below t_loc left to short-time arguments in
+    footnote 5 (the formal proof keeps the layer number fixed and shortens the
+    layers). These were reported to the authors, who have incorporated the
+    corrections into their revised version. These differences concern the
+    proof only; the statement is Theorem 1 as printed.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.5 and Claude Fable 5 (Anthropic)"
+    - "OpenAI GPT models through the Codex CLI"
+    - "Gemini 4 Neon (Google)"
+  notes: >-
+    The statement declarations (copied verbatim into `Challenge.lean`) were
+    audited against Theorem 1, Definitions 1.1–1.4 and equations (1.1)–(1.18)
+    and (1.34) of the source by several AI models working independently, and
+    the Challenge was compared with the development by Comparator. Corrections
+    of the source found during the formalization were sent to the authors,
+    who incorporated them into their revised version. No human mathematician
+    has reviewed the Lean proofs.
+
+alignment:
+  namespace: "Boltzmann"
+  statements:
+    - source: "Theorem 1, inequality (1.18), with θ = θ₀/2 and θ₀ = 3^{-d-8} as fixed in Definition 1.6 (3), (1.34)"
+      lean: "Boltzmann.Main.theoremOneClassicalExplicitRate"
+      module: "Boltzmann.Main.TheoremOneClassicalHolds"
+      status: "proved"
+      note: >-
+        For every d ≥ 2 and every hard-sphere flow input, with ε₀ depending
+        only on (d, T, β, A, B₀); see `fidelity.divergences` for the
+        conventions.
+    - source: "Theorem 1 as printed (some θ > 0 depending only on d), together with Proposition 1.2"
+      lean: "Boltzmann.Main.theoremOneClassicalWithGlobalRegularity"
+      module: "Boltzmann.Main.TheoremOneClassicalHolds"
+      status: "proved"
+      note: >-
+        A hard-sphere flow input exists (Alexander's theorem with the
+        Burago–Ferleger–Kononenko bound, proved in the library), and the
+        conclusion holds for some θ > 0 in every dimension d ≥ 2; this shows
+        that the first theorem is not vacuous.
+
+acknowledgements: >-
+  Built on Mathlib and the Lean 4 toolchain. The mathematics is that of Yu
+  Deng, Zaher Hani and Xiao Ma, who received the corrections found during the
+  formalization.

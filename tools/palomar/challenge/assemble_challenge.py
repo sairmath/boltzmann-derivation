@@ -31,8 +31,23 @@ ROOT = TOOLS.parents[1]
 sys.path.insert(0, str(TOOLS))
 exec(open(HERE / "docs.py", encoding="utf-8").read())  # defines DOCS  # noqa: S102
 
+# The package options of lakefile.toml that affect elaboration, repeated so that
+# the Challenge elaborates the same way when compiled on its own.  The deliberate
+# `sorry`s must not become errors, so `warningAsError` is switched off here.
+OPTIONS = ["set_option warningAsError false",
+           "set_option autoImplicit false",
+           "set_option relaxedAutoImplicit false",
+           "set_option backward.privateInPublic true",
+           "set_option backward.privateInPublic.warn false",
+           "set_option backward.isDefEq.respectTransparency false",
+           "set_option backward.isDefEq.respectTransparency.types false",
+           "set_option backward.isDefEq.respectTransparency.instanceSearchTypes false",
+           "set_option synthInstance.maxHeartbeats 40000",
+           "set_option synthInstance.maxSize 256"]
+
 RESET = "run_cmd Lean.modifyEnv (Lean.Meta.auxLemmasExt.setState · {})"
-IMPORTS = ["Mathlib.Analysis.Normed.Lp.MeasurableSpace",
+IMPORTS = ["Mathlib.Analysis.Calculus.Deriv.Basic",
+           "Mathlib.Analysis.Normed.Lp.MeasurableSpace",
            "Mathlib.MeasureTheory.Constructions.HaarToSphere",
            "Mathlib.Order.CompletePartialOrder"]
 META_IMPORTS = ["Lean.Elab.Command", "Lean.Meta.Tactic.AuxLemma"]
@@ -171,21 +186,14 @@ run_cmd liftTermElabM do
 
 
 def write_ranges(out_path):
-    """Compile a throwaway script over the statement modules; record DECL ranges."""
-    import build
-    import slots
+    """Compile a throwaway script over the statement modules (`lake env lean`); record DECL ranges."""
     mods = sorted({b[0] for b in BLOCKS})
     script = RANGES_SCRIPT.format(imports="\n".join("import " + m for m in mods),
                                   mods=", ".join("`" + m for m in mods))
-    lean = build.toolchain_lean()
-    lean_path = build.dependency_lean_path((ROOT / ".lake" / "build" / "lib" / "lean").resolve())
-    env = dict(os.environ, LEAN_PATH=os.pathsep.join(lean_path))
     with tempfile.TemporaryDirectory(prefix="palomar-ranges-") as tmp:
         src = Path(tmp) / "Ranges.lean"
         src.write_text(script, encoding="utf-8")
-        with slots.slot() as (_, fd):
-            p = subprocess.run([str(lean), *build.STRICT, *build.EXTRA_OPTIONS, str(src)],
-                               cwd=tmp, env=env, capture_output=True, text=True, pass_fds=(fd,))
+        p = subprocess.run(["lake", "env", "lean", str(src)], cwd=ROOT, capture_output=True, text=True)
     decls = [l for l in p.stdout.splitlines() if l.startswith("DECL ")]
     if p.returncode != 0 or not decls:
         sys.exit("ranges script failed:\n" + p.stdout[-3000:] + p.stderr[-3000:])
@@ -240,8 +248,7 @@ def assemble(ranges_path, out_path, full_mathlib=False):
     out += ["public import Mathlib"] if full_mathlib else ["public import " + m for m in IMPORTS]
     out += ["meta import " + m for m in META_IMPORTS] + [""]
     out += open(HERE / "header.txt", encoding="utf-8").read().rstrip("\n").split("\n")
-    out += ["", "@[expose] public section", "", "set_option autoImplicit false", "",
-            "noncomputable section", ""]
+    out += ["", "@[expose] public section", ""] + OPTIONS + ["", "noncomputable section", ""]
     srcs = {}
     used = set()
     open_ctx = None

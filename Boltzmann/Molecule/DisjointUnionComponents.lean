@@ -2545,7 +2545,6 @@ def disjointUnionLeftCanonicalRestrictionDataIso
         (RawIncidence.inlLine left.incidence right.incidence line)) =
       FinishLayer.exactCode (left.layers.finishLayer line)
     rw [disjointUnionLayers_finishLayer_inl]
-    rfl
   linkEnds_map link := by
     change (componentRestrictionData
       (disjointUnionData left right bounds_eq)

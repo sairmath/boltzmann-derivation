@@ -43,7 +43,7 @@ noncomputable section
 /- The nested product instance is the literal mathlib product constructor;
 its volume is definitionally the same pair-volume times phase-volume below.
 Naming it avoids repeated typeclass search through six Euclidean factors. -/
-private instance threePhaseMeasureSpace (d : ℕ) :
+instance threePhaseMeasureSpace (d : ℕ) :
     MeasureSpace ((PhasePoint d × PhasePoint d) × PhasePoint d) :=
   Measure.prod.measureSpace (α := PhasePoint d × PhasePoint d) (β := PhasePoint d)
 

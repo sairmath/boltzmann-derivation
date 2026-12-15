@@ -110,7 +110,7 @@ private theorem essSup_moving_spatial_indicator_eq {d : ℕ}
     essSup (fun x => s.indicator g (x + b)) volume at hmap
   rw [(measurePreserving_add_right volume b).map_eq] at hmap
   rw [restrict_spatial_closedBall_eq_open]
-  rw [← ENNReal.essSup_indicator_eq_essSup_restrict hs, hmap]
+  rw [← ENNReal.essSup_indicator_eq_essSup_restrict hs.nullMeasurableSet, hmap]
   rfl
 
 /-- The exact all-velocity, spatial-essential cell quantity is lower

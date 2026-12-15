@@ -52,7 +52,7 @@ open Section6ActualPositiveLayerTruncationJointOutputChart Section6ActualPreviou
 open scoped NNReal ENNReal BigOperators
 noncomputable section
 
-private instance jointBornFintype {ell s : ℕ}
+instance jointBornFintype {ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :
@@ -61,7 +61,7 @@ private instance jointBornFintype {ell s : ℕ}
   dsimp only [actualJointBirthTopBorn]
   infer_instance
 
-private instance jointBornMeasureSpace {d ell s : ℕ}
+instance jointBornMeasureSpace {d ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :
@@ -2024,10 +2024,10 @@ private theorem ae_actualJoint_paperHistory_nonnegative_le_geometric
   let Past := History source.1 d i.1 le_rfl
   have terminalPreserving : MeasurePreserving terminal volume volume :=
     jointPaperEqualCarrier_preserving regular.terminalRoot_eq d
-  have terminalJoint : Measure.QuasiMeasurePreserving (Prod.map terminal (id : Past → Past)) volume volume :=
+  have terminalJoint : MeasureTheory.QuasiMeasurePreserving (Prod.map terminal (id : Past → Past)) volume volume :=
     MeasureTheory.QuasiMeasurePreserving.prodMap terminalPreserving.quasiMeasurePreserving
       (MeasurePreserving.id (volume : Measure Past)).quasiMeasurePreserving
-  have retainedJoint : Measure.QuasiMeasurePreserving
+  have retainedJoint : MeasureTheory.QuasiMeasurePreserving
       (Prod.map (retainedRootConfiguration (d := d) H) (id : Past → Past)) volume volume :=
     MeasureTheory.QuasiMeasurePreserving.prodMap (retainedRoot_quasiMeasurePreserving H)
       (MeasurePreserving.id (volume : Measure Past)).quasiMeasurePreserving
@@ -2605,7 +2605,7 @@ private theorem actualJoint_originalPaperTerm_lintegral_eq_joint
       exact ((fA.measurable_phase _).comp
         ((measurable_pi_apply label).comp
           (paperConfigurationMeasurableEquiv d M.molecule.data.incidence.lineCount).symm.measurable)).abs
-  have rootJoint : Measure.QuasiMeasurePreserving
+  have rootJoint : MeasureTheory.QuasiMeasurePreserving
       (Prod.map (retainedRootConfiguration (d := d) H) (id : Past → Past)) volume volume :=
     MeasureTheory.QuasiMeasurePreserving.prodMap (retainedRoot_quasiMeasurePreserving H)
       (MeasurePreserving.id (volume : Measure Past)).quasiMeasurePreserving

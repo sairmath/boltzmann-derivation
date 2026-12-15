@@ -31,7 +31,7 @@ open scoped BigOperators
 noncomputable section
 
 private theorem restrict_roots_quasiMeasurePreserving {d : ℕ} {H Q : Finset ℕ} (included : H ⊆ Q) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun phases : Definition514RootLabelConfiguration d Q =>
         fun label : {label : ℕ // label ∈ H} => phases ⟨label.1, included label.2⟩) volume volume := by
   let embedding : {label : ℕ // label ∈ H} ↪ {label : ℕ // label ∈ Q} :=
@@ -516,7 +516,7 @@ open MeasureTheory
 /-- Pull a conull set on a literal subset of roots to the original root
 carrier. This is the same projection used by the actual allocated product. -/
 theorem actualRootRestriction_quasiMeasurePreserving {d : ℕ} {H Q : Finset ℕ} (included : H ⊆ Q) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun phases : Definition514RootLabelConfiguration d Q =>
         fun label : {label : ℕ // label ∈ H} => phases ⟨label.1, included label.2⟩) volume volume :=
   restrict_roots_quasiMeasurePreserving included

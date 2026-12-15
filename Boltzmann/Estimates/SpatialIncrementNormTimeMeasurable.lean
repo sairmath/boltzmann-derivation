@@ -69,14 +69,14 @@ theorem lowerSemicontinuous_bolLocalSup_spatialDensityIncrement_on_interval
   · intro w
     have hshift : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         (q s.1 ((freeTransport s.1 w).1 + h, w.2)).toReal) := by
-      have hc := (hchar (w.1 + h, w.2)).restrict
+      have hc := (hchar (w.1 + h, w.2)).domRestrict
       simpa only [Set.domRestrict_def, freeTransport, add_assoc, add_left_comm, add_comm] using hc
     have hdelta : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         |spatialDensityIncrement (q s.1) h (freeTransport s.1 w).1 w.2|) :=
-      (hshift.sub (hchar w).restrict).abs
+      (hshift.sub (hchar w).domRestrict).abs
     have hweight : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         Real.exp (eta s.1 * ‖w.2‖ ^ 2)) :=
-      (heta.restrict.mul_const _).rexp
+      (heta.domRestrict.mul_const _).rexp
     have hc := ENNReal.continuous_ofReal.comp (hweight.mul hdelta)
     apply (hc.congr _).lowerSemicontinuous
     intro s

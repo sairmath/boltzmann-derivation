@@ -37,7 +37,7 @@ open scoped ENNReal NNReal BigOperators
 
 noncomputable section
 
-private instance zeroForestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
+instance zeroForestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
   Fintype.ofFinite _
 
 private def zeroClose {d : ℕ} (epsilon : ℝ) (left right : PhasePoint d) : ℝ≥0∞ :=

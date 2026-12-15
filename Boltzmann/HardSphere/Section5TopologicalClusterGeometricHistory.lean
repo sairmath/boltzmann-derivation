@@ -236,7 +236,7 @@ theorem ae_canonicalClusterSupport_geometric_history
     (chart : Definition51FullConfiguration d N → Configuration d M.molecule.data.incidence.lineCount)
     (chartLine : ∀ initial line, chart initial (Identity.equivFin line) =
       initial ⟨M.molecule.labels line, bounds line⟩)
-    (preserving : Measure.QuasiMeasurePreserving chart volume volume)
+    (preserving : MeasureTheory.QuasiMeasurePreserving chart volume volume)
     (caps : (deleted.target.incidence.lineCollisionGraph deleted.wellFormed.atomsHaveTwoBottomPorts).Section4ComponentCaps Lambda Gamma) :
     let boundary := definition57ExactCanonicalCarrierBoundary_of_labels M deleted bounds M.molecule.labels.injective
     ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,

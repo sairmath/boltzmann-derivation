@@ -42,7 +42,7 @@ noncomputable section
 
 /- Literal standard product instances avoid nested Euclidean instance
 search; both regroupings keep definitionally the ordinary product volume. -/
-private instance rightThreePhaseMeasureSpace (d : ℕ) :
+instance rightThreePhaseMeasureSpace (d : ℕ) :
     MeasureSpace (PhasePoint d × (PhasePoint d × PhasePoint d)) :=
   Measure.prod.measureSpace (α := PhasePoint d) (β := PhasePoint d × PhasePoint d)
 

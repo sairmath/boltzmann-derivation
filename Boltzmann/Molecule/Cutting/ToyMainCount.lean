@@ -160,6 +160,8 @@ theorem toy_lowerSingle_counts (M : RawIncidence)
   simp [ToyMainAction.entries, ToyMainAction.refinement, toyRefinementEntries,
     toyUpCount, toy_singleton_not_thirtyThree, h4]
 
+-- `tauto` is needed in only one of the cases that `| _ =>` covers.
+set_option linter.unusedTactic false in
 /-- Running all internal refinements leaves exactly the macro cut carrier. -/
 theorem ToyMainAction.refinement_remaining {M : RawIncidence}
     (op : ToyMainAction M) (S : Finset M.Atom) :

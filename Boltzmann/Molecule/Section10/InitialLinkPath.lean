@@ -183,7 +183,7 @@ theorem initialLinkPathGraph_sameComponent (n : ℕ) (first second : Fin n) :
     (initialLinkPathGraph n).SameComponent first second := by
   apply ((initialLinkPathGraph n).simpleGraph_reachable_iff first second).mp
   rw [initialLinkPathGraph_simpleGraph]
-  exact SimpleGraph.pathGraph_preconnected n first second
+  exact SimpleGraph.preconnected_pathGraph n first second
 
 end
 

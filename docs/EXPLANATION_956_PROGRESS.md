@@ -1,9 +1,0 @@
-# Explanation batch 956: Factor the actual original joint source through any singleton terminal
-
-Original two-line phase volume and the exact native top-pair chart align original frontier volume with native top volume and all original spectators. The pointwise genuine native-source identity and native backward joint source then give original integral Q(original,actualTerminal) = spectator volume followed by the native scheduled regular joint measure followed by the actual full original-state rest kernel. This covers any actual complete singleton terminal, C/O, any scheduled position, any original fixed labels and inherited presentations, without O-copy/fullness/extreme-order/source-law premises. The rest still carries the complete original past/future and all other components including empty ones. It does not identify their correlated law with the canonical fixed tail or prove arbitrary ALL-fixed original disintegration. Strict target exit 0 seconds 20.922.
-
-Batch 954–956 uses ONE isolated public audit tmp/AuditExplanation954956.lean: exit 0 seconds 22.457, all five public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
-
-No new read-only dependency links were needed for 954–956; prior authorized overlays and unchanged PASS evidence were reused. No external writes, full build, protected-file edit or budget raise. Failed strict attempts and corrections remain recorded.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

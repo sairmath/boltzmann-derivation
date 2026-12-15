@@ -1,7 +1,0 @@
-# Explanation batch 791: Iterate the actual two-per-step single-root budget
-
-Transport all single-root conditions, including component circuit rank, through an actual graph isomorphism. Iteratively add back a concrete finite set of original atom edges, charging only genuine insertions. Apply the SAME actual O-prefix line/atom maps and exact deleted-atom count to obtain actual single roots <= original single roots + 2 * stepCount. The original single-root term is explicitly retained. Deriving its vanishing from ExactIsF Prop10.4(9), bridging graph rank to original regional Definition3.19 cycles, and obtaining the final Clause8/retained support/good-piece count remain subsequent obligations. Target EXIT0 in 15.708 seconds after local elaboration and DecidableEq-instance alignment repairs.
-
-Batches 788–791 use ONE combined public audit tmp/AuditExplanation788791.lean: actual EXIT0 in 12.827 seconds, all 15 public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Unchanged target/dependency PASS evidence was reused; no full build or old-module rerun.
-
-Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

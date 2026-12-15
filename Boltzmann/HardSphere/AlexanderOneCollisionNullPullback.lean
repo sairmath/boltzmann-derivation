@@ -111,7 +111,7 @@ theorem measurable_oneCollisionBranch {d N : ℕ} (epsilon t : ℝ) (i j : Fin N
 nonsingularity input of Alexander's rational-word construction. -/
 theorem quasiMeasurePreserving_oneCollisionBranch {d N : ℕ} {epsilon t : ℝ}
     (epsilon_pos : 0 < epsilon) (i j : Fin N) (distinct : i ≠ j) :
-    Measure.QuasiMeasurePreserving (oneCollisionBranch (d := d) epsilon t i j)
+    MeasureTheory.QuasiMeasurePreserving (oneCollisionBranch (d := d) epsilon t i j)
       (volume.restrict (oneCollisionDomain epsilon t i j)) volume := by
   have hm := measurable_oneCollisionBranch (d := d) epsilon t i j
   refine ⟨hm, Measure.AbsolutelyContinuous.mk ?_⟩
@@ -136,7 +136,7 @@ def alexanderConcreteBranchDomain {d N : ℕ} (epsilon : ℝ) :
 /-- All concrete rational-time branches are locally nonsingular. -/
 theorem quasiMeasurePreserving_alexanderConcreteBranch {d N : ℕ} {epsilon : ℝ}
     (epsilon_pos : 0 < epsilon) (b : AlexanderCollisionChoice N) (q : ℚ) :
-    Measure.QuasiMeasurePreserving (alexanderConcreteBranch (d := d) epsilon b q)
+    MeasureTheory.QuasiMeasurePreserving (alexanderConcreteBranch (d := d) epsilon b q)
       (volume.restrict (alexanderConcreteBranchDomain epsilon b q)) volume := by
   cases b with
   | none =>

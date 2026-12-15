@@ -1,5 +1,0 @@
-# Explanation batch 279: actual SELECT after the same supplied Stage 1 source
-
-Extract the existing Stage3 SELECT/native execution/upper cleanup continuation from batch259. Its inputs are the supplied original Stage1 run and retained-source facts, so a later branch theorem can continue exactly the same R/V already used by the Stage2 large producer. All actual native lists, exact prefix costs, retained geometry, weak-seed exclusion and conditional small-case budgets remain in the result.
-
-The existing batch259 theorem now calls the extracted continuation after its one Stage1 producer; its public statement is unchanged. No algorithm, branch threshold, splitting datum or final-output numerical premise is changed. The extracted and existing targets, an isolated two-declaration audit, and the Stage1–6 small-source consumer recompile pass pinned Lean 4.32.1 trust=0, warnings as errors, no auto-implicit parameters and default budgets. Both audited declarations use only std3. Original13.13/13.23 and chapter closure remain open.

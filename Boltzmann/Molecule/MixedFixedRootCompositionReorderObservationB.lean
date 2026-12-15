@@ -162,7 +162,7 @@ local notation "Out" data:max wf:max selection:max side:max =>
   generalCutOutputData data wf selection side
 
 -- copy of the private sFinite_actualSource in MixedFixedRootCompositionReorderObservation
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

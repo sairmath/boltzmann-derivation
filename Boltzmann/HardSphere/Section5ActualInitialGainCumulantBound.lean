@@ -30,7 +30,7 @@ noncomputable section
 
 namespace ActualInitialGainBound
 
-private noncomputable instance forestFintype (Q : Finset ℕ) :
+noncomputable instance forestFintype (Q : Finset ℕ) :
     Fintype (Equation571InitialGainForest Q) := Fintype.ofFinite _
 
 private theorem gain_subset {Q : Finset ℕ} (forest : Equation571InitialGainForest Q) :

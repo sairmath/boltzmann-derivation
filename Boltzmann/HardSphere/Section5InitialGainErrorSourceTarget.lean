@@ -218,13 +218,13 @@ theorem identitySourceToRootClass_injective :
     Quotient.exact equal
   exact source_eq_of_decoratedIso two first second (Classical.choice equivalent)
 
-private instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
-private instance sourceFinite : Finite (Source (s := s) two) := by
+instance sourceFinite : Finite (Source (s := s) two) := by
   letI : Finite (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
   infer_instance
-private instance sourceFintype : Fintype (Source (s := s) two) := Fintype.ofFinite _
+instance sourceFintype : Fintype (Source (s := s) two) := Fintype.ofFinite _
 
 /-- The finite image of precisely the actual supported error sources. -/
 def identitySourceTargetImage :

@@ -115,10 +115,12 @@ theorem layerCutPortFiber_card (data : MoleculeData)
       | .emptyEnd => 0 := by
   cases edge with
   | inl retained =>
-      rw [Fintype.card_congr (data.layerCutPortFiberEquivRetained layer retained)]
-      simpa only [layerCutEdgeForm_inl, formPortCount] using
-        retainedFiber_card_of_spec data h layer retained.1 _
-          (data.layerIncidentEdgeForm_spec layer retained)
+      rw [Fintype.card_congr (data.layerCutPortFiberEquivRetained layer retained),
+        layerCutEdgeForm_inl]
+      have count := retainedFiber_card_of_spec data h layer retained.1 _
+        (data.layerIncidentEdgeForm_spec layer retained)
+      revert count
+      cases data.layerIncidentEdgeForm layer retained <;> simp [formPortCount]
   | inr empty =>
       change Fintype.card {port : data.LayerPort layer //
         data.layerPortCutEdge layer port = Sum.inr empty} = 0

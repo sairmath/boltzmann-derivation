@@ -49,7 +49,7 @@ private def previousRead : Configuration d marked.molecule.1.data.incidence.line
   definition514MarkedLabelConfigurationOfFull d marked
 
 private theorem previousRead_quasiMeasurePreserving :
-    Measure.QuasiMeasurePreserving (previousRead (d := d) marked) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (previousRead (d := d) marked) volume volume := by
   let names := definition514MarkedLabelIndexEquiv marked
   let rename := MeasurableEquiv.piCongrLeft (fun _ => PhasePoint d) names.symm
   have renameMP : MeasurePreserving rename volume volume := volume_measurePreserving_piCongrLeft _ names.symm
@@ -132,7 +132,7 @@ private theorem native_history_comparison
   let support := geometricReductionSupport deleted Identity.equivFin hd positive tau
   have previousProduct := MeasureTheory.QuasiMeasurePreserving.prodMap
     (previousRead_quasiMeasurePreserving (d := d) marked)
-    (Measure.QuasiMeasurePreserving.id (volume : Measure R))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
   have previousJoint := previousProduct.ae previous
   have weights := (Measure.quasiMeasurePreserving_fst
     (μ := (volume : Measure (Configuration d marked.molecule.1.data.incidence.lineCount)))

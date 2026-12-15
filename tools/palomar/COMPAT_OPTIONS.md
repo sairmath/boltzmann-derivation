@@ -1,11 +1,13 @@
-# Compatibility options for the Lean v4.35.0-rc3 / module-system port
+# Compatibility options for the Lean v4.35.0 / module-system port
 
 `lakefile.toml` sets the options below in `leanOptions`. They apply to every
-module of the package, so Palomar's Lake build, `tools/palomar/build.py` (which
-passes each `leanOptions` entry as `-Dname=value`) and the Challenge/Solution
-modules all elaborate the same way. They change elaboration and name
-visibility only. Proofs are still checked by the kernel, and the strict flags
-stay in force: `--trust=0`, `warningAsError = true`, `autoImplicit = false`.
+module of the package, so a Lake build and the Solution elaborate the same way.
+`Challenge.lean` repeats them with `set_option` (except `warningAsError`, which
+would turn its deliberate `sorry`s into errors), because Palomar compiles the
+Challenge outside the project's Lake plan. They change elaboration and name
+visibility only; every proof is still checked by the kernel, and Comparator
+replays the whole Solution through Lean's kernel and independent kernels. The
+strict flags stay in force: `warningAsError = true`, `autoImplicit = false`.
 
 Deprecation warnings stay on, so `linter.deprecated` is not set. Deprecated
 names are renamed instead (`tools/palomar/sweep_api.py`, then `autofix.py`
@@ -38,9 +40,20 @@ compiled with 0 errors. That covers the six unification cases plus the
 `BoundedFinsetWords`, `CollisionMeasure`). The pilot's own fixes are real
 source changes; they are kept and do not depend on these options.
 
-Removing an option later: delete its entry, rebuild with `build.py` (it reuses
-nothing whose flags changed), then fix what the build reports.
+Removing an option later: delete its entry, rebuild with `lake build` (Lake rebuilds
+every module whose options changed), then fix what the build reports.
 `autofix.py` fixes two of the cases mechanically: it removes `private` from
 declarations used in public scope, and changes `haveI`/`letI` to `have`/`let`.
 The unification cases need manual edits; in the pilot they were `simp only`,
 `erw`, a term proof, `congr`, or `↥s` in place of `Subtype s`.
+
+## `private` instances and `@[simp]` lemmas
+
+Under the module system, an instance or a `@[simp]` lemma declared `private` is not
+active in the modules that import its file. Before the port it was: `private` hid
+only the name, and the instance or simp attribute applied in every importing file.
+To keep that behaviour, the port removes `private` from 340 such declarations
+(instances, and theorems or definitions tagged `@[simp]`). It does not change their
+statements or proofs. Eleven names keep `private`: seven names that several files
+declare privately, each for its own use, and four anonymous instances on file-local
+types.

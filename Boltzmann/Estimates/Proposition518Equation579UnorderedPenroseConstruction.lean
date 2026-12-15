@@ -118,7 +118,7 @@ abbrev Equation579UnorderedPenroseVertex {s : ℕ} (H1 : PaperLabelSubset s) :=
 abbrev Equation579UnorderedPenroseEdge {s : ℕ} (H1 : PaperLabelSubset s) :=
   (⊤ : SimpleGraph (Equation579UnorderedPenroseVertex H1)).edgeSet
 
-private noncomputable instance equation579UnorderedPenroseVertexFintype
+noncomputable instance equation579UnorderedPenroseVertexFintype
     {s : ℕ} (H1 : PaperLabelSubset s) :
   Fintype (Equation579UnorderedPenroseVertex H1) :=
   Fintype.ofFinset
@@ -130,12 +130,12 @@ private noncomputable instance equation579UnorderedPenroseVertexFintype
             (label ∈ paperParticleLabelSet s ∧ label ∉ H1.1)
         rfl)
 
-private noncomputable instance equation579UnorderedPenroseEdgeFintype
+noncomputable instance equation579UnorderedPenroseEdgeFintype
     {s : ℕ} (H1 : PaperLabelSubset s) :
     Fintype (Equation579UnorderedPenroseEdge H1) :=
   Fintype.ofFinite _
 
-private noncomputable instance equation579UnorderedPenroseEdgeLinearOrder
+noncomputable instance equation579UnorderedPenroseEdgeLinearOrder
     {s : ℕ} (H1 : PaperLabelSubset s) :
     LinearOrder (Equation579UnorderedPenroseEdge H1) :=
   (Fintype.equivFin (Equation579UnorderedPenroseEdge H1)).linearOrder

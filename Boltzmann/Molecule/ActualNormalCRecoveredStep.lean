@@ -65,7 +65,7 @@ private def copiedNative
         (copiedBottom source wf site full)
         (ActualNormalCNativeAngular.measurable_copiedBottom source wf site full)
 
-private instance sFinite_copiedNative
+instance sFinite_copiedNative
     (full : source.IsFull) (kind : source.incidence.atomKind site = .C)
     (shape : (B).incidence.PieceIsThree Finset.univ Finset.univ)
     (geometry : CGeometry source site) (d : ℕ) (epsilon : ℝ) :

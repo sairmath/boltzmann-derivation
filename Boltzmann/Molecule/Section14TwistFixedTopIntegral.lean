@@ -33,12 +33,12 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance phaseVolume_sigmaFinite {d : ℕ} :
+instance phaseVolume_sigmaFinite {d : ℕ} :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
+instance fixedTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
     SigmaFinite (volume : Measure (FixedTopPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

@@ -51,7 +51,7 @@ private instance phaseVolume_sigmaFinite (d : ℕ) :
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance complementTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ}
+instance complementTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ}
     (hpath : M.LinePathWellFormed) :
     SigmaFinite (volume : Measure (ComplementTopPhase d hpath)) := by
   rw [volume_pi]
