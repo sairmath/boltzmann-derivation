@@ -11,7 +11,7 @@ its own builds, exports and separately pinned checkers.
 | Lean | `leanprover/lean4:v4.35.0` ([`lean-toolchain`](../../lean-toolchain)) |
 | Mathlib | `v4.35.0` ([`lake-manifest.json`](../../lake-manifest.json)), prebuilt with `lake exe cache get` |
 | Machine | Apple M5, 10 cores, 24 GB memory, macOS 26.2 |
-| Parallel jobs | 5 Lean processes for the build |
+| Parallelism | `LEAN_NUM_THREADS=5` for the build (6 in its first two passes) |
 
 The development on the project's main branch uses Lean v4.32.1. This branch
 prunes it to the import closure of Theorem 1, renames deprecated API, converts
@@ -26,9 +26,9 @@ kernel's recursion limit was hit), and every changed line lies in a proof
 line, except the following, none of which changes the meaning of a
 declaration:
 
-- 17 theorem statements (22 lines removed, 20 added). In 14 of them,
+- 18 theorem statements (23 lines removed, 21 added). In 15 of them,
   `Set.restrict`, now a deprecated alias, is written as `Set.domRestrict`
-  (15 lines); in 2, a multi-line singleton `{…}` element is parenthesized
+  (16 lines); in 2, a multi-line singleton `{…}` element is parenthesized
   (4 lines); and the private lemma `collapseCarrier_upperLift`
   (`Boltzmann/Molecule/ActualContactOInsertion.lean`) now states
   `collapseEdge source edges (edgeNames source (upperLift source edges edge)) = edge`
@@ -45,9 +45,10 @@ None of these declarations is copied into `Challenge.lean`, which holds the
 compared statements and every definition they use, imports only Lean core and
 Mathlib, and is what Comparator checks `Solution` against. The port adds no
 `maxHeartbeats` or `maxRecDepth` option: the instance-search limits of
-`COMPAT_OPTIONS.md` are the only limits it raises, and the 116
-`maxHeartbeats` and 9 `maxRecDepth` options on individual declarations come
-unchanged from the development on the main branch. Four `simp` calls that ran
+`COMPAT_OPTIONS.md` are the only limits it raises. The development's 116
+`maxHeartbeats` and 9 `maxRecDepth` settings come unchanged from the main
+branch: 105 and 5 of them apply to a single declaration (`set_option … in`),
+the other 11 and 4 to the rest of their file or section. Four `simp` calls that ran
 out of heartbeats were replaced by the lemma they needed.
 
 ## Build
@@ -64,8 +65,9 @@ modules (each one: `propext`, `Classical.choice`, `Quot.sound`) and two
 `ring` suggestions to use `ring_nf`, where `ring` falls back to `ring_nf`
 inside a proof that then succeeds.
 
-The build was done incrementally during the port: 22 passes of
-`lake build -j 5`, each followed by repairs of the modules that failed. The
+The build was done incrementally during the port: 22 passes of `lake build`
+with `LEAN_NUM_THREADS=5` (6 in the first two passes), each followed by
+repairs of the modules that failed. The timed `lake build` commands of the
 passes took 17,546 s of wall time in total (4.9 hours) and 70,848 s of CPU
 time (31,199 s user and 39,649 s system, about 20 CPU-hours). The system time
 is high on macOS; it is not representative of Linux.
@@ -74,7 +76,7 @@ is high on macOS; it is not representative of Linux.
 
 Palomar's default profile has 16 CPUs, 32 GiB of memory and a budget of
 19,800 s. To estimate the build time on 16 CPUs, the per-module build times
-from the pass logs (measured with 5 jobs on this machine; 7,344 of the 7,477
+from the pass logs (measured on this machine during the passes; 7,344 of the 7,477
 modules, the others counted as 5 s) were scheduled over the import graph:
 
 | Workers | Simulated build time |
@@ -85,23 +87,26 @@ modules, the others counted as 5 s) were scheduled over the import graph:
 
 The longest import chain takes 2,391 s, and the slowest single module 131 s.
 On 16 workers of the speed of this machine the build should take about 1.3
-hours; with workers twice as slow, about 2.6 hours. Adding the 940 s of the
-local Comparator run below gives 5,610 s, or 10,280 s with workers twice as
+hours; with workers twice as slow, about 2.6 hours. Adding the 939 s of the
+local Comparator run below gives 5,609 s, or 10,279 s with workers twice as
 slow, against the budget of 19,800 s.
 
 This is a preliminary estimate with apparent headroom, not a measurement of
 Palomar's run. Palomar's budget is shared by every stage of its run: setup,
 the separate builds of the Challenge and the Solution, the exports, Comparator
 with Lean's kernel, con-ron from the separately pinned checker release
-v4.37.0-rc2 with 2 jobs and a one-hour cap (con-leche, with a three-hour cap,
-if con-ron fails), and NanoDa, which is advisory and runs last with a
-30-minute cap and 60 % of the memory. Its runners are x86_64 Linux machines;
+v4.37.0-rc2 with 2 jobs, and NanoDa with 4 threads. con-ron may use at most
+one hour and at most half of the remaining budget; if it cannot decide,
+con-leche gets up to three hours, but a con-ron rejection is final. NanoDa
+runs last with a 30-minute cap and 60 % of the memory; if it cannot check the
+proof, Palomar records a warning, but if it rejects the proof, the
+verification stops. Its runners are x86_64 Linux machines;
 the local runs used an Apple M5 and the toolchain's bundled checkers, so their
 times are only a rough guide. Not measured: the memory of 16 concurrent Lean
 processes, and the Verso HTML render of the Challenge, which Palomar runs on a
 separate 8-CPU, 16 GiB runner with limits of 8 MiB per rendered file and
 25 MiB in total (rendering needs `bwrap`, which macOS lacks).
-`Challenge.lean` has 970 lines and 47,458 bytes: within Palomar's limits of
+`Challenge.lean` has 972 lines and 47,631 bytes: within Palomar's limits of
 1,000 lines and 100 KiB, but above the 300 lines and 32 KiB at which its
 checks warn.
 
@@ -140,8 +145,8 @@ Lean default kernel accepts the solution
 Your solution is okay!
 ```
 
-With both builds up to date, the run took 940 s of wall time (1,073 s user and
-102 s system CPU time); the largest process used at most 10.3 GB of resident
+With both builds up to date, the run took 939 s of wall time (1,058 s user and
+106 s system CPU time); the largest process used at most 10.2 GB of resident
 memory.
 
 The first two runs stopped before the kernels with "Const does not match
@@ -162,8 +167,8 @@ brought in after it. The Challenge now imports `ModuleTopology` first and adds
 the import list in
 [`challenge/assemble_challenge.py`](challenge/assemble_challenge.py), which
 reproduces `Challenge.lean` exactly. With this order the next run passed, and
-so did the run above, after docstring changes. Before each of these two runs,
-the 266 constants
+so did two later runs after docstring changes, the last of them the run
+above. Before each of these runs, the 266 constants
 that `Challenge.lean` adds to the environment (its declarations and the
 auxiliary declarations Lean generates for them: constructors, recursors,
 equation lemmas and auxiliary proofs) were looked up by name in `Solution`:

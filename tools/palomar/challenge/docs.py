@@ -40,8 +40,9 @@ velocities left-continuous; every contact `x_i(t) - x_j(t) = ε ω`, `|ω| = 1`,
 collision of `(i, j)` at `t`; particle `i` takes part in a collision at `t` exactly when `v_i` is
 discontinuous at `t`; and between collisions particles move freely (1.3).""",
 'Boltzmann.HardSphere.NoSimultaneousCollisions': """Collisions at the same time involve the same unordered pair (Proposition 1.2(1)).""",
-'Boltzmann.HardSphere.OriginalGlobalCollisionBound': """The collision times of `γ` form a finite set with at most `B` elements (the collision bound used in the proof
-of Proposition 1.2, due to Burago–Ferleger–Kononenko).""",
+'Boltzmann.HardSphere.OriginalGlobalCollisionBound': """The collision times of `γ` form a finite set with at most `B` elements. The bound `B` is a
+parameter; the flow input constructed in the development takes the Burago–Ferleger–Kononenko
+bound used in the proof of Proposition 1.2.""",
 'Boltzmann.HardSphere.regularFlowTrajectory': """The trajectory `t ↦ flow t z₀` of a flow on the regular domain.""",
 'Boltzmann.HardSphere.OriginalHardSphereFlowCertificate': """A strengthened form of Proposition 1.2 (Alexander) with a collision bound, for fixed `d ≥ 2`,
 `N`, `ε > 0` and collision bound `B`: a closed Lebesgue-null exceptional set `Z ⊆ D_N^ε` and a

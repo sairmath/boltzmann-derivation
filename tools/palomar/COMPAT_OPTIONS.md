@@ -8,9 +8,9 @@ because Palomar compiles the Challenge outside the project's Lake plan. It sets
 errors, and leaves out the linter option `weak.linter.style.haveILetI` and the
 pretty-printer option `pp.unicode.fun`, which do not change any declaration.
 The options change elaboration, linting and name visibility, not what the
-kernel checks: Comparator exports the compared theorems from the Solution with
-everything they depend on, and replays that export through Lean's kernel and
-independent kernels. The strict flags stay in force for the development:
+kernel checks: the export of the Solution is replayed through Lean's kernel and
+independent kernels (Palomar makes the exports and runs the kernels itself;
+the local template check leaves both to `lake comparator`). The strict flags stay in force for the development:
 `warningAsError = true`, `autoImplicit = false`.
 
 Deprecation warnings stay on, so `linter.deprecated` is not set. Deprecated
