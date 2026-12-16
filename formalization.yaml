@@ -20,16 +20,14 @@ project:
     theorem and the Burago–Ferleger–Kononenko collision bound that the paper
     cites for it are also formalized, so the proof depends only on the stated
     hypotheses and on Lean's three standard axioms.
-  # The paper authors are listed here at the repository owner's request. The
+  # Palomar reserves `authors` and `responsible_maintainers` for humans. The
   # Lean code was written by AI agents under human direction (see `automation`
-  # and the README).
+  # and the README); the paper's authors are credited under `sources`.
   authors:
-    - "Yu Deng"
-    - "Zaher Hani"
-    - "Xiao Ma"
+    - "Peter Liang"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "TEMPLATE: name of the person responsible for this formalization"
+    - "Peter Liang"
 
 classification:
   arxiv: ["math.AP", "math-ph"]
@@ -59,12 +57,12 @@ sources:
       differently were reported to the authors and are fixed in their revision
       (see `fidelity.divergences`). When this package was prepared the revised
       version had been received directly from the authors and was not yet
-      public; arXiv:2408.07818v3 was the latest public version. Endorsement
-      is `other`: the authors received the corrections found during the
-      formalization and incorporated them into their revision; no endorsement
-      of the Lean formalization by the authors is claimed.
+      public; arXiv:2408.07818v3 was the latest public version. The paper's
+      authors endorse this Lean formalization; they received the corrections
+      found during the formalization and incorporated them into their
+      revision.
     license: "unknown"
-    author_endorsement: "other"
+    author_endorsement: "endorsed"
   - title: "The infinite hard sphere system"
     authors:
       - "R. K. Alexander"
