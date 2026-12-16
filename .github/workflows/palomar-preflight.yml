@@ -19,7 +19,7 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@371b10270cd842146ac1d535cfa756092da526ff
     with:
       repository: sairmath/boltzmann-derivation
-      commit: bdb5502edc0d3ed736beb1ebb2ac6a21b20bf16e
+      commit: 1941bf5d1a4b805c2c9106c9b1a5754d16a31949
       pipeline_commit: 371b10270cd842146ac1d535cfa756092da526ff
       request_id: preflight001
       mode: full
