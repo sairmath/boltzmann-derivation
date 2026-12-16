@@ -39,28 +39,24 @@ sources:
       - "Yu Deng"
       - "Zaher Hani"
       - "Xiao Ma"
-    id: "arXiv:2408.07818"
+    id: "arXiv:2408.07818v4"
     type: "paper"
     location: "Theorem 1 and Section 1 (Definitions 1.1–1.4, Proposition 1.2, equations (1.1)–(1.18) and (1.34))"
     relationship: "formalizes"
     note: >-
-      The formal statement is Theorem 1 of the authors' revised version
-      (December 2026), which the authors are posting to arXiv as the next
-      version of arXiv:2408.07818; the section, equation and page references
-      in this file, the README and `Challenge.lean` are to that version. The
-      comments in the development cite arXiv:2408.07818v3, the version current
-      when they were written; Theorem 1 and equations (1.1)–(1.18) and (1.34)
-      have the same numbers there, but page numbers differ. The
-      revised version states the notion of solution used here (classical along
-      characteristics, one-sided at the end points) and the radius √d in the
-      norm (1.15). Three arguments that the formalization completes
-      differently were reported to the authors and are fixed in their revision
-      (see `fidelity.divergences`). When this package was prepared the revised
-      version had been received directly from the authors and was not yet
-      public; arXiv:2408.07818v3 was the latest public version. The paper's
-      authors endorse this Lean formalization; they received the corrections
-      found during the formalization and incorporated them into their
-      revision.
+      The formal statement is Theorem 1 of arXiv:2408.07818v4 (14 December
+      2026), the authors' revised version; the section and equation
+      references in this file, the README and `Challenge.lean` are to that
+      version. The comments in the development cite arXiv:2408.07818v3, the
+      version current when they were written; Theorem 1 and equations
+      (1.1)–(1.18) and (1.34) have the same numbers there, but page numbers
+      differ. Version 4 states the notion of solution used here (classical
+      along characteristics, one-sided at the end points) and the radius √d
+      in the norm (1.15). Three arguments that the formalization completes
+      differently were reported to the authors and are addressed in version 4
+      (see `fidelity.divergences`). The paper's authors endorse this Lean
+      formalization; the acknowledgements of version 4 describe it and give
+      the address of its repository.
     license: "unknown"
     author_endorsement: "endorsed"
   - title: "The infinite hard sphere system"
@@ -77,10 +73,22 @@ sources:
       set and a collision bound
       (`Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput`) by the
       collision-by-collision argument of Appendix A of the paper; the thesis
-      itself was not consulted. The proof follows a LaTeX note on the
-      existence of the dynamics kept with the project and cited in the
-      development's comments as `latex/Alexander.tex`; the note is not part of
-      this repository.
+      itself was not consulted. The proof follows Yu Deng's note on the
+      existence of the dynamics (next source).
+  - title: "Existence of dynamics"
+    authors:
+      - "Yu Deng"
+    type: "other"
+    id: "https://github.com/sairmath/boltzmann-derivation/blob/dfad297aad9fe5967039ff2c01661302a7910cd7/latex/Alexander.tex"
+    location: "LaTeX note, cited in the development's comments as `latex/Alexander.tex`"
+    relationship: "other"
+    note: >-
+      An unpublished note proving, collision by collision, that the
+      hard-sphere dynamics and the modified dynamics of the paper are well
+      defined off a Lebesgue null set and have the flow property; it takes
+      the collision bound from the BFK note. The formal proof of the hard-sphere flow input of
+      `fidelity.divergences` (3) follows it. The note is not part of this
+      package; it is kept in the project's main repository.
   - title: "Uniform estimates on the number of collisions in semi-dispersing billiards"
     authors:
       - "D. Burago"
@@ -97,11 +105,22 @@ sources:
       formalization proves the bound only for the hard-sphere system that the
       proof needs
       (`Boltzmann.HardSphere` modules whose names start with `BFK`). The proof
-      follows a LaTeX note kept with the project and cited in the development's
-      comments as `latex/BFK.tex` (not part of this repository); the strict
-      form of the note's Lemma 2 is false as stated
+      follows Yu Deng's note on the BFK theorem (next source).
+  - title: "Proof of the BFK theorem (after Burago-Ferleger-Kononenko)"
+    authors:
+      - "Yu Deng"
+    type: "other"
+    id: "https://github.com/sairmath/boltzmann-derivation/blob/dfad297aad9fe5967039ff2c01661302a7910cd7/latex/BFK.tex"
+    location: "LaTeX note, cited in the development's comments as `latex/BFK.tex`"
+    relationship: "other"
+    note: >-
+      An unpublished note proving the Burago–Ferleger–Kononenko bound for
+      hard spheres. The formal proof of the collision bound follows it. The
+      strict form of the note's Lemma 2 is false as stated
       (`Boltzmann/HardSphere/BFKBoundaryStrictnessCounterexample.lean`), and
       the development uses the non-strict form and a corrected strict form.
+      The note is not part of this package; it is kept in the project's main
+      repository.
 
 related_formalizations: []
 
@@ -203,16 +222,19 @@ fidelity:
     "s ≤ |log ε|" as 1 ≤ s ≤ |log ε|. For T = 0 the interval is {0}, the
     derivative condition is empty and the conclusion concerns t = 0 only. If
     ℕ is read to contain 0, the case s = 0 is trivial: both densities equal
-    1 because the ensemble is normalized, so the L¹ error is 0. (5) Three arguments of
-    the source are completed differently in the proof: the count of
+    1 because the ensemble is normalized, so the L¹ error is 0. (5) Three
+    arguments of arXiv:2408.07818v3 are completed in the proof: the count of
     lines leading to the same good molecule in the proof of Proposition 12.17,
     the function condition of Remark 8.15 for the molecules met in the
-    algorithm, and the times t below t_loc left to short-time arguments in
-    footnote 5 (the formal proof keeps the number L of layers fixed, so the
-    layers have length t/L, and proves the estimates of Propositions 6.2 and
-    6.3 with a fixed width τ_max ≥ T/L in place of the layer length). These were reported to the authors, who have incorporated the
-    corrections into their revised version. These differences concern the
-    proof only; the statement is Theorem 1 as printed.
+    algorithm, and the times t below t_loc that footnote 5 left to
+    short-time arguments (the formal proof keeps the number L of layers
+    fixed, so the layers have length t/L, and proves the estimates of
+    Propositions 6.2 and 6.3 with a fixed width τ_max ≥ T/L in place of the
+    layer length). These were reported to the authors. Version 4 adds the
+    count to the proof of Proposition 12.17 and, in footnote 5, layers of
+    length t/L for t < t_fin, and refers the function condition of
+    Remark 8.15 to Section 9. These differences concern the proof only; the
+    statement is Theorem 1 as printed.
 
 review:
   status: "agent-reviewed"
@@ -226,7 +248,7 @@ review:
     and (1.34) of the source by several AI models working independently, and
     the Challenge was compared with the development by Comparator. Corrections
     of the source found during the formalization were sent to the authors,
-    who incorporated them into their revised version. No human mathematician
+    who took them into account in version 4 of the paper. No human mathematician
     has reviewed the Lean proofs.
 
 alignment:
@@ -253,4 +275,5 @@ alignment:
 acknowledgements: >-
   Built on Mathlib and the Lean 4 toolchain. The mathematics is that of Yu
   Deng, Zaher Hani and Xiao Ma, who received the corrections found during the
-  formalization.
+  formalization; the formal proofs of the hard-sphere flow and of the
+  collision bound follow two notes by Yu Deng.

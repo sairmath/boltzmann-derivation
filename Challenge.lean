@@ -13,9 +13,9 @@ meta import Lean.Meta.Tactic.AuxLemma
 # Theorem 1 of Deng–Hani–Ma
 
 Statement of Theorem 1 of Y. Deng, Z. Hani, X. Ma, *Long time derivation of the Boltzmann
-equation from hard sphere dynamics*, arXiv:2408.07818, in the authors' revised version of
-December 2026: inequality (1.18) with the exponent `θ = θ₀ / 2`, `θ₀ = 3^{-d-8}`, of (1.34).
-Theorem 1 and equations (1.1)–(1.18), (1.34) have the same numbers in arXiv:2408.07818v3.
+equation from hard sphere dynamics*, arXiv:2408.07818v4 (14 December 2026): inequality (1.18)
+with the exponent `θ = θ₀ / 2`, `θ₀ = 3^{-d-8}`, of (1.34). Theorem 1 and equations
+(1.1)–(1.18), (1.34) have the same numbers in arXiv:2408.07818v3.
 
 Let `d ≥ 2`, `T ≥ 0`, `β > 0`, `A ≥ 0`, `B₀ ≥ 0`. There is `ε₀ > 0` depending only on these
 numbers such that the following holds. Let `f₀` be a probability density on `ℝ^d × ℝ^d`, finite

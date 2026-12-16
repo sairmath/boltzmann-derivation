@@ -22,11 +22,12 @@ The repository is laid out for [Palomar](https://palomar-registry.org/):
 | [`LICENSE`](LICENSE) | Apache License 2.0 |
 
 In this README, in `formalization.yaml` and in `Challenge.lean`, references to
-sections, equations and pages are to the authors' revised version of December
-2026, which they are posting as the next arXiv version of arXiv:2408.07818.
-Comments in the development under `Boltzmann/` cite arXiv:2408.07818v3, the
-version current when they were written; Theorem 1 and equations (1.1)–(1.18)
-and (1.34) have the same numbers there, but page numbers differ.
+sections and equations are to
+[arXiv:2408.07818v4](https://arxiv.org/abs/2408.07818v4) (14 December 2026),
+the authors' revised version. Comments in the development under `Boltzmann/`
+cite arXiv:2408.07818v3, the version current when they were written; Theorem 1
+and equations (1.1)–(1.18) and (1.34) have the same numbers there, but page
+numbers differ.
 
 ## The result
 
@@ -116,11 +117,12 @@ the module documentation there lists the conventions.
   $\varepsilon^{-(d-1)}$ of (1.7)–(1.8), as in the paper; the consequence
   (1.12) for the expected number of particles is not a separate formal
   statement.
-- Three arguments of the source are completed differently in the proof (the
-  count in the proof of Proposition 12.17, the function condition of
-  Remark 8.15, and the short times $t \le t_{\mathrm{loc}}$ of footnote 5).
-  They were reported to the authors, whose revision incorporates the
-  corrections. They change the proof, not the statement.
+- Three arguments of arXiv:2408.07818v3 are completed in the proof (the count
+  in the proof of Proposition 12.17, the function condition of Remark 8.15,
+  and the short times $t \le t_{\mathrm{loc}}$ of footnote 5). They were
+  reported to the authors. Version 4 adds the count and, for
+  $t < t_{\mathrm{fin}}$, layers of length $t/L$, and refers the function
+  condition to Section 9. They change the proof, not the statement.
 
 No other assumption is made: the theorem uses no hypothesis beyond its
 statement, no `sorry`, and only Lean's axioms `propext`, `Quot.sound` and
@@ -158,10 +160,12 @@ hard-sphere flow: Proposition 1.2 (R. K. Alexander, *The infinite hard sphere
 system*, Ph.D. thesis, Berkeley 1975), by the collision-by-collision argument
 of Appendix A of the paper, and the uniform bound on the number of collisions
 (D. Burago, S. Ferleger, A. Kononenko, *Ann. of Math.* 147 (1998)), in the
-form the proof needs. These proofs follow two LaTeX notes kept with the
-project, one on the existence of the dynamics and one proving the BFK bound,
-which the development's comments cite as `latex/Alexander.tex` and
-`latex/BFK.tex`; the notes are not part of this repository. One assertion
+form the proof needs. These proofs follow two LaTeX notes by Yu Deng, one
+on the existence of the dynamics and one proving the BFK bound, which the
+development's comments cite as `latex/Alexander.tex` and `latex/BFK.tex`. The
+notes are not part of this package; they are in the
+[`latex/`](https://github.com/sairmath/boltzmann-derivation/tree/dfad297aad9fe5967039ff2c01661302a7910cd7/latex)
+directory of the project's main repository. One assertion
 of the BFK note (the strict form of its Lemma 2) is false as stated; the
 development proves a counterexample
 (`Boltzmann/HardSphere/BFKBoundaryStrictnessCounterexample.lean`) and uses a
@@ -183,8 +187,8 @@ before acceptance) and the priorities, and decided disputed points. The
 statement declarations were audited against the paper by several AI models,
 including Gemini 4 Neon. No human mathematician has reviewed the proofs; the
 guarantee is Lean's kernel, through Comparator. Corrections of the source
-found during the formalization were sent to the authors, who incorporated
-them into their revision.
+found during the formalization were sent to the authors, who took them into
+account in version 4 of the paper.
 
 The development was written for Lean v4.32.1 and ported to Lean v4.35.0, the
 module system and Mathlib v4.35.0 for Palomar. The port sets a few

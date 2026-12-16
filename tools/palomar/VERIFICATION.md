@@ -106,7 +106,7 @@ times are only a rough guide. Not measured: the memory of 16 concurrent Lean
 processes, and the Verso HTML render of the Challenge, which Palomar runs on a
 separate 8-CPU, 16 GiB runner with limits of 8 MiB per rendered file and
 25 MiB in total (rendering needs `bwrap`, which macOS lacks).
-`Challenge.lean` has 972 lines and 47,631 bytes: within Palomar's limits of
+`Challenge.lean` has 972 lines and 47,602 bytes: within Palomar's limits of
 1,000 lines and 100 KiB, but above the 300 lines and 32 KiB at which its
 checks warn.
 
@@ -133,7 +133,7 @@ sandbox:
 lake comparator --config <generated config> --inadvisably-no-sandbox
 ```
 
-Result (15 December 2026, on the Lean files of this commit): the Challenge and
+Result (16 December 2026, on the Lean files of this commit): the Challenge and
 the Solution build, both are exported, and all three kernels accept the
 Solution:
 
@@ -145,8 +145,8 @@ Lean default kernel accepts the solution
 Your solution is okay!
 ```
 
-With both builds up to date, the run took 939 s of wall time (1,058 s user and
-106 s system CPU time); the largest process used at most 10.2 GB of resident
+With both builds up to date, the run took 989 s of wall time (1,032 s user and
+114 s system CPU time); the largest process used at most 7.5 GB of resident
 memory.
 
 The first two runs stopped before the kernels with "Const does not match
@@ -167,8 +167,9 @@ brought in after it. The Challenge now imports `ModuleTopology` first and adds
 the import list in
 [`challenge/assemble_challenge.py`](challenge/assemble_challenge.py), which
 reproduces `Challenge.lean` exactly. With this order the next run passed, and
-so did two later runs after docstring changes, the last of them the run
-above. Before each of these runs, the 266 constants
+so did three later runs after changes to docstrings and comments, the last
+of them the run above. Before each of these runs except the last, which
+followed a change to the module comment only, the 266 constants
 that `Challenge.lean` adds to the environment (its declarations and the
 auxiliary declarations Lean generates for them: constructors, recursors,
 equation lemmas and auxiliary proofs) were looked up by name in `Solution`:
