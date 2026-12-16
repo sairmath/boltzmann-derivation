@@ -1,0 +1,45 @@
+name: Palomar build timing
+
+# Measures how long the package commit takes to build on a GitHub-hosted
+# ubuntu-24.04 runner (the hardware of Palomar's palomar-standard-v1 profile),
+# with per-module times, so the preflight can be fitted into its budget.
+
+on:
+  push:
+    branches:
+      - palomar/timing
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - name: Runner
+        run: |
+          nproc; free -g; df -h "$GITHUB_WORKSPACE"; lscpu | grep -E 'Model name|^CPU\(s\)'
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch the mathlib cache
+        run: |
+          start=$(date +%s); lake exe cache get; echo "cache seconds: $(( $(date +%s) - start ))"
+      - name: Build Solution
+        run: |
+          start=$(date +%s)
+          set +e
+          timeout 330m lake build Solution > build.log 2>&1
+          rc=$?
+          echo "build exit $rc after $(( $(date +%s) - start )) s" | tee -a build.log
+          grep -c 'Built ' build.log || true
+          tail -5 build.log
+      - name: Upload the build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
