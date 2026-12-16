@@ -224,11 +224,6 @@ cold build of the library does not fit in a hosted runner.
   of collisions in semi-dispersing billiards*, Annals of Mathematics 147
   (1998), 695–708.
 
-## Authors and citation
-
-This formalization is credited to Yu Deng, Zaher Hani, Xiao Ma, and
-`sairmath`. Citation metadata is in [`CITATION.cff`](CITATION.cff).
-
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
