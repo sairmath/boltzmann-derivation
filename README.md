@@ -5,7 +5,7 @@
 **[Blueprint](https://sairmath.github.io/boltzmann-derivation/blueprint/)** ·
 **[Dependency graph](https://sairmath.github.io/boltzmann-derivation/blueprint/dep_graph_document.html)**
 
-25 blueprint nodes · 34 cited declarations · 10,419 Lean modules · 2,210,147 lines of Lean
+25 blueprint nodes · 34 cited declarations · 10,419 Lean modules · 2,251,898 lines of Lean
 
 A Lean 4 + mathlib formalization of Theorem 1 of Yu Deng, Zaher Hani and
 Xiao Ma, *Long time derivation of the Boltzmann equation from hard sphere
