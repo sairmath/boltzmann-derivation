@@ -95,7 +95,7 @@ def main() -> int:
     landing_text = (site / "index.html").read_text(encoding="utf-8")
     required_text = [
         "Theorem 1 proved",
-        "arXiv:2408.07818v4",
+        "https://arxiv.org/abs/2408.07818v4",
         "blueprint/dep_graph_document.html",
         "Boltzmann.Main.theoremOneClassicalExplicitRate",
     ]

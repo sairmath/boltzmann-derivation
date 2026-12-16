@@ -165,8 +165,8 @@ footer {
 .hero {
   position: relative;
   z-index: 1;
-  max-width: 990px;
-  padding: clamp(56px, 8vw, 100px) 0 60px;
+  max-width: 1000px;
+  padding: clamp(44px, 7vw, 84px) 0 56px;
   text-align: center;
 }
 .eyebrow,
@@ -186,10 +186,11 @@ h1, h2 {
   letter-spacing: -0.04em;
 }
 h1 {
-  max-width: 900px;
-  margin: 0 auto 22px;
-  font-size: clamp(2.6rem, 7.5vw, 6rem);
-  line-height: 0.98;
+  max-width: 1000px;
+  margin: 0 auto 24px;
+  font-size: clamp(2.15rem, 5vw, 4.3rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 h2 {
@@ -200,20 +201,22 @@ h2 {
 h3 { margin-top: 0; letter-spacing: -0.02em; line-height: 1.25; }
 p { margin-top: 0; }
 .lede {
-  max-width: 780px;
-  margin: 0 auto 34px;
-  color: rgba(255, 255, 255, 0.92);
-  font-size: clamp(1.02rem, 2vw, 1.24rem);
+  max-width: 700px;
+  margin: 0 auto 32px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.6;
 }
 
 .resource-tabs {
+  max-width: 780px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   margin: 0 auto;
 }
 .resource-tabs a {
-  min-height: 64px;
+  min-height: 52px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -223,19 +226,12 @@ p { margin-top: 0; }
   border-radius: 12px;
   color: white;
   background: rgba(4, 28, 52, 0.24);
-  font-size: 0.93rem;
-  font-weight: 780;
+  font-size: 0.95rem;
+  font-weight: 750;
   line-height: 1.25;
   text-decoration: none;
   backdrop-filter: blur(8px);
   transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
-}
-.resource-tabs a span {
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 .resource-tabs a:hover,
 .resource-tabs a:focus-visible {
@@ -247,10 +243,11 @@ p { margin-top: 0; }
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px 20px;
-  margin-top: 25px;
-  color: rgba(255, 255, 255, 0.84);
-  font-size: 0.76rem;
+  gap: 6px 18px;
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
 }
 .status-line strong {
   display: inline-flex;
@@ -266,29 +263,11 @@ p { margin-top: 0; }
   box-shadow: 0 0 0 4px rgba(167, 243, 208, 0.16);
 }
 
-main { padding-block: 72px 72px; }
+main { padding-block: 64px 24px; }
 section { scroll-margin-top: 24px; }
-.wide-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 24px; }
-.button {
-  min-height: 46px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 19px;
-  border: 1px solid var(--accent-dark);
-  border-radius: 999px;
-  font-size: 0.86rem;
-  font-weight: 770;
-  text-decoration: none;
-  transition: transform 150ms ease, box-shadow 150ms ease;
-}
-.button:hover,
-.button:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(12, 95, 88, 0.18); }
-.button.primary { color: var(--surface); background: var(--accent-dark); }
-.button.secondary { color: var(--accent-dark); background: var(--surface); }
 
 .theorem-section,
-.results-section { margin-top: 104px; }
+.results-section { margin-top: 88px; }
 .section-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.74fr);
@@ -356,7 +335,8 @@ section { scroll-margin-top: 24px; }
   font-size: 0.88rem;
 }
 .theorem-copy { max-width: 880px; margin: 30px 0; color: var(--muted); font-size: 1.02rem; }
-.theorem-copy .display { overflow-x: auto; color: var(--ink); }
+.theorem-copy .display { max-width: 100%; overflow-x: auto; overflow-y: hidden; color: var(--ink); }
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 .theorem-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .theorem-links a {
   min-width: 0;
@@ -406,25 +386,14 @@ section { scroll-margin-top: 24px; }
 .index-link:focus-visible { text-decoration: underline; }
 .index-link { display: inline-block; margin-top: 19px; }
 
-.provenance {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 60px;
-  margin-top: 100px;
-  padding: 34px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.provenance p { color: var(--muted); }
-.provenance strong { color: var(--ink); }
-.provenance a { color: var(--accent-dark); }
-
 footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  padding: 26px 0 44px;
+  margin-top: 40px;
+  padding: 24px 0 44px;
+  border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 0.82rem;
 }
@@ -439,9 +408,19 @@ footer a { color: var(--accent-dark); font-weight: 760; text-decoration: none; }
 @media (max-width: 720px) {
   .resource-tabs { grid-template-columns: repeat(2, 1fr); }
   .section-intro,
-  .theorem-heading,
-  .provenance { grid-template-columns: 1fr; gap: 18px; }
+  .theorem-heading { grid-template-columns: 1fr; gap: 18px; }
   .theorem-links { grid-template-columns: repeat(2, 1fr); }
+  .theorem-section,
+  .results-section { margin-top: 64px; }
+}
+@media (max-width: 520px) {
+  .topline, .hero, main, footer { width: calc(100% - 28px); }
+  .hero { padding-bottom: 44px; }
+  .status-line { gap: 4px 14px; font-size: 0.76rem; }
+  .theorem-section { padding: 22px 18px; }
+  .theorem-links { grid-template-columns: 1fr; }
+  .result-row { padding: 16px 18px; }
+  .proof-node { padding: 16px 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

@@ -6,12 +6,12 @@
     <meta name="theme-color" content="#0d2b4e">
     <meta name="description" content="A Lean 4 formalization of Theorem 1 of Deng, Hani and Ma: the long-time derivation of the Boltzmann equation from hard-sphere dynamics in every dimension d ≥ 2.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="boltzmann-derivation — Lean 4 formalization">
+    <meta property="og:title" content="Long time derivation of the Boltzmann equation from hard sphere dynamics">
     <meta property="og:description" content="The Boltzmann equation from hard spheres, from the paper to the blueprint and the Lean-checked source.">
     <meta property="og:url" content="https://sairmath.github.io/boltzmann-derivation/">
     <meta property="og:image" content="https://sairmath.github.io/boltzmann-derivation/og.png">
     <meta name="twitter:card" content="summary_large_image">
-    <title>Boltzmann from Hard Spheres in Lean</title>
+    <title>Long time derivation of the Boltzmann equation from hard sphere dynamics</title>
     <link rel="stylesheet" href="styles.css?v=1">
     <script>
       MathJax = { tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] } };
@@ -31,24 +31,24 @@
 
       <div class="hero">
         <p class="eyebrow">Lean 4 + mathlib</p>
-        <h1>The Boltzmann equation from hard spheres</h1>
+        <h1>Long time derivation of the Boltzmann equation from hard sphere dynamics</h1>
         <p class="lede">
           A complete formalization of Theorem&nbsp;1 of Deng&ndash;Hani&ndash;Ma: the long-time
           derivation of the Boltzmann equation from hard-sphere dynamics in \(\mathbb{R}^d\),
           \(d \ge 2\), linked from the mathematics to the checked Lean source.
         </p>
         <nav class="resource-tabs" aria-label="Project resources">
-          <a href="blueprint/"><span>Mathematical</span> Blueprint</a>
-          <a href="blueprint/dep_graph_document.html"><span>Interactive</span> Dependency graph</a>
-          <a href="https://arxiv.org/abs/2408.07818v4" target="_blank" rel="noopener"><span>The paper</span> arXiv:2408.07818v4</a>
-          <a href="https://github.com/sairmath/boltzmann-derivation" target="_blank" rel="noopener"><span>Auditable</span> GitHub</a>
+          <a href="https://arxiv.org/abs/2408.07818v4" target="_blank" rel="noopener">Paper</a>
+          <a href="https://github.com/sairmath/boltzmann-derivation" target="_blank" rel="noopener">GitHub</a>
+          <a href="blueprint/">Blueprint</a>
+          <a href="blueprint/dep_graph_document.html">Dependency graph</a>
         </nav>
         <div class="status-line" aria-label="Formalization status">
           <strong><span aria-hidden="true"></span> Theorem 1 proved</strong>
           <span>25 blueprint nodes</span>
           <span>34 cited declarations</span>
-          <span>7,474 modules</span>
-          <span>0 sorry &middot; standard axioms only</span>
+          <span>10,419 Lean modules</span>
+          <span>2,210,147 lines of Lean</span>
         </div>
       </div>
     </header>
@@ -75,10 +75,6 @@
           <a class="proof-node final-node" href="blueprint/ch-main.html#T-1"><span class="node-id">P-6.1 &ndash; P-6.3 / T-1</span><strong>Assemble Theorem 1</strong><small>One threshold for every time \(t \le T\)</small></a>
         </div>
 
-        <div class="wide-actions">
-          <a class="button primary" href="blueprint/dep_graph_document.html">Open the dependency graph</a>
-          <a class="button secondary" href="blueprint/">Read the mathematical blueprint</a>
-        </div>
       </section>
 
       <section class="theorem-section" id="main-theorem" aria-labelledby="theorem-title">
@@ -94,7 +90,8 @@
             \((d, T, \beta, A, B_0)\), such that for \(\varepsilon \le \varepsilon_0\), \(t \in [0,T]\) and
             \(1 \le s \le |\log \varepsilon|\),
           </p>
-          <p class="display">\[ \bigl\lVert f_s(t) - f(t)^{\otimes s}\,\mathbf{1}_{D_s} \bigr\rVert_{L^1(\mathbb{R}^{2ds})} \le \varepsilon^{\theta}, \qquad \theta = 3^{-(d+8)}/2. \]</p>
+          <p class="display">\[ \bigl\lVert f_s(t) - f(t)^{\otimes s}\,\mathbf{1}_{D_s} \bigr\rVert_{L^1(\mathbb{R}^{2ds})} \le \varepsilon^{\theta}, \]</p>
+          <p>where \(\theta = 3^{-(d+8)}/2\).</p>
           <p>
             Lean proves it for the hard-sphere flow, which it also constructs, with no hypotheses
             beyond the statement and only the axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.
@@ -128,18 +125,10 @@
 
         <a class="index-link" href="https://github.com/sairmath/boltzmann-derivation/blob/main/docs/BLUEPRINT_STATUS.md" target="_blank" rel="noopener">Open the complete status table <span aria-hidden="true">&rarr;</span></a>
       </section>
-
-      <section class="provenance" aria-label="Sources, citation, and license">
-        <div><p class="eyebrow">Provenance</p><h2>Built to be inspected.</h2></div>
-        <div>
-          <p>Based on Yu Deng, Zaher Hani and Xiao Ma, &ldquo;Long time derivation of the Boltzmann equation from hard sphere dynamics&rdquo;, <a href="https://arxiv.org/abs/2408.07818v4" target="_blank" rel="noopener">arXiv:2408.07818v4</a>. The proofs of the hard-sphere flow and of the collision bound follow two notes by Yu Deng, in the <a href="https://github.com/sairmath/boltzmann-derivation/tree/main/latex" target="_blank" rel="noopener"><code>latex/</code></a> directory.</p>
-          <p>See the <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/CITATION.cff" target="_blank" rel="noopener">citation metadata</a> and the <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/LICENSE" target="_blank" rel="noopener">Apache License 2.0</a>.</p>
-        </div>
-      </section>
     </main>
 
     <footer>
-      <p>Lean source &middot; mathematical blueprint &middot; status table</p>
+      <p>Lean source &middot; blueprint &middot; dependency graph</p>
       <a href="https://github.com/sairmath/boltzmann-derivation" target="_blank" rel="noopener">Repository</a>
     </footer>
   </body>

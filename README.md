@@ -1,12 +1,11 @@
-# boltzmann-derivation
+# Long time derivation of the Boltzmann equation from hard sphere dynamics
 
-**[Website](https://sairmath.github.io/boltzmann-derivation/)** ·
-**[Blueprint and dependency graph](BLUEPRINT.md)** ·
-**[Paper revisions](docs/PAPER_REVISIONS.md)** ·
-**[Verification](docs/VERIFICATION.md)** ·
-**[Documentation map](docs/README.md)** ·
-**[Citation](CITATION.cff)** ·
-**[Apache-2.0 license](LICENSE)**
+**[Paper](https://arxiv.org/abs/2408.07818v4)** ·
+**[GitHub](https://github.com/sairmath/boltzmann-derivation)** ·
+**[Blueprint](https://sairmath.github.io/boltzmann-derivation/blueprint/)** ·
+**[Dependency graph](https://sairmath.github.io/boltzmann-derivation/blueprint/dep_graph_document.html)**
+
+25 blueprint nodes · 34 cited declarations · 10,419 Lean modules · 2,210,147 lines of Lean
 
 A Lean 4 + mathlib formalization of Theorem 1 of Yu Deng, Zaher Hani and
 Xiao Ma, *Long time derivation of the Boltzmann equation from hard sphere
